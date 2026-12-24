@@ -46,9 +46,9 @@ Results of the DIF analysis across the 14 diets, summarised in Table 1. The arti
 
 
 ## Related Claims
-- [DIF analysis finds mostly negligible or slight-to-moderate differential item functioning, with only one item showing moderate-to-large DIF favoring Asian over White participants](dif-one-item-moderate-large-rest-negligible.md) — related
+- [In a survey of students' computing career intentions, only one of 32 items worked very differently across demographic groups, though several groups were too small to be sure](dif-one-item-moderate-large-rest-negligible.md) — related
 - [Cultivate survey items function without systematic bias across student groups by race/ethnicity, gender, economic disadvantage, learning differences, or EL status](cultivate-items-no-bias-across-student-groups.md) — related
 - [DIF was found for four items but could not be anticipated from differential response times between boys and girls alone](dif-not-predictable-from-differential-response-times.md) — related
 - [Most Spanish test items show negligible differential item functioning across gender and Hispanic–White comparisons](spanish-dif-negligible-most-items.md) — related
 - [Only eight of 2773 questions (0.29%) in a high-stakes postgraduate medical examination showed notable DIF after multiple-comparison correction, seven with medium and one with large effects](eight-of-2773-questions-notable-dif-mrcpuk.md) — related
-- [14 of 30 FCI items exhibit high DIF between US and South African cohorts after controlling for latent skill mastery](fci-14-of-30-items-high-dif-us-south-africa.md) — related
+- [14 of 30 Force Concept Inventory items show high differential item functioning between US and South African students, with severity rated from the gap in success rates](fci-14-of-30-items-high-dif-us-south-africa.md) — related

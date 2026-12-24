@@ -59,4 +59,4 @@ The brief reports, citing Ginsburg & Smith (2016), that interventions recognized
 
 
 ## Related Claims
-- [Workshop engagement reaches an inflection point at the first shareback of newly generated text, after which participant questions about LLMs become more incisive](shareback-inflection-point-engagement.md) — related
+- [A facilitator of hands-on LLM workshops observed that energy rises once groups share the text their models generated, and that questions about LLMs are often more incisive afterwards](shareback-inflection-point-engagement.md) — related

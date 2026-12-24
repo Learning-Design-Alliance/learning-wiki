@@ -51,7 +51,7 @@ Random-effects meta-analysis of six RCTs comparing VR simulator training with tr
 - [Simulation Based Education Improves Outcomes](simulation-based-education-improves-outcomes.md) — a broader claim this one bears on
 - [High authenticity simulations show higher effects than low authenticity simulations](high-authenticity-simulations-higher-effects.md) — related
 - [VR simulation training improves orthopaedic trainees' technical proficiency and shortens operative times](vr-simulation-improves-ortho-technical-proficiency.md) — a broader claim this one bears on
-- [In thyroid surgery training, simulation and virtual-reality training improved technical performance and task completion time, and simulators were rated as realistic](simulation-vr-improves-thyroid-surgery-technical-performance.md) — related
+- [In thyroid surgery training, virtual-reality simulation gave faster task completion and higher technical-skill scores than textbook learning in one small randomised trial, and simulators were rated as realistic](simulation-vr-improves-thyroid-surgery-technical-performance.md) — related
 - [IMR-SS trainees achieve significantly higher pedicle screw placement completion rates than digital-textbook trainees in an unassisted assessment session](imr-ss-higher-completion-rate-assessment.md) — a narrower finding that bears on this claim
 - [No control-group trainee experiences pedicle breach while breaches occur in a quarter of control trainees during exercise](imr-ss-no-pedicle-breaches.md) — related
 - [Pre-training lumbar pedicle screw placement accuracy (75.94%) significantly exceeds atlantoaxial, subaxial cervical, and thoracic accuracy](pre-training-lumbar-accuracy-highest-region.md) — related

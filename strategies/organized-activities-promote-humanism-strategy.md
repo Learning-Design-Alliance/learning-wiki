@@ -45,7 +45,7 @@ This strategy implements the study's organized-activities theme: institutions sc
 ## Claims
 
 - [Faculty physicians identify an organizational culture of humanism as the overarching organizational factor motivating humanistic practice.](../claims/organizational-culture-of-humanism-overarching-motivator.md) [+W]
-- [Addressing organizational factors is at least equally important as individual-level interventions for sustaining humanistic practice and countering physician burnout.](../claims/organizational-change-as-important-as-individual-humanism-interventions.md) [+W]
+- [Medical faculty describe organizational culture, leadership, time and practice structures as helping or hindering humanistic practice, and the study's authors judge organizational change at least as important as work with individuals](../claims/organizational-change-as-important-as-individual-humanism-interventions.md) [+W]
 - [An inhibiting organizational culture, with unsupportive leadership, inadequate patient time, bureaucratic pressures, and non-facilitative practice structures, impedes humanistic practice.](../claims/organizational-barriers-to-humanistic-practice.md) [-W]
 - [Supportive organizational cultures enhance self-directed learning practices among healthcare professionals, whereas restrictive policies hinder them](../claims/organizational-culture-enhances-sdl-hcp.md) [+W]
 

@@ -61,7 +61,7 @@ Mixed repeated-measures ANOVA on the six Flow dimensions found no significant ti
 
 ## Related Claims
 - [Group-by-time interactions showed the experimental group improved in Flow State and decreased MPA relative to the control group over the program period](group-time-interaction-flow-and-mpa.md) — related
-- [A gamified exergaming intervention improves the time transformation and autotelic experience flow dimensions, but not overall dispositional flow](gamified-exergaming-flow-dimensions-time-transformation-autotelic.md) — reports the opposite
+- [Pupils' reported time transformation rose with gamified exergaming and fell with traditional dance teaching, and autotelic experience fell only with traditional teaching; overall flow did not differ](gamified-exergaming-flow-dimensions-time-transformation-autotelic.md) — reports the opposite
 - [Gamified exergaming shows no intrinsic-motivation harm: intrinsic motivation and amotivation changed adversely only in the control group, and external regulation fell only in the experimental group](gamified-exergaming-motivation-sdt-outcomes.md) — related
 - [A 12-week online self-regulation program significantly increased Flow State in performing musicians (d = 0.36)](hami-program-increased-flow-state-musicians.md) — a broader claim this one bears on
 - [Gamified physical activity improved self-concept across physical, social, family, intellectual, personal, and sense-of-control dimensions in primary students](gamification-improves-self-concept-dimensions.md) — related

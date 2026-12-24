@@ -47,7 +47,7 @@ Meta-analysis of 13 RCTs reporting skill scores (651 and 649 students in the PBL
 ## Related Claims
 
 - [PBL+LBL significantly increases medical writing scores compared with LBL alone](pbl-lbl-increases-medical-writing-scores.md)
-- [PBL+LBL significantly increases comprehensive ability scores compared with LBL alone](pbl-lbl-increases-comprehensive-ability-scores.md)
+- [PBL+LBL significantly increases comprehensive ability scores compared with LBL alone](pbl-lbl-hybrid-better-comprehensive-ability.md)
 - [PBL+LBL significantly increases knowledge scores compared with LBL alone in Chinese medical education](pbl-lbl-increases-knowledge-scores-china.md)
 - [PBL significantly increases skill scores compared with LBL in Chinese pediatric medical education (SMD 1.56)](pbl-increases-skill-scores-pediatric-china.md)
 - [Effects of PBL+LBL differ between practical and theoretical courses for some outcomes](pbl-lbl-subgroup-practical-theoretical-courses.md)

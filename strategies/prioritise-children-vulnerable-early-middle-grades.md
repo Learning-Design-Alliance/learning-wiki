@@ -40,7 +40,7 @@ The article recommends that educational interventions to promote good primary sc
 
 - [Over-age for grade rose steadily across primary school in the cohort, reaching 41.9% by age 13](../claims/overage-for-grade-increased-age-8-to-13.md) [+M]
 - [Exclusive breastfeeding for 6 months was associated with lower odds of falling behind in early primary-school grades but not later trajectories](../claims/ebf-falling-behind-early-grades-trajectory.md) [+W]
-- [Kindergarten test scores show patterns that can predict academic success or identify students at risk of falling further behind by third grade](../claims/kindergarten-scores-predict-third-grade-trajectories.md) [+W]
+- [Few students who enter kindergarten in the bottom fifth in reading or math reach proficiency by third grade (about 14% in reading and 10% in math), and the odds fall further by the end of first grade](../claims/kindergarten-scores-predict-third-grade-trajectories.md) [+W]
 
 ## Related Strategies
 

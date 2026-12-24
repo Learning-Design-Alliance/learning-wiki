@@ -22,7 +22,7 @@ A computerized 30-item multiple-choice assessment developed by Health Education 
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [Nursing students taught with Think-Pair-Show gained significantly more critical thinking over a 17-week course than students taught without it](../claims/tps-greater-ct-gain-nursing-students.md) [+M]
+- [Nursing students taught with Think-Pair-Share gained significantly more on a critical thinking test over a 17-week course than students taught without it](../claims/tps-greater-ct-gain-nursing-students.md) [+M]
 
 ## Related Products and Programmes
 -

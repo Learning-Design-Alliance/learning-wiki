@@ -47,6 +47,6 @@ Feasibility observation from the randomized trial's experimental condition, repo
 ## Related Claims
 - [Medical students who built a low-cost 3D inguinal canal model committed fewer mistakes on a multiple choice test than students receiving a frontal lecture](inguinal-model-builders-fewer-test-mistakes.md) — related
 - [The model-building group produced far fewer total test mistakes than the lecture group in the first interim block](inguinal-model-total-mistakes-reduced.md) — related
-- [Mean number of errors per student was lower in the model-building group (0.09) than the lecture group (1.5)](inguinal-model-mean-errors-lower.md) — related
+- [Medical students who built a low-cost inguinal canal model made fewer errors on an immediate multiple-choice test than students given a slide lecture (mean 0.09 versus 1.5)](inguinal-model-mean-errors-lower.md) — related
 - [Students report more confidence and less anxiety when supervised by clinicians experienced in endodontics (review‐attributed)](endodontic-supervisor-expertise-student-confidence.md) — related
 - [Simulation-based training with the McGill Laparoscopic Inguinal Hernia Simulator improved operating-room GOALS-GH scores by a mean of 3.4 points in a randomised trial](mcgill-lihs-simulation-improves-goals-gh-scores.md) — related

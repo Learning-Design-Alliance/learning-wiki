@@ -45,8 +45,8 @@ Intra-group comparisons within intervention groups controlled for instructional 
 
 
 ## Related Claims
-- [Puzzle intervention groups achieve significantly higher final exam accuracy than control groups](puzzle-higher-final-exam-accuracy-than-controls.md) — related
+- [Nursing cohorts offered a voluntary jigsaw-style activity on antibiotics scored higher on antibiotic exam questions than cohorts not offered it, though most of their students did not take part](puzzle-higher-final-exam-accuracy-than-controls.md) — related
 - [Puzzle intervention groups achieve significantly higher midterm exam accuracy than control groups](puzzle-higher-midterm-accuracy-than-controls.md) — related
-- [Puzzle intervention groups achieve significantly higher quiz accuracy than control groups in antibiotic pharmacology](puzzle-higher-quiz-accuracy-than-controls.md) — related
+- [Nursing students who volunteered for a jigsaw-style peer-teaching activity on antibiotics scored higher on a quiz soon after than students in cohorts not offered it](puzzle-higher-quiz-accuracy-than-controls.md) — related
 - [Puzzle participants outperform intra-group controls on final exam accuracy in two of three intervention groups](puzzle-participants-outperform-intragroup-final.md) — related
 - [On the midterm exam problem, where all students received the same instructions, the former intervention groups performed comparably](midterm-no-group-differences.md) — related

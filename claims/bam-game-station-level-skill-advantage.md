@@ -1,7 +1,7 @@
 ---
 type: claim
-title: BAM game skill advantage held at eight of ten OSCE stations but not at the burn extent and depth stations
-description: BAM game skill advantage held at eight of ten OSCE stations but not at the burn extent and depth stations
+title: "A burn assessment game gave nursing students higher OSCE skill ranks than feedback lectures at eight of ten stations, and at all ten after adjustment for student characteristics"
+description: "A burn assessment game gave nursing students higher OSCE skill ranks than feedback lectures at eight of ten stations, and at all ten after adjustment for student characteristics"
 id: bam-game-station-level-skill-advantage
 status: review
 generated:
@@ -28,15 +28,15 @@ sources:
     rigour: 2
 ---
 
-# BAM game skill advantage held at eight of ten OSCE stations but not at the burn extent and depth stations
+# A burn assessment game gave nursing students higher OSCE skill ranks than feedback lectures at eight of ten stations, and at all ten after adjustment for student characteristics
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` In univariable ordinal logistic regression, the BAM game group had significantly higher skills rank at stations 1–8 (all P < .05), with higher scores over a range of 1.6 to 3.9. [→ Nasirzade Amirreza 2024](#nasirzade-amirreza-2024)
-`q3 i?` Stations 9 (extent of burn) and 10 (depth of burn) showed no significant unadjusted difference between groups (P = 0.135 and P = 0.184). [→ Nasirzade Amirreza 2024 (2)](#nasirzade-amirreza-2024-2)
+`q3 i?` In univariable ordinal logistic regression, the BAM game group had significantly higher skills rank at stations 1–8 (all P < .05), with regression coefficients (B) from 1.6 to 3.9. [→ Nasirzade Amirreza 2024](#nasirzade-amirreza-2024)
+`q3 i?` Stations 9 (extent of burn) and 10 (depth of burn) showed no significant unadjusted difference between groups (P = 0.135 and P = 0.184), but both differences favored the game group after adjustment for age, gender, marital status, residence, entrance exam rank, and GPA (P = 0.011 and P = 0.034). [→ Nasirzade Amirreza 2024 (2)](#nasirzade-amirreza-2024-2)
 
 ## Evidence
 
@@ -46,7 +46,7 @@ Nasirzade Amirreza, Deldar Kolsoum, Froutan Razieh, Shakeri Mohammad Taghi. (202
 
 `q3 · i?` · `causal · r2`
 
-Station-level ordinal logistic regression analysis of OSCE scores in the RCT found the BAM game group "had significantly higher skills rank compared to the feedback lecture group (all P < .05)" for stations 1 to 8, with score advantages of 1.6 to 3.9.
+Station-level ordinal logistic regression analysis of OSCE scores in the RCT found the BAM game group "had significantly higher skills rank compared to the feedback lecture group (all P < .05)" for stations 1 to 8, with unadjusted regression coefficients (B) of 1.6 to 3.9.
 
 > "The results univariable ordinal logistic regressions showed that for station 1 to station 8, the BAM game group had significantly higher skills rank compared to the feedback lecture group (all P < .05)."
 
@@ -56,7 +56,7 @@ Nasirzade Amirreza, Deldar Kolsoum, Froutan Razieh, Shakeri Mohammad Taghi. (202
 
 `q3 · i?` · `causal · r2`
 
-At stations 9 and 10 the univariable analyses were non-significant (P = 0.135 and P = 0.184); the authors attribute the comparable performance to repeated emphasis of these topics in the control group's lectures.
+At stations 9 and 10 the univariable analyses were non-significant (P = 0.135 and P = 0.184), while the adjusted analyses were significant (B = 2.0, P = 0.011 and B = 1.5, P = 0.034). The authors attribute the comparable unadjusted performance to repeated emphasis of these topics in the control group's lectures.
 
 > "Yet, when it came to evaluating the burn extent (station 9) and burn depth (station 10), the practical skills of both groups showed no significant differences."
 

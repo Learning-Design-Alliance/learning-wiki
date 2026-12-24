@@ -1,7 +1,7 @@
 ---
 type: claim
-title: MAP Reading Fluency SWCPM scores correlate highly with Amira Reading Mastery scores (r = 0.90–0.96) across grades 1–5 in fall and winter
-description: MAP Reading Fluency SWCPM scores correlate highly with Amira Reading Mastery scores (r = 0.90–0.96) across grades 1–5 in fall and winter
+title: "MAP Reading Fluency SWCPM scores correlate highly with Amira Reading Mastery scores (r = 0.90–0.96) across grades 1–5, in a linking sample that partly paired different students matched on score percentile and background"
+description: "MAP Reading Fluency SWCPM scores correlate highly with Amira Reading Mastery scores (r = 0.90–0.96) across grades 1–5, in a linking sample that partly paired different students matched on score percentile and background"
 id: swcpm-arm-high-correlation-grades-1-5
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# MAP Reading Fluency SWCPM scores correlate highly with Amira Reading Mastery scores (r = 0.90–0.96) across grades 1–5 in fall and winter
+# MAP Reading Fluency SWCPM scores correlate highly with Amira Reading Mastery scores (r = 0.90–0.96) across grades 1–5, in a linking sample that partly paired different students matched on score percentile and background
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q2`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Correlation coefficients between MAP Reading Fluency SWCPM and ARM scores range from 0.90 to 0.96 across grades 1–5 and both terms, which the authors cite as validity evidence for prediction. [→ NWEA Psychometrics and Analytics 2024](#nwea-psychometrics-and-analytics-2024)
+`q2 i?` Correlation coefficients between MAP Reading Fluency SWCPM and ARM scores range from 0.90 to 0.96 across grades 1–5 and both terms, which the authors cite as validity evidence for prediction; part of the sample paired different students matched on characteristics that included score percentile. [→ NWEA Psychometrics and Analytics 2024](#nwea-psychometrics-and-analytics-2024)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ NWEA Psychometrics and Analytics. (2024). Predicting Amira Reading Mastery Based
 
 `q2 · i?` · `associational · r2`
 
-Descriptive analysis of the weighted linking study sample (Table 3.6), with per-grade/term Ns from 3,102 to 12,622. The report states the coefficients "range from 0.90 to 0.96" and interprets this as validity evidence for SWCPM as a predictor of ARM. No effect size beyond r is printed.
+Descriptive analysis of the weighted linking study sample (Table 3.6), with per-grade/term Ns from 3,102 to 12,622. The report states the coefficients "range from 0.90 to 0.96" and interprets this as validity evidence for SWCPM as a predictor of ARM. Because too few students had taken both tests, the sample was expanded by pairing records of different students matched on background, school characteristics and score percentile rank, so the coefficients are not purely same-student correlations.
 
 > "The coefficients between the scores range from 0.90 to 0.96. These values indicate a high positive correlation among the scores, which is important validity evidence for the claim that the MAP Reading Fluency SWCPM score is a good predictor of the ARM score."
 

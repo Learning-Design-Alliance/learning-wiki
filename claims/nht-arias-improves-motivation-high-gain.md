@@ -45,5 +45,5 @@ Descriptive analysis of motivation questionnaire scores for the NHT-ARIAS group 
 
 
 ## Related Claims
-- [The direct ARIAS learning strategy improves students’ motivation, with most students reaching the high or very high categories after learning](direct-arias-improves-motivation.md) — related
+- [Students’ self-rated motivation was higher after a semester of direct ARIAS instruction than before it, with most students in the high or very high categories](direct-arias-improves-motivation.md) — related
 - [The NHT-ARIAS learning strategy produces significantly higher student motivation than the direct ARIAS learning strategy in senior high school biology](nht-arias-more-effective-than-direct-arias-for-motivation.md) — related

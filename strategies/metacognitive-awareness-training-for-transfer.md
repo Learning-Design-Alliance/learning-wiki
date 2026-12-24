@@ -17,7 +17,7 @@ sources:
 # Train meta-cognitive awareness through activities such as reciprocal teaching to facilitate transfer
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 2 studies (1 quant-synthesis, 1 review), `q2`–`q3` · 1 of 2 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 5 studies (3 causal, 1 quant-synthesis, 1 review), `q2`–`q3` · 3 of 5 report an effect size · 1 claim rests on one study
 
 ## Description
 A teaching strategy drawn from the review's treatment of higher order skills: develop learners' awareness of which skills to use and monitor their own thinking. Citing a National Research Council committee, the review states that "transfer can be facilitated by training students in meta-cognitive awareness through various activities, such as reciprocal teaching, that encourage introspective awareness and self-monitoring".

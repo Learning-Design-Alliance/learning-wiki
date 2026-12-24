@@ -46,7 +46,7 @@ Simulator metric analysis in the same pilot study; the proportion of participant
 
 ## Related Claims
 - [Total simulator time for awake fiberoptic intubation decreased from pre-test to three-month post-test](rcdp-simulation-decreases-afio-simulator-time.md) — related
-- [Simulation-based rapid-cycle deliberate practice curriculum improved GRS-rated awake fiberoptic intubation performance at three months](rcdp-simulation-improves-afio-grs.md) — related
+- [Emergency physicians' global ratings on simulated awake fiberoptic intubation were higher three months after a rapid-cycle deliberate practice course than before it, in one uncontrolled pilot study](rcdp-simulation-improves-afio-grs.md) — related
 - [Participants' self-assessed confidence and performance improved after the curriculum](rcdp-simulation-improves-afio-confidence.md) — related
 - [After structured trauma resuscitation team training augmented by simulation, teamwork ratings were higher and times to CT scanner, intubation, and operating room were shorter than before](simulation-augmented-team-training-improves-trauma-care-efficiency.md) — related
 - [One-time pass rates for hands-on CPR, intubation, and defibrillation do not change significantly after integrated simulation with TBL](one-time-pass-rates-unchanged.md) — related

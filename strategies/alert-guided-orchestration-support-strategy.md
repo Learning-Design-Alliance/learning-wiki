@@ -39,7 +39,7 @@ Under guiding support, automatic alerts flag critical moments (e.g. missing keyw
 ## Claims
 
 - [Guiding dashboard support enabled teachers to perform more orchestration actions, more targeted interactions, and more class announcements than mirroring support](../claims/guiding-support-more-orchestration-actions-than-mirroring.md) [+W]
-- [Guiding support stimulated targeted interactions: teachers posted more messages to groups (14 vs 4) and performed more dashboard interventions than under mirroring](../claims/guiding-support-stimulated-targeted-group-interactions.md) [+W]
+- [Six teachers posted more messages to groups (14 vs 4) and made more dashboard interventions with a guiding, alert-based dashboard than with a mirroring one](../claims/guiding-support-stimulated-targeted-group-interactions.md) [+W]
 - [Teachers reported the highest confidence in their situational awareness in the alerting & guiding dashboard condition](../claims/teacher-confidence-highest-with-guiding-dashboard.md) [+W]
 - [The alerting & guiding dashboard did not increase teacher coregulation more than the mirroring dashboard (H3 not supported); mirroring increased intervention rates (non-significant) while guiding-condition interventions were rare and mostly coregulation strategies](../claims/guiding-dashboard-did-not-increase-coregulation.md) [-W]
 - [Mirroring dashboards improved teacher situational awareness while alerting-and-guiding dashboards reduced teacher workload and frustration](../claims/mirroring-alerting-dashboards-teacher-withitness.md) [+W]

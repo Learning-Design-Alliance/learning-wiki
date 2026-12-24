@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Self-regulated jigsaw IV produced significantly higher achievement gain scores than traditional teaching in a university EFL grammar unit
-description: Self-regulated jigsaw IV produced significantly higher achievement gain scores than traditional teaching in a university EFL grammar unit
+title: "A university EFL class taught a grammar unit with self-regulated jigsaw IV gained more on the achievement test than a class taught traditionally"
+description: "A university EFL class taught a grammar unit with self-regulated jigsaw IV gained more on the achievement test than a class taught traditionally"
 id: self-regulated-jigsaw-iv-achievement-gains
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-11-01
 evidence_strength: moderate
 newest_evidence: 2016
-source_checked: 2026-12-10
 sources:
   - id: esin-özdemir-2016
     resource: "http://dx.doi.org/10.11114/jets.v4i5.1453"
@@ -21,11 +20,11 @@ sources:
     rigour: 1
 ---
 
-# Self-regulated jigsaw IV produced significantly higher achievement gain scores than traditional teaching in a university EFL grammar unit
+# A university EFL class taught a grammar unit with self-regulated jigsaw IV gained more on the achievement test than a class taught traditionally
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2016 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` University EFL students taught a grammar unit with self-regulated jigsaw IV achieved significantly higher achievement gain scores than students taught with traditional methods. [→ Esin Özdemir 2016](#esin-ozdemir-2016)
@@ -38,12 +37,12 @@ Esin Özdemir, Ali Arslan. (2016). The Effect of Self-regulated Jigsaw IV on Uni
 
 `q2 · i?` · `causal · r1`
 
-Quasi-experimental non-equivalent control group pre-test/post-test study with 40 university EFL prep students (n=20 per group); independent samples t-test on gain scores gave t = 6.64, p = 0.019, with experimental gain mean 26.00 versus control 14.15. The finding that "the experimental group students' achievement gain scores are significantly higher" supports the claim.
+Quasi-experimental non-equivalent control group pre-test/post-test study with 40 university EFL prep students (two existing classes, one per method, n=20 each) and a 35-item multiple-choice test on modals; independent samples t-test on gain scores gave t = 6.64, p = 0.019, with experimental gain mean 26.00 versus control 14.15. The finding that "the experimental group students' achievement gain scores are significantly higher" supports the claim.
 
 > "According to Table 2, from the point of achievement gain scores; the experimental group students' achievement gain scores are significantly higher than those of control group students'."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 2 prints t = 6.64 with p = 0.019 for 40 students, and Table 1 t = -8.994 with p = 0.018 for 20; both p values are impossible for those t values (they would be below .001). Direction and means are unaffected.
 
 ## Learner Variables
 - [Syntax](../learner-variables/syntax.md) — outcome: instruction changes it

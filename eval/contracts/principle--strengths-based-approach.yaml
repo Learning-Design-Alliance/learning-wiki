@@ -272,7 +272,7 @@ actions:
       quote: Name strengths as specific performances, tied to the next target.
     evidence:
     - claim: proximal-goals-feedback-peer-models-build-learning-efficacy
-      marker: +M
+      marker: ~M
       anchor: Default design, while the relationship is untested
       contrast: descriptive
       scope:

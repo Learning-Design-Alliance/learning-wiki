@@ -49,6 +49,6 @@ Focus group interviews and classroom observations with experimental-group studen
 
 ## Related Claims
 - [Grade 12 students who experienced SLI reported that the approach increased their motivation for learning chemistry.](sli-increases-student-motivation-chemistry.md) — possibly the same claim (merge candidate)
-- [Participants made connections to the learning material quicker because the basketball scenario was familiar and relevant](sport-c-relevancy-quicker-connections.md) — related
+- [Students in a small focus group said a familiar basketball scenario helped them make connections to a mathematics assignment quicker](sport-c-relevancy-quicker-connections.md) — related
 - [Students want curriculum connected to real life, careers, and life skills, and report that the majority of the high school curriculum lacks real-world application](students-want-curricular-relevance-and-life-skills.md) — related
 - [Working with live, real-world datasets promoted students' perception of real-world authenticity and career transferability in a high school data science curriculum](live-real-world-datasets-real-world-authenticity.md) — related

@@ -42,7 +42,7 @@ A version of Think-Pair-Share run on a collaborative platform where students can
 
 - [Computer science undergraduates whose classes used an AI chatbot during Think-Pair-Share wrote about 30% longer texts than classes on the same platform without it, with slightly less varied vocabulary](../claims/ai-chatbot-think-pair-share-output-thematic-diversity-lexical-standardization.md) [+W]
 - [Students whose text stayed closest to an AI chatbot's wrote more, but with slightly less varied vocabulary, than students who borrowed moderately](../claims/moderate-similarity-range-ai-supported-think-pair-share.md) [~W]
-- [Adult learners perceive conversational AI as thinking partners that support problem exploration without direct instruction](../claims/ai-thinking-partners-support-problem-exploration.md) [+W]
+- [Adult learners designing AI for productive failure saw conversational AI as a possible thinking partner for exploring problems before formal instruction](../claims/ai-thinking-partners-support-problem-exploration.md) [+W]
 
 ## Related Strategies
 - [Think Pair Share](../patterns/think-pair-share.md)

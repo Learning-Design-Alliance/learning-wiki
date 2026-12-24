@@ -49,7 +49,7 @@ Publication bias assessment for the main blended-versus-traditional comparison (
 - [Publication bias inflates flipped classroom effect estimates for knowledge outcomes but not for baseline knowledge.](flipped-classroom-publication-bias-knowledge-outcomes.md) — related
 - [Blended learning is more effective than or at least as effective as nonblended learning for knowledge acquisition, with the adjusted effect small after publication-bias correction](blended-versus-nonblended-pooled-effect.md) — related
 - [Publication-bias-adjusted estimates remain significant but smaller (g=0.13–0.21), with under half of effect sizes individually significant](tmr-publication-bias-adjusted-still-significant.md) — related
-- [The presence of exercises in blended courses is associated with larger knowledge gains than courses without exercises](exercises-yield-larger-effects.md) — related
+- [Blended health professions courses with exercises did not show significantly larger knowledge gains than those without exercises](exercises-yield-larger-effects.md) — related
 - [Publication bias is present in the blended-learning effect-size literature this meta-analysis pools](publication-bias-present-blended-learning-meta-analysis.md) — possibly the same claim (merge candidate)
 - [Publication bias inflates flipped learning effects: smaller studies report larger effects](flipped-learning-publication-bias-overestimation.md) — related
 - [Blended learning outcomes are significantly higher than traditional learning outcomes with a medium pooled effect size (d = 0.522)](blended-outcomes-higher-than-traditional-meta.md) — related

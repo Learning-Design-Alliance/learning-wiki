@@ -45,7 +45,7 @@ The review cites recent work by Lim and colleagues, a randomized comparative stu
 
 
 ## Related Claims
-- [Repeated mental imagery based on a cognitive aid improves the non-technical skills of novice anesthesia residents in simulated cardiopulmonary resuscitation at 6 months](mental-imagery-cognitive-aid-improves-nontechnical-skills-cpr-simulation.md) — related
+- [Novice anesthesia residents who were assigned repeated mental imagery of a cognitive aid scored higher on non-technical skills, but not technical skills, in simulated resuscitation at 6 months than a non-randomised control group](mental-imagery-cognitive-aid-improves-nontechnical-skills-cpr-simulation.md) — related
 - [Self-reported stress before the final simulation was lower in the mental imagery group but not significantly](mental-imagery-lower-stress-vas-not-significant.md) — related
 - [Mental imagery training showed no significant difference in technical skills (ACAT1) between the groups](mental-imagery-no-technical-skills-difference-acat1.md) — related
 - [Mental imagery before VRST did not significantly improve novice surgeons' overall OSATS scores or their performance on the Time and motion, Instrument handling, and Instrument knowledge subscales](mental-imagery-no-overall-osats-improvement.md) — related

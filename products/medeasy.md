@@ -13,7 +13,7 @@ generated:
 # MedEasy
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 5 claims (5 for) · 2 studies (1 causal, 1 qualitative), `q2`–`q3` · 1 of 2 report an effect size · 5 claims rest on one study
+> **Evidence** · 5 claims (5 for) · 4 studies (3 causal, 1 qualitative), `q2`–`q4` · 1 of 4 report an effect size · 4 claims rest on one study
 
 ## Description
 MedEasy is a web-based multi-agent virtual standardized-patient platform developed by Zhiqi Gao et al. for practicing clinical consultation, clinical actions, documentation, and post-session review.

@@ -43,7 +43,7 @@ The project used a trainer-of-trainees (TOT) cascade: master trainers at Haydom 
 
 - [HBB simulation training significantly increases health care workers' newborn resuscitation knowledge at district hospitals in northern Tanzania](../claims/hbb-training-increases-hcw-knowledge-tanzania.md) [+W]
 - [HBB simulation training significantly increases health care workers' newborn resuscitation skills on both OSCE A and OSCE B](../claims/hbb-training-increases-hcw-osce-skills.md) [+W]
-- [Helping Babies Breathe simulation training was associated with reduced neonatal mortality in LMIC facilities, but skills decayed within 4–6 months without maintenance](../claims/hbb-simulation-reduced-mortality-skill-decay.md) [+W]
+- [Helping Babies Breathe simulation training was associated with reduced neonatal mortality in LMIC facilities, but skill decay was found 4–6 months after training](../claims/hbb-simulation-reduced-mortality-skill-decay.md) [+W]
 - [A data-guided HBB QI/simulation intervention increased the proportion of nonbreathing newborns ventilated within 60 seconds from 15.8% to 68.5%, with partial reversal after the intervention ended](../claims/golden-minute-campaign-increased-ventilation-within-60-seconds.md) [+W]
 - [A train-the-trainer, mono-professional simulation-based obstetric training program did not change the combined maternal and perinatal mortality rate in a low-resource referral hospital](../claims/mono-professional-obstetric-simulation-no-combined-mortality-change.md) [-W]
 

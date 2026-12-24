@@ -28,7 +28,7 @@ Metacognition is the element in which learners monitor, explain, and regulate th
 - [Metacognitive Strategies Improve Learning](../claims/metacognitive-strategies-improve-learning.md) [+S]
 - [Learners misjudge which learning strategies are effective](../claims/learners-misjudge-effective-learning-strategies.md) [+M]
 - [Prior Knowledge Needed For Accurate Self Assessment](../claims/prior-knowledge-needed-for-accurate-self-assessment.md) [+M]
-- [Related decorative pictures improve metacognitive monitoring accuracy for knowledge items in eighth-graders (Experiment 2), but not for transfer items](../claims/related-pictures-improve-metacognitive-monitoring-exp2.md) [~W]
+- [Related decorative pictures improved the accuracy of eighth-graders' confidence judgments for knowledge items but not transfer items (Experiment 2); university students showed no such gain (Experiment 1)](../claims/related-pictures-improve-metacognitive-monitoring-exp2.md) [~W]
 - [Completing the think sheet more accurately was associated with higher comprehension, transfer, and regulation decision adequacy](../claims/think-sheet-quality-relates-outcomes.md) [+W]
 - [Sixth-graders' own monitoring accuracy is low and does not differ between no-cue, keyword, and summary cue-prompt conditions (Experiment 1).](../claims/student-monitoring-accuracy-low-no-cue-prompt-effect-exp1.md) [~W]
 - [In-between explaining triggered more monitoring of knowledge gaps than after-study explaining (Experiment 1)](../claims/in-between-explaining-increases-monitoring-activities.md) [+W]

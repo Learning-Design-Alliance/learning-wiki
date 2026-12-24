@@ -17,7 +17,7 @@ sources:
 # Improve SBL rubric reliability through rater calibration, detailed domain-level checklists, and formative assessment with a single rater
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 7 claims (7 for) · 2 studies (1 associational, 1 design), `q2`–`q3` · 1 of 2 report an effect size · 7 claims rest on one study
+> **Evidence** · 7 claims (7 for) · 2 studies (1 associational, 1 design), `q1`–`q2` · 1 of 2 report an effect size · 7 claims rest on one study
 
 ## Description
 The article recommends concrete tactics for raising the reliability of simulation-based rubric assessment: rater training with "regular calibration exercises and providing feedback"; integrating "a checklist within each evaluated domain" because detailed scoring checklists have shown good reliability; adding formative evaluation, for which "a Phi-coefficient of 0.70 is considered acceptable", so "only one rater is needed"; and considering self- and peer assessment through multisource feedback.
@@ -40,9 +40,9 @@ The article recommends concrete tactics for raising the reliability of simulatio
 
 - [The ten-item ACLS simulation rubric shows overall Cronbach's alpha of 0.76](../claims/acls-rubric-cronbach-alpha-076.md) [+W]
 - [Two raters' total scores on the ten-item ACLS simulation rubric correlate 0.70 (p < 0.001) among pre-clinical medical students](../claims/acls-rubric-interrater-reliability-070.md) [+W]
-- [D-studies indicate three raters suffice in a crossed design, while a nested design reaches Phi 0.83 with two raters and ten items](../claims/d-study-raters-items-phi-acls.md) [+W]
+- [D-studies project acceptable reliability with three raters and ten items in a crossed design, but with two raters and ten items in a nested design (Phi 0.83)](../claims/d-study-raters-items-phi-acls.md) [+W]
 - [Expert content validation rated all rubric items above 0.50 on the item-objective congruence index, ranging from 0.67 to 1.00](../claims/ioc-content-validity-acls-rubric.md) [+W]
-- [Three independent expert instructors reached exceptionally high inter-rater reliability when grading 1200 bash exam responses, establishing a reliable human reference standard](../claims/expert-triad-high-inter-rater-reliability-bash-grading.md) [+W]
+- [Three instructors grading 1200 short bash exam responses independently with a shared question-specific rubric agreed almost perfectly (ICC = 0.949)](../claims/expert-triad-high-inter-rater-reliability-bash-grading.md) [+W]
 - [Excluding low-loading items yields an eight-item ACLS rubric with better CFA fit than the full ten-item form](../claims/cfa-eight-item-acls-rubric-fit.md) [+W]
 - [In the G-study, the student (person) facet accounts for 20.33% of total score variance in the ACLS rubric](../claims/g-study-student-variance-20-percent.md) [+W]
 

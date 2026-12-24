@@ -48,5 +48,5 @@ Narrative review of prior work: the article attributes to Cruwys, Dingle et al. 
 - [Internet use among senior citizens was associated with a 30% reduction in depressive symptoms compared to non-users (reported by cited prior work)](internet-use-reduced-depression-seniors-cited.md) — related
 - [Older adults required more time to learn SNS use, partially validating the age stereotype (reported by cited prior work)](older-adults-more-time-learning-sns-cited.md) — related
 - [Estimated success at helping others learn Facebook decreases significantly as the hypothetical learner's age increases from 20 to 60](estimated-success-decreases-older-learners-facebook.md) — related
-- [Simulated encounters with older adults of different ages raise students' awareness of individualized needs, including the digital divide](sp-awareness-real-world-geriatric-challenges.md) — related
+- [Nursing students described greater awareness of older adults' individual needs, including the digital divide, after simulated encounters with patients of different ages](sp-awareness-real-world-geriatric-challenges.md) — related
 - [One review links more internet use by children with better social science performance, digital competencies, motivation and self-efficacy](internet-use-social-science-digital-competencies-association.md) — related

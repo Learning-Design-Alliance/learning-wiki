@@ -47,4 +47,4 @@ One-group pre-post test design for the first experimental group (n=29) in the Te
 ## Related Claims
 - [Female English majors' Advanced Writing achievement scores were significantly higher at post-test than pre-test after flipped learning, in one uncontrolled pre-post study](flipped-learning-significant-gain-advanced-writing.md) — related
 - [Post-test achievement did not differ significantly between the two flipped course groups](no-posttest-difference-between-flipped-course-groups.md) — related
-- [Experimental-group students' achievement scores rose significantly from pre-test to post-test under the flipped classroom strategy](fcrs-pre-post-achievement-gain.md) — a broader claim this one bears on
+- [Students in a flipped classroom section scored higher on an achievement test after the course than before it, and higher than a traditionally taught section](fcrs-pre-post-achievement-gain.md) — a broader claim this one bears on

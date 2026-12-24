@@ -50,4 +50,4 @@ ANCOVA on the 20-item knowledge test about showroom 2 (M = 14.33, SD = 3.23 of 2
 ## Related Claims
 - [Touching objects heightens negative affect during exhibition visit](haptics-heightens-negative-affect.md) — related
 - [Haptic exploration does not increase situational interest, duration of stay, or number of objects inspected in the first showroom](haptics-no-effect-attention-interest-showroom1.md) — related
-- [The immediate knowledge advantage for vision over touch-only does not persist at three-week follow-up](knowledge-showroom1-no-followup-effect.md) — related
+- [Visitors who could see exhibition objects scored higher on a knowledge test right after the visit than visitors who could only touch them; whether the advantage lasted three weeks is unclear](knowledge-showroom1-no-followup-effect.md) — related

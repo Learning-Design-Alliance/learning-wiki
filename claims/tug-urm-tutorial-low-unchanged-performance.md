@@ -45,7 +45,6 @@ Study with 20 engineering students using the T-ODGI tutorial and the 8-question 
 
 
 ## Related Claims
-- [DEAF analysis of tutorial-based active instruction with 20 engineering students did not show the tutorial methodology as the most effective, falsifying the working hypothesis](tutorial-methodology-hypothesis-falsified-deaf.md) — related
+- [Twenty engineering students taught with tutorials for six weeks made only slight, fluctuating progress in interpreting motion graphs, short of the high, uniform performance the authors expected](tutorial-methodology-hypothesis-falsified-deaf.md) — related
 - [Global DEAF analysis of tutorial-based instruction reached maximum performance and homogeneity of approximately (0.75, 0.75) at the ninth application, coinciding with the exam date](deaf-global-maximum-075-at-exam-date.md) — related
 - [A concept probing graphical interpretation of velocity vs time from a narrative perspective failed to evolve, oscillating between partially clear and confused across applications](p2-concept-fails-to-evolve-oscillating.md) — a narrower finding that bears on this claim
-- [Tutorial and comparison groups performed comparably on the pre-test after traditional lecture-based instruction (p = 0.6)](superposition-tutorial-groups-comparable-pretest.md) — related

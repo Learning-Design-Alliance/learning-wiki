@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Reflective practice yields deeper understanding of teachers' own teaching style and greater classroom effectiveness"
-description: "Reflective practice yields deeper understanding of teachers' own teaching style and greater classroom effectiveness"
+title: "An ERIC digest states that reflective practice gives teachers a deeper understanding of their teaching style and makes them more effective, but gives no study results for this"
+description: "An ERIC digest states that reflective practice gives teachers a deeper understanding of their teaching style and makes them more effective, but gives no study results for this"
 id: reflective-practice-deeper-understanding-effectiveness
 status: review
 generated:
@@ -14,21 +14,21 @@ sources:
     resource: "https://eric.ed.gov/?id=ED449120"
     title: "Ferraro, Joan M. (2000). Reflective Practice and Professional Development. ERIC Digest. https://eric.ed.gov/?id=ED449120"
     author: Ferraro, Joan M.
-    q: 2
+    q: 1
     i: "?"
     kind: review
     rigour: 2
 ---
 
-# Reflective practice yields deeper understanding of teachers' own teaching style and greater classroom effectiveness
+# An ERIC digest states that reflective practice gives teachers a deeper understanding of their teaching style and makes them more effective, but gives no study results for this
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · review `r2` · `q2`
+> **Evidence** · 1 study · review `r2` · `q1`
 > **Currency** · newest study 2000 · not yet checked against its sources · not reviewed by a person
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on an ERIC document (a report, conference paper or thesis). It is kept because 2 design pages cite it; treat it as a lead to check, not an established finding.
 
 ## Subclaims
-`q2 i?` The primary benefit of reflective practice for teachers is a deeper understanding of their own teaching style and ultimately greater effectiveness as a teacher. [→ Ferraro 2000](#ferraro-2000)
+`q1 i?` The digest states that the primary benefit of reflective practice for teachers is a deeper understanding of their own teaching style and ultimately greater effectiveness as a teacher. [→ Ferraro 2000](#ferraro-2000)
 
 ## Evidence
 
@@ -36,9 +36,9 @@ sources:
 
 Ferraro, Joan M. (2000). Reflective Practice and Professional Development. ERIC Digest. https://eric.ed.gov/?id=ED449120
 
-`q2 · i?` · `review · r2`
+`q1 · i?` · `review · r2`
 
-The digest's benefits section states this as its primary claim, drawn from a review of current literature. Other benefits noted include "the validation of a teacher's ideals, beneficial challenges to tradition, the recognition of teaching as artistry, and respect for diversity." No empirical data or effect sizes are reported in the digest itself.
+The digest's benefits section states this without citing a study. Other benefits it notes from current literature include "the validation of a teacher's ideals, beneficial challenges to tradition, the recognition of teaching as artistry, and respect for diversity." No empirical data or effect sizes are reported in the digest itself.
 
 > "The primary benefit of reflective practice for teachers is a deeper understanding of their own teaching style and ultimately, greater effectiveness as a teacher."
 
@@ -47,7 +47,7 @@ The digest's benefits section states this as its primary claim, drawn from a rev
 ## Related Claims
 
 - [Reflection interventions in higher education have a medium positive average effect on learning that varies with duration, peer interaction and the reflective activity used](reflective-practice-evidence-mixed-in-professional-education.md) — the general claim this finding bears on, with the studies behind it
-- [Peer reflective groups encourage student teachers to challenge existing theories and model collaborative professional development](peer-reflective-groups-challenge-student-teacher-views.md) — related
+- [In one interview study cited by an ERIC digest, peer reflective groups encouraged student teachers to question theories and their own views of teaching, and modeled collaborative professional development](peer-reflective-groups-challenge-student-teacher-views.md) — related
 - [A preservice secondary mathematics teacher's philosophy evolved subtly over a year, appending a 'deeper understanding' view to his original absolutist theory of mathematics](preservice-philosophy-evolved-by-appending-deeper-understanding.md) — related
 - [Perturbation or dissatisfaction with current beliefs, stimulated by reflecting on experiences through the NCTM Standards, was an important stimulus for change in a preservice teacher's philosophy](perturbation-stimulates-philosophy-change.md) — related
 - [Relationship-focused PD shifts teacher conceptions of rigor and safety in argumentation instruction](relationship-focused-pd-shifts-teacher-conceptions-of-rigor-and-safety.md) — related

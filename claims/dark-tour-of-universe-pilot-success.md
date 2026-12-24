@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "A pilot BVI-accessible astronomy show combining narration, sonifications and tactile models, with visuals excluded, was judged an overall success with positive feedback including from qualified teachers of visually impaired children"
-description: "A pilot BVI-accessible astronomy show combining narration, sonifications and tactile models, with visuals excluded, was judged an overall success with positive feedback including from qualified teachers of visually impaired children"
+title: "After piloting an astronomy show for blind and vision impaired audiences, its makers concluded that visuals need not be excluded, sounds need context first, and tactile models should be optional"
+description: "After piloting an astronomy show for blind and vision impaired audiences, its makers concluded that visuals need not be excluded, sounds need context first, and tactile models should be optional"
 id: dark-tour-of-universe-pilot-success
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-11-23
 evidence_strength: weak
 newest_evidence: 2022
-source_checked: 2026-12-23
 sources:
   - id: chris-harrison-2022
     resource: "https://doi.org/10.1093/astrogeo/atac027"
@@ -21,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# A pilot BVI-accessible astronomy show combining narration, sonifications and tactile models, with visuals excluded, was judged an overall success with positive feedback including from qualified teachers of visually impaired children
+# After piloting an astronomy show for blind and vision impaired audiences, its makers concluded that visuals need not be excluded, sounds need context first, and tactile models should be optional
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q1`
-> **Currency** · newest study 2022 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q1 i?` The pilot 'Dark Tour of the Universe' show, which explained astronomical objects using narration, sonifications and tactile models with visuals intentionally excluded, was considered an overall success with positive feedback including from QTVIs. [→ Chris Harrison 2022](#chris-harrison-2022)
+`q1 i?` From the pilot 'Dark Tour of the Universe' show, which used narration, sonifications and tactile models and left out visuals, the makers drew three lessons: give clear context and practice before playing sonifications, combine visuals with audio for people with varying levels of sight, and make tactile models optional so the show can be shared widely. [→ Chris Harrison 2022](#chris-harrison-2022)
 
 ## Evidence
 
@@ -38,7 +37,7 @@ Chris Harrison, James Trayford, Leigh Harrison, Nic Bonne. (2022). Audio Univers
 
 `q1 · i?` · `design · r2`
 
-The article reports its own pilot show evaluation, a qualitative judgement based on audience feedback including QTVIs. The authors "considered this an overall success with positive feedback"; no systematic evaluation data are printed.
+The article reports its makers' own judgement of a 1 hour pilot show, based on audience feedback including from qualified teachers of visually impaired children (QTVIs). The authors "considered this an overall success with positive feedback"; no systematic evaluation data are printed. Partially and fully sighted audience members asked for visuals, audiences found it difficult to interpret sonifications quickly, and the cost of making tactile models made the show hard to share.
 
 > "This 1 hour show explained astronomical objects and phenomena using a combination of narration, soniﬁcations and tactile mod- els. Visuals were intentionally excluded. We considered this an overall success with positive feedback, including from qualiﬁed teachers of visually impaired children (QTVIs)."
 

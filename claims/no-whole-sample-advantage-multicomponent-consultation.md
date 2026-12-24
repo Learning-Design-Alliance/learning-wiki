@@ -12,7 +12,7 @@ newest_evidence: 2017
 sources:
   - id: owens-et-al-2017
     resource: "https://doi.org/10.1007/s12310-017-9217-4"
-    title: "Julie Sarno Owens, Erika K. Coles, Steven W. Evans, Lina K. Himawan, Erin Girio-Herrera, Alex S. Holdaway, Allison K. Zoromski, Terah Schamberg, and Ann Schulte. (2017). Using Multi-Component Consultation to Increase the Integrity with which Teachers Implement Behavioral Classroom Interventions: A Pilot Study. School Mental Health, 9, 218-234. https://doi.org/0.1007/s12310-017-9217-4 [doi:10.1007/s12310-017-9217-4](https://doi.org/10.1007/s12310-017-9217-4)"
+    title: "Julie Sarno Owens, Erika K. Coles, Steven W. Evans, Lina K. Himawan, Erin Girio-Herrera, Alex S. Holdaway, Allison K. Zoromski, Terah Schamberg, and Ann Schulte. (2017). Using Multi-Component Consultation to Increase the Integrity with which Teachers Implement Behavioral Classroom Interventions: A Pilot Study. School Mental Health, 9, 218-234. https://doi.org/10.1007/s12310-017-9217-4"
     author: Julie Sarno Owens, Erika K. Coles, Steven W. Evans, Lina K. Himawan, Erin Girio-Herrera, Alex S. Holdaway, Allison K. Zoromski, Terah Schamberg, and Ann Schulte
     q: 3
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Owens et al. 2017
 
-Julie Sarno Owens, Erika K. Coles, Steven W. Evans, Lina K. Himawan, Erin Girio-Herrera, Alex S. Holdaway, Allison K. Zoromski, Terah Schamberg, and Ann Schulte. (2017). Using Multi-Component Consultation to Increase the Integrity with which Teachers Implement Behavioral Classroom Interventions: A Pilot Study. School Mental Health, 9, 218-234. https://doi.org/0.1007/s12310-017-9217-4 [doi:10.1007/s12310-017-9217-4](https://doi.org/10.1007/s12310-017-9217-4)
+Julie Sarno Owens, Erika K. Coles, Steven W. Evans, Lina K. Himawan, Erin Girio-Herrera, Alex S. Holdaway, Allison K. Zoromski, Terah Schamberg, and Ann Schulte. (2017). Using Multi-Component Consultation to Increase the Integrity with which Teachers Implement Behavioral Classroom Interventions: A Pilot Study. School Mental Health, 9, 218-234. https://doi.org/10.1007/s12310-017-9217-4
 
 `q3 · i?` · `causal · r2`
 
@@ -48,5 +48,5 @@ Whole-sample HLM analysis (Aim 1) of the same four observational outcomes in the
 - [Teachers in both consultation conditions showed significant improvement over time in labeled praise, appropriate response to rule violations, and global classroom management competence](consultation-improves-teacher-classroom-management-both-conditions.md) — related
 - [Teacher satisfaction with consultation was high in both conditions, with multi-component ratings generally higher but not significantly so](high-teacher-satisfaction-both-consultation-conditions.md) — related
 - [Teachers with low baseline knowledge, intervention-supportive beliefs, and low baseline skills showed greater improvement under multi-component consultation than comparison consultation](multicomponent-consultation-benefits-barrier-teachers.md) — related
-- [Teachers without barriers (Latent Class 1, high baseline skills) benefited nearly equivalently from both consultation conditions](no-barrier-teachers-benefit-equally-both-conditions.md) — related
+- [Teachers without knowledge, belief or skill barriers improved about equally under both consultation conditions](no-barrier-teachers-benefit-equally-both-conditions.md) — related
 - [Classrooms receiving traditional or AI-enhanced mental health consultation scored higher on observed behavior-support practices at post-test than classrooms in an obesity-prevention program](mental-health-consultation-observed-behavior-support-practices-preschool.md) — related

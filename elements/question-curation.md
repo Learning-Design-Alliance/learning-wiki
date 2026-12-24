@@ -13,7 +13,7 @@ generated:
 # Question Curation
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 10 claims (6 for, 4 mixed) · 11 studies (6 design, 3 causal, 1 associational, 1 qualitative), `q2`–`q3` · 1 of 11 report an effect size · 9 claims rest on one study
+> **Evidence** · 10 claims (6 for, 4 mixed) · 11 studies (6 design, 3 causal, 1 associational, 1 qualitative), `q1`–`q3` · 1 of 11 report an effect size · 9 claims rest on one study
 
 ## Description
 
@@ -38,7 +38,7 @@ The step has three parts: reading the pool, judging each question against the go
 - Curation removes and edits a lot. In one course, instructors discarded 195 of 550 student questions and amended many of the rest ([instructor review](../claims/student-mcq-repository-quality.md) [~M]). Plan for this workload and for learners seeing their questions set aside.
 - Reviewers can disagree about alignment. In a study of generated multiple-choice questions, human judges agreed only moderately on whether a question tested a given learning objective ([alignment judgments](../claims/lo-alignment-judgment-more-subjective-than-answering.md) [~S]). A single teacher's judgement can therefore be idiosyncratic. Proposal: use shared written criteria, and a second reviewer for borderline questions.
 - Judging whether a question is answerable and unambiguous appeared easier to agree on than judging alignment, but that finding is about generated multiple-choice questions ([answerable and unambiguous](../claims/slm-generated-mcqs-answerable-unambiguous-human-judges.md) [~M]). Do not assume it carries over to open learner questions.
-- Learners notice curation. Students valued faculty review and curriculum specificity but also worried about the quality of student-authored questions ([student perceptions](../claims/student-perceptions-curriculum-specificity-faculty-review.md) [~M]). Proposal: tell learners how questions are selected.
+- Learners notice curation. Students valued faculty review and curriculum specificity but also worried about the quality of student-authored questions ([student perceptions](../claims/student-perceptions-curriculum-specificity-faculty-review.md) [~W]). Proposal: tell learners how questions are selected.
 
 ### Target Learners
 
@@ -64,7 +64,7 @@ The step has three parts: reading the pool, judging each question against the go
 
 - [Instructor review of student questions](../claims/student-mcq-repository-quality.md) [+M]: instructors kept most of the student-authored multiple-choice questions, discarding those with unsuitable difficulty, ambiguous wording or poor language, and amending many of the rest.
 - [Quality of student-authored questions](../claims/peerwise-student-questions-75-percent-high-quality.md) [+M]: in a sample of student-authored physics questions, 75% met all the quality criteria. Learner pools can therefore contain usable material, though the finding is about multiple-choice questions.
-- [Student perceptions of faculty review](../claims/student-perceptions-curriculum-specificity-faculty-review.md) [+M]: students valued faculty review and curriculum specificity of student-written questions.
+- [Student perceptions of faculty review](../claims/student-perceptions-curriculum-specificity-faculty-review.md) [+W]: students valued faculty review and curriculum specificity of student-written questions.
 - [Expert review of alignment](../claims/expert-review-supports-current-learning-goal-alignment.md) [+M]: experienced faculty found a set of questions valuable and useful, and suggested only small adjustments to learning-goal alignment. This supports using experts for the alignment check.
 - [Alignment judgments are subjective](../claims/lo-alignment-judgment-more-subjective-than-answering.md) [~S]: human judges agreed only moderately on whether questions matched a learning objective.
 - [Answerable and unambiguous](../claims/slm-generated-mcqs-answerable-unambiguous-human-judges.md) [~M]: seven teachers judged generated multiple-choice questions generally answerable and unambiguous. The finding concerns generated questions, not learner questions.

@@ -70,3 +70,4 @@ Between-cluster ANCOVA models on post-course non-cognitive measures with pre-que
 - [Pre-to-post change in engineering attitudes was not statistically significant in the pilot workshop](no-significant-prepost-attitude-change-pilot.md) — related
 - [A within-subjects pilot with 27 professional software engineers found statistically significant self-reported self-efficacy gains across all 10 assessed skill areas after completing the cc-self-train curriculum](cc-self-train-pilot-self-efficacy-gains.md) — related
 - [Teachers' expectancy beliefs about successfully using AI applications shape their motivation to use them (theoretical argument).](teacher-expectancy-beliefs-shape-motivation-to-use-ai.md) — related
+- [No reliable change in teachers' attitudes to academic research was detected after a year of the Evidence for the Frontline question service](e4f-research-use-measures-mixed-low-reliability.md) — related

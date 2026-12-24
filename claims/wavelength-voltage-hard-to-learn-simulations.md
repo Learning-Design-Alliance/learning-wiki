@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Wavelength (and analogously voltage) is a difficult concept for learners: most show no improvement and some regress, even under systematic inquiry"
-description: "Wavelength (and analogously voltage) is a difficult concept for learners: most show no improvement and some regress, even under systematic inquiry"
+title: "Wavelength was hard to learn from a light-absorbance simulation: most learners did not improve and some regressed"
+description: "Wavelength was hard to learn from a light-absorbance simulation: most learners did not improve and some regressed"
 id: wavelength-voltage-hard-to-learn-simulations
 status: review
 generated:
@@ -21,7 +21,7 @@ sources:
     rigour: 2
 ---
 
-# Wavelength (and analogously voltage) is a difficult concept for learners: most show no improvement and some regress, even under systematic inquiry
+# Wavelength was hard to learn from a light-absorbance simulation: most learners did not improve and some regressed
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q2`

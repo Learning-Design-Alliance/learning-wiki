@@ -48,7 +48,7 @@ Descriptive survey results on perceived realism of the Body Interact scenarios; 
 
 ## Related Claims
 - [Most sixth-year medical students gave a positive evaluation of fully online virtual reality training during the COVID-19 pandemic](positive-evaluation-online-vr-training-covid.md) — related
-- [LLM integration into virtual patient scenarios enables realistic, context-sensitive medical interviews in a metaverse environment](llm-virtual-patient-realistic-interviews.md) — related
+- [Developers of a metaverse examination prototype report that LLM-driven virtual patients can hold context-sensitive medical interviews; it has not been tested with learners](llm-virtual-patient-realistic-interviews.md) — related
 - [Use of the AI virtual patient tool was associated with improved self-perceived structured diagnostic approach, initial-diagnosis confidence, and patient-explanation confidence](ai-virtual-patient-structured-approach-gains.md) — related
 - [Controlled GenAI virtual-patient and communication studies reported short-term skill gains, but positive findings were not universal](genai-virtual-patient-short-term-gains-mixed.md) — a broader claim this one bears on
 - [Virtual patient simulations show mixed effects: improved diagnostic accuracy in one trial, no advantage over video teaching in another, and short-lived knowledge gains](virtual-patients-mixed-psychiatry.md) — related

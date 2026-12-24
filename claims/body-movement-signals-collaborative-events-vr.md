@@ -57,7 +57,7 @@ In the simultaneous and sequential relationship matrices from the multimodal cod
 - [Microanalysis shows on-task and off-task participation is multilayered, with students frequently on- and off-task simultaneously through different modalities](multilayered-on-off-task-microanalysis.md) — related
 - [Children appropriated their peri-personal physical space, drawing categories and boundaries with hands, arms, and whole body, including using the robot's position as a boundary marker](appropriation-physical-space-categorization.md) — related
 - [In shared VR, teacher-learners showed a recurring multimodal sequence of discussion before embodied action on virtual objects](vr-discussion-before-embodied-action.md) — related
-- [Working with concrete materials such as styrofoam spheres and light sources pushed students away from lived-experience answers toward spatially relating the three bodies](concrete-materials-shift-student-responses.md) — related
+- [When prospective teachers explained the lunar phases with styrofoam spheres and a light source, their answers moved from everyday experience toward relating the Sun, Earth and Moon in space, though often still incorrectly](concrete-materials-shift-student-responses.md) — related
 - [VR enables collaborative learning through shared virtual spaces regardless of physical location](vr-shared-virtual-space-collaboration.md) — related
 - [A collaborative VR feature lets faculty mark corrections directly on student 3D models and view them at 1:1 scale](vr-collab-faculty-feedback-overlay.md) — related
 - [Qualitative interviews attribute VR knowledge retention to embodied participation](qualitative-embodied-participation-retention.md) — related

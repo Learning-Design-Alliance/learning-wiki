@@ -46,6 +46,6 @@ Case-control study of 20 physicians (7 beginners, 13 experts) each performing th
 
 
 ## Related Claims
-- [Beginner participants improved their simulator scores after repeated practice, with significant improvement after 10 experiments](epidurosim-beginners-improve-repeated-practice.md) — related
+- [Seven beginners improved their epiduroscopy simulator scores with repeated practice, significantly so after 10 attempts](epidurosim-beginners-improve-repeated-practice.md) — related
 - [The expert group committed fewer dura and nerve violations than the beginner group on the simulator (3.50 vs. 4.00; P < 0.01)](epidurosim-fewer-violations-in-expert-group.md) — related
 - [Time to reach the virtual target did not differ between expert and beginner groups (83.50 s vs. 83.00 s; P = 0.194)](epidurosim-time-to-target-no-group-difference.md) — related

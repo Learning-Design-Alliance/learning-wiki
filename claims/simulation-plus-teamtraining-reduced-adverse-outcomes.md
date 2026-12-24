@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Condensed TeamSTEPPS training coupled with simulation exercises reduced weighted adverse outcome scores, whereas training alone did not
-description: Condensed TeamSTEPPS training coupled with simulation exercises reduced weighted adverse outcome scores, whereas training alone did not
+title: "In one study, weighted adverse outcome scores fell in the group given condensed TeamSTEPPS training plus simulation exercises, but not in the training-only group"
+description: "In one study, weighted adverse outcome scores fell in the group given condensed TeamSTEPPS training plus simulation exercises, but not in the training-only group"
 id: simulation-plus-teamtraining-reduced-adverse-outcomes
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Condensed TeamSTEPPS training coupled with simulation exercises reduced weighted adverse outcome scores, whereas training alone did not
+# In one study, weighted adverse outcome scores fell in the group given condensed TeamSTEPPS training plus simulation exercises, but not in the training-only group
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
@@ -37,7 +37,7 @@ Costar, D. M., & Hall, K. K. (2020). Improving Team Performance and Patient Safe
 
 `q2 · i?` · `review · r2`
 
-The review reports the only identified study measuring transfer from a simulation intervention to the job: the full-intervention group's "weighted adverse outcome score from 1.15 to 0.72 (P < 0.05)", while the training-only group stayed stable (1.46–1.45, not significant) and controls rose from 1.05 to 1.50.
+The review reports the only identified study measuring transfer from a simulation intervention to the job: the full-intervention group's "weighted adverse outcome score from 1.15 to 0.72 (P < 0.05)", while the training-only group stayed stable (1.46–1.45, not significant) and controls rose from 1.05 to 1.50. The groups started from different scores, and the review does not say how they were formed or report a direct test between them.
 
 > "The authors found that the group who received the full intervention (condensed TeamSTEPPS training coupled with 11 simulation exercises over the course of 12 months) significantly decreased their weighted adverse outcome score from 1.15 to 0.72 (P < 0.05) over the study period."
 

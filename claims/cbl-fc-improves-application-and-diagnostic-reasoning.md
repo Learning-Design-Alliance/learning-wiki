@@ -62,10 +62,10 @@ Case analysis question means in the same post-intervention comparison: "13.14 ±
 > "diagnostic reasoning based on clinical cases (LBL: 13.14 ± 2.14, CBL-FC: 15.25 ± 2.45)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The lecture group's three printed sub-scores add to 69.79, not the printed post-test mean of 67.07.
 
 ## Related Claims
-- [CBL-FC students achieve significantly higher post-intervention test scores than LBL students in pulmonary imaging education](cbl-fc-higher-post-test-scores-pulmonary-imaging.md) — related
+- [In a quasi-randomized study of 26 students, those taught pulmonary imaging with case-based flipped classes scored higher on the post-test than those taught by lecture, with no difference on the theoretical knowledge questions](cbl-fc-higher-post-test-scores-pulmonary-imaging.md) — related
 - [BOPPPS/FC-CBL group achieves significantly higher clinical case evaluation scores than LBL group](boppps-fc-cbl-higher-clinical-case-scores-than-lbl.md) — related
 - [Flipped classroom shows a significant pooled advantage over lecture-based learning in dental education (SMD = 0.50)](flipped-classroom-significant-vs-lbl-dental.md) — related
 - [No significant difference between CBL-FC and LBL groups in theoretical knowledge after intervention](cbl-fc-no-gain-theoretical-knowledge.md) — related

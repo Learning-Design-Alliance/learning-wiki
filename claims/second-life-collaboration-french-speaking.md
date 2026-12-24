@@ -48,5 +48,5 @@ Hsiao, Yang, and Chu's study with 23 college students learning French in Second 
 - [Collaboration](../learner-variables/collaboration.md) — outcome: instruction changes it
 
 ## Related Claims
-- [Speaking practice opportunities and teacher support reduced classroom anxiety and increased self-efficacy for one learner](speaking-practice-reduced-flca-increased-self-efficacy.md) — related
+- [One Japanese learner's account linked years in an English speaking club and a teacher's encouragement to less classroom anxiety and more confidence](speaking-practice-reduced-flca-increased-self-efficacy.md) — related
 - [Foreign language knowledge influences attention and engagement in digital collaborative environments](foreign-language-knowledge-engagement.md) — related

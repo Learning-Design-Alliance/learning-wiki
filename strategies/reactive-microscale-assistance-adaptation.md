@@ -17,7 +17,7 @@ sources:
 # Adapt assistance reactively to moment-to-moment fluctuations in affect and performance
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (4 for) · 6 studies (3 review, 2 causal, 1 theoretical), `q1`–`q3` · 1 of 6 report an effect size · 3 claims rest on one study
+> **Evidence** · 4 claims (4 for) · 9 studies (4 review, 3 causal, 1 quant-synthesis, 1 theoretical), `q1`–`q4` · 2 of 9 report an effect size · 3 claims rest on one study
 
 ## Description
 At the microscale (minutes to hours), the article recommends assessing fluctuations in task performance or affective-motivational factors 'on-line' (parallel to task progress) and reacting by giving or withholding assistance. Examples include GazeTutor, which uses eye-tracking to detect boredom and reengage learners via dialog/animation, and expert human tutors who use off-topic conversation or positive feedback to counteract significant negative affect.

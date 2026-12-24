@@ -13,7 +13,7 @@ generated:
 # Act It Out
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 34 claims (25 for, 6 mixed, 3 against) · 41 studies (20 causal, 7 quant-synthesis, 7 review, 4 theoretical, 1 associational, 1 qualitative, 1 design), `q1`–`q4` · 9 of 41 report an effect size · 30 claims rest on one study
+> **Evidence** · 34 claims (25 for, 6 mixed, 3 against) · 44 studies (21 causal, 8 quant-synthesis, 8 review, 4 theoretical, 1 associational, 1 qualitative, 1 design), `q1`–`q4` · 12 of 44 report an effect size · 30 claims rest on one study
 
 ## Description
 Act It Out asks learners to physically perform a concept, process, historical event, social interaction, or procedure rather than only describe or discuss it. Learners take on roles, gesture abstract relationships, or simulate a system's behavior with their bodies, producing an enactive representation of the content that complements verbal and visual encoding.
@@ -64,13 +64,13 @@ Enactment leverages the self-performed, embodied encoding of content: motor enga
 - [A 4-week embodied learning intervention with movement-phonemes improves grade 1 children's letter-sound knowledge more than regular classroom teaching](../claims/movement-phonemes-improve-letter-sound-knowledge-grade-1.md) [+W] — attached 2026-10-21 from Damsgaard et al. (2023), which proposed "Movement-phoneme activity program: paired whole-body letter-sound exercises over 4 weeks"; tests this page's relationship.
 - [Gesture instructions impaired narrative recall only for participants with average or above-average verbal memory, not those below average (Study 1)](../claims/gesture-instruction-harms-recall-high-verbal-memory.md) [~W]
 - [Full-body movement training during number building exercises significantly increases first-graders' final math test performance compared to non-movement control training](../claims/full-body-movement-improves-number-building-test.md) [+W]
-- [Movement conditions outperform non-movement controls during the practice phase on both position and instruction scores](../claims/movement-training-better-practice-phase.md) [+W]
+- [First-graders who practised building two-digit numbers with body movements outperformed non-moving controls during the practice phase on both position and instruction scores](../claims/movement-training-better-practice-phase.md) [+W]
 - [Most children taught with movements spontaneously use movements when naming letter-sounds, unlike non-motor-taught children](../claims/movement-use-during-letter-sound-test.md) [+W]
 - [The Perform First Hypothesis proposes direct sensorimotor action early in expertise and observing, imagining, or abstract representations later](../claims/perform-first-hypothesis-zhang-2026.md) [+W]
 - [Observing and producing gestures can enhance comprehension of verbal messages including narratives](../claims/gesture-enhances-verbal-comprehension-established.md) [+W]
 - [In a randomised experiment, young children who watched geography videos with whole-body movements showed no greater knowledge recall than children who watched the same videos seated](../claims/movement-videos-no-knowledge-gain-young-children.md) [-M] — attached 2026-10-27 from Mavilidi et al. (2026), which proposed "Online movement-based geography video intervention for young children (embodied cognition condition)"; tests this page's relationship.
 - [Gesture-enacted L2 vocabulary learning yields significantly better memory and more sustained retention than non-gesture learning, lasting 2–6 months](../claims/gesture-learning-sustained-l2-retention.md) [+W]
-- [Deictic gestures had stronger connections to other features in the high-learning group, suggesting a more effective use of embodied representations to ground abstract concepts and direct attention.](../claims/deictic-gestures-stronger-connections-high-learning.md) [~W]
+- [In an immersive astronomy simulation, pointing gestures were more strongly connected to talk and simulation actions in student groups with higher learning gains](../claims/deictic-gestures-stronger-connections-high-learning.md) [~W]
 - [A situated embodiment-based flag semaphore strategy improved procedural knowledge and attention with lower extrinsic cognitive load](../claims/situated-embodiment-semaphore-procedural-knowledge.md) [+W]
 - [In triadic robot-mediated problem solving, children spontaneously embodied early mathematics and science knowledge, using gestures and whole-body movement to represent properties, processes, and reasoning sequences](../claims/embodied-early-math-science-reasoning.md) [+W]
 - [Embodied actions appear in all reviewed ILE designs, while learner control over environment attributes is rare](../claims/ile-psychomotor-design-characteristics-embodied-actions.md) [+W]

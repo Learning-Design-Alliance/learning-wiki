@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` 67% of students who met benchmarks at BOY of grade 1 met or exceeded MCAS expectations, versus 50% of those who met benchmark by EOY of grade 1 and only 15% of students who never met benchmark in grades 1 or 2. [→ Lemke 2025](#lemke-2025)
+`q2 i?` Of students below benchmark at the beginning of grade 1, 50% of those who met benchmark by the end of grade 1 later met or exceeded MCAS expectations, against 15% of those who never met benchmark in grades 1 or 2; the rate was 67% among students already at benchmark at the beginning of grade 1. [→ Lemke 2025](#lemke-2025)
 
 ## Evidence
 
@@ -45,7 +45,7 @@ Pathway analysis (Figure 4) of students identified as at significant risk at BOY
 
 
 ## Related Claims
-- [Screening assessment benchmarks indicating significant risk shift up and down on the MCAS scale within and across grades, so students with the same skills may be classified differently at different times](benchmark-cut-scores-shift-on-mcas-scale.md) — related
+- [Some literacy screening benchmarks for significant risk shift up or down on the MCAS scale within and across grades, so students with the same skills may be classified differently at different times](benchmark-cut-scores-shift-on-mcas-scale.md) — related
 - [Early screening status predicts later performance: more than half of students at risk at the beginning of the year stay at risk, and among students at risk at the start of grade 1, those who meet benchmarks by the end of grade 1 are at least 1.3 times as likely to meet grade 3 MCAS expectations as those who meet them later](massachusetts-early-benchmark-status-predicts-later-mcas.md) — possibly the same claim (merge candidate)
 - [Few students identified as significantly below benchmark in grades 1–3 met MCAS expectations 1 or 2 years later, with higher rates for earlier identification](significant-risk-low-mcas-meeting-rates.md) — related
 - [Exploratory analysis found no observed differences in later MCAS performance between students just below and just above screening risk thresholds](massachusetts-threshold-adjacent-students-no-mcas-difference.md) — related

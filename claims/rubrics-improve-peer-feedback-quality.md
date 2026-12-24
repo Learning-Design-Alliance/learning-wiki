@@ -75,17 +75,17 @@ In a MOOC writing course, the study compared students given "guided rubric" trai
 
 - [Raters differed significantly in severity/leniency in the MFRM analysis](raters-differed-severity-mfrm.md) — the general claim this finding bears on, with the studies behind it
 
-- [Peer Feedback Improves Writing](peer-feedback-improves-writing.md) — the general claim this finding bears on, with the studies behind it
+- [Peer feedback improves university students' writing compared with no feedback; adding it to teacher feedback has given mixed results](peer-feedback-improves-writing.md) — the general claim this finding bears on, with the studies behind it
 
 - [One-session checklist (CRAAP) instruction in source evaluation did no better than the alternative methods it was compared with in two quasi-experiments](checklist-evaluation-ineffective-online.md) — related: criteria checklists for evaluating web sources, not peer feedback <!-- deprecated (2026-10-05, misapplied): a cautionary contrast: simple checklists may not yield quality online peer evaluation, sharpening what "rubric" must mean here. -->
 - [Assessment for learning improves achievement](assessment-for-learning-improves-achievement.md) — rubric-guided peer feedback is a form of assessment *for* learning, making criteria visible to learners.
 - [Feedback improves learning outcomes](feedback-improves-learning.md) — the downstream mechanism: better feedback should only help if feedback itself improves learning.
 - [Peer assessment improves academic performance by a small average amount relative to no assessment or to teacher assessment](peer-assessment-improves-performance.md) — the broader claim this page qualifies: rubrics specify *how* to make peer feedback effective.
-- [In two secondary-school writing studies, peer reviewers' own performance predicted how helpful their feedback was but not how accurately it identified problems](peer-feedback-accuracy-depends-on-expertise.md) — related
+- [In one secondary-school study, peer reviewers' own writing performance predicted how helpful their feedback was but not how accurately it identified problems; in another, peer ratings were about as reliable in lower- as in higher-performing schools](peer-feedback-accuracy-depends-on-expertise.md) — related
 - [Structured criteria in peer assessment are not shown to improve its effect on academic performance over freeform review](peer-assessment-structured-criteria-improve-learning.md) — related
 - [The quality of feedback students give peers predicts gains in their own work, but no recorded study isolates a causal benefit of the assessor role](peer-assessment-benefits-assessor.md) — related
 - [Self-assessing against a rubric improved the quality of student work in two non-randomised studies, one of which also found more stress and performance-avoidance](rubrics-improve-student-work.md) — related
-- [Language teachers in two workshops responded positively to the evaluation framework, leading to a four-category revision](teacher-workshops-validate-app-evaluation-framework.md) — related
+- [Feedback from language teachers in two workshops led to an app evaluation framework being split into four categories and reworded to be less abstract](teacher-workshops-validate-app-evaluation-framework.md) — related
 - [Students are typically passive users of assessment rubrics in authentic assessment designs](aa-students-passive-users-of-rubrics.md) — related
 - [The Trainer is expected to make peer comments more specific, criterion-referenced, and evidence-based](trainer-expected-improve-comment-quality.md) — related
 - [Giving students feedback about their grading bias increased their subsequent grading accuracy](grading-bias-feedback-increases-accuracy.md) — related
@@ -94,11 +94,11 @@ In a MOOC writing course, the study compared students given "guided rubric" trai
 - [Most studies used online peer feedback to improve students' task performance](peer-feedback-function-task-performance-dominant.md) — related
 - [Students perceived the content checklist as a helpful instructional intervention for formulating peer feedback](content-checklist-perceived-helpful.md) — related
 - [Collaborative writing and rubric-guided peer feedback were experienced as meaningful learning experiences supporting engagement with persuasive essay writing](collaborative-writing-peer-feedback-meaningful.md) — related
-- [Students engaged only shallowly in peer feedback on student-generated MCQs despite the opportunity](shallow-peer-feedback-student-mcqs.md) — related
+- [Most student-generated MCQs received no peer comment, and most comments were brief praise, although peer feedback was encouraged](shallow-peer-feedback-student-mcqs.md) — related
 - [Proportion of peer-evaluation comments compatible with the provided criteria increased moderately across the 11 TBL classes](criteria-compatible-comments-increase-over-course.md) — related
 - [Most written peer-evaluation comments for high achievers in TBL are positive, reasonable, and compatible with the provided criteria, but about one-fifth are not compatible](high-achiever-comments-mostly-compatible-criteria.md) — related
 - [Learners commenting on an online curriculum comment most on overall module quality (32.7% of comments), followed by module content (16.0%), with few comments on questions, length, or website function](learners-comment-most-on-quality-then-content.md) — related
-- [Feedback quality rubric criteria showed significant pre-test-to-post-test gains across models after a single judge-guided regeneration step, with self-regulated next steps showing the largest gain, in one single-group pre-post study.](judge-guided-regeneration-improves-feedback-quality.md) — related
+- [After one judge-guided regeneration, LLM-written feedback was rated significantly better on self-regulated next steps in all three models tested, while most other rubric criteria changed little](judge-guided-regeneration-improves-feedback-quality.md) — related
 - [Tier 2 assessment tasks are non-standardizable by design, so closing the assessment gap requires trained professional judgment applied repeatedly rather than rubrics alone](tier2-assessment-nonstandardizable.md) — related
 - [Peer rating accuracy in interpreting varies by directionality, rating domain, rater experience, and interpretation quality](peer-rating-accuracy-varies-direction-domain-experience.md) — related
 - [Learning platform and setting conditions influence online peer feedback processes and outcomes](platform-and-setting-influence-peer-feedback.md) — related

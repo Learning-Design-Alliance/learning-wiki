@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The IW-supported group needed less teacher scaffolding in the late problem-solving stage, where nurse and instructor discourse decreased, while scaffolding increased from early to late stage in the TW condition
-description: The IW-supported group needed less teacher scaffolding in the late problem-solving stage, where nurse and instructor discourse decreased, while scaffolding increased from early to late stage in the TW condition
+title: "A teacher gave less scaffolding late in problem solving to a medical student group using an interactive whiteboard, and more to a group using a traditional whiteboard"
+description: "A teacher gave less scaffolding late in problem solving to a medical student group using an interactive whiteboard, and more to a group using a traditional whiteboard"
 id: iw-group-less-late-stage-scaffolding
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 3
 ---
 
-# The IW-supported group needed less teacher scaffolding in the late problem-solving stage, where nurse and instructor discourse decreased, while scaffolding increased from early to late stage in the TW condition
+# A teacher gave less scaffolding late in problem solving to a medical student group using an interactive whiteboard, and more to a group using a traditional whiteboard
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r3` · `q2`
 > **Currency** · newest study 2010 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Both nurse and instructor discourse decreased in the late stage in the IW condition while the opposite occurred in the TW condition, and the IW group needed less scaffolding than the TW group. [→ Lu 2010](#lu-2010)
+`q2 i?` The teacher's talk as nurse and as instructor decreased in the late stage with the interactive whiteboard (IW) group and increased with the traditional whiteboard (TW) group, which the authors read as the IW group needing less scaffolding. [→ Lu 2010](#lu-2010)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Lu, J., Lajoie, S. P., & Wiseman, J. (2010). Scaffolding problem-based learning 
 
 `q2 · i?` · `qualitative · r3`
 
-Content analysis of discourse functions divided into early and late activity stages, reported with Fig. 3a and 3b in the Results discourse-functions section. The teacher increased rule and domain-knowledge scaffolding early-to-late for TW and decreased it for IW.
+Case study of two volunteer groups of third-year medical students in a deteriorating-patient role play led by the same teacher, one with an interactive whiteboard (IW) and one with a traditional whiteboard (TW). The teacher's talk was coded and compared between the early and late stages. The teacher increased rule and domain-knowledge scaffolding early-to-late for TW and decreased it for IW.
 
 > "Both the nurse and instructor discourse decreased in the late stage in the IW condition while the opposite was true in the TW condition (see Fig. 3a). As stated earlier, the late stage of problem solving is more complex. It is interesting to note that the group that was supported by IW needed less scaffolding than those in the TW condition."
 

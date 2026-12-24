@@ -45,7 +45,7 @@ EPHPP quality appraisal of the 12 included studies by two independent reviewers.
 
 
 ## Related Claims
-- [SBAR-based simulation programs produce significant improvements in communication clarity for nursing students in six of twelve reviewed studies](sbar-simulation-improves-communication-clarity-nursing-students.md) — related
+- [In a review of twelve mostly quasi-experimental studies, six found significantly clearer communication among nursing students given SBAR-based simulation](sbar-simulation-improves-communication-clarity-nursing-students.md) — related
 - [Effects of SBAR-based simulation on communication ability, critical thinking, confidence, learning self-efficacy, and attitude toward patient safety are divergent across studies](sbar-simulation-divergent-other-outcomes.md) — related
 - [Structured communication tools such as SBAR incorporated into simulation are associated with improved team coordination and information transfer](sbar-structured-communication-in-simulation.md) — related
 - [Among nursing students, observed nurse-patient communication behaviors improved between the first and second role-playing simulations, in one uncontrolled pre-post study](role-play-sbar-improves-nurse-patient-communication.md) — related

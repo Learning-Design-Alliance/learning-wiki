@@ -49,5 +49,5 @@ In the same treatment-integrity models on intervention classes, teachers' weekly
 - [Treatment Integrity Effects Limited To Posttest Srl](treatment-integrity-effects-limited-to-posttest-srl.md)
 - [A teacher-led SRL and reading intervention did not increase 5th and 6th graders' reported SRL activities at post-test or follow-up](teacher-led-srl-reading-intervention-no-reported-srl-gain.md) — related
 - [No significant direct effects exist between teachers' motivation to promote SRL and students' SRL motivation](no-direct-teacher-student-motivation-effects.md) — related
-- [Student-reported SRL promotion is associated with students' self-efficacy, utility value and attainment value for SRL at class and student levels, but not with perceived cost](student-reported-srl-promotion-linked-to-student-motivation.md) — related
+- [Student-reported SRL promotion is associated with students' self-efficacy, utility value and attainment value for SRL at class and student levels, but at most negligibly with perceived cost](student-reported-srl-promotion-linked-to-student-motivation.md) — related
 - [Teachers' self-efficacy for SRL promotion, but not their attainment value, is positively related to their self-reported SRL promotion when both are modelled simultaneously](teacher-self-efficacy-predicts-srl-promotion.md) — related

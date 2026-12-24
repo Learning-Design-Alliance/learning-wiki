@@ -46,4 +46,3 @@ The article's stated limitation: the funnel plot for theoretical scores revealed
 
 ## Related Claims
 - [Publication bias is present in the flipped classroom meta-analysis evidence base](publication-bias-flipped-classroom-meta-analysis.md) — possibly the same claim (merge candidate)
-- [Publication bias tests indicate the pooled flipped classroom effect is unlikely to be inflated by publication bias](flipped-classroom-meta-analysis-publication-bias-robust.md) — reports the opposite

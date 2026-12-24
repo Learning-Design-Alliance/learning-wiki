@@ -48,4 +48,4 @@ The CCBOT recorded frequency of low- and high-intensity challenging behavior in 
 - [Training and coaching with performance feedback increased three preschool teachers' use of targeted Pyramid Model practices, establishing a functional relation](coaching-performance-feedback-increases-pyramid-model-practices.md) — related
 - [Coaching on specific practices improved teachers' global fidelity of Pyramid Model implementation as measured by the TPOT](tpot-global-scores-improve-with-targeted-coaching.md) — related
 - [Generalization of coached Pyramid Model practices to untrained activities was mixed across the three teachers](mixed-generalization-of-coached-practices.md) — related
-- [Teachers maintained Pyramid Model practices after coaching ended, with two of three teachers needing only brief reminders](pyramid-practice-maintenance-after-coaching-ends.md) — related
+- [Three preschool teachers kept using Pyramid Model practices after coaching on them ended, two of them with brief reminders](pyramid-practice-maintenance-after-coaching-ends.md) — related

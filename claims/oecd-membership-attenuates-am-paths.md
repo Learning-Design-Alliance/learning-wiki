@@ -45,8 +45,8 @@ Design-corrected regression with OECD × predictor interaction terms on PISA 202
 
 
 ## Related Claims
-- [Academic motivation directly predicts cognitive engagement strategies in post-crisis learning](am-directly-predicts-ces-post-crisis.md) — related
-- [Gender moderates the motivation-to-engagement path only](gender-moderates-am-ces-path-only.md) — related
+- [Students with higher academic motivation report slightly more cognitive engagement in mathematics, over and above perceived school support](am-directly-predicts-ces-post-crisis.md) — related
+- [The link between academic motivation and reported cognitive engagement in mathematics is slightly weaker for girls than for boys](gender-moderates-am-ces-path-only.md) — related
 - [Psychological resilience selectively moderates the motivation-to-support path but not other paths](pr-selectively-moderates-am-pss-path.md) — related
 - [Perceived school support strongly predicts cognitive engagement strategies](pss-strongly-predicts-ces.md) — related
 - [Academic motivation indirectly predicts cognitive engagement through enhanced perceived school support](am-indirect-effect-ces-via-pss.md) — related

@@ -45,7 +45,7 @@ Reflexive thematic analysis (Braun and Clarke) of three focus groups with 10 stu
 
 
 ## Related Claims
-- [Thematic analysis of open responses surfaced four themes: immediacy as core value, calibrated trust, pinpointing the mistake, and progress and control](four-qualitative-themes-genai-practice-feedback.md) — related
+- [In open comments on a generative AI maths practice platform, engineering students valued immediate feedback and having their mistake pinpointed, accepted that it could be wrong, and wanted more control and progress tracking](four-qualitative-themes-genai-practice-feedback.md) — related
 - [Open-ended learner feedback revealed four themes: trust in AI scaffolding, feedback clarity, engagement, and task authenticity](cyberagents-qualitative-four-themes.md) — related
 - [Students perceived AIvaluate assessments as reducing social pressure and offering flexible pacing and ease of use, but noted technical challenges and lack of dynamic human interaction](aivaluate-thematic-advantages-and-limitations.md) — related
 - [K-12 students across five schools valued CyberScholar's detailed, specific, rubric-aligned feedback as helpful for identifying areas to revise](students-value-detailed-rubric-aligned-genai-feedback.md) — related

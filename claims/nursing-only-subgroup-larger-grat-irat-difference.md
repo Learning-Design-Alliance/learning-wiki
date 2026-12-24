@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Nursing-only TBL subgroups show a larger GRAT–IRAT difference (SMD = 2.368) than other health-professions subgroups, though the subgroup test is not significant
-description: Nursing-only TBL subgroups show a larger GRAT–IRAT difference (SMD = 2.368) than other health-professions subgroups, though the subgroup test is not significant
+title: "The gain from individual to group readiness test scores in TBL did not differ significantly between nursing-only and other health-professions students (SMD 2.37 vs 1.92, p = 0.1)"
+description: "The gain from individual to group readiness test scores in TBL did not differ significantly between nursing-only and other health-professions students (SMD 2.37 vs 1.92, p = 0.1)"
 id: nursing-only-subgroup-larger-grat-irat-difference
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# Nursing-only TBL subgroups show a larger GRAT–IRAT difference (SMD = 2.368) than other health-professions subgroups, though the subgroup test is not significant
+# The gain from individual to group readiness test scores in TBL did not differ significantly between nursing-only and other health-professions students (SMD 2.37 vs 1.92, p = 0.1)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · quant-synthesis `r2` · `q3` · `i3` large

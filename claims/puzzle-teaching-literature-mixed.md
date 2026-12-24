@@ -46,7 +46,7 @@ Narrative discussion attributing this null finding to Sumanasekera et al.; the a
 
 ## Related Claims
 - [Puzzle-based teaching substantially increases nursing students' knowledge test scores compared with lecture-only instruction](puzzle-teaching-increases-nursing-knowledge.md) — reports the opposite
-- [Puzzle intervention groups achieve significantly higher final exam accuracy than control groups](puzzle-higher-final-exam-accuracy-than-controls.md) — reports the opposite
+- [Nursing cohorts offered a voluntary jigsaw-style activity on antibiotics scored higher on antibiotic exam questions than cohorts not offered it, though most of their students did not take part](puzzle-higher-final-exam-accuracy-than-controls.md) — reports the opposite
 - [Puzzle-based teaching raises total motivation toward instructional material more than lecture alone](puzzle-teaching-raises-instructional-material-motivation.md) — reports the opposite
 - [Studying worked examples between two rounds of a computer puzzle game produced significantly greater knowledge map improvement than no worked examples for adult players](worked-examples-improve-knowledge-map-content-understanding-in-a-puzzle-game.md) — related
 - [Worked-example gains in a puzzle game remained small relative to expert performance, with the worked example group learning only 2.7% of experts' knowledge-map knowledge](worked-example-gains-in-a-puzzle-game-remain-small-relative-to-expert-knowledge-maps.md) — related

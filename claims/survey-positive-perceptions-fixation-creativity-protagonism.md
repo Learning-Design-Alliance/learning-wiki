@@ -47,5 +47,4 @@ Anonymous Likert-scale perception survey (1-5 attitude scale) given to a Classic
 ## Related Claims
 - [The authors report that using the didactic sequences fostered student protagonism, with visible growth in students' confidence and ability to lead interventions](student-protagonism-didactic-sequences.md) — related
 - [Students hold mixed views on whether the project's high degree of freedom facilitates failures such as lack of responsibility](survey-freedom-risk-mixed-perception.md) — related
-- [Students mostly agree the methodology resembles job-market challenges and could extend to other disciplines, with reservations](survey-job-market-and-transferability-perceptions.md) — related
 - [Students report the activities as highly motivating and time management as essential to project success](survey-motivation-and-time-management.md) — related

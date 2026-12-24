@@ -68,4 +68,4 @@ Problems in the article itself, found on checking this page against it: Section 
 - [The chair model to be reproduced affects sketch quality, with the simpler Model 3 scored better than Model 1 and Model 2](model-complexity-affects-vr-sketch-quality.md) — related
 - [VR sketches made in a third consecutive task were rated higher than those made in the first](training-effect-session-three-better-vr-sketch-quality.md) — related
 - [Animations can be superior to static graphics for learning tasks involving human motor movement](human-movement-effect-animations-motor-tasks.md) — related
-- [Static and dynamic graphics produce equivalent learning gains for children learning from a multimedia science lesson](static-dynamic-graphics-equivalent-gains.md) — related
+- [Static and dynamic graphics led to similar gains in children's knowledge of water molecules from a multimedia science lesson](static-dynamic-graphics-equivalent-gains.md) — related

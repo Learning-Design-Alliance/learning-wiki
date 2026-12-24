@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Within the cognitive domain, flipped classrooms show the largest effects on understanding and achievement and a negative effect on evaluation
-description: Within the cognitive domain, flipped classrooms show the largest effects on understanding and achievement and a negative effect on evaluation
+title: "Within the cognitive domain, flipped classrooms show the largest effects on understanding and achievement; the negative effect on evaluation rests on a single effect size"
+description: "Within the cognitive domain, flipped classrooms show the largest effects on understanding and achievement; the negative effect on evaluation rests on a single effect size"
 id: flipped-classroom-cognitive-suboutcome-effect-sizes
 status: review
 generated:
@@ -15,19 +15,19 @@ sources:
     title: "Hwan Young Jang and Hye Jeong Kim. (2020). A Meta-Analysis of the Cognitive, Affective, and Interpersonal Outcomes of Flipped Classrooms in Higher Education. Educ. Sci. 2020, 10, 115. https://doi.org/10.3390/educsci10040115"
     author: Hwan Young Jang and Hye Jeong Kim
     q: 3
-    i: 1
+    i: 2
     kind: quant-synthesis
     rigour: 2
 ---
 
-# Within the cognitive domain, flipped classrooms show the largest effects on understanding and achievement and a negative effect on evaluation
+# Within the cognitive domain, flipped classrooms show the largest effects on understanding and achievement; the negative effect on evaluation rests on a single effect size
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · quant-synthesis `r2` · `q3` · `i1` small
+> **Evidence** · 1 study · quant-synthesis `r2` · `q3` · `i2` medium
 > **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i1` Cognitive sub-outcomes ranked: understanding (ES = 0.60), achievement (ES = 0.59), synthesis (ES = 0.49), analysis (ES = 0.46), meta-cognition (ES = 0.26), application (ES = 0.25), knowledge (ES = 0.15), and evaluation (ES = −0.93). [→ Hwan Young Jang and Hye Jeong Kim 2020](#hwan-young-jang-and-hye-jeong-kim-2020)
+`q3 i2` Cognitive sub-outcomes ranked: understanding (ES = 0.60), achievement (ES = 0.59), synthesis (ES = 0.49), analysis (ES = 0.46), meta-cognition (ES = 0.26), application (ES = 0.25), knowledge (ES = 0.15), and evaluation (ES = −0.93, from a single effect size). [→ Hwan Young Jang and Hye Jeong Kim 2020](#hwan-young-jang-and-hye-jeong-kim-2020)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Hwan Young Jang and Hye Jeong Kim. (2020). A Meta-Analysis of the Cognitive, Affective, and Interpersonal Outcomes of Flipped Classrooms in Higher Education. Educ. Sci. 2020, 10, 115. https://doi.org/10.3390/educsci10040115
 
-`q3 · i1` · `quant-synthesis · r2`
+`q3 · i2` · `quant-synthesis · r2`
 
 Random effects subgroup analysis by cognitive outcome across the 43 included studies, printing "understanding (ES= 0.60), achievement (ES= 0.59)" and other sub-outcome estimates. Evaluation rests on a single effect size (k = 1); knowledge is the largest category (k = 109, ES = 0.15).
 

@@ -12,32 +12,32 @@ newest_evidence: 2021
 source_checked: 2026-10-20
 sources:
   - id: sarah-herrera-2021
-    resource: "https://ies.ed.gov/ncee/edlabs"
-    title: "Sarah Herrera, Beth M. Phillips, Yi-Chieh Newton, Jennifer L. Dombek, and James A. Hernandez. (2021). Effectiveness of Early Literacy Instruction: Summary of 20 Years of Research. Regional Educational Laboratory Southeast, REL 2021-084. https://ies.ed.gov/ncee/edlabs"
+    resource: "https://eric.ed.gov/?id=ED613947"
+    title: "Sarah Herrera, Beth M. Phillips, Yi-Chieh Newton, Jennifer L. Dombek, and James A. Hernandez. (2021). Effectiveness of Early Literacy Instruction: Summary of 20 Years of Research. Regional Educational Laboratory Southeast, REL 2021-084. https://eric.ed.gov/?id=ED613947"
     author: Sarah Herrera, Beth M. Phillips, Yi-Chieh Newton, Jennifer L. Dombek, and James A. Hernandez
     q: 3
     i: 1
     kind: quant-synthesis
     rigour: 2
   - id: sarah-herrera-2021-2
-    resource: "https://ies.ed.gov/ncee/edlabs"
-    title: "Sarah Herrera, Beth M. Phillips, Yi-Chieh Newton, Jennifer L. Dombek, and James A. Hernandez. (2021). Effectiveness of Early Literacy Instruction: Summary of 20 Years of Research. Regional Educational Laboratory Southeast, REL 2021-084. https://ies.ed.gov/ncee/edlabs"
+    resource: "https://eric.ed.gov/?id=ED613947"
+    title: "Sarah Herrera, Beth M. Phillips, Yi-Chieh Newton, Jennifer L. Dombek, and James A. Hernandez. (2021). Effectiveness of Early Literacy Instruction: Summary of 20 Years of Research. Regional Educational Laboratory Southeast, REL 2021-084. https://eric.ed.gov/?id=ED613947"
     author: Sarah Herrera, Beth M. Phillips, Yi-Chieh Newton, Jennifer L. Dombek, and James A. Hernandez
     q: 3
     i: 1
     kind: quant-synthesis
     rigour: 2
   - id: sarah-herrera-2021-3
-    resource: "https://ies.ed.gov/ncee/edlabs"
-    title: "Sarah Herrera, Beth M. Phillips, Yi-Chieh Newton, Jennifer L. Dombek, and James A. Hernandez. (2021). Effectiveness of Early Literacy Instruction: Summary of 20 Years of Research. Regional Educational Laboratory Southeast, REL 2021-084. https://ies.ed.gov/ncee/edlabs"
+    resource: "https://eric.ed.gov/?id=ED613947"
+    title: "Sarah Herrera, Beth M. Phillips, Yi-Chieh Newton, Jennifer L. Dombek, and James A. Hernandez. (2021). Effectiveness of Early Literacy Instruction: Summary of 20 Years of Research. Regional Educational Laboratory Southeast, REL 2021-084. https://eric.ed.gov/?id=ED613947"
     author: Sarah Herrera, Beth M. Phillips, Yi-Chieh Newton, Jennifer L. Dombek, and James A. Hernandez
     q: 3
     i: 1
     kind: quant-synthesis
     rigour: 2
   - id: sarah-herrera-2021-4
-    resource: "https://ies.ed.gov/ncee/edlabs"
-    title: "Sarah Herrera, Beth M. Phillips, Yi-Chieh Newton, Jennifer L. Dombek, and James A. Hernandez. (2021). Effectiveness of Early Literacy Instruction: Summary of 20 Years of Research. Regional Educational Laboratory Southeast, REL 2021-084. https://ies.ed.gov/ncee/edlabs"
+    resource: "https://eric.ed.gov/?id=ED613947"
+    title: "Sarah Herrera, Beth M. Phillips, Yi-Chieh Newton, Jennifer L. Dombek, and James A. Hernandez. (2021). Effectiveness of Early Literacy Instruction: Summary of 20 Years of Research. Regional Educational Laboratory Southeast, REL 2021-084. https://eric.ed.gov/?id=ED613947"
     author: Sarah Herrera, Beth M. Phillips, Yi-Chieh Newton, Jennifer L. Dombek, and James A. Hernandez
     q: 3
     i: "?"
@@ -61,7 +61,7 @@ sources:
 
 ### Sarah Herrera 2021
 
-Sarah Herrera, Beth M. Phillips, Yi-Chieh Newton, Jennifer L. Dombek, and James A. Hernandez. (2021). Effectiveness of Early Literacy Instruction: Summary of 20 Years of Research. Regional Educational Laboratory Southeast, REL 2021-084. https://ies.ed.gov/ncee/edlabs
+Sarah Herrera, Beth M. Phillips, Yi-Chieh Newton, Jennifer L. Dombek, and James A. Hernandez. (2021). Effectiveness of Early Literacy Instruction: Summary of 20 Years of Research. Regional Educational Laboratory Southeast, REL 2021-084. https://eric.ed.gov/?id=ED613947
 
 `q3 · i1` · `quant-synthesis · r2`
 
@@ -71,7 +71,7 @@ Weighted synthesis across 74 interventions teaching language in high-quality imp
 
 ### Sarah Herrera 2021 (2)
 
-Sarah Herrera, Beth M. Phillips, Yi-Chieh Newton, Jennifer L. Dombek, and James A. Hernandez. (2021). Effectiveness of Early Literacy Instruction: Summary of 20 Years of Research. Regional Educational Laboratory Southeast, REL 2021-084. https://ies.ed.gov/ncee/edlabs
+Sarah Herrera, Beth M. Phillips, Yi-Chieh Newton, Jennifer L. Dombek, and James A. Hernandez. (2021). Effectiveness of Early Literacy Instruction: Summary of 20 Years of Research. Regional Educational Laboratory Southeast, REL 2021-084. https://eric.ed.gov/?id=ED613947
 
 `q3 · i1` · `quant-synthesis · r2`
 
@@ -81,7 +81,7 @@ Weighted synthesis across 36 interventions teaching phonological awareness. The 
 
 ### Sarah Herrera 2021 (3)
 
-Sarah Herrera, Beth M. Phillips, Yi-Chieh Newton, Jennifer L. Dombek, and James A. Hernandez. (2021). Effectiveness of Early Literacy Instruction: Summary of 20 Years of Research. Regional Educational Laboratory Southeast, REL 2021-084. https://ies.ed.gov/ncee/edlabs
+Sarah Herrera, Beth M. Phillips, Yi-Chieh Newton, Jennifer L. Dombek, and James A. Hernandez. (2021). Effectiveness of Early Literacy Instruction: Summary of 20 Years of Research. Regional Educational Laboratory Southeast, REL 2021-084. https://eric.ed.gov/?id=ED613947
 
 `q3 · i1` · `quant-synthesis · r2`
 
@@ -91,7 +91,7 @@ Weighted synthesis across 38 interventions teaching print knowledge. The review 
 
 ### Sarah Herrera 2021 (4)
 
-Sarah Herrera, Beth M. Phillips, Yi-Chieh Newton, Jennifer L. Dombek, and James A. Hernandez. (2021). Effectiveness of Early Literacy Instruction: Summary of 20 Years of Research. Regional Educational Laboratory Southeast, REL 2021-084. https://ies.ed.gov/ncee/edlabs
+Sarah Herrera, Beth M. Phillips, Yi-Chieh Newton, Jennifer L. Dombek, and James A. Hernandez. (2021). Effectiveness of Early Literacy Instruction: Summary of 20 Years of Research. Regional Educational Laboratory Southeast, REL 2021-084. https://eric.ed.gov/?id=ED613947
 
 `q3 · i?` · `quant-synthesis · r2`
 
@@ -108,7 +108,7 @@ Review synthesis of high-quality impact studies across the 112 interventions wit
 ## Related Claims
 - [Of 132 early literacy interventions evaluated by high-quality impact studies, 38 demonstrated effectiveness in at least one language or literacy outcome domain and 93 showed inconclusive effects](38-of-132-early-literacy-interventions-effective.md) — a broader claim this one bears on
 - [Teaching phonological awareness and print knowledge improved decoding performance even without decoding instruction, and adding decoding instruction more than doubled the weighted effect size](pa-pk-improve-decoding-without-decoding-instruction.md) — related
-- [Language and early writing interventions showed larger effects on researcher-developed than standardized outcome measures, while phonological awareness, print knowledge, and decoding effects were comparable across measure types](researcher-developed-measures-larger-language-effects.md) — related
+- [Language interventions showed larger effects on researcher-developed than on standardized measures, and early writing interventions a significant effect only on researcher-developed ones, while phonological awareness, print knowledge and decoding effects were comparable](researcher-developed-measures-larger-language-effects.md) — related
 - [Among language-only interventions, instructional practices and one-on-one or small-group delivery produced significantly larger language gains than curricula and large-group or whole-class delivery](small-group-language-instruction-larger-effects.md) — related
 - [Teaching phonological awareness and print knowledge improved early writing performance with or without early writing instruction](pa-pk-improve-early-writing.md) — related
 - [No individual alphabetics outcome reached statistical significance in the WWC analysis](voyager-alphabetics-null-significance.md) — related

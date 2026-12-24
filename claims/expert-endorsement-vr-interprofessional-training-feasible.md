@@ -46,6 +46,5 @@ Think-aloud evaluation and a roughly one-hour interview with an experienced anes
 
 ## Related Claims
 - [Multi-user VR team training for laparoscopic surgery elicits high cooperative social presence among physician participants](vr-team-training-high-social-presence-physicians.md) — related
-- [A prototype virtual Room of Error pilot with 14 interprofessional students was positively received, with all participants reporting benefit from interprofessional exchange and 86% finding the hazards relevant](virtual-roe-prototype-pilot-positive-reception.md) — related
 - [Expert clinicians rate the VR-based airway training system positively on feasibility, perceived usefulness and ease of use](vr-airway-tam-positive-ratings.md) — related
 - [Interprofessional CPR training with MAES is perceived by nursing and medical students to enhance teamwork and nontechnical skill development](maes-ipe-enhances-teamwork-perceptions.md) — related

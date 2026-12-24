@@ -48,5 +48,5 @@ Problems in the article itself, found on checking this page against it: Results 
 ## Related Claims
 - [Learning special relativity with the VR system incurs significantly lower cognitive load than learning with textbooks](vr-relativity-lower-cognitive-load.md) — related
 - [The VR advantage in reduced cognitive load is stronger for mental load than for mental effort](vr-mental-load-reduction-stronger-than-mental-effort.md) — related
-- [VR participants lacked mutual engagement in collaborative role-playing during the teaching simulation](vr-participants-lacked-mutual-engagement-role-playing.md) — related
+- [In a multiuser VR teaching simulation, about 55% of trainees mostly watched or read rather than acting out teaching roles with their peers](vr-participants-lacked-mutual-engagement-role-playing.md) — related
 - [Self-reported engagement, relevance, interest, and flow did not differ significantly across SP-, HFS-, and VR-based simulation modules](no-univariate-engagement-differences-sp-hfs-vr-ajou.md) — reports the opposite

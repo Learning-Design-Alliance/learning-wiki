@@ -15,7 +15,7 @@ sources:
     resource: "https://doi.org/10.3389/feduc.2026.1904452"
     title: "Brevik A, Jerpseth H and Lafontan SR (2026). Large language models as grading assistants in public health education: a method-comparison study of essay-style exam assessment. Front. Educ. 11:1904452. https://doi.org/10.3389/feduc.2026.1904452"
     author: Brevik A, Jerpseth H and Lafontan SR
-    q: 3
+    q: 2
     i: "?"
     kind: design
     rigour: 2
@@ -24,11 +24,11 @@ sources:
 # LLM-based essay grading is not fully reproducible: repeated ChatGPT sessions on the same submissions show only moderate consistency (Krippendorff's alpha 0.625)
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r2` · `q3`
+> **Evidence** · 1 study · design `r2` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person · recheck by 2029: tool and model accuracy changes quickly
 
 ## Subclaims
-`q3 i?` ChatGPT grading the same submissions on five different days yielded Krippendorff's alpha 0.625, indicating moderate session-to-session variation. [→ Brevik A 2026](#brevik-a-2026)
+`q2 i?` ChatGPT grading the same submissions on five different days yielded Krippendorff's alpha 0.625, indicating moderate session-to-session variation. [→ Brevik A 2026](#brevik-a-2026)
 
 ## Evidence
 
@@ -36,7 +36,7 @@ sources:
 
 Brevik A, Jerpseth H and Lafontan SR (2026). Large language models as grading assistants in public health education: a method-comparison study of essay-style exam assessment. Front. Educ. 11:1904452. https://doi.org/10.3389/feduc.2026.1904452
 
-`q3 · i?` · `design · r2`
+`q2 · i?` · `design · r2`
 
 Repeated single-file grading by ChatGPT on five different days (Table 3 last row: alpha 0.625, 95% CI 0.445–0.735). The authors state this "is not particularly convincing" and that variation "seems higher for the middle grades than for high and low grades" (Figure 2).
 
@@ -47,7 +47,6 @@ Repeated single-file grading by ChatGPT on five different days (Table 3 last row
 
 ## Related Claims
 - [Gemini and Gemini Pro show the highest internal grading consistency across file upload volumes, with no clear monotonic lost-in-the-middle effect](gemini-highest-consistency-across-file-volumes.md) — related
-- [Within-judge variance of the repeated LLM-judge rubric is negligible, but cross-model-family agreement remains untested](within-judge-stability-llm-rubric.md) — related
 - [Under single-pass deployment, Fs+CoT prompting yields the strongest agreement with teacher mean scores for music-analysis essay scoring (r = 0.795, ICC (2,1) = 0.657)](fscot-strongest-teacher-agreement-run1.md) — related
 - [ChatGPT in thinking mode shows the strongest agreement with human examiners on essay-style exam grading (weighted kappa 0.718)](chatgpt-thinking-mode-strongest-human-grading-agreement.md) — related
 - [Prompting strategy influenced ChatGPT-4 performance, with Resident prompts most consistent and Specialist prompts showing significantly different response patterns](prompting-strategy-influences-chatgpt-pes-performance.md) — related

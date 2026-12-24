@@ -44,7 +44,7 @@ Authors' interpretation of the questionnaire data: the lowest-ranked items were 
 > "Although participants perceived Mangomon as a useful tool to practice their English and English vocabulary, the design of RPG mechanics or role-playing gamification might not ‘yet’ fully serve the needs of ‘autonomy’"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The prose gives a post-test mean of 26.18 and a pre-test maximum of 21; Tables 6, 8 and 9 give 26.81 and 28.
 
 ## Learner Variables
 - [Interest](../learner-variables/interest.md) — outcome: instruction changes it
@@ -53,7 +53,6 @@ Authors' interpretation of the questionnaire data: the lowest-ranked items were 
 - [Vocabulary performance shifted from B1–B2 CEFR levels at pre-test to B2–C1 at post-test after four weeks of Mangomon play](cefr-band-shift-business-vocabulary-mangomon.md) — related
 - [In one mixed-methods study of university students, reported in a review, gamified vocabulary learning gave better test results, motivation and satisfaction than traditional instruction](gamification-raises-motivation-satisfaction.md) — related
 - [Thai undergraduates' business vocabulary test scores rose from pre-test to post-test after four weeks of out-of-class role-playing gamification with Mangomon, in a single-group study with no control group](mangomon-rpg-gamification-improves-business-vocabulary.md) — related
-- [IMI motivation ratings after four weeks of Mangomon play were moderate (all sub-scale means below 4.00), highest for effort/importance and lowest for perceived choice](moderate-motivation-imi-mangomon.md) — related
 - [Self-determination theory holds that autonomy support raises intrinsic motivation, and a meta-analysis finds expected tangible rewards undermine it](autonomy-supports-intrinsic-motivation.md) — a broader claim this one bears on
 - [Choice in retention programs is linked to retention gains, but autonomy is rarely a tested variable](choice-autonomy-rarely-tested-in-retention-programs.md) — related
 - [An example-based built-in course in a mobile chatbot journaling system increases students' intrinsic motivation for creating a learning journal](example-based-course-increases-journaling-intrinsic-motivation.md) — related

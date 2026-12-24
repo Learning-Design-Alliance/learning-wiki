@@ -38,7 +38,7 @@ The article suggests that material developers and curriculum designers should "d
 
 ## Claims
 
-- [Corpus-based instruction using COCA concordance lines improved EFL students' verb-noun collocation recognition more than traditional instruction](../claims/corpus-based-activities-improve-verb-noun-collocation-learning.md) [+W]
+- [EFL students taught verb-noun collocations with COCA concordance lines scored higher on a collocation recognition test than students taught with dictionary meanings and coursebook exercises](../claims/corpus-based-activities-improve-verb-noun-collocation-learning.md) [+W]
 
 ## Related Strategies
 

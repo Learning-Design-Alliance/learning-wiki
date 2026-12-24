@@ -65,7 +65,7 @@ Same survey's item on ChatGPT disadvantages: "The most common problem reported b
 
 ## Related Claims
 - [Students report negative experiences with ChatGPT including inaccurate outputs, lack of emotional connection, and risk of overreliance, which constrain competence](chatgpt-negative-experiences-inaccuracy-overreliance.md) — related
-- [In the performance phase, AI tools helped learners organize tasks and supported metacognitive monitoring, but sometimes inaccurately reflected tasks and lacked in-depth responses](ai-performance-phase-benefits-and-drawbacks.md) — related
+- [In the performance phase, learners valued AI tools for organizing tasks and monitoring progress, but some tools did not reflect completed tasks accurately or answer in enough depth](ai-performance-phase-benefits-and-drawbacks.md) — related
 - [Verisimilitude limitations—absent visual, tonal, and nonverbal cues and lack of rapport—persisted as a limiting factor for all students using ChatGPT as a standardized patient](verisimilitude-limits-chatgpt-sp.md) — related
 - [Clinical pharmacy trainees gave generally positive evaluations of an AI-assisted multi-advisor BOPPPS teaching model](positive-evaluations-ai-boppps-clinical-pharmacy.md) — related
 - [About 20% of students chose not to use AI on the problem, most commonly citing confidence in their own understanding or unfamiliarity with the tool](students-opt-out-of-ai-use.md) — related

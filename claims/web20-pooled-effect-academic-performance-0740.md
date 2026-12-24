@@ -47,5 +47,5 @@ Meta-analysis of 19 journal-article studies with quasi-experimental pretest-post
 ## Related Claims
 - [Wiki and blog effects on academic performance are stronger at K12 level (E++ = 0.845) than higher education (E++ = 0.71), with negative effect sizes occurring only in higher education studies](web20-effect-stronger-k12-than-higher-education.md) — a narrower finding that bears on this claim
 - [Emerging technologies show a small-to-moderate positive overall effect on TEFL outcomes (g = 0.38, corrected to 0.28 for publication bias)](emerging-tech-tefl-pooled-effect-g038.md) — related
-- [Blogging fostered positive student engagement and interest in learning activities across most studies, though experimental evidence was mixed](blogging-positive-engagement-mixed-experimental.md) — related
+- [A review of blogging studies found mostly positive student feelings and interest, but largely from self-report, and one of four controlled studies found no gain in motivation](blogging-positive-engagement-mixed-experimental.md) — related
 - [Other online technologies (blogging, podcasts, wikis, ARS) show mixed or null effects on grades and exam scores](other-technologies-mixed-null-effects.md) — reports the opposite

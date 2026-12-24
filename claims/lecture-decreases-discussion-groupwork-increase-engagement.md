@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Predominantly lecture-based courses are associated with less engagement, while class discussion and group work time are associated with more
-description: Predominantly lecture-based courses are associated with less engagement, while class discussion and group work time are associated with more
+title: "Students who report more lecture time in a course report less engagement, while those who report more class discussion and group work report more"
+description: "Students who report more lecture time in a course report less engagement, while those who report more class discussion and group work report more"
 id: lecture-decreases-discussion-groupwork-increase-engagement
 status: review
 generated:
@@ -9,26 +9,25 @@ generated:
   at: 2026-10-16
 evidence_strength: moderate
 newest_evidence: 2012
-source_checked: 2026-12-05
 sources:
   - id: gasiewski-2012
     resource: "https://doi.org/10.1007/s11162-011-9247-y"
     title: "Gasiewski, J. A., Eagan, M. K., Garcia, G. A., Hurtado, S., & Chang, M. J. (2012). From Gatekeeping to Engagement: A Multicontextual, Mixed Method Study of Student Academic Engagement in Introductory STEM Courses. Research in Higher Education, 53, 229–261. https://doi.org/10.1007/s11162-011-9247-y"
     author: "Gasiewski, J. A., Eagan, M. K., Garcia, G. A., Hurtado, S., & Chang, M. J."
-    q: 3
+    q: 2
     i: "?"
     kind: associational
     rigour: 2
 ---
 
-# Predominantly lecture-based courses are associated with less engagement, while class discussion and group work time are associated with more
+# Students who report more lecture time in a course report less engagement, while those who report more class discussion and group work report more
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r2` · `q3`
-> **Currency** · newest study 2012 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Evidence** · 1 study · associational `r2` · `q2`
+> **Currency** · newest study 2012 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Students who described the course as predominantly lecture-based reported significantly less engagement (p < 0.001), whereas greater reported proportions of class time devoted to discussion (p < 0.05) and group work (p < 0.01) predicted more engagement. [→ Gasiewski 2012](#gasiewski-2012)
+`q2 i?` Students who described the course as predominantly lecture-based reported significantly less engagement (p < 0.001), whereas greater reported proportions of class time devoted to discussion (p < 0.05) and group work (p < 0.01) predicted more engagement. [→ Gasiewski 2012](#gasiewski-2012)
 
 ## Evidence
 
@@ -36,9 +35,9 @@ sources:
 
 Gasiewski, J. A., Eagan, M. K., Garcia, G. A., Hurtado, S., & Chang, M. J. (2012). From Gatekeeping to Engagement: A Multicontextual, Mixed Method Study of Student Academic Engagement in Introductory STEM Courses. Research in Higher Education, 53, 229–261. https://doi.org/10.1007/s11162-011-9247-y
 
-`q3 · i?` · `associational · r2`
+`q2 · i?` · `associational · r2`
 
-Faculty pedagogy block of the same HLM results (Table 3): the three pedagogy coefficients with significance levels as printed, no effect sizes reported. Focus groups corroborated that lecture felt disengaging and that discussion, group work, clickers, and web-based pedagogy were the most engaging innovations.
+Faculty pedagogy block of the same HLM results (Table 3): the three pedagogy coefficients with significance levels as printed, no effect sizes reported. Focus groups corroborated that lecture felt disengaging and that discussion and group work were engaging; the innovations students discussed most often were group work, clickers, and web-based pedagogy.
 
 > "Proportion of class time devoted to lecture -0.04 0.01 ***
 Proportion of class time devoted to class discussion 0.02 0.01 *
@@ -51,7 +50,7 @@ Proportion of class time devoted to group work 0.04 0.01 **"
 - [Feeling comfortable asking questions in class is the strongest classroom-climate predictor of students' behavioral academic engagement in introductory STEM courses](comfort-asking-questions-predicts-engagement.md) — related
 - [Discussion promotes more active thinking than lecture, though lecture is no worse for transmitting information](discussion-promotes-more-active-thought-than-lecture.md) — related
 - [Active Learning Improves Exam Performance](active-learning-improves-exam-performance.md) — related
-- [Faculty-signaled classroom climate relates to engagement: courses where instructors treat no question as too elementary and own responsibility for student success show more engaged students](faculty-climate-signals-engage-students.md) — related
+- [Faculty-signaled classroom climate relates to engagement: students report more engagement in courses where instructors treat no question as too elementary and do not hold success to be primarily up to students](faculty-climate-signals-engage-students.md) — related
 - [Evidence that classroom network structure relates to course outcomes under interactive pedagogies is mixed](mixed-evidence-network-density-course-outcomes.md) — related
 - [The author proposes that students in flipped classes perceive less learning because they experience difficulty during class-time problem solving, whereas lecture students perceive understanding while following lectures](difficulty-in-class-lowers-perceived-learning.md) — related
 - [Faculty report spending significantly more time on lecture than any other classroom practice in their largest courses, though average lecture time is below 50%.](lecture-dominates-classroom-time.md) — related

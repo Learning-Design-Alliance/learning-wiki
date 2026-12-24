@@ -47,7 +47,7 @@ Problems in the article itself, found on checking this page against it: Printed 
 
 ## Related Claims
 - [Gender and the interaction between gender and approach were not significant for basic science performance under home related science activities](gender-and-gender-approach-interaction-not-significant-basic-science.md) — related
-- [Concept mapping teaching produced significantly higher biology achievement than lecture method among Nigerian Senior Secondary II students](concept-mapping-beats-lecture-biology-achievement.md) — related
+- [Nigerian Senior Secondary II students taught biology with concept mapping were reported to outperform those taught by lecture, but the printed statistics are inconsistent](concept-mapping-beats-lecture-biology-achievement.md) — related
 - [Junior secondary students taught Basic Science with a self-regulated learning approach achieved higher adjusted mean scores than students taught with the conventional method](srl-approach-higher-basic-science-achievement.md) — related
 - [Parental involvement and early adolescents' academic performance are reciprocally associated over one year in China](reciprocal-parental-involvement-academic-performance-china.md) — related
 - [Home-based involvement in intellectual enrichment not directly related to school foreshadows enhanced achievement, but homework assistance shows inconsistent links](home-based-involvement-mixed-effects.md) — related

@@ -17,7 +17,7 @@ sources:
 # Maker Lab course: an open-inquiry, Arduino-based, flipped physical science lab course
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 A four-month, six-ECTS lab course cross-listed between physics and information science tracks at Amsterdam University College, open to natural science students who completed first-year mathematics. Students "conceive and set up their own experiments using affordable microcontrollers", following the full empirical research cycle twice in pairs. Initial materials cost less than €100 per student, with much lower annual costs thereafter.

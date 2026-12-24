@@ -46,7 +46,7 @@ This is the third finding the article lists in its Findings of the study section
 
 ## Related Claims
 - [Demonstration strategy produces significantly better academic performance in Electrical Installation than inquiry strategy](demonstration-beats-inquiry-electrical-installation.md) — possibly the same claim (merge candidate)
-- [Scheffe multiple comparisons rank the four strategies: demonstration highest, then inquiry, then discussion, with lecture lowest](scheffe-strategy-ordering-electrical-installation.md) — a narrower finding that bears on this claim
+- [Among four technical college classes taught electrical installation, the demonstration class scored highest and the lecture class lowest, with no significant difference between the inquiry and discussion classes](scheffe-strategy-ordering-electrical-installation.md) — a narrower finding that bears on this claim
 - [Discussion strategy produces significantly better academic performance in Electrical Installation than lecture strategy](discussion-beats-lecture-electrical-installation.md) — related
 - [Inquiry-driven teaching yields the largest creativity effect among teaching methods, followed by design-based and project-based teaching](robotics-creativity-teaching-method-moderator.md) — related
 - [Undergraduate students taught organic chemistry with an analogy instructional strategy achieved significantly higher post-test scores than students taught by traditional lecture methods](analogy-strategy-improves-organic-chemistry-achievement.md) — related

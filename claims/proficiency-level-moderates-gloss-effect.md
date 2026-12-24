@@ -12,7 +12,7 @@ newest_evidence: 2014
 sources:
   - id: vahideh-sadat-vahedi-2014
     resource: "https://doi.org/10.18052/www.scipress.com/ilshs.13.10"
-    title: "Vahideh Sadat Vahedi, Behzad Ghonsooly, and Reza Pishghadam. (2014). Vocabulary Glossing: A Meta-Analysis of the Relative Effectiveness of Different Gloss Types on L2 Vocabulary Acquisition. Teaching English with Technology, 16(1), 3-25. http://www.tewtjournal.org [doi:10.18052/www.scipress.com/ilshs.13.10](https://doi.org/10.18052/www.scipress.com/ilshs.13.10)"
+    title: "Vahideh Sadat Vahedi, Behzad Ghonsooly, and Reza Pishghadam. (2014). Vocabulary Glossing: A Meta-Analysis of the Relative Effectiveness of Different Gloss Types on L2 Vocabulary Acquisition. Teaching English with Technology, 16(1), 3-25. https://eric.ed.gov/?id=EJ1135927 [doi:10.18052/www.scipress.com/ilshs.13.10](https://doi.org/10.18052/www.scipress.com/ilshs.13.10)"
     author: Vahideh Sadat Vahedi, Behzad Ghonsooly, and Reza Pishghadam
     q: 3
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Vahideh Sadat Vahedi 2014
 
-Vahideh Sadat Vahedi, Behzad Ghonsooly, and Reza Pishghadam. (2014). Vocabulary Glossing: A Meta-Analysis of the Relative Effectiveness of Different Gloss Types on L2 Vocabulary Acquisition. Teaching English with Technology, 16(1), 3-25. http://www.tewtjournal.org [doi:10.18052/www.scipress.com/ilshs.13.10](https://doi.org/10.18052/www.scipress.com/ilshs.13.10)
+Vahideh Sadat Vahedi, Behzad Ghonsooly, and Reza Pishghadam. (2014). Vocabulary Glossing: A Meta-Analysis of the Relative Effectiveness of Different Gloss Types on L2 Vocabulary Acquisition. Teaching English with Technology, 16(1), 3-25. https://eric.ed.gov/?id=EJ1135927 [doi:10.18052/www.scipress.com/ilshs.13.10](https://doi.org/10.18052/www.scipress.com/ilshs.13.10)
 
 `q3 · i?` · `quant-synthesis · r3`
 
@@ -45,7 +45,7 @@ Moderator analysis across three proficiency subgroups (elementary N=7, intermedi
 
 
 ## Related Claims
-- [Proficiency moderates gloss effects: vocabulary benefits appear at Levels 2 and 3 but not Levels 1 and 4](proficiency-moderates-gloss-vocabulary-effects.md) — related
+- [In one study, the vocabulary benefits of glosses appeared at proficiency Levels 2 and 3 but not Levels 1 and 4](proficiency-moderates-gloss-vocabulary-effects.md) — related
 - [Reading proficiency level moderates incidental vocabulary gains: higher-proficiency readers gained more, consistent with i+1](proficiency-level-moderates-incidental-vocabulary-gains.md) — related
 - [Higher L2 reading proficiency, motivation, and involvement load are associated with larger incidental vocabulary gains](proficiency-motivation-involvement-gains.md) — related
 - [Research design does not significantly moderate the gloss effect: randomized (ES = 1.16) versus matched (ES = 0.71) studies do not differ significantly](research-design-not-significant-gloss-moderator.md) — related

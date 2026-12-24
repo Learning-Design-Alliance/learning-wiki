@@ -17,7 +17,7 @@ sources:
 # Ubicar el norte marcando la sombra de la punta de un gnomon sobre una circunferencia, en lugar de usar una brújula
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 review), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 review), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 El recuadro del artículo propone un método de orientación sin brújula: se dibuja una circunferencia con un gnomon vertical en su centro y se marcan los puntos que recorre la sombra de la punta, obteniéndose una curva que corta la circunferencia en dos puntos equidistantes del mediodía solar; la recta que los une da la dirección este-oeste y su perpendicular, la norte-sur.
@@ -39,7 +39,7 @@ El recuadro del artículo propone un método de orientación sin brújula: se di
 
 ## Claims
 
-- [Los estudiantes de secundaria tienen dificultades persistentes para reconocer los cambios observables en el movimiento aparente del Sol y los momentos singulares del año](../claims/students-difficulties-solar-movement-observable-changes.md) [+M] (por qué trabajar con las sombras observables)
+- [Los estudiantes de secundaria tienen dificultades persistentes para reconocer los cambios observables en el movimiento aparente del Sol y los momentos singulares del año](../claims/students-difficulties-solar-movement-observable-changes.md) [+W] (por qué trabajar con las sombras observables)
 
 ## Related Strategies
 

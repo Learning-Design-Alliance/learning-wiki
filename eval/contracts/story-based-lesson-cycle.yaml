@@ -253,7 +253,7 @@ actions:
       reactive: true
       source:
         anchor: Choosing configurations from evidence
-        quote: This supports planned pauses during the reading.
+        quote: This supports planned pauses during the reading as part of a package that also teaches the words
     evidence:
     - claim: embedded-read-aloud-improves-receptive-vocabulary
       marker: +M
@@ -370,7 +370,7 @@ actions:
       quote: Put a shorter, targeted vocabulary activity before or beside the writing
     evidence:
     - claim: story-writing-least-effective-vocabulary-activity
-      marker: -M
+      marker: ~W
       anchor: Fitting the design to a situation
       contrast: causal
       scope:

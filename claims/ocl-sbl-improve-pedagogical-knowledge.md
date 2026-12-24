@@ -45,6 +45,6 @@ Within-group paired-samples t tests in a quasi-experimental pre-post study of Ta
 
 
 ## Related Claims
-- [OCL produced greater gains in pedagogical knowledge than SBL (significant group × time interaction)](ocl-greater-knowledge-gains-than-sbl.md) — related
+- [Teachers who chose online collaborative learning gained more on a short knowledge test than teachers who chose simulation-based learning](ocl-greater-knowledge-gains-than-sbl.md) — related
 - [Both OCL and SBL significantly improved teachers' teaching efficacy after the intervention](ocl-sbl-improve-teaching-efficacy.md) — related
-- [SBL produced greater gains in teaching efficacy than OCL (significant group × time interaction)](sbl-greater-efficacy-gains-than-ocl.md) — related
+- [Teachers who chose simulation-based learning reported larger gains in teaching efficacy than teachers who chose online collaborative learning, from a lower starting point](sbl-greater-efficacy-gains-than-ocl.md) — related

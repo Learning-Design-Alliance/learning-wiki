@@ -65,7 +65,7 @@ Same section, on student uptake. The authors report Robert “saw that students 
 
 ## Related Claims
 - [Role metaphors positioned GenAI as helper, learning partner, and friend/foe, with a high proportion combining friend and foe](role-metaphors-genai-frenemy-ambivalence.md) — related
-- [Educators redefined AI's educational role from answer provider to learning partner and tutor supporting conceptual understanding](ai-learning-partner-tutor-redefinition.md) — related
+- [In dialogue, two programming educators came to see AI as a learning partner and tutor rather than an answer provider](ai-learning-partner-tutor-redefinition.md) — related
 - [Using generative AI as a dialogic partner for brainstorming, feedback, and co-construction can support constructive and interactive learning](ai-dialogic-partner-constructive-interactive-learning.md) — related
 - [Teachers most often perceived AI tutors and study buddies as academic support at a scale no single teacher can provide](ai-tutor-scale-benefit-teachers-perceive.md) — related
 - [Case analysis assistance and Socratic dialogue simulation were the most common GenAI uses in a property law course, and the author judged dialogue-based use more effective than passive use without testing it](genai-usage-patterns-dialogue-effective.md) — reports the opposite

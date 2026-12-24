@@ -47,6 +47,6 @@ Paired t-test on the human-graded sample of N=50 students comparing pre- and pos
 ## Related Claims
 - [Growth is compartmentalized by question: on the code-tracing prompt students grew in procedural code tracing while physics correctness improved only slightly](compartmentalized-ct-growth-by-question.md) — related
 - [A multimodal LLM achieves moderate-to-substantial agreement with human consensus on well-defined CT practices but lower agreement on multi-component constructs like Physics Correctness and Systems Thinking](llm-human-agreement-ct-practices.md) — related
-- [Systems Thinking Practices is the hardest CT construct to code reliably for both human raters and the LLM, requiring more explicitly operationalized rubrics](stp-low-reliability-complex-construct.md) — related
+- [Systems Thinking Practices was the hardest computational thinking construct to code reliably for both human raters and the LLM, and the authors call for more explicitly operationalized rubrics](stp-low-reliability-complex-construct.md) — related
 - [Applied to the full dataset of 936 students, the LLM reproduced the human-observed growth trends, detecting significant growth on Q25 and Q26 but none on Q27](llm-scales-ct-growth-detection.md) — related
 - [Modeling and Simulation Practices showed no measurable growth, attributed to a ceiling effect from students' high prior knowledge](msp-no-growth-ceiling-effect.md) — related

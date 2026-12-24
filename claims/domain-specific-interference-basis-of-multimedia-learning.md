@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Domain-specific interference, attributed by the embedded-processes model to similarity-based interference, underpins multimedia learning's modality benefits"
-description: "Domain-specific interference, attributed by the embedded-processes model to similarity-based interference, underpins multimedia learning's modality benefits"
+title: "Domain-specific interference, which the embedded-processes model attributes to similarity, can be regarded as the basis of the benefit of combining pictorial and verbal information"
+description: "Domain-specific interference, which the embedded-processes model attributes to similarity, can be regarded as the basis of the benefit of combining pictorial and verbal information"
 id: domain-specific-interference-basis-of-multimedia-learning
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 3
 ---
 
-# Domain-specific interference, attributed by the embedded-processes model to similarity-based interference, underpins multimedia learning's modality benefits
+# Domain-specific interference, which the embedded-processes model attributes to similarity, can be regarded as the basis of the benefit of combining pictorial and verbal information
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r3` · `q1`

@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1002/ase.70276"
     title: "Koney Nii Koney‐Kwaku, Omenako Smart Nana, Adjei David Nana, Arko‐Boham Benjamin, Hortsch Michael. (2026). Introducing virtual microscopy at the University of Ghana during the COVID‐19 pandemic—Identifying and overcoming obstacles in a low‐resource learning environment. Anatomical Sciences Education. https://doi.org/10.1002/ase.70276"
     author: Koney Nii Koney‐Kwaku, Omenako Smart Nana, Adjei David Nana, Arko‐Boham Benjamin, Hortsch Michael
-    q: 3
+    q: 1
     i: "?"
     kind: associational
     rigour: 1
@@ -23,11 +23,11 @@ sources:
 # More than 90% of VM-experienced students advocated combining traditional and virtual microscopy in histology laboratory sessions
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r1` · `q3`
+> **Evidence** · 1 study · associational `r1` · `q1`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` 91.3% of VM users chose a combination of traditional and virtual microscopy as the best technology for practical sessions. [→ Koney Nii Koney‐Kwaku 2026](#koney-nii-koneykwaku-2026)
+`q1 i?` 91.3% of VM users chose a combination of traditional and virtual microscopy as the best technology for practical sessions. [→ Koney Nii Koney‐Kwaku 2026](#koney-nii-koneykwaku-2026)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Koney Nii Koney‐Kwaku, Omenako Smart Nana, Adjei David Nana, Arko‐Boham Benjamin, Hortsch Michael. (2026). Introducing virtual microscopy at the University of Ghana during the COVID‐19 pandemic—Identifying and overcoming obstacles in a low‐resource learning environment. Anatomical Sciences Education. https://doi.org/10.1002/ase.70276
 
-`q3 · i?` · `associational · r1`
+`q1 · i?` · `associational · r1`
 
 Survey item answered by the 322 VM users; Table 5 prints 294 of 322 (91.3%) choosing "Combination of traditional and virtual microscopy", versus 7.8% VM alone and 0.9% traditional alone. Descriptive result, no test reported.
 

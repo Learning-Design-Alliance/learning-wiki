@@ -12,7 +12,7 @@ newest_evidence: 2025
 sources:
   - id: ning-yulin-and-danso-solomon-danquah-2025
     resource: "https://doi.org/10.48550/arXiv.2502.15781"
-    title: "Ning Yulin and Danso Solomon Danquah (2025). Assessing Pedagogical Readiness for Digital Innovation: A Mixed-Methods Study. Originally published 2023. [doi:10.48550/arXiv.2502.15781](https://doi.org/10.48550/arXiv.2502.15781)"
+    title: "Ning Yulin and Danso Solomon Danquah (2025). Assessing Pedagogical Readiness for Digital Innovation: A Mixed-Methods Study. [doi:10.48550/arXiv.2502.15781](https://doi.org/10.48550/arXiv.2502.15781)"
     author: Ning Yulin and Danso Solomon Danquah
     q: 2
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Ning Yulin and Danso Solomon Danquah 2025
 
-Ning Yulin and Danso Solomon Danquah (2025). Assessing Pedagogical Readiness for Digital Innovation: A Mixed-Methods Study. Originally published 2023. [doi:10.48550/arXiv.2502.15781](https://doi.org/10.48550/arXiv.2502.15781)
+Ning Yulin and Danso Solomon Danquah (2025). Assessing Pedagogical Readiness for Digital Innovation: A Mixed-Methods Study. [doi:10.48550/arXiv.2502.15781](https://doi.org/10.48550/arXiv.2502.15781)
 
 `q2 · i?` · `qualitative · r2`
 

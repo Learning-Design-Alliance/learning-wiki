@@ -49,7 +49,7 @@ Participant comment from Focus Group 1 within the Conceptual sub-theme, describi
 - [Students avoided metaphorical visualizations they perceived as childish or insufficiently rigorous, signaling disciplinary legitimacy concerns even when the tools could help them](legitimacy-disciplinary-identity-resistance.md) — related
 - [Identical representational designs produced wide individual variation in what felt helpful versus overwhelming (representational fit)](representational-fit-individual-variation.md) — related
 - [Stereoscopic display of realistic visualizations may support spatial perception and transfer-oriented learning](stereoscopic-realism-transfer-potential.md) — related
-- [Test type determines realism benefits: realistic detail aids retention as retrieval cues, schematic visuals aid transfer](test-type-moderates-realism-benefits.md) — related
+- [The type of test may decide whether realistic visuals help: realistic detail can aid retention as a retrieval cue, while schematic visuals suit transfer](test-type-moderates-realism-benefits.md) — related
 - [Realistic visual detail can raise retention despite higher extraneous load ratings (the realism paradox), with benefits tied to test objectives](realism-paradox-detail-retention-load.md) — related
 - [Students value discussion boards for shared understanding but some view them as unnecessary for factual anatomy knowledge](exploring-3d-anatomy-dialogue-knowledge-understanding.md) — related
 - [Medical students perceive Exploring 3D Anatomy as most valuable for novice learners, with advanced students requesting more clinical application](exploring-3d-anatomy-novice-advanced-theme.md) — related

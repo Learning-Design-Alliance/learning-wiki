@@ -46,7 +46,7 @@ In the discussion of pedagogical factors, students requested coordinated lecture
 
 ## Related Claims
 - [Findings from other postgraduate specialties suggest PBL and CBL improve performance, knowledge and confidence, but overall RCT quality in this field is deemed unsatisfactory](other-postgraduate-specialty-reviews-pbl-cbl-quality-unsatisfactory.md) — related
-- [Problem-based learning in orthodontic postgraduate education enhances student engagement and understanding](problem-based-learning-enhances-orthodontic-engagement.md) — related
+- [In one study of 18 postgraduate dental students, students reported greater engagement and understanding with problem-based learning in orthodontic training](problem-based-learning-enhances-orthodontic-engagement.md) — related
 - [A formal oncology CBL programme delivered via videoconferencing may enhance learning opportunities for rural and remote trainees in Australia](videoconferenced-cbl-for-rural-trainees.md) — related
 - [The authors propose that MDT-CBL's primary pilot-phase value lies in process benefits — engagement and exposure to interdisciplinary dialogue — rather than measured knowledge gains](mdt-cbl-process-benefits-interpretation.md) — related
 - [CBL is the highest-ranked strategy for enhancing medical students' theoretical test scores, with CBL, PBL, SBL and FC each significantly outperforming LBL](cbl-highest-ranked-theoretical-test-scores-nma.md) — related

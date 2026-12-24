@@ -41,7 +41,7 @@ The paper identifies common assumptions underlying student-centered learning env
 ### Claims
 
 - [Underlying assumptions dictate how the five foundations are operationalized in a learning environment](../claims/assumptions-dictate-foundation-operationalization.md) [+W]
-- [The better the five foundations are integrated, the greater the probability of success in the designed setting](../claims/foundation-integration-predicts-environment-success.md) [+W]
+- [Land and Hannafin argue that a learning environment is more likely to succeed the better its five foundations are integrated](../claims/foundation-integration-predicts-environment-success.md) [+W]
 
 ## Related Theories
 

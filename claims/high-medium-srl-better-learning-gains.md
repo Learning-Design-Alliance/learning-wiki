@@ -45,6 +45,6 @@ ANOVA on normalized learning gains from pre-test to post-test for three SRL grou
 
 
 ## Related Claims
-- [Students showed significant learning gains on domain knowledge (large effect) and concept maps (medium effect) after a 45-minute SRL-rich learning task](srl-task-learning-gains-domain-concept-maps.md) — related
+- [University students scored higher on a domain knowledge test (large effect) and concept maps (medium effect) after a 45-minute reading and essay-writing task, with no comparison group](srl-task-learning-gains-domain-concept-maps.md) — related
 - [Percentage of students solving the mystery does not differ significantly by SRL group](no-srl-difference-mystery-completion.md) — related
 - [Self-regulated learning ability significantly moderates Gen-AI's effect on HOT: high-SRL students show ES = 0.863 versus ES = 0.284 for low-SRL students](genai-srl-moderator.md) — related

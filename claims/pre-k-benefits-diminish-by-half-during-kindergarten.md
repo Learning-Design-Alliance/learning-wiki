@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Pre-K benefits at the start of kindergarten diminish by a little more than half during the kindergarten year
-description: Pre-K benefits at the start of kindergarten diminish by a little more than half during the kindergarten year
+title: "Pre-K attenders' advantage over non-attenders at the start of kindergarten shrank by a little over half during the kindergarten year"
+description: "Pre-K attenders' advantage over non-attenders at the start of kindergarten shrank by a little over half during the kindergarten year"
 id: pre-k-benefits-diminish-by-half-during-kindergarten
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.1037/dev0001115"
     title: "Erik Ruzek, Arya Ansari, Robert Pianta, Jessica Whittaker, Virginia Vitiello. (2020). Persistence and convergence: The end of kindergarten outcomes of pre-K graduates and their nonattending peers. Developmental Psychology, 56(11), 2027–2039. https://doi.org/10.1037/dev0001115"
     author: Erik Ruzek, Arya Ansari, Robert Pianta, Jessica Whittaker, Virginia Vitiello
-    q: 3
+    q: 2
     i: "?"
     kind: associational
     rigour: "?"
 ---
 
-# Pre-K benefits at the start of kindergarten diminish by a little more than half during the kindergarten year
+# Pre-K attenders' advantage over non-attenders at the start of kindergarten shrank by a little over half during the kindergarten year
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r?` · `q3`
+> **Evidence** · 1 study · associational `r?` · `q2`
 > **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` The initial advantage of pre-K attendance at the start of kindergarten shrank by a little more than half over the kindergarten year. [→ Erik Ruzek 2020](#erik-ruzek-2020)
+`q2 i?` The advantage of low-income pre-K attenders over non-attenders shrank by a little over half during the kindergarten year, from 0.52 to 0.22 SD in academic achievement and from 0.34 to 0.20 SD in executive function, because non-attenders gained more. [→ Erik Ruzek 2020](#erik-ruzek-2020)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Erik Ruzek, Arya Ansari, Robert Pianta, Jessica Whittaker, Virginia Vitiello. (2020). Persistence and convergence: The end of kindergarten outcomes of pre-K graduates and their nonattending peers. Developmental Psychology, 56(11), 2027–2039. https://doi.org/10.1037/dev0001115
 
-`q3 · i?` · `associational · r?`
+`q2 · i?` · `associational · r?`
 
-In the county-wide study of 2,581 low-income children, the abstract reports that "the benefits of pre-K at the start of the year diminished by a little more than half" during kindergarten, indicating substantial but incomplete convergence between groups.
+The study compared 1,334 pre-K attenders with 1,247 non-attenders from low-income families in one county. Children were not randomly assigned to pre-K; the models control for child and family characteristics. The attenders' advantage in academic achievement was 0.52 SD in the fall and 0.22 SD in the spring of kindergarten, and in executive function 0.34 and 0.20 SD. There was no advantage in teacher-reported socioemotional skills in the fall, and attenders were rated slightly lower in the spring (0.10 SD).
 
 > "the benefits of pre-K at the start of the year diminished by a little more than half"
 
@@ -52,7 +52,7 @@ In the county-wide study of 2,581 low-income children, the abstract reports that
 - [Four-year-olds who miss more preschool score lower on kindergarten readiness measures of math, letter recognition, and social-emotional development, even after controlling for incoming skills](preschool-absence-lower-kindergarten-readiness-scores.md) — related
 - [Pre-K benefits were studied among children from low-income homes in a large and diverse county (n = 2,581)](pre-k-benefits-study-low-income-county-sample-2581.md) — related
 - [Pre-K graduates outperform nonattending peers in achievement and executive functioning at the end of kindergarten](pre-k-graduates-outperform-nonattenders-end-of-kindergarten.md) — related
-- [A year of West Virginia Pre-K produced substantial gains in print awareness at kindergarten entry, and the program meets all 10 NIEER quality standards](wv-prek-print-awareness-gains.md) — related
+- [A 2016 report on state preschool systems cites earlier research finding substantial print-awareness gains after a year of West Virginia Pre-K, a program that meets all 10 NIEER quality standards](wv-prek-print-awareness-gains.md) — related
 - [Pre-kindergarten attendance yields small positive impacts on social-emotional development, executive functioning, and emotion recognition](prek-small-positive-social-emotional-executive-emotion.md) — related
 - [Academic convergence between preschool and informal-care groups occurs almost entirely in kindergarten and first grade](academic-convergence-concentrated-in-early-elementary.md) — related
 - [Differences in children's social skills account for roughly 10–20% of the convergence in academic test scores](social-skills-explain-test-score-convergence.md) — related

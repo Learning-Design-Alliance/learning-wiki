@@ -64,13 +64,13 @@ Repeated-measures comparison of posttest to delayed posttest within each group; 
 
 
 ## Related Claims
-- [Both treatment groups made significant pre-test to post-test gains on the acceptability judgment test, and the gains were maintained at delayed post-test](ajt-gains-maintained-delayed-posttest.md) — possibly the same claim (merge candidate)
+- [Learners taught English request hedges judged request acceptability better after teaching, with no significant loss at the delayed test](ajt-gains-maintained-delayed-posttest.md) — possibly the same claim (merge candidate)
 - [Young EFL learners receiving input-providing corrective feedback had significantly higher grammar scores at the immediate and delayed posttests than at pretest, with no significant change between posttests, in one uncontrolled pre-post study](input-providing-group-significant-gains-over-time.md) — related
 - [Within-group score changes across pre-test, post-test and retention test were significant in both pretested groups, with larger variance explained in the experimental group](7e-within-group-gains-anova.md) — related
 - [Both structured input and structured output instruction produced durable gains in -ed knowledge maintained over a three-week delayed posttest](structured-input-output-durable-gains.md) — related
 - [Within the experimental group, attitudes rose significantly from pretest to posttest and monitoring test, and the gain held between posttest and monitoring test](experimental-group-within-group-attitude-increase.md) — related
 - [Learners in all three corrective-feedback groups improve irregular past tense performance on both GJT and EIT from pretest to posttests, a within-group gain that does not separate the feedback types](cf-treatment-improves-irregular-past-tense-gjt-eit.md) — related
-- [Concept mapping supports retention of science knowledge over five days](concept-mapping-supports-retention-delayed-posttest.md) — a narrower finding that bears on this claim
+- [Third graders who made concept maps lost fewer points over five days after a science unit than peers who answered teacher questions, though the difference in loss was not tested](concept-mapping-supports-retention-delayed-posttest.md) — a narrower finding that bears on this claim
 - [Classroom-only instruction showed no significant learning gains from pre-test to post-test or delayed test](classroom-condition-no-significant-gains.md) — related
 - [Experimental-group knowledge gains are maintained over time, with no significant difference between post-test I and post-test II scores](stem-group-optics-gains-maintained-over-time.md) — related
 - [Condition and administration showed a significant interaction in number correct across the three administrations](condition-administration-interaction-math-problems.md) — related

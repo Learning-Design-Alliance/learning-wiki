@@ -17,7 +17,7 @@ sources:
 # Use simulation-based education to address shortfalls in paediatric clinical placement opportunities
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 2 studies (1 causal, 1 qualitative), `q2`–`q3` · 0 of 2 report an effect size · 3 claims rest on one study
+> **Evidence** · 3 claims (3 for) · 2 studies (1 causal, 1 qualitative), `q1`–`q3` · 0 of 2 report an effect size · 3 claims rest on one study
 
 ## Description
 The article proposes SBE as an additional educational strategy where paediatric clinical placements are limited by a lack of suitably qualified paediatric physiotherapy educators. SBE "creates a safe environment where clinical confidence and competence can be developed", allows learning experiences tailored to specific objectives set up on demand, and can guarantee consistent, diverse experiences including clinically uncommon scenarios, promoting more equitable learning for all students.

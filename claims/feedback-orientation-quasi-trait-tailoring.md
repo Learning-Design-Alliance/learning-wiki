@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Feedback orientation is a multidimensional quasi-trait stable for approximately six months, useful for tailoring feedback
-description: Feedback orientation is a multidimensional quasi-trait stable for approximately six months, useful for tailoring feedback
+title: "Feedback orientation is described as a multidimensional quasi-trait, stable for about six months, that might help in tailoring feedback"
+description: "Feedback orientation is described as a multidimensional quasi-trait, stable for about six months, that might help in tailoring feedback"
 id: feedback-orientation-quasi-trait-tailoring
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Feedback orientation is a multidimensional quasi-trait stable for approximately six months, useful for tailoring feedback
+# Feedback orientation is described as a multidimensional quasi-trait, stable for about six months, that might help in tailoring feedback
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
@@ -42,7 +42,7 @@ The review describes feedback orientation as a quasi-trait drawn from cited work
 > "Feedback orientation is a multidimensional quasi‐trait, stable for approximately 6 months, which includes domains like self‐efficacy, social awareness, accountability and utility and might be useful in tailoring student feedback for computer‐based assessment"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The review prints d = 0.48 with 95% CI [−0.09 ‐ ‐1.06], an interval that excludes its own estimate (probably a sign misprint).
 
 ## Related Claims
 - [The tendency to follow advice shows good test-retest reliability across two sessions (~0.73), behaving as a stable trait-like bias](advice-following-test-retest-reliability.md) — related

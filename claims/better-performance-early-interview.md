@@ -45,4 +45,4 @@ Discussion attributes to prior studies (cited references) the finding that "stud
 
 
 ## Related Claims
-- [Simulation-based education contributes to developing communication, interviewing and therapeutic engagement skills in undergraduate psychiatry](simulation-develops-clinical-skills-undergraduate-psychiatry.md) — related
+- [A small review reports better interviewing and communication among medical students after psychiatry simulation, based on two non-randomised studies](simulation-develops-clinical-skills-undergraduate-psychiatry.md) — related

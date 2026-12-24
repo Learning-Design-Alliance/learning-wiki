@@ -19,7 +19,7 @@ sources:
 # CREACT
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 2 claims (2 for) · 2 studies (2 causal), `q2` · 1 of 2 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 2 studies (2 causal), `q1`–`q2` · 1 of 2 report an effect size · 2 claims rest on one study
 
 ## Description
 CREACT is a five-step discussion-based teaching framework for creative thinking, developed by Sak and usable across lessons and topics.
@@ -28,7 +28,7 @@ CREACT is a five-step discussion-based teaching framework for creative thinking,
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [Twenty-three 5th graders' creativity scores rise after nine CREACT drawing-arts lessons in a one-group pretest-posttest study without a control group (effect size .71)](../claims/creact-improves-creative-thinking-drawing-arts.md) [+M]
+- [Twenty-three 5th graders' creativity scores rose after nine CREACT drawing-arts lessons in a one-group pretest-posttest study without a control group (eta squared .71)](../claims/creact-improves-creative-thinking-drawing-arts.md) [+W]
 - [CREACT groups outperformed control groups on all four TTCT subcomponents (fluency, flexibility, originality, elaboration)](../claims/creact-between-group-subcomponents-significant.md) [+M]
 
 ## Related Products and Programmes

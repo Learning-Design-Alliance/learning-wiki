@@ -41,7 +41,7 @@ Dual coding theory holds that cognition comprises verbal and nonverbal (imagery)
 
 - [Dual Coding Elucidation Improves Lexical Error Awareness](../claims/dual-coding-elucidation-improves-lexical-error-awareness.md) [+M]
 - [Dual Coding Lexical Effects Persist Four Weeks](../claims/dual-coding-lexical-effects-persist-four-weeks.md) [+M]
-- [Learning style (visual-verbal) shows no significant correlation with the effectiveness of pictorial elucidation for adolescent EFL learners](../claims/learning-style-no-correlation-pictorial-elucidation-effect.md) [-W]
+- [Among adolescent EFL learners who studied word pairs with pictures, visual-verbal learning style was not significantly correlated with test scores on correct word use](../claims/learning-style-no-correlation-pictorial-elucidation-effect.md) [-W]
 - [Adding relevant pictures or graphics to text improves learning from it, with a small pooled effect on reading comprehension, though whether dual coding explains the benefit is disputed](../claims/dual-coding-improves-learning.md) [+W]
 
 ## Related Theories

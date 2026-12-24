@@ -48,6 +48,6 @@ This is the editorial author's interpretive synthesis of Taylor et al. and Rowe 
 - [Limited placement exposure is perceived to contribute to underdeveloped therapeutic interpersonal skills and task-focused practice](limited-placement-underdeveloped-therapeutic-skills.md) — related
 - [High-fidelity manikins and virtual reality were the most common paediatric SBE modalities across the reviewed studies](high-fidelity-manikins-vr-most-common-modalities.md) — related
 - [VR-trained radiography students made significantly fewer patient positioning errors than physical-simulation-trained students](vr-simulation-fewer-positioning-errors.md) — related
-- [VR training produced more efficient radiography students with fewer errors and faster diagnostic imaging than traditional simulation training](vr-training-more-efficient-fewer-errors-radiography.md) — related
+- [An editorial reports a comparison study in which radiography students trained with VR made fewer errors and produced a diagnostic image faster than students trained with traditional simulation](vr-training-more-efficient-fewer-errors-radiography.md) — related
 - [Motion metrics alone cannot assess overall clinical competence in obstetric ultrasound](motion-metrics-insufficient-for-clinical-competence.md) — related
 - [Novice educators are described as relying on standard instructions and focusing on tasks rather than taking a holistic view of the patient, limiting their ability to individualize education](novice-educators-task-focus-rely-on-standard-instructions.md) — related

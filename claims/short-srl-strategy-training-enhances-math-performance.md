@@ -11,16 +11,16 @@ evidence_strength: moderate
 newest_evidence: 2016
 sources:
   - id: abdul-gafoor-k-2016
-    resource: "https://ijepr.org/"
-    title: "Abdul Gafoor. K., & Kurukkan, A. (2016). Self-Regulated Learning: A Motivational Approach for Learning Mathematics. International Journal of Education and Psychological Research, 5(3). https://ijepr.org/"
+    resource: "https://eric.ed.gov/?id=ED577702"
+    title: "Abdul Gafoor. K., & Kurukkan, A. (2016). Self-Regulated Learning: A Motivational Approach for Learning Mathematics. International Journal of Education and Psychological Research, 5(3). https://eric.ed.gov/?id=ED577702"
     author: "Abdul Gafoor. K., & Kurukkan, A."
     q: 2
     i: "?"
     kind: review
     rigour: 1
   - id: abdul-gafoor-k-2016-2
-    resource: "https://ijepr.org/"
-    title: "Abdul Gafoor. K., & Kurukkan, A. (2016). Self-Regulated Learning: A Motivational Approach for Learning Mathematics. International Journal of Education and Psychological Research, 5(3). https://ijepr.org/"
+    resource: "https://eric.ed.gov/?id=ED577702"
+    title: "Abdul Gafoor. K., & Kurukkan, A. (2016). Self-Regulated Learning: A Motivational Approach for Learning Mathematics. International Journal of Education and Psychological Research, 5(3). https://eric.ed.gov/?id=ED577702"
     author: "Abdul Gafoor. K., & Kurukkan, A."
     q: 2
     i: "?"
@@ -42,7 +42,7 @@ sources:
 
 ### Abdul Gafoor. K. 2016
 
-Abdul Gafoor. K., & Kurukkan, A. (2016). Self-Regulated Learning: A Motivational Approach for Learning Mathematics. International Journal of Education and Psychological Research, 5(3). https://ijepr.org/
+Abdul Gafoor. K., & Kurukkan, A. (2016). Self-Regulated Learning: A Motivational Approach for Learning Mathematics. International Journal of Education and Psychological Research, 5(3). https://eric.ed.gov/?id=ED577702
 
 `q2 · i? · the article prints no effect size for this finding` · `review · r1`
 
@@ -52,7 +52,7 @@ The review reports, citing Ramdass and Zimmerman (2008), that "It is possible to
 
 ### Abdul Gafoor. K. 2016 (2)
 
-Abdul Gafoor. K., & Kurukkan, A. (2016). Self-Regulated Learning: A Motivational Approach for Learning Mathematics. International Journal of Education and Psychological Research, 5(3). https://ijepr.org/
+Abdul Gafoor. K., & Kurukkan, A. (2016). Self-Regulated Learning: A Motivational Approach for Learning Mathematics. International Journal of Education and Psychological Research, 5(3). https://eric.ed.gov/?id=ED577702
 
 `q2 · i? · the article prints no effect size for this finding` · `review · r1`
 

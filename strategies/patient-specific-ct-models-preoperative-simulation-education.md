@@ -17,7 +17,7 @@ sources:
 # Use patient-specific CT-derived cardiac models for preoperative simulation, training, and patient education
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 2 studies (1 review, 1 design), `q2` · 0 of 2 report an effect size · 3 claims rest on one study
+> **Evidence** · 3 claims (3 for) · 2 studies (1 review, 1 design), `q1`–`q2` · 0 of 2 report an effect size · 3 claims rest on one study
 
 ## Description
 As future work, the authors propose obtaining clearer CT imaging of the mitral valve's chordae and leaflets to build patient-specific cardiac models enabling optimal preoperative simulation and training and helping educate patients, co-medical staff, and less experienced operators planning repairs of complicated diseases such as Barlow's disease. They frame this as important "in the era when the learning curve no longer becomes acceptable to patients, facilities, or the public."
@@ -42,7 +42,7 @@ As future work, the authors propose obtaining clearer CT imaging of the mitral v
 
 - [CT scans confirmed the 3D-printed cardiac replica's structure and valve positions were nearly the same as a human heart](../claims/ct-verification-of-3d-printed-cardiac-replica-shape.md) [+W]
 - [Four weeks of minimally invasive mitral valve simulation training reduced task completion time and raised skills scores for both students and residents](../claims/jebran-mimv-simulator-time-and-skills-gains.md) [+W]
-- [A 3-week high-fidelity mitral valve repair simulation program improved residents' scores on all 11 OSATS assessment points and reduced completion time](../claims/joyce-mvr-osats-improvement.md) [+W]
+- [Residents scored higher on all 11 points of a surgical skills assessment and worked faster after a 3-week mitral valve repair simulation program than before it](../claims/joyce-mvr-osats-improvement.md) [+W]
 
 ## Related Strategies
 

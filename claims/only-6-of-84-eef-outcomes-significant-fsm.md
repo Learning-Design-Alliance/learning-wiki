@@ -49,11 +49,12 @@ Re-analysis of raw data from 48 EEF-funded RCTs (84 outcomes), using an OLS mode
 
 ## Related Claims
 - [In the Chess in Schools trial, individualised treatment effects show 36% of FSM students benefited by at least 0.01 sd versus 27% of Non-FSM students, despite a null average effect](chess-ite-fsm-benefit-pattern.md) — a narrower finding that bears on this claim
-- [Mathematics effects on FSM pupils differed by outcome status: near-zero as primary outcome (0.01) and negative as secondary outcome (-0.07)](fsm-maths-primary-secondary-outcome-split.md) — a narrower finding that bears on this claim
+- [Pooled effects of EEF trials on the maths attainment of pupils on free school meals were near zero as a primary outcome (0.01) and slightly negative, but uncertain, as a secondary outcome (-0.07)](fsm-maths-primary-secondary-outcome-split.md) — a narrower finding that bears on this claim
 - [The trial found a statistically significant negative literacy impact for FSM-eligible pupils, treated with caution](pbl-negative-fsm-literacy-impact.md) — a narrower finding that bears on this claim
-- [Subgroup effects for FSM-eligible pupils were small and positive for mathematics (+0.09) and near zero for English (−0.03), with no security rating awarded](tutor-trust-fsm-subgroup-effects.md) — a narrower finding that bears on this claim
+- [Tutored pupils eligible for free school meals did not differ significantly from comparison pupils in GCSE mathematics (+0.09) or English (−0.03) in a non-randomised evaluation](tutor-trust-fsm-subgroup-effects.md) — a narrower finding that bears on this claim
 - [A year of Learning through REAL Projects had no clear impact on Year 7 pupils' literacy attainment](pbl-real-projects-no-literacy-impact.md) — a narrower finding that bears on this claim
 - [Mathematics Mastery showed a similar small non-significant effect for FSM-eligible pupils (+0.07)](maths-mastery-secondary-fsm-subgroup-effect.md) — a narrower finding that bears on this claim
 - [Passive dissemination showed no evidence of improving literacy attainment for the subgroup of pupils who have ever been eligible for free school meals](passive-dissemination-no-impact-everfsm-subgroup.md) — a narrower finding that bears on this claim
 - [Sub-group effect sizes for FSM-eligible pupils (+0.48) and boys only (+0.26) were larger but based on very small numbers and deemed not secure](rti-subgroup-effects-fsm-boys-not-secure.md) — a narrower finding that bears on this claim
 - [Breakfast club provision produced larger attainment improvements for pupils not eligible for free school meals than for FSM-eligible pupils, though effects were positive for both groups](breakfast-club-effects-larger-non-fsm.md) — a narrower finding that bears on this claim
+- [No reliable overall effect on the maths of pupils on free school meals was detected across 48 school trials](eef-interventions-fsm-maths-null-pooled.md) — related

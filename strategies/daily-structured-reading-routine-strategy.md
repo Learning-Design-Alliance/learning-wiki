@@ -46,7 +46,7 @@ The intervention ran five days a week for 45 minutes daily across a full school 
 - [A structured daily reading intervention improves quality of reading among second-grade pupils with learning disabilities](../claims/joy-of-reading-improves-reading-quality.md) [+W]
 - [A structured daily reading intervention increases book preference among second-grade pupils with learning disabilities](../claims/joy-of-reading-increases-book-preference.md) [+W]
 - [A structured daily reading intervention increases quantity of reading among second-grade pupils with learning disabilities](../claims/joy-of-reading-increases-reading-quantity.md) [+W]
-- [Story schema knowledge is acquired through continuous interaction with stories during a reading intervention](../claims/story-schema-acquired-through-intervention.md) [+W]
+- [Second graders with learning disabilities analysed and summarised stories better after a year of daily story reading than control classes did](../claims/story-schema-acquired-through-intervention.md) [+W]
 
 ## Related Strategies
 

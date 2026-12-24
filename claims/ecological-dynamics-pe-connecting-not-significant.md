@@ -47,6 +47,6 @@ The same 2 × 2 mixed-design ANOVA on Connecting scores found the "Group × Time
 
 ## Related Claims
 - [Players' perception of their coach's authentic leadership showed no significant training effect, with only a statistical trend toward decrease in the control group](player-authentic-leadership-perception-no-change.md) — related
-- [Students' question types shift from confusion-reporting toward procedural and task-oriented inquiry as tasks progress, though the session difference did not reach conventional significance](inquiry-types-shift-across-cs2-sessions.md) — related
+- [CS2 students' prompts to an AI assistant included more procedural and fewer verification questions in the second of two lab sessions, though the session difference did not reach conventional significance](inquiry-types-shift-across-cs2-sessions.md) — related
 - [Guidance, immediate feedback, and system-directed control showed unadjusted moderator signals that did not survive multiplicity adjustment, making them hypothesis-generating only](design-moderators-unadjusted-only-hypothesis-generating.md) — a broader claim this one bears on
 - [Widening (creative-thinking) scores held steady over nine weeks of ecological dynamics-based physical education but fell under prescriptive teaching, a significant difference in change](ecological-dynamics-pe-improves-widening-creativity.md) — related

@@ -17,7 +17,7 @@ sources:
 # Replace standardized test cutoffs with structured interviews and bridge master's programs in graduate admissions
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 9 claims (9 for) · 5 studies (4 associational, 1 review), `q2`–`q3` · 0 of 5 report an effect size · 9 claims rest on one study
+> **Evidence** · 9 claims (9 for) · 5 studies (4 associational, 1 review), `q2` · 0 of 5 report an effect size · 9 claims rest on one study
 
 ## Description
 The article recommends moving away from GRE cutoffs in graduate admissions, citing evidence that standardized tests are "better predictors of gender and color than professional success." It points to the Fisk-Vanderbilt program's use of a 30-minute interview instead of a GRE cutoff with over 80% retention, and to Cornell's policy since the late 1990s of ignoring low test scores when GPA and research credentials are outstanding. It also suggests programs connecting education levels could in time replace standardized tests.

@@ -47,5 +47,4 @@ Analysis of the 195-clinician test-retest sample against the criterion that effe
 
 ## Related Claims
 - [Post-training self-efficacy differed significantly between delivery modes within both cohorts: CVR exceeded CRP by 12% and TVR exceeded TRP by 7% (both P < 0.05)](post-training-se12-intergroup-differences.md) — related
-- [Survey items show good discrimination overall, but several items exhibit ceiling effects that limit measuring change over time](survey-item-discrimination-and-ceiling-effects.md) — a broader claim this one bears on
 - [Clinicians from departments that previously participated in the communication course reported higher self-efficacy than those that had not](se-12-trained-departments-higher-self-efficacy.md) — related

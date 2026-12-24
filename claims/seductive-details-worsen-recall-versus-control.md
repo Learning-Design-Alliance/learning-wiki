@@ -42,7 +42,7 @@ Online experiment with N = 248 randomly assigned to four conditions; ANCOVA comp
 > "For recall, participants in the control group significantly outperformed participants in the no-prompt condition, revealing a seductive details effect (see Fig. 2)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Some printed statistics do not agree: F(1,112) = 16.430 gives a partial eta squared of about .13, not .074; the transfer mediation estimate (b = 0.11) lies outside its own interval [-0.08, 0.04]; the abstract gives N = 247, the methods 248.
 
 ## Related Claims
 - [An irrelevance prompt eliminates the recall cost of seductive details, supporting the diversion explanation](irrelevance-prompt-eliminates-seductive-details-recall-cost.md) — related

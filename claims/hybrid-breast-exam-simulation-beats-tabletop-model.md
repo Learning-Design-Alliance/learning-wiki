@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Hybrid simulation of breast examination produces better lesion reporting and malignant-feature identification than traditional teaching
-description: Hybrid simulation of breast examination produces better lesion reporting and malignant-feature identification than traditional teaching
+title: "Medical students who practised breast examination in hybrid simulation did better at lesion reporting and malignant-feature identification than those who used a tabletop breast model"
+description: "Medical students who practised breast examination in hybrid simulation did better at lesion reporting and malignant-feature identification than those who used a tabletop breast model"
 id: hybrid-breast-exam-simulation-beats-tabletop-model
 status: review
 generated:
@@ -21,14 +21,14 @@ sources:
     rigour: 2
 ---
 
-# Hybrid simulation of breast examination produces better lesion reporting and malignant-feature identification than traditional teaching
+# Medical students who practised breast examination in hybrid simulation did better at lesion reporting and malignant-feature identification than those who used a tabletop breast model
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
 > **Currency** · newest study 2022 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Students trained with a standardized patient wearing a silicone breast simulator jacket were significantly better at lesion reporting, identification of malignant features and accurate location identification than students receiving traditional teaching. [→ McInerney Niall 2022](#mcinerney-niall-2022)
+`q2 i?` Students trained with a standardized patient wearing a silicone breast simulator jacket were significantly better at lesion reporting, identification of malignant features and accurate location identification than students who examined a standardized tabletop breast model. [→ McInerney Niall 2022](#mcinerney-niall-2022)
 
 ## Evidence
 

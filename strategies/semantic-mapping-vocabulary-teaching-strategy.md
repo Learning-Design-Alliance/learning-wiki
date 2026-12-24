@@ -43,7 +43,7 @@ The article recommends that EFL teachers teach vocabulary through semantic mappi
 - [Teaching vocabulary through semantic mapping significantly improves EFL learners' awareness of the evaluative and potency dimensions of deep vocabulary knowledge](../claims/semantic-mapping-improves-affective-dimension-awareness.md) [+W]
 - [Experimental-group learners show significantly higher awareness than control-group learners on both the potency and the evaluative dimensions in pairwise comparisons](../claims/pairwise-dimension-differences-favor-semantic-mapping.md) [+W]
 - [Teaching vocabulary through semantic mapping significantly improves EFL learners' overall vocabulary achievement compared with usual vocabulary instruction](../claims/semantic-mapping-improves-vocabulary-achievement.md) [+W]
-- [A semantic-mapping treatment produced a significantly larger vocabulary size than the control group at post-test in Turkish undergraduate EFL learners](../claims/semantic-mapping-treatment-larger-vocabulary-size-posttest.md) [+W]
+- [Turkish undergraduate EFL learners who practised semantic mapping for a semester had a larger vocabulary size at post-test than a comparison group](../claims/semantic-mapping-treatment-larger-vocabulary-size-posttest.md) [+W]
 
 ## Related Strategies
 

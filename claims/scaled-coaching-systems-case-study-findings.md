@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.54300/984.909"
     title: "Schachner, A., Yun, C., Melnick, H., & Barajas, J. (2024). Coaching at scale: A strategy for strengthening the early learning workforce. Learning Policy Institute. https://doi.org/10.54300/984.909"
     author: "Schachner, A., Yun, C., Melnick, H., & Barajas, J."
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: "?"
@@ -22,7 +22,7 @@ sources:
     resource: "https://doi.org/10.54300/984.909"
     title: "Schachner, A., Yun, C., Melnick, H., & Barajas, J. (2024). Coaching at scale: A strategy for strengthening the early learning workforce. Learning Policy Institute. https://doi.org/10.54300/984.909"
     author: "Schachner, A., Yun, C., Melnick, H., & Barajas, J."
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: "?"
@@ -30,7 +30,7 @@ sources:
     resource: "https://doi.org/10.54300/984.909"
     title: "Schachner, A., Yun, C., Melnick, H., & Barajas, J. (2024). Coaching at scale: A strategy for strengthening the early learning workforce. Learning Policy Institute. https://doi.org/10.54300/984.909"
     author: "Schachner, A., Yun, C., Melnick, H., & Barajas, J."
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: "?"
@@ -39,13 +39,13 @@ sources:
 # In five scaled early learning coaching systems, coach-to-site ratios averaged about 1 coach per 22 sites, dosage varied widely, and participants perceived benefits in educator satisfaction, practice, and program quality
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (3 entries) · qualitative `r?` · `q2`
+> **Evidence** · 1 study (3 entries) · qualitative `r?` · `q1`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Across the five studied systems, the average ratio of coaches to sites was approximately 1 coach for every 22 sites, regardless of primary coaching recipient. [→ Schachner 2024](#schachner-2024)
-`q2 i?` There was no standardized dosage model; frequency varied from multiple sessions per week to two sessions per year based on perceived need. [→ Schachner 2024 (2)](#schachner-2024-2)
-`q2 i?` Participants across all systems described perceived improvements in educator practice and program quality, including higher ratings on observational quality tools. [→ Schachner 2024 (3)](#schachner-2024-3)
+`q1 i?` Across the five studied systems, the average ratio of coaches to sites was approximately 1 coach for every 22 sites, regardless of primary coaching recipient. [→ Schachner 2024](#schachner-2024)
+`q1 i?` There was no standardized dosage model; frequency varied from multiple sessions per week to two sessions per year based on perceived need. [→ Schachner 2024 (2)](#schachner-2024-2)
+`q1 i?` Participants across all systems described perceived improvements in educator practice and program quality, including higher ratings on observational quality tools. [→ Schachner 2024 (3)](#schachner-2024-3)
 
 ## Evidence
 
@@ -53,7 +53,7 @@ sources:
 
 Schachner, A., Yun, C., Melnick, H., & Barajas, J. (2024). Coaching at scale: A strategy for strengthening the early learning workforce. Learning Policy Institute. https://doi.org/10.54300/984.909
 
-`q2 · i?` · `qualitative · r?`
+`q1 · i?` · `qualitative · r?`
 
 Cross-case synthesis of the five case studies (interviews, focus groups, observations) reports the average coach-to-site ratio as "approximately 1 coach for every 22 sites," with individual systems ranging from 1:17 to 1:29 in Table 2.
 
@@ -63,7 +63,7 @@ Cross-case synthesis of the five case studies (interviews, focus groups, observa
 
 Schachner, A., Yun, C., Melnick, H., & Barajas, J. (2024). Coaching at scale: A strategy for strengthening the early learning workforce. Learning Policy Institute. https://doi.org/10.54300/984.909
 
-`q2 · i?` · `qualitative · r?`
+`q1 · i?` · `qualitative · r?`
 
 The cross-case synthesis of coaching approaches found "no standardized model for the frequency and duration of coaching," with frequency based on perceived need and varying from multiple sessions per week to two sessions per year.
 
@@ -73,7 +73,7 @@ The cross-case synthesis of coaching approaches found "no standardized model for
 
 Schachner, A., Yun, C., Melnick, H., & Barajas, J. (2024). Coaching at scale: A strategy for strengthening the early learning workforce. Learning Policy Institute. https://doi.org/10.54300/984.909
 
-`q2 · i?` · `qualitative · r?`
+`q1 · i?` · `qualitative · r?`
 
 Qualitative case-study findings from interviews and focus groups: participants "described a perceived improvement in educator practice and, in turn, children's learning." Administrators also connected improvements to higher ratings on tools such as the Classroom Assessment Scoring System and Environment Rating Scales, attributing high ratings to coaching.
 

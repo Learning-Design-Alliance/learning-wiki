@@ -51,4 +51,4 @@ Quasi-experimental Deliberative Poll with a representative sample of 364 Danish 
 ## Related Claims
 - [Mutual understanding on the euro prevailed among participants in the Danish Deliberative Poll](deliberative-poll-mutual-understanding.md) — related
 - [Self-interest and domination appeared during the Danish Deliberative Poll's deliberative process](deliberative-poll-self-interest-domination.md) — related
-- [A university-wide Deliberative Democracy process enabled higher education stakeholders to integrate situated knowledge through structured dialogue to co-produce AAI-EdTech ethical principles](dd-co-production-situated-knowledge.md) — related
+- [Students, educators and leaders interviewed after a university deliberative democracy consultation described it as a structured dialogue that drew on their situated knowledge to co-produce ethical principles for AI and analytics in educational technology](dd-co-production-situated-knowledge.md) — related

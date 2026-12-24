@@ -48,7 +48,7 @@ Problems in the article itself, found on checking this page against it: Table 4 
 ## Related Claims
 - [A 12-session school-based social-emotional learning program reduces emotional dysregulation in female students with Specific Learning Disorders](sel-program-reduces-emotional-dysregulation-sld-female-students.md) — related
 - [SEL programs reduce disruptive behavior problems and emotional distress and foster prosocial behavior](sel-programs-reduce-behavior-problems-distress.md) — a broader claim this one bears on
-- [SEL interventions improve attitudes, self-regulation, behaviour, and academic performance across reported effect-size ranges](sel-interventions-improve-school-outcomes.md) — a broader claim this one bears on
+- [A review of meta-analyses links socio-emotional learning interventions with better attitudes, behaviour and academic performance, with effects from near zero to large](sel-interventions-improve-school-outcomes.md) — a broader claim this one bears on
 - [Social-emotional learning benefits persist at follow-up](sel-benefits-persist-follow-up.md) — a broader claim this one bears on
 - [Social and emotional learning programs promote competencies, reduce behavior problems, and improve engagement and achievement, with sustained longer-term benefits](sel-programs-improve-behavior-engagement-achievement.md) — a broader claim this one bears on
 - [SEL programs significantly improve SE skills, attitudes toward self and others, positive social behavior, conduct problems, and emotional problems (ES = 0.20–0.31) at post-intervention among Japanese children](japanese-sel-five-outcome-category-effects.md) — a broader claim this one bears on

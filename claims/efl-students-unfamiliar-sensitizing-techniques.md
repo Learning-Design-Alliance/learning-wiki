@@ -47,4 +47,3 @@ Needs-analysis questionnaire in the planning phase asked students about reading 
 
 ## Related Claims
 - [Needs analysis showed first-semester EFL students preferred familiar local topics, pictured texts, and 400-to-600-word passages](efl-needs-analysis-local-pictured-text-preferences.md) — related
-- [Reading experts, English practitioners, and students rated the local-content sensitizing reading textbook in the 'good' category](local-sensitizing-textbook-good-validation-ratings.md) — related

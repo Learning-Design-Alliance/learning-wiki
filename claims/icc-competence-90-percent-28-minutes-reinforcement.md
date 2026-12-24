@@ -45,5 +45,5 @@ In the 12-month observational simulation study, participants returned monthly un
 
 
 ## Related Claims
-- [Once competence in infant chest compression is achieved, the likelihood of retaining it at follow-up does not differ by how many months it took to achieve competence](icc-retention-independent-of-months-to-competence.md) — related
+- [Most healthcare students who reached infant chest compression competence retained it at follow-up, with no significant difference by how many months they took to reach it](icc-retention-independent-of-months-to-competence.md) — related
 - [Only 27% of students performed adequately on infant chest compressions immediately after two-hour pediatric BLS training](only-27-percent-pass-immediately-after-bls-training.md) — related

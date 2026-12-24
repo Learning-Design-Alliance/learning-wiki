@@ -65,7 +65,7 @@ In the same coded intervention data, "only 33.3% of the participating teachers s
 
 
 ## Related Claims
-- [Guiding support stimulated targeted interactions: teachers posted more messages to groups (14 vs 4) and performed more dashboard interventions than under mirroring](guiding-support-stimulated-targeted-group-interactions.md) — reports the opposite
+- [Six teachers posted more messages to groups (14 vs 4) and made more dashboard interventions with a guiding, alert-based dashboard than with a mirroring one](guiding-support-stimulated-targeted-group-interactions.md) — reports the opposite
 - [Teacher-facing dashboards that mirror or guide increase teacher awareness and targeted interventions during classroom orchestration](dashboard-conditions-increase-teacher-awareness-and-interventions.md) — a broader claim this one bears on
 - [Guiding dashboard support enabled teachers to perform more orchestration actions, more targeted interactions, and more class announcements than mirroring support](guiding-support-more-orchestration-actions-than-mirroring.md) — reports the opposite
 - [A mirroring dashboard shifts teacher attention toward epistemic over social aspects of learning, while a guiding dashboard divides interventions more equally](mirroring-versus-guiding-dashboard-attention-balance.md) — related

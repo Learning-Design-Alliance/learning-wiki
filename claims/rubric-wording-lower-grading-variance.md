@@ -70,7 +70,7 @@ Outcome of the rubric-revision intervention in the online class. The paper repor
 | [Kulkarni 2015](https://doi.org/10.1007/978-3-319-06823-7_9) | q2 · associational · r? | i? | this claim |
 | [Iwatani 2021](https://doi.org/10.51388/20.500.12265/112) | q2 · design · r2 | i? | [Trained scorers applied the historical thinking skills rubrics with good overall inter-rat](hts-rubrics-good-inter-rater-consistency.md) (qualifies); [Two rubric dimensions (claims and evidence, comparison) showed low inter-scorer consistenc](hts-rubrics-low-consistency-claims-evidence-comparison.md) (qualifies) |
 | Perry 2019 | q2 · qualitative · r? | i? | [The VCP rubric was difficult for teams to use because it lacked standardized calibration a](vcp-rubric-lacked-calibration-and-clarity.md) (supports) |
-| [Sean Savage 2026](https://doi.org/10.48550/arxiv.2608.06200) | q2 · design · r2 | i? | [Systems Thinking Practices is the hardest CT construct to code reliably for both human rat](stp-low-reliability-complex-construct.md) (supports) |
+| [Sean Savage 2026](https://doi.org/10.48550/arxiv.2608.06200) | q2 · design · r2 | i? | [Systems Thinking Practices was the hardest computational thinking construct to code reliably for both human raters and the LLM, and the authors call for more explicitly operationalized rubrics](stp-low-reliability-complex-construct.md) (supports) |
 <!-- synthesis:end -->
 
 ## Discussion
@@ -81,6 +81,6 @@ Outcome of the rubric-revision intervention in the online class. The paper repor
 - [K-12 students across five schools valued CyberScholar's detailed, specific, rubric-aligned feedback as helpful for identifying areas to revise](students-value-detailed-rubric-aligned-genai-feedback.md) — related
 - [Two rubric dimensions (claims and evidence, comparison) showed low inter-scorer consistency in the pilot](hts-rubrics-low-consistency-claims-evidence-comparison.md) — related
 - [Trained scorers applied the historical thinking skills rubrics with good overall inter-rater consistency](hts-rubrics-good-inter-rater-consistency.md) — related
-- [Systems Thinking Practices is the hardest CT construct to code reliably for both human raters and the LLM, requiring more explicitly operationalized rubrics](stp-low-reliability-complex-construct.md) — related
+- [Systems Thinking Practices was the hardest computational thinking construct to code reliably for both human raters and the LLM, and the authors call for more explicitly operationalized rubrics](stp-low-reliability-complex-construct.md) — related
 - [The VCP rubric was difficult for teams to use because it lacked standardized calibration and its process and content categories were unclear](vcp-rubric-lacked-calibration-and-clarity.md) — related
 - [Applying the six-construct AI literacy framework, the teams showed relative literacy levels from high (Concept) to low (Content), with Create low or absent across all teams](genai-literacy-levels-rated-per-team.md) — related

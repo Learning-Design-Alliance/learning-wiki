@@ -48,7 +48,7 @@ Same cluster-randomised trial, competency assessed one-month post-teaching with 
 - [Blended learning is no more effective than didactic learning at increasing medical students' EBM competency as measured by the Berlin Questionnaire](bl-vs-dl-no-competency-difference-berlin.md) — related
 - [Game-based blended learning produces higher post-intervention total EBM competency scores than traditional lecture after covariate adjustment](game-based-blended-learning-superior-ebm-competency.md) — related
 - [Intervention group achieved significantly higher post-intervention total EBM scores than control group (13.11 vs 10.12)](intervention-group-higher-post-test-total-ebm.md) — related
-- [Advantage of game-based blended learning increases with cognitive complexity of EBM tasks, with no significant difference for question formulation](effect-size-gradient-ebm-task-complexity.md) — related
+- [Medical students taught evidence-based medicine with puzzle-based blended learning outscored lecture students on searching, appraising and applying evidence, but not on formulating questions](effect-size-gradient-ebm-task-complexity.md) — related
 - [EBM competency does not differ significantly between medical students taught via blended learning versus face-to-face delivery](bl-f2f-no-significant-ebm-competency-difference.md) — related
 - [Blended learning students report significantly higher self-efficacy, attitudes and behaviour toward EBM than didactic learning students](bl-higher-self-efficacy-attitudes-behaviour.md) — related
 - [Blended-learning students reported higher self-perceived critical appraisal competence and greater satisfaction with the EBM course than didactic students](blended-higher-self-perceived-appraisal-satisfaction.md) — related

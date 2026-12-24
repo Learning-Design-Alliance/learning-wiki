@@ -50,7 +50,7 @@ Attention Difficulties Model from the daily-diary study (N = 57), marginal R2 = 
 - [Leisure-time physical activity, but not PA breaks, is positively associated with daily psychological detachment from studying](ltpa-daily-psychological-detachment.md) — related
 - [Both PA breaks and leisure-time physical activity are positively associated with daily perceived study ability](pa-breaks-ltpa-study-ability.md) — related
 - [A 10-minute run break midway through a lecture improves objectively measured visual attention in university students](cmb-run-improves-visual-attention.md) — related
-- [Classroom physical activity increases children's on-task behaviour, with no consistent gain on attention or other cognitive tests](classroom-physical-activity-improves-attention.md) — related
+- [Classroom physical activity increases children's on-task behaviour, with mixed results on attention and other cognitive tests](classroom-physical-activity-improves-attention.md) — related
 - [In most reviewed studies (16 of 20), attention and/or on-task behavior was significantly better after classroom-based physical activity in students aged 7–16](cbpa-improves-attention-on-task-schoolchildren.md) — related
 - [Dose-response evidence suggests 10-minute active breaks, moderate intensity, and twice-daily frequency favour academic-related outcomes](active-break-dose-response-academic-outcomes.md) — related
 - [Evidence on selective attention from classroom physical activity breaks is inconclusive, with one study reporting a negative effect](pa-breaks-selective-attention-inconclusive.md) — related

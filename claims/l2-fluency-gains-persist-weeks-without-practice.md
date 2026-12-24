@@ -9,13 +9,12 @@ generated:
   at: 2026-09-03
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-12-05
 sources:
   - id: zingaretti-et-al-2026
     resource: "https://doi.org/10.22599/jesla.152"
     title: "Zingaretti, M., Spelorzi, R., Sohanpaul, T. K., & Sorace, A. (2026). The Linguistic and Cognitive Effects of a One-Week Online Italian Language Course: A Pilot Study. *Journal of the European Second Language Association, 10*(1), 32–47. [doi:10.22599/jesla.152](https://doi.org/10.22599/jesla.152)"
     author: "Zingaretti, M., Spelorzi, R., Sohanpaul, T. K., & Sorace, A."
-    q: 2
+    q: 1
     i: "?"
     n: 18
     kind: causal
@@ -25,19 +24,19 @@ sources:
 # Gains from a one-week intensive second-language course held at a three-week follow-up with no structured practice afterwards, in a single-group pilot.
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q2` · n=18
-> **Currency** · newest study 2026 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Evidence** · 1 study · causal `r1` · `q1` · n=18
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 A pilot study, and three weeks is not months — but the gain held almost exactly, which is a
 different result from decaying slowly.
 
 ## Subclaims
 
-`q2 i?` Verbal fluency in Italian improved by 17.17 words immediately after a one-week intensive course (p < .001) and stood 17.11 words above baseline at a three-week follow-up (p < .001). No structured practice was run after the course; the study does not report whether participants practised on their own in the interval. [→ Zingaretti et al. 2026](#zingaretti-et-al-2026)
+`q1 i?` Verbal fluency in Italian improved by 17.17 words immediately after a one-week intensive course (p < .001) and stood 17.11 words above baseline at a three-week follow-up (p < .001). No structured practice was run after the course; the study does not report whether participants practised on their own in the interval. [→ Zingaretti et al. 2026](#zingaretti-et-al-2026)
 
-`q2 i?` Selective attention also improved (+13.33 points post-course, p = .005; +12.22 at follow-up, p = .010), while first-language English fluency was unchanged throughout. With no control group, the authors argue that the selective pattern of effects tells against simple regression to the mean; it does not rule out a retest effect. [→ Zingaretti et al. 2026](#zingaretti-et-al-2026)
+`q1 i?` Selective attention also improved (+13.33 points post-course, p = .005; +12.22 at follow-up, p = .010), while first-language English fluency was unchanged throughout. With no control group, the authors argue that the selective pattern of effects tells against simple regression to the mean; it does not rule out a retest effect. [→ Zingaretti et al. 2026](#zingaretti-et-al-2026)
 
-`q2 i?` Proficiency varied widely across the 18 participants (13 second-year and 5 third-year students on UK Italian programmes): LexITA 28–78, M = 47.33, SD = 12.98. [→ Zingaretti et al. 2026](#zingaretti-et-al-2026)
+`q1 i?` Proficiency varied widely across the 18 participants (13 second-year and 5 third-year students on UK Italian programmes): LexITA 28–78, M = 47.33, SD = 12.98. [→ Zingaretti et al. 2026](#zingaretti-et-al-2026)
 
 ## Evidence
 
@@ -45,7 +44,7 @@ different result from decaying slowly.
 
 Zingaretti, M., Spelorzi, R., Sohanpaul, T. K., & Sorace, A. (2026). The Linguistic and Cognitive Effects of a One-Week Online Italian Language Course: A Pilot Study. *Journal of the European Second Language Association, 10*(1), 32–47. [doi:10.22599/jesla.152](https://doi.org/10.22599/jesla.152)
 
-`q2 · single-group pre/post/follow-up pilot study, no control group` · `i? · +17.17 words, p < .001, retained at three weeks; no standardised effect size printed` · `n=18` · `causal · r1`
+`q1 · single-group pre/post/follow-up pilot study, no control group` · `i? · +17.17 words, p < .001, retained at three weeks; no standardised effect size printed` · `n=18` · `causal · r1`
 
 18 UK undergraduates (L1 English, Italian their only L2, mean age 19.3) took a one-week intensive online Italian course of roughly 21 hours. Verbal fluency and selective attention were measured before, immediately after, and three weeks later. No structured practice was run after the course. Both gains persisted; L1 fluency did not move. The authors describe the study as a pilot, and there is no control group, so the design supports "the gain persisted" more strongly than it supports "the course caused it".
 
@@ -76,7 +75,7 @@ Nothing here says where retention falls off.
 - [Spacing Improves Long Term Retention](spaced-practice-improves-retention.md) — how to schedule practice, as against what to assume when it lapses
 - [Retrieval Practice Improves Transfer](retrieval-practice-improves-transfer.md) — the practice mechanism whose absence this claim is about
 - [A learner's first language predicts L2 phoneme perception more strongly than their proficiency level does](l1-predicts-l2-phoneme-perception-more-than-proficiency.md) — also finds a nominal level to be a poor description of an individual
-- [Three weeks of explicit language-focused strategy instruction produced no significant word-problem gain in this study](explicit-strategy-instruction-no-significant-gain.md) — related
+- [One fourth-grade class made no significant gain on word problems after three weeks of explicit, language-focused strategy instruction](explicit-strategy-instruction-no-significant-gain.md) — related
 - [Newly arrived migrant children taught Italian through games showed larger vocabulary gains than traditionally taught peers on a vocabulary checklist inventory, not a direct test.](game-based-practice-outperforms-traditional-l2-vocabulary-instruction.md) — related
 - [Retrieval practice improves long-term retention](retrieval-practice-improves-retention.md) — a broader claim this one bears on
 - [Final-test reading comprehension after retrieval practice does not differ significantly between an immediate test and a test delayed by three weeks](retrieval-practice-reading-comprehension-no-significant-retention-interval-difference.md) — related
@@ -85,15 +84,15 @@ Nothing here says where retention falls off.
 - [A 2010 teacher guide reports, citing Postovsky (1974, 1975), that delaying oral production and emphasising aural comprehension early in EFL instruction gives better results than intensive oral practice](listening-first-outperforms-intensive-oral-practice.md) — related
 - [Task rehearsal improves fluency and complexity on the repeated task but does not transfer to a new task of the same type](task-repetition-fluency-complexity-same-task-only.md) — related
 - [Distributed practice benefits L2 learning, and one review argues that spreading it over years can be worse than over months](distributed-practice-limits-l2.md) — related
-- [Repeated listening improves oral reading fluency in second-grade students, with Listening Only outgaining Reading While Listening and Reading Only](repeated-listening-improves-oral-reading-fluency.md) — related
+- [In one seven-week study of 75 second graders, the Listening Only group gained more in oral reading fluency than the Reading Only and Reading While Listening groups](repeated-listening-improves-oral-reading-fluency.md) — related
 - [Structured repetition gains in fluency depend on repeating the same task](structured-repetition-fluency-task-specific.md) — reports the opposite
 - [FRAC and combined intervention advantages transferred to a new writing task and were retained after AI support was withdrawn](frac-transfer-retention-after-ai-removal.md) — related
 - [Immediate task success does not establish learning that persists without AI support](immediate-performance-not-evidence-of-independent-learning.md) — related
 - [Vocabulary knowledge gained through extensive reading showed little decay on a three-month delayed posttest, with relative gains ranging from 21.05% (low-level) to 59.01% (high-level)](little-decay-three-month-delayed-posttest-extensive-reading.md) — a narrower finding that bears on this claim
 - [AI-mediated language instruction produces significantly greater English learning achievement gains than traditional instruction among EFL learners](ai-instruction-greater-efl-achievement-gains.md) — related
-- [Performance on practiced reasoning items and on transfer items continued to improve after 3-week and 9-month delays](ct-performance-improves-further-after-delay.md) — related
+- [Scores on practiced and transfer reasoning items were higher 9 months after critical-thinking instruction than 3 weeks after, though courses taken in between may explain the rise](ct-performance-improves-further-after-delay.md) — related
 - [Spaced retrieval practice (successive relearning) produced multi-year retention of foreign language vocabulary in adults, as reported by the review](spaced-retrieval-multiyear-vocabulary-retention.md) — related
-- [Short-term creativity interventions can be effective in changing creativity positively](short-term-interventions-change-creativity.md) — a narrower finding that bears on this claim
+- [Fifth graders' creativity scores were higher after a three-week programme than before it, which the authors take as support for short-term creativity interventions, though there was no control group](short-term-interventions-change-creativity.md) — a narrower finding that bears on this claim
 - [Grade 2 intervention effects persist in the medium term while grade 8 effects fade out and become non-significant](grade2-effects-persist-grade8-fade-out.md) — related
 - [High-presence dual-context learners showed 92% one-week retention versus 76% for single-context learners, with no group difference among low-presence participants](high-presence-dual-context-one-week-retention.md) — related
 - [The number of new words learned during the evaluation month was roughly equivalent to a typical prior month](new-vocabulary-learning-equivalent-to-prior-month.md) — related
@@ -101,7 +100,7 @@ Nothing here says where retention falls off.
 - [Across the synthesized corpus, 34 studies reported affective gains while 17 found statistically significant listening or fluency improvements and 21 reported no fluency outcomes](fluency-outcomes-uneven-reporting.md) — related
 - [Active listening training produced a significantly larger vocabulary gain than traditional listening practice in fourth-grade students over eight weeks](active-listening-training-vocabulary-gain.md) — related
 - [The keyword method group significantly outperformed the traditional group on a delayed recall posttest three weeks later](keyword-method-delayed-recall-advantage.md) — a narrower finding that bears on this claim
-- [Both groups lost a statistically significant number of learnt words between the immediate post-test and the delayed test ten days later](vocabulary-loss-delayed-post-test-both-groups.md) — reports the opposite
+- [Learners in both a digital-kitchen group and an ordinary-kitchen group scored significantly lower on a vocabulary test ten days after a cooking lesson than immediately after it](vocabulary-loss-delayed-post-test-both-groups.md) — reports the opposite
 - [Beginning-level Malaysian secondary school students' language proficiency scores were significantly higher at post-test than pre-test after an intensive English program, in a single-group pre-post study with no comparison group](findings-contradict-brown-elementary-learners-claim.md) — related
 - [Pronunciation scores rose from pre-test to delayed post-test four weeks after Audio Articulation Method instruction, in one single-group pre-post study](aam-gains-persist-delayed-posttest.md) — related
 - [Learning advantages of AI-assisted peer teaching persist at 3-month follow-up](ai-assisted-peer-teaching-retention-3-month.md) — related

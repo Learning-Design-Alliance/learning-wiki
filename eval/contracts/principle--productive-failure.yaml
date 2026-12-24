@@ -329,7 +329,7 @@ actions:
         explicitly
     evidence:
     - claim: ps-i-fosters-learning-only-with-contrasting-cases-or-student-solutions
-      marker: +W
+      marker: ~W
       anchor: Fitting the design to a situation
       contrast: descriptive
       scope:

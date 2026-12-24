@@ -54,7 +54,7 @@ Correlational analysis over two years of conceptual physics courses relating pre
 - [When the γ-process (associative interaction of correct and incorrect knowledge) is considered, the normalized gain correlates positively with pretest score](gamma-process-positive-gain-pretest-correlation.md) — related
 - [Hake's survey found interactive-engagement courses achieved average normalized gains about two standard deviations greater than traditional courses, with overall gain–pretest correlation of +0.02](hake-ie-gains-two-sd-greater.md) — related
 - [High-ability students' learning behaves as a dominant α-process even at low pretest scores, while average-ability students show more γ-process behavior](high-ability-alpha-dominant-low-pretest.md) — related
-- [Prior Knowledge Determines New Learning](prior-knowledge-determines-new-learning.md) — reports the opposite
+- [Learners who know more beforehand tend to know more afterwards, but on average prior knowledge barely predicts how much they gain, and this varies widely](prior-knowledge-determines-new-learning.md) — reports the opposite
 - [In physics-based courses for non-science majors taught with active-engagement pedagogy, normalized gains were 0.38–0.42 on content tests but 0.06 on a scientific-reasoning test](reformed-pedagogy-content-gains-but-no-reasoning-gains.md) — related
 - [Medical students who reported listening to more than half of six AI revision podcasts gained more from pre-test to post-test, after adjusting for baseline score and centre](podcast-dose-response-learning-gain.md) — related
 - [Non-STEM majors in conceptual physics and astronomy courses score significantly lower pre-instruction on the LCTSR than STEM majors](non-stem-lower-lctsr-pre-scores-than-stem.md) — related

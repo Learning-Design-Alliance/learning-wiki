@@ -48,8 +48,8 @@ Experiment 1: printed text with spoken narration "also failed to significantly a
 - [Expressive Talking Head No Gain Over Voice Tutoring Dialog](expressive-talking-head-no-gain-over-voice-tutoring-dialog.md)
 - [In one middle-school quasi-experiment, adding written text to spoken narration makes no significant difference to achievement with either abstract or concrete animation](redundancy-effect-not-significant-middle-school.md) — possibly the same claim (merge candidate)
 - [On-screen text that duplicates the narration of a diagram can hurt learning, but spoken–written redundancy is not harmful on average and helps over spoken-only presentation in some conditions](redundancy-hurts-learning.md) — reports the opposite
-- [Redundancy principle: animation plus narration beats animation, narration, and on-screen text for transfer](redundancy-principle-mayer-2008.md) — reports the opposite
+- [In Mayer's five experiments, animation with narration beat animation with narration and on-screen text for transfer](redundancy-principle-mayer-2008.md) — reports the opposite
 - [Presenting words as spoken narration rather than on-screen text alongside graphics improves learning](modality-effect-narration-over-text.md) — related
 - [Adding redundant onscreen text shifts visual attention from animation to text, and higher-germane-load students dwell longer on the animation](dwell-time-on-animation-sensitive-to-ecl-and-gcl.md) — related
 - [Modality principle: graphics with spoken text beat graphics with printed text for transfer](modality-principle-mayer-2008.md) — related
-- [Spoken text modality does not significantly differ from signaled written text modality, or from signaled written plus spoken text, for either abstract or concrete animation](spoken-versus-signaled-written-null.md) — related
+- [In one middle-school quasi-experiment, spoken text did not differ reliably from signaled written text, or from signaled written plus spoken text, with either abstract or concrete animation](spoken-versus-signaled-written-null.md) — related

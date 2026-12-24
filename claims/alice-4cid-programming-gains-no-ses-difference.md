@@ -69,4 +69,4 @@ Planned contrasts between the two groups in the same ANCOVA of the post-interven
 
 ## Related Claims
 - [School socioeconomic advantage buffers low-polygenic-score students from dropping out of math: the PGS-by-school-SES interaction on persistence is significant and negative](advantaged-schools-buffer-low-pgs-math-dropout.md) — related
-- [After the Alice/4C-ID treatment, logical reasoning (ECDL) improved significantly in the control group but not in the experimental group](ecdl-logical-reasoning-change-mixed-groups.md) — related
+- [After an Alice and 4C-ID programming course, logical reasoning scores rose significantly in one class but not in a smaller class of very low socioeconomic status](ecdl-logical-reasoning-change-mixed-groups.md) — related

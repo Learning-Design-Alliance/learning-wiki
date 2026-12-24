@@ -47,8 +47,8 @@ This is the program description's stated long-term outcome, not a measured resul
 
 ## Related Claims
 - [IMSE's OG+ improves early literacy outcomes in grades K–3, with effect sizes of +0.33 and +0.21 across two quasi-experimental studies](imse-og-plus-improves-early-literacy.md) — related
-- [High dosage tutoring can produce accelerated academic growth for academically at-risk students if implemented effectively and at proper scale](high-dosage-tutoring-accelerated-growth-at-risk.md) — a broader claim this one bears on
+- [High dosage tutoring can raise test scores for academically at-risk students, but its effectiveness when run at scale is not yet known](high-dosage-tutoring-accelerated-growth-at-risk.md) — a broader claim this one bears on
 - [Air Reading tutoring significantly improved NWEA MAP reading scores in a randomized study of grade 1-6 students (effect size +0.12)](air-reading-rct-texas-map-effect.md) — related
-- [Screening assessment benchmarks indicating significant risk shift up and down on the MCAS scale within and across grades, so students with the same skills may be classified differently at different times](benchmark-cut-scores-shift-on-mcas-scale.md) — related
+- [Some literacy screening benchmarks for significant risk shift up or down on the MCAS scale within and across grades, so students with the same skills may be classified differently at different times](benchmark-cut-scores-shift-on-mcas-scale.md) — related
 - [A greater percentage of KITS children than services-as-usual children moved into the low-risk category for reading difficulties on DIBELS and CAPT benchmarks over the summer.](kits-benchmark-risk-category-shifts.md) — related
 - [Increases in individual and school-wide supports are associated with DIBELS benchmark improvements in elementary schools, but not significantly in mutually controlled models](supports-dibels-benchmark-association.md) — related

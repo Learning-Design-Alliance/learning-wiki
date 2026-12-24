@@ -47,4 +47,4 @@ GEE analysis of self-efficacy trajectories in the 151-nurse study. Group × Disc
 ## Related Claims
 - [GEE analysis shows the flipped classroom group's posttest knowledge improvement exceeds the control group's by 11.98 points](gee-knowledge-improvement-flipped-exceeds-control.md) — related
 - [Both flipped classroom and traditional instruction groups improve EBN knowledge and self-efficacy after training, with scores declining by one month](both-groups-improve-then-decline-ebn.md) — related
-- [The flipped classroom advantage in EBN knowledge disappears by one month after the course](flipped-classroom-knowledge-advantage-fades-one-month.md) — related
+- [Nurses taught evidence-based nursing in a flipped classroom scored higher on knowledge than a lecture group right after the course, but not one month later](flipped-classroom-knowledge-advantage-fades-one-month.md) — related

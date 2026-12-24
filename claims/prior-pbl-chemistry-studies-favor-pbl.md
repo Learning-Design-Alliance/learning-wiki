@@ -45,7 +45,7 @@ Narrative literature review in the discussion attributing favorable PBL findings
 
 
 ## Related Claims
-- [PBL produced significantly higher mixtures achievement than teacher-centered traditional instruction in 10th-grade chemistry](pbl-beats-traditional-mixtures-achievement.md) — a narrower finding that bears on this claim
+- [A 10th-grade chemistry class taught mixtures with problem-based learning scored higher on the achievement test than a class taught by teacher-centered traditional instruction](pbl-beats-traditional-mixtures-achievement.md) — a narrower finding that bears on this claim
 - [Ninth-grade students taught Newton's Laws through project-based learning game techniques scored significantly higher on a concept achievement post-test than students taught by traditional methods](pbl-game-techniques-higher-physics-posttest.md) — a narrower finding that bears on this claim
 - [PBL is applicable to the gases subject of the 9th-grade chemistry course in a high school setting](pbl-applicability-gases-chemistry.md) — a narrower finding that bears on this claim
 - [Problem-based learning raised 9th-grade chemistry achievement on the gases unit relative to conventional instruction](pbl-gases-achievement-gain.md) — a narrower finding that bears on this claim

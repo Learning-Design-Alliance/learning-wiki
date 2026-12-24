@@ -46,8 +46,8 @@ Qualitative comparison of three researchers' studies all using ISIs and retentio
 
 ## Related Claims
 - [Expanding interstudy intervals led to better recall than fixed intervals, but conclusions are tentative](expanding-isis-better-than-fixed-tentative.md) — possibly the same claim (merge candidate)
-- [The authors' findings add to evidence that expanding-interval schedules are not more effective than fixed-interval schedules of practice](expanding-not-better-than-fixed-interval.md) — reports the opposite
+- [An expanding retrieval schedule (1-5-9) gave no better final recall of word pairs than a fixed schedule (5-5-5) with the same number of trials](expanding-not-better-than-fixed-interval.md) — reports the opposite
 - [Prior research indicates expanding-interval spaced schedules yield better retention than contracting or fixed intervals, and any spaced repetition outperforms massed learning](expanding-schedules-better-retention-than-fixed.md) — related
-- [The effectiveness of dropout schedules depends critically on the length of the interval between presentations of an item](dropout-effectiveness-depends-on-interval.md) — related
+- [The effectiveness of dropout retrieval schedules may depend on the interval between presentations of an item: a 23-item initial interval matched conventional recall in fewer trials, a 5-item interval lowered recall](dropout-effectiveness-depends-on-interval.md) — related
 - [Expanding and uniform spacing schedules of retrieval practice do not differ significantly in final retention (g = 0.034)](expanding-versus-uniform-retrieval-no-difference.md) — reports the opposite
 - [Expanding spaced schedule not significantly more effective than intensive schedule for collocation learning](spacing-no-advantage-collocations.md) — related

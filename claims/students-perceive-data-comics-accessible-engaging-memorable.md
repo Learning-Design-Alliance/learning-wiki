@@ -48,4 +48,4 @@ Thematic analysis of open-ended perception questions (Study Part 4) from all 60 
 ## Related Claims
 - [University students achieved a significantly higher correct rate answering data questions with data comics than with conventional visualisations](data-comics-higher-correct-rate-than-conventional-visualisations.md) — related
 - [Data comics outperformed conventional visualisations on both information retrieval and comprehension tasks, with the largest gains in comprehension, particularly multiple-insight questions](data-comics-largest-gains-comprehension-tasks.md) — related
-- [Two-thirds of students reported limitations of data comics: information overload, limited generalisability, design-dependence, and oversimplification](data-comics-perceived-limitations-overload-design-dependence.md) — related
+- [In a study of 60 university students, 36 reported limitations of data comics: information overload, limited generalisability, design-dependence, and oversimplification](data-comics-perceived-limitations-overload-design-dependence.md) — related

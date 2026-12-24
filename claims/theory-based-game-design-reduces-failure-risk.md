@@ -47,7 +47,7 @@ This is the authors' theoretical argument stated in the abstract, not a tested r
 ## Related Claims
 - [The authors' review of standalone educational games found they are not always based on sound educational principles and theories](standalone-educational-games-not-always-theory-based.md) — a narrower finding that bears on this claim
 - [Entertainment value of simulation games did not moderate learning relative to comparison instruction](entertainment-value-does-not-moderate-simulation-game-learning.md) — reports the opposite
-- [Current serious games give all learners the same unregulated scaffolding, which the authors argue contradicts the notion of scaffolding](blanket-scaffolding-in-serious-games-contradicts-scaffolding-notion.md) — a narrower finding that bears on this claim
+- [Serious games used in classrooms tend to give every learner the same scaffolding; a 2013 conceptual paper argues that this contradicts the notion of scaffolding and that support should fade to fit each learner](blanket-scaffolding-in-serious-games-contradicts-scaffolding-notion.md) — a narrower finding that bears on this claim
 - [Cognitive Load Theory lacks a motivational focus, which becomes problematic when interpreting interventions that foster effortful learning strategies](clt-motivation-gap.md) — related
 - [mGBL makes more sense for teaching lower-level enabling content than complex performances that mix multiple learning domains](mgbl-suits-lower-level-enabling-content.md) — related
 - [Barach argues game-based learning needs more pedagogical rigor, scaffolding integration, and learner accountability through design](need-pedagogical-rigor-learning-games.md) — related

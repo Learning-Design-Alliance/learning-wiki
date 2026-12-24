@@ -53,5 +53,5 @@ Teacher and administrator survey data from the year-two REACH brief. "Eighty-six
 - [REACH observations consumed substantial administrator time—about six hours per observation cycle and roughly two to three full weeks per year](observation-workload-administrator-time.md) — related
 - [Most teachers and administrators report that the REACH observation process supports teacher professional growth and improved instructional conversations](reach-observation-process-supports-growth.md) — related
 - [Principals and teachers report needing more support in areas such as analyzing student data and using assessments to measure growth](educator-capacity-support-needs-tpe.md) — related
-- [Trusting teacher-evaluator relationships lessened evaluation anxiety and encouraged teachers to welcome and use REACH feedback](trusting-teacher-evaluator-relationships-reduce-anxiety.md) — related
+- [Teachers who trusted their evaluators reported less anxiety about evaluation and were more open to using the feedback from it](trusting-teacher-evaluator-relationships-reduce-anxiety.md) — related
 - [Majorities of teachers and evaluators question the effort required by REACH, saying it takes more effort than the results are worth](reach-effort-questioned-more-effort-than-results-worth.md) — related

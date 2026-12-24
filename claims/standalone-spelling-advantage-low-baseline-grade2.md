@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2017
 sources:
   - id: foorman-2017
-    resource: "http://ies.ed.gov/ncee/edlabs"
-    title: "Foorman, B., Herrera, S., Dombek, J., Schatschneider, C., & Petscher, Y. (2017). The relative effectiveness of two approaches to early literacy intervention in grades K–2 (REL 2017–251). Washington, DC: U.S. Department of Education, Institute of Education Sciences, National Center for Education Evaluation and Regional Assistance, Regional Educational Laboratory Southeast. http://ies.ed.gov/ncee/edlabs"
+    resource: "https://eric.ed.gov/?id=ED572933"
+    title: "Foorman, B., Herrera, S., Dombek, J., Schatschneider, C., & Petscher, Y. (2017). The relative effectiveness of two approaches to early literacy intervention in grades K–2 (REL 2017–251). Washington, DC: U.S. Department of Education, Institute of Education Sciences, National Center for Education Evaluation and Regional Assistance, Regional Educational Laboratory Southeast. https://eric.ed.gov/?id=ED572933"
     author: "Foorman, B., Herrera, S., Dombek, J., Schatschneider, C., & Petscher, Y."
     q: 3
     i: 1
@@ -33,7 +33,7 @@ sources:
 
 ### Foorman 2017
 
-Foorman, B., Herrera, S., Dombek, J., Schatschneider, C., & Petscher, Y. (2017). The relative effectiveness of two approaches to early literacy intervention in grades K–2 (REL 2017–251). Washington, DC: U.S. Department of Education, Institute of Education Sciences, National Center for Education Evaluation and Regional Assistance, Regional Educational Laboratory Southeast. http://ies.ed.gov/ncee/edlabs
+Foorman, B., Herrera, S., Dombek, J., Schatschneider, C., & Petscher, Y. (2017). The relative effectiveness of two approaches to early literacy intervention in grades K–2 (REL 2017–251). Washington, DC: U.S. Department of Education, Institute of Education Sciences, National Center for Education Evaluation and Regional Assistance, Regional Educational Laboratory Southeast. https://eric.ed.gov/?id=ED572933
 
 `q3 · i1` · `causal · r3`
 
@@ -47,6 +47,6 @@ Subgroup analysis from the grade 2 hierarchical linear model probing a significa
 ## Related Claims
 - [At-risk K–2 students in both intervention groups improved on average 13–25 percentile points on reading outcomes and 6–25 percentile points on language outcomes](k2-atrisk-gains-percentile-both-interventions.md) — related
 - [A standalone tier 2 early literacy intervention did not significantly improve reading or language outcomes relative to an embedded intervention in grades K–2, except for grade 2 spelling](standalone-not-better-than-embedded-tier2-literacy-except-spelling.md) — related
-- [The standalone intervention significantly improved grade 2 FRA Sentence Comprehension only among cohort 1 students with a low vocabulary baseline (0.38 standard deviation)](grade2-sentence-comprehension-low-vocabulary-cohort1.md) — related
+- [The standalone early literacy intervention raised grade 2 FRA Sentence Comprehension more than the embedded intervention only among cohort 1 students with a low vocabulary baseline (0.38 standard deviation)](grade2-sentence-comprehension-low-vocabulary-cohort1.md) — related
 - [Relative effects of the standalone versus embedded intervention were inconsistent across cohorts and baseline scores, favoring first one intervention and then the other](inconsistent-relative-effects-cohort-baseline.md) — related
 - [Intervention effects on sentence combining were larger for lower-performing students, though the interaction was not significant when correct spelling was required](morphological-instruction-lower-performers-larger-gains.md) — related

@@ -37,7 +37,7 @@ Theobald EJ, Eddy SL, Grunspan DZ, Wiggins BL, Crowe AJ. (2017). Student percept
 
 `q3 · i?` · `causal · r2`
 
-Comparison of dominator reports after two activity types across three topics in the same course; the jigsaw had explicit prompts promoting dialogue, turn taking, and individual accountability, while the single-group worksheet lacked these. Odds coefficient for treatment (-)1.42 with single-group as reference. No standardized effect size printed.
+Comparison of dominator reports after two activity types across three topics in the same course; the jigsaw had explicit prompts promoting dialogue, turn taking, and individual accountability, while the single-group worksheet lacked these. Odds coefficient for treatment (-)1.67 with single-group as reference. No standardized effect size printed.
 
 > "students were 67% less likely to agree that someone dominated their group during jigsaw activities than on the single-group activity (Fig 3, Table 2)"
 

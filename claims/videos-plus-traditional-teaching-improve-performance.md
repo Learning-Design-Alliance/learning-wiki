@@ -45,7 +45,7 @@ The article's literature review reports, citing prior studies, that "the use of 
 
 
 ## Related Claims
-- [Simulation-based teaching reduces the time required to complete venipuncture and arterial blood gas sampling compared with traditional teaching](simulation-reduces-procedure-completion-time.md) — a narrower finding that bears on this claim
+- [First-semester medical students taught with simulation completed venipuncture and arterial blood gas sampling faster at post-test than students taught with traditional practicals](simulation-reduces-procedure-completion-time.md) — a narrower finding that bears on this claim
 - [E-modules improved first-year medical students' psychomotor (OSCE manipulation) performance compared with lectures alone](e-modules-improve-psychomotor-osce-performance.md) — related
 - [Facilitated interactive video and simulation-based training produce no statistically significant difference in 3-week BLS OSCE performance when both follow the same standardized lecture](bls-video-vs-simulation-osce-no-difference.md) — related
 - [Virtual reality training reduces intraoperative error counts compared with no additional training in laparoscopic cholecystectomy](vrt-reduces-intraoperative-errors-versus-nat.md) — related

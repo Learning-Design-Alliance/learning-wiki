@@ -45,11 +45,11 @@ Authors' interpretation of the fitted exponential decay parameters (plateau y0, 
 
 
 ## Related Claims
-- [3D vision yields lower learning plateaus than 2D for both performance time and errors in laparoscopic box-trainer tasks](3d-lower-learning-plateaus-than-2d-laparoscopic-box-trainer.md) — related
+- [Laparoscopy novices training under 3D vision were faster and had lower fitted time plateaus than those under 2D, while error counts did not differ significantly](3d-lower-learning-plateaus-than-2d-laparoscopic-box-trainer.md) — related
 - [3D-trained novices' final 2D performance was not significantly better than 2D-trained novices' performance](3d-trained-final-2d-performance-not-significantly-better.md) — related
 - [3D-trained novices performed significantly faster than 2D-trained novices on every repetition of both box-trainer tasks](3d-faster-than-2d-every-repetition-box-trainer.md) — related
 - [3D training showed no significant error-count advantage over 2D in either box-trainer task](3d-no-significant-error-advantage-box-trainer.md) — a broader claim this one bears on
 - [Laparoscopic novices trained on a 3D setup complete basic box-trainer tasks significantly faster than novices trained on a 2D-4 K setup](3d-faster-than-2d4k-novice-laparoscopy-speed.md) — a broader claim this one bears on
-- [Novices trained first on 3D performed significantly worse after switching to 2D, especially on technical errors in complicated tasks](3d-start-worsens-after-switch-to-2d.md) — related
+- [Novices trained first on a 3D laparoscopic display did worse on the harder tasks after switching to 2D, most consistently in technical errors](3d-start-worsens-after-switch-to-2d.md) — related
 - [During the early phase of training, novices starting on 3D performed significantly better than 2D-start novices, especially on technical errors](early-phase-3d-start-advantage-technical-errors.md) — related
 - [Training on identical 3D-printed models produced faster early skill acquisition with a learning-curve plateau around procedure five, while varied models showed slower improvement without a clear plateau.](identical-models-faster-early-acquisition-plateau.md) — related

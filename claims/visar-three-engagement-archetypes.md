@@ -47,4 +47,4 @@ The Strategic Scaffolders archetype was characterized by “frequent, sustained 
 ## Related Claims
 - [Visar Interaction Behaviors Differentiated Argument Quality](visar-interaction-behaviors-differentiated-argument-quality.md)
 - [Classroom interaction with VISAR was concentrated in the visual workspace, with visual interactions constituting the predominant mode of engagement](visar-visual-interactions-predominant-engagement.md) — related
-- [Sustained deployment surfaced four behavioral archetypes — self-directed, tutor-reliant, late engager, and passive consumer — including patterns invisible to the reactive teaching system](itas-behavioral-archetypes.md) — related
+- [A one-semester tutoring system pilot with five graduate students showed four patterns of use (self-directed, tutor-reliant, late engager and passive consumer), one of them detected only by the analytics agent](itas-behavioral-archetypes.md) — related

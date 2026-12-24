@@ -46,8 +46,8 @@ Mixed analysis of GMRT extended scale scores for the full Year 1 sample controll
 
 
 ## Related Claims
-- [RAVE instruction enhances middle school students' knowledge of academic words on a researcher-designed measure](rave-improves-word-knowledge-year1.md) — related
-- [RAVE instruction did not produce significant gains on a text comprehension recall task in Year 1](rave-no-text-recall-effect-year1.md) — related
+- [Sixth graders taught with RAVE scored higher than control students on a researcher-designed test of the taught academic words](rave-improves-word-knowledge-year1.md) — related
+- [Sixth graders taught with RAVE did not recall significantly more than control students from a text containing the taught words](rave-no-text-recall-effect-year1.md) — related
 - [Quantile regression revealed larger intervention effects on GMRT reading comprehension at the .25–.30 quantiles (g = .35, ~9 points) and the .50 quantile (g = 0.22, ~5 points), but not at other quantiles or on WJ-III Passage Comprehension](quantile-regression-larger-effects-25-50-quantiles.md) — related
 - [SKILL does not improve standardized reading comprehension overall, with a small low-average effect at follow-up](skill-no-reading-comprehension-effect.md) — related
 - [Passport to Literacy produced a small positive but nonsignificant effect on GMRT reading comprehension (g = 0.28) relative to business-as-usual comparison](passport-literacy-gmrt-comprehension-small-nonsignificant-effect.md) — related

@@ -41,7 +41,7 @@ The report's organizing theory is that teaching, like a journey, must be planned
 
 ### Claims
 
-- [Inquiry-first teaching stimulates interest, sharpens reading, and helps organize course work](../claims/inquiry-first-stimulates-interest-and-organizes-course.md) [+W]
+- [A teacher educator reports from experience that asking about students' existing ideas on language first stimulates interest, sharpens reading, and helps organize course work](../claims/inquiry-first-stimulates-interest-and-organizes-course.md) [+W]
 
 ## Related Theories
 

@@ -51,6 +51,6 @@ RCT primary outcome of time spent on ultrasonographic tasks, maximum 600 seconds
 - [The augmented-cues VR group completed the first real trial significantly faster than the no-training control group, while the conventional VR group's advantage was not statistically significant](atv-first-trial-faster-than-real-only-control.md) — related
 - [Students receiving intelligent ITS feedback spent significantly more time and made significantly more steps on the hypothesis-testing tasks than controls](its-feedback-more-time-and-steps.md) — related
 - [Time to complete the operating room set-up tasks did not differ between IVR and e-learning groups](no-time-difference-ivr-e-learning-setup.md) — related
-- [Nurses trained with NIVR simulation completed the six OSCE tasks significantly faster than conventionally trained nurses](nivr-training-faster-total-task-completion.md) — related
+- [Nurses trained with NIVR simulation completed six OSCE tasks in less total time than conventionally trained nurses, with significant gains on two of the six tasks and no difference in scores](nivr-training-faster-total-task-completion.md) — related
 - [Both VR training paradigms improved real-task performance, with significant improvement across trial runs but no significant main effect of training group on completion times](vr-training-improves-real-tyre-change-completion-times.md) — related
 - [VR group shows greater improvement in ultrasound image identification but lower post-test anatomical image scores](vr-image-identification-gains-mixed-anatomy-results.md) — related

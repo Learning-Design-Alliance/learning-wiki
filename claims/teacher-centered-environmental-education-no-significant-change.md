@@ -64,6 +64,6 @@ Repeated measures ANOVA on the control group's (n=28) BSTE scores across the thr
 
 
 ## Related Claims
-- [POESPBEE produced significantly higher environmental attitudes than teacher-centered environmental education, with large effect sizes at post-test and follow-up](poespbee-large-effect-environmental-attitudes.md) — related
-- [POESPBEE produced significantly higher environmental behaviors than teacher-centered environmental education, with large effect sizes at post-test and follow-up](poespbee-large-effect-environmental-behavior.md) — related
+- [Eighth graders given prediction-observation-explanation supported project-based environmental education reported more positive environmental attitudes than a teacher-centered comparison group, at the end and at follow-up](poespbee-large-effect-environmental-attitudes.md) — related
+- [Eighth graders given prediction-observation-explanation supported project-based environmental education reported more pro-environmental behavior than a teacher-centered comparison group, at the end and at follow-up](poespbee-large-effect-environmental-behavior.md) — related
 - [Within the experimental group, POESPBEE produced significant gains in attitudes and behaviors that were maintained at follow-up, with large within-group effect sizes](poespbee-within-group-gains-maintained-followup.md) — related

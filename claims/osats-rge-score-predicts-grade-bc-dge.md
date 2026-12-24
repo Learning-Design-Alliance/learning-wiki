@@ -15,7 +15,7 @@ sources:
     resource: "https://doi.org/10.1097/SLA.0000000000006692"
     title: "Zwart Maurice J.W., van den Broek Bram L.J., Paijens Diederik S.J., Zwetsloot Sabrina L.M., Comandatore Annalisa, Busch Olivier R., Tran Khé T.C., Luyer Misha D., Schreinemakers Jennifer, Wijsman Jan H., van der Schelling George P., de Hingh Ignace H.J.T., Mieog Jan S.D., Bonsing Bert A., Takagi Kosei, de Wilde Roeland F., Morelli Luca, Zeh Herbert J. III, Zureikat Amer H., Hogg Melissa E., Groot Koerkamp Bas, Besselink Marc G., for the Dutch Pancreatic Cancer Group. (2025). Video Assessment of Surgical Performance in Robotic Gastroenterostomy During Pancreatoduodenectomy: Evaluating the Learning Curve and Risk of Delayed Gastric Emptying. Annals of Surgery. https://doi.org/10.1097/SLA.0000000000006692"
     author: Zwart Maurice J.W., van den Broek Bram L.J., Paijens Diederik S.J., Zwetsloot Sabrina L.M., Comandatore Annalisa, Busch Olivier R., Tran Khé T.C., Luyer Misha D., Schreinemakers Jennifer, Wijsman Jan H., van der Schelling George P., de Hingh Ignace H.J.T., Mieog Jan S.D., Bonsing Bert A., Takagi Kosei, de Wilde Roeland F., Morelli Luca, Zeh Herbert J. III, Zureikat Amer H., Hogg Melissa E., Groot Koerkamp Bas, Besselink Marc G., for the Dutch Pancreatic Cancer Group
-    q: 3
+    q: 2
     i: "?"
     kind: associational
     rigour: 2
@@ -23,7 +23,7 @@ sources:
     resource: "https://doi.org/10.1097/SLA.0000000000006692"
     title: "Zwart Maurice J.W., van den Broek Bram L.J., Paijens Diederik S.J., Zwetsloot Sabrina L.M., Comandatore Annalisa, Busch Olivier R., Tran Khé T.C., Luyer Misha D., Schreinemakers Jennifer, Wijsman Jan H., van der Schelling George P., de Hingh Ignace H.J.T., Mieog Jan S.D., Bonsing Bert A., Takagi Kosei, de Wilde Roeland F., Morelli Luca, Zeh Herbert J. III, Zureikat Amer H., Hogg Melissa E., Groot Koerkamp Bas, Besselink Marc G., for the Dutch Pancreatic Cancer Group. (2025). Video Assessment of Surgical Performance in Robotic Gastroenterostomy During Pancreatoduodenectomy: Evaluating the Learning Curve and Risk of Delayed Gastric Emptying. Annals of Surgery. https://doi.org/10.1097/SLA.0000000000006692"
     author: Zwart Maurice J.W., van den Broek Bram L.J., Paijens Diederik S.J., Zwetsloot Sabrina L.M., Comandatore Annalisa, Busch Olivier R., Tran Khé T.C., Luyer Misha D., Schreinemakers Jennifer, Wijsman Jan H., van der Schelling George P., de Hingh Ignace H.J.T., Mieog Jan S.D., Bonsing Bert A., Takagi Kosei, de Wilde Roeland F., Morelli Luca, Zeh Herbert J. III, Zureikat Amer H., Hogg Melissa E., Groot Koerkamp Bas, Besselink Marc G., for the Dutch Pancreatic Cancer Group
-    q: 3
+    q: 2
     i: "?"
     kind: associational
     rigour: 2
@@ -31,7 +31,7 @@ sources:
     resource: "https://doi.org/10.1097/SLA.0000000000006692"
     title: "Zwart Maurice J.W., van den Broek Bram L.J., Paijens Diederik S.J., Zwetsloot Sabrina L.M., Comandatore Annalisa, Busch Olivier R., Tran Khé T.C., Luyer Misha D., Schreinemakers Jennifer, Wijsman Jan H., van der Schelling George P., de Hingh Ignace H.J.T., Mieog Jan S.D., Bonsing Bert A., Takagi Kosei, de Wilde Roeland F., Morelli Luca, Zeh Herbert J. III, Zureikat Amer H., Hogg Melissa E., Groot Koerkamp Bas, Besselink Marc G., for the Dutch Pancreatic Cancer Group. (2025). Video Assessment of Surgical Performance in Robotic Gastroenterostomy During Pancreatoduodenectomy: Evaluating the Learning Curve and Risk of Delayed Gastric Emptying. Annals of Surgery. https://doi.org/10.1097/SLA.0000000000006692"
     author: Zwart Maurice J.W., van den Broek Bram L.J., Paijens Diederik S.J., Zwetsloot Sabrina L.M., Comandatore Annalisa, Busch Olivier R., Tran Khé T.C., Luyer Misha D., Schreinemakers Jennifer, Wijsman Jan H., van der Schelling George P., de Hingh Ignace H.J.T., Mieog Jan S.D., Bonsing Bert A., Takagi Kosei, de Wilde Roeland F., Morelli Luca, Zeh Herbert J. III, Zureikat Amer H., Hogg Melissa E., Groot Koerkamp Bas, Besselink Marc G., for the Dutch Pancreatic Cancer Group
-    q: 3
+    q: 2
     i: "?"
     kind: associational
     rigour: 2
@@ -40,13 +40,13 @@ sources:
 # Higher OSATS scores on video-assessed robotic gastroenterostomy predict a lower rate of grade B/C delayed gastric emptying after robotic pancreatoduodenectomy
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (3 entries) · associational `r2` · `q3`
+> **Evidence** · 1 study (3 entries) · associational `r2` · `q2`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person · recheck by 2028: tool and model accuracy changes quickly
 
 ## Subclaims
-`q3 i?` The total OSATS score of the robotic gastroenterostomy significantly predicts grade B/C delayed gastric emptying (AUC 0.668, P < 0.001). [→ Zwart Maurice J.W. 2025](#zwart-maurice-jw-2025)
-`q3 i?` An OSATS score exceeding 25 points is associated with a reduced risk of grade B/C DGE (11.3% vs 28.1%; OR 0.325, P = 0.006), a 59.9% relative risk reduction. [→ Zwart Maurice J.W. 2025 (2)](#zwart-maurice-jw-2025-2)
-`q3 i?` On multivariable analysis, an OSATS score of 25 points or less remained an independent risk factor for grade B/C DGE (OR 2.907, P = 0.028). [→ Zwart Maurice J.W. 2025 (3)](#zwart-maurice-jw-2025-3)
+`q2 i?` The total OSATS score of the robotic gastroenterostomy significantly predicts grade B/C delayed gastric emptying (AUC 0.668, P < 0.001). [→ Zwart Maurice J.W. 2025](#zwart-maurice-jw-2025)
+`q2 i?` An OSATS score exceeding 25 points is associated with a reduced risk of grade B/C DGE (11.3% vs 28.1%; OR 0.325, P = 0.006), a 59.9% relative risk reduction. [→ Zwart Maurice J.W. 2025 (2)](#zwart-maurice-jw-2025-2)
+`q2 i?` On multivariable analysis, an OSATS score of 25 points or less remained an independent risk factor for grade B/C DGE (OR 2.907, P = 0.028). [→ Zwart Maurice J.W. 2025 (3)](#zwart-maurice-jw-2025-3)
 
 ## Evidence
 
@@ -54,7 +54,7 @@ sources:
 
 Zwart Maurice J.W., van den Broek Bram L.J., Paijens Diederik S.J., Zwetsloot Sabrina L.M., Comandatore Annalisa, Busch Olivier R., Tran Khé T.C., Luyer Misha D., Schreinemakers Jennifer, Wijsman Jan H., van der Schelling George P., de Hingh Ignace H.J.T., Mieog Jan S.D., Bonsing Bert A., Takagi Kosei, de Wilde Roeland F., Morelli Luca, Zeh Herbert J. III, Zureikat Amer H., Hogg Melissa E., Groot Koerkamp Bas, Besselink Marc G., for the Dutch Pancreatic Cancer Group. (2025). Video Assessment of Surgical Performance in Robotic Gastroenterostomy During Pancreatoduodenectomy: Evaluating the Learning Curve and Risk of Delayed Gastric Emptying. Annals of Surgery. https://doi.org/10.1097/SLA.0000000000006692
 
-`q3 · i?` · `associational · r2`
+`q2 · i?` · `associational · r2`
 
 Post hoc analysis of the prospective multicenter LAELAPS-3 cohort: 192 video-scored RGE anastomoses during RPD, graded with OSATS by two blinded graders. Receiver operator analysis of the total OSATS score showed "significant predictive value ... for grade B/C DGE (AUC: 0.668, P < 0.001)".
 
@@ -64,7 +64,7 @@ Post hoc analysis of the prospective multicenter LAELAPS-3 cohort: 192 video-sco
 
 Zwart Maurice J.W., van den Broek Bram L.J., Paijens Diederik S.J., Zwetsloot Sabrina L.M., Comandatore Annalisa, Busch Olivier R., Tran Khé T.C., Luyer Misha D., Schreinemakers Jennifer, Wijsman Jan H., van der Schelling George P., de Hingh Ignace H.J.T., Mieog Jan S.D., Bonsing Bert A., Takagi Kosei, de Wilde Roeland F., Morelli Luca, Zeh Herbert J. III, Zureikat Amer H., Hogg Melissa E., Groot Koerkamp Bas, Besselink Marc G., for the Dutch Pancreatic Cancer Group. (2025). Video Assessment of Surgical Performance in Robotic Gastroenterostomy During Pancreatoduodenectomy: Evaluating the Learning Curve and Risk of Delayed Gastric Emptying. Annals of Surgery. https://doi.org/10.1097/SLA.0000000000006692
 
-`q3 · i?` · `associational · r2`
+`q2 · i?` · `associational · r2`
 
 Cutoff analysis in the same 192-patient cohort compared patients with RGE OSATS scores above versus at or below 25 points. Patients above the cutoff had "11.3% vs 34/121, 28.1%" grade B/C DGE, an "OR: 0.325" with a "relative risk reduction = 59.9%" (P = 0.006).
 
@@ -74,7 +74,7 @@ Cutoff analysis in the same 192-patient cohort compared patients with RGE OSATS 
 
 Zwart Maurice J.W., van den Broek Bram L.J., Paijens Diederik S.J., Zwetsloot Sabrina L.M., Comandatore Annalisa, Busch Olivier R., Tran Khé T.C., Luyer Misha D., Schreinemakers Jennifer, Wijsman Jan H., van der Schelling George P., de Hingh Ignace H.J.T., Mieog Jan S.D., Bonsing Bert A., Takagi Kosei, de Wilde Roeland F., Morelli Luca, Zeh Herbert J. III, Zureikat Amer H., Hogg Melissa E., Groot Koerkamp Bas, Besselink Marc G., for the Dutch Pancreatic Cancer Group. (2025). Video Assessment of Surgical Performance in Robotic Gastroenterostomy During Pancreatoduodenectomy: Evaluating the Learning Curve and Risk of Delayed Gastric Emptying. Annals of Surgery. https://doi.org/10.1097/SLA.0000000000006692
 
-`q3 · i?` · `associational · r2`
+`q2 · i?` · `associational · r2`
 
 Multivariable logistic regression including patient, surgeon, and anastomosis characteristics in the LAELAPS-3 video cohort. An RGE OSATS score of 25 points or less "remained a consistent predictor (OR: 2.907, P = 0.028)" for grade B/C DGE.
 

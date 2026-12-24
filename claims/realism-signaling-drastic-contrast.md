@@ -66,4 +66,4 @@ Narrative review attributing this to Skulmowski and Rey (2020), who combined one
 ## Related Claims
 - [Realistic visual detail can raise retention despite higher extraneous load ratings (the realism paradox), with benefits tied to test objectives](realism-paradox-detail-retention-load.md) — related
 - [Realism effects on learning depend on knowledge type: advantages for surface learning, disadvantages for abstract content](knowledge-type-moderates-realism-effects.md) — a broader claim this one bears on
-- [Test type determines realism benefits: realistic detail aids retention as retrieval cues, schematic visuals aid transfer](test-type-moderates-realism-benefits.md) — a broader claim this one bears on
+- [The type of test may decide whether realistic visuals help: realistic detail can aid retention as a retrieval cue, while schematic visuals suit transfer](test-type-moderates-realism-benefits.md) — a broader claim this one bears on

@@ -14,7 +14,7 @@ generated:
 # Inquiry-Based Learning
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 33 claims (18 for, 12 mixed, 3 against) · 33 studies (15 causal, 7 quant-synthesis, 7 review, 2 design, 1 qualitative, 1 theoretical), `q1`–`q4` · 7 of 33 report an effect size · 29 claims rest on one study
+> **Evidence** · 33 claims (18 for, 12 mixed, 3 against) · 39 studies (18 causal, 9 quant-synthesis, 8 review, 2 design, 1 qualitative, 1 theoretical), `q1`–`q4` · 11 of 39 report an effect size · 28 claims rest on one study
 
 ## Description
 Inquiry-based learning is the element in which learners investigate questions, evidence, or problems in order to build understanding through guided exploration.
@@ -67,20 +67,20 @@ Inquiry-based learning is the element in which learners investigate questions, e
 - [Students in computer-based inquiry environments still held misconceptions about force and energy after instruction](../claims/persistent-misconceptions-computer-based-ibl.md) [-W]
 - [Web-based collaborative inquiry produces a small but significant improvement in students' interest in science](../claims/small-significant-interest-gain-web-inquiry.md) [+W]
 - [Guidance increases the effectiveness of inquiry-based learning, and all six guidance types were equally effective](../claims/guidance-boosts-inquiry-half-sd.md) [+W]
-- [Open inquiry enhances students' science literacy and related skills such as environmental literacy, argumentation, autonomy and reflection](../claims/open-inquiry-science-literacy-skills.md) [+W]
+- [Reviewed studies link open inquiry in science with more positive environmental values and with growing expressions of competence and autonomy](../claims/open-inquiry-science-literacy-skills.md) [+W]
 - [Video modeling conditions show stronger co-occurrence of self-regulation with scientific reasoning processes than unguided inquiry (ENA)](../claims/ena-stronger-reasoning-selfregulation-cooccurrence-vm.md) [~W]
 - [The 5E and related instructional models significantly improve pre-K–12 science achievement (g = 0.82)](../claims/5e-model-improves-science-achievement.md) [+W]
-- [The 5E learning model has a large positive effect on students' science process skills compared with traditional teaching](../claims/5e-model-large-effect-science-process-skills.md) [+W]
-- [Task-driven learning, role-playing, inquiry-based, and case-based teaching show effects above 0.8 in blended instruction, while Q&A teaching shows no significant effect](../claims/blended-instruction-teaching-methods-effect-differences.md) [+W]
+- [In a meta-analysis of six Turkish studies, students taught with the 5E learning model scored much higher on science process skills than students taught traditionally](../claims/5e-model-large-effect-science-process-skills.md) [+W]
+- [In blended instruction, task-driven learning, role-playing, inquiry-based and case-based teaching have pooled effects above 0.8 and Q&A teaching no significant effect, but the differences among methods are not significant](../claims/blended-instruction-teaching-methods-effect-differences.md) [+W]
 - [Self- and peer-assessment showed no big differences between groups, though the scaffolded group was rated higher on its inquiry process and its decision-making argumentation](../claims/self-peer-assessment-inquiry-process-scaffolded-advantage.md) [~W]
-- [There is a significant difference in effectiveness among inquiry learning Levels 2, 3, and 4 in improving Grade X students' science process skills](../claims/significant-difference-among-inquiry-levels-2-3-4-process-skills.md) [~W]
+- [Grade X classes taught with inquiry at Levels 2 and 3 gained more in science process skills than a class taught at Level 4, with no significant difference between Levels 2 and 3](../claims/significant-difference-among-inquiry-levels-2-3-4-process-skills.md) [~W]
 - [Inquiry learning Level 3 is more effective than Level 4 in improving process skills, with no significant difference between Levels 2 and 3](../claims/ill3-more-effective-than-ill4-process-skills.md) [~W]
-- [WebQuest-based instruction improves 7th-grade science achievement more than classical curriculum-based teaching](../claims/webquest-improves-science-achievement-grade-7.md) [+W] — attached 2026-11-01 from Ahmet Unal (2016), which proposed "WebQuest: an inquiry-oriented, Internet-based lesson format with six essential parts"; tests this page's relationship.
-- [WebQuest instruction improves 7th-graders' attitudes towards web supported education more than classical teaching](../claims/webquest-improves-attitude-web-supported-education.md) [~W] — attached 2026-11-01 from Ahmet Unal (2016), which proposed "WebQuest: an inquiry-oriented, Internet-based lesson format with six essential parts".
+- [Seventh graders in a class taught with WebQuests scored higher on a science achievement test than a class taught by the usual methods](../claims/webquest-improves-science-achievement-grade-7.md) [+W] — attached 2026-11-01 from Ahmet Unal (2016), which proposed "WebQuest: an inquiry-oriented, Internet-based lesson format with six essential parts"; tests this page's relationship.
+- [Seventh graders in a class taught with WebQuests reported more positive attitudes towards web supported education than a class taught by the usual methods](../claims/webquest-improves-attitude-web-supported-education.md) [~W] — attached 2026-11-01 from Ahmet Unal (2016), which proposed "WebQuest: an inquiry-oriented, Internet-based lesson format with six essential parts".
 - [WebQuest instruction does not significantly change 7th-graders' attitudes towards science compared with classical teaching](../claims/webquest-no-gain-attitude-towards-science.md) [~W]
 - [Prior Nigerian studies on guided inquiry versus conventional teaching report mixed results, with one study finding the conventional method superior](../claims/guided-inquiry-prior-evidence-mixed.md) [~W]
-- [Inquiry-based learning yields greater achievement gains than traditional teaching in a 7th-grade science and technology course](../claims/inquiry-greater-achievement-gains-than-traditional.md) [+W]
-- [Students most enjoyed conducting experiments during the inquiry-based process and generally gave no negative feedback](../claims/students-enjoyed-conducting-experiments-most.md) [~W]
+- [7th graders in inquiry-based science classes gained more on an achievement test than those in a traditionally taught class, though no test of the difference is printed](../claims/inquiry-greater-achievement-gains-than-traditional.md) [+W]
+- [In interviews after inquiry-based science lessons, 7th graders said they enjoyed conducting experiments most and gave little negative feedback](../claims/students-enjoyed-conducting-experiments-most.md) [~W]
 - [In one single-group pretest-to-posttest study with no comparison group, students in guided-inquiry laboratory courses showed no overall change in experimental design skills, while lowest-quartile students' EDAT scores rose significantly on all measures](../claims/guided-inquiry-lowest-quartile-edat-gains.md) [~W] — attached 2026-12-02 from Blumer Lawrence S. (2019), which proposed "Bean beetle guided-inquiry laboratory modules with faculty professional development workshops"; tests this page's relationship.
 
 ## The evidence by question

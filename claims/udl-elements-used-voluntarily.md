@@ -1,7 +1,7 @@
 ---
 type: claim
-title: All UDL-guided elements were used voluntarily, supporting the inference that offering several UDL-guided elements in a web-based platform diversifies learning opportunities and supports self-regulated learning
-description: All UDL-guided elements were used voluntarily, supporting the inference that offering several UDL-guided elements in a web-based platform diversifies learning opportunities and supports self-regulated learning
+title: "Learners used all the UDL-guided elements of a web-based chemistry platform and tended to keep to their first choice of text or video and of tasks with or without help"
+description: "Learners used all the UDL-guided elements of a web-based chemistry platform and tended to keep to their first choice of text or video and of tasks with or without help"
 id: udl-elements-used-voluntarily
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# All UDL-guided elements were used voluntarily, supporting the inference that offering several UDL-guided elements in a web-based platform diversifies learning opportunities and supports self-regulated learning
+# Learners used all the UDL-guided elements of a web-based chemistry platform and tended to keep to their first choice of text or video and of tasks with or without help
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q1`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q1 i?` Learners voluntarily used all UDL-guided elements, and the authors infer from learners' repeated, stable choices that the different offerings were appreciated and that implementing multiple UDL-guided elements benefits learning opportunities. [→ Marvin Roski 2024](#marvin-roski-2024)
+`q1 i?` Log files of 384 learners in grades 9 and 10 showed that all UDL-guided elements were used and that learners stayed consistent in choosing text or video and tasks with or without help; the authors infer that the different offerings were appreciated. [→ Marvin Roski 2024](#marvin-roski-2024)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Marvin Roski, Ratan Sebastian, Ralph Ewerth, Anett Hoppe, Andreas Nehring. (2024
 
 `q1 · i?` · `associational · r2`
 
-The authors' interpretive conclusion from the usage-pattern analysis: because elements such as text and video were used voluntarily and choices were stable, "it can be inferred that the different offerings are appreciated". This is an interpretation (type e), not a measured comparison, and no outcome benefit was tested.
+The authors' interpretive conclusion from the usage-pattern analysis: because elements such as text and video were used voluntarily and choices were stable, "it can be inferred that the different offerings are appreciated". This is an interpretation, not a measured comparison: the authors assume that several elements support self-regulated learning, and no learning benefit of the elements was tested.
 
 > "The findings of this study show that all UDL-guided elements are used voluntarily among the learners. Since the described learning opportunities (e.g., text and video) are repetitive and learners tend to stick to their choices, it can be inferred that the different offerings are appreciated, and learners stick to their choices."
 

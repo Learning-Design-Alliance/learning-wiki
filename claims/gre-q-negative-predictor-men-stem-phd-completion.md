@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1371/journal.pone.0206570"
     title: "Petersen Sandra L., Erenrich Evelyn S., Levine Dovev L., Vigoreaux Jim, Gile Krista. (2018). Multi-institutional study of GRE scores as predictors of STEM PhD degree completion: GRE gets a low mark. PLoS ONE. https://doi.org/10.1371/journal.pone.0206570"
     author: Petersen Sandra L., Erenrich Evelyn S., Levine Dovev L., Vigoreaux Jim, Gile Krista
-    q: 3
+    q: 2
     i: "?"
     kind: associational
     rigour: 2
@@ -23,11 +23,11 @@ sources:
 # GRE Q scores are negative predictors of STEM PhD completion for men, with men who left programs scoring significantly higher than men who completed
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r2` · `q3`
+> **Evidence** · 1 study · associational `r2` · `q2`
 > **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Men who left STEM PhD programs had significantly higher GRE Q scores (722.8 vs 698.9) than men who completed degrees. [→ Petersen Sandra L. 2018](#petersen-sandra-l-2018)
+`q2 i?` Men who left STEM PhD programs had significantly higher GRE Q scores (722.8 vs 698.9) than men who completed degrees. [→ Petersen Sandra L. 2018](#petersen-sandra-l-2018)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Petersen Sandra L., Erenrich Evelyn S., Levine Dovev L., Vigoreaux Jim, Gile Krista. (2018). Multi-institutional study of GRE scores as predictors of STEM PhD degree completion: GRE gets a low mark. PLoS ONE. https://doi.org/10.1371/journal.pone.0206570
 
-`q3 · i?` · `associational · r2`
+`q2 · i?` · `associational · r2`
 
-Logistic regression and two-way ANOVA of GRE scores and completion for 1805 U.S./Permanent Resident STEM doctoral students at four state flagship universities (Table 2). Men who did not complete had mean GRE Q "722.8***", significantly higher than men who completed (698.9), p<0.0001; GRE V also significantly higher (551.6 vs 535.7, p<0.05).
+Logistic regression and two-way ANOVA of GRE scores and completion for 1805 U.S./Permanent Resident STEM doctoral students (1038 of them men) at four state flagship universities (Table 2). Men who did not complete had mean GRE Q "722.8***", significantly higher than men who completed (698.9), p<0.0001; GRE V also significantly higher (551.6 vs 535.7, p<0.05).
 
 > "Men Who Did Not Complete	Mean	551.6*	722.8***"
 
@@ -51,4 +51,4 @@ Logistic regression and two-way ANOVA of GRE scores and completion for 1805 U.S.
 - [GRE V and GRE Q scores do not predict STEM PhD completion for women](gre-scores-no-prediction-women-stem-phd.md) — related
 - [Men in the lowest GRE Q quartile completed STEM PhDs at a higher rate than men in all three higher quartiles, a pattern seen at each of the four institutions](lowest-gre-q-quartile-men-highest-completion.md) — possibly the same claim (merge candidate)
 - [Time to degree does not vary by GRE V or GRE Q quartile for men or women](gre-quartile-no-time-to-degree-effect.md) — related
-- [GRE scores correlate with time to degree in opposite directions for international and URM students](gre-scores-ttd-demographic-specific.md) — related
+- [Among biomedical doctoral students, higher quantitative GRE scores went with shorter time to degree for international students, while higher verbal scores went with longer time to degree for URM students](gre-scores-ttd-demographic-specific.md) — related

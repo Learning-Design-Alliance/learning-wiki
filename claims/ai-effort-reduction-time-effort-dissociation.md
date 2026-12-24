@@ -58,7 +58,6 @@ Completion-sample participants answered the 5-question NASA-TLX after each task.
 - [No AI participants spent roughly 1.5 times as long on the assessment as AI-Assisted participants, descriptively reported as a marker of offloading](no-ai-longer-time-on-task-descriptive.md) — related
 - [People significantly underestimate AI-assisted completion times on simple cognitive tasks, even though AI assistance saves little or no actual time (the speedup illusion)](speedup-illusion-ai-assisted-time-underestimation.md) — related
 - [AI assistance provides no significant overall time savings and can slow completion on easy task variants, with chat-interface friction (prompting time) dominating on trivial tasks](ai-no-efficiency-gain-simple-tasks.md) — related
-- [The Bloom classification UI shows low perceived workload and high usability in a 50-participant user study](bloom-ui-low-workload-high-usability.md) — related
 - [People overestimate how much mental effort AI assistance alleviates (offloading illusion), driven by overestimating the effort of independent completion while AI-assisted effort is accurately estimated](offloading-illusion-ai-effort-savings.md) — related
 - [AI overviews in an academic search engine showed mixed effects: summaries may reduce mental demand and frustration for some users, with slightly fewer clicks and query reformulations](ai-overviews-mixed-effects-academic-search.md) — related
 - [Effects of GenAI availability on self-reported understanding are insignificant; effects on interest are significant only under the transient-COVID assumption](genai-satisfaction-understanding-null-interest-assumption-dependent.md) — related
@@ -89,7 +88,7 @@ Completion-sample participants answered the 5-question NASA-TLX after each task.
 - [No significant correlation between simulator performance and self-reported mental workload (SURG-TLX)](no-correlation-performance-mental-workload-surg-tlx.md) — related
 - [Speechreading training does not significantly improve subjectively perceived everyday listening effort or hearing abilities](speechreading-training-no-subjective-hearing-gain.md) — related
 - [Subjective cognitive workload decreases across teleoperation training and lower workload is associated with higher performance](workload-decreases-with-teleoperation-skill.md) — related
-- [Cognitive load during the IVR-based PVAS task was generally low despite unsatisfactory perception and interpretation performance](ivr-pvas-low-cognitive-load-poor-performance.md) — related
+- [Student teachers rated their mental effort in a VR classroom-perception assessment as low although their perception and interpretation of events was unsatisfactory](ivr-pvas-low-cognitive-load-poor-performance.md) — related
 - [NASA-TLX workload dimensions were significantly intercorrelated, including mental demand with effort (r = 0.768) and performance negatively with frustration (r = −0.443)](nasa-tlx-dimension-correlations-design.md) — related
 - [Designer workload across an 11-module instructional design model for product development averaged normal-to-high (50–75%)](nasa-tlx-normal-high-workload-design-process.md) — related
 - [Providing video feedback is easier than ever, making its cost-benefit question timely](video-feedback-easier-than-ever.md) — related

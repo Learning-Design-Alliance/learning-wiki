@@ -49,6 +49,6 @@ Qualitative analysis of students' written reflections on PBL. The abstract and r
 ## Related Claims
 - [Students made minimal reference to higher-level cognitive or metacognitive processing benefits of group work, departing from prior PBL research](minimal-reference-higher-level-processing-benefits.md) — related
 - [Teacher education students in PBL identified valuing others' perspectives, interdependence, and learning about self as attitudes necessary for collaborative learning](pbl-attitudes-valuing-interdependence-self.md) — related
-- [Problem-based learning shows null or negative effects on basic knowledge acquisition but positive effects on conceptual understanding and transfer relative to direct instruction](pbl-null-basic-knowledge-positive-transfer.md) — related
+- [Problem-based learning tends to help students apply and explain knowledge more than lectures do, while its effect on basic knowledge ranges from none or negative to positive across studies](pbl-null-basic-knowledge-positive-transfer.md) — related
 - [Students characterised the skills needed for collaborative group work as interpersonal (social), problem solving, and group skills](pbl-skills-interpersonal-problem-solving-group.md) — related
 - [Knowledge application, comprehensive care process, and self-directed learning scores rose from pre-test to post-test after PBL, but motivation to learn did not change, in one uncontrolled pre-post study](pbl-rubric-domains-mixed-gains.md) — related

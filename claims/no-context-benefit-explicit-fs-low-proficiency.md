@@ -45,8 +45,8 @@ ANCOVA comparison of the two experimental conditions (sentence-context n = 19, n
 
 
 ## Related Claims
-- [Explicit teaching of formulaic sequences added to a traditional coursebook course produces significantly better receptive form-meaning learning than traditional coursebook instruction alone, with large effect sizes.](explicit-fs-teaching-beats-coursebook-only.md) — related
+- [Low-proficiency EFL students explicitly taught formulaic sequences on top of a coursebook course scored higher on receptive form-meaning tests than students taught with the coursebook alone, with large effect sizes](explicit-fs-teaching-beats-coursebook-only.md) — related
 - [The degree of salience of formulaic sequences embedded in traditional coursebook instruction (occurrence in vocabulary exercises vs. meaning-focused input only) has no significant effect on learning gains.](coursebook-salience-no-effect-fs-learning.md) — related
 - [Pairing Contextual Encounters With Explicit Instruction Produces Stronger Vocabulary Outcomes Than Either Alone](pairing-contextual-encounters-with-explicit-instruction-produces-stronger-vocabulary-outcomes-than-either-alone.md) — reports the opposite
-- [Explicit teaching combined with incidental exposure to formulaic sequences in the coursebook is superior to traditional coursebook instruction alone in a classroom setting.](explicit-plus-incidental-fs-superior.md) — related
+- [Students given about 160 minutes of explicit teaching of formulaic sequences alongside their coursebook knew more of them than students who only met them in the coursebook, and still did three weeks later](explicit-plus-incidental-fs-superior.md) — related
 - [Combining intentional and incidental vocabulary learning produces greater gains and better retention than either mode alone](combined-intentional-incidental-greater-gains.md) — related

@@ -37,7 +37,7 @@ Jørgensen Rasmus, Laursen Christian B., Konge Lars, Pietersen Pia Iben. (2021).
 
 `q2 · i?` · `review · r3`
 
-The review reports, citing Chenkin et al., that "a one-hour web-based learning program was equally efficient compared to a one-hour traditional classroom lecture"; equivalence was not formally tested and no effect size is printed.
+The review reports, citing Chenkin et al., that "a one-hour web-based learning program was equally efficient compared to a one-hour traditional classroom lecture"; it prints no effect size and does not say how equivalence was judged.
 
 > "Chenkin et al. found that a one-hour web-based learning program was equally efficient compared to a one-hour traditional classroom lecture [38]."
 

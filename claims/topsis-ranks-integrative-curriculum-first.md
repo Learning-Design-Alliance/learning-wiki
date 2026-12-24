@@ -45,6 +45,6 @@ A TOPSIS (Technique for Order Preference by Similarity to Ideal Solution) analys
 
 
 ## Related Claims
-- [Students in the integrative curriculum rated the Emergency Care course and teacher performance more highly than students in traditional teaching across all five evaluation dimensions](integrative-curriculum-higher-course-teacher-evaluations.md) — related
+- [Nursing students taught Emergency Care with team-based PBL plus scenario simulation rated the course and teachers higher than traditionally taught students on all five evaluation dimensions](integrative-curriculum-higher-course-teacher-evaluations.md) — related
 - [Hybrid Entropy-CRITIC weighting determines criteria weights objectively from instructor group assessments](entropy-critic-hybrid-criteria-weighting.md) — reports the opposite
 - [An analytical hierarchy process combined trainee-perceived usefulness and clinical significance with equal 50% weighting to rank the 18 competency areas](ahp-equal-weighting-competency-ranking.md) — related

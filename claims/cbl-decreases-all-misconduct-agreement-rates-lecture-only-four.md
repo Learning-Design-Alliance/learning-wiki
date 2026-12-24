@@ -45,6 +45,6 @@ Chi-squared before-and-after comparisons of agreement rates (n=149 per group) in
 
 
 ## Related Claims
-- [Traditional lecture alone does not significantly change residents' agreement toward the three most integrity-damaging misconduct behaviors (paper selling/ghost-writing, plagiarism, and data falsification)](lecture-fails-on-most-severe-misconduct-attitudes.md) — related
+- [Residents' already low agreement with paper selling or ghost-writing, plagiarism and data falsification did not fall significantly after a traditional lecture, but did after case-based learning at another hospital](lecture-fails-on-most-severe-misconduct-attitudes.md) — related
 - [Both case-based learning and traditional lecture significantly increase residents' knowledge of research integrity, with no significant difference between the two methods](cbl-and-lecture-both-improve-residents-research-integrity-knowledge.md) — related
 - [Case-based learning improves residents' perceived consequences of research misconduct in all measured aspects, while traditional lecture improves only four of seven aspects](cbl-improves-all-perceived-consequences-lecture-only-four.md) — related

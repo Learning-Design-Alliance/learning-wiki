@@ -49,5 +49,4 @@ Measurement invariance testing of the unitary EF model by sex in the 228-child s
 - [Gender](../learner-variables/gender.md) — predictor: outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
 
 ## Related Claims
-- [The EF measurement model showed configural and metric but not full scalar invariance across gender](ef-scale-configural-metric-invariance-only.md) — reports the opposite
 - [Latent executive function is lower in 3-year-olds at higher sociodemographic risk, with a 1.19 SD lower latent mean and smaller latent variance](sociodemographic-risk-lower-latent-ef-age-3.md) — related

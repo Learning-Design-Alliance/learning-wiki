@@ -43,7 +43,7 @@ Figure 1 plots item difficulty values and percentage discriminating values again
 > "Clearly, as k increases, item difficulty curve increases and percentage item discriminating curve decreases. The two curves cut at a point ( 𝑘0)= 368."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The article prints a mean of 20.50, median of 10, mode of 11 and variance of 11.96 for the same scores, which cannot all be right (a mean and median cannot differ by more than one standard deviation, here 3.46).
 
 ## Related Claims
 - [Item discriminating value as coefficient of variation decreases monotonically as number of correct answers increases, giving a negative difficulty–discrimination relationship](item-discrimination-cv-negative-difficulty-relation.md) — related

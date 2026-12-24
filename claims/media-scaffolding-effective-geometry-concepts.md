@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Media scaffolding increases fifth-grade students' understanding of geometry concepts more effectively than no media scaffolding"
-description: "Media scaffolding increases fifth-grade students' understanding of geometry concepts more effectively than no media scaffolding"
+title: "A fifth-grade class taught with media scaffolding gained more in understanding of geometry concepts than a class taught without it"
+description: "A fifth-grade class taught with media scaffolding gained more in understanding of geometry concepts than a class taught without it"
 id: media-scaffolding-effective-geometry-concepts
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 1
 ---
 
-# Media scaffolding increases fifth-grade students' understanding of geometry concepts more effectively than no media scaffolding
+# A fifth-grade class taught with media scaffolding gained more in understanding of geometry concepts than a class taught without it
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
@@ -46,7 +46,7 @@ Sutiarso, S., Coesamin, M., & Nurhanurawati. (2018). The effect of various media
 
 `q2 · i?` · `causal · r1`
 
-Quasi-experimental pretest-posttest control group study with 20 students per class. The scaffolding class scored g = 0.65 ("Effective Enough") versus g = 0.14 ("Less Effective") on Hake's Normalized Gain; pretest means were 35.90 and 34.29.
+Quasi-experimental pretest-posttest control group study with two classes of 20 students in one Indonesian elementary school; how the classes were chosen for each condition is not described. The scaffolding class scored g = 0.65 ("Effective Enough") versus g = 0.14 ("Less Effective") on Hake's Normalized Gain; pretest means were 35.90 and 34.29.
 
 > "Based on Table 3, it appears that increasing understanding of the concept of geometry students in the class with media scaffolding is higher than the class without scaffolding media."
 

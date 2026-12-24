@@ -47,6 +47,6 @@ Same randomized simulator experiment (40 participants); collision counts on the 
 ## Related Claims
 - [Augmented feedback during simulator training produces no significant group differences in task completion time or collisions](augmented-feedback-no-group-differences-time-collisions.md) — related
 - [PW simulator training significantly improves virtual-environment task completion time, retained two days later](pw-simulator-training-improves-ve-completion-time.md) — related
-- [Task errors (drops, collisions, collision duration) decrease significantly over teleoperation training and are retained](teleoperation-error-metrics-decrease-over-training.md) — related
+- [Task errors (drops, collisions, collision duration) were lower after teleoperation practice than in the first training block, on a retention test given immediately after training](teleoperation-error-metrics-decrease-over-training.md) — related
 - [PW simulator training transfers to real-environment driving, improving real task completion time two days after training](pw-simulator-training-transfers-to-real-driving.md) — related
 - [Simulator performance improved significantly from pre-test to post-tests and retention test on all measures except wall collisions](bronchoscopy-simulator-improvement-across-tests.md) — related

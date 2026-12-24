@@ -83,7 +83,7 @@ Confound analysis of instructor consistency: "it seems to not matter whether the
 
 
 ## Related Claims
-- [Active learning in flipped in-class sessions was of low prevalence and did not add to flipped learning effects](active-learning-in-class-no-added-flipped-effect.md) — related
+- [In a meta-analysis, flipped classes with active learning in class had an average effect only slightly larger than those without it (g = 0.42 versus g = 0.33)](active-learning-in-class-no-added-flipped-effect.md) — related
 - [Trainees report high satisfaction with flipped classroom combined with CBL but flag pre-class time burden](flipped-classroom-cbl-satisfaction-pre-class-time-burden.md) — related
 - [Formative evaluation raised adult ESL learners' achievement scores over one semester while traditional teaching produced no noticeable change](formative-evaluation-raises-adult-esl-achievement.md) — related
 - [Flipped classroom shifts study time toward pre-class preparation and away from post-class review, with no difference in total studying time](fc-study-time-reallocation-total-equal.md) — related

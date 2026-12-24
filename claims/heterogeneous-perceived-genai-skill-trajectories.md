@@ -47,6 +47,6 @@ Cross-sectional retrospective questionnaire of 313 analyzed university responses
 
 ## Related Claims
 - [Adolescents' physics and chemistry ability self-concept and task values from seventh to twelfth grade fall into seven distinct motivational trajectories rather than a single declining pattern](seven-physics-chemistry-motivation-trajectories.md) — related
-- [Metacognitive development exhibits equifinality: multiple viable trajectories challenge linear developmental models](equifinality-metacognitive-trajectories.md) — related
+- [A theoretical taxonomy proposes that professionals' metacognition may develop along several viable pathways rather than one linear sequence](equifinality-metacognitive-trajectories.md) — related
 - [Exploratory K-means clustering identifies four heterogeneous student AI-user profiles differing in experience, competence, usefulness, trust, and control, but the solution's optimality and stability are not established](exploratory-four-cluster-student-ai-profiles.md) — related
 - [Exploratory latent class growth analysis identifies four heterogeneous response trajectories, with improvement-related classes more frequent in the intervention group](four-heterogeneous-trajectory-classes-havruta.md) — related

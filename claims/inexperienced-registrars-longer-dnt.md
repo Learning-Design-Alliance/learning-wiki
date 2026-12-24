@@ -45,9 +45,9 @@ Dichotomised unadjusted mixed model analysis for illustrative purposes, with pre
 
 
 ## Related Claims
-- [Experienced and inexperienced registrars showed similar DNT improvements after attending team simulation training](similar-simulation-gains-across-experience.md) — related
+- [Door-to-needle times were about 5 minutes shorter for registrars who had attended team simulation training than for those who had not, among both experienced and inexperienced registrars](similar-simulation-gains-across-experience.md) — related
 - [Each additional prior intravenous thrombolysis administration is associated with a small significant decrease in door-to-needle time among neurology registrars](prior-ivt-cases-reduce-dnt-1-percent-per-case.md) — related
 - [Simulation attendance is associated with a significant reduction in door-to-needle time across experience levels](simulation-attendance-reduces-dnt-21-8-percent.md) — related
-- [Clinical experience does not significantly moderate the benefit of team simulation training on door-to-needle time](no-experience-simulation-interaction-on-dnt.md) — related
+- [The association between team simulation training and shorter door-to-needle time did not differ significantly by registrars' clinical experience](no-experience-simulation-interaction-on-dnt.md) — related
 - [Shortened door-to-needle time after simulation training did not compromise safety: parenchymal haemorrhage occurred in 3.5% of trained-centre patients versus 5.4% in untrained centres (p=0.054)](simulation-training-no-safety-compromise-parenchymal-haemorrhage.md) — related
 - [Directive leadership is most effective with high injury severity or inexperienced teams, while empowering leadership is most effective with low injury severity or experienced teams](directive-vs-empowering-leadership-contingent-on-iss-and-experience.md) — related

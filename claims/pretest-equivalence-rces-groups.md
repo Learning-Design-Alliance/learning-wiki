@@ -45,5 +45,5 @@ Independent samples t-tests on pre-test RCES scores of 26 experiment and 28 cont
 
 
 ## Related Claims
-- [Regular curriculum instruction improved intratextual and nontextual comprehension but not intertextual comprehension in control students](curriculum-instruction-no-intertextual-gain.md) — related
+- [Fourth graders taught with the regular curriculum gained in intratextual and nontextual comprehension over 11 weeks, but not significantly in intertextual comprehension](curriculum-instruction-no-intertextual-gain.md) — related
 - [Reciprocal teaching produced significantly greater expository text comprehension gains than regular curriculum instruction in fourth graders over 11 weeks](reciprocal-teaching-expository-comprehension-gains.md) — related

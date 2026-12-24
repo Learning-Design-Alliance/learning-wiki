@@ -67,7 +67,7 @@ Decoupling analysis (§5.3) using Pearson correlations between learner-side and 
 - [Interest](../learner-variables/interest.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
-- [Curiosity-oriented linguistic interventions via CURIOBOT consistently improve all learner-side exploratory dimensions relative to baseline LLM tutoring across model families](curiosity-interventions-increase-exploratory-learner-behaviors.md) — related
+- [Learners' tutoring dialogues with the curiosity-oriented CURIOBOT were rated more exploratory by LLM judges than dialogues with baseline LLM tutors, across three model families](curiosity-interventions-increase-exploratory-learner-behaviors.md) — related
 - [Curiosity-modulated tutoring produces roughly 2.4× more conversational turns than baseline under fixed time budgets](curiosity-modulation-increases-conversational-turns.md) — related
 - [Some students and teachers described an interactive AI dialogue feature, available at three of five schools, as supporting engagement and agency during revision](interactive-genai-dialogue-promotes-engagement.md) — related
 - [Learner-side gains from curiosity modulation generalize across model families, academic domains, and topic complexity levels](curiosity-gains-generalize-across-models-domains-complexity.md) — related

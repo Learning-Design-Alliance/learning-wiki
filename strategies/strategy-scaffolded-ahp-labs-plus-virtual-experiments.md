@@ -42,7 +42,7 @@ Based on this study, the authors plan fall labs as "a series of At Home Physics 
 ## Claims
 
 - [Students' interest in physics increased significantly in both the fully in-person fall and the partially remote spring semesters, rising slightly less in spring](../claims/claim-physics-interest-increased-remote-semester.md) [+W]
-- [Interviewed students reported learning the most in the student-defined project lab; 75% would assign the project lab and the other 25% a mix of the project and virtual-experiment labs](../claims/claim-project-lab-learned-most-interviews.md) [+W]
+- [Seven of eight interviewed students said they learned the most in the student-defined project lab; six would assign the project lab and two a mix of the project and virtual-experiment labs](../claims/claim-project-lab-learned-most-interviews.md) [+W]
 - [Among the three remote lab types, students found the project lab more instructive, the project and virtual labs equally interesting, and the recorded lab least often most instructive or interesting](../claims/claim-project-lab-most-instructive-remote-types.md) [+W]
 - [Remote labs were roughly as instructive as, and slightly more interesting than, in-person labs in an introductory physics course](../claims/claim-remote-labs-at-least-as-effective-as-in-person.md) [+W]
 

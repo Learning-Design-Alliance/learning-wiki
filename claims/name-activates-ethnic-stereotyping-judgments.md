@@ -42,7 +42,7 @@ In the Study 1 experiment, the two student vignettes differed only in name (Emre
 > "simply inserting a name that indicates an ethnic minority background as compared to a name indicating a German background resulted in these dif ferences"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Study 1 prints χ2(1) = 101.32 for 108 participants, but 82% versus 11% in two groups of about 54 gives roughly 55; 101 is what results from treating the percentages as counts. The difference stays significant.
 
 ## Related Claims
 

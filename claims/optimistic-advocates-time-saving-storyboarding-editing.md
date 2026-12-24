@@ -45,7 +45,7 @@ The Factor 2 (Optimistic Advocates) viewpoint, held by three significantly loadi
 
 
 ## Related Claims
-- [Wary Thinkers share over-reliance and privacy concerns with Pessimists but acknowledge ChatGPT's time-saving benefits](wary-thinkers-overreliance-privacy-time-saving.md) — related
+- [One group of instructional designers ("Wary Thinkers") worries about over-reliance on ChatGPT, privacy and copyright but acknowledges that it saves time](wary-thinkers-overreliance-privacy-time-saving.md) — related
 - [Algorithmic curation on Twitter may amplify optimistic, technically sophisticated AI-in-education narratives while underrepresenting practical implementation concerns and non-technical stakeholders](algorithmic-curation-shapes-aied-discourse-visibility.md) — related
 - [Faculty attitudes toward AI fall into four profiles—optimistic, critical, critically reflective, and neutral—and optimistic faculty with high AI self-efficacy are more likely to adopt AI](faculty-four-ai-attitude-profiles.md) — a broader claim this one bears on
 - [Students perceived ChatGPT as helping with time savings and understanding, but far fewer saw benefits for knowledge application or long-term retention](chatgpt-perceived-time-saving-not-retention.md) — related

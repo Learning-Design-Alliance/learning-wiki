@@ -45,7 +45,7 @@ Group-level marginal inference over the causal EM-derived FSCMs compatible with 
 
 
 ## Related Claims
-- [Counterfactual probabilities of necessity and sufficiency quantify the causal effect of hints and skills on task performance](pn-ps-counterfactuals-help-and-skill-effects.md) — related
+- [A causal model of an assessment can estimate how likely a hint or a skill level is to be necessary or sufficient for solving a task, though its estimates are not yet validated](pn-ps-counterfactuals-help-and-skill-effects.md) — related
 - [Individualised counterfactual inferences estimate whether a specific student would have performed differently under different help conditions](individual-counterfactuals-student-help-conditions.md) — related
 - [Marginal luck probabilities diagnose question calibration, flagging questions 7–9 as prone to over-performance and question 12 as particularly challenging](luck-marginals-question-calibration-diagnostic.md) — related
 - [Across countries, the association between school autonomy and students' digital skills is conditional on teacher support, which the authors read as autonomy compensating where teacher support is low](autonomy-teacher-support-compensatory-interaction-digital-skills.md) — related

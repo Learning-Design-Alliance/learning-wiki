@@ -61,7 +61,7 @@ Problems in the article itself, found on checking this page against it: Experime
 - [The retrieval benefit occurs at the level of individual items, not through general practice at retrieval](retrieval-benefit-item-level.md) — related
 - [Several candidate moderators show no reliable effects: retention interval, test type, presentation mode, and publication status](interleaving-null-moderators-retention-test-presentation.md) — related
 - [Retrieval practice takes more learning time than worked examples, and variability slows improvement during practice](retrieval-practice-time-cost-and-slower-varied-learning.md) — related
-- [Retention declines with interval (time-dependent forgetting) across images, details, and details-per-image measures](time-dependent-forgetting-across-intervals.md) — related
+- [People recalled fewer images and details 9 or 28 days after viewing than after 1 hour, but only image recall fell significantly further between 9 and 28 days](time-dependent-forgetting-across-intervals.md) — related
 - [Vocabulary retention declines from immediate to 24-hour-delayed no-feedback testing, and goal-directed associations are more semantically distant but slower to produce than free associations](retention-declines-and-goal-directed-costs-more-effort.md) — related
 - [Losses after long breaks in naturalistic practice are rapidly offset by very little practice: a single gameplay can restore prior performance levels even after delays of hundreds of days](rapid-relearning-single-gameplay.md) — related
 - [Delay between learning and testing reduces accuracy only after one day, and equally across learning strategies](one-day-delay-reduces-accuracy-equally.md) — related

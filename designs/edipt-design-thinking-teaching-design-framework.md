@@ -17,7 +17,7 @@ sources:
 # EDIPT design thinking as a framework for designing medical course teaching
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 The article applies the "EDIPT" (Empathy, Define, Ideate, Prototype and TEST) design thinking theory originating at the Stanford University Design School to design teacher activities, student activities and technical tools for histology and embryology teaching. Each phase maps to a teaching-design task: empathy gathers teacher and student needs, define sets reform objectives, ideate explores strategies such as case-based and collaborative learning, prototype implements the flipped classroom, and test evaluates impact for ongoing improvement.
@@ -40,7 +40,7 @@ The article applies the "EDIPT" (Empathy, Define, Ideate, Prototype and TEST) de
 
 ### Claims
 - [Dt Flipped Students Report Multiple Ability Gains](../claims/dt-flipped-students-report-multiple-ability-gains.md) [+M]
-- [Dt Iteration Between Sessions Improved Student Feedback](../claims/dt-iteration-between-sessions-improved-student-feedback.md) [+M]
+- [Dt Iteration Between Sessions Improved Student Feedback](../claims/dt-iteration-between-sessions-improved-student-feedback.md) [+W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

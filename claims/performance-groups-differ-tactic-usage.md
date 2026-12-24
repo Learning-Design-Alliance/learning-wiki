@@ -47,7 +47,7 @@ Process mining (bupaR, Heuristic Miner) of tactic sequences across sessions for 
 ## Related Claims
 - [Content and assessment oriented tactic is a distinct, integrated tactic rather than a simple combination of content and assessment tactics](content-assessment-tactic-integrated-not-splice.md) — related
 - [High-performance learners show stronger alignment of learning tactic choices with the tasks provided in the learning design](high-performance-alignment-tactics-design.md) — related
-- [Learning tactics shaped by instructional cues are embedded in different units of study in the MOOC](instructional-cues-embed-tactics-units.md) — related
+- [MOOC learners' dominant learning tactics differed between course units in line with each unit's learning design](instructional-cues-embed-tactics-units.md) — related
 - [Cluster analysis of MOOC trace data identifies four learning tactics: Search oriented, Content and assessment oriented, Content oriented, and Assessment oriented](four-learning-tactics-mooc-cluster-analysis.md) — related
 - [Process mining shows low performers access solutions more and transition to hints after incorrect submissions more than high performers](process-mining-transitions-differ-by-quartile.md) — related
 - [Process mining showed LPK students began with preparatory tasks and achieved a higher proportion of correct decisions, while HPK students skipped preparation and increasingly took advanced tasks](process-mining-correct-decision-lpk.md) — related

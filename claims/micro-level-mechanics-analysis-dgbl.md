@@ -46,5 +46,5 @@ Authors' hypothesis, grounded in their interpretation of inconsistent DGBL-motiv
 
 ## Related Claims
 - [Digital transformation permeates all levels of the education system as an interdependent structure](digital-transformation-interdependent-multi-level-structure.md) — related
-- [Progressive engagement through the PFO model shifted students' reasoning about the game system from micro-level to macro-level abstraction](pfo-progression-micro-to-macro.md) — related
+- [As students moved from playing to modding a simulation game, their reasoning about the game system went from mostly micro-level to more macro-level](pfo-progression-micro-to-macro.md) — related
 - [Game design, not learner age or linguistic background, determines DGBL effectiveness; adventure games outperform non-adventure games](game-design-moderates-dgbl-effectiveness.md) — related

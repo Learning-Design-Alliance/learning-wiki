@@ -48,5 +48,5 @@ Analysis of voluntary weekly pre/post questionnaires on the Moodle platform, wit
 - [An interactive-engagement mechanics course using MasteringPhysics yields a normalised FCI gain of about 0.18 with a statistically significant pre-to-post improvement](cbcmp-fci-normalised-gain-018.md) — related
 - [Normalised gains on the six force-identification FCI questions are low, ranging from 13% to 30%](low-gain-force-identification-questions.md) — related
 - [Students show a statistically significant pre-to-post gain on the FCI as a whole, with a low normalised gain of 0.20](fci-significant-prepost-gain-low-normalised-gain.md) — related
-- [Student-designed tutorials produced high normalized learning gains (Hake gain 0.8) in tutored introductory physics students](student-tutorials-hake-gain-0-8.md) — reports the opposite
-- [Traditional teaching produced normalized gains of only 7–14% while the P&E method with new study materials reached 45%](traditional-low-gain-versus-pe-45-percent.md) — related
+- [Introductory physics students typically scored 40% before and 90% after tutorials designed by undergraduate student teachers (Hake gain 0.8)](student-tutorials-hake-gain-0-8.md) — reports the opposite
+- [Traditionally taught physics groups had normalized gains of 7–14% each year, against 45% for the 2012 group taught with the interactive P&E method and new study materials](traditional-low-gain-versus-pe-45-percent.md) — related

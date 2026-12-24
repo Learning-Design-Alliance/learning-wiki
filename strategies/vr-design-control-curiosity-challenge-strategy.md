@@ -52,7 +52,7 @@ The article's practical guidelines for VR teaching systems: designers should cre
 - [Immersion level moderates the model: IVR showed a stronger control–presence effect and stronger flow effects on motivation, interest, and self-efficacy, while Desktop VR reduced extraneous cognitive load more effectively](../claims/ivr-desktop-vr-moderating-effects.md) [+W]
 - [Presence positively affects the flow state in VR learning, explaining 65.1% of flow variance](../claims/presence-drives-flow-vr-learning.md) [+W]
 - [Immersion in VR increases learner presence and minimizes distractions but can create extraneous cognitive load that detracts from learning objectives](../claims/vr-immersion-balance-extraneous-load.md) [+W]
-- [Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (d = -0.10 across 9 tests)](../claims/immersion-principle-no-vr-benefit.md) [~W]
+- [Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (effect size -0.10 across 9 tests)](../claims/immersion-principle-no-vr-benefit.md) [~W]
 - [Immersion in virtual reality adds extraneous load yet can boost transfer, enjoyment, and motivation, with no significant effect on retention](../claims/immersion-cost-benefit-transfer-motivation.md) [+W]
 - [Immersive lessons show a small effect size advantage over less immersive technology, but increased presence does not necessarily lead to more learning](../claims/immersive-lessons-small-advantage-presence-not-sufficient.md) [+W]
 

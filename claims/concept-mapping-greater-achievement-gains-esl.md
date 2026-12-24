@@ -48,8 +48,8 @@ Randomized pretest-posttest control group study of 79 ESL students comparing a c
 ## Related Claims
 - [ESL students taught concept mapping show significantly greater gains in self-regulation strategies (self-monitoring and knowledge acquisition strategies) than the alternative strategy group](concept-mapping-greater-self-regulation-gains-esl.md) — related
 - [Teacher-student interactive semantic mapping produced higher EFL reading comprehension posttest scores than teacher-initiated and student-mediated semantic mapping](interactive-semantic-mapping-outperforms-teacher-initiated-and-student-mediated.md) — related
-- [Advanced L2 learners taught the core senses of to, for and at with diagrams show pre- to post-test gains in knowing when to use them, in one uncontrolled study reported second-hand](cl-core-sense-preposition-instruction-improves-use.md) — related
-- [Students showed significant learning gains on domain knowledge (large effect) and concept maps (medium effect) after a 45-minute SRL-rich learning task](srl-task-learning-gains-domain-concept-maps.md) — related
+- [Advanced L2 learners taught the core senses of to, for and at with diagrams show pre- to post-test gains in understanding when to use them, in one study reported second-hand](cl-core-sense-preposition-instruction-improves-use.md) — related
+- [University students scored higher on a domain knowledge test (large effect) and concept maps (medium effect) after a 45-minute reading and essay-writing task, with no comparison group](srl-task-learning-gains-domain-concept-maps.md) — related
 - [Reading strategy instruction in L2 (English) produced significantly greater gains in English reading comprehension than regular instruction](l2-strategy-instruction-improves-english-reading-comprehension.md) — related
 - [Concept mapping as a post-reading strategy significantly improves EFL learners' critical thinking ability](concept-mapping-improves-efl-critical-thinking.md) — related
 - [The Application domain of Bloom's taxonomy showed no statistically significant improvement following concept mapping–based instruction](cm-application-domain-no-significant-gain.md) — related

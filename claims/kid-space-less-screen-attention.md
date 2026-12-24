@@ -51,5 +51,5 @@ Observational and multimodal analysis in a single exploratory case study, with n
 - [In a multimedia animation, participants focused more on signalled objects and detected fewer changes in other screen areas](signalling-focuses-attention-reduces-change-detection-elsewhere.md) — related
 - [Cluttered classroom walls distract children and reduce learning, while intermediate-stimulation orderly classrooms support it](orderly-classroom-environments-support-learning.md) — related
 - [Much bodily-material coordination in touchscreen collaboration occurs in the space off the screen](bodily-material-interaction-off-screen.md) — related
-- [Episodes of off-task play with maker materials caused temporal fragmentation of groups' joint attention on the learning challenge](temporal-fragmentation-joint-attention-makerspace.md) — related
-- [Navigational and interactional challenges in VR, such as unintended teleportation and difficulty triggering the capillary refill animation, broke fidelity and shifted attention away from learning objectives](vr-fidelity-breakers-shift-attention.md) — related
+- [In one makerspace group, playing with laser pens briefly broke up joint work on the challenge, but the students returned to it and finished](temporal-fragmentation-joint-attention-makerspace.md) — related
+- [In a study of 15 virtual reality simulation sessions, unintended teleportation and trouble triggering the capillary refill animation broke fidelity and drew some participants' attention away from patient care](vr-fidelity-breakers-shift-attention.md) — related

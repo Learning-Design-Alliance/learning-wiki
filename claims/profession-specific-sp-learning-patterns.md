@@ -47,5 +47,5 @@ Thematic analysis finding from the cross-profession comparison of questionnaire 
 ## Related Claims
 - [Joint team-based training during single-port transition clarifies role-specific constraints and improves collaborative problem-solving](joint-sp-team-training-shared-mental-models.md) — related
 - [Experienced physicians with extensive multi-port experience report limited perceived learning gains from single-port transition training](prior-expertise-limits-sp-training-gains.md) — related
-- [Healthcare providers' learning experiences during single-port robotic surgery transition training align with Kolb's four-stage experiential learning cycle](sp-transition-training-aligns-kolb-cycle.md) — related
+- [Most surgical staff described single-port robotic surgery training in terms that fit Kolb's four learning stages, but some highly experienced surgeons reported learning little](sp-transition-training-aligns-kolb-cycle.md) — related
 - [Both physicians and nurses report increased confidence and interprofessional coordination after single-port transition training](sp-training-confidence-coordination-gains.md) — related

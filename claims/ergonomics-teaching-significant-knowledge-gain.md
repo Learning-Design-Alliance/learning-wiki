@@ -46,6 +46,6 @@ In the cross-over trial with 45 third-year dental students, questionnaire scores
 
 ## Related Claims
 - [Third-year dental students have good baseline knowledge of dental ergonomics before any teaching, with no difference between groups](baseline-ergonomics-knowledge-72-percent.md) — related
-- [Live lectures and videos produce similar learning outcomes in dental ergonomics, with no statistically significant difference between formats](live-lectures-videos-similar-ergonomics-outcomes.md) — related
+- [Live lectures and videos produced similar knowledge test scores in dental ergonomics, with no statistically significant difference between formats](live-lectures-videos-similar-ergonomics-outcomes.md) — related
 - [All three teaching methods (live, flipped video, interactive flipped) produced statistically significant pre-to-post knowledge gains in a single dental lecture](three-methods-significant-pre-post-gains-dental-lecture.md) — a broader claim this one bears on
 - [Third-year dental students' implementation of ergonomic knowledge into practice is poor despite good theoretical learning outcomes](poor-implementation-ergonomics-practice.md) — related

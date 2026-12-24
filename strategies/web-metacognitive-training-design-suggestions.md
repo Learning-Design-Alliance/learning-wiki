@@ -17,7 +17,7 @@ sources:
 # Design web-based metacognitive training with structural reflection, social interaction, and self-awareness activities
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · 3 claims (3 for) · 2 studies (2 causal), `q2`–`q3` · 1 of 2 report an effect size · 2 claims rest on one study
 
 ## Description
 Based on their findings, the authors recommend that e-learning materials for metacognitive skills integrate "more training on structural reflection, social interaction, and self-awareness". They suggest exploiting computer graphics for deeper reflective training in self-monitor, embedding dialogues and interactions between students and instructors since transfer of metacognitive skills relies on social interaction, and emphasizing the self-observation, self-judgment, and self-reaction processes in self-evaluate design. They also advise allocating time for content review and developing online tests of learning transfer.

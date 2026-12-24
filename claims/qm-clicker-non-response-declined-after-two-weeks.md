@@ -45,7 +45,7 @@ Weekly non-response percentages shown in Fig. 4 for ICT and GCT, counted only fo
 
 
 ## Related Claims
-- [In an upper-level QM course, student performance on clicker questions rose significantly from ICT to GCT in one single-group pre-post study](qm-clicker-gct-improvement-over-ict.md) — related
+- [In one upper-level quantum mechanics class, students answered more clicker questions correctly after discussing them with peers (85%) than on their own beforehand (69%)](qm-clicker-gct-improvement-over-ict.md) — related
 - [Gains from ICT to GCT grew each week for the first five weeks of the course, with a dip in week 6](qm-clicker-gains-learning-curve-five-weeks.md) — related
 - [Students in one uncontrolled pre-test-to-post-test study: groups in which no member answered the ICT correctly all answered the GCT correctly 31% of the time](qm-clicker-co-construction-31-percent.md) — related
 - [Students who scored below average on the ICT showed greater increases in performance from ICT to GCT after peer interaction, though some students' performance did not increase, in one uncontrolled pre-post study](qm-clicker-low-ict-students-benefited-most.md) — related

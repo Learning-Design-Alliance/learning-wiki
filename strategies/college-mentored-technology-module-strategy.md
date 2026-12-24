@@ -17,7 +17,7 @@ sources:
 # College-mentored technology module with step-by-step virtual lab handouts and in-class troubleshooting
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 qualitative), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 qualitative), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The article describes an outreach program in which college fellows create and implement technology-rich science lessons in collaboration with the classroom teacher. After the pre-quiz, mentors gave brief introductions to series and parallel circuits, provided step-by-step instructions for building circuits in the online module, and circulated to troubleshoot issues, which gave them "one-on-one time with the students". This freed the teacher to address individual student needs rather than the entire class.

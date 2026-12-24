@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The Guided Reflection Form elicited at least one narrative, growth, or action statement in nearly all student reflections
-description: The Guided Reflection Form elicited at least one narrative, growth, or action statement in nearly all student reflections
+title: "Nearly all weekly reflections written with the Guided Reflection Form contained a narrative, growth or action statement, though action statements appeared in only about 40%"
+description: "Nearly all weekly reflections written with the Guided Reflection Form contained a narrative, growth or action statement, though action statements appeared in only about 40%"
 id: grf-elicits-narrative-growth-action-statements
 status: review
 generated:
@@ -9,13 +9,12 @@ generated:
   at: 2026-11-17
 evidence_strength: moderate
 newest_evidence: 2015
-source_checked: 2026-12-22
 sources:
   - id: dimitri-r-dounas-frazer-and-daniel-l-reinholz-2015
     resource: "https://doi.org/10.1119/1.4930083"
     title: "Dimitri R. Dounas-Frazer and Daniel L. Reinholz. (2015). Attending to lifelong learning skills through guided reflection in a physics class. [doi:10.1119/1.4930083](https://doi.org/10.1119/1.4930083)"
     author: Dimitri R. Dounas-Frazer and Daniel L. Reinholz
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 3
@@ -23,7 +22,7 @@ sources:
     resource: "https://doi.org/10.1119/1.4930083"
     title: "Dimitri R. Dounas-Frazer and Daniel L. Reinholz. (2015). Attending to lifelong learning skills through guided reflection in a physics class. [doi:10.1119/1.4930083](https://doi.org/10.1119/1.4930083)"
     author: Dimitri R. Dounas-Frazer and Daniel L. Reinholz
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 3
@@ -31,22 +30,22 @@ sources:
     resource: "https://doi.org/10.1119/1.4930083"
     title: "Dimitri R. Dounas-Frazer and Daniel L. Reinholz. (2015). Attending to lifelong learning skills through guided reflection in a physics class. [doi:10.1119/1.4930083](https://doi.org/10.1119/1.4930083)"
     author: Dimitri R. Dounas-Frazer and Daniel L. Reinholz
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 3
 ---
 
-# The Guided Reflection Form elicited at least one narrative, growth, or action statement in nearly all student reflections
+# Nearly all weekly reflections written with the Guided Reflection Form contained a narrative, growth or action statement, though action statements appeared in only about 40%
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (3 entries) · design `r3` · `q2`
-> **Currency** · newest study 2015 · checked against its sources 2026-12-22 (automated, 3 of 3 entries) · not reviewed by a person
+> **Evidence** · 1 study (3 entries) · design `r3` · `q1`
+> **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` 94% of the 97 weekly reflections contained at least one narrative, growth, or action statement. [→ Dimitri R. Dounas-Frazer and Daniel L. Reinholz 2015](#dimitri-r-dounas-frazer-and-daniel-l-reinholz-2015)
-`q2 i?` Coding of narrative, growth, and action statements reached substantial to almost perfect inter-rater agreement. [→ Dimitri R. Dounas-Frazer and Daniel L. Reinholz 2015 (2)](#dimitri-r-dounas-frazer-and-daniel-l-reinholz-2015-2)
-`q2 i?` About two thirds of reflections contained more than one statement type, usually a narrative statement coupled with growth, action, or both. [→ Dimitri R. Dounas-Frazer and Daniel L. Reinholz 2015 (3)](#dimitri-r-dounas-frazer-and-daniel-l-reinholz-2015-3)
+`q1 i?` 94% of the 97 weekly reflections contained at least one narrative, growth, or action statement. [→ Dimitri R. Dounas-Frazer and Daniel L. Reinholz 2015](#dimitri-r-dounas-frazer-and-daniel-l-reinholz-2015)
+`q1 i?` Coding of narrative, growth, and action statements reached substantial to almost perfect inter-rater agreement. [→ Dimitri R. Dounas-Frazer and Daniel L. Reinholz 2015 (2)](#dimitri-r-dounas-frazer-and-daniel-l-reinholz-2015-2)
+`q1 i?` About two thirds of reflections contained more than one statement type, usually a narrative statement coupled with growth, action, or both. [→ Dimitri R. Dounas-Frazer and Daniel L. Reinholz 2015 (3)](#dimitri-r-dounas-frazer-and-daniel-l-reinholz-2015-3)
 
 ## Evidence
 
@@ -54,9 +53,9 @@ sources:
 
 Dimitri R. Dounas-Frazer and Daniel L. Reinholz. (2015). Attending to lifelong learning skills through guided reflection in a physics class. [doi:10.1119/1.4930083](https://doi.org/10.1119/1.4930083)
 
-`q2 · i?` · `design · r3`
+`q1 · i?` · `design · r3`
 
-Coding analysis of 97 weekly reflections submitted by 12 students in an upper-division Modeling Instruction physics course, treated as homework and graded for completion. The article reports that "Almost all (94%) of the 97 reﬂections contained at least one narrative, growth, or action statement."
+Coding analysis of 97 weekly reflections submitted by 12 students in an upper-division Modeling Instruction physics course, treated as homework and graded for completion. No group reflected without the form. On average, students included narrative statements in about 80% of their reflections, growth statements in 50% and action statements in 40%. The article reports that "Almost all (94%) of the 97 reﬂections contained at least one narrative, growth, or action statement."
 
 > "Almost all (94%) of the 97 reﬂections contained at least one narrative, growth, or action statement."
 
@@ -64,7 +63,7 @@ Coding analysis of 97 weekly reflections submitted by 12 students in an upper-di
 
 Dimitri R. Dounas-Frazer and Daniel L. Reinholz. (2015). Attending to lifelong learning skills through guided reflection in a physics class. [doi:10.1119/1.4930083](https://doi.org/10.1119/1.4930083)
 
-`q2 · i?` · `design · r3`
+`q1 · i?` · `design · r3`
 
 Percent agreement and Cohen's unweighted kappa were computed for the 71 reflections coded independently by the two authors. The article concludes there was "substantial to almost perfect agreement on narrative, growth, and action statements", with results summarized in Table I.
 
@@ -74,7 +73,7 @@ Percent agreement and Cohen's unweighted kappa were computed for the 71 reflecti
 
 Dimitri R. Dounas-Frazer and Daniel L. Reinholz. (2015). Attending to lifelong learning skills through guided reflection in a physics class. [doi:10.1119/1.4930083](https://doi.org/10.1119/1.4930083)
 
-`q2 · i?` · `design · r3`
+`q1 · i?` · `design · r3`
 
 Breakdown of statement-type combinations across the 97 reflections, shown in a Venn diagram. The article reports that "About two thirds of reﬂections contained more than one type of statement", most often narrative coupled with growth, action, or both.
 

@@ -66,7 +66,7 @@ Descriptive report card comparison in the same analysis: 'the experimental group
 
 ## Related Claims
 - [Integrating weekly Kahoot! activities improved elementary students' post-test science knowledge compared with textbook-only instruction](kahoot-post-science-knowledge-gains.md) — related
-- [The context-based instructional design produced higher post-test cognitive achievement than the existing curriculum when prior readiness was controlled](context-based-ecosystem-design-higher-achievement.md) — related
+- [Seventh graders taught with a context-based instructional design scored higher on a post-test of ecosystem, biodiversity and environmental issues than those taught with the existing curriculum, after adjusting for prior readiness](context-based-ecosystem-design-higher-achievement.md) — related
 - [TRIO students enrolled in the IL course linked to introductory psychology earned higher final course grades than matched and TRIO control students, significantly so against the TRIO controls](il-course-higher-psychology-final-grades.md) — related
 - [Medical students in an integrated histology course scored significantly higher on the end-of-semester exam than non-participants taught traditionally](integrated-histology-higher-test-scores.md) — related
 - [Engineering physics students encouraged to use ChatGPT throughout the semester earned lower grades than the control cohort across all grading periods, with a statistically significant difference in final-grade means](chatgpt-cohort-lower-physics2-grades.md) — related

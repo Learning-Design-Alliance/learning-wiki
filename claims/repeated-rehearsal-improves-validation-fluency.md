@@ -47,7 +47,7 @@ Case-vignette evidence from Supervision Session 2: four successive role-play att
 ## Related Claims
 - [In this case, DP supervision of a therapist delivering Behavioral Activation coincided with improved client outcomes, with BDI falling from 31 at intake to 15 at final assessment](dp-supervision-case-bdi-improvement.md) — related
 - [Simulation Based Education With Deliberate Practice Improves Clinical Skill Acquisition](simulation-based-education-with-deliberate-practice-improves-clinical-outcomes.md) — a broader claim this one bears on
-- [Repeated simulator attempts improve VRS performance, with expert groups showing no further improvement](vrs-simulator-performance-curves-improve.md) — related
+- [Novices' and residents' scores on vitreoretinal surgery simulators rose over repeated attempts, while experienced surgeons' scores did not improve in two small studies](vrs-simulator-performance-curves-improve.md) — related
 - [Experienced occupational therapists are more likely to feel competent delivering psychotherapy](experience-linked-ot-psychotherapy-competence-confidence.md) — related
 - [AI multimodal feedback is rated higher than educator feedback on specificity, clarity, simplicity, motivation, satisfaction, and lower mental effort, with comparable correctness, trust, and acceptance](ai-feedback-higher-perceived-quality-value.md) — related
 - [AI-generated feedback significantly improves counselors' responses to client resistance in a controlled experiment](ai-feedback-improves-counselor-responses-experiment.md) — related

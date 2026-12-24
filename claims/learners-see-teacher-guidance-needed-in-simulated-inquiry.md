@@ -46,4 +46,4 @@ Qualitative thematic analysis of individual interviews with selected experimenta
 
 ## Related Claims
 - [Minimal guidance is less effective for novices than explicit instruction](minimal-guidance-less-effective-for-novices.md) — a broader claim this one bears on
-- [School administration reported practical difficulties with tablet implementation, including teacher workload, battery life, and off-task device use](tablet-implementation-difficulties-administration.md) — related
+- [The principal and assistant principal of one school reported practical difficulties with tablets in first grade, including teacher workload, battery life and off-task use](tablet-implementation-difficulties-administration.md) — related

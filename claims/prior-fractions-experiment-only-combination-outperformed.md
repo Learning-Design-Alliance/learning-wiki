@@ -48,5 +48,5 @@ The article reports its prior fractions experiment: "only the understanding-perc
 - [Proportional Reasoning](../learner-variables/proportional-reasoning.md) — outcome: instruction changes it
 
 ## Related Claims
-- [Only the combined condition outperformed the control condition on a test of chemistry knowledge](combined-condition-only-outperformed-control-chemistry.md) — related
+- [Perception activities helped undergraduates learn chemistry only when combined with understanding activities; without them, they lowered scores below the control condition](combined-condition-only-outperformed-control-chemistry.md) — related
 - [Working on understanding-activities reduced errors in subsequent perception-activities, with no evidence for the reverse direction](understanding-activities-reduced-subsequent-perception-errors.md) — related

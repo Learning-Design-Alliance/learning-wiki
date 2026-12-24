@@ -45,6 +45,6 @@ In the same randomized trial, the theoretical assessment covered curriculum know
 
 
 ## Related Claims
-- [DOPS-based assessment yields no statistically significant difference in PI skill operation scores compared with traditional assessment](dops-no-difference-pi-skill-operation-scores.md) — related
+- [After the same pressure injury training, nurses assessed with DOPS and nurses assessed traditionally had skill scores that did not differ significantly, each group scored with its own form](dops-no-difference-pi-skill-operation-scores.md) — related
 - [Fourth-year medical students in a workplace-based learning program with mini-CEX and DOPS achieve higher MCQ knowledge scores than standard-clerkship peers](wblp-mini-cex-dops-higher-mcq-scores.md) — related
 - [Integrated online-PBL-CBL teaching improves six DOPS procedural dimensions but not overall DOPS performance](online-pbl-cbl-dops-six-dimensions-improved.md) — related

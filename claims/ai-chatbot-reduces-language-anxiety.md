@@ -54,5 +54,5 @@ Problems in the article itself, found on checking this page against it: Printed 
 - [AI-driven personalized foreign language learning reduces college students’ learning anxiety compared with traditional methods](ai-personalized-learning-reduces-anxiety.md) — related
 - [Cooperative learning significantly reduces foreign language writing anxiety compared with solitary writing](cooperative-writing-reduces-efl-writing-anxiety.md) — related
 - [Flipped learning reduces but does not eradicate writer's block in ESP business students relative to traditional teaching](flipped-learning-reduces-writers-block-not-eradicated.md) — related
-- [The process writing approach significantly decreased writing anxiety relative to traditional instruction](process-writing-decreases-writing-anxiety.md) — related
+- [Students taught with the process writing approach reported lower writing anxiety afterwards than students taught with the traditional method](process-writing-decreases-writing-anxiety.md) — related
 - [Secondary students learning Ukrainian with chatbots showed a larger rise in speech acts per lesson than students taught traditionally](chatbot-increased-speech-acts-secondary-ukrainian.md) — related

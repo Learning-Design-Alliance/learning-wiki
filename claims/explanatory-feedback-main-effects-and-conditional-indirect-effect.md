@@ -65,7 +65,7 @@ Conditional indirect effects from the PROCESS analysis (5000 bootstrap resamples
 
 
 ## Related Claims
-- [Providing explanations widens the human–AI gap in perceived fairness, with a larger fairness improvement in the teacher condition](explanations-widen-fairness-gap.md) — related
+- [Explaining a grade raised junior high students' perceived fairness more when the grader was a teacher than when it was AI, widening the human–AI gap in a scenario experiment](explanations-widen-fairness-gap.md) — related
 - [Explanatory feedback positively moderates only the path from decision-making agent to perceived fairness, not the direct path to decision acceptance](explanatory-feedback-moderates-only-fairness-path.md) — reports the opposite
 - [Perceived fairness partially mediates the effect of decision-making agent on decision acceptance, accounting for 67.52% of the total effect](perceived-fairness-mediates-agent-acceptance.md) — related
 - [Students find computer-based simulation feedback insufficient because incorrect responses are marked without explanation](simucase-feedback-insufficient.md) — related

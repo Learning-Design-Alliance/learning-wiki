@@ -49,7 +49,7 @@ Nonrandomized control group pretest-posttest quasi-experiment with two classes o
 - [Hybrid-PjBL does not significantly increase learning motivation relative to conventional instruction, though descriptive trends favor it](hybrid-pjbl-motivation-null.md) — related
 - [Pre-service mathematics teachers in a flipped instructional technologies course scored higher on the achievement posttest than a traditionally taught group, in a quasi-experiment](flipped-classroom-higher-achievement-preservice-math.md) — related
 - [Pre-service teachers taught with flipped learning scored significantly higher than lecture-taught peers on the first, second and final exams, but not on final grade](flipped-learning-higher-exam-scores-preservice-teachers.md) — related
-- [Integrating YouTube videos into EFL instruction produced significantly higher post-test content learning than lecture-based instruction](youtube-integration-higher-efl-posttest-scores.md) — related
+- [EFL student teachers taught a course with YouTube videos, discussion and slides scored higher on a content test than a group taught by lecture](youtube-integration-higher-efl-posttest-scores.md) — related
 - [Blended BOPPPS teaching is associated with higher total scores than lecture-based learning in Chinese medical undergraduates](blended-boppps-higher-total-scores.md) — related
 - [PjBL students achieved higher physics achievement than DI students in a grade X quasi-experiment](pjbl-higher-physics-achievement-than-di.md) — related
 - [In an online Geography Education Research Methods course, a class taught with PjBFC scored higher on a critical thinking post-test than a class taught with PjBL](cl-pjbfc-higher-posttest-ct-than-pjbl.md) — related

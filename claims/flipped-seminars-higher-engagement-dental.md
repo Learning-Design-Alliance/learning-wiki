@@ -47,12 +47,12 @@ Observational report from the dental programme's own course evaluations after th
 ## Related Claims
 - [Electronic resources as adjuncts to in-person teaching were associated with increased attendance in three studies](electronic-resources-adjunct-increased-attendance.md) — related
 - [Pre-seminar preparation did not clearly determine flipped-classroom test gains, and unprepared students were noninferior to conventional students](fc-preparation-noninferior-unprepared.md) — related
-- [Students perceived the flipped classroom as more interactive and thought-provoking but rated teachers as less helpful and called preparation time-consuming](fc-student-perception-interactive-time-consuming.md) — related
+- [Students rated flipped pharmacology seminars as more interactive and thought-provoking than conventional ones, but found them time-consuming](fc-student-perception-interactive-time-consuming.md) — related
 - [Flipped classroom performance advantages persisted at two weeks in all topics except FC #2, where only a trend appeared](fc-delayed-two-week-retention.md) — related
 - [Flipped classroom seminars improved immediate topic-specific test performance in three of four pharmacology topics compared with conventional teaching](fc-immediate-test-gains-three-topics.md) — related
 - [Transitioning a dental materials course to a flipped classroom format was followed by positive shifts in student satisfaction feedback across delivery, time, accessibility and content](fc-transition-positive-scef-feedback-dental-materials.md) — related
 - [After the flipped classroom transition, students submitted significantly more course evaluation comments, and nearly all agreed the course was enjoyable and the format effective](more-scef-comments-and-high-agreement-after-fc.md) — related
 - [Research-based interactive teaching techniques developed in undergraduate courses can be successfully employed in graduate courses](per-techniques-work-in-graduate-courses.md) — related
-- [A previous direct-lesson introduction of Audacity produced weak engagement and no materials, while the flipped-classroom format produced engagement and educational materials](direct-lesson-vs-flipped-engagement-contrast.md) — related
+- [In one pre-service physics course, a direct lesson on Audacity was followed by weak engagement and no materials, while a later flipped cohort of four teachers each made a learning path](direct-lesson-vs-flipped-engagement-contrast.md) — related
 - [A fully student-led seminar unit on complex systems research topics was reported to yield high engagement and enrolment growth](student-led-seminars-high-engagement.md) — related
 - [Objective indicators corroborate student-reported engagement in flipped classrooms, including increased attendance and high video access rates](fc-objective-engagement-evidence.md) — related

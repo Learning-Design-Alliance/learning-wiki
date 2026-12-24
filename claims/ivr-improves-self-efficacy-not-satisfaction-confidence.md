@@ -67,7 +67,7 @@ Random-effects meta-analyses of 9 studies for satisfaction and 8 for confidence 
 - [IVR simulation significantly improves nursing students' knowledge acquisition with a small-to-medium effect](ivr-improves-nursing-knowledge-acquisition.md) — related
 - [IVR simulation does not significantly improve nursing students' skill performance](ivr-no-significant-skill-performance-effect.md) — related
 - [The effect of high-fidelity simulation on practising nurses' self-confidence is inconclusive, varying by study design](hfs-self-confidence-inconclusive-design-dependent.md) — related
-- [IVR knowledge benefits appear immediately post-intervention but attenuate at later follow-up](ivr-knowledge-gains-attenuate-at-follow-up.md) — related
+- [The knowledge benefit of IVR simulation was significant immediately after the intervention but not at later follow-up, though the two did not differ significantly](ivr-knowledge-gains-attenuate-at-follow-up.md) — related
 - [Nursing home managers report significantly higher palliative care self-efficacy than residential care home managers](nursing-vs-residential-manager-confidence.md) — related
 - [VP training adds no measurable benefit over standard training for general self-efficacy in nursing students](vp-no-added-effect-general-self-efficacy.md) — related
 - [VR medical education does not significantly improve self-efficacy (g = 0.46, ns)](vr-education-self-efficacy-not-significant.md) — reports the opposite

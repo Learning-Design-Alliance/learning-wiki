@@ -46,5 +46,5 @@ Theme from the qualitative coding of written reflections, reported less frequent
 
 ## Related Claims
 - [Carrying out the contemplative practices made undergraduate physics students highly aware of the applicability of formal physics principles to their observations and embodied experience](contemplative-practices-awareness-of-formal-theory-applicability.md) — related
-- [Emphasizing scientific modeling as a shared practice helps students achieve an integrated understanding across physics and biology](modeling-shared-practice-bridges-physics-biology.md) — related
+- [Emphasizing scientific modeling as a shared practice is proposed as a way to help students reach an integrated understanding across physics and biology](modeling-shared-practice-bridges-physics-biology.md) — related
 - [Sun-based projects offer practical advantages: short class-time observations, rapid visible changes, interdisciplinary links, and low-cost participation via Radio Jove under 350 USD](sun-project-practical-advantages.md) — related

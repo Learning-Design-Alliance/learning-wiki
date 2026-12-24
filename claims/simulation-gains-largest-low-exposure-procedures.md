@@ -65,5 +65,5 @@ Direct paired comparison of improvement magnitudes between the two named procedu
 
 ## Related Claims
 - [After 12 months of AI-enhanced platform training, obstetrics and gynecology residents improved significantly across all four competency dimensions, with the largest gains in clinical reasoning and clinical skills](ai-progressive-training-four-dimension-competency-gains.md) — a broader claim this one bears on
-- [HFS/curriculum integration significantly improves OSCE performance in vaginal delivery management (81% vs. 50%)](hfs-integration-vaginal-delivery-osce.md) — related
+- [Nursing students who attended an integrated high-fidelity simulation session scored higher on a vaginal delivery care OSCE than a non-randomised control group (81% vs. 50%)](hfs-integration-vaginal-delivery-osce.md) — related
 - [In the same RCT, no significant between-group differences were observed in baseline theoretical knowledge or clinical skills scores before teaching](pbl-virtual-simulation-no-baseline-differences-trauma-orthopedics.md) — related

@@ -44,7 +44,7 @@ The article recommends that student training in self-regulation at university ex
 ## Claims
 
 - [Students' self-regulation level significantly affects coping strategy use, with higher self-regulation associated with more problem-focused and less emotion-focused coping](../claims/sr-level-affects-coping-strategies.md) [+M]
-- [Extended SRL training programs enhance university students' academic performance, SRL strategies, and motivation (overall g = .38)](../claims/srl-training-university-students-overall-g38.md) [+W]
+- [Extended SRL training programs enhance university students' academic performance, self-reported SRL strategies, and motivation (overall g = .38)](../claims/srl-training-university-students-overall-g38.md) [+W]
 - [Trait emotional intelligence showed no significant association with university GPA, despite correlating with engagement, SRL strategies and self-efficacy](../claims/trait-ei-no-direct-association-university-gpa.md) [~W]
 
 ## Related Strategies

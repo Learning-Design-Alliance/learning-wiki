@@ -41,7 +41,7 @@ The article suggests that because the AI-generated feedback "is derived from the
 
 - [AI feedback improved the generic medical history OSCE domain (r=0.27) while other domains showed no significant differences](../claims/ai-feedback-generic-medical-history-domain-only.md) [+M]
 - [Students receiving AI feedback had significantly higher OSCE pass rates (96.7% vs 79.6%; OR 7.55)](../claims/ai-feedback-higher-osce-pass-rates.md) [+M]
-- [AI-generated feedback following social robotic VP interactions improves medical students' total OSCE performance (Cohen d=0.74)](../claims/ai-feedback-sari-improves-total-osce.md) [+M]
+- [Medical students given AI-generated feedback after social robotic virtual patient interactions scored higher on an OSCE than students without it, in one nonrandomized study (Cohen d=0.74)](../claims/ai-feedback-sari-improves-total-osce.md) [+M]
 - [Text-based conversational interfaces were preferred over speech or embodied formats in healthcare AI trust studies, attributed to perceptions of reliability](../claims/text-based-interfaces-preferred-for-trust.md) [-W]
 
 ## Related Strategies

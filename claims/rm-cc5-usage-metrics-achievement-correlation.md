@@ -56,7 +56,7 @@ Exploratory two-level MLM extension with multiply imputed data, adding time logg
 - [Prior cross-sectional between-group research on the platform found a positive usage–test-score relationship but could not rule out unobserved confounding](prior-cross-sectional-platform-usage-achievement-link.md) — related
 - [Longitudinal within-student analysis of a mathematics mastery learning platform replicates positive effects on standardized math test scores](mastery-platform-longitudinal-positive-effects.md) — related
 - [Teacher-student interaction quality may reflect pre-existing student characteristics rather than teacher skill unless prior achievement is accounted for](interaction-quality-confounded-by-prior-achievement.md) — related
-- [The article reports that usage of specialized software increased the positive effect of CAE on mathematics achievement](specialized-software-increased-cae-effect.md) — related
+- [A meta-analysis of computer-assisted mathematics teaching in Turkey says specialized software increased its effect, but reports significant differences between studies only by region](specialized-software-increased-cae-effect.md) — related
 - [For special education students, student usage showed no effect, but students of no-usage teachers scored lower than those of some-usage teachers](special-education-usage-null-teacher-effect.md) — related
 - [Khan Academy internal metrics of topics mastered and points attained were positively correlated with student test scores, but minutes spent was not](khan-academy-metrics-correlate-with-scores.md) — related
 - [No significant correlation between total platform usage time and score improvement](cataract-vsim-usage-time-no-correlation.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Teachers' reported weekly use of the 5E instructional model for lesson planning rose from 13 percent to 42 percent over the Initiative"
-description: "Teachers' reported weekly use of the 5E instructional model for lesson planning rose from 13 percent to 42 percent over the Initiative"
+title: "Teachers' reported weekly use of the 5E instructional model for lesson planning rose from 13 percent in 2014-15 to 42 percent in 2016-17 among participants in the California NGSS Early Implementers Initiative"
+description: "Teachers' reported weekly use of the 5E instructional model for lesson planning rose from 13 percent in 2014-15 to 42 percent in 2016-17 among participants in the California NGSS Early Implementers Initiative"
 id: ngss-early-implementers-5e-use-increased
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://eric.ed.gov/?id=ED596757"
     title: "Tyler, B., & DiRanna, K. (2018). Next Generation Science Standards in practice: Tools and processes used by the California NGSS Early Implementers. San Francisco, CA: WestEd. https://eric.ed.gov/?id=ED596757"
     author: "Tyler, B., & DiRanna, K."
-    q: 2
+    q: 1
     i: "?"
     kind: associational
     rigour: 1
 ---
 
-# Teachers' reported weekly use of the 5E instructional model for lesson planning rose from 13 percent to 42 percent over the Initiative
+# Teachers' reported weekly use of the 5E instructional model for lesson planning rose from 13 percent in 2014-15 to 42 percent in 2016-17 among participants in the California NGSS Early Implementers Initiative
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r1` · `q2`
+> **Evidence** · 1 study · associational `r1` · `q1`
 > **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` During 2016-17, 42 percent of surveyed teachers reported using the 5E instructional model to plan lessons at least weekly, up from 13 percent in 2014-15, while never-use fell from 55 percent to 7.4 percent. [→ Tyler 2018](#tyler-2018)
+`q1 i?` During 2016-17, 42 percent of surveyed teachers reported using the 5E instructional model to plan lessons at least weekly, up from 13 percent in 2014-15, while never-use fell from 55 percent to 7.4 percent. [→ Tyler 2018](#tyler-2018)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Tyler, B., & DiRanna, K. (2018). Next Generation Science Standards in practice: Tools and processes used by the California NGSS Early Implementers. San Francisco, CA: WestEd. https://eric.ed.gov/?id=ED596757
 
-`q2 · i?` · `associational · r1`
+`q1 · i?` · `associational · r1`
 
 Evaluation-team survey data in the Early Implementers' Reaction: 5E subsection on the 5E instructional model, reporting weekly-use growth from "13 percent" to "42 percent" and never-use decline from 55 percent to 7.4 percent. No effect size is printed.
 

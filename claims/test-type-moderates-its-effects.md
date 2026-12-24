@@ -88,8 +88,8 @@ The review attributes this within-study pattern to Koedinger et al. (1997), who 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [Kulik 2016](https://doi.org/10.3102/0034654315581420) | q2 / q4 · quant-synthesis · r3 | i? | this claim |
-| Sarah Herrera 2021 | q3 · quant-synthesis · r2 | i2; i?; i1 | [Language and early writing interventions showed larger effects on researcher-developed tha](researcher-developed-measures-larger-language-effects.md) (qualifies) |
-| [Dawit T. Tiruneh 2014](https://doi.org/10.5539/hes.v4n1p1) | q2 · review · r3 | i? | [The type of CT measure employed (standardized vs. non-standardized; item format) influence](ct-measure-type-influences-effectiveness-evaluation.md) (supports) |
+| Sarah Herrera 2021 | q3 · quant-synthesis · r2 | i2; i?; i1 | [Language interventions showed larger effects on researcher-developed than on standardized measures, and early writing interventions a significant effect only on researcher-developed ones, while phonological awareness, print knowledge and decoding effects were comparable](researcher-developed-measures-larger-language-effects.md) (qualifies) |
+| [Dawit T. Tiruneh 2014](https://doi.org/10.5539/hes.v4n1p1) | q2 · review · r3 | i? | [Studies of critical thinking instruction reported significant gains more often when they used researcher-made tests than when they used standardized tests](ct-measure-type-influences-effectiveness-evaluation.md) (supports) |
 | What Works Clearinghouse 2006 | q2 · review · r? | i? | [Training effects were larger on outcome measures aligned with the trained skill (blending,](alignment-trained-skill-larger-effects-phonological-awareness.md) (supports) |
 | [Victoria F. Sisk 2018](https://doi.org/10.1177/0956797617739704) | q3 · quant-synthesis · r3 | i? | [Type of achievement measure moderates the correlation only when laboratory measures are ex](achievement-measure-moderator-lab-exclusion.md) (supports) |
 <!-- synthesis:end -->
@@ -99,8 +99,8 @@ The review attributes this within-study pattern to Koedinger et al. (1997), who 
 
 ## Related Claims
 - [The DARPA Digital Tutor, an ITS for U.S. Navy information systems technicians, produced the largest effects in the data set (average ES of 1.97 and 3.18 in two summative evaluations)](darpa-digital-tutor-largest-its-effects.md) — related
-- [The type of CT measure employed (standardized vs. non-standardized; item format) influences evaluation of intervention effectiveness](ct-measure-type-influences-effectiveness-evaluation.md) — a narrower finding that bears on this claim
-- [Language and early writing interventions showed larger effects on researcher-developed than standardized outcome measures, while phonological awareness, print knowledge, and decoding effects were comparable across measure types](researcher-developed-measures-larger-language-effects.md) — related
+- [Studies of critical thinking instruction reported significant gains more often when they used researcher-made tests than when they used standardized tests](ct-measure-type-influences-effectiveness-evaluation.md) — a narrower finding that bears on this claim
+- [Language interventions showed larger effects on researcher-developed than on standardized measures, and early writing interventions a significant effect only on researcher-developed ones, while phonological awareness, print knowledge and decoding effects were comparable](researcher-developed-measures-larger-language-effects.md) — related
 - [Mastery learning effects are larger with a higher mastery standard, group-based pacing, local tests, and less feedback for the comparison group](mastery-learning-effects-vary-with-standard-pacing-and-test-type.md) — related
 - [Evidence-based learning, blended learning and computer-based learning combined with STEM showed large significant effects on learning achievement](seitla-evidence-blended-computer-large-effects.md) — related
 - [Large positive effect on not-standardized language/comprehension measures (mean ES = 1.03) rests on only six studies, so confidence is limited.](tier2-k3-not-standardized-language-es-1-03-six-studies.md) — related

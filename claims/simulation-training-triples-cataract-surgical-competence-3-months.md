@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Simulation-based cataract surgical training produces an almost 3-fold increase in objectively assessed surgical competence at 3 months compared with conventional training alone
-description: Simulation-based cataract surgical training produces an almost 3-fold increase in objectively assessed surgical competence at 3 months compared with conventional training alone
+title: "Adding a 5-day simulation course to conventional training raises trainee ophthalmologists' simulated cataract surgery scores at 3 months by 16.6 of 40 points over conventional training alone"
+description: "Adding a 5-day simulation course to conventional training raises trainee ophthalmologists' simulated cataract surgery scores at 3 months by 16.6 of 40 points over conventional training alone"
 id: simulation-training-triples-cataract-surgical-competence-3-months
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 3
 ---
 
-# Simulation-based cataract surgical training produces an almost 3-fold increase in objectively assessed surgical competence at 3 months compared with conventional training alone
+# Adding a 5-day simulation course to conventional training raises trainee ophthalmologists' simulated cataract surgery scores at 3 months by 16.6 of 40 points over conventional training alone
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r3` · `q4`
@@ -37,7 +37,7 @@ Dean William H., Gichuhi Stephen, Buchan John C., Makupa William, Mukome Agrippa
 
 `q4 · i?` · `causal · r3`
 
-Multicenter investigator-masked parallel-group RCT at 5 university hospitals in Kenya, Tanzania, Uganda, and Zimbabwe; 50 trainees randomized, 49 analyzed intention-to-treat. Linear regression adjusting for baseline Sim-OSSCAR score and training center as random effect showed scores "16.6 points (out of 40) higher (95% CI, 14.4-18.7; P < .001)". No standardized effect size was printed.
+Multicenter investigator-masked parallel-group RCT at 5 university hospitals in Kenya, Tanzania, Uganda, and Zimbabwe; 50 trainees randomized, 49 analyzed intention-to-treat. Linear regression adjusting for baseline Sim-OSSCAR score and training center as random effect showed scores "16.6 points (out of 40) higher (95% CI, 14.4-18.7; P < .001)". Mean scores at 3 months were 33.7 in the intervention group and 17.9 in the control group; the intervention group had scored 10.8 at baseline. No standardized effect size was printed.
 
 > "The participants in the intervention group were estimated to have scores 16.6 points (out of 40) higher (95% CI, 14.4-18.7; P < .001) at 3 months than the participants in the control group."
 
@@ -46,7 +46,7 @@ Multicenter investigator-masked parallel-group RCT at 5 university hospitals in 
 
 ## Related Claims
 - [Competency benefits of simulation training persist at 1 year but converge by 15 months after control trainees receive the intervention](simulation-training-competency-persists-1-year-converges-15-months.md) — related
-- [An intensive 5-day cataract surgery simulation program lowered posterior capsule rupture rates versus standard training, with competency gains normalizing by 15 months](cataract-simulation-lower-rupture-competency-normalizes.md) — related
+- [Adding an intensive 5-day cataract surgery simulation program to standard training lowered posterior capsule rupture rates versus standard training alone, with the difference in competency scores gone by 15 months](cataract-simulation-lower-rupture-competency-normalizes.md) — related
 - [Across separate studies, complication rates were lower after virtual reality simulation training than in supervised cataract surgery training on patients](vrs-safer-than-supervised-cataract-training.md) — a broader claim this one bears on
 - [Prior VR simulator training is associated with lower PCR rates in live cataract surgery (2.2% vs 4.8%, p = 0.032), as reported by a cited study](vr-simulation-training-lower-pcr-rates-cited.md) — related
 - [Novice trainees who received additional proficiency-based virtual reality simulator training achieved higher operating theater phacoemulsification competency scores than trainees with wet laboratory training alone or basic wet laboratory training only](vr-plus-wetlab-higher-ico-oscar-phaco-scores.md) — related

@@ -46,4 +46,4 @@ Content analysis of the 13 included articles in this systematic mapping literatu
 
 ## Related Claims
 - [Reviewed articles identify tokenism, resource limitations, loss of Elders, and emotional-political challenges as risks in using TES](tes-implementation-challenges-tokenism-resources.md) — related
-- [Included research studies suggest TES with land-based and experiential pedagogies deepens student engagement in post-secondary education](tes-land-based-experiential-engagement.md) — related
+- [A review of a few mostly qualitative studies reports that Two-Eyed Seeing taught with experiential and land-based learning deepened student engagement](tes-land-based-experiential-engagement.md) — related

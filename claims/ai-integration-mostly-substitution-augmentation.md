@@ -60,7 +60,7 @@ Systematic review of 22 studies of AI in undergraduate higher education, coded w
 ## Related Claims
 - [Most AI-for-sustainability initiatives in higher education remain limited in scope, exploratory, and not integrated into institutional strategies](ai-sustainability-initiatives-limited-exploratory.md) — a narrower finding that bears on this claim
 - [Many ITS applications augment existing mathematics teaching practices and fewer transform instruction, suggesting technological sophistication does not independently determine pedagogical value](its-applications-augment-not-transform.md) — possibly the same claim (merge candidate)
-- [Pedagogically scaffolded generative AI in design thinking education augments rather than replaces human judgment](genai-scaffolded-augments-human-judgment-design-thinking.md) — related
+- [Students in a scaffolded design thinking course describe generative AI as supporting rather than replacing their own judgment](genai-scaffolded-augments-human-judgment-design-thinking.md) — related
 - [AI is not yet ready to replace teachers but presents a real possibility to augment them](ai-augments-not-replaces-teachers.md) — related
 - [ChatGPT was the most widely adopted AI platform in undergraduate higher education studies, with applications clustering around assessment automation and personalized learning support](chatgpt-dominant-platform-assessment-personalization.md) — related
 - [Experts report that critical media literacy remains insufficiently integrated into curricula and that technology integration is often superficial, limited to devices and software without a critical approach](experts-superficial-technology-integration.md) — related

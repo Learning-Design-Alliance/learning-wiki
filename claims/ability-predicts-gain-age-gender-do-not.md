@@ -46,7 +46,7 @@ Multivariate model exploring gender, age, ability and SoW across both tranches, 
 
 ## Related Claims
 - [The four schemes of work showed replicable significant heterogeneity in effectiveness, with the predicted-least-effective teacher-centred/non-human scheme among the most effective](sow-heterogeneity-unexpected-rank-order.md) — related
-- [The evolution teaching interventions significantly improved student understanding with effect sizes above the 0.40 implementation threshold in both tranches](evolution-sow-improve-understanding-large-effect.md) — related
+- [Primary and middle school students scored higher on an evolution test after four lessons than before, with effect sizes above 0.40 in both tranches and no untaught comparison group](evolution-sow-improve-understanding-large-effect.md) — related
 - [Serially taught lesson combinations produce replicable positive interaction effects, with the two most effective schemes showing positive interaction terms](replicable-interaction-effects-serial-lessons.md) — related
 - [The mutualism model's coupling structure held equally across sexes and age did not directly predict change scores](coupling-robust-across-sexes-age.md) — related
 - [Children with lower pre-test executive function and social cognition skills improve more, while attendance, teacher involvement, age and school year do not predict gains](lower-pretest-skills-greater-gains-moderators-null.md) — related

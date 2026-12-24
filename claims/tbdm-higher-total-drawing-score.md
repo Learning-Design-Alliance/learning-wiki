@@ -48,4 +48,3 @@ Primary linear mixed-effects model of the randomized cross-over study (60 studen
 - [TBDM's advantage over TMBM was smaller at the one-week delayed assessment (9.75 points) than at the immediate assessment (14.17 points)](tbdm-advantage-smaller-at-delayed-assessment.md) — related
 - [Students rated TBDM more positively than TMBM across all eight learner-reported TALES dimensions, with an adjusted overall difference of 0.55 points on a five-point scale](tbdm-higher-learner-ratings-tales.md) — related
 - [TBDM outperformed TMBM on all four drawing-score dimensions: structural completeness, proportional accuracy, adjacency accuracy, and artistic quality](tbdm-higher-on-all-four-dimensions.md) — related
-- [Inter-rater reliability of the drawing assessments was high, with an average-measures ICC of 0.988 for the total score](high-inter-rater-reliability-drawing-assessments.md) — related

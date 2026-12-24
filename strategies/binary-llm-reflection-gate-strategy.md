@@ -38,7 +38,7 @@ In Reflection mode, after each learner response the system uses a one-shot evalu
 
 ## Claims
 
-- [LLM self-detection performance is strongly task-dependent: reliable for programming tasks and longer reflective responses but poor for short-answer questions](../claims/llm-self-detection-task-dependent.md) [~W]
+- [An LLM asked to detect LLM-written work separated it from student work better for programming tasks and longer reflections than for short answers, where real student answers looked more LLM-like](../claims/llm-self-detection-task-dependent.md) [~W]
 - [Zero-shot LLM errors follow four recurring patterns: over-interpretation, failure to detect relevant information, hallucination, and failure to generate a response](../claims/llm-competency-error-patterns-four-types.md) [~W]
 
 ## Related Strategies

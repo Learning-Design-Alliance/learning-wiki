@@ -49,7 +49,7 @@ The report defines co-design as "a process in which different stakeholders come 
 
 - [Build Trust Early Quick Wins Tiered Rollout](../strategies/build-trust-early-quick-wins-tiered-rollout.md) [+M]
 - [The article argues the durability of the WSS co-design approach depends on institutionalizing authentic engagement as core practice, not a one-time initiative](../claims/wss-sustainability-requires-institutionalization.md) [+W]
-- [Educators sustained the student voice and leadership tenet by incorporating student input and co-leadership into their ongoing roles](../claims/student-voice-tenet-sustained-educator-practice.md) [+W]
+- [After co-designing solutions with students, some educators reported building student input and co-leadership into their ongoing roles](../claims/student-voice-tenet-sustained-educator-practice.md) [+W]
 - [District-community Core Team participants across four pilot districts perceived their co-designed solutions successfully met the team-defined intended outcomes](../claims/inclusive-innovation-solutions-perceived-met-outcomes.md) [+W]
 - [Core Teams identified communication challenges, school and district leadership turnover, and teacher burnout as barriers that influenced solution success](../claims/inclusive-innovation-implementation-barriers.md) [~W]
 - [Teacher Initiated Tool High Adoption](../claims/teacher-initiated-tool-high-adoption.md) [+M]
@@ -118,7 +118,7 @@ The article defines co-design as "a process in which different stakeholders come
 - [The co-designed AI-enabled SST meeting agenda tool saw mixed district-wide adoption despite enthusiasm in facilitated meetings](../claims/sst-agenda-tool-mixed-adoption.md) [~W]
 - [Three factors influenced adoption of the SST agenda tool: lack of guided practice, inconsistent routines, and value not visible to teachers](../claims/three-factors-sst-tool-adoption.md) [~W]
 - [The article argues the durability of the WSS co-design approach depends on institutionalizing authentic engagement as core practice, not a one-time initiative](../claims/wss-sustainability-requires-institutionalization.md) [+W]
-- [Educators sustained the student voice and leadership tenet by incorporating student input and co-leadership into their ongoing roles](../claims/student-voice-tenet-sustained-educator-practice.md) [+W]
+- [After co-designing solutions with students, some educators reported building student input and co-leadership into their ongoing roles](../claims/student-voice-tenet-sustained-educator-practice.md) [+W]
 - [District-community Core Team participants across four pilot districts perceived their co-designed solutions successfully met the team-defined intended outcomes](../claims/inclusive-innovation-solutions-perceived-met-outcomes.md) [+W]
 - [Core Teams identified communication challenges, school and district leadership turnover, and teacher burnout as barriers that influenced solution success](../claims/inclusive-innovation-implementation-barriers.md) [~W]
 

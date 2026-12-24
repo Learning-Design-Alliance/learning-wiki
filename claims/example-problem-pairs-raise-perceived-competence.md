@@ -52,8 +52,8 @@ p = .06. Students in the EPEP condition (M = 2.97, SD = 0.59) reported greater l
 - [Self-Efficacy](../learner-variables/self-efficacy.md) — outcome: instruction changes it
 
 ## Related Claims
-- [Task sequence effects on mental effort reverse between learning phase and transfer test](effort-reversal-learning-versus-transfer-phase.md) — related
-- [Example–problem pairs are more efficient than problem–example pairs for both gifted and nongifted primary school students](example-problem-pairs-more-efficient-both-gifted-nongifted.md) — related
+- [Example–problem pairs lowered self-rated effort during learning but raised it on near transfer problems, compared with problem–example pairs](effort-reversal-learning-versus-transfer-phase.md) — related
+- [Example–problem pairs led to similar test performance with less self-rated learning effort than problem–example pairs, for both gifted and nongifted primary school students](example-problem-pairs-more-efficient-both-gifted-nongifted.md) — related
 - [Starting with an example strongly benefits first practice problem performance, with a larger effect for gifted students](first-practice-problem-sequence-interaction.md) — related
 - [Perceived competence predicts isomorphic test performance and perceived autonomy predicts transfer performance](perceived-competence-autonomy-predict-test-performance.md) — related
 - [Gifted primary students report higher need for cognition, perceived competence and perceived autonomy than nongifted students](gifted-students-higher-nfc-competence-autonomy.md) — related

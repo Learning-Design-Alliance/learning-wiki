@@ -69,6 +69,6 @@ The same questionnaire administered to Grade 5 students showed CBL/FC ratings hi
 - [AI-assisted CBL+FC residents show superior overall clinical competence on Mini-CEX compared with lecture controls](ai-assisted-cbl-fc-minicex-overall-competence.md) — related
 - [SDH-integrated CBL improves history taking and medical record writing versus CBL alone (d = 0.54–0.60)](sdh-integrated-cbl-improves-history-taking-documentation.md) — related
 - [CBL/FC students are more satisfied with classes than LBT students without spending more preparation time](cbl-fc-satisfaction-without-extra-burden.md) — related
-- [SDH integration does not compromise theoretical knowledge, physical examination, or diagnostic analysis versus CBL alone](sdh-integration-preserves-core-clinical-knowledge.md) — related
+- [Adding social determinants of health to CBL made no significant difference to theoretical knowledge, physical examination or diagnostic analysis versus CBL alone](sdh-integration-preserves-core-clinical-knowledge.md) — related
 - [Medical students taught with combined CBL/FC outperform lecture-based peers on clinical case scenarios in nephrology bedside teaching](cbl-fc-superior-clinical-case-scenario-nephrology.md) — related
 - [Flipped classroom approaches have not been shown to improve medical student examination performance consistently, despite positive student perceptions of learning gains](fc-inconsistent-exam-performance-gains.md) — related

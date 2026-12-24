@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Concept tests prompted active peer discussion in which students eager to resolve discrepancies between their answers and the correct view
-description: Concept tests prompted active peer discussion in which students eager to resolve discrepancies between their answers and the correct view
+title: "In one quantum mechanics class, a hard concept test question was met with active peer discussion, and students who found their ideas were wrong were eager to resolve the discrepancy"
+description: "In one quantum mechanics class, a hard concept test question was met with active peer discussion, and students who found their ideas were wrong were eager to resolve the discrepancy"
 id: concept-tests-spur-active-peer-discussion
 status: review
 generated:
@@ -14,21 +14,21 @@ sources:
     resource: "https://doi.org/10.48550/arXiv.1602.05461"
     title: "Chandralekha Singh and Guangtian Zhu. (2016). Improving Students’ Understanding of Quantum Mechanics by Using Peer Instruction Tools. 2010 PERC Proceedings. Originally published 2010. [doi:10.48550/arXiv.1602.05461](https://doi.org/10.48550/arXiv.1602.05461)"
     author: Chandralekha Singh and Guangtian Zhu
-    q: 2
+    q: 1
     i: "?"
     kind: causal
     rigour: 1
 ---
 
-# Concept tests prompted active peer discussion in which students eager to resolve discrepancies between their answers and the correct view
+# In one quantum mechanics class, a hard concept test question was met with active peer discussion, and students who found their ideas were wrong were eager to resolve the discrepancy
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q2`
+> **Evidence** · 1 study · causal `r1` · `q1`
 > **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 > **Design limits** · Chandralekha Singh and Guangtian Zhu 2010: no comparison group (read from the study by two models, 2026-11-17)
 
 ## Subclaims
-`q2 i?` After finding their ideas incorrect, students actively discussed and were eager to resolve the discrepancy before submitting answers to CT3. [→ Chandralekha Singh and Guangtian Zhu 2016](#chandralekha-singh-and-guangtian-zhu-2016)
+`q1 i?` Students discussed the third and hardest question of a sequence (CT3) actively before submitting their answers, and those who found that their ideas were incorrect were eager to resolve the discrepancy; 33% of the 18 students chose the correct answer. [→ Chandralekha Singh and Guangtian Zhu 2016](#chandralekha-singh-and-guangtian-zhu-2016)
 
 ## Evidence
 
@@ -36,7 +36,7 @@ sources:
 
 Chandralekha Singh and Guangtian Zhu. (2016). Improving Students’ Understanding of Quantum Mechanics by Using Peer Instruction Tools. 2010 PERC Proceedings. Originally published 2010. [doi:10.48550/arXiv.1602.05461](https://doi.org/10.48550/arXiv.1602.05461)
 
-`q2 · i?` · `causal · r1`
+`q1 · i?` · `causal · r1`
 
 Qualitative classroom observation reported for the CT3 sequence: the article states students "had an active discussion before they submitted the answer" and that students whose ideas were incorrect were eager to resolve the discrepancy with the correct conceptualization. No quantitative measure is reported.
 

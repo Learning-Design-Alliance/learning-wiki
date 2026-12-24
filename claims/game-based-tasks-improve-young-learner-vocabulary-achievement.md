@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Game-based vocabulary tasks improve young elementary-level EFL learners' vocabulary achievement compared with traditional instruction"
-description: "Game-based vocabulary tasks improve young elementary-level EFL learners' vocabulary achievement compared with traditional instruction"
+title: "Young elementary-level EFL learners who practised new words with games scored higher on a vocabulary post-test than a comparison group taught without games"
+description: "Young elementary-level EFL learners who practised new words with games scored higher on a vocabulary post-test than a comparison group taught without games"
 id: game-based-tasks-improve-young-learner-vocabulary-achievement
 status: review
 generated:
@@ -12,8 +12,8 @@ newest_evidence: 2014
 source_checked: 2026-11-05
 sources:
   - id: mehregan-2014
-    resource: "https://iafor.org/journal"
-    title: "Masoumeh Mehregan. (2014). Game-Based Tasks for Foreign Language Instruction: Perspectives on Young Learners' Vocabulary Acquisition. The IAFOR Journal of Language Learning. https://iafor.org/journal"
+    resource: "https://eric.ed.gov/?id=EJ1167233"
+    title: "Masoumeh Mehregan. (2014). Game-Based Tasks for Foreign Language Instruction: Perspectives on Young Learners' Vocabulary Acquisition. The IAFOR Journal of Language Learning. https://eric.ed.gov/?id=EJ1167233"
     author: Masoumeh Mehregan
     q: 2
     i: "?"
@@ -21,7 +21,7 @@ sources:
     rigour: 1
 ---
 
-# Game-based vocabulary tasks improve young elementary-level EFL learners' vocabulary achievement compared with traditional instruction
+# Young elementary-level EFL learners who practised new words with games scored higher on a vocabulary post-test than a comparison group taught without games
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
@@ -34,11 +34,11 @@ sources:
 
 ### Mehregan 2014
 
-Masoumeh Mehregan. (2014). Game-Based Tasks for Foreign Language Instruction: Perspectives on Young Learners' Vocabulary Acquisition. The IAFOR Journal of Language Learning. https://iafor.org/journal
+Masoumeh Mehregan. (2014). Game-Based Tasks for Foreign Language Instruction: Perspectives on Young Learners' Vocabulary Acquisition. The IAFOR Journal of Language Learning. https://eric.ed.gov/?id=EJ1167233
 
 `q2 · i?` · `causal · r1`
 
-Quasi-experiment with 40 Iranian young learners (20 per group) homogenized at elementary level via the KET reading section; independent samples T-test on post-test scores after 20 treatment sessions. The article reports a statistically significant group difference with "t (38) = -5.52, p < 0.05"; no effect size is printed.
+Quasi-experiment with 40 Iranian young learners (20 per group) homogenized at elementary level via the KET reading section; independent samples T-test on post-test scores after 20 treatment sessions. The article reports a statistically significant group difference with "t (38) = -5.52, p < 0.05"; no effect size is printed. Means were 8.60 for the game group and 4.95 for the comparison group. The games filled the last 20 minutes of each session, and the article does not say how learners were assigned to groups.
 
 > "The results of independent samples T-test show statistically significant differences (t (38) = -5.52, p < 0.05) between the experimental and comparison groups in the post-test."
 
@@ -49,8 +49,8 @@ Quasi-experiment with 40 Iranian young learners (20 per group) homogenized at el
 - [Vocabulary](../learner-variables/vocabulary.md) — outcome: instruction changes it
 
 ## Related Claims
-- [A storytelling approach produced significantly higher vocabulary posttest scores than traditional instruction for young Iranian EFL learners](storytelling-approach-vocabulary-posttest-advantage-young-efl.md) — related
+- [Young Iranian EFL learners taught with a storytelling approach scored higher on a vocabulary posttest than a control group](storytelling-approach-vocabulary-posttest-advantage-young-efl.md) — related
 - [Teaching vocabulary through TMM software produced significantly higher post-test vocabulary scores than conventional instruction in Iranian intermediate EFL learners](tmm-call-outperforms-conventional-vocabulary-instruction.md) — related
-- [Authentic problem-based vocabulary tasks improve immediate vocabulary recall of intermediate Iranian EFL learners compared with conventional input-based tasks](pbl-tasks-improve-vocabulary-recall-efl.md) — related
+- [Intermediate Iranian EFL learners taught with authentic problem-based vocabulary tasks scored higher on an immediate vocabulary test than learners taught with conventional input-based tasks](pbl-tasks-improve-vocabulary-recall-efl.md) — related
 - [English vocabulary test performance rose from pre-test to post-test among five-year-old Iranian kindergarten children in a one-group pre-test post-test study of storytelling instruction](storytelling-improves-kindergarten-english-vocabulary.md) — related
 - [A problem-based English listening game significantly elevated ninth-grade students' motivation and achievement versus conventional instruction, with higher-anxiety students improving more](gamified-listening-game-motivation-achievement-anxiety-hwang.md) — related

@@ -47,5 +47,5 @@ Secondary outcomes of the cluster randomised controlled trial, from the discussi
 ## Related Claims
 - [Hand placement for compressions was performed more correctly in the BLS group at six months, while compression depth and rate showed no significant group differences](web-education-no-compression-quality-advantage.md) — related
 - [The advantage of BLS+WEB over BLS alone in total practical skills score was present both directly after training and at the six-month retention test](web-cvd-education-higher-bls-post-test-score.md) — related
-- [Laymen who received web-based education on cardiovascular disease before BLS training achieved a significantly higher total score for practical skills six months after training than those receiving BLS training alone](web-cvd-education-higher-bls-retention-score.md) — related
+- [Laymen who received web-based education on cardiovascular disease before BLS training scored slightly but significantly higher on practical skills six months later than those receiving BLS training alone](web-cvd-education-higher-bls-retention-score.md) — related
 - [Prior training in basic life support or AED use does not guarantee correct AED performance](prior-training-does-not-guarantee-aed-competence.md) — related

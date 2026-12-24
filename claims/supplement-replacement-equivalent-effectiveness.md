@@ -45,4 +45,4 @@ School-level factor synthesis: the review reports that only two of the included 
 
 
 ## Related Claims
-- [Prior mathematical ability moderates tablet-DGBL gains, with mixed direction across studies](prior-math-ability-mixed-moderator.md) — related
+- [Evidence on whether children's prior mathematical ability changes how much they gain from tablet maths games is mixed](prior-math-ability-mixed-moderator.md) — related

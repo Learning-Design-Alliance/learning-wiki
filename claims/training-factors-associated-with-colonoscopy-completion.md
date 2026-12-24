@@ -67,4 +67,4 @@ From the mixed effects model results table: trainees with flexible sigmoidoscopy
 
 ## Related Claims
 - [Breaks of six months or more from colonoscopy training had no significant effect on colonoscopy completion](training-breaks-no-effect-on-completion.md) — related
-- [Virtual endoscopy simulator training increases required assistance in colonoscopy training (RR 2.51, 95% CI 1.38–4.55, P=0.002)](simulator-training-increases-colonoscopy-assistance.md) — related
+- [In one small trial, novices trained on a virtual endoscopy simulator required assistance more often in colonoscopy than controls (RR 2.51, 95% CI 1.38–4.55, P=0.002), which the reviewers attribute to controls who were not true novices](simulator-training-increases-colonoscopy-assistance.md) — related

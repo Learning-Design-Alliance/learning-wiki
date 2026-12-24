@@ -45,5 +45,5 @@ Qualitative round-table feedback at the end of each of the seven pilot workshops
 
 
 ## Related Claims
-- [Informal one-to-one evaluation during the workshop showed growing student understanding of detector operation, particle families, and force carriers](informal-growing-understanding-detector-particles.md) — related
+- [The organisers of a visual art workshop on particle physics judged, from informal one-to-one discussions, that students' understanding of detectors, particle families and force carriers grew](informal-growing-understanding-detector-particles.md) — related
 - [Students were surprised at how physics and dance came together and valued the plushies, collaboration, and final end product](student-feedback-physics-dance-connection.md) — related

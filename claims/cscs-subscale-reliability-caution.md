@@ -46,4 +46,3 @@ Bifactor-style reliability analysis of the five CSCS subscales in the N = 111 pi
 
 ## Related Claims
 - [SSE subscales show excellent internal consistency in both language groups (omega and alpha 0.89–0.95)](sse-subscales-excellent-reliability-medical-students.md) — related
-- [Subscales of the adapted Internet Skills Scale show acceptable internal consistency, lowest for the Operational subscale](internet-skills-scale-reliability-omega.md) — related

@@ -46,6 +46,6 @@ Exploratory survey comparison of a modest mentee subsample from an NIH re-entry 
 
 ## Related Claims
 - [One year after CAM, most mentors across all arms self-reported concrete changed mentoring behaviors, including asking about students more often (82%) and discussing non-science topics (79%)](cam-mentor-reported-behavior-changes-12-months.md) — related
-- [Mutual self-disclosure lowers negative affect in novel mentoring interactions, for both mentees and mentors](self-disclosure-reduces-negative-affect-mentoring.md) — related
+- [Mutual self-disclosure lowers negative affect for minority mentees over video and for both mentees and mentors face to face, but not for mentors over video](self-disclosure-reduces-negative-affect-mentoring.md) — related
 - [On the self-reported CDA Behaviors scale, scores rose from baseline to 12 months in all three arms, and the 3-session arm showed only marginally significant composite gains over the 2-session arm (p = 0.054)](cam-cda-behaviors-marginal-3session-advantage.md) — related
 - [Faculty mentors' self-reported scores rose significantly from baseline to 12 months on all study measures in all three CAM arms, including the self-directed iCAM module alone](cam-significant-gains-pre-to-12-months-all-arms.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: A First Principles of Instruction-based flipped approach produced greater student achievement in three of four high school subject areas
-description: A First Principles of Instruction-based flipped approach produced greater student achievement in three of four high school subject areas
+title: "High school courses flipped with a First Principles of Instruction approach showed greater student achievement in three of four subject areas"
+description: "High school courses flipped with a First Principles of Instruction approach showed greater student achievement in three of four subject areas"
 id: lo-2018-fpi-fc-greater-achievement
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# A First Principles of Instruction-based flipped approach produced greater student achievement in three of four high school subject areas
+# High school courses flipped with a First Principles of Instruction approach showed greater student achievement in three of four subject areas
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r2` · `q2`
@@ -37,7 +37,7 @@ Yan Shen, Dan Spencer, Jennifer Tagsold, Hyunsong Kim. (2025). Integrating cogni
 
 `q2 · i?` · `theoretical · r2`
 
-Review's account of Lo et al.'s (2018) FC approach based on the First Principles of Instruction, applied in high school courses of four subject areas. The review reports "greater student achievements in the flipped courses in three of the four subject areas"; no effect size is printed and the result did not hold in one subject area.
+Review's account of Lo et al.'s (2018) FC approach based on the First Principles of Instruction, applied in high school courses of four subject areas. The review reports "greater student achievements in the flipped courses in three of the four subject areas"; no effect size or assignment method is given, and the result did not hold in one subject area.
 
 > "They reported greater student achievements in the flipped courses in three of the four subject areas, and attributed the results to self-paced learning of basic materials before class and group-based problem-solving activities during class."
 
@@ -45,10 +45,10 @@ Review's account of Lo et al.'s (2018) FC approach based on the First Principles
 
 
 ## Related Claims
-- [Meta-analyses indicate the flipped classroom approach has a small effect on learning outcomes, which the authors attribute partly to varying design quality](fc-meta-analyses-small-effect-size.md) — related
-- [Better online learning outcomes in a flipped course tend to produce better in-class readiness, which further leads to better after-class performance and exam grades](spencer-2022-accumulative-fc-achievements.md) — related
+- [Meta-analyses indicate the flipped classroom approach has a small effect on learning outcomes, which the authors argue may be partly due to varying design quality](fc-meta-analyses-small-effect-size.md) — related
+- [In a flipped calculus course, students with better online learning outcomes tended to be better prepared in class and to do better after class and on exams](spencer-2022-accumulative-fc-achievements.md) — related
 - [Blended Learning Improves Outcomes](blended-learning-improves-outcomes.md) — related
-- [A blended/hybrid flipped calculus course with an FC Orientation module improved student learning performance and perceptions significantly over the traditional lecture format](spencer-2022-hybrid-fc-improved-performance.md) — a narrower finding that bears on this claim
+- [Students in a blended/hybrid flipped calculus course with a flipped-classroom orientation module performed better and had more favourable perceptions than in the traditional lecture format](spencer-2022-hybrid-fc-improved-performance.md) — a narrower finding that bears on this claim
 - [A review suggests putting theory in self-paced e-learning before hands-on practical training in anaesthesia education](blended-flipped-classroom-anaesthesia.md) — a broader claim this one bears on
 - [After the flipped classroom transition, students submitted significantly more course evaluation comments, and nearly all agreed the course was enjoyable and the format effective](more-scef-comments-and-high-agreement-after-fc.md) — related
 - [Flipped-format students did not perceive learning more but ranked the course better overall, and many first-offering flipped students wanted more in-class time](flipped-student-satisfaction-perceptions-mixed.md) — reports the opposite

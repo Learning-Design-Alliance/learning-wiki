@@ -1,6 +1,6 @@
 ---
 type: claim
-title: "In two secondary-school writing studies, peer reviewers' own performance predicted how helpful their feedback was but not how accurately it identified problems"
+title: "In one secondary-school study, peer reviewers' own writing performance predicted how helpful their feedback was but not how accurately it identified problems; in another, peer ratings were about as reliable in lower- as in higher-performing schools"
 status: review
 generated:
   by: claude/unspecified
@@ -24,12 +24,12 @@ sources:
     author: "Schunn, C., Godley, A., & DeMartino, S."
     q: 2
     i: "?"
-    n: 1,215 students across 26 U.S. schools (12 states); 489 essays independently rated by teachers and trained AP scorers
+    n: 1,215 students across 26 U.S. schools (12 states); 489 essays rated by teachers, 100 of them also by trained AP scorers
     kind: associational
     rigour: 2
 ---
 
-# In two secondary-school writing studies, peer reviewers' own performance predicted how helpful their feedback was but not how accurately it identified problems
+# In one secondary-school study, peer reviewers' own writing performance predicted how helpful their feedback was but not how accurately it identified problems; in another, peer ratings were about as reliable in lower- as in higher-performing schools
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 associational `r2` · `q2`
@@ -44,7 +44,7 @@ In the two correlational studies recorded here, both with U.S. secondary-school 
 
 `q2 i?` Among secondary-school peer assessors, writer/assessor performance level was unrelated to whether they correctly identified a genuine problem in a peer's draft, but it strongly predicted whether their comments were rated helpful — so "expertise" tracks the usefulness of feedback more reliably than its diagnostic accuracy. [→ Wu & Schunn 2023](#wu-schunn-2023)
 
-`q2 i?` Among AP English students using a structured, well-specified rubric, agreement between peer ratings and teacher/expert AP scores did not differ significantly between higher- and lower-performing schools, qualifying a simple novice-vs-expert accuracy story when reviewers are given strong scaffolding. [→ Schunn et al. 2016](#schunn-et-al-2016)
+`q2 i?` Among AP English students using a structured, well-specified rubric, the reliability of peer ratings did not differ significantly between higher- and lower-performing schools, and their correlations with teachers' ratings were very similar, qualifying a simple novice-vs-expert accuracy story when reviewers are given strong scaffolding. [→ Schunn et al. 2016](#schunn-et-al-2016)
 
 ## Evidence
 
@@ -60,9 +60,9 @@ Wu, Y., & Schunn, C. D. (2023). Assessor writing performance on peer feedback: E
 
 Schunn, C., Godley, A., & DeMartino, S. (2016). The reliability and validity of peer review of writing in high school AP English classes. *Journal of Adolescent & Adult Literacy, 60*(1), 13–23. [doi:10.1002/jaal.525](https://doi.org/10.1002/jaal.525)
 
-`q2 · observational/correlational classroom study, no experimental manipulation of reviewer ability` · `i? · reported as correlations (r ≈ .4–.7) and a non-significant moderation test, not a d-scale effect for the expertise comparison` · `n=1,215 students across 26 U.S. schools (12 states); 489 essays independently rated by teachers and trained AP scorers` · `associational · r2`
+`q2 · observational/correlational classroom study, no experimental manipulation of reviewer ability` · `i? · reported as correlations (r ≈ .4–.7) and a non-significant difference in reliability, not a d-scale effect for the expertise comparison` · `n=1,215 students across 26 U.S. schools (12 states); 489 essays rated by teachers, 100 of them also by trained AP scorers` · `associational · r2`
 
-1,215 AP English students anonymously rated five classmates' rhetorical-analysis essays each with a task-specific [rubric](../elements/rubrics.md); their mean ratings were compared to their teachers' and to trained AP expert scorers' ratings of the same 489 essays. Correlations between mean student ratings and both teacher and expert scores were moderate-to-high (roughly .4–.7, approaching .7 for the overall essay score) and, notably, students' averaged ratings correlated with expert scores slightly *more* strongly than individual teachers' ratings did. Critically for this claim, reliability and validity did **not** differ significantly between higher- and lower-performing schools on any rubric criterion, suggesting that — at least when reviewers use a carefully designed, well-specified rubric — peer-assessment accuracy does not simply track the reviewers' own academic performance level.
+1,215 AP English students anonymously rated five classmates' rhetorical-analysis essays each with a task-specific [rubric](../elements/rubrics.md); their mean ratings were compared with their teachers' ratings of 489 essays and with three trained AP scorers' ratings of a subset of 100. Correlations between mean student and teacher ratings were .4 to .6 across rubric criteria and almost .7 for the overall essay, the correlation with expert scores was at or above .5, and, notably, students' averaged ratings correlated with expert scores slightly *more* strongly than individual teachers' ratings did. Critically for this claim, the reliability of peer ratings did **not** differ significantly between higher- and lower-performing schools on any rubric criterion, and student-teacher correlations were very similar in both (correlations with expert scores were not reported by school), suggesting that — at least when reviewers use a carefully designed, well-specified rubric — peer-assessment accuracy does not simply track the reviewers' own academic performance level.
 
 ## Studies bearing on this claim
 
@@ -83,8 +83,8 @@ Schunn, C., Godley, A., & DeMartino, S. (2016). The reliability and validity of 
 | [Andres Karjus 2026](https://doi.org/10.48550/arxiv.2607.16115) | q2 · associational · r2 | i? | [Revising the feedback prompt toward essay-grounded guidance was associated with more speci](prompt-revision-increased-feedback-specificity.md) (qualifies) |
 | [David Carless & David Boud 2018](https://doi.org/10.1080/02602938.2018.1463354) | q2 · review · r2 | i? | [Coached peer review improves the specificity of reviewer comments and receivers' uptake of](coached-peer-review-improves-comment-quality-and-uptake.md) (qualifies) |
 | [Banihashem 2024](https://doi.org/10.1186/s41239-024-00455-4) | q2 · associational · r2 | i1 | [Peers outperformed ChatGPT in identifying problems within essays](peers-better-problem-identification-feedback.md) (qualifies) |
-| [Kulkarni 2015](https://doi.org/10.1007/978-3-319-06823-7_9) | q2 · causal · r1 | i? | [In a large online class, peer grades correlated highly with staff-assigned grades; in the second iteration 42.9% of students' grades were within 5% and 65.5% within 10% of the staff grade](peer-grades-correlate-highly-with-staff-grades-mooc.md) (qualifies); [Aggregating peer grades with the median improves agreement with staff grades compared with](median-aggregation-improves-peer-grade-agreement.md) (qualifies); [Students rated peers' work from their own country 3.6% higher than work from elsewhere](in-group-favoritism-peer-grading-country.md) (qualifies) |
-| [Xie 2025](https://doi.org/10.3390/bs15070884) | q2 · qualitative · r2 | i? | [Doctoral students described peer feedback as prompting critical reflection, collaboration and engagement, but one interviewed student doubted its reliability because peers were statistics beginners](peer-feedback-soft-evaluative-judgement-statistics.md) (qualifies) |
+| [Kulkarni 2015](https://doi.org/10.1007/978-3-319-06823-7_9) | q2 · causal · r1 | i? | [In a large online class, peer grades correlated highly with staff-assigned grades; in the ](peer-grades-correlate-highly-with-staff-grades-mooc.md) (qualifies); [Aggregating peer grades with the median improves agreement with staff grades compared with](median-aggregation-improves-peer-grade-agreement.md) (qualifies); [Students rated peers' work from their own country 3.6% higher than work from elsewhere](in-group-favoritism-peer-grading-country.md) (qualifies) |
+| [Xie 2025](https://doi.org/10.3390/bs15070884) | q2 · qualitative · r2 | i? | [Doctoral students described peer feedback as prompting critical reflection, collaboration ](peer-feedback-soft-evaluative-judgement-statistics.md) (qualifies) |
 <!-- synthesis:end -->
 
 ## Discussion
@@ -108,7 +108,7 @@ Schunn, C., Godley, A., & DeMartino, S. (2016). The reliability and validity of 
 
 ## Related Claims
 
-- [Peer Feedback Improves Writing](peer-feedback-improves-writing.md) — the general claim this finding bears on, with the studies behind it
+- [Peer feedback improves university students' writing compared with no feedback; adding it to teacher feedback has given mixed results](peer-feedback-improves-writing.md) — the general claim this finding bears on, with the studies behind it
 
 - [In a re-analysis of PBL tutor-background data, neither a meta-regression nor subgroup comparisons found that tutor expertise predicts student learning](tutor-background-meta-regression-not-predictive.md) — the general claim this finding bears on, with the studies behind it
 
@@ -122,7 +122,7 @@ Schunn, C., Godley, A., & DeMartino, S. (2016). The reliability and validity of 
 - [Peer assessment improves academic performance by a small average amount relative to no assessment or to teacher assessment](peer-assessment-improves-performance.md) — related
 - [Prior knowledge is not significantly related to test performance in this sample](prior-knowledge-not-related-to-performance.md) — related
 - [In two online comparisons, a rubric changed what peer reviewers commented on (one study) and helped peer raters place writing in quality tiers, most for complex criteria (the other); the first study says the rubric restrained reflective thinking](rubrics-improve-peer-feedback-quality.md) — related
-- [Students' application of teacher support predicts accurate answers in small-group work](student-uptake-of-support-predicts-small-group-answer-accuracy.md) — related
+- [Students who apply a teacher's support in small-group work are more likely to give accurate answers afterwards](student-uptake-of-support-predicts-small-group-answer-accuracy.md) — related
 - [Students given AI assistance in peer feedback tended to rely on the AI-generated feedback and struggled to perform the task when the assistance was removed](ai-assistance-peer-feedback-overreliance.md) — related
 - [Students apply precision-of-language as a distinct evaluation criterion, flagging hedging phrases as open to interpretation and proposing concrete substitutions](precision-of-language-evaluation-criterion.md) — related
 - [Giving students feedback about their grading bias increased their subsequent grading accuracy](grading-bias-feedback-increases-accuracy.md) — related

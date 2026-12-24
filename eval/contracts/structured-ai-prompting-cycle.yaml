@@ -269,7 +269,7 @@ actions:
         the content task
     evidence:
     - claim: pedagogical-prompting-intervention-improves-prompt-writing
-      marker: +M
+      marker: +W
       anchor: Choosing configurations from evidence
       contrast: descriptive
       scope:

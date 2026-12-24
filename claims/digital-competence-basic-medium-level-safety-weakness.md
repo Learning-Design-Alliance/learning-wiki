@@ -65,6 +65,5 @@ Review synthesis of level studies (e.g., Cabezas González et al., 2017; Gutiér
 
 
 ## Related Claims
-- [MOOC participants self-assess predominantly at the advanced competency level, with very similar level distributions across all four OER competency modules](mooc-oer-competencies-mostly-advanced-similar-across-modules.md) — related
 - [Secondary students report near-maximum confidence in passive digital tasks but sharply lower confidence in active creation and algorithmic logic](confidence-competence-divide-passive-vs-active-creation.md) — related
 - [Doctoral-level teachers show the highest advanced-level percentage in each of the four OER competency modules](doctoral-teachers-highest-advanced-oer-competence.md) — related

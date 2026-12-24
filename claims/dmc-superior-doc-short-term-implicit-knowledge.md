@@ -1,7 +1,7 @@
 ---
 type: claim
-title: DMC is superior to DOC on short-term improvement of implicit knowledge, but its effect wears off over time.
-description: DMC is superior to DOC on short-term improvement of implicit knowledge, but its effect wears off over time.
+title: "Direct correction with grammar explanation improved article accuracy in timed writing more than direct correction alone right after treatment, but the advantage was gone four weeks later"
+description: "Direct correction with grammar explanation improved article accuracy in timed writing more than direct correction alone right after treatment, but the advantage was gone four weeks later"
 id: dmc-superior-doc-short-term-implicit-knowledge
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# DMC is superior to DOC on short-term improvement of implicit knowledge, but its effect wears off over time.
+# Direct correction with grammar explanation improved article accuracy in timed writing more than direct correction alone right after treatment, but the advantage was gone four weeks later
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` The DMC group outperformed the DOC group on the picture-cued writing test in Posttest 1, but there was no significant difference between the two treatment groups in Posttest 2. [→ Jiang and Xiao 2014](#jiang-and-xiao-2014)
+`q3 i?` The group given direct correction with metalinguistic explanation (DMC) outperformed the group given direct correction only (DOC) on the picture-cued writing test in the immediate posttest, but the two did not differ significantly four weeks later, when both still outperformed the control group. [→ Jiang and Xiao 2014](#jiang-and-xiao-2014)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Lin Jiang & Hailing Xiao. (2014). The Efficacy of Written Corrective Feedback an
 
 `q3 · i?` · `causal · r2`
 
-Scheffe posthoc tests on time-pressured picture-cued writing test scores for 92 learners. In Posttest 1, both DOC and DMC groups performed much better than the control group, and the DMC group also outperformed the DOC group; in Posttest 2, no significant difference between the two treatment groups.
+Scheffe posthoc tests on time-pressured picture-cued writing test scores for 92 learners in three intact classes, randomly assigned one to each condition. In Posttest 1, both DOC and DMC groups performed much better than the control group, and the DMC group also outperformed the DOC group; in Posttest 2, four weeks later, both treatment groups still outperformed the control group, with no significant difference between them.
 
 > "As for the picture-cued writing test, the DMC group outperformed the DOC group in Posttest 1, suggesting that the DMC was superior to the DOC on short-term improvement of implicit knowledge."
 

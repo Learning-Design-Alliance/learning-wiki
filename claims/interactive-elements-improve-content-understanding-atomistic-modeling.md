@@ -74,6 +74,5 @@ Analysis of the graded module exam for "Atomare Materialmodellierung": one quest
 - [A single Sage worksheet resource can combine theoretical information with interactive examples of its practical application](sage-worksheet-theory-plus-interactive-examples.md) — related
 - [Most students in a large numerical analysis class reported that clicker questions helped them better understand lecture material](clickers-improve-perceived-understanding-numerical-analysis.md) — related
 - [Students reported that individual exercise assignments helped them plan and monitor their learning but did not necessarily increase learning motivation](assignments-support-self-regulation-not-motivation.md) — related
-- [More than half of students gave satisfactory answers to an essay question on the value of telling the story under exam pressure](essay-question-story-value-satisfactory-answers.md) — related
 - [Instructor and independent parties reported better-than-usual conceptual understanding and decision-making behaviors in the intervention cohort](instructor-reported-deeper-conceptual-understanding.md) — related
 - [Students supported interactivity even for the least well-calibrated material: when the hardest stream was taught traditionally, about two-thirds wished it had included interactive elements](interactivity-wanted-hardest-stream-traditional.md) — related

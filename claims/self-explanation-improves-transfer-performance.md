@@ -51,7 +51,7 @@ The review narrates one experiment on logical-reasoning problems: "final test pe
 - [Learning from examples depends on the explaining mode: prompting principle-based self-explanations and guided comparison of examples improves transfer](examples-facilitate-explaining.md) — related
 - [Static self-explanation prompts in the Geometry Cognitive Tutor produced greater gains on Reason and Not Enough Info test items than problem-solving practice alone](self-explanation-prompts-geometry-tutor-robust-learning.md) — related
 - [Self-explanation improves abstract transfer of logical rules relative to no self-explanation](self-explanation-improves-abstract-transfer.md) — possibly the same claim (merge candidate)
-- [Adding self-explanation prompts to tutored practice produced greater explanation ability and conceptual transfer without extra instructional time](self-explanation-prompts-improve-transfer.md) — related
+- [Adding self-explanation prompts to tutored practice, without extra time, was reported to produce greater explanation ability and conceptual transfer (Aleven & Koedinger, 2002)](self-explanation-prompts-improve-transfer.md) — related
 - [Adding a self-explanation feature to a base game improved transfer performance](self-explanation-feature-improved-game-transfer.md) — related
 - [Prompting learners to self-explain improves understanding and problem solving on immediate tests by a moderate average amount, with little evidence yet on delayed or classroom gains.](self-explanation-improves-conceptual-understanding.md) — a broader claim this one bears on
 - [Self-explanation promotes transfer of general patterns but can reduce recall of details and cause overgeneralization](self-explanation-improves-transfer-reduces-detail-recall.md) — related

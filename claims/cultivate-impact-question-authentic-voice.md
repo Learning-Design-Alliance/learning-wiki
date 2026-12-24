@@ -46,5 +46,5 @@ The playbook describes this impact question as "an important question" for under
 
 
 ## Related Claims
-- [Teachers used Forms to support social-emotional learning through daily well-being check-ins and anonymous voice](forms-sel-checkins-anonymity.md) — related
+- [Individual teachers described using online forms for social-emotional support, through a daily well-being question and a survey that showed which students no classmate chose to work with](forms-sel-checkins-anonymity.md) — related
 - [Schools where students report feeling more safe, supported, and challenged show stronger academic and social-emotional growth, and student reports predict future school improvement](student-reports-safe-supported-challenged-growth.md) — related

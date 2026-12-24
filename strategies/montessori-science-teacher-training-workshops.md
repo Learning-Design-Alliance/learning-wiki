@@ -17,7 +17,7 @@ sources:
 # Hold teacher training workshops on using the Montessori approach in science classes
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 The article's explicit recommendation following its results: "the study recommends holding training workshops for teachers on how to use the Montessori approach in teaching science classes." In the conclusion the authors add that "One of the requirements of using the Montessori approach in primary education is to train teachers," suggesting workshops and in-field visits as the training format. This targets the implementation requirement identified by the study.
@@ -40,7 +40,6 @@ The article's explicit recommendation following its results: "the study recommen
 
 - [Teaching 4th grade science with activities based on the Montessori approach produced significantly higher whole-test science achievement than conventional teaching, with η² = .707 for the whole test.](../claims/montessori-activities-raise-grade-4-science-achievement.md) [+W]
 - [The Montessori-approach advantage over conventional teaching was statistically significant at all three levels of learning: knowledge and understanding (η² = .692), application (η² = .514), and reasoning (η² = .703).](../claims/montessori-gains-all-three-knowledge-levels.md) [+W]
-- [The Montessori approach in this study was implemented through a specially furnished Montessori Hall with six activity corners, whose materials students selected themselves without teacher interference.](../claims/montessori-hall-six-corners-implementation.md) [+W]
 
 ## Related Strategies
 

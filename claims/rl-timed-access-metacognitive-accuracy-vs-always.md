@@ -45,7 +45,7 @@ Same controlled lab experiment (N=105); metacognitive accuracy was the count of 
 
 
 ## Related Claims
-- [RL-timed GenAI access yields higher objective post-test scores than unrestricted access in higher education students](rl-timed-genai-access-beats-always-allow-posttest.md) — related
+- [University students given RL-timed GenAI access scored higher on an unassisted post-test than students with unrestricted access, but no higher than students with no access](rl-timed-genai-access-beats-always-allow-posttest.md) — related
 - [Qualitative: RL-condition participants valued initial failure before AI access, while Always-condition participants reported laziness and dependence](qualitative-themes-initial-failure-vs-dependence.md) — related
 - [Exploratory: RL-timed access reduces task errors and time per question relative to full withholding, but not after controlling for gender](rl-vs-never-errors-time-exploratory.md) — related
 - [Engage-to-Unlock participants completed passage evaluation faster and with higher accuracy-per-time efficiency than both AI-access comparison conditions](engage-to-unlock-faster-more-efficient-evaluation.md) — related

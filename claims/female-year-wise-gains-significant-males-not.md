@@ -64,7 +64,7 @@ The same year-wise analysis for the second software year shows female students s
 
 
 ## Related Claims
-- [Gender differences in learning success differ by method: favoring females in Laban Section III and males throughout the traditional group](gender-differences-by-method.md) — related
+- [In two small folk dance groups, women scored higher than men in one dance section when taught with Laban notation, and men scored higher overall when taught traditionally](gender-differences-by-method.md) — related
 - [Female dental students performed significantly better than male students in all three cohort groups](female-dental-students-outperformed-males-all-groups.md) — related
 - [The between-group comparison of the three yearly cohorts revealed no statistical significance, despite a gradual increase in students scoring good grades](no-significant-between-group-difference-gradual-increase.md) — related
 - [Dental students taught with software-facilitated teaching achieved good final-examination grades more often than students who did not receive it](software-facilitated-teaching-better-final-grades-dental-morphology.md) — a broader claim this one bears on

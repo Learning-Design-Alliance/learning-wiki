@@ -49,4 +49,4 @@ ANCOVA of post-test motivation scores controlling for pretest scores in a quasi-
 - [FSMPA produced its largest between-group effects in emotional experience and value embodiment](fsmpa-emotional-value-largest-effects.md) — related
 - [The experimental group improved significantly on all five motivation subdomains while the control group showed no significant change](fsmpa-within-group-all-domains.md) — a narrower finding that bears on this claim
 - [Significant between-group intervention effects emerged in all five motivation dimensions after controlling for pretest scores](fsmpa-ancova-all-dimensions.md) — a narrower finding that bears on this claim
-- [Cooperative learning produced significantly higher overall learning motivation than lecture-based teaching in a nine-week Vietnamese higher education course](cooperative-learning-higher-motivation-vietnamese-higher-ed.md) — related
+- [Vietnamese higher education students in a class taught with cooperative learning reported higher motivation after nine weeks than a class taught by lecture](cooperative-learning-higher-motivation-vietnamese-higher-ed.md) — related

@@ -47,5 +47,4 @@ Author's first-person report of the outcome of the school's participation in the
 
 ## Related Claims
 - [A student presentation on the Astrométrica software at the first MAES in 2018 was a finalist and received three junior science-initiation scholarships](maes-2018-astrometrica-finalist-three-scholarships.md) — related
-- [The authors' mentored projects show high competition placement rates and frequent publication](mentored-science-project-outcome-rates.md) — a broader claim this one bears on
 - [Students won multiple OTDK prizes in 2019 and 2021, with more first places in 2021](konkoly-students-otdk-prizes.md) — related

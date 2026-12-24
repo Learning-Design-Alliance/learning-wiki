@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Students rarely open transfer-practice cards immediately after solving; they want such problems organized into delayed, spaced wrong-book review instead
-description: Students rarely open transfer-practice cards immediately after solving; they want such problems organized into delayed, spaced wrong-book review instead
+title: "Students rarely open transfer-practice cards immediately after solving; some want such problems organized into delayed, spaced wrong-book review instead"
+description: "Students rarely open transfer-practice cards immediately after solving; some want such problems organized into delayed, spaced wrong-book review instead"
 id: transfer-practice-timing-mismatch-delayed-review
 status: review
 generated:
@@ -25,7 +25,7 @@ sources:
     rigour: 3
 ---
 
-# Students rarely open transfer-practice cards immediately after solving; they want such problems organized into delayed, spaced wrong-book review instead
+# Students rarely open transfer-practice cards immediately after solving; some want such problems organized into delayed, spaced wrong-book review instead
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 design `r2`–`r3` · `q2`

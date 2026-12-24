@@ -17,7 +17,7 @@ sources:
 # Use the SAFT where EBP is emerging and time is limited; reserve the full AFT for advanced groups
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 design), `q3` · 1 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 design), `q1` · 1 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 The article recommends the SAFT for contexts where EBP is an emerging approach and time is at a premium, because it is quick to complete and score while demonstrating excellent reliability and responsiveness. It states the SAFT "may be more applicable in contexts where there has been limited EBP exposure whereas the AFT is recommended for groups who have progressed beyond the early stages of EBP as it tests more advanced search and critical appraisal skills".
@@ -38,7 +38,7 @@ The article recommends the SAFT for contexts where EBP is an emerging approach a
 
 ## Claims
 
-- [The SAFT shows excellent test-retest and inter-rater reliability for total scores](../claims/saft-excellent-reliability.md) [+M]
+- [The Shortened Adapted Fresno Test (SAFT) of evidence-based practice knowledge shows excellent test-retest and inter-rater reliability for total scores among occupational therapists](../claims/saft-excellent-reliability.md) [+W]
 - [SAFT total scores increase significantly after an interactive educational intervention, with a moderate effect size](../claims/saft-responsive-to-change.md) [+M]
 
 ## Related Strategies

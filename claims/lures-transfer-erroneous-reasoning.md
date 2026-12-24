@@ -28,7 +28,7 @@ sources:
 > **Currency** · newest study 2007 · checked against its sources 2026-10-20 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Selecting a lure on a multiple-choice question increased students' likelihood of later using that lure to answer a superficially dissimilar but conceptually related transfer question. [→ Marsh 2007](#marsh-2007)
+`q2 i?` Selecting a lure on a multiple-choice question increased students' likelihood of later using that lure to answer a superficially dissimilar but conceptually related transfer question. [→ Marsh 2007](#marsh-2007)
 
 ## Evidence
 

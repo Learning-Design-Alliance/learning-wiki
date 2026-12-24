@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "There is a significant difference in effectiveness among inquiry learning Levels 2, 3, and 4 in improving Grade X students' science process skills"
-description: "There is a significant difference in effectiveness among inquiry learning Levels 2, 3, and 4 in improving Grade X students' science process skills"
+title: "Grade X classes taught with inquiry at Levels 2 and 3 gained more in science process skills than a class taught at Level 4, with no significant difference between Levels 2 and 3"
+description: "Grade X classes taught with inquiry at Levels 2 and 3 gained more in science process skills than a class taught at Level 4, with no significant difference between Levels 2 and 3"
 id: significant-difference-among-inquiry-levels-2-3-4-process-skills
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 1
 ---
 
-# There is a significant difference in effectiveness among inquiry learning Levels 2, 3, and 4 in improving Grade X students' science process skills
+# Grade X classes taught with inquiry at Levels 2 and 3 gained more in science process skills than a class taught at Level 4, with no significant difference between Levels 2 and 3
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` One-way ANOVA of gain scores found a significant difference in effectiveness among ILL-2, ILL-3, and ILL-4 in improving process skills (F = 15.837, Sig. 0.000). [→ Hardianti 2017](#hardianti-2017)
+`q2 i?` One-way ANOVA of gain scores found a significant difference in effectiveness among ILL-2, ILL-3, and ILL-4 in improving process skills (F = 15.837, Sig. 0.000); post hoc tests showed smaller gains at Level 4 than at Levels 2 and 3, which did not differ (p = 0.697). [→ Hardianti 2017](#hardianti-2017)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Hardianti, T. & Kuswanto, H. (2017). Difference among Levels of Inquiry: Process
 
 `q2 · i?` · `causal · r1`
 
-Quasi-experimental pretest-posttest non-equivalent control group study; three SMA classes (N = 25, 24, 28) treated with ILL-3, ILL-4, and ILL-2 respectively. One-way ANOVA on gain scores showed "significant difference in effectiveness among ILL-2, ILL -3, dan ILL -4"; Table 3 reports F = 15.837, Sig. 0.000.
+Quasi-experimental pretest-posttest non-equivalent control group study; three SMA classes (N = 25, 24, 28) treated with ILL-3, ILL-4, and ILL-2 respectively. One-way ANOVA on gain scores showed "significant difference in effectiveness among ILL-2, ILL -3, dan ILL -4"; Table 3 reports F = 15.837, Sig. 0.000. Normalized gains were 0.58 (ILL-2), 0.62 (ILL-3) and 0.35 (ILL-4); Tukey tests separated ILL-4 from both other levels but not ILL-2 from ILL-3.
 
 > "The analysis of the ANOVA test used indicated that there was significant difference in effectiveness among ILL-2, ILL -3, dan ILL -4 ( with Sig <0. 05) in improving process skills."
 

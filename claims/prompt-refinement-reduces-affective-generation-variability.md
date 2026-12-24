@@ -51,5 +51,4 @@ Held-out numerical evaluation of the same 100-dialogue affective task, averaging
 - [Feedback-driven prompt refinement reduced affective mean absolute error against a model-generated reference from 0.742 to 0.702 on 100 held-out EduTalk dialogues](prompt-refinement-reduces-affective-trajectory-mae.md) — related
 - [GPT-2 generates different text for the same prompt across repeated runs, demonstrating its stochastic output](gpt2-stochastic-output-varies-across-runs.md) — related
 - [The benchmark procedure is stable under stochastic decoding, with a maximum accuracy standard deviation of 0.43% over 20 repeated runs](cdpk-benchmark-stability-0-43-percent-sd.md) — related
-- [Smaller local LLMs show a minor position bias toward option ordering and partially guessing-like error variation, but accuracy remains relatively stable across permutations and repeated sampling runs](minor-position-bias-and-partial-guessing-in-small-llms.md) — related
 - [Re-sampling the same question against a fixed interaction history produces diverging LLM answers, revealing stochastic flips and trajectory bifurcation](llm-resampling-reveals-stochastic-flips.md) — related

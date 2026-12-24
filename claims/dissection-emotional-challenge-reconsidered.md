@@ -45,6 +45,5 @@ Narrative review attributing this to Lempp's qualitative study of students' reac
 
 
 ## Related Claims
-- [70% of virtual dissection students reported the tool was beneficial to learning and more engaging than textbooks, while still judging real dissection superior](virtual-dissection-student-perceptions-beneficial-engaging.md) — related
 - [Thematic analysis identified six major themes in student feedback, including specimen experiences, course timing, demonstrator supervision, educational value, cost, and suggestions.](anzmsc-six-thematic-feedback-themes.md) — related
 - [The majority of surveyed students (94%) rated plastinated prosections as a useful anatomical training tool but perceived limitations in tactile and emotional experience](plastinated-prosections-useful-limited-tactile.md) — related

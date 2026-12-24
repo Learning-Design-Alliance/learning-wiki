@@ -40,7 +40,7 @@ A tactical modification for laparoscopic left colonic surgery in which the camer
 
 - [Under mirror-image conditions, the surgeon's hand movement diverges greatly from the straight-line forceps-tip movement, which the authors consider a cause of confusion](../claims/mirror-image-hand-tip-movement-divergence-causes-confusion.md) [+W]
 - [Increased image rotation and suboptimal camera and monitor angles degrade MIS performance](../claims/image-rotation-camera-angle-degrade-mis-performance.md) [+W]
-- [Teaching orientation strategies to final-year medical students new to laparoscopy significantly increased performance and reduced cognitive burden](../claims/orientation-strategies-improve-novice-laparoscopic-performance.md) [+W]
+- [In one reviewed study, teaching orientation strategies to final-year medical students improved their performance on laparoscopic video and reduced cognitive burden](../claims/orientation-strategies-improve-novice-laparoscopic-performance.md) [+W]
 
 ## Related Strategies
 - 

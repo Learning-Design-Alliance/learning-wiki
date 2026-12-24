@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The test benefit of interleaved practice does not diminish over time and perhaps grows larger (d = 0.79 at 30 days)
-description: The test benefit of interleaved practice does not diminish over time and perhaps grows larger (d = 0.79 at 30 days)
+title: "Interleaved practice still gave higher mathematics test scores than blocked practice 30 days after a review (d = 0.79), with no significant change in the benefit from 1 day to 30 days"
+description: "Interleaved practice still gave higher mathematics test scores than blocked practice 30 days after a review (d = 0.79), with no significant change in the benefit from 1 day to 30 days"
 id: interleaving-benefit-persists-thirty-days
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# The test benefit of interleaved practice does not diminish over time and perhaps grows larger (d = 0.79 at 30 days)
+# Interleaved practice still gave higher mathematics test scores than blocked practice 30 days after a review (d = 0.79), with no significant change in the benefit from 1 day to 30 days
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3` · `i2` medium

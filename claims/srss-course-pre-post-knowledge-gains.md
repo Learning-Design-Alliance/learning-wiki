@@ -46,7 +46,7 @@ Pre-test/post-test analysis (Table 2) across course cohorts using an identical f
 
 
 ## Related Claims
-- [Game-based learning improved pharmacy students' literature searching course scores in one reported study](game-based-learning-improves-literature-searching-scores-pharmacy.md) — related
+- [In one drug information course that used game-based learning, pharmacy students' average literature searching scores rose from 79.9% to 90.6% between 2021 and 2023](game-based-learning-improves-literature-searching-scores-pharmacy.md) — related
 - [Students in the AI-integrated database course showed large, statistically significant pre/post gains on seven identical database assessment questions](ai-integrated-course-large-prepost-db-gains.md) — related
 - [Medical students scored higher on search-related tasks after a multifaceted information-skills course than before it, including assessing reliability/validity of web information (2.59 to 3.77)](information-skills-elective-task-gains.md) — related
 - [Pharmacy students' course scores rose from 8.6/15 before an elective EBM course to 13.7/15 after it, and preceptors and students reported better literature critique and interpretation confidence](pharmacy-elective-course-gains-and-preceptor-views.md) — related

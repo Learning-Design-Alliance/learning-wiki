@@ -50,7 +50,7 @@ The article's synthesis of studies on AI learning effectiveness (citing Forero &
 - [Without scaffolding, students risk becoming overly reliant on AI explanations in ways that bypass deeper physics engagement](overreliance-risk-without-scaffolding.md) — related
 - [Students perceive LLM chatbots as useful for learning but requiring critical use, reporting hallucinations, overconfidence, and dependency risks](students-view-llms-useful-but-requiring-critical-use.md) — related
 - [Gen-AI hallucinates sources and values and produces convincing but incorrect explanations, risking student misinformation](genai-hallucination-convincing-incorrect-explanations.md) — related
-- [Adult learners perceive conversational AI as thinking partners that support problem exploration without direct instruction](ai-thinking-partners-support-problem-exploration.md) — related
+- [Adult learners designing AI for productive failure saw conversational AI as a possible thinking partner for exploring problems before formal instruction](ai-thinking-partners-support-problem-exploration.md) — related
 - [AI support can improve task performance while weakening users' metacognitive accuracy and leaving their own reasoning unimproved](ai-performance-metacognition-dissociation.md) — related
 - [LLM responses that are incomplete or incorrect prompt students to question, verify and improve the information, fostering critical thinking through cycles of validation and correction](llm-errors-prompt-validation-cycles-critical-thinking.md) — reports the opposite
 - [High school students who used AI chatbots reported greater learning independence afterwards, though no scores or group comparison are given](ai-chatbot-use-fostered-learning-independence.md) — reports the opposite

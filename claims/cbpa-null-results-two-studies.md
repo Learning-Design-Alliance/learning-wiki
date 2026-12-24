@@ -45,7 +45,7 @@ Narrative synthesis within the systematic review of 20 studies; the review repor
 
 
 ## Related Claims
-- [Classroom energizers improved on-task behaviour, but PA during a classroom task showed no improvement](energizers-on-task-behaviour-effect.md) — related
+- [On-task behaviour rose after classroom energizers in one observational study; activity built into a classroom task did not raise it but kept it from falling in another](energizers-on-task-behaviour-effect.md) — related
 - [In two studies in one review, any attention benefit of classroom-based physical activity depended on other variables, such as cognitive engagement or timing](cbpa-effects-moderated-cognitive-engagement-timing.md) — related
 - [Over a three-year CB-PA intervention, the percent of time spent in MVPA was significantly associated with the percent of time on task (p < 0.01)](three-year-cbpa-mvpa-time-on-task.md) — reports the opposite
 - [Acute cardio exercise improves executive functions, response time, and academic performance in children with ADHD](acute-cardio-exercise-improves-executive-function-adhd-children.md) — related

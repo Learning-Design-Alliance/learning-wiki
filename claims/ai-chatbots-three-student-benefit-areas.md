@@ -45,7 +45,7 @@ Systematic literature review of 67 studies selected from an initial 563 papers a
 
 
 ## Related Claims
-- [AI chatbots provide students detailed feedback, step-by-step homework solutions, and self-quizzing support](chatbot-homework-study-assistance.md) — a narrower finding that bears on this claim
+- [Reviewed papers name detailed feedback, step-by-step homework solutions and self-quizzing as main ways AI chatbots can support students](chatbot-homework-study-assistance.md) — a narrower finding that bears on this claim
 - [AI chatbots enable flexible personalized learning by adapting teaching strategies to individual student needs](chatbot-flexible-personalized-learning.md) — possibly the same claim (merge candidate)
 - [Purpose-built chatbot effects on educational performance are mixed, with some studies showing no benefits or worse outcomes than comparison conditions](educational-performance-mixed-ai-chatbots.md) — reports the opposite
 - [One RCT found AI-assisted simulation inferior to standardized patient simulation for breast self-examination skills](ai-simulation-inferior-bse-skills.md) — reports the opposite

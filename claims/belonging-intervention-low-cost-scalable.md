@@ -45,7 +45,7 @@ Authors' cost estimate in the Discussion, comparing favorably to an average of $
 
 
 ## Related Claims
-- [A brief values-affirmation writing exercise raised African American seventh-graders' grades in two small field experiments, but a large same-district replication found no effect](self-affirmation-improves-outcomes.md) — related
+- [A brief values-affirmation writing exercise raised African American seventh-graders' grades in two small field experiments, but a large replication in another district found no effect, one year after the same team had found a small benefit there](self-affirmation-improves-outcomes.md) — related
 - [Offering SI costs about €385.88 per invited student (€154 when set-up costs are spread over subsequent quarters)](si-cost-per-student.md) — related
 - [A large-scale replication of self-affirmation writing exercises found no evidence of treatment benefits for potentially threatened students in the new cohort 2 study.](cohort-2-self-affirmation-null-replication.md) — related
 - [Training delivery cost approximately £900 in both studies, with about 25% spent on equipment](pal-training-delivery-costs-900-pounds.md) — related

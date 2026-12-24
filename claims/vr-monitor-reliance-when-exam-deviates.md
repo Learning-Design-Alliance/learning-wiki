@@ -47,4 +47,4 @@ Ethnographic analysis of the 15 recorded VR sepsis simulations found this dynami
 ## Related Claims
 - [In VR resuscitation simulation, participants primarily relied on the virtual patient's physical examination rather than the cardiorespiratory monitor as their source of clinical data](vr-simulation-participants-prioritize-virtual-patient-exam.md) — related
 - [Virtual tasks that deviated from real-world procedures increased task burden, causing fixation on technical actions that impeded the simulation's core learning objectives](vr-task-burden-from-deviant-procedures.md) — related
-- [Navigational and interactional challenges in VR, such as unintended teleportation and difficulty triggering the capillary refill animation, broke fidelity and shifted attention away from learning objectives](vr-fidelity-breakers-shift-attention.md) — related
+- [In a study of 15 virtual reality simulation sessions, unintended teleportation and trouble triggering the capillary refill animation broke fidelity and drew some participants' attention away from patient care](vr-fidelity-breakers-shift-attention.md) — related

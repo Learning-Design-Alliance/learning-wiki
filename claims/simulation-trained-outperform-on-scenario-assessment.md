@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Interns hands-on trained on a scenario outperform other groups in simulated assessment of that scenario
-description: Interns hands-on trained on a scenario outperform other groups in simulated assessment of that scenario
+title: "Interns trained hands-on in nasal packing outscored both other groups on that skill, but training in tracheostomy care or nasogastric tube insertion beat only one of the two other groups"
+description: "Interns trained hands-on in nasal packing outscored both other groups on that skill, but training in tracheostomy care or nasogastric tube insertion beat only one of the two other groups"
 id: simulation-trained-outperform-on-scenario-assessment
 status: review
 generated:
@@ -28,14 +28,14 @@ sources:
     rigour: 1
 ---
 
-# Interns hands-on trained on a scenario outperform other groups in simulated assessment of that scenario
+# Interns trained hands-on in nasal packing outscored both other groups on that skill, but training in tracheostomy care or nasogastric tube insertion beat only one of the two other groups
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` On simulation assessment of nasal packing for epistaxis, the epistaxis-trained group scored highest (p = 0.001); tracheostomy-trained and NG-tube-trained groups similarly outperformed others on their trained scenarios. [→ MK Goutham 2023](#mk-goutham-2023)
+`q2 i?` On simulation assessment of nasal packing for epistaxis, the epistaxis-trained group scored highest (p = 0.001); the group trained in nasogastric (NG) tube insertion outscored the tracheostomy group on that skill (p < 0.001) but not the epistaxis group, which had no NG tube training. [→ MK Goutham 2023](#mk-goutham-2023)
 `q2 i?` Tracheostomy simulation significance for Group A held only against Group B and not Group C, so the advantage is not uniform across all pairwise contrasts. [→ MK Goutham 2023 (2)](#mk-goutham-2023-2)
 
 ## Evidence
@@ -46,7 +46,7 @@ MK Goutham, Saldanha Marina, Bhat Vadisha S., A Rajeshwary, Vincent Mark Jittu, 
 
 `q2 · i?` · `causal · r1`
 
-Objective simulation assessment on day 15 with checklist scoring by three assessors on mannequins. Group C had the highest nasal packing simulation scores (p = 0.001); Table 2 also shows simulation NG tube insertion significance for Groups B and C versus Group A (p < 0.001).
+Interns were allocated by batch in rotation, not at random, 20 per group, and all had the same lecture. Objective simulation assessment on day 15 with checklist scoring by three assessors on mannequins. Group C had the highest nasal packing simulation scores (p = 0.001); Table 2 also shows simulation NG tube insertion significance for Groups B and C versus Group A (p < 0.001).
 
 > "The participants who received hands-on simulation training in nasal packing outperformed others when it came to practical demonstration."
 

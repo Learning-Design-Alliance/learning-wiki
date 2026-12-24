@@ -253,7 +253,7 @@ actions:
       quote: Mentors pose open, authentic topics, often from their own work, and groups adopt or adapt one.
     evidence:
     - claim: ure-goals-provided-by-mentors
-      marker: ~M
+      marker: ~W
       anchor: Sequence and conditional policy
       contrast: descriptive
       scope:

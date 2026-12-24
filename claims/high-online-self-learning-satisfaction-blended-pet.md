@@ -53,11 +53,10 @@ Descriptive analysis of the 10-item survey (Cronbach's alpha = .914, KMO = .846)
 - [Students' active participation in offline group-learning (60.1%) was lower than in online self-learning](offline-participation-lower-than-online.md) — related
 - [Tablet use is positively associated with student satisfaction and engagement](tablet-use-satisfaction-engagement.md) — related
 - [About half (51.79%) of medical science students were satisfied with e-learning during the COVID-19 pandemic across 24 cross-sectional studies](medical-students-elearning-satisfaction-51-79-percent-covid.md) — related
-- [Student satisfaction remained high in the blended format, with teaching evaluation scores above the program average in both groups](blended-teq-above-program-average.md) — related
+- [Students rated their instructor above the program average in both the face-to-face and the blended sections of a first-year composition course](blended-teq-above-program-average.md) — related
 - [Lay health care workers report high engagement with and satisfaction toward blended digital training in low-resource settings](digital-training-high-engagement-satisfaction.md) — related
 - [Blended learning positively impacts satisfaction and engagement of medical imaging students, per the authors' overall interpretation](blended-learning-positive-impact-medical-imaging-students.md) — a broader claim this one bears on
 - [Students reported considerable satisfaction with the online program, with over 85% agreeing it was interactive and educational](student-satisfaction-online-case-program.md) — related
-- [Interns in the flipped classroom group report high acceptance of online pre-class videos and offline interactive sessions](fc-questionnaire-high-acceptance-interns.md) — related
 - [Most students in the HBOPPPS cohort were satisfied, perceived improved learning ability, and preferred HBOPPPS over offline or online-only teaching](hboppps-student-satisfaction-and-preference.md) — related
 - [Most sixth-year medical students gave a positive evaluation of fully online virtual reality training during the COVID-19 pandemic](positive-evaluation-online-vr-training-covid.md) — related
 - [Over 98% of students in the video feedback group were satisfied with the smartphone-based video feedback teaching method](high-student-satisfaction-smartphone-video-feedback.md) — related

@@ -9,13 +9,12 @@ generated:
   at: 2026-11-21
 evidence_strength: moderate
 newest_evidence: 2025
-source_checked: 2026-12-06
 sources:
   - id: weijers-2025
     resource: "https://doi.org/10.48550/arXiv.2504.00408"
     title: "Weijers, R., Wu, D., Betts, H., Jacod, T., Guan, L. Y., Sujaya, V., Dev, K., Goel, T., Delooze, W., Rabbany, R., Wu, Y., Godbout, J.-F., & Pelrine, K. (2025). From Intuition to Understanding: Using AI Peers to Overcome Physics Misconceptions. [doi:10.48550/arXiv.2504.00408](https://doi.org/10.48550/arXiv.2504.00408)"
     author: "Weijers, R., Wu, D., Betts, H., Jacod, T., Guan, L. Y., Sujaya, V., Dev, K., Goel, T., Delooze, W., Rabbany, R., Wu, Y., Godbout, J.-F., & Pelrine, K."
-    q: 3
+    q: 4
     i: "?"
     kind: causal
     rigour: 2
@@ -24,11 +23,11 @@ sources:
 # Targeted dialogue with a fallible AI Peer raised post-test FCI scores by 10.5 percentage points and normalized gain by over 20 points versus a control group
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2025 · checked against its sources 2026-12-06 (automated, 1 of 1 entry) · not reviewed by a person
+> **Evidence** · 1 study · causal `r2` · `q4`
+> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Students who discussed their incorrect pre-test answers with the AI Peer achieved significantly higher post-test scores and normalized gain than controls who discussed physics history. [→ Weijers 2025](#weijers-2025)
+`q4 i?` Students who discussed their incorrect pre-test answers with the AI Peer achieved significantly higher post-test scores and normalized gain than controls who discussed physics history. [→ Weijers 2025](#weijers-2025)
 
 ## Evidence
 
@@ -36,7 +35,7 @@ sources:
 
 Weijers, R., Wu, D., Betts, H., Jacod, T., Guan, L. Y., Sujaya, V., Dev, K., Goel, T., Delooze, W., Rabbany, R., Wu, Y., Godbout, J.-F., & Pelrine, K. (2025). From Intuition to Understanding: Using AI Peers to Overcome Physics Misconceptions. [doi:10.48550/arXiv.2504.00408](https://doi.org/10.48550/arXiv.2504.00408)
 
-`q3 · i?` · `causal · r2`
+`q4 · i?` · `causal · r2`
 
 Pre-registered RCT with 141 valid respondents (71 control, 70 treatment) in an introductory physics course. Table 2 reports Post-Test 73.2 vs 62.7 (p=0.001) and Normalized Gain 47.9 vs 27.6 (p=0.0001); pre-tests did not differ. "the treatment group's post-test scores improved by 10.5 percentage points more than those of the control group".
 

@@ -28,7 +28,7 @@ A research-prototype remote-instruction tool developed by Chang et al. that uses
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [Students most often rated collaboration opportunities, content interest, and class belonging as worse online](../claims/collaboration-interest-belonging-worse-online.md) [+W]
+- [After STEM courses moved online in spring 2020, undergraduates most often rated collaboration opportunities, content interest, and class belonging as worse than before](../claims/collaboration-interest-belonging-worse-online.md) [+W]
 
 ## Related Products and Programmes
 
@@ -66,7 +66,7 @@ The Productive Engagement through Collaborative Action and Sociology (PECAS) Med
 
 ## Claims
 
-- [Students most often rated collaboration opportunities, content interest, and class belonging as worse online](../claims/collaboration-interest-belonging-worse-online.md) [+W]
+- [After STEM courses moved online in spring 2020, undergraduates most often rated collaboration opportunities, content interest, and class belonging as worse than before](../claims/collaboration-interest-belonging-worse-online.md) [+W]
 
 ## Related Elements
 - 

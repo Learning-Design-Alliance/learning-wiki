@@ -46,11 +46,11 @@ Interview findings on student resistance in the computation context: instructors
 
 ## Related Claims
 - [Biology students' resistance to using mathematics in biology is context-dependent, improving when they perceive the activity as doing work for them](biology-students-math-attitudes-context-dependent.md) — related
-- [Students generally resisted learning topics on their own outside the classroom and preferred instructor-led learning in class](fc-student-resistance-self-learning.md) — related
+- [Some students in a flipped computer course said they would rather learn topics from the instructor in class than on their own outside it](fc-student-resistance-self-learning.md) — related
 - [Life science students accept and engage enthusiastically with physics and mathematical modeling when applications are perceived as biologically authentic, and resist when they perceive them as irrelevant to biology.](authentic-relevance-drives-life-science-student-engagement.md) — related
 - [Some students hold robust expectations about learning biology that impede the implementation of even well-orchestrated reforms](sticky-expectations-impede-reform.md) — related
 - [Students often resist using equations to think with, yet delight when math explains something they already knew](student-resistance-and-delight-with-math-in-science.md) — related
-- [Computational activities added stress that students perceived as uncalled for, prompting some to disengage by copying others' solutions](computation-uncalled-stress-disengagement.md) — related
+- [In one high school physics class, students described computational activities as uncalled-for stress, and one coped by copying others' solutions](computation-uncalled-stress-disengagement.md) — related
 - [Instructors grounded computational integration in professional authenticity, career readiness, and their own research practices](instructors-ground-computation-in-authenticity.md) — related
 - [Instructor framing of instructional tasks as irrelevant to the course, with extra credit for attempting rather than correctness, was associated with lower student engagement and performance](instructor-framing-reduces-engagement-performance.md) — related
 - [Teachers judge assessment activities as aligned with curriculum based partly on the activity's form, and examples of student work reduce this form bias](assessment-form-influences-teacher-alignment-judgments.md) — a narrower finding that bears on this claim

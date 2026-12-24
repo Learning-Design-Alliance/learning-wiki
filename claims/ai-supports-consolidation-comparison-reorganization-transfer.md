@@ -65,7 +65,7 @@ Participants envisioned applying abstract concepts in realistic scenarios, such 
 
 
 ## Related Claims
-- [Adult learners perceive conversational AI as thinking partners that support problem exploration without direct instruction](ai-thinking-partners-support-problem-exploration.md) — related
+- [Adult learners designing AI for productive failure saw conversational AI as a possible thinking partner for exploring problems before formal instruction](ai-thinking-partners-support-problem-exploration.md) — related
 - [Adult learners expect AI to support problem-centered learning by activating background knowledge, generating diagnostic insights, and strengthening critical thinking](ai-supports-problem-centered-critical-thinking.md) — related
 - [PD support type and salience depends on a teacher team's current phase in the adaptive learning cycle](pd-support-salience-depends-on-adaptive-cycle-phase.md) — related
 - [Adult learners expect AI to support transformative and experiential learning through assumption-challenging simulations, role play, and authentic virtual contexts](ai-supports-transformative-experiential-learning.md) — related

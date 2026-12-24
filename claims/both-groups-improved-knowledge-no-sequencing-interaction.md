@@ -47,7 +47,7 @@ Mixed ANOVA on pre-post gain scores (12 items per test; KR-20 of .57 pre-test an
 
 ## Related Claims
 - [CREATE does not produce a significant immediate interaction effect on flexibility, though the experimental group improved pre-to-post](create-immediate-flexibility-null-interaction.md) — related
-- [Tutors showed significant pre-to-post gains in both conceptual knowledge and procedural skill after teaching with adaptive follow-up questioning](significant-prepost-gains-ckt-pst.md) — related
+- [Middle school students scored higher on conceptual and procedural tests after tutoring a teachable agent that asked adaptive follow-up questions, in a study with no comparison group](significant-prepost-gains-ckt-pst.md) — related
 - [Solomon four-group pilot found significant pre-post gains from EPIGAME play with no testing effects and no pretest-by-treatment interaction](study1-solomon-no-testing-effect.md) — related
 - [On the physics conceptual test, both teachers' students improved significantly, with a significant teacher-by-time interaction in which Mrs. Lewis's students overcame a lower pre-test disadvantage by post-test](physics-test-teacher-time-interaction-lewis-overcame-pretest-gap.md) — related
 - [Preference for DI-PS was negatively associated with conceptual knowledge gain while assignment to DI-PS had no significant effect; for procedural knowledge, design and preference interacted](design-preference-interaction-knowledge-gains.md) — related

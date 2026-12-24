@@ -42,7 +42,7 @@ The article's discussion proposes concrete design moves for multi-attempt asynch
 - [For original conceptual problems, quiz performance within five attempts is most similar to exam performance, with the two assessments balanced at five or more attempts](../claims/five-attempt-conceptual-quiz-matches-exam.md) [+W]
 - [In a Fall 2023 physics course, 49% of quiz attempters passed within seven attempts, over 90% of passers did so within five attempts, and exam accuracy ranged from 30% to 61% across problem types](../claims/quiz-pass-and-exam-accuracy-descriptives.md) [+W]
 - [For numerical problems, quiz-exam association is maximized when only the first two quiz attempts are considered, weakening beyond two attempts](../claims/numerical-quiz-association-peaks-two-attempts.md) [~W]
-- [GPT-4 rubric grades of written physics solutions correlate positively with manual grading, with R² ≈ 0.83 for total scores](../claims/gpt4-total-score-correlation-manual-grading.md) [+W]
+- [GPT-4 rubric grades of 25 AI-generated solutions to a physics problem correlate positively with manual grading, with R² ≈ 0.83 for total scores](../claims/gpt4-total-score-correlation-manual-grading.md) [+W]
 - [Learning from failed quiz attempts appears highly specific to problem format and generally lacks transfer to a new problem context](../claims/failed-attempt-learning-lacks-transfer.md) [~W]
 
 ## Related Patterns

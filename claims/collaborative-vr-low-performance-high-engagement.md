@@ -65,7 +65,7 @@ UEQ-S and added usability items summarized descriptively (medians, IQRs) without
 
 ## Related Claims
 - [Video instruction plus facilitated peer discussion outperformed collaborative 360° VR on immediate abdominal-examination checklist performance](video-discussion-outperforms-collaborative-vr-checklist.md) — related
-- [Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (d = -0.10 across 9 tests)](immersion-principle-no-vr-benefit.md) — a broader claim this one bears on
+- [Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (effect size -0.10 across 9 tests)](immersion-principle-no-vr-benefit.md) — a broader claim this one bears on
 - [Children learning water-safety content via 360° VR videos, traditional video, or posters show similar learning gains, with 95% improving knowledge and retaining it at one and eight weeks](360-vr-water-safety-learning-gains-retention.md) — related
 - [Both video modules produced significantly positive learning experiences on all AttrakDiff2 scales, with no significant differences between the 360° VR and 2D video groups](attrakdiff2-positive-experience-both-modules.md) — related
 - [High-immersion VR produced significantly higher enjoyment than video instruction, with a medium effect size](vr-higher-enjoyment-than-video.md) — related

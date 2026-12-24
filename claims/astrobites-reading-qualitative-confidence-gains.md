@@ -45,5 +45,5 @@ Thematic analysis of open-ended survey responses from the same 52 students, code
 
 
 ## Related Claims
-- [Astrobites-based reading assignments significantly improved the perceived ability of undergraduates in astronomy-related courses to parse jargon in research literature](astrobites-reading-jargon-perception-improved.md) — related
+- [Undergraduates in astronomy-related courses rated their ability to parse jargon in research literature higher after an Astrobites-based reading assignment than before it](astrobites-reading-jargon-perception-improved.md) — related
 - [Student comfort with reading primary scientific research articles improved after the course, with 9 of 15 students reporting improved attitudes](sciwri-improved-reading-research-articles.md) — related

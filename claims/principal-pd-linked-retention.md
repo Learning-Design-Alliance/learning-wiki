@@ -46,7 +46,7 @@ A second-hand research claim in section 4 of the brief, attributed in endnote 22
 
 ## Related Claims
 - [Only 46% of principals reported a preparation internship involving real leadership responsibilities, and few in-service principals had coaching or mentoring](limited-access-job-based-principal-learning.md) — related
-- [Field-based internships and on-the-job coaching by expert principals are reported as principals' most valuable but least experienced learning opportunity](principal-internships-expert-coaching-value.md) — related
+- [Principals often report coaching and mentoring as their most valuable learning opportunity but the one they are least likely to experience in many states](principal-internships-expert-coaching-value.md) — related
 - [Principals' overall preparation quality is positively and significantly related to teacher retention, with significant components for developing people and meeting needs of diverse learners](principal-preparation-quality-teacher-retention.md) — related
 - [Access to high-quality principal learning varies by school poverty level: principals in high-poverty schools report fewer opportunities](principal-learning-access-poverty-disparities.md) — related
 - [State policy differences shape principals' access to high-quality learning: California principals report more access than national peers, North Carolina principals less](state-policy-shapes-principal-learning-access.md) — related

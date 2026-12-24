@@ -68,4 +68,4 @@ Series of seven simple mixed effects logistic regression models with term, quest
 - [CMC questions offer no practical differentiation benefit over non-CMC questions for identifying top-performing students](cmc-no-differentiation-benefit-top-performers.md) — related
 - [Most individual students answer a higher fraction of non-CMC than CMC questions correctly](individual-students-perform-better-on-non-cmc.md) — related
 - [Higher prior preparation raises accuracy overall but does not disproportionately help students on CMC questions](prior-preparation-no-disproportionate-cmc-benefit.md) — related
-- [CMC questions disproportionately harm female, low-income, and domestic students relative to their peers](cmc-questions-disproportionately-harm-marginalized-groups.md) — related
+- [Female students had a wider accuracy gap on complex multiple-choice physics questions than male students, while evidence for other groups is limited and depends on the model](cmc-questions-disproportionately-harm-marginalized-groups.md) — related

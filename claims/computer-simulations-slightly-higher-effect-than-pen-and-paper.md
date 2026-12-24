@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 2015
 sources:
   - id: andrzej-sokolowski-2015
-    resource: "https://journals.iafor.org/index.php/joe"
-    title: "Andrzej Sokolowski. (2015). The Effects of Mathematical Modelling on Students’ Achievement-Meta-Analysis of Research. The IAFOR Journal of Education, Volume III - Issue I - Winter 2015. https://journals.iafor.org/index.php/joe"
+    resource: "https://eric.ed.gov/?id=EJ1100614"
+    title: "Andrzej Sokolowski. (2015). The Effects of Mathematical Modelling on Students’ Achievement-Meta-Analysis of Research. The IAFOR Journal of Education, Volume III - Issue I - Winter 2015. https://eric.ed.gov/?id=EJ1100614"
     author: Andrzej Sokolowski
     q: 3
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Andrzej Sokolowski 2015
 
-Andrzej Sokolowski. (2015). The Effects of Mathematical Modelling on Students’ Achievement-Meta-Analysis of Research. The IAFOR Journal of Education, Volume III - Issue I - Winter 2015. https://journals.iafor.org/index.php/joe
+Andrzej Sokolowski. (2015). The Effects of Mathematical Modelling on Students’ Achievement-Meta-Analysis of Research. The IAFOR Journal of Education, Volume III - Issue I - Winter 2015. https://eric.ed.gov/?id=EJ1100614
 
 `q3 · i?` · `quant-synthesis · r2`
 
@@ -50,5 +50,5 @@ Subgroup moderator analysis comparing 12 computer-supported studies with 2 pen-a
 - [The advantage of computer role-play over paper-pencil vignettes in eliciting DSE holds for 6- and 8-year-olds but not for 10-year-olds](age-by-presentation-interaction-dse.md) — related
 - [Children display more disinhibited social engagement in a computer-mediated role-play task than in theme-matched paper-pencil vignettes](more-dse-computer-role-play-than-paper-pencil.md) — related
 - [In a quasiexperiment, the interactive simulation produced a large pretest-to-posttest improvement (Cohen's d = 1.06) while the paper-based exercise produced a small-to-moderate one (d = 0.40)](simulation-large-improvement-effect-wilsim-gc.md) — a narrower finding that bears on this claim
-- [Students using visual representations (cards or computer) solved a logic word problem at higher rates than students using the traditional paper-and-pencil method.](visual-representations-improve-word-problem-solving.md) — related
+- [All students given physical cards solved a logic puzzle, against about 63% using paper and pencil and 64% using virtual cards on a computer](visual-representations-improve-word-problem-solving.md) — related
 - [Smartphone-based experimental exercises yield significantly higher learning achievement than paper–pencil tests for the dynamics of rigid bodies topic, with a medium effect size of d = 0.42](smartphone-exercises-rigid-bodies-learning-gain.md) — related

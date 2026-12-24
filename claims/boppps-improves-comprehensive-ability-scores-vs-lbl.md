@@ -9,6 +9,7 @@ generated:
   at: 2026-12-01
 evidence_strength: moderate
 newest_evidence: 2022
+source_checked: 2026-12-23
 sources:
   - id: ma-x-2022
     resource: "https://doi.org/10.3389/fmed.2022.975229"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r3` · `q3` · `i3` large
-> **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2022 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i3` In Chinese medical education, students taught with BOPPPS had significantly higher comprehensive ability scores than students taught with the traditional LBL model (SMD 1.22, 95% CI 0.85–1.59). [→ Ma X 2022](#ma-x-2022)
@@ -45,7 +46,7 @@ Meta-analysis of BOPPPS teaching in Chinese medical education; of its 41 studies
 Problems in the article itself, found on checking this page against it: The text gives 2,305 BOPPPS students in all 41 studies, yet the knowledge analysis alone pools 2,568; Table 1 sums to 2,823, so the stated totals (2,305 and 5,042) omit the 518 in Liu et al. (34).
 
 ## Related Claims
-- [Blended BOPPPS teaching is associated with favorable subjective outcomes including autonomous learning, teamwork, and problem-solving ability](blended-boppps-favorable-subjective-outcomes.md) — related
+- [Chinese medical students taught with blended BOPPPS rate their autonomous learning, teamwork and problem-solving higher than students in lecture-based classes](blended-boppps-favorable-subjective-outcomes.md) — related
 - [Hybrid BOPPPS group achieved modestly higher formative, final exam and comprehensive scores than the LBL group](boppps-higher-comprehensive-grades-radiology.md) — related
 - [BOPPPS teaching significantly improves final knowledge examination scores compared with LBL with a large effect (SMD 1.56)](boppps-improves-knowledge-examination-scores-vs-lbl.md) — related
 - [Blended BOPPPS teaching is associated with higher practical skills scores than LBL](blended-boppps-higher-practice-scores.md) — related

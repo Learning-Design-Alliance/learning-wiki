@@ -46,4 +46,4 @@ Descriptive synthesis of participant satisfaction and confidence outcomes across
 
 ## Related Claims
 - [LAUNCH principals report greater satisfaction and confidence in their preparation while NLNS principals report less confidence in operational management](principal-preparation-satisfaction-confidence-differences.md) — related
-- [Across the reviewed studies, simulation-based interventions consistently improved paediatric undergraduate learning outcomes, including clinical reasoning, procedural skills and confidence](sbe-consistently-improved-paediatric-ume-outcomes.md) — related
+- [A scoping review of 30 studies concludes that simulation-based education improves paediatric undergraduate clinical reasoning, procedural skills and confidence, though it pooled no results and some studies found no advantage over the comparison](sbe-consistently-improved-paediatric-ume-outcomes.md) — related

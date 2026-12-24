@@ -48,7 +48,7 @@ The review's challenges synthesis (RQ2, Table 2) codes challenges to learners (d
 ## Related Claims
 
 - [Non-immersive devices, especially smartphone/tablet-based AR, dominated VR/AR-supported K-12 STEM studies; immersive AR was rarely used](smartphone-tablet-ar-dominates-k12-stem-devices.md) — related
-- [Teachers report concerns about infrastructure, reliability, age appropriateness, teacher competence, and student over-reliance on AI](teacher-constraints-responsible-ai-integration.md) — related
+- [In interviews, a few of ten AI-trained primary teachers raised concerns about infrastructure, reliability, age appropriateness, teacher competence, and students' over-reliance on AI](teacher-constraints-responsible-ai-integration.md) — related
 - [Ethical, financial, and infrastructural barriers significantly constrain the long-term sustainability of AI-driven educational transformation in higher education](ethical-financial-infrastructural-barriers-constrain-ai-sustainability.md) — related
 - [Situated, task-based and game-based learning were the most used strategies in VR/AR-supported K-12 STEM learning](situated-task-game-based-top-vr-ar-strategies.md)
 - [Four current challenges impede AI literacy implementation: inconsistent policies, uneven knowledge, resistance, and cost barriers](four-challenges-ai-literacy-implementation.md) — related
@@ -67,7 +67,7 @@ The review's challenges synthesis (RQ2, Table 2) codes challenges to learners (d
 - [Computer-based simulation and immersive VR platforms differ in their primary limitations: feedback timeliness versus physiological discomfort](vs-platform-specific-limitations.md) — related
 - [VR communication training faces challenges of scenario realism, lack of clinical urgency in virtual characters, and language barriers](vr-communication-training-challenges-realism-urgency-language.md) — related
 - [Insufficient technical support, infrastructure, and resources negatively impacted uptake and learning outcomes of educational technologies in PBL](insufficient-support-infrastructure-negative-uptake.md) — related
-- [School administration reported practical difficulties with tablet implementation, including teacher workload, battery life, and off-task device use](tablet-implementation-difficulties-administration.md) — related
+- [The principal and assistant principal of one school reported practical difficulties with tablets in first grade, including teacher workload, battery life and off-task use](tablet-implementation-difficulties-administration.md) — related
 - [A rapid review of 36 disaster-education studies judges programs combining realistic simulation, virtual technologies and interprofessional exercises most effective for technical skills, confidence and crisis management, while finding no single strategy universally superior](rea-36-studies-simulation-virtual-interprofessional-most-effective.md) — related
 - [Controller-operation difficulty was the most commonly reported challenge and may have impeded immersion](ncpr-vr-controller-difficulty-feedback.md) — related
 - [Conventional OSCEs face systemic limitations including restricted clinical scenario range, reliability concerns, and high preparation burden](conventional-osce-systemic-limitations.md) — related

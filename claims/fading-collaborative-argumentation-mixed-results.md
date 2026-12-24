@@ -86,6 +86,6 @@ The review reports a study by Lee and Songer in which phase-controlled fading "y
 ## Related Claims
 - [Adaptive fading adjusted to discourse quality is reported as more effective than fixed fading regimes for developing internal script components, but long-term evidence is lacking](adaptive-fading-beats-fixed-regimes-short-term.md) — related
 - [A systematic review argues that concrete materials aid mathematics and science learning when they are explicitly and gradually connected to the abstract symbols they represent](manipulatives-require-connection-to-concept.md) — related
-- [Progressive scaffold fading moved teachers from guided participation toward independent justification, generalization, and task design](ai-scaffold-fading-independent-justification.md) — related
+- [Teachers described AI-guided modules that gave explicit guidance early and later asked them to justify and generalize without hints as like a coach fading away](ai-scaffold-fading-independent-justification.md) — related
 - [Minimal guidance is less effective for novices than explicit instruction](minimal-guidance-less-effective-for-novices.md) — related
 - [Effects of fading external collaboration scripts are mixed and depend on securing continuous application of the scripted strategy](fading-external-scripts-mixed-effects.md) — a narrower finding that bears on this claim

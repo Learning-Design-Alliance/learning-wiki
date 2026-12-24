@@ -45,4 +45,4 @@ Authors' interpretive account of equipment-building with community volunteers an
 
 
 ## Related Claims
-- [Student pairs demonstrated model-based reasoning during strategic and evaluative stages of troubleshooting, with twelve excerpts (five isolation-type and seven evaluation-type events) analyzed line-by-line using Modeling Framework codes.](model-based-reasoning-during-troubleshooting.md) — related
+- [All eight student pairs repairing a faulty circuit used model-based reasoning, whether in isolating the faulty stage, evaluating the repair, or both](model-based-reasoning-during-troubleshooting.md) — related

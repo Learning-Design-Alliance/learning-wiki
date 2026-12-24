@@ -40,7 +40,7 @@ Based on the finding that the integrated approach outperformed conventional teac
 
 ## Claims
 
-- [Collaboration TPS Learning Model with Android-based m-Learning yields higher understanding of trigonometry concepts than conventional expository teaching](../claims/tps-android-mlearning-trigonometry-understanding.md) [+W]
+- [Pre-service mathematics teachers taught with Think-Pair-Share and Android-based m-learning scored higher on a trigonometry concepts test than those taught by conventional expository teaching](../claims/tps-android-mlearning-trigonometry-understanding.md) [+W]
 - [Classroom observation: collaborative TPS/m-Learning lessons showed more active students, presentation courage, and a fun learning atmosphere](../claims/observed-engagement-gains-tps-mlearning.md) [+W]
 - [No interaction between collaborative TPS/m-Learning instruction and cognitive style on trigonometry concept understanding](../claims/no-interaction-tps-mlearning-cognitive-style.md) [+W]
 - [Field independent students outperform field dependent students on trigonometry concept understanding in both conditions](../claims/fi-outperform-fd-trigonometry-understanding.md) [~W]

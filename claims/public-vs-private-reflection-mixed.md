@@ -52,5 +52,5 @@ Comparison of public blog paragraphs (one section) with private journal paragrap
 - [Reflective Practice Improves Outcomes When Structured](reflective-practice-improves-outcomes-when-structured.md) — the general claim this finding bears on, with the studies behind it
 
 - [Authentic Audiences Improve Student Work](authentic-audiences-improve-student-work.md) — the general claim this finding bears on, with the studies behind it
-- [In one graduate service-learning course, guided written reflection contained more analytic and integrative paragraphs than free reflection](guided-reflection-yields-more-higher-order-paragraphs-than-free.md) — related
+- [In small studies, reflection guided by specific questions tended to reach higher levels than free or loosely prompted reflection, though the results are not uniform](guided-reflection-yields-more-higher-order-paragraphs-than-free.md) — related
 - [Course sections given guided reflection assignments wrote roughly twice as much reflection as sections given free assignments](guided-reflection-produces-longer-reflections.md) — related

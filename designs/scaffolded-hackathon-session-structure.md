@@ -17,7 +17,7 @@ sources:
 # Scaffolded hackathon structure interweaving tutorials, breakout groups, small group coding challenges, and report-outs
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The hackathon design interwove "technical tutorial-style talks to lay the foundation and situate everyone on a level playing field, breakout groups on related topics, and small group coding challenges". After each discussion or hacking session, a report-out let each participant or group give a short update while facilitators asked follow-up questions, noted synergies, and connected groups to additional resources.

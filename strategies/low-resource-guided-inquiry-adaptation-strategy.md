@@ -42,11 +42,11 @@ The article recommends that resource-limited schools implement guided inquiry la
 ## Claims
 
 - [ANCOVA controlling for pretest scores confirmed a significant intervention effect of GIBLEI on science process skills post-test scores](../claims/ancova-confirms-giblei-effect-on-sps.md) [+W]
-- [Grade 10 biology students taught with the GIBLEI guided-inquiry laboratory approach scored significantly higher on science process skills post-tests than students taught with traditional laboratory instruction](../claims/giblei-higher-sps-posttest-than-traditional-labs.md) [+W]
+- [A Grade 10 biology class taught with guided-inquiry laboratory activities scored higher on a science process skills post-test than a class at another school taught with traditional laboratory instruction](../claims/giblei-higher-sps-posttest-than-traditional-labs.md) [+W]
 - [Science process skills scores rose significantly from pre-test to post-test among students taught with GIBLEI, in one uncontrolled pre-post study](../claims/giblei-within-group-sps-gain-wilcoxon.md) [+W]
 - [Science process skills post-test scores did not differ significantly by gender in either the guided-inquiry or the traditional instruction group](../claims/no-gender-difference-in-sps-posttest.md) [+W]
 - [Science process skills scores fell from pretest to posttest within the control group under traditional laboratory instruction, without a significant change](../claims/traditional-lab-instruction-no-sps-improvement.md) [+W]
-- [Leveraging appropriate types of guidance during the relevant phases of inquiry benefits student inquiry in virtual and remote labs](../claims/phase-appropriate-guidance-benefits-inquiry-labs.md) [+W]
+- [A commentary on a review of virtual and remote science labs holds that guidance benefits student inquiry when its type is matched to the phase of inquiry](../claims/phase-appropriate-guidance-benefits-inquiry-labs.md) [+W]
 
 ## Related Strategies
 

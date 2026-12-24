@@ -68,7 +68,7 @@ Meta-analysis of curriculum-based approaches: 12 studies for nutritional knowled
 
 ## Related Claims
 - [Cross-curricular approaches are the most effective strategy for reducing sugar consumption or preference in primary school children (Md = 0.42)](cross-curricular-reducing-sugar-consumption-md-0-42.md) — related
-- [Experiential learning approaches improve fruit and vegetable consumption or preference (Md = 0.68), within the Zone of Desired Effects](experiential-learning-fv-consumption-md-0-68.md) — related
+- [School healthy-eating programmes using experiential learning, such as gardening and cooking, had a mean effect of d = 0.68 on fruit and vegetable consumption or preference, though over half of the effect sizes were minimal](experiential-learning-fv-consumption-md-0-68.md) — related
 - [Experiential learning approaches (school/community gardens, cooking, food preparation) produce the largest effects on reducing food consumption and energy intake in primary school children](experiential-learning-largest-effect-food-consumption-energy-intake.md) — related
 - [School gardening showed large effects on knowledge, preferences, and consumption of fruits and vegetables in primary school children](gardening-large-effects-fruits-vegetables-primary-school.md) — related
 - [Parental involvement approaches fall just below the Zone of Desired Effects for FV consumption or preference (Md = 0.39) and were never stand-alone](parental-involvement-fv-md-0-39-below-hinge.md) — related

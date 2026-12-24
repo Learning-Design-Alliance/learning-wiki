@@ -46,6 +46,6 @@ Review synthesis of the relation between intervention characteristics and effect
 
 ## Related Claims
 - [Intervention dosage (duration, frequency, intensity) shows no consistent association with app effect sizes](app-dosage-no-consistent-association.md) — related
-- [Active learning opportunities in professional development moderate gains in teachers' skills, with alternating input-praxis design far outperforming blocked design for teaching-method use](active-learning-moderates-skill-gains.md) — related
+- [In professional development for inclusive education, more active learning went with larger gains in teachers' skills, and alternating input and practice beat blocked sessions](active-learning-moderates-skill-gains.md) — related
 - [Reflection interventions in higher education have a medium positive average effect on learning that varies with duration, peer interaction and the reflective activity used](reflective-practice-evidence-mixed-in-professional-education.md) — related
 - [Ten of the 19 included studies incorporated teacher professional development, averaging 48 hours, but TPD descriptions were sparse](ilst-tpd-characteristics-descriptives.md) — related

@@ -17,7 +17,7 @@ sources:
 # Use student-chosen group projects on climate solutions to counter feelings of helplessness about climate change
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 Because climate-change lectures often present problems without solutions, students may feel the answers escape them, leading to distancing and anxiety. The authors write that "We believe these projects offer a partial remedy to this by showing the students they can use their skills in physics to develop a meaningful project in a short time frame (12 hours in class)." Students choose their own topic and investigate it via simulations, case studies, literature reviews, or experiments.
@@ -40,7 +40,6 @@ Because climate-change lectures often present problems without solutions, studen
 - independent investigation of environmental physics problems
 
 ### Claims
-- [High Student Ratings Project Component](../claims/high-student-ratings-project-component.md) [+M]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

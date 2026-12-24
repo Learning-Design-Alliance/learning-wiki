@@ -9,28 +9,12 @@ generated:
   by: "process:wiki-ingest"
   at: 2026-11-17
 evidence_strength: moderate
-newest_evidence: 2018
-recheck_by: 2021
+newest_evidence: 2016
+recheck_by: 2019
 sources:
   - id: jayson-m-nissen-2016
     resource: "https://doi.org/10.48550/arXiv.1612.09180"
     title: "Jayson M. Nissen, Robert M. Talbot, Amreen Nasim Thompson, and Ben Van Dusen. (2016). A comparison of normalized gain and Cohen's d for analyzing gains on concept inventories. [doi:10.48550/arXiv.1612.09180](https://doi.org/10.48550/arXiv.1612.09180)"
-    author: Jayson M. Nissen, Robert M. Talbot, Amreen Nasim Thompson, and Ben Van Dusen
-    q: 3
-    i: "?"
-    kind: associational
-    rigour: 2
-  - id: nissen-et-al-2018
-    resource: "https://arxiv.org/abs/1612.09180"
-    title: "Jayson M. Nissen, Robert M. Talbot, Amreen Nasim Thompson, and Ben Van Dusen. (2018). A comparison of normalized gain and Cohen's d for analyzing gains on concept inventories. https://arxiv.org/abs/1612.09180"
-    author: Jayson M. Nissen, Robert M. Talbot, Amreen Nasim Thompson, and Ben Van Dusen
-    q: 2
-    i: "?"
-    kind: associational
-    rigour: 2
-  - id: nissen-et-al-2018-2
-    resource: "https://arxiv.org/abs/1612.09180"
-    title: "Jayson M. Nissen, Robert M. Talbot, Amreen Nasim Thompson, and Ben Van Dusen. (2018). A comparison of normalized gain and Cohen's d for analyzing gains on concept inventories. https://arxiv.org/abs/1612.09180"
     author: Jayson M. Nissen, Robert M. Talbot, Amreen Nasim Thompson, and Ben Van Dusen
     q: 2
     i: "?"
@@ -41,16 +25,12 @@ sources:
 # Normalized gain g overestimates gender inequities in student learning compared to Cohen's d
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 2 studies (3 entries) · 2 associational `r2` · `q2`–`q3`
-> **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2021**: tool and model accuracy changes quickly
+> **Evidence** · 1 study · associational `r2` · `q2`
+> **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2019**: tool and model accuracy changes quickly
 
 ## Subclaims
 
-`q3 i?` g showed a larger effect on males in 33 of 43 courses while d indicated a larger effect on males in 22 of 43 courses, a statistically reliable difference (χ2(1) = 6.10, p = 0.013). [→ Jayson M. Nissen 2016](#jayson-m-nissen-2016)
-
-`q2 i?` Across 43 courses, g showed a larger effect on males in 33 of 43 courses whereas d showed a larger effect on males in 22 of 43 courses; a chi-square test of independence found the disagreement pattern statistically reliable. [→ Nissen et al. 2018](#nissen-et-al-2018)
-
-`q2 i?` The difference in disagreement rates between the two metrics was statistically reliable by chi-square test (χ2(1) = 6.10, p=0.013). [→ Nissen et al. 2018 (2)](#nissen-et-al-2018-2)
+`q2 i?` g showed a larger effect on males in 33 of 43 courses while d indicated a larger effect on males in 22 of 43 courses, a statistically reliable difference (χ2(1) = 6.10, p = 0.013). [→ Jayson M. Nissen 2016](#jayson-m-nissen-2016)
 
 ## Evidence
 
@@ -58,12 +38,13 @@ sources:
 
 Jayson M. Nissen, Robert M. Talbot, Amreen Nasim Thompson, and Ben Van Dusen. (2016). A comparison of normalized gain and Cohen's d for analyzing gains on concept inventories. [doi:10.48550/arXiv.1612.09180](https://doi.org/10.48550/arXiv.1612.09180)
 
-`q3 · i?` · `associational · r2`
+`q2 · i?` · `associational · r2`
 
 Analysis of gender differences in effect sizes within 43 courses from the LASSO dataset, where male students typically had higher pretest means, found g indicated larger male effects in 33 of 43 courses versus 22 for d. A chi-squared test of independence confirmed the disagreement pattern was statistically reliable, χ2(1) = 6.10, p = 0.013.
 
 > "In total, g showed a larger eﬀect on males in 33 out of 43 courses whereas d indicated a larger eﬀect on males in 22 out of 43 courses. Figure 3 illustrates this bias in g in the diﬀerence between Quadrants II and IV. A chi squared test of independences indicated that these diﬀerences were statistically reliable, χ2(1) = 6 .10, p=0.013."
 
+<!-- merged: a second write-up of the same study
 ### Nissen et al. 2018
 
 Jayson M. Nissen, Robert M. Talbot, Amreen Nasim Thompson, and Ben Van Dusen. (2018). A comparison of normalized gain and Cohen's d for analyzing gains on concept inventories. https://arxiv.org/abs/1612.09180
@@ -73,7 +54,9 @@ Jayson M. Nissen, Robert M. Talbot, Amreen Nasim Thompson, and Ben Van Dusen. (2
 Analysis of gender-subgroup effect sizes within courses in the LASSO dataset, where male students' pretest means were higher in 41 of 43 courses. The article reports the 33-versus-22 disagreement counts between the two metrics; no standardized effect size is printed for this contrast.
 
 > "In total, g showed a larger eﬀect on males in 33 out of 43 courses whereas d indicated a larger eﬀect on males in 22 out of 43 courses."
+-->
 
+<!-- merged: a second write-up of the same study
 ### Nissen et al. 2018 (2)
 
 Jayson M. Nissen, Robert M. Talbot, Amreen Nasim Thompson, and Ben Van Dusen. (2018). A comparison of normalized gain and Cohen's d for analyzing gains on concept inventories. https://arxiv.org/abs/1612.09180
@@ -83,10 +66,10 @@ Jayson M. Nissen, Robert M. Talbot, Amreen Nasim Thompson, and Ben Van Dusen. (2
 Chi-square test of the disagreement quadrants in Figure 3 comparing gender differences for d and g. The article reports "χ2(1) = 6 .10, p=0.013" and concludes the difference confirmed g was biased in favor of the male population; a chi-square statistic is not an effect size.
 
 > "A chi squared test of independences indicated that these diﬀerences were statistically reliable, χ2(1) = 6 .10, p=0.013."
+-->
 
 ## Discussion
-
-
+Problems in the article itself, found on checking this page against it: Nissen 2016' and 'Nissen et al. 2018' entries are the same article (arXiv:1612.09180, v2 dated 2018), so they are one study, not two. The article itself gives d favouring males in 22 of 43 courses in the results and 23 of 43 in the discussion.
 
 ## Related Claims
 

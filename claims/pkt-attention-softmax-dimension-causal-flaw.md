@@ -66,7 +66,7 @@ Replication of Code-DKT results from the official implementation on CodeWorkout,
 
 
 ## Related Claims
-- [Failing to sort student attempt sequences by ServerTimestamp violates temporal causality and can systematically overestimate PKT model performance](pkt-temporal-causality-violation-inflates-performance.md) — related
+- [Failing to sort student attempts by ServerTimestamp lets a programming knowledge tracing model see future attempts, though correcting the order changed measured performance inconsistently](pkt-temporal-causality-violation-inflates-performance.md) — related
 - [Under causally valid, tuned settings, code-level embeddings do not consistently improve performance: rectified Code-DKT underperforms tuned DKT on several assignments, while ECKT remains competitive](code-embeddings-inconsistent-under-rectified-settings.md) — related
 - [Extending maximum sequence length from 50 to 100 does not lead to consistent knowledge-tracing performance improvements; negative changes appear more frequently across models and datasets](longer-sequence-length-no-consistent-pkt-gain.md) — related
 - [Task-specific hyperparameter optimization substantially raises baseline DKT performance, indicating prior DKT-vs-PKT gaps partly reflect insufficient baseline tuning](task-specific-hyperparameter-tuning-raises-dkt-baseline.md) — related

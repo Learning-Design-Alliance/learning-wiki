@@ -12,7 +12,7 @@ generated:
 # Standards Crosswalk
 
 > **Design Method** · [All design methods](index.md)
-> **Evidence** · 2 claims (1 mixed, 1 against) · 3 studies (2 quant-synthesis, 1 causal), `q3`–`q4` · 2 of 3 report an effect size · 1 claim rests on one study
+> **Evidence** · 2 claims (1 mixed, 1 against) · 6 studies (3 causal, 3 quant-synthesis), `q2`–`q4` · 4 of 6 report an effect size
 
 ## Description
 Many designs do not get to choose their goals. A state standards set, a professional competency framework, an accreditation outcome list or a certification blueprint arrives already written, and the design's job is to satisfy it and to be able to show that it does. A **crosswalk** is the artifact that makes that possible: a table mapping each statement in the external framework onto the course's own goals, and each course goal back onto the statements it serves.
@@ -35,7 +35,7 @@ The crosswalk is normally the *first* analysis step where it applies, because it
 - **A place to store the codes** that survives content editing: frontmatter, a mapping table, an item bank field. Codes kept only in a planning spreadsheet are gone within a year
 
 #### Constraints
-- **Coverage checklisting.** The characteristic failure: every statement is mapped to something, the table is complete and green, and nothing is taught to depth. A crosswalk certifies that a topic was addressed, never that it was learned — [Mastery Learning Improves Outcomes](../claims/mastery-learning-improves-outcomes.md) [~M] is the standard the table cannot speak to
+- **Coverage checklisting.** The characteristic failure: every statement is mapped to something, the table is complete and green, and nothing is taught to depth. A crosswalk certifies that a topic was addressed, never that it was learned — [Mastery learning improves achievement on average, with larger effects on tests made for the course than on standardized tests](../claims/mastery-learning-improves-outcomes.md) [~M] is the standard the table cannot speak to
 - **Breadth pressure.** A large framework mapped exhaustively onto a fixed number of weeks produces a course that touches everything briefly, which is a reliable route to [Cognitive Overload Degrades Learning](../claims/cognitive-overload-degrades-learning.md) [-M]
 - **Double counting.** One activity mapped against six codes looks like six-fold coverage and is one activity; count evidence, not mappings
 - **Granularity mismatch is the norm, not the exception.** Framework statements are written at wildly different grains — one is a semester, its neighbour is a definition. Forcing one-to-one correspondence distorts the design

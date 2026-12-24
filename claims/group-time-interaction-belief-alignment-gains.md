@@ -44,7 +44,7 @@ Preregistered mixed ANOVA analysis 1 (N = 76 randomised). The interaction had a 
 
 ## Related Claims
 - [A workshop intervention for expectant parents of bilingual children increases the alignment of parental beliefs with scientific evidence compared to an active control workshop](language-workshop-increases-belief-alignment-bilingual-parents.md) — related
-- [A 40-hour EBP training program produces statistically significant posttest improvements in all five HS-EBP competency domains relative to no intervention in hospital nurses](40-hour-ebp-training-improves-all-five-hs-ebp-domains.md) — related
+- [Hospital nurses who took a 40-hour evidence-based practice training program rated themselves higher in all five HS-EBP domains afterwards than nurses who had no training](40-hour-ebp-training-improves-all-five-hs-ebp-domains.md) — related
 - [Control-group students' academic performance means significantly decreased over the same period while the experimental group's increased](control-group-means-decreased-during-intervention-period.md) — related
 - [Parents whose initial beliefs are least aligned with science gain the most from the language intervention](lower-baseline-beliefs-larger-gains.md) — related
 - [Preschool children in the SEEP condition showed a significant time × group interaction in teacher-rated life skills, driven by a significant pretest-to-posttest increase in the experimental group only](seep-life-skills-time-group-interaction.md) — related

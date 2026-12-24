@@ -46,9 +46,9 @@ Correlational analysis of score data from 69 students in a pharmacy calculations
 
 ## Related Claims
 - [Neither IRAT nor TRAT distinguishes itself in correlation with module high scores, with isolated significant correlations on difficult topics](rat-module-high-scores-no-distinction.md) — related
-- [TRAT scores correlate only very low-to-low with lecture assessment scores, with significance limited to a few topics](trat-weak-correlation-lecture-assessments.md) — related
+- [TRAT scores mostly correlate weakly with lecture assessment scores, with significant correlations for only two of the eight topics](trat-weak-correlation-lecture-assessments.md) — related
 - [IRAT performance shows a stronger association with final exam performance than TRAT performance does](irat-stronger-final-exam-association-than-trat.md) — related
 - [IF-AT exam scores correlate with constructed-response quiz scores (r = 0.67), supporting validity](if-at-exam-scores-correlate-with-cr-quiz-scores.md) — related
-- [Preclass preparation, measured as average iRAT performance, was the only significant predictor of exam performance in each course unit.](irat-preparation-predicts-exam-performance.md) — related
+- [In a team-based biochemistry course, average iRAT score, used as a proxy for preclass preparation, predicted performance on every unit exam, while gender, historically marginalized status and generational status did not](irat-preparation-predicts-exam-performance.md) — related
 - [Individual scores correlated significantly with team scores across tests in both gamified cohorts, with correlations becoming stronger as the tests progress.](team-scores-correlate-individual-scores.md) — related
 - [Students' iRAT and iPAT scores show only a weak correlation across both academic years](weak-spearman-correlation-irat-ipat.md) — related

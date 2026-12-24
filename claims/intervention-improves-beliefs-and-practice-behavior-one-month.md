@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The expanded intervention improved practice-specific beliefs and deliberate practice behavior, persisting to one-month follow-up
-description: The expanded intervention improved practice-specific beliefs and deliberate practice behavior, persisting to one-month follow-up
+title: "In one trial with sixth graders, the expanded intervention improved self-reported practice beliefs and deliberate practice behavior up to one month later, but a second trial did not reproduce the lasting effects"
+description: "In one trial with sixth graders, the expanded intervention improved self-reported practice beliefs and deliberate practice behavior up to one month later, but a second trial did not reproduce the lasting effects"
 id: intervention-improves-beliefs-and-practice-behavior-one-month
 status: review
 generated:
@@ -36,7 +36,7 @@ sources:
     rigour: 2
 ---
 
-# The expanded intervention improved practice-specific beliefs and deliberate practice behavior, persisting to one-month follow-up
+# In one trial with sixth graders, the expanded intervention improved self-reported practice beliefs and deliberate practice behavior up to one month later, but a second trial did not reproduce the lasting effects
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · causal `r2` · `q3` · `i1`–`i2`
@@ -75,7 +75,7 @@ Eskreis-Winkler, L., Shulman, E. P., Young, V., Tsukayama, E., Brunwasser, S. M.
 
 `q3 · i1` · `causal · r2`
 
-Behavioral outcome in Study 4 measured with the Deliberate Practice Task; the effect persisted to Follow-Up 2 one month later (d = .29, p = .01). DPT data after snow-cancellation sessions were excluded.
+Behavioral outcome in Study 4 measured with the Deliberate Practice Task; the effect persisted to Follow-Up 2 one month later (d = .29, p = .01). DPT data after snow-cancellation sessions were excluded. In Study 5, the effect on deliberate practice was not significant at Follow-up 1 (d = .46, p = .07) or four months later (d = .13, p = .61), and the effects on beliefs and frustration tolerance had also gone by four months.
 
 > "At Follow-Up 1, two to three days following the intervention, students in the treatment condition did more deliberate practice than controls (Mtreatment = 944.80, Mcontrol = 889.94), t(380) = 2.18, p = .03, d = .25, 95% CI [.01, .52]."
 

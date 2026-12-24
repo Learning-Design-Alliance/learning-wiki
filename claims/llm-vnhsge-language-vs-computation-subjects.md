@@ -47,5 +47,5 @@ Results-section analysis of Table 1 across both models and nine subjects. The pa
 
 ## Related Claims
 - [ChatGPT outperforms BingChat specifically in literature on the VNHSGE](chatgpt-outperforms-bingchat-literature.md) — a narrower finding that bears on this claim
-- [LLM teaching effectiveness varies substantially across subject domains, strongest where knowledge points apply directly and weakest in physics and chemistry](llm-teaching-effectiveness-varies-by-domain.md) — related
+- [When LLMs taught a simulated student (another LLM), its exam accuracy rose in mathematics, history and politics but fell in physics, chemistry, biology and geography](llm-teaching-effectiveness-varies-by-domain.md) — related
 - [LLMs match or beat Vietnamese students in language-oriented subjects but lag in mathematics](llms-vs-vietnamese-students-subject-pattern.md) — a narrower finding that bears on this claim

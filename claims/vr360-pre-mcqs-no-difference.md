@@ -47,7 +47,7 @@ Table 3 reports pre-MCQs means for the VR group (n=57) and conventional group (n
 
 ## Related Claims
 - [Fourth-year medical students taught with 360° VR videos scored significantly higher on post-session MCQs than students taught by interactive lecture](vr360-post-mcqs-higher-than-lecture.md) — related
-- [High-fidelity simulation training produced larger immediate MCQ knowledge gains than interactive video-case training for acute asthma management in final-year medical students](hfs-larger-mcq-gains-than-ivc-acute-asthma.md) — related
+- [Final-year medical students' immediate MCQ scores on acute asthma were close after high-fidelity simulation and interactive video-case training (14.5 vs 13.9 out of 20)](hfs-larger-mcq-gains-than-ivc-acute-asthma.md) — related
 - [Structured reflective sessions significantly improve theoretical knowledge (MCQ) scores of operating room technology students compared with controls](reflective-sessions-improve-mcq-knowledge-or-students.md) — related
 - [Theoretical knowledge (MCQ) showed no statistical difference between students of trained and untrained teachers](mcq-no-difference-trained-untrained.md) — related
 - [Post-session MCQ knowledge scores did not differ significantly between the multimodal and simulation-only groups](mcq-knowledge-no-difference-cvc-groups.md) — related

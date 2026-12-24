@@ -46,9 +46,9 @@ Secondary analysis of the same controlled section comparison, using a B- or bett
 
 
 ## Related Claims
-- [Introducing physics ideas largely qualitatively for the first six weeks before four weeks of computationally complicated practice raised final-exam scores over a control section organized topic-by-topic](qualitative-first-organization-higher-final-exam-scores.md) — a broader claim this one bears on
+- [A physics section that met ideas largely qualitatively for six weeks before four weeks of computationally complicated practice scored higher on the final exam than a section taught topic by topic](qualitative-first-organization-higher-final-exam-scores.md) — a broader claim this one bears on
 - [Ideas-first section outperformed combined control sections on final-exam problems 5-8 with higher than 99.9% confidence](treatment-beats-combined-controls-problems-5-8.md) — related
 - [A strategic resource-use exam playbook intervention raised final course grades in introductory statistics across two randomized cohorts, with a dosage effect for completing it twice](exam-playbook-strategic-resource-use-raises-statistics-grades.md) — related
 - [Students with Osmosis access had higher odds of scoring 90% or higher on the Pharmacology final exam (OR = 2.88) and of earning a 90%+ final grade in Podiatric Medicine (OR = 2.71)](osmosis-access-high-scorer-odds.md) — related
-- [Students in the Treatment section (ill-structured problems with socialization-and-creativity instruction) scored higher on physics grades than Traditional-section students](treatment-section-higher-physics-grades.md) — related
+- [Students in the Treatment section (ill-structured problems with socialization-and-creativity instruction) had higher physics grades than Traditional-section students after adjustment for background and network position](treatment-section-higher-physics-grades.md) — related
 - [Students in the Physics in Films course scored higher on nearly identical exams than students in a traditional section of the same course taught by the same instructor](physics-in-films-higher-exam-averages.md) — related

@@ -40,7 +40,7 @@ The article recommends that HSC managers score their center on the 24 STRIVE ite
 
 - [A Delphi panel of 24 simulation center heads in China reached consensus on 24 evaluation items across six categories, forming the STRIVE model](../claims/delphi-consensus-24-items-strive-hsc.md) [+W]
 - [The authors report a follow-up validity study of STRIVE across 40 Chinese hospitals with promising preliminary results](../claims/strive-followup-validity-40-hospitals.md) [+W]
-- [Radar charts after feedback helped novice nurses identify strengths, weaknesses and track progress across clinical domains](../claims/mini-cex-dops-radar-charts-progress-tracking.md) [+W]
+- [Educators said radar charts of assessment scores show novice nurses their strengths, weaknesses and progress](../claims/mini-cex-dops-radar-charts-progress-tracking.md) [+W]
 
 ## Related Strategies
 - 

@@ -47,7 +47,7 @@ ANCOVA on student transfer scores with Immersion Level as grouping variable and 
 
 ## Related Claims
 - [Students using HMD VR reported significantly higher presence than students using 3D desktop VR](hmd-higher-presence-than-desktop-vr.md) — related
-- [Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (d = -0.10 across 9 tests)](immersion-principle-no-vr-benefit.md) — a broader claim this one bears on
+- [Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (effect size -0.10 across 9 tests)](immersion-principle-no-vr-benefit.md) — a broader claim this one bears on
 - [Immersive VR assembly training produced significantly higher delayed post-test scores than desktop virtual and physical assembly training among novices](vr-assembly-training-higher-posttest.md) — related
 - [Most studies comparing HMD-based I-VR with less immersive methods found a significant advantage for I-VR in quantitative learning outcomes](ivr-most-studies-significant-advantage.md) — reports the opposite
 - [Motor skills acquired on a computer screen not only transfer to but improve in HMD-VR](screen-trained-skill-improves-in-hmd-vr-transfer.md) — related

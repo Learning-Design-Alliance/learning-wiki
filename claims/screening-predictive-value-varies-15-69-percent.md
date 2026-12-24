@@ -46,7 +46,7 @@ Predictive linking and ROC analyses relating grade 3 EOY screening classificatio
 Problems in the article itself, found on checking this page against it: The report contradicts itself: its key findings say 52 percent of students were ever at any risk and about 27 percent at the highest risk, while its results say 52 percent of scores were below benchmark, 64 percent of students were ever at risk, 30 percent of scores were in the highest risk category and 39 percent of students were ever at significant risk.
 
 ## Related Claims
-- [Screening assessment benchmarks indicating significant risk shift up and down on the MCAS scale within and across grades, so students with the same skills may be classified differently at different times](benchmark-cut-scores-shift-on-mcas-scale.md) — related
+- [Some literacy screening benchmarks for significant risk shift up or down on the MCAS scale within and across grades, so students with the same skills may be classified differently at different times](benchmark-cut-scores-shift-on-mcas-scale.md) — related
 - [Agreement between screening assessments on which students are at risk varies from 47 to 85 percent depending on assessment combination](screening-assessment-agreement-varies-47-85-percent.md) — related
 - [Grade 3 screener benchmark scores marking any level of risk map to MCAS ELA scores from mid Partially Meeting Expectations to the beginning of Meeting Expectations](risk-benchmarks-map-partially-meeting-mcas.md) — related
 - [Literacy screener benchmarks predict which grade 3 students will not meet MCAS ELA expectations, but not necessarily who will meet them](screeners-predict-mcas-failure-not-success.md) — possibly the same claim (merge candidate)

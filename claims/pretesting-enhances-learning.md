@@ -32,7 +32,7 @@ sources:
     resource: "https://doi.org/10.1007/s10648-023-09814-5"
     title: "Steven C. Pan, Shana K. Carpenter. (2023). Prequestioning and Pretesting Effects: a Review of Empirical Research, Theoretical Perspectives, and Implications for Educational Practice. Educational Psychology Review. https://doi.org/10.1007/s10648-023-09814-5"
     author: Steven C. Pan, Shana K. Carpenter
-    q: 3
+    q: 2
     i: "?"
     kind: review
     rigour: 3
@@ -41,8 +41,8 @@ sources:
 # Pretesting enhances learning
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 3 studies · 2 causal `r1`, 1 review `r3` · `q3` · `i2`–`i3`
-> **Currency** · newest study 2023 · 1 of 3 entries checked against their sources (automated) · not reviewed by a person
+> **Evidence** · 3 studies · 2 causal `r1`, 1 review `r3` · `q2`–`q3` · `i2`–`i3`
+> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 
 Attempting to answer questions about material before it has been taught — even when those attempts fail — improves later retention of that material relative to studying for the same time without a pretest, provided the attempt is followed by the answer or the instruction. The two multi-experiment laboratory studies recorded here (undergraduates; expository text, fictional trivia and word pairs) test retention, not transfer.
 <!-- deprecated wording (2026-10-05, overstated its evidence): ...improves retention and transfer of that material relative to studying without a pretest. --> The claim covers pre-instruction testing on *not-yet-learned* material; it is distinct from retrieval practice on already-learned material.
@@ -59,7 +59,7 @@ Attempting to answer questions about material before it has been taught — even
 `q3 i3` Testing readers on passage content *before* they had read it ("pretesting") produced better retention than giving equivalent extra study time; every pretest was followed by reading the full passage, so the study shows the unsuccessful attempt enhancing the reading that followed it, and does not test a pretest without that reading. [→ Richland et al. 2009](#richland-kornell-and-kao-2009)
 <!-- deprecated (2026-10-05, overstated its evidence): Testing readers on passage content *before* they had read it ("pretesting") produced better retention than giving equivalent extra study time, but again every pretest was immediately followed by reading the full passage — the unsuccessful retrieval attempt enhanced encoding of the answer that followed it, rather than substituting for encoding. -->
 
-`q3 i?` Participants who attempted practice questions before reading a text passage outperformed controls on posttest questions targeting that content, both immediately and after one week. [→ Steven C. Pan 2023](#steven-c-pan-2023)
+`q2 i?` Participants who attempted practice questions before reading a text passage outperformed controls on posttest questions targeting that content, both immediately and after one week. [→ Steven C. Pan 2023](#steven-c-pan-2023)
 
 ## Evidence
 
@@ -103,27 +103,32 @@ Experiment 1: 25 UCLA undergraduates were given fictional trivia questions (inve
 
 Steven C. Pan, Shana K. Carpenter. (2023). Prequestioning and Pretesting Effects: a Review of Empirical Research, Theoretical Perspectives, and Implications for Educational Practice. Educational Psychology Review. https://doi.org/10.1007/s10648-023-09814-5
 
-`q3 · i?` · `review · r3`
+`q2 · i?` · `review · r3`
 
-Narrative review of Richland et al. (2009), in which participants attempted five practice questions on a cerebral achromatopsia passage before reading; the review reports that "participants in the experimental group consistently outperformed the control group" on immediate and one-week delayed posttests.
+Narrative review of research on testing before instruction. This finding comes from its account of Richland et al. (2009), in which participants attempted five practice questions on a cerebral achromatopsia passage before reading; the review reports that "participants in the experimental group consistently outperformed the control group" on immediate and one-week delayed posttests.
 
 > "When the test questions were re-administered on an immediate posttest (experiments 1–3) or on a one-week delayed posttest (experiment 4), however, participants in the experimental group consistently outperformed the control group"
 
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does attempting questions on material before studying it improve later memory of the questioned content, and under what conditions on the answer and the material?* This table gathers the studies behind this claim and the 11 narrower claims that bear on it: **8 distinct studies** (6 causal, 2 review), `q2`–`q3`, 3 of 8 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does attempting questions on material before studying it improve later memory of the questioned content, and under what conditions on the answer and the material?* This table gathers the studies behind this claim and the 11 narrower claims that bear on it: **13 distinct studies** (10 causal, 2 review, 1 quant-synthesis), `q2`–`q4`, 7 of 13 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [Richland Kornell and Kao 2009](https://doi.org/10.1037/a0016496) | q3 · causal · r? | i3 · large effect, d=1.1 (Experiment 1) | this claim |
 | [Kornell Hays and Bjork 2009](https://doi.org/10.1037/a0015729) | q3 · causal · r1 | i2 · medium effect, d=0.58 (Experiment 1) | this claim |
 | [Steven C. Pan 2023](https://doi.org/10.1007/s10648-023-09814-5) | q2 / q3 · review · r3 | i? | this claim; [Pre-instruction testing enhances memory for directly tested video content, with benefits s](pretesting-enhances-memory-tested-video.md) (supports); [Classroom pretesting improves high-stakes exam performance on pretested content by 8–9% ov](classroom-pretesting-exam-gains.md) (supports); [The pretesting effect on text memory grows with retention interval, being largest at one w](pretesting-effect-grows-with-retention-interval.md) (supports); [Effects of pre-instruction testing on untested but studied materials are highly inconsiste](pretesting-untested-materials-inconsistent.md) (qualifies); [Pretesting benefits for paired associates depend on semantic association between pair memb](semantic-association-moderates-pretesting.md) (qualifies); [A review reports that in three cued-recall studies pretesting helps paired-associate learn](feedback-timing-moderates-pretesting.md) (qualifies); [Learners fail to recognize the benefits of pre-instruction testing, ranking it as least ef](metacognitive-illusion-pretesting-underrated.md) (qualifies) |
+| [Motz et al. 2026](https://doi.org/10.1037/edu0000978) | q4 · causal · r3 | i? | [Classroom pretesting improves high-stakes exam performance on pretested content by 8–9% ov](classroom-pretesting-exam-gains.md) (supports); [Pre-tests reduced adult learners' persistence in a MOOC, though they improved post-test sc](pretesting-can-harm-motivation.md) (qualifies) |
+| [St. Hilaire et al. 2023](https://doi.org/10.3758/s13423-023-02353-8) | q4 · quant-synthesis · r3 | i0 · negligible average effect, g = 0.04 | [Effects of pre-instruction testing on untested but studied materials are highly inconsiste](pretesting-untested-materials-inconsistent.md) (qualifies) |
+| [Little & Bjork 2016](https://doi.org/10.3758/s13421-016-0621-z) | q3 · causal · r2 | i1 · small effect, d = 0.35 for multiple-choice pretests against reading only | [Effects of pre-instruction testing on untested but studied materials are highly inconsiste](pretesting-untested-materials-inconsistent.md) (qualifies) |
+| [Mera et al. 2025](https://doi.org/10.5334/joc.455) | q3 · causal · r2 | i2 · with delayed feedback, d = 0.82 at 24 hours and 0.63 at 48 hours | [A review reports that in three cued-recall studies pretesting helps paired-associate learn](feedback-timing-moderates-pretesting.md) (qualifies) |
+| [Zawadzka et al. 2023](https://doi.org/10.3758/s13421-022-01385-0) | q3 · causal · r2 | i1 · small effects, d = 0.31 and 0.41 with delayed feedback in the same picture context | [A review reports that in three cued-recall studies pretesting helps paired-associate learn](feedback-timing-moderates-pretesting.md) (qualifies) |
 | [Janelli & Lipnevich 2021](https://doi.org/10.1016/j.compedu.2020.104076) | q3 · causal · r? | i? | [Pre-tests reduced adult learners' persistence in a MOOC, though they improved post-test sc](pretesting-can-harm-motivation.md) (qualifies) |
-| Maass 2016 | q3 · causal · r2 | i? | [In a model of retrieval practice, earlier unsuccessful attempts predicted later success less strongly than earlier successful ones, and the gap was wider for short-answer and applied questions](unsuccessful-retrieval-smaller-benefit-than-successful.md) (qualifies) |
+| Maass 2016 | q3 · causal · r2 | i? | [In a model of retrieval practice, earlier unsuccessful attempts predicted later success le](unsuccessful-retrieval-smaller-benefit-than-successful.md) (qualifies) |
 | [Metcalfe 2017](https://doi.org/10.1146/annurev-psych-010416-044022) | q2 · review · r? | i? | [High-confidence errors are more likely than low-confidence errors to be corrected on a lat](high-confidence-errors-improve-retention.md) (qualifies) |
 | [Fazio & Marsh 2009](https://doi.org/10.3758/pbr.16.1.88) | q3 · causal · r? | i? | [High-confidence errors are more likely than low-confidence errors to be corrected on a lat](high-confidence-errors-improve-retention.md) (qualifies) |
-| [Mahir Akgun and Sacip Toker 2026](https://doi.org/10.48550/arxiv.2606.22328) | q3 · causal · r2 | i3 | [Post-baseline practice condition has a significant multivariate effect on combined posttes](condition-multivariate-effect-posttest-effort.md) (supports) |
+| [Mahir Akgun and Sacip Toker 2026](https://doi.org/10.48550/arxiv.2606.22328) | q3 · causal · r2 | i3 | [After adaptive AI-assisted pretesting, adaptive and fixed spaced retrieval both drew more observed practice effort than learner-directed AI study, but only adaptive retrieval gave significantly higher posttest scores](condition-multivariate-effect-posttest-effort.md) (supports) |
 <!-- synthesis:end -->
 
 ## Discussion

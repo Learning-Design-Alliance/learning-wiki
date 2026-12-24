@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Representation-alignment tension between expert externalization and novice comprehension
-description: Representation-alignment tension between expert externalization and novice comprehension
+title: "The visual cues instructors found most useful for explaining VR stage lighting were not the ones novice learners rated most helpful"
+description: "The visual cues instructors found most useful for explaining VR stage lighting were not the ones novice learners rated most helpful"
 id: representation-alignment-tension-expert-novice
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-10-11
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-12-05
 sources:
   - id: danxuan-liang-2026
     resource: "https://doi.org/10.48550/arxiv.2609.17335"
@@ -21,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Representation-alignment tension between expert externalization and novice comprehension
+# The visual cues instructors found most useful for explaining VR stage lighting were not the ones novice learners rated most helpful
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2026 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Representations that helped instructors externalize expert reasoning were not always those that novice learners found easiest to follow. [→ Danxuan Liang 2026](#danxuan-liang-2026)
+`q2 i?` Representations that helped instructors externalize expert reasoning were not always those that novice learners rated most helpful. [→ Danxuan Liang 2026](#danxuan-liang-2026)
 
 ## Evidence
 
@@ -38,7 +37,7 @@ Danxuan Liang, Chun Yin Li, Zheng Wei, Xian Xu, Meng Xia, Huamin Qu, Wai Tong. (
 
 `q2 · i?` · `design · r2`
 
-Two-phase exploratory study comparing instructor interviews and teaching observations with student questionnaires, task performance, and interviews across 24 students. The authors found "representations that helped instructors externalize expert reasoning were not always those that novices found easiest to follow."
+Two-phase exploratory study comparing instructor interviews and teaching observations with student questionnaires, task performance, and interviews, with 3 instructors and 24 students. Instructors rated directional arrows among the most effective functions (6.0 on a 7-point scale), while the students who used the LLM version rated the green laser pointer highest (5.50) and arrows lower (4.58). The authors concluded "representations that helped instructors externalize expert reasoning were not always those that novices found easiest to follow."
 
 > "Finally, instructor and learner evidence revealed a representation-alignment tension: representations that helped instructors externalize expert reasoning were not always those that novices found easiest to follow."
 
@@ -49,7 +48,7 @@ Two-phase exploratory study comparing instructor interviews and teaching observa
 - [Prior Knowledge](../learner-variables/prior-knowledge.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
-- [External conceptual resources support teachers' pedagogical judgment by affording richer representations and more productive problem frames](external-resources-support-pedagogical-judgment-alignment.md) — related
+- [In two mathematics teacher debrief conversations, ideas brought from a previous school and from workshops supported teachers' pedagogical judgment by giving richer representations of teaching and more productive problem frames](external-resources-support-pedagogical-judgment-alignment.md) — related
 - [Manipulatives Improve Math Learning](manipulatives-improve-math-learning.md) — related
 - [Adding relevant pictures or graphics to text improves learning from it, with a small pooled effect on reading comprehension, though whether dual coding explains the benefit is disputed](dual-coding-improves-learning.md) — related
 - [The expertise reversal effect reflects the strength of experts' knowledge base resisting redundant external information, and a motivation-related form is predicted](expertise-reversal-evolutionary-interpretation.md) — related

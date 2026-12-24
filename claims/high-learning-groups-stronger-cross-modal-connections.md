@@ -46,7 +46,7 @@ Study of 16 groups of college students (n = 77) using an immersive astronomy sim
 
 ## Related Claims
 
-- [Deictic gestures had stronger connections to other features in the high-learning group, suggesting a more effective use of embodied representations to ground abstract concepts and direct attention.](deictic-gestures-stronger-connections-high-learning.md) — a narrower finding that bears on this claim
+- [In an immersive astronomy simulation, pointing gestures were more strongly connected to talk and simulation actions in student groups with higher learning gains](deictic-gestures-stronger-connections-high-learning.md) — a narrower finding that bears on this claim
 - [The variance explained by the T/ONA model increased as additional modalities were incorporated, from 0.139 with verbal and simulation features to 0.156 when gesture data were added.](variance-explained-increased-with-additional-modalities.md) — related
 - [Collaborative speech strongly co-occurs with actions on virtual objects and virtual hand gestures in shared VR geometry tasks](speech-co-occurs-with-actions-and-gestures-shared-vr.md) — related
 - [Mann–Whitney U-test results show statistically significant differences in mean T/ONA scores between high- and low-learning groups.](mann-whitney-significant-differences-tona-scores.md)

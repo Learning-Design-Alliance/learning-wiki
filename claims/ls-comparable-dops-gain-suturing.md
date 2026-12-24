@@ -48,6 +48,6 @@ Paired analysis in a randomized controlled trial of 74 surgical clerkship studen
 - [DOPS scores increased significantly from preintervention to postintervention regardless of teaching method](dops-significant-pre-post-increase.md) — a broader claim this one bears on
 - [Students rated face-to-face teaching more positively than live streaming for teaching quality and perceived skill improvement](ftf-better-subjective-ratings.md) — reports the opposite
 - [Face-to-face participants achieved significantly higher posttest DOPS scores than live-streaming participants](ftf-higher-posttest-dops.md) — reports the opposite
-- [Live teaching produced the highest levels of concentration, anticipation, liking and desire to reuse compared with Live-stream, Vodcast and Podcast](live-teaching-highest-promoting-factors.md) — related
+- [Students taught live were the most likely to report high concentration, belief that they had learned, liking and desire to reuse the method, compared with Live-stream, Vodcast and Podcast groups](live-teaching-highest-promoting-factors.md) — related
 - [Live-streaming participants self-trained more often during the week yet did not acquire the same posttest score increase](ls-more-self-training-not-more-gain.md) — reports the opposite
 - [Vodcast and live classroom teaching produced significantly better final-test learning efficacy than podcast, with only a nonsignificant trend favouring vodcast over live-stream](vodcast-live-outperform-podcast-learning-efficacy.md) — related

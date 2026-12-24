@@ -46,7 +46,6 @@ The authors' own classroom experience using Tracker with their students, framed 
 
 
 ## Related Claims
-- [A Singapore teacher community has remixed 75 EJS models and lesson packages toward a national digital library](osp-community-remixed-75-ejs-models.md) — related
 - [The same student groups scored higher on the analysis and support dimensions after an authentic-video workshop than after the virtual-simulation workshop that preceded it, a difference confounded with order, topic and an added teacher session](av-advantage-analysis-support-dimensions.md) — related
 - [Student video analysis of vertical jumps yields a free-fall acceleration estimate close to the local value of g](video-jump-analysis-estimates-g-near-local-value.md) — a narrower finding that bears on this claim
 - [For a fixed initial velocity and no air resistance, projectile range is maximized at an elevation angle of π/4 radians](projectile-maximum-range-pi-over-four.md) — related
@@ -56,7 +55,7 @@ The authors' own classroom experience using Tracker with their students, framed 
 - [Tracker video analysis lets students infer kinematics quantities from real video, yielding values consistent with gravitational acceleration](tracker-video-analysis-infers-kinematics-values.md) — related
 - [Student performance-task artifacts (research reports and Tracker *.TRZ files) suggest students behaved like scientists in classroom context](tracker-artifacts-indicate-scientist-like-behaviour.md) — related
 - [In a Singapore Grade 9 physics cohort, only the high-performing mathematically-inclined class showed increased enjoyment of physics after the Tracker performance task, while the whole cohort showed practically no change](tracker-task-enjoyment-gains-only-high-performing-class.md) — related
-- [Tracker video modeling lets students incrementally and iteratively improve self-proposed models of real motion using evidence from video analysis](tracker-video-modeling-iterative-self-invented-models.md) — related
+- [The author of a Grade 9 Tracker performance task argues that video modeling lets students improve their own models of real motion step by step, using evidence from video analysis](tracker-video-modeling-iterative-self-invented-models.md) — related
 - [In-app automated data analysis shifts an experiment's instructional focus, e.g. from teaching data analysis to teaching basic kinematics](in-app-analysis-shifts-experiment-focus.md) — related
 - [Students self-report improved understanding of position-velocity-acceleration relationships after the smartphone activity](smartphone-activity-self-reported-understanding-gains.md) — related
 - [Stroboscopic photos retain pedagogical value even though Tracker can automatically track motion and plot graphs](stroboscopic-photos-value-despite-automatic-tracking.md) — related

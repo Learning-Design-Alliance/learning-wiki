@@ -45,6 +45,6 @@ Discussion-reported delayed post-test outcome of the semester-long experiment: s
 
 
 ## Related Claims
-- [Both groups lost a statistically significant number of learnt words between the immediate post-test and the delayed test ten days later](vocabulary-loss-delayed-post-test-both-groups.md) — related
+- [Learners in both a digital-kitchen group and an ordinary-kitchen group scored significantly lower on a vocabulary test ten days after a cooking lesson than immediately after it](vocabulary-loss-delayed-post-test-both-groups.md) — related
 - [Delayed vocabulary retention did not differ significantly between incidental and intentional groups, with the incidental group slightly ahead](delayed-retention-no-significant-difference-incidental-ahead.md) — related
 - [Vocabulary retention declines between immediate and first delayed recall, then rises slightly between the first and second delayed tests](vocabulary-forgetting-pattern-decline-then-rise.md) — related

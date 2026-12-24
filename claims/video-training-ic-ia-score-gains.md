@@ -68,4 +68,4 @@ Per-protocol analysis of the same trial; invasive aspergillosis score improvemen
 - [Both video and PDF training formats achieve high engagement among physicians, with no significant difference between formats](high-engagement-both-formats.md) — related
 - [Physicians' pre-training knowledge of invasive fungal disease is suboptimal, with average pre-training scores of approximately 76 out of 100](physician-ifd-knowledge-gaps.md) — related
 - [A larger proportion of video-trained physicians improved their total scores post-training compared with PDF-trained physicians](video-training-higher-proportion-improved.md) — related
-- [Video training produces greater post-training total questionnaire score improvements than PDF training in physicians' invasive fungal disease knowledge](video-training-superior-ifd-knowledge-gains.md) — related
+- [Video training with PDF links raises physicians' invasive fungal disease knowledge scores more than the same content as PDFs alone](video-training-superior-ifd-knowledge-gains.md) — related

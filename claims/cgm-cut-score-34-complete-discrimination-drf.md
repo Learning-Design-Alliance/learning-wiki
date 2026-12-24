@@ -55,9 +55,9 @@ Contrasting Groups' Method applied to the plotted total-score distributions of 1
 - [A composite fluoroscopy score on the iVR simulator discriminates novices from experienced surgeons with a very large effect size (partial eta squared = 0.54)](ivr-fluoroscopy-composite-score-discriminates-experience.md) — related
 - [The contrasting groups method yields a 91% pass/fail cutoff, which the authors judged too low and raised to the expert average of 96%](contrasting-groups-cutoff-91-raised-to-expert-average-96.md) — related
 - [Contrasting groups' standard setting establishes a pass-or-fail score of 19 points, with 19% false positives among novices and 5% false negatives among experienced students](vr-contrasting-groups-pass-score-19.md) — related
-- [A contrasting-groups pass/fail score of 71 points on the OSCE produced no false positives or false negatives](osce-tus-pass-fail-71-no-false-classifications.md) — related
+- [A contrasting-groups pass/fail score of 71 points on a thoracic ultrasound OSCE misclassified none of 4 novices and 13 experienced operators](osce-tus-pass-fail-71-no-false-classifications.md) — related
 - [A contrasting-groups pass/fail score of 48/50 points produced no false positives or false negatives](vr-tte-test-pass-fail-score-48.md) — related
-- [Contrasting-groups pass/fail standards were established for both simulator tests with overlapping-score consequences of one misclassified participant each](contrasting-groups-pass-fail-standards-colonoscopy.md) — related
+- [Pass/fail standards set by the contrasting-groups method separated novice from experienced colonoscopists on two simulator tests, with few participants misclassified](contrasting-groups-pass-fail-standards-colonoscopy.md) — related
 - [A pass–fail standard of 358 points set by the contrasting groups method misclassifies two of 20 novices and two of 20 experienced surgeons](tablt-pass-fail-358-contrasting-groups.md) — related
 - [Misclassified experts had fewer years of experience than the expert-group average, while novice misclassifications were not explained by experience](misclassification-pattern-years-of-experience.md) — related
 - [Experienced welders scored higher than novices on welding quality when using a VR welding simulator](experienced-welders-outscore-novices-vr-simulator.md) — related

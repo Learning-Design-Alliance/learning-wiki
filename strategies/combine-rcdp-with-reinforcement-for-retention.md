@@ -40,7 +40,7 @@ Because RCDP improved immediate but not one-year forceps skill performance, the 
 
 - [RCDP training yields significantly higher immediate post-training forceps operation scores than traditional teaching among G&O residents](../claims/rcdp-higher-immediate-forceps-scores.md) [+W]
 - [RCDP and traditional teaching show no significant difference in forceps skill scores one year after training](../claims/rcdp-no-one-year-retention-advantage.md) [+W]
-- [The RCDP group exhibits significantly greater skill decay over one year than the traditional teaching group](../claims/rcdp-greater-skill-decay-than-ttm.md) [-W]
+- [Residents trained with rapid cycle deliberate practice scored higher right after training but lost more skill over one year than traditionally taught residents, ending at the same level](../claims/rcdp-greater-skill-decay-than-ttm.md) [-W]
 
 ## Related Patterns
 - [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Maintain

@@ -45,6 +45,6 @@ Breadth coding of only the empirical papers (Table 4), using the rubric of 1 top
 
 
 ## Related Claims
-- [The field moved toward step-based problem solving and increased support for collaboration, while focusing on domain-level knowledge](aied-step-based-domain-focus-collaboration-growth.md) — related
+- [Papers in the International Journal of Artificial Intelligence in Education moved toward step-based problem solving and supported collaboration between 1994 and 2014, while still targeting domain knowledge](aied-step-based-domain-focus-collaboration-growth.md) — related
 - [A persistent agentic research environment sustained near-daily use over 115 days, with 75,671 de-duplicated telemetry records across 96 active days (active-day fraction 0.835)](persistent-agent-96-active-days-75671-records.md) — related
 - [The environment produced 482 memory-recorded output-proxy events (5.02 per active day) across 10 artifact-surface categories spanning research, teaching, software, content, and operations](output-proxy-482-events-breadth-10-surfaces.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Self-efficacy and motivation positively predict self-directed learning, with motivation the strongest direct predictor
-description: Self-efficacy and motivation positively predict self-directed learning, with motivation the strongest direct predictor
+title: "In a cross-sectional survey of undergraduates, self-reported self-efficacy and motivation are positively associated with self-reported self-directed learning, motivation most strongly"
+description: "In a cross-sectional survey of undergraduates, self-reported self-efficacy and motivation are positively associated with self-reported self-directed learning, motivation most strongly"
 id: se-mov-positive-predict-sdl
 status: review
 generated:
@@ -21,14 +21,14 @@ sources:
     rigour: 1
 ---
 
-# Self-efficacy and motivation positively predict self-directed learning, with motivation the strongest direct predictor
+# In a cross-sectional survey of undergraduates, self-reported self-efficacy and motivation are positively associated with self-reported self-directed learning, motivation most strongly
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r1` · `q2`
 > **Currency** · newest study 2026 · checked against its sources 2026-10-20 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` MOV (β = 0.68) and SE (β = 0.23) each significantly and positively predict SDL. [→ Hui Zhao & Huijuan Gu 2026](#hui-zhao-huijuan-gu-2026)
+`q2 i?` Motivation (β = 0.68) and self-efficacy (β = 0.23) were each significantly and positively associated with self-directed learning in a survey of 487 undergraduates. [→ Hui Zhao & Huijuan Gu 2026](#hui-zhao-huijuan-gu-2026)
 
 ## Evidence
 
@@ -38,7 +38,7 @@ Hui Zhao & Huijuan Gu. (2026). Thoughtless use of generative artificial intellig
 
 `q2 · i?` · `associational · r1`
 
-Same PLS-SEM path analysis (Table 6). MOV was the strongest direct predictor of SDL and SE was also positive and significant, supporting H3 and H6; the article states MOV "exhibited the strongest effect".
+Path analysis (PLS-SEM, Table 6) of one questionnaire completed by 487 undergraduates at four universities in Henan Province, China. Motivation (MOV) was the strongest direct predictor of self-directed learning (SDL), and self-efficacy (SE) was also positive and significant. All measures were self-reported at one time, so the paths do not show cause.
 
 > "Among the direct predictors of SDL, MOV exhibited the strongest effect (β = 0.68, t = 11.63, p < .001), followed by the TUGA ( β = − 0.42, t = 6.76, p < .001) and SE ( β = 0.23, t = 3.93, p < .001)."
 
@@ -58,7 +58,7 @@ Same PLS-SEM path analysis (Table 6). MOV was the strongest direct predictor of 
 - [Hedonic motivation and habit were the strongest predictors of behavioral intention, and habit also substantially predicted use behavior](hedonic-motivation-habit-strongest-intention-predictors.md) — related
 - [Reflective AI use predicts programming self-efficacy and engagement, while PSE does not predict engagement (survey SEM)](ru-predicts-pse-and-engagement-pse-null.md) — related
 - [Teachers' self-efficacy for SRL promotion, but not their attainment value, is positively related to their self-reported SRL promotion when both are modelled simultaneously](teacher-self-efficacy-predicts-srl-promotion.md) — related
-- [College students' attributions of motivation problems to lack of value and interest strongly predict lower intention to take additional classes in the field](value-interest-attributions-predict-attrition-intention.md) — related
+- [College students who put a motivation problem down to lack of value and interest report lower intention to take more classes in the field](value-interest-attributions-predict-attrition-intention.md) — related
 - [The structural model explains 75.3% of the variance in self-directed learning, but measurement invariance across gender was only partial](sdl-variance-explained-partial-invariance.md) — related
 - [Self-efficacy and motivation positively predict self-directed learning, with motivation the strongest predictor](se-mov-positive-predict-sdl-henan-sem.md) — possibly the same claim (merge candidate)
 - [Thoughtless use of generative AI exerts a significant direct negative effect on undergraduates’ self-directed learning](tuga-negative-direct-effect-sdl-henan-sem.md) — related

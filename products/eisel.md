@@ -13,7 +13,7 @@ generated:
 # EISEL
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 review), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 3 studies (2 causal, 1 review), `q2`–`q3` · 1 of 3 report an effect size
 
 ## Description
 EISEL is an in-house LMS learning tool developed for the study that provides chapter-based question pools, randomized practice sets, immediate correctness feedback, and repeated practice for undergraduate MIS and information-technology learners.

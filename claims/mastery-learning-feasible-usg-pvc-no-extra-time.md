@@ -65,7 +65,7 @@ The review attributes to Kule et al. that "so called overtraining did not increa
 
 ## Related Claims
 - [A one-hour web-based e-learning program was equally efficient as a one-hour traditional classroom lecture for USG-PVC training](elearning-equally-efficient-classroom-usg-pvc.md) — related
-- [Mastery Learning Improves Outcomes](mastery-learning-improves-outcomes.md) — a broader claim this one bears on
+- [Mastery learning improves achievement on average, with larger effects on tests made for the course than on standardized tests](mastery-learning-improves-outcomes.md) — a broader claim this one bears on
 - [Accumulated deliberate practice is associated with performance, explaining a domain-dependent share of its variance: about a quarter in games, 4% in education and under 1% in professions](deliberate-practice-improves-performance.md) — related
 - [In eSpark quests requiring three post-quiz attempts, students reached the 80 percent mastery criterion only 14 percent of the time](espark-post-quiz-mastery-failure-rate.md) — related
 - [Nurses show a steep learning curve after initial USG-PVC training, reaching over 70% success probability after four to nine real-world attempts](steep-learning-curve-usg-pvc-nurses-attempts.md) — related

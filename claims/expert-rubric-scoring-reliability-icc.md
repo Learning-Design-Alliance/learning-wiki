@@ -47,6 +47,6 @@ Reliability analysis (Table I) of three independent expert raters scoring AI-gen
 
 ## Related Claims
 - [In Study 2, inter-rater agreement for rating creative problem solving ideas was good to excellent across indicators](cps-idea-ratings-good-excellent-interrater-agreement.md) — related
-- [Three independent expert instructors reached exceptionally high inter-rater reliability when grading 1200 bash exam responses, establishing a reliable human reference standard](expert-triad-high-inter-rater-reliability-bash-grading.md) — related
+- [Three instructors grading 1200 short bash exam responses independently with a shared question-specific rubric agreed almost perfectly (ICC = 0.949)](expert-triad-high-inter-rater-reliability-bash-grading.md) — related
 - [Trained scorers applied the historical thinking skills rubrics with good overall inter-rater consistency](hts-rubrics-good-inter-rater-consistency.md) — related
 - [Four leading LLM-based AI systems all achieve mean scores above 82% on algebra-based AP Physics free-response questions scored with official rubrics](llms-exceed-82-percent-ap-physics-frq.md) — related

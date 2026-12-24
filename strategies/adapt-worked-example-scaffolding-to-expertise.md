@@ -17,7 +17,7 @@ sources:
 # Adapt worked example scaffolding to learner expertise: structured guidance for novices, debugging practice for advanced learners
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 7 claims (7 for) · 14 studies (5 review, 4 causal, 3 theoretical, 2 quant-synthesis), `q1`–`q4` · 2 of 14 report an effect size · 3 claims rest on one study
+> **Evidence** · 7 claims (7 for) · 17 studies (6 review, 5 causal, 3 quant-synthesis, 3 theoretical), `q1`–`q4` · 3 of 17 report an effect size · 3 claims rest on one study
 
 ## Description
 Based on the finding that Guided examples helped low prior knowledge students while Buggy examples helped high prior knowledge students, the article recommends that systems "dynamically adjust interface constraints based on inferred expertise: providing structured scaffolding to novices to manage cognitive load" while giving more advanced learners debugging-oriented practice. This operationalizes the aptitude-treatment interaction the study measured in the logic tutor.

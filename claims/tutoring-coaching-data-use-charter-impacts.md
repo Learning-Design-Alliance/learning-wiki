@@ -49,14 +49,14 @@ The summary characterizes the evidence for these three practices as "moderately 
 
 ## Related Claims
 - [CMOs with the greatest positive impact on student achievement were most likely to use an intense approach to monitoring and coaching teachers](cmo-impact-linked-intense-teacher-coaching.md) — a narrower finding that bears on this claim
-- [Personalized Learning Effects Vary With Fidelity](personalized-learning-effects-vary-with-fidelity.md) — related
+- [One evaluation suggests personalized learning works better where schools implement it more fully; another found no clear relationship](personalized-learning-effects-vary-with-fidelity.md) — related
 - [Assignment to BookNook tutoring produces a small but statistically significant increase in reading growth on the NWEA MAP for grade 1-4 students](booknook-small-positive-map-reading-growth.md) — a narrower finding that bears on this claim
 - [Teachers play a key role in determining students' success in school districts and CMOs](teachers-key-role-student-success-districts-cmos.md) — related
 - [Policies promoting data use to guide teachers' instructional practices are positively associated with charter school achievement impacts](data-use-policies-associated-charter-success.md) — a narrower finding that bears on this claim
 - [High-dosage tutoring is positively associated with charter school achievement impacts](high-dosage-tutoring-associated-charter-success.md) — a narrower finding that bears on this claim
 - [Frequent feedback and coaching for teachers is positively associated with charter school achievement impacts](teacher-feedback-coaching-associated-charter-success.md) — possibly the same claim (merge candidate)
 - [Urban charter schools and charters serving low-achieving, low-income students show the strongest positive achievement impacts](urban-low-income-charter-schools-strongest-achievement-impacts.md) — related
-- [High dosage tutoring can produce accelerated academic growth for academically at-risk students if implemented effectively and at proper scale](high-dosage-tutoring-accelerated-growth-at-risk.md) — a narrower finding that bears on this claim
+- [High dosage tutoring can raise test scores for academically at-risk students, but its effectiveness when run at scale is not yet known](high-dosage-tutoring-accelerated-growth-at-risk.md) — a narrower finding that bears on this claim
 - [Schools where students and teachers reported frequent use of standards-aligned practices showed stronger assessment gains than schools with few reports of frequent use](standards-aligned-practices-stronger-gains.md) — related
 - [Teachers used ASSISTments reports to adjust instruction and make problem review more frequent, targeted, and data driven](assistments-data-driven-review-instructional-adjustment.md) — a narrower finding that bears on this claim
 - [Long Beach schools with assigned math coaches showed markedly and disproportionately rising CAASPP scores, though causation could not be tied to coaching](long-beach-coach-assigned-schools-caaspp-rose.md) — a narrower finding that bears on this claim

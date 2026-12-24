@@ -47,13 +47,10 @@ Adapted SUS administered to clinician testers after each testing round of the te
 ## Related Claims
 - [Ambiguous rubric language prevented scoring of 3 tasks in round 1; language revision restored scorability, while testers overlooked telemedicine-specific tasks](rubric-language-revision-restored-scoring.md) — related
 - [The virtual physical examination was the most difficult simulation step, receiving the lowest Single Ease Question rating (median 4.50)](seq-virtual-physical-exam-hardest-step.md) — related
-- [The Bloom classification UI shows low perceived workload and high usability in a 50-participant user study](bloom-ui-low-workload-high-usability.md) — related
 - [Students rated the VR-IWS highly usable, with a mean SUS score of 85.36](vr-iws-sus-usability-85.md) — related
 - [Learner acceptance of AI simulations is generally high, with System Usability Scale scores of 61.6 to 78.56 and 72%-93% willingness to recommend](ai-simulation-high-learner-acceptance.md) — related
-- [The system receives a good average usability rating (SUS 69.7, grade B) but with wide individual variation, which the authors take to suggest UI consistency issues](photon-fusion-sus-good-but-variable-usability.md) — related
 - [Special-education practitioners rated AdaptED Stories as strongly usable, with a mean SUS score of 86.8 corresponding to an A grade](adapted-stories-high-sus-usability-practitioners.md) — related
 - [Usability testing with 12 clinician testers over 2 cycles identified 52 usability issues, of which 15 required correction before piloting with learners](usability-testing-52-issues-15-critical.md) — a broader claim this one bears on
-- [The DCBL platform achieved marginal-to-average usability (mean SUS 62.4) with moderate cognitive workload](dcbl-platform-usability-sus-workload.md) — related
 - [During initial testing, issues were identified in 9 of 40 simulations, generally minor, and testers still rated the simulator favourably](initial-testing-minor-issues-9-of-40.md) — related
 - [Mobile AR for anatomy education received a mean System Usability Scale score of 58.25 (SD ±15.41), below the average threshold of 68 and translating to a 'D' grade](mobile-ar-anatomy-sus-58-25-d-grade.md) — related
 - [Students rated the HoloLens 2 above average on the System Usability Scale (mean 79.4)](hololens-sus-79-above-average-usability.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The Torgerson et al. (2006) meta-analysis of randomized controlled trials found almost no strong evidence for systematic phonics
-description: The Torgerson et al.
+title: "The Torgerson et al. (2006) meta-analysis of randomized trials of systematic phonics concluded that none of its findings rested on strong evidence, because there were too few trials"
+description: "The Torgerson et al. (2006) meta-analysis of randomized trials of systematic phonics concluded that none of its findings rested on strong evidence, because there were too few trials"
 id: torgerson-rct-meta-analysis-weak-evidence-phonics
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 3
 ---
 
-# The Torgerson et al. (2006) meta-analysis of randomized controlled trials found almost no strong evidence for systematic phonics
+# The Torgerson et al. (2006) meta-analysis of randomized trials of systematic phonics concluded that none of its findings rested on strong evidence, because there were too few trials
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r3` · `q2`
@@ -37,7 +37,7 @@ Jeffrey S. Bowers. (2021). Yes Children Need to Learn Their GPCs but There Reall
 
 `q2 · i?` · `theoretical · r3`
 
-The Torgerson et al. (2006) meta-analysis restricted to the randomized control trials within the NRP, as characterized in this commentary. Both the author and Fletcher et al. agree this best-design subset yields almost no evidence for systematic phonics.
+The Torgerson et al. (2006) meta-analysis restricted to the randomized control trials within the NRP, as characterized in this commentary. The author reads this best-design subset as yielding almost no evidence for systematic phonics. He also quotes its executive summary, which says that systematic phonics within a broad literacy curriculum "appears to have a greater effect" on reading progress than whole language or whole word approaches, with a moderate effect size.
 
 > "After assessing the evidence contextualized against rigorous inclusion criteria including randomization, Torgerson et al. (2006, p. 42) argue, “none of the findings of the current review were based on strong evidence because there simply were not enough trials (regardless of quality or size)” before drawing extremely cautious conclusions."
 

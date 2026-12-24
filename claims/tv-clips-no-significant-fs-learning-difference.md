@@ -47,7 +47,7 @@ Independent-samples t-test on the posttest of 20 experimental and 20 control par
 ## Related Claims
 - [Advanced EFL learners reported positive perceptions of learning formulaic sequences through TV series, valuing visual context](positive-learner-perceptions-fs-tv-series.md) — related
 - [Advanced EFL learners exposed to TV-series video clips retained formulaic sequences at a significantly higher rate than learners receiving explicit instruction only](tv-clips-improve-fs-retention.md) — related
-- [Instructional video clips improved macroeconomics test scores relative to control](instructional-video-clips-improve-macroeconomics-test-scores.md) — related
+- [A week of access to an instructional video clip raised scores on a short macroeconomics test more than two extra chalk-and-talk lectures did](instructional-video-clips-improve-macroeconomics-test-scores.md) — related
 - [Noticing formulaic sequences without production practice does not yield spontaneous use, per the reviewed literature](noticing-fs-without-practice-insufficient.md) — related
 - [Combining instructional video and self-study immediately before testing yields equally high scores regardless of sequence](immediate-video-self-study-combination-sequence-null.md) — related
 - [Saudi female EFL students taught with captioned film clips showed greater incidental learning of lexical collocations than a control group](captioned-film-clips-improve-incidental-collocation-learning.md) — related

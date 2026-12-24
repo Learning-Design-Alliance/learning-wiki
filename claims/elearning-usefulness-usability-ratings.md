@@ -46,7 +46,6 @@ Descriptive usability ratings (Table 3) and free-text comments from the 44-parti
 
 ## Related Claims
 - [Brief e-learning significantly improved healthcare professionals' self-perceived understanding of how prostate cancer and its treatment affect men's sexual wellbeing, maintained at 4 weeks](elearning-improved-sexual-wellbeing-understanding.md) — related
-- [Formative evaluation by staff and students rated the MOLH positively on usability, content, and engagement.](molh-formative-evaluation-positive-ratings.md) — related
 - [Health care professionals prefer practical, case-based examples (workflow integration, PRO-based clinical actions, implementation cases, self-management, case vignettes) as e-learning content](preference-practical-examples-pro-e-learning.md) — related
 - [Participants rated the EBP course highly on materials, methods, relevance, clarity and applicability, with course duration rated lowest](ebp-course-high-satisfaction-ratings.md) — related
 - [Users rate chatbots easy to use with clear, relevant, largely accurate responses, but the intrusive pop-up design is the largest annoyance](chatbot-ux-clear-relevant-popup-annoyance.md) — related

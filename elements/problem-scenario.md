@@ -19,14 +19,14 @@ sources:
 # Problem Scenario
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 11 claims (7 for, 4 mixed) · 17 studies (4 review, 3 causal, 3 quant-synthesis, 3 theoretical, 2 design, 1 associational, 1 qualitative), `q1`–`q4` · 4 of 17 report an effect size · 8 claims rest on one study
+> **Evidence** · 11 claims (7 for, 4 mixed) · 21 studies (5 causal, 5 quant-synthesis, 4 review, 3 theoretical, 2 design, 1 associational, 1 qualitative), `q1`–`q4` · 6 of 21 report an effect size · 6 claims rest on one study
 
 ## Description
 A problem scenario places learners inside a structured, realistic situation — a business decision, a patient case, a design brief — that cannot be resolved without applying target knowledge. Unlike a [Case Study](case-study.md), which typically presents how a situation unfolded, a problem scenario is deliberately incomplete: learners must define the problem, gather or request information, and commit to decisions with consequences.
 
 ## Design Implications
 
-Problem scenarios support learning by giving knowledge a purpose and a context of use, which improves both engagement and transfer to real performance [A training-design argument, not tested by any study recorded here, holds that practising whole complex tasks improves transfer of complex skills](../claims/whole-task-performance-improves-transfer.md) [+W]. Their power depends on structure: scenarios must be authentic enough to demand real reasoning but scaffolded enough that novices are not overwhelmed by unguided search. Requiring learners to articulate and justify their decisions deepens processing [Self-explanation improves conceptual understanding.](../claims/self-explanation-improves-conceptual-understanding.md) [+S].
+Problem scenarios support learning by giving knowledge a purpose and a context of use, which improves both engagement and transfer to real performance [Courses built around whole tasks with the 4C/ID model raised performance on average in one meta-analysis, but no study recorded here isolates whole-task practice as the cause of better transfer](../claims/whole-task-performance-improves-transfer.md) [+W]. Their power depends on structure: scenarios must be authentic enough to demand real reasoning but scaffolded enough that novices are not overwhelmed by unguided search. Requiring learners to articulate and justify their decisions deepens processing [Self-explanation improves conceptual understanding.](../claims/self-explanation-improves-conceptual-understanding.md) [+S].
 
 ### Context
 #### Requirements
@@ -51,7 +51,7 @@ Problem scenarios support learning by giving knowledge a purpose and a context o
 
 ### Target Learning Goals
 - Critical thinking and diagnostic reasoning: defining and decomposing ill-structured problems
-- Transfer: applying concepts to novel, realistic situations [A training-design argument, not tested by any study recorded here, holds that practising whole complex tasks improves transfer of complex skills](../claims/whole-task-performance-improves-transfer.md) [+W]
+- Transfer: applying concepts to novel, realistic situations [Courses built around whole tasks with the 4C/ID model raised performance on average in one meta-analysis, but no study recorded here isolates whole-task practice as the cause of better transfer](../claims/whole-task-performance-improves-transfer.md) [+W]
 - Decision-making under uncertainty: weighing trade-offs and justifying commitments
 - Collaboration and communication when scenarios are tackled in teams
 - Support situated problem analysis and authentic application.
@@ -74,7 +74,7 @@ Problem scenarios support learning by giving knowledge a purpose and a context o
 - [Prompt requirements for each scenario-protocol change differently over the series of problems](../claims/scenario-by-series-interaction-prompts.md) [~W]
 
 ## The evidence by question
-- *For which outcomes: basic knowledge, application and transfer, or professional skills?* [Problem-based learning shows null or negative effects on basic knowledge acquisition but positive effects on conceptual understanding and transfer relative to direct instruction](../claims/pbl-null-basic-knowledge-positive-transfer.md) [~M]
+- *For which outcomes: basic knowledge, application and transfer, or professional skills?* [Problem-based learning tends to help students apply and explain knowledge more than lectures do, while its effect on basic knowledge ranges from none or negative to positive across studies](../claims/pbl-null-basic-knowledge-positive-transfer.md) [~M]
 - *How much guidance do novices need inside a problem-centred design?* [Minimal guidance is less effective for novices than explicit instruction](../claims/minimal-guidance-less-effective-for-novices.md) [~S]
 
 ## Related Elements

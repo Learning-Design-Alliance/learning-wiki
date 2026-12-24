@@ -45,9 +45,9 @@ Random effects subgroup analysis by subject area across the 43 studies (Table 6)
 
 
 ## Related Claims
-- [Within the cognitive domain, flipped classrooms show the largest effects on understanding and achievement and a negative effect on evaluation](flipped-classroom-cognitive-suboutcome-effect-sizes.md) — related
+- [Within the cognitive domain, flipped classrooms show the largest effects on understanding and achievement; the negative effect on evaluation rests on a single effect size](flipped-classroom-cognitive-suboutcome-effect-sizes.md) — related
 - [Science-related subject areas (mathematics, science, medical science) show larger effects than programming technology and other fields](subject-area-moderates-cps-critical-thinking-effects.md) — reports the opposite
-- [LLM teaching effectiveness varies substantially across subject domains, strongest where knowledge points apply directly and weakest in physics and chemistry](llm-teaching-effectiveness-varies-by-domain.md) — related
+- [When LLMs taught a simulated student (another LLM), its exam accuracy rose in mathematics, history and politics but fell in physics, chemistry, biology and geography](llm-teaching-effectiveness-varies-by-domain.md) — related
 - [Stratified teaching positively affects all seven studied subjects, with larger effects in English, physics, and geography than in chemistry, biology, and mathematics](stratified-teaching-subject-effects-english-physics-geography.md) — related
 - [Discipline significantly moderates the effects of educational robotics on STEM learning, with larger effects in technology and cross-disciplinary contexts than in science and mathematics](discipline-moderates-robotics-stem-effects.md) — reports the opposite
 - [The flipped classroom effect on knowledge scores is larger in basic science subjects than in clinical or public health subjects.](flipped-classroom-larger-effect-basic-science-subjects.md) — related

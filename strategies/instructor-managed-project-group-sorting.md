@@ -38,7 +38,7 @@ On project selection day, students ranked research projects after presentations,
 
 ## Claims
 
-- [Small-group research projects with high staff-to-student ratios were among the most successful aspects of the COSMOS astronomy cluster](../claims/small-group-research-projects-successful-cosmos-cluster.md) [+W]
+- [Instructors of the COSMOS astronomy cluster judged small-group research projects, with one advisor to two or three students, among its most successful aspects](../claims/small-group-research-projects-successful-cosmos-cluster.md) [+W]
 
 ## Related Strategies
 

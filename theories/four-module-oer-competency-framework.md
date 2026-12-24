@@ -17,7 +17,7 @@ sources:
 # Four-module competency framework for production, search, diffusion and mobilization of OER
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 4 claims (3 for, 1 mixed) · 1 study (1 associational), `q2` · 1 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · 3 claims (2 for, 1 mixed) · 1 study (1 associational), `q2` · 1 of 1 report an effect size · 3 claims rest on one study
 
 ## Description
 The article organizes the competencies at stake into four modules: production of OER (creative thinking, digital literacy, multimedia management literacy), search/selection (information management, English and other languages, self-directed learning), diffusion/research (critical thinking, scientific thinking, teamwork, research-based learning, online social behavior literacy), and mobilization/appropriation (educational practice innovation, problem posing and solving, communication). The framework was "defined in function of the contents that were implemented in the MOOC that was designed as a tool to develop the abilities of production, search and selection, diffusion and appropriation of the open educational resources", following UNESCO (2011) guidelines.
@@ -38,7 +38,6 @@ The article organizes the competencies at stake into four modules: production of
 
 ### Claims
 
-- [Mooc Oer Competencies Mostly Advanced Similar Across Modules](../claims/mooc-oer-competencies-mostly-advanced-similar-across-modules.md) [+M]
 - [Doctoral-level teachers show the highest advanced-level percentage in each of the four OER competency modules](../claims/doctoral-teachers-highest-advanced-oer-competence.md) [+W]
 - [Teachers' educational level was statistically associated with their responses on three of 37 OER-competency survey items, though the definition-of-elements association is weak and non-linear](../claims/three-oer-competencies-depend-on-education-level.md) [~W]
 - [Most teachers report precise identification of OER sources plus at least two diffusion improvements when implementing a diffusion strategy](../claims/oer-diffusion-strategy-implementation-self-reports.md) [+W]

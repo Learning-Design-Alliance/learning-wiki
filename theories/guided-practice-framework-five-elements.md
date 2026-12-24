@@ -41,7 +41,7 @@ The authors define guided practice as face-to-face, close-to-the-classroom work 
 
 ### Claims
 
-- [Instructor supervision during procedures is associated with higher clinical practice competency (AOR = 2.97)](../claims/instructor-following-procedure-associated-competency-ethiopia.md) [+W]
+- [Among nursing and midwifery students in Ethiopia, being followed by an instructor during procedures is associated with higher clinical practice competency (AOR = 2.97)](../claims/instructor-following-procedure-associated-competency-ethiopia.md) [+W]
 
 ## Related Theories
 - [Guided Practice Four Purposes](../patterns/professional-development.md)

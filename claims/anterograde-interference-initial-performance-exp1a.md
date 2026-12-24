@@ -46,6 +46,6 @@ Session-by-session LMM analysis of 49 subjects trained in seven tasks across sev
 
 ## Related Claims
 - [Experiment 2 replicates Vernier anterograde interference and Shape independence with no retrograde interference](exp2-vernier-interference-shape-independence.md) — related
-- [No retrograde interference: forgetting after months is comparable for early- and late-trained tasks (Experiment 1B)](no-retrograde-interference-retention-exp1b.md) — related
+- [Forgetting after 3 to 9 months did not differ significantly between perceptual tasks trained early and tasks trained late in a sequence of seven (17 learners)](no-retrograde-interference-retention-exp1b.md) — related
 - [Shape search and N-back tasks show no sequence position effect in session-level analysis](shape-nback-independent-of-sequence-position.md) — related
 - [Later sequence position slows general learning rate in the face view discrimination task](sequence-position-slows-face-learning-rate.md) — related

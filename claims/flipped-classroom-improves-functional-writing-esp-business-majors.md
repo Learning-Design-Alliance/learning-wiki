@@ -50,10 +50,10 @@ Quasi-experiment with 51 third-year business majors (26 experimental, 25 control
 ## Related Claims
 - [Flipped learning improves higher-order thinking skills (analyzing, evaluating, creating) of college business ESP students more than traditional teaching](flipped-learning-improves-hots-business-esp-students.md) — related
 - [Flipped learning reduces but does not eradicate writer's block in ESP business students relative to traditional teaching](flipped-learning-reduces-writers-block-not-eradicated.md) — related
-- [Flipped classroom instruction produced significantly better post-test writing scores than traditional instruction among Iraqi EFL sophomores](fci-improves-iraqi-efl-writing-posttest.md) — related
+- [Iraqi EFL sophomores in a flipped writing class scored higher on the post-test than those in a traditionally taught class](fci-improves-iraqi-efl-writing-posttest.md) — related
 - [Wiki-based instruction improved business writing more than traditional instruction among 60 second-year Business Administration EFL students at one Saudi university](wikis-improve-business-writing-skills-efl.md) — related
 - [The flipped classroom significantly increased English test scores versus traditional teaching](flipped-classroom-raises-english-test-scores.md) — related
-- [Flipped instruction produces significantly higher paragraph writing posttest scores than non-flipped instruction among basic EFL users (small effect).](flipped-vs-nonflipped-writing-posttest.md) — related
+- [Flipped instruction produced higher paragraph writing posttest scores than lecture-based instruction among low-achieving adult beginners in English](flipped-vs-nonflipped-writing-posttest.md) — related
 - [WeChat Public Platform-based instruction yields significantly higher Business English Writing post-test scores than traditional instruction for Chinese EFL undergraduates](wechat-wpp-improves-bew-posttest-performance.md) — related
 - [A WeChat-supported flipped class scored higher on a post-test of oral idiom use than a lecture-based class of Chinese undergraduate EFL learners (d = 1.96), but it also started ahead (d = 0.54)](flipped-classroom-higher-idiom-posttest-china.md) — related
 - [Students in a flipped class gained more on an oral idiom test than students in a lecture-based class (gain-score d = 0.63), in two non-randomised classes](flipped-classroom-idiom-gain-scores.md) — related

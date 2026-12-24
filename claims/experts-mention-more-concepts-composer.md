@@ -46,6 +46,6 @@ Transcript coding of verbal answers in the eye-tracking study deduced ten concep
 
 
 ## Related Claims
-- [The modality effect on inference-based questions is serially mediated by personal references and comprehensiveness of explanations](serial-mediation-social-presence-comprehensiveness.md) — related
+- [For a difficult text, the advantage of oral over written explaining on inference questions was statistically mediated by more personal references and then more concepts in the explanations](serial-mediation-social-presence-comprehensiveness.md) — related
 - [Oral explanations contain more personal references and more concepts than written explanations, but not more elaborations](oral-explanations-more-references-concepts.md) — related
 - [Experts outperform novices on Quantum Composer Task 2 (d = 0.76) but not significantly on Task 1, with no significant difference in task completion time](experts-outperform-novices-composer-task2.md) — related

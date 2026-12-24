@@ -59,14 +59,13 @@ The mechanism is illustrated through two carefully transcribed, representative e
 - [Explicitly unfolding higher-order contributions into lower-order concept elements produces deeper conceptual learning opportunities than jumping directly to procedure](unfolding-knowledge-elements-produces-deeper-conceptual-learning-opportunities.md) — related
 - [A 1970 teacher self-analysis programme asserts, without data, that teacher responses including verbal rewards can close off pupil thinking](teacher-responses-can-close-off-pupil-thinking.md) — related
 - [Teachers actively synthesize professional-development practices with their own context rather than transferring them intact](teachers-synthesize-pd-practices-with-context-not-just-transfer-them.md) — related
-- [The better the five foundations are integrated, the greater the probability of success in the designed setting](foundation-integration-predicts-environment-success.md) — related
+- [Land and Hannafin argue that a learning environment is more likely to succeed the better its five foundations are integrated](foundation-integration-predicts-environment-success.md) — related
 - [Teachers play a key role in engaging students in writing and improving writing outcomes in grades 6-12](teachers-key-role-secondary-writing-outcomes.md) — related
 - [Generativity: breakthroughs enable follow-on innovations, adaptation, and scaling through recombination](breakthrough-generativity-new-opportunity-spaces.md) — related
 - [After a dialogic-focused professional development intervention, mathematics teachers noticed student dialogue significantly more, in both attending (83 to 170 cases) and responding (24 to 71 cases)](pd-intervention-increases-teacher-dialogue-noticing.md) — related
 - [Teachers' instructional moves of attuning to, acknowledging, repeating and selectively picking up on student contributions appear to enable students to develop increasingly complex understandings of life skills concepts.](instructional-moves-enable-complex-understandings-life-skills-concepts.md) — related
 - [A single student's open question can trigger dissolution of a non-dialogic network and autonomous dialogic argumentation](student-question-triggers-dialogic-network.md) — related
 - [Classroom observations revealed subtle but decisive teaching differences correlated with the difference in learning outcomes](observed-classroom-differences-correlated-with-outcomes.md) — related
-- [Teachers rated ChatGPT as effective for interdisciplinary integration, with 61% giving ratings of 4 or above](chatgpt-supports-interdisciplinary-integration-ratings.md) — related
 - [Teacher role grows more concrete from low-structured sensemaking to high-structured deliberation and vanishes in dialectic deliberation](teacher-role-shift-across-lta-patterns.md) — related
 - [Case complexity was rated as a comparatively underdeveloped aspect of the SCL session](scl-case-complexity-underdeveloped-aspect.md) — related
 - [The QED teaching sequence, applied dialogically, produced high engagement and indicators of scientific literacy in a public-school case study](qed-sequence-engagement-literacy-case-study.md) — related

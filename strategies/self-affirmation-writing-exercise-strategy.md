@@ -17,7 +17,7 @@ sources:
 # Brief in-school self-affirmation writing exercises administered before major assessments
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (1 for, 1 mixed, 1 against) · 3 studies (3 causal), `q3` · 1 of 3 report an effect size · 2 claims rest on one study
+> **Evidence** · 3 claims (1 for, 1 mixed, 1 against) · 3 studies (3 causal), `q1`–`q3` · 1 of 3 report an effect size · 2 claims rest on one study
 
 ## Description
 Students receive a personalized list of things that could be important to them (e.g., Friends and Family, Music, Religion), select the two or three most important, and write a brief essay explaining why those things matter to them. Exercises take about 15-20 minutes, are distributed by classroom teachers, completed quietly and independently during the school day, and are timed to precede major assessments. Comparison students write about how unimportant things might matter to someone else.
@@ -42,7 +42,7 @@ Students receive a personalized list of things that could be important to them (
 
 ## Claims
 
-- [A brief values-affirmation writing exercise raised African American seventh-graders' grades in two small field experiments, but a large same-district replication found no effect](../claims/self-affirmation-improves-outcomes.md) [~M]
+- [A brief values-affirmation writing exercise raised African American seventh-graders' grades in two small field experiments, but a large replication in another district found no effect, one year after the same team had found a small benefit there](../claims/self-affirmation-improves-outcomes.md) [~M]
 - [Student and teacher engagement with the values-affirmation exercise declined notably by the fourth administration](../claims/engagement-declines-by-fourth-exercise.md) [-W]
 - [A district-wide randomized trial of values affirmation in 7th grade produced significant but relatively modest impacts compared to prior studies](../claims/values-affirmation-district-trial-modest-impacts.md) [+W]
 

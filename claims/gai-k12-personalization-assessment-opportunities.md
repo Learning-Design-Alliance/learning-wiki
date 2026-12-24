@@ -1,7 +1,7 @@
 ---
 type: claim
-title: GAI in K-12 education offers opportunities to personalize learning, motivate students, improve assessment, and introduce innovative teaching practices
-description: GAI in K-12 education offers opportunities to personalize learning, motivate students, improve assessment, and introduce innovative teaching practices
+title: "A review of 197 publications reports that AI and generative AI could help K-12 schools personalize learning, improve assessment and introduce new teaching practices, but it pools no evidence of learning gains"
+description: "A review of 197 publications reports that AI and generative AI could help K-12 schools personalize learning, improve assessment and introduce new teaching practices, but it pools no evidence of learning gains"
 id: gai-k12-personalization-assessment-opportunities
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# GAI in K-12 education offers opportunities to personalize learning, motivate students, improve assessment, and introduce innovative teaching practices
+# A review of 197 publications reports that AI and generative AI could help K-12 schools personalize learning, improve assessment and introduce new teaching practices, but it pools no evidence of learning gains
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` The review's synthesis of 197 studies indicates GAI offers significant opportunities to personalize learning experiences, motivate students, improve assessment methods, and introduce innovative and immersive teaching practices. [→ Marzano 2025](#marzano-2025)
+`q2 i?` The review's narrative synthesis describes opportunities to personalize learning, motivate students, improve assessment and introduce new teaching practices, alongside concerns about data quality, ethics, dependency on the technology and teacher preparation. [→ Marzano 2025](#marzano-2025)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Marzano, D. (2025). Generative Artificial Intelligence (GAI) in Teaching and Lea
 
 `q2 · i?` · `review · r2`
 
-Systematic review (PRISMA) of 197 studies published 2016–2024 on GAI in K-12 education; the abstract states the review "offers significant opportunities to personalize learning experiences, motivate students, improve assessment methods". Narrative synthesis, no pooled effect sizes reported.
+Systematic review (PRISMA) of 197 publications from 2016–2024 on AI and GAI in K-12 education, 130 of them rated relevant or highly relevant and including reviews and book chapters as well as empirical studies; the abstract states the review "offers significant opportunities to personalize learning experiences, motivate students, improve assessment methods". It is a narrative synthesis with no pooled effect sizes, and it notes that some studies show no significant improvement in student outcomes and that longitudinal studies are lacking.
 
 > "The findings of the review indicate that GAI offers significant opportunities to personalize learning experiences, motivate students, improve assessment methods, and introduce innovative and immersive teaching practices."
 

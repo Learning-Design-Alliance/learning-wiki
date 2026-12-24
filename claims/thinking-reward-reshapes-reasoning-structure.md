@@ -70,4 +70,4 @@ Qualitative analysis of turn-level and sentence-level labeled reasoning traces; 
 - [GRPO pedagogical alignment of a reasoning LLM lowers actual student learning while raising judge-rated helpfulness (a multi-dimensional alignment tax)](grpo-pedagogical-alignment-tax-lowers-learning.md) — related
 - [DTR (Deep-Thinking Ratio) does not predict tutoring quality despite predicting math accuracy](dtr-does-not-predict-tutoring-quality.md) — related
 - [TEI@4 selection shifts thinking-trace mass toward deeper deliberation, raising Schoenfeld Explore share by +10.8pp without changing the model](tei4-selects-deliberation-rich-candidates.md) — related
-- [Prompt style is the largest driver of disability-aware Fit gains, and the Thinking Reward becomes effective only in combination with adaptive prompting](thinking-reward-effective-only-with-adaptive-prompting.md) — related
+- [In tutoring dialogues with simulated students, prompt style was the largest driver of LLM-judged disability-aware Fit, and the Thinking Reward helped only in combination with adaptive prompting](thinking-reward-effective-only-with-adaptive-prompting.md) — related

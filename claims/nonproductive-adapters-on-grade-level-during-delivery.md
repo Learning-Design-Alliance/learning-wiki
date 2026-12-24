@@ -45,6 +45,6 @@ Key finding contrasting nonproductive adapters: they "were more likely to adapt 
 
 
 ## Related Claims
-- [Teachers who made productive adaptations were more likely to consider learning progressions and adapt lessons to below-grade-level content](productive-adapters-consider-progressions-below-grade-level.md) — related
+- [Middle school maths teachers whose lesson adaptations followed learning progressions more often said they had considered the standards or progressions, and more often moved to below-grade-level content, than teachers whose adaptations did not](productive-adapters-consider-progressions-below-grade-level.md) — related
 - [Middle school math teachers are more likely to make productive than nonproductive adaptations to curricula](teachers-more-productive-than-nonproductive-adaptations.md) — related
 - [Teachers used new instructional practices they had learned while delivering the summer programs](summer-programs-teachers-adopted-new-practices.md) — related

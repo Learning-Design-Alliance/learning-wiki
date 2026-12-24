@@ -47,4 +47,4 @@ Comparative coding of facilitator behaviour across data collection methods. The 
 ## Related Claims
 - [Simulation debriefs identified 15 of 20 total themes found by traditional needs assessment methods in a community critical care setting](simulation-debriefs-capture-15-of-20-themes.md) — related
 - [Simulation-specific themes of fidelity and the simulation instructor's multiple roles emerged only in debrief data](simulation-specific-themes-fidelity-facilitator-roles.md) — related
-- [Facilitator role and quality of structured debriefing are critical determinants of nursing students' satisfaction with simulation-based BLS training](simulation-bls-facilitator-debriefing-quality.md) — related
+- [Nursing students in focus groups described supportive facilitation and reflective debriefing as central to their satisfaction with simulation-based BLS training](simulation-bls-facilitator-debriefing-quality.md) — related

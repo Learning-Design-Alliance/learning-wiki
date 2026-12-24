@@ -50,5 +50,5 @@ Quasi-experimental study with an experimental group using AI-based chatbots and 
 - [AIGC-based digital scenario teaching produced larger language-proficiency gains than traditional methods in speech clarity, grammar accuracy and communicative flow](aigc-scenario-teaching-improves-language-proficiency.md) — related
 - [B1 ESL learners using mobile voice-based WhatsApp chat showed greater speaking proficiency gains than a pre-existing group taught traditionally](whatsapp-voice-chat-improves-speaking-proficiency.md) — related
 - [Pictorial aids improve intermediate EFL learners' speaking proficiency compared with traditional instruction](pictorial-aids-improve-efl-speaking-proficiency.md) — related
-- [Cooperative Learning activities improve EFL university students' oral fluency of speaking compared with conventional instruction](cooperative-learning-activities-improve-efl-oral-fluency.md) — related
+- [EFL university students taught through cooperative learning activities for a month scored higher on oral fluency than a control group](cooperative-learning-activities-improve-efl-oral-fluency.md) — related
 - [EFL students using AI-based chatbots improved more in writing than a traditionally taught group, with their post-test scores rising by approximately 15%](chatbot-efl-writing-gains.md) — related

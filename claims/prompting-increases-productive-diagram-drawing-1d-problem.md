@@ -48,7 +48,7 @@ In-class recitation-quiz intervention study with 120 algebra-based introductory 
 ## Related Claims
 - [Students prompted to draw a diagram were more likely to draw productive diagrams than the diagram-only and no-support groups](prompt-increases-productive-diagrams.md) — possibly the same claim (merge candidate)
 - [Neither prompting nor providing a diagram significantly affected performance on the two-dimensional electric force problem](no-intervention-effect-two-dimensional-problem.md) — related
-- [Prompting students to draw a diagram makes them statistically more likely to draw expert-like diagrams than giving no instruction, while providing a pre-drawn diagram leaves many students using an unmodified basic diagram](prompting-diagrams-expert-like-diagram-use.md) — related
+- [On one of two electric force and field problems, students told to draw a diagram drew expert-like diagrams more often than students given no instruction (66% versus 41%), and many students given a basic diagram left it unmodified](prompting-diagrams-expert-like-diagram-use.md) — related
 - [On a two-dimensional electric force problem, there were no statistically significant differences between diagram intervention groups in scores or in expert-like diagram drawing](no-intervention-effect-2d-electric-force-problem.md) — related
 - [Students who drew productive diagrams significantly outperformed students who did not on both electrostatics problems, with large effect sizes](productive-diagram-drawers-outperform.md) — related
 - [Students provided with diagrams performed significantly worse than prompted and no-support students on two electrostatics quiz problems, with large effect sizes](provided-diagrams-worse-electrostatics-quizzes.md) — related

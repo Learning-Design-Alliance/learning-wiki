@@ -45,7 +45,7 @@ Order-impact analysis comparing response distributions via Mann-Whitney U tests.
 
 
 ## Related Claims
-- [Analogical reasoning problems were rated far more difficult than incremental concept learning problems, drawing more questions and time](ana-harder-than-inc.md) — related
+- [In a study of 30 graduate students working with an AI tutor, an analogical reasoning problem was rated harder than an incremental concept learning problem and drew more questions and time](ana-harder-than-inc.md) — related
 - [Multimodal AI responses show no significant impact on problem-solving performance compared with text-only responses](mudoc-no-performance-impact.md) — related
 - [Learners prefer a multimodal document-grounded AI system over a text-only variant for engagement, interest and memorability in problem-solving while learning](mudoc-preferred-engagement-memorability.md) — related
 - [Navigation to source text and images increases perceived trustworthiness of AI responses by enabling verification](mudoc-trustworthiness-navigation.md) — related

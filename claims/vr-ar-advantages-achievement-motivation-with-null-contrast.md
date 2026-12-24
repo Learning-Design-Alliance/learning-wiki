@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Review syntheses: VR/AR most often improved academic achievement and motivation, but sometimes performed no better than conventional technologies"
-description: "Review syntheses: VR/AR most often improved academic achievement and motivation, but sometimes performed no better than conventional technologies"
+title: "A review of 117 K-12 STEM articles found VR/AR benefits reported most often for academic achievement, then motivation, though AR did not always beat conventional technologies such as digital video"
+description: "A review of 117 K-12 STEM articles found VR/AR benefits reported most often for academic achievement, then motivation, though AR did not always beat conventional technologies such as digital video"
 id: vr-ar-advantages-achievement-motivation-with-null-contrast
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-10-16
 evidence_strength: mixed
 newest_evidence: 2025
-source_checked: 2026-12-05
 sources:
   - id: haozhe-jiang-2025
     resource: "https://doi.org/10.1007/s10639-024-13210-z"
@@ -29,15 +28,15 @@ sources:
     rigour: 2
 ---
 
-# Review syntheses: VR/AR most often improved academic achievement and motivation, but sometimes performed no better than conventional technologies
+# A review of 117 K-12 STEM articles found VR/AR benefits reported most often for academic achievement, then motivation, though AR did not always beat conventional technologies such as digital video
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · quant-synthesis `r2` · `q2` · `i3` large
-> **Currency** · newest study 2025 · checked against its sources 2026-12-05 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Across reviewed studies, the largest advantage category was academic achievement (60 studies), followed by motivation (27 studies), cognitive-load reduction (17 studies) and self-efficacy (14 studies), though some studies found no advantage over digital video. [→ Haozhe Jiang 2025](#haozhe-jiang-2025)
-`q2 i3` At least one reviewed study reported a large attention effect of AR-based science learning (d = 1.28), while others found no significant cognitive-load differences versus non-AR conditions. [→ Haozhe Jiang 2025 (2)](#haozhe-jiang-2025-2)
+`q2 i?` Across reviewed studies, the largest advantage category was academic achievement (60 studies), followed by motivation (27 studies), cognitive-load reduction (17 studies) and self-efficacy (14 studies), though at least one study found no achievement difference between AR and digital video. [→ Haozhe Jiang 2025](#haozhe-jiang-2025)
+`q2 i3` At least one reviewed study reported a large attention effect of AR-based science learning (d = 1.28), while findings on cognitive load were mixed: one study found no difference between mobile AR and no AR, and another found a difference in mental effort but not in mental load. [→ Haozhe Jiang 2025 (2)](#haozhe-jiang-2025-2)
 
 ## Evidence
 
@@ -84,7 +83,7 @@ Within the same advantages synthesis, the review cites one reviewed study report
 - [Virtual-reality delirium training increased nurses' empathy and knowledge, with larger empathy gains when VR preceded didactic instruction](vr-delirium-empathy-order-effect.md) — a narrower finding that bears on this claim
 - [Learner motivation and engagement (Kirkpatrick Level 1) were consistently high across technology-enhanced neuroanatomy interventions](tl-neuroanatomy-high-motivation-l1.md) — a narrower finding that bears on this claim
 - [Immersive VR-haptic and ITS modalities are more often associated with objective psychomotor and cognitive gains, while generative AI platforms are more often associated with affective outcomes](ads-modality-domain-patterns.md) — related
-- [Three comparative studies reported superior outcomes for distance simulation over traditional training, involving augmented reality telementoring, remote robotic teaching, and a virtual classroom](distance-simulation-superior-outcomes-three-studies.md) — a narrower finding that bears on this claim
+- [Distance simulation matched on-site training in 29 of 32 studies of technical skills, and three studies using augmented reality telementoring, remote robotic teaching, or a virtual classroom reported superior outcomes](distance-simulation-superior-outcomes-three-studies.md) — a narrower finding that bears on this claim
 - [Across the synthesized corpus, 34 studies reported affective gains while 17 found statistically significant listening or fluency improvements and 21 reported no fluency outcomes](fluency-outcomes-uneven-reporting.md) — related
 - [Immersive and non-immersive VR video formats showed no significant difference in learning success for clinical procedures, though immersive VR was rated more positively](immersive-vs-non-immersive-vr-no-learning-difference.md) — related
 - [Augmented reality increased student engagement but not test performance in anatomical learning](ar-increases-engagement-not-test-performance.md) — a narrower finding that bears on this claim
@@ -92,7 +91,7 @@ Within the same advantages synthesis, the review cites one reviewed study report
 - [Video is the dominant content delivery format in virtual laboratory studies, used in most included studies](video-dominant-content-delivery-virtual-labs.md) — related
 - [Across all modalities, training interventions improved either performance or safety outcomes](training-interventions-improve-performance-or-safety-across-modalities.md) — related
 - [The motivational advantage of VR-based learning over traditional methods narrows over time, suggesting a novelty effect](vr-motivation-novelty-effect.md) — related
-- [An augmented reality bracket navigation system enhanced bracket placement accuracy for novice orthodontists compared with a conventional method](ar-bracket-navigation-enhances-novice-placement-accuracy.md) — related
+- [Novice orthodontists placed brackets more accurately with an augmented reality navigation system than with a conventional method, in one study reported by a scoping review](ar-bracket-navigation-enhances-novice-placement-accuracy.md) — related
 - [VR instruction raises nursing students' academic satisfaction more than control teaching modalities (SMD = 1.14)](vr-raises-nursing-student-satisfaction.md) — a narrower finding that bears on this claim
 - [VR safety training for hazard identification significantly outperforms traditional methods for reinforced concrete and stone cladding tasks](vr-hazard-training-outperforms-traditional-methods.md) — a narrower finding that bears on this claim
 - [VR-based safety training enhances self-efficacy more effectively than traditional lecture-based training](vr-safety-training-enhances-self-efficacy.md) — a narrower finding that bears on this claim

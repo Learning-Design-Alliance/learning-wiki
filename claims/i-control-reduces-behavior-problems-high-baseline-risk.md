@@ -1,7 +1,7 @@
 ---
 type: claim
-title: I Control reduced externalizing and internalizing behavior problems, with significant effects concentrated among students with higher baseline risk
-description: I Control reduced externalizing and internalizing behavior problems, with significant effects concentrated among students with higher baseline risk
+title: "I Control reduced teacher- and student-rated externalizing problems and student-rated internalizing problems, mainly among students with higher baseline risk"
+description: "I Control reduced teacher- and student-rated externalizing problems and student-rated internalizing problems, mainly among students with higher baseline risk"
 id: i-control-reduces-behavior-problems-high-baseline-risk
 status: review
 generated:
@@ -14,38 +14,38 @@ sources:
     resource: "https://doi.org/10.1177/1063426616661702"
     title: "Stephen W. Smith, Ann P. Daunic, James Algina, Donna L. Pitts, Kristen L. Merrill, Michelle M. Cumming, and Courtney Allen. (2017). Self-Regulation for Students With Emotional and Behavioral Disorders: Preliminary Effects of the I Control Curriculum. Journal of Emotional and Behavioral Disorders. https://doi.org/10.1177/1063426616661702"
     author: Stephen W. Smith, Ann P. Daunic, James Algina, Donna L. Pitts, Kristen L. Merrill, Michelle M. Cumming, and Courtney Allen
-    q: 2
-    i: "?"
+    q: 3
+    i: 2
     kind: causal
     rigour: 2
   - id: smith-et-al-2017-2
     resource: "https://doi.org/10.1177/1063426616661702"
     title: "Stephen W. Smith, Ann P. Daunic, James Algina, Donna L. Pitts, Kristen L. Merrill, Michelle M. Cumming, and Courtney Allen. (2017). Self-Regulation for Students With Emotional and Behavioral Disorders: Preliminary Effects of the I Control Curriculum. Journal of Emotional and Behavioral Disorders. https://doi.org/10.1177/1063426616661702"
     author: Stephen W. Smith, Ann P. Daunic, James Algina, Donna L. Pitts, Kristen L. Merrill, Michelle M. Cumming, and Courtney Allen
-    q: 2
-    i: "?"
+    q: 3
+    i: 2
     kind: causal
     rigour: 2
   - id: smith-et-al-2017-3
     resource: "https://doi.org/10.1177/1063426616661702"
     title: "Stephen W. Smith, Ann P. Daunic, James Algina, Donna L. Pitts, Kristen L. Merrill, Michelle M. Cumming, and Courtney Allen. (2017). Self-Regulation for Students With Emotional and Behavioral Disorders: Preliminary Effects of the I Control Curriculum. Journal of Emotional and Behavioral Disorders. https://doi.org/10.1177/1063426616661702"
     author: Stephen W. Smith, Ann P. Daunic, James Algina, Donna L. Pitts, Kristen L. Merrill, Michelle M. Cumming, and Courtney Allen
-    q: 2
-    i: "?"
+    q: 3
+    i: 2
     kind: causal
     rigour: 2
 ---
 
-# I Control reduced externalizing and internalizing behavior problems, with significant effects concentrated among students with higher baseline risk
+# I Control reduced teacher- and student-rated externalizing problems and student-rated internalizing problems, mainly among students with higher baseline risk
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (3 entries) · causal `r2` · `q2`
+> **Evidence** · 1 study (3 entries) · causal `r2` · `q3` · `i2` medium
 > **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Teacher-reported externalizing problems (TRF) differed significantly from controls at high baseline risk (ES = −.63). [→ Smith et al. 2017](#smith-et-al-2017)
-`q2 i?` Student-reported externalizing (ES = −.70) and internalizing (ES = −.57 at high risk) problems on the YSR favored I Control at higher baseline risk. [→ Smith et al. 2017 (2)](#smith-et-al-2017-2)
-`q2 i?` SSiS Problem Behavior effects appeared only for students with the most significant pretest risk (ES = −.50), and no significant findings emerged for the SSiS Social Skills domain. [→ Smith et al. 2017 (3)](#smith-et-al-2017-3)
+`q3 i2` Teacher-reported externalizing problems (TRF) differed significantly from controls at high baseline risk (ES = −.63). [→ Smith et al. 2017](#smith-et-al-2017)
+`q3 i2` Student-reported externalizing (ES = −.70) and internalizing (ES = −.57 at high risk) problems on the YSR favored I Control at higher baseline risk. [→ Smith et al. 2017 (2)](#smith-et-al-2017-2)
+`q3 i2` SSiS Problem Behavior effects appeared only for students with the most significant pretest risk (ES = −.50), and no significant findings emerged for the SSiS Social Skills domain. [→ Smith et al. 2017 (3)](#smith-et-al-2017-3)
 
 ## Evidence
 
@@ -53,9 +53,9 @@ sources:
 
 Stephen W. Smith, Ann P. Daunic, James Algina, Donna L. Pitts, Kristen L. Merrill, Michelle M. Cumming, and Courtney Allen. (2017). Self-Regulation for Students With Emotional and Behavioral Disorders: Preliminary Effects of the I Control Curriculum. Journal of Emotional and Behavioral Disorders. https://doi.org/10.1177/1063426616661702
 
-`q2 · i?` · `causal · r2`
+`q3 · i2` · `causal · r2`
 
-Teacher-report outcome from the Mplus pre–post pilot analysis of 152 students; the TRF Externalizing Covariate × Treatment interaction was significant, with the simple effect significant only at high baseline risk.
+Pilot trial in which 17 teachers of self-contained classes were randomly assigned to I Control or usual practice (152 consented students; more were lost from the I Control group than from the control group). On this teacher-report outcome, the TRF Externalizing Covariate × Treatment interaction was significant, with the simple effect significant only at high baseline risk.
 
 > "For Externalizing Problems measured by the TRF, the effect of I Control was larger for participants with higher (worse) covariate scores, and the simple effect was significant at the high covariate score (z = −3.17 p = .001, ES = −.63)."
 
@@ -63,9 +63,9 @@ Teacher-report outcome from the Mplus pre–post pilot analysis of 152 students;
 
 Stephen W. Smith, Ann P. Daunic, James Algina, Donna L. Pitts, Kristen L. Merrill, Michelle M. Cumming, and Courtney Allen. (2017). Self-Regulation for Students With Emotional and Behavioral Disorders: Preliminary Effects of the I Control Curriculum. Journal of Emotional and Behavioral Disorders. https://doi.org/10.1177/1063426616661702
 
-`q2 · i?` · `causal · r2`
+`q3 · i2` · `causal · r2`
 
-Student self-report YSR Externalizing in the same pilot analysis: the effect favored I Control only at high baseline risk; at the grand covariate mean and low covariate values the simple effects were not significant.
+Student self-report YSR Externalizing in the same pilot analysis: the effect favored I Control only at high baseline risk; at the grand covariate mean and low covariate values the simple effects were not significant. For self-reported Internalizing, the effect was significant at moderate (ES = −.22) and high (ES = −.57) baseline risk; teacher-rated Internalizing on the TRF showed no significant effect.
 
 > "For Externalizing, the simple effect test was significant when the covariate score was high (z = −2.58, p = .005, ES = −.70) but not when the covariate score was equal to the GCM (ES = −.17) or was low (ES = .37)."
 
@@ -73,7 +73,7 @@ Student self-report YSR Externalizing in the same pilot analysis: the effect fav
 
 Stephen W. Smith, Ann P. Daunic, James Algina, Donna L. Pitts, Kristen L. Merrill, Michelle M. Cumming, and Courtney Allen. (2017). Self-Regulation for Students With Emotional and Behavioral Disorders: Preliminary Effects of the I Control Curriculum. Journal of Emotional and Behavioral Disorders. https://doi.org/10.1177/1063426616661702
 
-`q2 · i?` · `causal · r2`
+`q3 · i2` · `causal · r2`
 
 Teacher-reported SSiS Problem Behavior in the same pilot analysis: the effect was significant only at high baseline risk. The article reports no significant findings for the SSiS Social Skills domain.
 

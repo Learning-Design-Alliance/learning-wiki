@@ -17,7 +17,7 @@ sources:
 # Embed the intrinsically integrated game within a lesson with complementary learning activities to foster comprehension and transfer
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (4 for) · 2 studies (2 design), `q2`–`q3` · 2 of 2 report an effect size · 4 claims rest on one study
+> **Evidence** · 4 claims (4 for) · 2 studies (2 design), `q1` · 2 of 2 report an effect size · 4 claims rest on one study
 
 ## Description
 Because transfer from Newton's Race was limited to situations closely resembling the game, the authors recommend that "it is important to embed the game in the curriculum to improve comprehension and transfer." In such a lesson the game plays a central role and other learning activities complement the game; the lesson fits best at the lower classes of secondary education, where students start with Newtonian mechanics. The authors also suggest the counterintuitive steering could be addressed in an additional learning activity such as a classroom discussion.
@@ -38,9 +38,9 @@ Because transfer from Newton's Race was limited to situations closely resembling
 
 ## Claims
 
-- [Knowledge gained in Newton's Race transfers only to situations closely resembling the game environment, not to different situations](../claims/newtons-race-transfer-limited-to-game-like-situations.md) [+M]
-- [Embedding the intrinsically integrated game Newton's Race in a lesson produced a large significant learning gain on game-related force and motion questions](../claims/embedded-newtons-race-lesson-large-learning-gain.md) [+M]
-- [After the embedded-game lesson, students applied force and motion knowledge to transfer situations as successfully as to game-related situations](../claims/embedded-game-lesson-transfer-matches-game-related-performance.md) [+M]
+- [After playing Newton's Race, players scored lower on questions about different situations than on paired questions about game-like situations](../claims/newtons-race-transfer-limited-to-game-like-situations.md) [+W]
+- [Ninth graders scored much higher on game-related force and motion questions after a lesson built around the game Newton's Race than before it](../claims/embedded-newtons-race-lesson-large-learning-gain.md) [+W]
+- [After a lesson built around the game Newton's Race, students' scores on transfer questions did not differ significantly from their scores on matched game-related questions](../claims/embedded-game-lesson-transfer-matches-game-related-performance.md) [+W]
 - [Fifteen minutes of playing Newton's Race produces a small but statistically significant improvement in children's conceptual understanding of Newtonian mechanics](../claims/newtons-race-small-significant-learning-effect.md) [+W]
 
 ## Related Strategies

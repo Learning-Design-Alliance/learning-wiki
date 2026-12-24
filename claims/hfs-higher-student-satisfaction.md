@@ -46,4 +46,4 @@ Satisfaction was rated on a 5-point Likert scale after the teaching sessions; Ta
 
 ## Related Claims
 - [HF simulation shows no significant benefit for satisfaction, confidence, or teamwork behaviors, and no long-term knowledge retention benefit](hf-simulation-null-secondary-outcomes.md) — reports the opposite
-- [High-fidelity simulation training produced larger immediate MCQ knowledge gains than interactive video-case training for acute asthma management in final-year medical students](hfs-larger-mcq-gains-than-ivc-acute-asthma.md) — related
+- [Final-year medical students' immediate MCQ scores on acute asthma were close after high-fidelity simulation and interactive video-case training (14.5 vs 13.9 out of 20)](hfs-larger-mcq-gains-than-ivc-acute-asthma.md) — related

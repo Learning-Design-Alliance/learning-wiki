@@ -43,7 +43,7 @@ Questionnaire with five-point Likert scales and open-text feedback in both user-
 > "Overall, students view these models as useful for learning but requiring critical use (RQ4)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The Results text says about 80% of Groups 1 and 2 were unchanged in the IVDA course, but Table 5 prints 60% for Group 2.
 
 ## Related Claims
 - [In a two-lecture user study, linear mixed models find no statistically significant effect of GPT-generated output on student MCQ performance, with a tendency toward a group-by-attempt interaction for IVDA](no-significant-lmm-effect-of-gpt-output-on-student-scores.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: None of the three scaffolds showed a significant main effect on fraction knowledge across the whole sample
-description: None of the three scaffolds showed a significant main effect on fraction knowledge across the whole sample
+title: "None of the three scaffolds showed a significant main effect on students' fraction knowledge"
+description: "None of the three scaffolds showed a significant main effect on students' fraction knowledge"
 id: no-main-effects-of-scaffolds
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# None of the three scaffolds showed a significant main effect on fraction knowledge across the whole sample
+# None of the three scaffolds showed a significant main effect on students' fraction knowledge
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
@@ -37,7 +37,7 @@ Bach, K. M., Reinhold, F., & Hofer, S. I. (2025). Unlocking math potential in st
 
 `q3 · i?` · `causal · r2`
 
-In the linear mixed model on log-transformed post-test fractions knowledge (N = 321), all three scaffold main effects were non-significant; the article prints no effect size for these null tests, so impact is coded i? (no magnitude reported; not a null effect). Equivalence was not tested.
+In the linear mixed model on log-transformed post-test fractions knowledge (final sample 321 students), all three scaffold main effects were non-significant (p = .912, .090 and .558). The model takes the favorable profile, the academic-track school and the control group as baselines, so these terms describe students in that baseline group rather than an average over all students. The article prints no standardized mean difference for them, so impact is coded i?. Equivalence was not tested.
 
 > "The effects for neither of theinterventions (explanatory feedback, adaptive task difﬁculty, dynamic visualizations) were signiﬁcant."
 

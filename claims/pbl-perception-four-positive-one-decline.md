@@ -52,7 +52,7 @@ Perception data came from "a 50-item perception questionnaire" in which the same
 ## Related Claims
 - [Nautical cadets' learning-outcome scores rose significantly from pre-test to post-test after contextualized PBL in spherical trigonometry, in a one-group pre-post study](pbl-spherical-trigonometry-outcome-increase.md) — related
 - [In a quasi-experiment with navigation cadets taught with a diversified set of course materials, professional motivation was reported to grow more than cognitive and activity-based criteria](motivation-outpaces-cognitive-activity-criteria-diversified-emc.md) — related
-- [Problem-based learning shows null or negative effects on basic knowledge acquisition but positive effects on conceptual understanding and transfer relative to direct instruction](pbl-null-basic-knowledge-positive-transfer.md) — related
+- [Problem-based learning tends to help students apply and explain knowledge more than lectures do, while its effect on basic knowledge ranges from none or negative to positive across studies](pbl-null-basic-knowledge-positive-transfer.md) — related
 - [Research on PBL covers flexible knowledge, problem-solving, and SDL skills but little on collaboration and motivation](pbl-evidence-uneven-across-goals.md) — related
 - [Questionnaire surveys favor PBL over LBL for theoretical knowledge mastery, clinical diagnostic thinking, teamwork, problem solving, document consultation, learning interest, and learning efficiency](pbl-questionnaire-advantages-chinese-srt.md) — related
 - [Experimental-group post-test descriptive scores on conceptual understanding exceeded control-group scores](bbl-polyhedron-descriptive-means-higher.md) — related

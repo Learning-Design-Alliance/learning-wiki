@@ -65,7 +65,7 @@ From the findings section on local teachers' efforts, based on informal student 
 
 ## Related Claims
 - [LSRC enabled rural students to access high-quality educational resources equally, but its effectiveness depended on local teacher mediation](lsrc-equal-access-dependent-on-local-teachers.md) — related
-- [AI tools positively affected student engagement and enabled real-time lesson adjustments based on student feedback](ai-tools-boost-engagement-real-time-adjustment.md) — related
+- [Teachers trying AI tools reported that students were more engaged and that student feedback let them adjust lessons in real time](ai-tools-boost-engagement-real-time-adjustment.md) — related
 - [Teacher roles vary by orchestration type, with content-related and ethical roles prominent when the teacher intervenes in AI-generated feedback, and a knowledge-transmitter role emerging in explain-the-screen](teacher-roles-vary-by-orchestration-type.md) — related
 - [Showing online video live in the lecture via a web interface enables in-class introduction and discussion but carries risks of technical failure, slow streaming, poor visibility, distraction and awkward seeking](web-interface-video-in-lecture-risks.md) — related
 - [In observed LSRC scenarios, collaboration between remote and local stakeholders was very limited and often formalistic, with most actual interaction happening between local teachers and local students](lsrc-limited-remote-local-collaboration.md) — related

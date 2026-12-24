@@ -70,6 +70,6 @@ Secondary comparison of solution step counts for problems where the targeted dis
 - [Cognitive modeling of exact student responses is hardest for multi-select problems and rare-error answers, with select-all accuracy of only 12-15% and cognitive accuracy dropping to as low as 3.7% when answers are incorrect](cognitive-modeling-by-problem-type.md) — related
 - [Higher-struggling-level problems elicit more diverse but less student-like LLM-generated errors](higher-struggling-problems-elicit-more-diverse-less-student-like-errors.md) — related
 - [LLMs predict common distractors above chance but fall 15 percentage points below chance at predicting which errors students rarely select](llm-distractor-prediction-asymmetry.md) — related
-- [Simulated student reasoning shifted teachers from task-solvers to teacher-reasoners who interpreted misconceptions as student logic](simulated-student-reasoning-pck-rehearsal.md) — related
+- [Teachers in AI-guided professional development said that responding to simulated student errors moved them from solving the task to reasoning about the logic behind a student's mistake](simulated-student-reasoning-pck-rehearsal.md) — related
 - [Behavioral similarity between LLMs and learners does not guarantee mechanistic similarity](llm-behavioral-similarity-not-mechanistic-similarity.md) — related
 - [In a simulated educational context, LLM accuracy rises when the student mentions the correct answer and degrades when the student mentions an incorrect answer](llm-accuracy-shifts-when-students-mention-answers.md) — related

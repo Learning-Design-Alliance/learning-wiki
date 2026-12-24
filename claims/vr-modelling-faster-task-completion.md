@@ -48,7 +48,7 @@ Time consumption was recorded during the comparative bottle-modelling task betwe
 ## Related Claims
 - [Perceived usability was significantly higher for conventional 3D software than for the VR-based modelling tool](conventional-3d-software-higher-usability-than-vr.md) — related
 - [Engagement did not differ significantly between conventional 3D software and VR-based 3D modelling](no-engagement-difference-conventional-vs-vr-modelling.md) — related
-- [Nurses trained with NIVR simulation completed the six OSCE tasks significantly faster than conventionally trained nurses](nivr-training-faster-total-task-completion.md) — related
+- [Nurses trained with NIVR simulation completed six OSCE tasks in less total time than conventionally trained nurses, with significant gains on two of the six tasks and no difference in scores](nivr-training-faster-total-task-completion.md) — related
 - [Novice surgeons completed temporal bone anatomy tasks significantly faster in VR than in cross-sectional PACS viewing](novices-faster-tb-anatomy-tasks-vr-than-pacs.md) — related
 - [Students' acceptance rating was significantly higher for the VR-based modelling tool than for conventional 3D software](vr-modelling-higher-acceptance-rating.md) — related
 - [Industrial design students enjoyed VR-based 3D modelling significantly more than conventional 3D modelling software](vr-3d-modelling-higher-enjoyment.md) — related

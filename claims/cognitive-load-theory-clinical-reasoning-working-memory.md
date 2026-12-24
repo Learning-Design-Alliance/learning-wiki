@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Cognitive load theory explains how clinical reasoning learning manages working memory capacity
-description: Cognitive load theory explains how clinical reasoning learning manages working memory capacity
+title: "Cognitive load theory implies that clinical teachers should check students' existing knowledge and limit extraneous load when teaching clinical reasoning (a scoping review's argument, not a test)"
+description: "Cognitive load theory implies that clinical teachers should check students' existing knowledge and limit extraneous load when teaching clinical reasoning (a scoping review's argument, not a test)"
 id: cognitive-load-theory-clinical-reasoning-working-memory
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-10-31
 evidence_strength: moderate
 newest_evidence: 2025
-source_checked: 2026-12-05
 sources:
   - id: cahyaningrum-yeny-dyah-2025
     resource: "https://doi.org/10.3946/kjme.2025.333"
@@ -21,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Cognitive load theory explains how clinical reasoning learning manages working memory capacity
+# Cognitive load theory implies that clinical teachers should check students' existing knowledge and limit extraneous load when teaching clinical reasoning (a scoping review's argument, not a test)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
-> **Currency** · newest study 2025 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Cognitive load theory addresses intrinsic, extraneous, and germane load during learning, aiming to reduce extraneous load and utilize working memory capacity efficiently. [→ Cahyaningrum Yeny Dyah 2025](#cahyaningrum-yeny-dyah-2025)
+`q2 i?` Drawing on cognitive load theory, the review advises clinical teachers to reduce extraneous load, use working memory capacity efficiently, and assess students' existing knowledge before giving clinical practice knowledge. [→ Cahyaningrum Yeny Dyah 2025](#cahyaningrum-yeny-dyah-2025)
 
 ## Evidence
 
@@ -38,7 +37,7 @@ Cahyaningrum Yeny Dyah, Suhoyo Yoyo, Rahayu Gandes Retno. (2025). Facilitating c
 
 `q2 · i?` · `review · r2`
 
-The review applies cognitive load theory to clinical reasoning facilitation, stating that "Cognitive load theory (CLT) addresses intrinsic, extraneous, and germane load in the memory system during the learning process." Prior knowledge is processed through chunking into long-term memory.
+The review applies cognitive load theory to clinical reasoning facilitation, stating that "Cognitive load theory (CLT) addresses intrinsic, extraneous, and germane load in the memory system during the learning process." It says learning with clinical cases activates limited working memory, where chunking helps move information into long-term memory, and that teachers should therefore assess existing knowledge first. This is the authors' argument from cited theory; the review reports no test of it.
 
 > "Cognitive load theory (CLT) addresses intrinsic, extraneous, and germane load in the memory system during the learning process, aiming to reduce extraneous load and utilize working memory capacity efficiently to enhance learning"
 

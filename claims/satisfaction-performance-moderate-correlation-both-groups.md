@@ -46,7 +46,7 @@ Pearson correlation analysis within each quasi-experimental group, reported in R
 
 ## Related Claims
 - [Parental self-efficacy is positively associated with family satisfaction among student parents, both directly and indirectly through school-family balance](parental-self-efficacy-predicts-family-satisfaction-student-parents.md) — related
-- [End-of-rotation OSCE total score correlated moderately with FCB-CHOPS (r = 0.61) and mini-CEX (r = 0.48), indicating overlapping but non-identical constructs](osce-correlates-fcb-chops-mini-cex.md) — related
+- [In one small radiation oncology cohort, end-of-rotation OSCE scores correlated moderately with workplace-based plan-review (FCB-CHOPS, r = 0.61) and mini-CEX (r = 0.48) scores](osce-correlates-fcb-chops-mini-cex.md) — related
 - [Students who received VR-supplemented LP training report higher interest in LP and higher training satisfaction than conventionally trained students](vr-training-higher-interest-and-satisfaction.md) — related
 - [Gender differences in satisfaction were not statistically significant in either curriculum group](satisfaction-gender-differences-nonsignificant-both-groups.md) — related
 - [Total academic performance favored the blended AI-integrated curriculum group but the difference was not statistically significant](total-performance-nonsignificant-trend-blended-ai-curriculum.md) — related

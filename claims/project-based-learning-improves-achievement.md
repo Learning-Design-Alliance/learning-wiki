@@ -4,10 +4,10 @@ title: Project-based learning improves achievement
 status: review
 generated:
   by: claude/unspecified
-  at: 2026-09-25
+  at: 2026-12-24
 id: project-based-learning-improves-achievement
 evidence_strength: undetermined
-newest_evidence: 2019
+newest_evidence: 2021
 sources:
   - id: chen-yang-2019
     resource: "https://doi.org/10.1016/j.edurev.2018.11.001"
@@ -18,19 +18,39 @@ sources:
     n: 12,585 students (189 schools, 9 countries; 46 effect sizes)
     kind: quant-synthesis
     rigour: "?"
+  - id: saavedra-et-al-2021
+    resource: "https://eric.ed.gov/?id=ED616435"
+    title: "Saavedra, A. R., Liu, Y., Haderlein, S. K., Rapaport, A., Garland, M., Hoepfner, D., Morgan, K. L., & Hu, A. (2021). Knowledge in Action Efficacy Study Over Two Years. University of Southern California, Center for Economic and Social Research. [https://eric.ed.gov/?id=ED616435](https://eric.ed.gov/?id=ED616435)"
+    author: "Saavedra, A. R., Liu, Y., Haderlein, S. K., Rapaport, A., Garland, M., Hoepfner, D., Morgan, K. L., & Hu, A."
+    q: 4
+    i: 1
+    n: 3,645 students in 68 schools
+    kind: causal
+    rigour: 2
+  - id: menzies-et-al-2016
+    resource: "https://eric.ed.gov/?id=ED581257"
+    title: "Menzies, V., Hewitt, C., Kokotsaki, D., Collyer, C., & Wiggins, A. (2016). Project Based Learning: Evaluation Report and Executive Summary. Education Endowment Foundation. [https://eric.ed.gov/?id=ED581257](https://eric.ed.gov/?id=ED581257)"
+    author: "Menzies, V., Hewitt, C., Kokotsaki, D., Collyer, C., & Wiggins, A."
+    q: 3
+    i: 0
+    n: 2,784 pupils from 24 randomised schools
+    kind: causal
+    rigour: 1
 ---
 
 # Project-based learning improves achievement
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · quant-synthesis `r?` · `q4` · `i2` medium · n=12,585 students (189 schools, 9 countries; 46 effect sizes)
-> **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
+> **Evidence** · 3 studies · 2 causal `r1`–`r2`, 1 quant-synthesis `r?` · `q3`–`q4` · `i0`–`i2`
+> **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 
 Scope: sustained, inquiry-driven work organized around a driving question or authentic problem, culminating in a product or performance — distinct from short end-of-unit activities labeled "projects." The claim concerns *measured achievement*, not engagement or motivation alone.
 
 ## Subclaims
 
 `q4 i2` A meta-analysis of 30 journal articles (46 effect sizes, 12,585 students, 189 schools, nine countries) finds project-based learning produces a medium-to-large positive effect on academic achievement relative to traditional instruction, moderated by subject area, school location, instructional hours and IT support. [→ Chen Yang 2019](#chen-yang-2019)
+`q4 i1` A project-based version of two Advanced Placement courses raised the share of students earning a qualifying examination score after one year, in a school-randomised trial with uneven loss of schools. [→ Saavedra et al. 2021](#saavedra-et-al-2021)
+`q3 i0` A year of cross-subject projects had no reliable effect on Year 7 pupils' literacy in an English school-randomised trial that lost many of its intervention pupils. [→ Menzies et al. 2016](#menzies-et-al-2016)
 
 ## Evidence
 
@@ -42,15 +62,40 @@ Chen, C.-H., & Yang, Y.-C. (2019). Revisiting the effects of project-based learn
 
 Meta-analysis comparing project-based learning against traditional, teacher-led instruction on measured academic achievement, synthesizing 46 effect-size comparisons drawn from 30 journal articles published 1998–2017. The overall weighted mean effect size was d+ = 0.71 favoring project-based learning. The effect was moderated by subject area, school location, hours of instruction, and information-technology support, but not by educational stage or small-group size.
 
+### Saavedra et al. 2021
+
+Saavedra, A. R., Liu, Y., Haderlein, S. K., Rapaport, A., Garland, M., Hoepfner, D., Morgan, K. L., & Hu, A. (2021). Knowledge in Action Efficacy Study Over Two Years. University of Southern California, Center for Economic and Social Research. [https://eric.ed.gov/?id=ED616435](https://eric.ed.gov/?id=ED616435)
+
+`q4 · pre-registered school-randomised trial` · `i1 · small effect, ES = 0.264` · `n=3,645 students in 68 schools` · `causal · r2`
+
+In five large United States districts, 74 schools were randomly assigned to teach Advanced Placement government or environmental science through a project-based curriculum with training for teachers, or to teach as usual. After one year, 3,645 students in 68 schools were analysed on the end-of-course national examinations. Students in project-based classes were more likely to earn a qualifying score (ES = 0.264, p = 0.016), and total scores were higher in the four districts that supplied them (ES = 0.192). The gains appeared only after adjusting for differences between the groups at the start. More treatment schools than control schools left the study.
+
+> "In covariate-adjusted models (Table 2), students of KIA teachers significantly outperformed students of control teachers on their May 2017 APES and APGOV exams, as measured by several indicators of AP performance."
+
+### Menzies et al. 2016
+
+Menzies, V., Hewitt, C., Kokotsaki, D., Collyer, C., & Wiggins, A. (2016). Project Based Learning: Evaluation Report and Executive Summary. Education Endowment Foundation. [https://eric.ed.gov/?id=ED581257](https://eric.ed.gov/?id=ED581257)
+
+`q3 · school-randomised trial with high attrition` · `i0 · no reliable effect, ES = -0.13` · `n=2,784 pupils from 24 randomised schools` · `causal · r1`
+
+In England, 24 secondary schools were randomly assigned to teach Year 7 pupils through cross-subject projects for a year, for 20% to 50% of the timetable, or to teach as usual. The analysis used 2,784 pupils and a standardised English test. Pupils in project schools did not score reliably differently (effect size −0.13, 95% CI −0.31 to 0.05). Among pupils eligible for free school meals the result favoured usual teaching (−0.24). The authors rate the findings as having low security, because 47% of intervention pupils and 16% of control pupils were not in the final analysis.
+
+> "Adopting PBL had no clear impact on either literacy (as measured by the Progress in English assessment) or student engagement with school and learning."
+
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does a real-world purpose (a project, a community need, a live event) improve learning beyond the product?* This table gathers the studies behind this claim and the 2 narrower claims that bear on it: **3 distinct studies** (1 quant-synthesis, 1 review, 1 qualitative), `q2`–`q4`, 1 of 3 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does a real-world purpose (a project, a community need, a live event) improve learning beyond the product?* This table gathers the studies behind this claim and the 2 narrower claims that bear on it: **8 distinct studies** (4 causal, 2 quant-synthesis, 1 review, 1 qualitative), `q2`–`q4`, 5 of 8 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [Chen Yang 2019](https://doi.org/10.1016/j.edurev.2018.11.001) | q4 · quant-synthesis · r? | i2 · medium effect, d+=0.71 | this claim |
-| [Naval 2022](https://doi.org/10.3390/educsci12040240) | q2 · review · r2 | i? | [Service-learning within integrated projects is associated with improvements in students' s](service-learning-improves-civic-and-personal-outcomes.md) (supports) |
+| Saavedra et al. 2021 | q4 · causal · r2 | i1 · small effect, ES = 0.264 | this claim |
+| Menzies et al. 2016 | q3 · causal · r1 | i0 · no reliable effect, ES = -0.13 | this claim |
+| [Naval 2022](https://doi.org/10.3390/educsci12040240) | q2 · review · r2 | i? | [Service-learning is reported to improve students' self-efficacy, self-esteem and social re](service-learning-improves-civic-and-personal-outcomes.md) (supports) |
+| [Filges et al. 2022](https://doi.org/10.1002/cl2.1210) | q3 · quant-synthesis · r2 | i0 · pooled difference in self-esteem 0.13, not reliable | [Service-learning is reported to improve students' self-efficacy, self-esteem and social re](service-learning-improves-civic-and-personal-outcomes.md) (supports) |
+| [Rimm-Kaufman et al. 2021](https://doi.org/10.1016/j.appdev.2020.101236) | q3 · causal · r2 | i0 · d = 0.19 before adjustment, not reliable after it | [Service-learning is reported to improve students' self-efficacy, self-esteem and social re](service-learning-improves-civic-and-personal-outcomes.md) (supports) |
+| [Brozmanová Gregorová et al. 2024](https://doi.org/10.37333/001c.127553) | q2 · causal · r1 | i? | [Service-learning is reported to improve students' self-efficacy, self-esteem and social re](service-learning-improves-civic-and-personal-outcomes.md) (supports) |
 | [Miller & Li 2026](https://doi.org/10.1080/10508406.2025.2557896) | q2 · qualitative · r2 | i? | [Spontaneous responsiveness to real-world events in PBL can deepen student-directed inquiry](spontaneous-authenticity-in-pbl-deepens-student-directed-inquiry.md) (qualifies) |
 <!-- synthesis:end -->
 
@@ -69,6 +114,8 @@ Meta-analysis comparing project-based learning against traditional, teacher-led 
 **Boundary conditions and open questions.** PBL is time-intensive relative to expository formats; whether it improves *measured achievement* (as opposed to engagement, transfer, or 21st-century skills) — and for which subjects, grade levels, and outcome measures — remains the central open question this page must resolve with evidence. Comparisons with adjacent formats such as [case-based learning](../claims/case-based-learning-improves-exam-performance.md) and [active learning](../claims/active-learning-improves-exam-performance.md) may help locate where PBL adds value beyond generic activity. Content coverage is a further trade-off: time spent on projects may displace coverage of other tested material, so achievement effects may be outcome-measure-dependent.
 
 **Mechanisms to test.** Plausible routes from project work to achievement include [activation](../claims/activation-improves-learning.md) of prior knowledge at project launch, [assessment for learning](../claims/assessment-for-learning-improves-achievement.md) through iterative critique and revision cycles, and [authentic audiences](../claims/authentic-audiences-improve-student-work.md) raising the quality of student work. None of these has been demonstrated as the operative mechanism for achievement gains specifically; they are hypotheses for future evidence entries, not established findings.
+
+The two school-randomised trials found much less than the pooled average of 0.71. In the trial with a gain, the projects were built around the content of the examination students then sat. In the trial without one, cross-subject projects were judged by a general literacy test that they did not teach directly. Both trials lost schools unevenly, the English one severely, so neither settles the question.
 
 ## Related Claims
 
@@ -91,7 +138,10 @@ Meta-analysis comparing project-based learning against traditional, teacher-led 
 - [In one study, scores on a self-directed learning readiness questionnaire rose over a PBL course in groups of three and six and fell in groups of nine](tutorial-group-size-moderates-sdl.md) — related
 - [Success in PBL requires students to set goals, monitor, reflect, and sustain motivation across the whole project, yet many students do not do these processes naturally](pbl-success-requires-srl-processes-not-natural.md) — related
 - [Instructional designers employ teaching activities such as self-reflection, authentic learning, and collaborative work to foster dispositions, but application is inconsistent](teaching-activities-foster-dispositions.md) — related
-- [Student feedback on the open-ended term projects raised concerns about time demands and scope](student-feedback-am-course-scope-concerns.md) — a narrower finding that bears on this claim
+- [Some students in an additive manufacturing course expressed concern about the time demands and scope of its open-ended term projects](student-feedback-am-course-scope-concerns.md) — a narrower finding that bears on this claim
 - [A meta-analysis cited by the review reports PBL has a medium to large positive effect on students' academic achievement compared with traditional teaching](pbl-academic-achievement-medium-large-effect.md) — possibly the same claim (merge candidate)
 - [Effects of active methodologies are design-dependent, with stronger gains under authentic tasks, explicit scaffolding, and aligned assessment, and a documented risk of cognitive overload](active-methodologies-design-dependent-effects.md) — related
 - [Meta-analytic evidence indicates project-based learning improves achievement, attitudes, and thinking skills, with effects conditional on design factors](pbl-meta-analytic-gains-conditional.md) — a broader claim this one bears on
+- [A year of Learning through REAL Projects had no clear impact on Year 7 pupils' literacy attainment](pbl-real-projects-no-literacy-impact.md) — the English school-randomised trial, no literacy gain
+- [The trial found a statistically significant negative literacy impact for FSM-eligible pupils, treated with caution](pbl-negative-fsm-literacy-impact.md) — the same trial, pupils eligible for free school meals
+- [Thai Grade 9 students learning IoT with project-based learning significantly outperformed students in conventional teaching](pjbl-outperforms-conventional-teaching-iot-achievement.md) — one Thai class comparison, same direction

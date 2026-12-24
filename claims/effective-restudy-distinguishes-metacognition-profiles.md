@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Effective restudy selection is the metacognitive skill that most distinguishes children's profiles"
-description: "Effective restudy selection is the metacognitive skill that most distinguishes children's profiles"
+title: "How effectively children choose what to restudy appears to be the most pronounced difference between their metacognition profiles"
+description: "How effectively children choose what to restudy appears to be the most pronounced difference between their metacognition profiles"
 id: effective-restudy-distinguishes-metacognition-profiles
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-10-19
 evidence_strength: moderate
 newest_evidence: 2024
-source_checked: 2026-12-06
 sources:
   - id: mariëtte-van-loon-2024
     resource: "https://doi.org/10.1007/s11409-024-09400-2"
@@ -21,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Effective restudy selection is the metacognitive skill that most distinguishes children's profiles
+# How effectively children choose what to restudy appears to be the most pronounced difference between their metacognition profiles
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q2`
-> **Currency** · newest study 2024 · checked against its sources 2026-12-06 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` The most pronounced difference between profiles was the extent to which children made effective restudy selections, with low-metacognition profiles often selecting almost nothing for restudy. [→ Mariëtte van Loon 2024](#mariette-van-loon-2024)
+`q2 i?` The most pronounced difference between profiles seemed to be the extent to which children made effective restudy selections, with low-metacognition profiles often selecting almost nothing for restudy. [→ Mariëtte van Loon 2024](#mariette-van-loon-2024)
 
 ## Evidence
 
@@ -38,7 +37,7 @@ Mariëtte van Loon, Claudia M. Roebers. (2024). Development of metacognitive mon
 
 `q2 · i?` · `associational · r2`
 
-Authors' interpretation across the profile solutions: deficient profiles (e.g., at-risk and ineffective restudy profiles, with effective restudy means of 0.00) contrasted with high-metacognition profiles characterized by highly effective restudy selections. The authors note that in self-regulated learning settings such strategic decisions would most likely lead to improved learning scores.
+Authors' interpretation across the profile solutions: deficient profiles (e.g., at-risk and ineffective restudy profiles, with effective restudy means of 0.00 on the text task) contrasted with high-metacognition profiles characterized by highly effective restudy selections. The authors note that in self-regulated learning settings such strategic decisions would most likely lead to improved learning scores.
 
 > "The most pronounced difference between the profiles seems to be the extent to which children made effective restudy selections. For children in profiles showing metacognitive deficiencies, most children decided to restudy very few not-learned items; often, they did not restudy anything at all."
 

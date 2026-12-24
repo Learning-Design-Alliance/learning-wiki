@@ -65,5 +65,5 @@ Same descriptive comparison of experienced versus optimal recitation formats amo
 
 ## Related Claims
 - [Students who submitted their own solutions for rating and feedback rated recitation effectiveness significantly higher than students who did not](graded-feedback-own-solutions-recitations.md) — related
-- [Forums were perceived as serial monologues with mandatory participation and were rarely a preferred tool](forums-serial-monologues-mandatory-participation.md) — related
+- [Trainees were divided on course forums: some found them motivating, others took part only because they had to, and few named them as a favourite tool](forums-serial-monologues-mandatory-participation.md) — related
 - [Prenatal clinicians prefer live, dynamic sessions over online video-based training modules](tic-live-sessions-preference-prenatal.md) — related

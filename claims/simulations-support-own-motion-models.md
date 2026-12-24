@@ -47,4 +47,4 @@ The article's opening statement of purpose: a proposal (type e, authors' argumen
 ## Related Claims
 - [The spring exercise lets students demonstrate interactively that the half-cycle time of harmonic motion does not depend on amplitude, even under Euler-Cromer integration](spring-exercise-period-amplitude-independence.md) — related
 - [Model progression benefits learning only in sufficiently complex simulations; in a simple domain it was less efficient than full complexity from the start](model-progression-complexity-boundary.md) — related
-- [Tracker video modeling lets students incrementally and iteratively improve self-proposed models of real motion using evidence from video analysis](tracker-video-modeling-iterative-self-invented-models.md) — related
+- [The author of a Grade 9 Tracker performance task argues that video modeling lets students improve their own models of real motion step by step, using evidence from video analysis](tracker-video-modeling-iterative-self-invented-models.md) — related

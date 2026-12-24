@@ -48,4 +48,4 @@ Correlational analysis in the typical-problem setting of the introductory physic
 ## Related Claims
 - [For the conventional problem, only the minimal-support group showed the correlation pattern of a meaningful intervention (SD predicting transfer)](minimal-support-meaningful-self-diagnosis-quiz7.md) — related
 - [With a more typical quiz problem, even minimal scaffolding (notes and textbook) supported reasonable self-diagnosis, unlike with the earlier extremely difficult problem](easier-quiz-problem-minimal-scaffold-self-diagnosis.md) — related
-- [Written self-diagnosis interventions reduce the gap between low and high prior-knowledge students on a subsequent transfer problem](self-diagnosis-reduces-prior-knowledge-gap.md) — reports the opposite
+- [After written self-diagnosis of quiz mistakes, quiz scores no longer correlated significantly with scores on a later transfer problem, which the authors read as a smaller gap between students with low and high prior knowledge](self-diagnosis-reduces-prior-knowledge-gap.md) — reports the opposite

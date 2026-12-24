@@ -41,8 +41,8 @@ The article's experimental treatment combined teacher-led classification of targ
 
 ## Claims
 
-- [Cognitive-linguistic instruction of phrasal verbs outperforms translation for exposed phrasal verbs among intermediate Iranian EFL learners](../claims/cognitive-linguistics-outperforms-translation-exposed-pvs.md) [+W]
-- [Cognitive-linguistic instruction transfers to unexposed phrasal verbs with the same particles](../claims/cognitive-linguistics-transfer-unexposed-pvs.md) [+W]
+- [Intermediate Iranian EFL students taught phrasal verbs through cognitive-linguistic explanation scored higher on the taught verbs than a translation group](../claims/cognitive-linguistics-outperforms-translation-exposed-pvs.md) [+W]
+- [Students taught phrasal verbs through cognitive-linguistic explanation scored higher than a translation group on untaught verbs with the same particles](../claims/cognitive-linguistics-transfer-unexposed-pvs.md) [+W]
 - [Cognitive-linguistic approach fosters learner autonomy and motivation in phrasal-verb learning](../claims/cognitive-linguistics-fosters-autonomy-motivation.md) [+W]
 - [Selecting less-frequent versus most-productive particles made no meaningful difference to cognitive-linguistic treatment outcomes](../claims/particle-selection-no-meaningful-difference.md) [+W]
 

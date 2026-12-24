@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Evaluating patient learning is the weakest patient-education competency and the one most responsive to simulation training
-description: Evaluating patient learning is the weakest patient-education competency and the one most responsive to simulation training
+title: "Checking what the patient has learned was the weakest patient-education skill among medical students, and simulation-trained students scored far higher on it than the other groups"
+description: "Checking what the patient has learned was the weakest patient-education skill among medical students, and simulation-trained students scored far higher on it than the other groups"
 id: evaluating-patient-learning-weakest-simulation-responsive
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 1
 ---
 
-# Evaluating patient learning is the weakest patient-education competency and the one most responsive to simulation training
+# Checking what the patient has learned was the weakest patient-education skill among medical students, and simulation-trained students scored far higher on it than the other groups
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Group 2 scored far better on assessing patient learning (8.46) than group 1 (2.53) and group 3 (4.00); 46% of students omitted this step entirely. [→ Aparicio M. 2026](#aparicio-m-2026)
+`q2 i?` Simulation-trained students scored far higher on assessing patient learning (8.46 out of 10) than students trained with real patients (2.53) or with theory alone (4.00); 46% of all students omitted this step entirely. [→ Aparicio M. 2026](#aparicio-m-2026)
 
 ## Evidence
 

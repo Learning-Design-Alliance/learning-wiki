@@ -46,6 +46,6 @@ Post-hoc validation of the live classroom deployment (39 students) using the hum
 
 
 ## Related Claims
-- [Experts rated KITE's feedback positively on scaffolding, guidance, coherence, and tone in 93.18% of judgments, with high interrater agreement (κ = 0.88)](kite-feedback-high-expert-rubric-ratings.md) — related
+- [Experts judged the KITE tutor's feedback to a simulated student well scaffolded, clear and encouraging in 93% of interactions, but its handling of mistakes in 64%, mostly because the other answers were already correct](kite-feedback-high-expert-rubric-ratings.md) — related
 - [Fine-tuning on interaction traces narrows an 8B model's gap to GPT-5 on interactive response quality except correctness](refine-finetuning-narrows-gap-to-gpt5.md) — related
 - [KITE's non-procedural responses show strong retrieval grounding (faithfulness 0.85, context relevance 0.94) and answer similarity 0.76, with lower factual correctness 0.45](kite-strong-grounding-lower-factual-correctness.md) — related

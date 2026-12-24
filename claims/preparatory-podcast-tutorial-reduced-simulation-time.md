@@ -45,7 +45,7 @@ Comparison of examination time between the 2021 pilot (VR tutorial only) and the
 
 
 ## Related Claims
-- [Repeated VR exposure shortens time to correct working diagnosis and time to first IM epinephrine administration in the assessment scenario](repeated-vr-exposure-faster-diagnosis-and-epinephrine.md) — related
+- [Repeated exposure to an identical VR anaphylaxis scenario shortens time to correct working diagnosis and to first IM epinephrine when the same scenario is repeated](repeated-vr-exposure-faster-diagnosis-and-epinephrine.md) — related
 - [Median virtual fluoroscopy time decreased from 19.3 min to 9.3 min after five repeated VR endovascular simulator training sessions among medical students in a single-group pre-post study](vr-simulator-training-reduces-virtual-fluoroscopy-time.md) — related
 - [Students rated the VR-based brain death course significantly higher than the manikin-based course in a randomized pilot](vr-brain-death-course-rated-higher-than-manikin.md) — related
 - [The VR course scaled to nearly 800 students, a number infeasible with real patients or per-student manikins](vr-course-scaled-to-800-students.md) — related

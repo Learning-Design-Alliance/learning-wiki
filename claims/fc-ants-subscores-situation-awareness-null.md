@@ -65,7 +65,7 @@ Null result for the Situation awareness subcategory in the same ANTS rating of t
 
 ## Related Claims
 - [Flipped classroom preparation before anesthesia crisis management simulation yields higher overall ANTS non-technical skills scores than conventional lecture](fc-higher-overall-ants-scores-anesthesia-simulation.md) — related
-- [Flipped classroom residents achieve higher post-training theoretical test scores, with equivalent pre-training baseline scores](fc-higher-post-training-theoretical-scores.md) — related
+- [Flipped classroom residents scored higher on a post-training theory test than lecture-taught residents, after similar pre-training scores](fc-higher-post-training-theoretical-scores.md) — related
 - [Flipped classroom residents more often recognize acute pulmonary embolism and provide circulatory support with heparin during crisis simulation, with no group differences on the other four checkpoints](fc-crisis-response-checkpoints-partial.md) — related
 - [App use shows no clear difference in teamwork (TEAM) or non-technical skills (ANTS) scores](app-no-team-ants-difference.md) — related
 - [SBS-trained students show higher non-technical skills (ANTS) overall, driven by teamwork and situation awareness but not task management or decision-making](sbs-higher-ants-teamwork-situation-awareness.md) — related

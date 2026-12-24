@@ -28,7 +28,7 @@ Pre-reading questioning is the element in which learners preview a text through 
 <!-- Claims bearing on this element, each a link to a claim page followed by its evidence tag, e.g. [+M] -->
 - [Students in the inserted-question condition spend more time reading the text initially than students in the post-reading condition](../claims/inserted-questions-longer-initial-reading.md) [~W]
 - [Post-reading-question students spend more time reading the questions for the first time than inserted-question students](../claims/post-reading-longer-task-model-formation.md) [~W]
-- [Repetition of input yielded higher scores than previewing questions, but the two supports did not differ significantly in this study](../claims/repetition-versus-previewing-listening.md) [~W]
+- [Hearing a listening text twice, with question preview, gave higher comprehension scores than previewing questions alone, though the article is inconsistent on whether the difference was significant](../claims/repetition-versus-previewing-listening.md) [~W]
 
 ## Related Elements
 - [Pre-Reading Activities](pre-reading-activities.md)

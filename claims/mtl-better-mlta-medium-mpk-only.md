@@ -64,12 +64,12 @@ Same quasi-experiment; Table 4 reports Low-Low post-test Sig. 0.661 and N-Gain S
 
 
 ## Related Claims
-- [There is an interaction between learning approach and MPK on SRL but no interaction on MLTA](interaction-approach-mpk-srl-not-mlta.md) — related
+- [The effect of metacognitive versus conventional teaching depended on mathematical prior knowledge for self-regulated learning, but not for mathematical logical thinking](interaction-approach-mpk-srl-not-mlta.md) — related
 - [Mathematical proof was the most difficult MLTA component for students in both teaching approaches](mathematical-proof-most-difficult-mlta-item.md) — related
 - [Students' mathematical prior knowledge strongly influences MLTA: the higher the MPK, the higher the MLTA and its N-gain in both teaching approaches](mpk-influences-mlta.md) — related
-- [Overall, there was no significant difference in MLTA post-test achievement between the metacognitive and conventional classes](no-overall-mlta-difference-mtl-conventional.md) — related
+- [Metacognitive and conventional teaching did not differ on mathematical logical thinking overall, though students with high or medium prior knowledge scored higher in the metacognitive class](no-overall-mlta-difference-mtl-conventional.md) — related
 - [There is no interaction between learning approach (SSML vs CL) and mathematical prior knowledge (upper, middle, low) on enhancement of MPSA](no-interaction-approach-mpk-mpsa.md) — related
-- [The SSML advantage in MPSA enhancement is significant for middle-MPK students but not for upper- and low-MPK students](ssml-advantage-significant-only-middle-mpk.md) — related
+- [Seventh-grade classes taught with soft-skill-based metacognitive learning gained more in mathematical problem solving than conventionally taught classes, with no significant interaction with prior knowledge](ssml-advantage-significant-only-middle-mpk.md) — related
 - [Metacognitive teaching-learning improved students' self-regulated learning more than conventional teaching, overall and at high and medium MPK levels](mtl-improves-srl-overall.md) — related
 - [Overall, students taught fractions with the PMRI approach show significantly better achievement and improvement of mathematics reasoning ability than students taught by conventional learning](pmri-fraction-reasoning-better-than-conventional.md) — related
 - [Tenth graders in a class taught simple harmonic motion with problem-solving based self-regulated learning scored higher on the essay post-test than a Discovery Learning class, which the authors read as an effect on metacognitive ability](srl-problem-solving-metacognitive-effect.md) — related

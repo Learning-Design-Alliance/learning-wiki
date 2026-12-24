@@ -45,6 +45,6 @@ Author's conclusion drawn from this study and prior EFL experiments (Fahim & Miz
 
 
 ## Related Claims
-- [PBLCCS produces better N_Gain than EDI on each critical thinking indicator](pblccs-better-n-gain-each-mct-indicator.md) — a narrower finding that bears on this claim
+- [A number theory class taught with problem-based learning and cognitive conflict gained slightly more than a direct-instruction class on four of five critical thinking items, but less on identification](pblccs-better-n-gain-each-mct-indicator.md) — a narrower finding that bears on this claim
 - [The authors claim Google Classroom-based blended learning yields benefits including real-time interaction, integrity of in-class and out-of-class work, increased visual aids, critical thinking development, and operational control of achievements](google-classroom-blended-benefits-claim.md) — related
 - [All metacognitive strategy factors and critical thinking subfactors were significantly and positively correlated with each other and with academic writing](metacognition-critical-thinking-writing-correlations.md) — related

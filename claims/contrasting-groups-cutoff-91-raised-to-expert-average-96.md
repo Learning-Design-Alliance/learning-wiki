@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.2340/17453674.2024.40812"
     title: "Gustafsson A, Rölfing JD, Palm H, Viberg B, Grimstrup S, Konge L. (2024). Setting proficiency standards for simulation-based mastery learning of short antegrade femoral nail osteosynthesis: a multicenter study. Acta Orthopaedica. https://doi.org/10.2340/17453674.2024.40812"
     author: Gustafsson A, Rölfing JD, Palm H, Viberg B, Grimstrup S, Konge L.
-    q: 3
+    q: 2
     i: "?"
     kind: causal
     rigour: 1
@@ -23,11 +23,11 @@ sources:
 # The contrasting groups method yields a 91% pass/fail cutoff, which the authors judged too low and raised to the expert average of 96%
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q3`
+> **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` The contrasting groups method established a pass/fail cutoff of 91% (CI 88–94), but the authors deliberately set the mastery standard at the experts' average plateau score of 96% to require genuine mastery-level competence. [→ Gustafsson A 2024](#gustafsson-a-2024)
+`q2 i?` The contrasting groups method established a pass/fail cutoff of 91% (CI 88–94), but the authors deliberately set the mastery standard at the experts' average plateau score of 96% to require genuine mastery-level competence. [→ Gustafsson A 2024](#gustafsson-a-2024)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Gustafsson A, Rölfing JD, Palm H, Viberg B, Grimstrup S, Konge L. (2024). Setting proficiency standards for simulation-based mastery learning of short antegrade femoral nail osteosynthesis: a multicenter study. Acta Orthopaedica. https://doi.org/10.2340/17453674.2024.40812
 
-`q3 · i?` · `causal · r1`
+`q2 · i?` · `causal · r1`
 
-Standard-setting analysis plotting novice and expert plateau score distributions (Figure 3); the contrasting groups intersection gave "a pass/fail cutoff at 91% (CI 88–94)", compared against the expert-average mastery standard of 96%.
+Standard-setting analysis plotting the plateau score distributions of 14 novices and 9 experts on a hip-fracture nailing simulator (Figure 3); the contrasting groups intersection gave "a pass/fail cutoff at 91% (CI 88–94)", compared against the expert-average mastery standard of 96%.
 
 > "The contrasting groups method established a pass/fail cutoff at 91% (CI 88–94) (Figure 3)."
 
@@ -52,6 +52,6 @@ Standard-setting analysis plotting novice and expert plateau score distributions
 - [All novices training to mastery reached the 96% expert-level pass/fail standard without more hands-on training time than novices training to plateau](mastery-learning-novices-reach-expert-standard-same-training-time.md) — related
 - [The median expert-benchmarked mastery level was 85% of the maximum simulator score, and learning curves showed a plateau correlating with the mastery level](expert-median-85-percent-mastery-standard-plateau.md) — related
 - [Contrasting groups' standard setting establishes a pass-or-fail score of 19 points, with 19% false positives among novices and 5% false negatives among experienced students](vr-contrasting-groups-pass-score-19.md) — related
-- [Contrasting-groups pass/fail standards were established for both simulator tests with overlapping-score consequences of one misclassified participant each](contrasting-groups-pass-fail-standards-colonoscopy.md) — related
+- [Pass/fail standards set by the contrasting-groups method separated novice from experienced colonoscopists on two simulator tests, with few participants misclassified](contrasting-groups-pass-fail-standards-colonoscopy.md) — related
 - [A simulator score of 75% discriminates experts from trainees with high sensitivity (94.7%) but low specificity (51.8%), supporting formative but not summative use](dka-simulator-roc-cutoff.md) — related
 - [Contrasting-groups standard setting established a pass/fail cut-score of 18/21, with pass rates of 100% for experienced clinicians, 63% for course participants, and 13.6% for novices](hnus-biopsy-mcq-cut-score-18-of-21.md) — related

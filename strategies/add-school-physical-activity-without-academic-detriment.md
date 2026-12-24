@@ -44,7 +44,7 @@ Based on the review's finding that associations were positive or null and almost
 - [School-based physical education is either positively associated with academic performance or associated with no change, and increased time in physical education does not detract from academic performance](../claims/physical-education-time-does-not-detract-academic-performance.md) [+W]
 - [Recess is associated with improvements in attention, concentration, and on-task classroom behavior, with 59% of measured outcomes positive and no negative relationships](../claims/recess-improves-attention-on-task-behavior.md) [+W]
 - [Across 50 studies, slightly more than half of associations between school-based physical activity and academic performance were positive, 48% were not significant, and 1.5% were negative](../claims/school-physical-activity-academic-associations-majority-positive.md) [+W]
-- [Classroom physical activity increases children's on-task behaviour, with no consistent gain on attention or other cognitive tests](../claims/classroom-physical-activity-improves-attention.md) [~M]
+- [Classroom physical activity increases children's on-task behaviour, with mixed results on attention and other cognitive tests](../claims/classroom-physical-activity-improves-attention.md) [~M]
 
 ## Related Strategies
 - 

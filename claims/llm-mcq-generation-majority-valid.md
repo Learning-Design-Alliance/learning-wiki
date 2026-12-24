@@ -48,7 +48,7 @@ Systematic review of eight studies published April–October 2023, searched in M
 ## Related Claims
 - [Blind expert assessment of GPT-4-generated MCQs found the majority valid as exam questions, with problematic-question rates varying by field](gpt4-blind-assessment-majority-valid.md) — a narrower finding that bears on this claim
 - [All reviewed studies presented faulty LLM-generated questions deemed inappropriate for medical exams](all-studies-faulty-llm-mcqs.md) — reports the opposite
-- [In the one human-vs-LLM comparison, human-written MCQs outperformed ChatGPT-generated MCQs in quality and validity, while AI was far faster](humans-outperform-chatgpt-mcq-quality.md) — related
+- [In the one human-versus-LLM comparison a review found, human-written MCQs scored higher overall than ChatGPT-generated ones (30 versus 20 of 50), while the AI was far faster](humans-outperform-chatgpt-mcq-quality.md) — related
 - [Ontology-based generation produced exam-appropriate case-based MCQs, with 30% of a stratified sample rated appropriate by both expert raters and 50% by at least one](emcqg-expert-rated-exam-appropriate-questions.md) — related
 - [ChatGPT generated usable MCQs roughly five times faster than educator panels but with a 44% rejection rate](chatgpt-mcq-generation-speed-rejection-tradeoff.md) — related
 - [All eight AI models scored above 75% overall and above 70% in each rating category for ethics MCQ generation](all-eight-models-above-75-percent-ethics-mcqs.md) — related

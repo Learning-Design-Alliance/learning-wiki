@@ -47,7 +47,7 @@ Analysis of a single cohort of 315 undergraduate electrical engineering students
 ## Related Claims
 
 - [A gender gap of ~9 points appears even on a low-stakes diagnostic assessment, contradicting prior findings that the gap disappears in low-stakes assessments](gender-gap-persists-low-stakes-diagnostic.md)
-- [High-school grades do not capture the preparation gap: controlling for high-school scores did not eliminate the gap, possibly due to a ceiling effect](high-school-grades-ceiling-effect-gap.md)
+- [High-school grades did not account for the gender gap in advanced STEM courses, which the authors suggest may reflect a ceiling effect in those grades](high-school-grades-ceiling-effect-gap.md)
 - [Young women outperformed young men in every grading category family in unweighted points, with the largest gap in assignments and smallest in assessments; weighting reversed this ordering](gender-gap-varies-by-grading-category-family.md)
 - [Higher weights on assessments shrank, but did not eliminate, the gender difference in final grades, because young women were more often in classes weighting assessments heavily](assessment-weights-shrank-gender-grade-gap.md)
 - [Once undergraduate-level mathematics and physics preparation is controlled, gender no longer significantly predicts performance in advanced STEM courses](preparedness-eliminates-gender-effect.md) — related
@@ -69,7 +69,7 @@ Analysis of a single cohort of 315 undergraduate electrical engineering students
 - [Women earn higher grades than men in foundational mathematics, engineering, and chemistry courses, while men earn higher grades only in the two introductory physics courses](grade-gender-differences-vary-by-discipline.md) — reports the opposite
 - [The variable-task generation method was tested in a physics course for engineering students and scales from about 30 to about 150 students](variable-test-generator-tested-physics-course.md) — related
 - [High-performing statistics students disproportionately opted out of the final exam despite being able to earn a higher grade](high-interim-grade-students-opted-out-of-final.md) — related
-- [The score gap between URG and non-URG students is significantly reduced on the student-created problem assessment, with near-equal performance between the groups](problem-project-reduces-urg-score-gap.md) — related
+- [In one physics course, the score gap between URG and non-URG students was near zero on a student-created problem assignment, graded non-blind, but not on exams](problem-project-reduces-urg-score-gap.md) — related
 - [Mean grade versus math test score is concave up in introductory physics but concave down in comparison STEM courses, with physics intercepts about 0.7 grade points lower at the physics median test score](physics-grade-penalty-concave-test-score.md) — related
 - [The high-stakes final exam gender gap is about 50% larger than the medium-stakes in-term exam gap and is not removed by controlling for in-term exam scores](final-exam-higher-stakes-larger-gap.md) — related
 - [Exam gender gaps that depend on exam stakes indicate that high-stakes exams are not measuring differences in physics knowledge or ability between demographic groups](stakes-gap-invalidates-exam-measure.md) — related

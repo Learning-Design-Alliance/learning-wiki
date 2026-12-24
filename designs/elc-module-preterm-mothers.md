@@ -39,7 +39,7 @@ The ELC module is the treatment artifact given to the treatment group during pha
 ### Claims
 
 - Elc Increases Mother Independence Preterm Care [+M]
-- [A model routing maternal interaction through Experiential Learning Care fits independence outcomes better than direct interaction alone](../claims/elc-path-model-better-fit-than-direct-interaction.md) [+W]
+- [Mothers' independence in caring for a preterm infant was more strongly associated with experiential learning care than directly with their interaction with the nurse](../claims/elc-path-model-better-fit-than-direct-interaction.md) [+W]
 
 ## Related Designs
 - 

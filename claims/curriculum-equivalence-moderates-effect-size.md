@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2009
 sources:
   - id: means-2009
-    resource: "https://www.ed.gov/about/offices/list/opepd/ppss/reports.html"
-    title: "Means, Toyama, Murphy, Bakia, & Jones. (2009). Evaluation of Evidence-Based Practices in Online Learning: A Meta-Analysis and Review of Online Learning Studies. U.S. Department of Education. https://www.ed.gov/about/offices/list/opepd/ppss/reports.html"
+    resource: "https://eric.ed.gov/?id=ED505824"
+    title: "Means, Toyama, Murphy, Bakia, & Jones. (2009). Evaluation of Evidence-Based Practices in Online Learning: A Meta-Analysis and Review of Online Learning Studies. U.S. Department of Education. https://eric.ed.gov/?id=ED505824"
     author: "Means, Toyama, Murphy, Bakia, & Jones"
     q: 3
     i: 1
@@ -33,7 +33,7 @@ sources:
 
 ### Means 2009
 
-Means, Toyama, Murphy, Bakia, & Jones. (2009). Evaluation of Evidence-Based Practices in Online Learning: A Meta-Analysis and Review of Online Learning Studies. U.S. Department of Education. https://www.ed.gov/about/offices/list/opepd/ppss/reports.html
+Means, Toyama, Murphy, Bakia, & Jones. (2009). Evaluation of Evidence-Based Practices in Online Learning: A Meta-Analysis and Review of Online Learning Studies. U.S. Department of Education. https://eric.ed.gov/?id=ED505824
 
 `q3 · i1` · `quant-synthesis · r2`
 
@@ -49,4 +49,4 @@ Methodological-moderator analysis of the 51 contrasts testing six variables: sam
 - [Students in online learning conditions performed better on average than those receiving face-to-face instruction (mean effect size +0.24, p < .01, across 51 contrasts).](online-outperforms-face-to-face-meta-analysis.md) — related
 - [A systematic search found almost no rigorous studies contrasting online and face-to-face instruction for K–12 students: none with computable effect sizes through 2006, and only five meeting meta-analysis criteria through July 2008.](few-rigorous-k12-online-studies.md) — related
 - [Blended online-plus-face-to-face instruction showed a larger advantage over face-to-face instruction (+0.35, p < .001) than purely online instruction did (+0.14, p < .05).](blended-learning-improves-outcomes.md) — related
-- [Effect sizes are larger when the same instructor teaches both gamified and control groups, and when interventions run one to three months](gamification-moderators-instructor-and-duration.md) — related
+- [Gamification's effect on intrinsic motivation was larger in studies where the same instructor taught gamified and control groups, and in studies lasting one to three months](gamification-moderators-instructor-and-duration.md) — related

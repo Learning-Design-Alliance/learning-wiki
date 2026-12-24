@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Final-year medical students trained with computer-based simulation performed more correct medical approaches across five emergency cases than traditionally trained students
-description: Final-year medical students trained with computer-based simulation performed more correct medical approaches across five emergency cases than traditionally trained students
+title: "Final-year medical students given computer-based simulation on top of traditional teaching handled more of five simulated emergency cases correctly than students given traditional teaching only"
+description: "Final-year medical students given computer-based simulation on top of traditional teaching handled more of five simulated emergency cases correctly than students given traditional teaching only"
 id: cb-simulation-more-correct-approaches-emergency-cases
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-11-10
 evidence_strength: moderate
 newest_evidence: 2014
-source_checked: 2026-12-05
 sources:
   - id: karakuş-akan-2014
     resource: "https://doi.org/10.1186/1472-6920-14-155"
@@ -21,15 +20,15 @@ sources:
     rigour: 1
 ---
 
-# Final-year medical students trained with computer-based simulation performed more correct medical approaches across five emergency cases than traditionally trained students
+# Final-year medical students given computer-based simulation on top of traditional teaching handled more of five simulated emergency cases correctly than students given traditional teaching only
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2014 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
 > **Design limits** · Karakuş Akan 2014: the intervention came bundled with another change (read from the study by two models, 2026-11-10)
 
 ## Subclaims
-`q2 i?` Simulation-trained students carried out an average of 3.9 correct medical approaches across 5 cases versus 2.8 for traditionally trained students, a statistically significant difference. [→ Karakuş Akan 2014](#karakus-akan-2014)
+`q2 i?` Students given simulation in addition to traditional teaching carried out an average of 3.9 correct medical approaches across 5 cases versus 2.8 for students given traditional teaching only, a statistically significant difference. [→ Karakuş Akan 2014](#karakus-akan-2014)
 
 ## Evidence
 
@@ -39,12 +38,12 @@ Karakuş Akan, Duran Latif, Yavuz Yücel, Altintop Levent, Çalişkan Fatih. (20
 
 `q2 · i?` · `causal · r1`
 
-Controlled comparison of 24 simulation-trained and 24 traditionally trained final-year students examined on 5 randomized simulation cases, with accuracy judged by emergency medicine and forensic medicine faculty. The study reports "an average of 3.9 correct medical approaches" versus 2.8 (t = 3.90, p < 0.005).
+Comparison of 24 final-year students given at least 4 hours of simulation in addition to traditional teaching with 24 given traditional teaching only, with no random assignment reported; all were examined on 5 randomized simulation cases, with accuracy judged by emergency medicine and forensic medicine faculty. The study reports "an average of 3.9 correct medical approaches" versus 2.8 (t = 3.90, p < 0.005).
 
 > "In 5 cases, an average of 3.9 correct medical approaches carried out by computer-based simulation trained students, an average of 2.8 correct medical approaches carried out by traditionally trained group (t = 3.90, p < 0.005)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 1 has misprints: case 5 is given as 24 [100%] for the simulation group where the text gives 21 (87.5%), and the case 4 odds ratio (1.19) does not match its counts (13 of 24 against 9 of 24).
 
 ## Related Claims
 - [No statistically significant difference between simulation-trained and traditionally trained students on the deep vein thrombosis, drug allergy, or gastric perforation cases](no-significant-difference-dvt-allergy-gastric-cases.md) — related

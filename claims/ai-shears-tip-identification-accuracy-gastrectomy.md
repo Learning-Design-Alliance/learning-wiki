@@ -48,4 +48,4 @@ Accuracy evaluation on a test dataset of 180 still images extracted from the 18 
 - [The algorithm's U-net segmentation achieves 98% precision for locating grasper clamps in video frames](unet-segmentation-98-percent-clamp-precision.md) — related
 - [Expert surgeons' instrument tip total travel distance was significantly shorter than novices' (343,794 vs 575,721 pixels)](experts-shorter-total-travel-distance.md) — related
 - [Expert and novice surgeons showed no significant differences in tip velocity, acceleration, or jerk in clinical laparoscopic surgery](no-velocity-acceleration-jerk-difference-clinical.md) — related
-- [An AI algorithm shows almost perfect agreement with expert evaluators in pass/fail assessment of peg transfer laparoscopic simulation videos](ai-almost-perfect-agreement-peg-transfer-assessment.md) — related
+- [An AI algorithm shows almost perfect agreement with expert evaluators in time-based pass/fail assessment of peg transfer laparoscopic simulation videos](ai-almost-perfect-agreement-peg-transfer-assessment.md) — related

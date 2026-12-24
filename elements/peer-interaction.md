@@ -54,7 +54,7 @@ Peer interaction supports learning when it requires learners to actively constru
 ### Claims
 <!-- Claims bearing on this element, each a link to a claim page followed by its evidence tag, e.g. [+M] -->
 - [LLMs act as catalysts for collaboration by aiding idea generation, organization and peer feedback, and by democratizing access to knowledge in large-class settings](../claims/llms-catalyze-collaboration-idea-generation-peer-feedback.md) [+W]
-- [Interacting repeatedly across convenings built trust that enabled districts to give and receive critiques of one another's plans](../claims/repeated-convenings-trust-enables-critique.md) [+W]
+- [District teams reported that meeting the same peers across many convenings built trust and made it easier to give and receive critiques of one another's plans](../claims/repeated-convenings-trust-enables-critique.md) [+W]
 - [Seeding student groups with alternative ideas improves learning more than randomly assigning students to groups](../claims/seeding-groups-alternative-ideas-improves-learning.md) [+W]
 - [Conversational interaction facilitates second language grammatical development in adult ESL learners](../claims/interaction-facilitates-l2-grammatical-development.md) [+W] — attached 2026-10-14 from Alison Mackey (1999), which proposed "Task-based interaction treatment for ESL question formation development"; tests this page's relationship.
 - [Active participation in interaction matters for second language developmental outcomes](../claims/active-participation-in-interaction-drives-development.md) [~W] — attached 2026-10-14 from Alison Mackey (1999), which proposed "Task-based interaction treatment for ESL question formation development"; tests this page's relationship.

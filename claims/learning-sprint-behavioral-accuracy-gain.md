@@ -49,5 +49,5 @@ Behavioral lexical decision task administered before and after the two-week lear
 - [Words encountered in diverse contexts are identified faster, with a mean 26-ms advantage](diverse-contexts-speed-word-identification.md) — related
 - [The AI-enhanced flipped classroom raises post-class assignment accuracy over the traditional classroom, an advantage the standard flipped classroom did not show](ai-enhancement-raises-assignment-accuracy.md) — related
 - [Words higher in contextual diversity and semantic richness are processed more accurately and efficiently in lexical tasks](cd-semantic-richness-improves-lexical-processing.md) — a broader claim this one bears on
-- [RAVE instruction enhances efficiency of lexical access to instructed words](rave-improves-lexical-access-year1.md) — related
+- [Sixth graders taught with RAVE recognised the taught words faster than matched untaught words, while control students did not](rave-improves-lexical-access-year1.md) — related
 - [On lexical usage, the traditional teaching classroom group outperformed the traditional flipped classroom group](ttc-outperformed-tfc-lexical-usage.md) — related

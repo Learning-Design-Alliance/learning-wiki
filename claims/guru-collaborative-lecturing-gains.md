@@ -45,7 +45,7 @@ Review reports the Guru evaluation covering 120 Tennessee Biology I curriculum t
 
 
 ## Related Claims
-- [GURU, a tutor embodying expert-teacher behaviour, produced learning gains similar to small-group human teaching and better than classroom teaching alone](guru-evaluation-similar-gains-to-human-augmentation.md) — possibly the same claim (merge candidate)
+- [Classroom teaching plus sessions with GURU, a tutor modelled on expert teachers, gave learning gains similar to classroom teaching plus small-group human teaching, and better than classroom teaching alone](guru-evaluation-similar-gains-to-human-augmentation.md) — possibly the same claim (merge candidate)
 - [Group work implementation increases average student performance compared with lecture alone in undergraduate biology classrooms.](group-work-increases-average-performance-biology.md) — a broader claim this one bears on
 - [Scores in the Guru ITS group were significantly higher on immediate and delayed tests than at pre-test in a 9-week biology tutoring study](guru-its-immediate-delayed-gains.md) — related
 - [Blackboard Collaborate breakout groups produced higher cognitive achievement of physical education teaching styles than online lectures alone](blackboard-breakout-groups-superior-cognitive-achievement.md) — a narrower finding that bears on this claim

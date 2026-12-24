@@ -47,5 +47,5 @@ In the same retrospective controlled study, GAD-7 at 1 month was "lower in the i
 ## Related Claims
 - [Baseline anxiety and self-efficacy did not differ between the intervention and control groups before the intervention](sps-cbl-baseline-equivalence-observed.md) — related
 - [Self-efficacy (GSES) scores were significantly higher in the intervention group at 1 month after on-call initiation](sps-cbl-higher-gses-one-month.md) — related
-- [Junior pediatric surgeons who received SPS plus online CBL had significantly lower SAS scores than the control group at 1 month after on-call initiation](sps-cbl-lower-sas-one-month.md) — related
+- [Junior pediatric surgeons who had standardized patient simulation plus online case-based learning rated their anxiety lower than earlier trainees 1 month after starting on-call work, but not significantly so at 3 or 6 months](sps-cbl-lower-sas-one-month.md) — related
 - [Anxiety rose sharply in both groups after starting independent on-call duties and returned toward baseline by 6 months](on-call-anxiety-transient-both-groups.md) — reports the opposite

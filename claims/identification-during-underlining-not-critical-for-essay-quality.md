@@ -45,6 +45,6 @@ T tests across the 63 students compared those who identified the statement and g
 
 
 ## Related Claims
-- [The two classes did not differ in the amount of underlining/highlighting or in appropriate identification of the argument while underlining](no-class-difference-in-underlining-amount-or-identification.md) — related
+- [Students who built a knowledge map and students who did not showed no significant difference in how much they underlined or in identifying the author's argument while underlining](no-class-difference-in-underlining-amount-or-identification.md) — related
 - [Knowledge-mapping students more often identified the author's main statement and grounds and explained them in relation to each other in their essays](knowledge-mapping-fosters-capture-of-text-argument.md) — related
 - [Undergraduate students who created knowledge maps from underlined text wrote essays with significantly higher logical coherence and constructiveness than students who did not create maps](knowledge-mapping-improves-argumentative-essay-quality.md) — related

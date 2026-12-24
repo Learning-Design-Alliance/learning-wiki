@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "A Gemini-based creativity autorater scores real students' complex multimedia creativity tasks on par with human experts (item Kappa 0.66; total-score Pearson r = 0.88)"
-description: "A Gemini-based creativity autorater scores real students' complex multimedia creativity tasks on par with human experts (item Kappa 0.66; total-score Pearson r = 0.88)"
+title: "A Gemini-based creativity autorater's scores on real students' complex multimedia creativity tasks agree closely with trained experts' scores (item kappa 0.66; total-score Pearson r = 0.88)"
+description: "A Gemini-based creativity autorater's scores on real students' complex multimedia creativity tasks agree closely with trained experts' scores (item kappa 0.66; total-score Pearson r = 0.88)"
 id: gemini-autorater-creativity-real-students
 status: review
 generated:
@@ -24,20 +24,20 @@ sources:
     title: "Globerson, A., Keeling, A., Choudhury, A., et al. (2026). Towards Scalable Measurement of Durable Skills. https://arxiv.org/abs/2609.15864. [doi:10.48550/arxiv.2609.15864](https://doi.org/10.48550/arxiv.2609.15864)"
     author: Globerson, A., Keeling, A., Choudhury, A., et al
     q: 2
-    i: 3
+    i: "?"
     kind: design
     rigour: 2
 ---
 
-# A Gemini-based creativity autorater scores real students' complex multimedia creativity tasks on par with human experts (item Kappa 0.66; total-score Pearson r = 0.88)
+# A Gemini-based creativity autorater's scores on real students' complex multimedia creativity tasks agree closely with trained experts' scores (item kappa 0.66; total-score Pearson r = 0.88)
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · design `r2` · `q2` · `i3` large
+> **Evidence** · 1 study (2 entries) · design `r2` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person · recheck by 2029: tool and model accuracy changes quickly
 
 ## Subclaims
 `q2 i?` Item-level agreement between autorater and expert raters on 0-2 scores was Cohen's Kappa 0.66, described as good agreement. [→ Globerson 2026](#globerson-2026)
-`q2 i3` Autorater total scores correlated with human expert total scores at Pearson's r = 0.88 on held-out student submissions. [→ Globerson 2026 (2)](#globerson-2026-2)
+`q2 i?` Autorater total scores correlated with human expert total scores at Pearson's r = 0.88 on held-out student submissions. [→ Globerson 2026 (2)](#globerson-2026-2)
 
 ## Evidence
 
@@ -55,7 +55,7 @@ Lab study with OpenMic: 280 students designed a news segment from a story; 100 s
 
 Globerson, A., Keeling, A., Choudhury, A., et al. (2026). Towards Scalable Measurement of Durable Skills. https://arxiv.org/abs/2609.15864. [doi:10.48550/arxiv.2609.15864](https://doi.org/10.48550/arxiv.2609.15864)
 
-`q2 · i3` · `design · r2`
+`q2 · i?` · `design · r2`
 
 Same OpenMic lab study, evaluated on 180 held-out submissions: autorater overall scores vs human expert scores gave "Pearson’s correlation of0.88" (r = 0.88), a large correlation; Figure 11 shows the scatter plot of the two raters' scores.
 
@@ -73,7 +73,7 @@ Same OpenMic lab study, evaluated on 180 held-out submissions: autorater overall
 - [Rank-based metrics can be misleading for analytic assessment: systems prompted for holistic scoring achieve strong, sometimes stronger, correlations with analytic scores than when prompted for those aspects](rank-based-metrics-misleading-analytic-assessment.md) — related
 - [Exemplar-based calibration is expected to align student ratings with expert ratings at the criterion level](trainer-calibration-expected-align-rater-judgments.md) — related
 - [Human-LLM agreement on a complex multi-label codebook falls well below human-human agreement, while LLM-LLM agreement is comparable to human-human agreement](human-llm-agreement-gap-jaccard.md) — related
-- [Experts rated KITE's feedback positively on scaffolding, guidance, coherence, and tone in 93.18% of judgments, with high interrater agreement (κ = 0.88)](kite-feedback-high-expert-rubric-ratings.md) — related
+- [Experts judged the KITE tutor's feedback to a simulated student well scaffolded, clear and encouraging in 93% of interactions, but its handling of mistakes in 64%, mostly because the other answers were already correct](kite-feedback-high-expert-rubric-ratings.md) — related
 - [Kappa agreement with human experts shows a system is neither much worse nor much better than experts, but not that experts are a desirable comparison basis](kappa-expert-agreement-limits.md) — related
 - [LLM marking of code-based scientific plots achieves exceptionally strong rank-order agreement with human markers](llm-plot-marking-strong-rank-agreement.md) — related
 - [With individualised grading contexts, Generation 5 models aligned strongly with human grading, Gemini 3.0 Pro reaching r = 0.9191 and MAE of 7.62%](gen5-individualised-grading-alignment.md) — related

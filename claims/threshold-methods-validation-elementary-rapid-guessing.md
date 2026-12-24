@@ -66,4 +66,4 @@ The visual inspection of bimodality thresholds in Grade 2 mathematics were dropp
 
 ## Related Claims
 - [Response-time threshold-setting methods for detecting noneffortful item responses were compared using reading scores from over 728,923 US students in 2,056 schools](threshold-methods-compared-large-scale-reading-data.md) — related
-- [Threshold-setting methods are compared using reading scores from over 728,923 students on a computer-adaptive test of nearly 12,000 items](large-scale-cat-threshold-method-comparison.md) — related
+- [On a large computer-adaptive reading test, response-time methods for flagging low effort disagreed: the cumulative-proportion method often set no threshold, while the 30% normative and mixture methods flagged many responses that were correct well above chance](large-scale-cat-threshold-method-comparison.md) — related

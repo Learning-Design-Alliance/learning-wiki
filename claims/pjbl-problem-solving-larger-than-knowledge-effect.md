@@ -47,6 +47,6 @@ ANCOVA of post-intervention outcomes (df = 1, 56; covariates: entry score and GP
 
 
 ## Related Claims
-- [The context-based instructional design produced higher post-test cognitive achievement than the existing curriculum when prior readiness was controlled](context-based-ecosystem-design-higher-achievement.md) — related
+- [Seventh graders taught with a context-based instructional design scored higher on a post-test of ecosystem, biodiversity and environmental issues than those taught with the existing curriculum, after adjusting for prior readiness](context-based-ecosystem-design-higher-achievement.md) — related
 - [With pre-test scores controlled, adjusted post-test problem-solving self-perception differed significantly in favor of the authentic assessment group over the traditionally taught control group](authentic-assessment-ancova-favors-experimental.md) — related
 - [The project condition showed lower median relative error in iron determination, but recovery did not differ significantly between conditions](relative-error-differed-recovery-did-not.md) — related

@@ -46,7 +46,7 @@ Cross-course comparison from the recitation-quiz study (Tables 3 and 4): interve
 
 ## Related Claims
 - [Many algebra-based students could not use the static friction inequality scaffold, with half stating the coefficient of friction was needed to solve the problem](algebra-students-struggle-inequality-scaffold.md) — related
-- [Scaffolding supports for analogical problem solving help calculus-based introductory physics students solve a static friction problem correctly](analogical-scaffolding-improves-friction-problem-solving.md) — related
+- [Introductory physics students given a solved analogous problem with guiding questions used Newton's second law correctly on a static friction problem more often than classmates who worked without support](analogical-scaffolding-improves-friction-problem-solving.md) — related
 - [Providing the solved problem only after students attempt the quiz problem on their own was the most beneficial scaffolding in both course types](solved-example-after-self-attempt-most-beneficial.md) — related
 - [Only intervention 1 in the algebra-based course produced a statistically significant decrease in students using the fs = μsN misconception](misconception-decrease-significant-only-algebra-intervention1.md) — related
 - [Scaffolding supports involving an analogical tension problem significantly improved introductory physics students' performance on a friction problem involving a strong alternative conception, except for calculus-based intervention group 1](scaffolding-improves-friction-problem-performance.md) — related

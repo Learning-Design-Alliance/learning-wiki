@@ -49,18 +49,18 @@ Qualitative component of the concurrent mixed-methods design: semi-structured in
 - [Creativity](../learner-variables/creativity.md) — outcome: instruction changes it
 
 ## Related Claims
-- [An adaptive AI-based STEM instructional program produced statistically significant differences favoring the experimental group across all deep learning dimensions in sixth-grade science](adaptive-ai-stem-deep-learning-gains-sixth-grade.md) — related
+- [Sixth-grade girls in one class using an adaptive AI-based STEM program scored higher on a deep learning test than a class taught traditionally, though with one class per condition the program cannot be separated from class differences](adaptive-ai-stem-deep-learning-gains-sixth-grade.md) — related
 - [Inquiry Based Teaching Improves Science Achievement](inquiry-based-teaching-improves-science-achievement.md) — a broader claim this one bears on
 - [Interviewed students at below-average, average, and above-average levels showed improved understanding of condensation after the intervention](pdeode-interviews-improved-understanding-three-levels.md) — related
 - [Teachers report AI tools enhance students' higher-order scientific skills including experimental design, inquiry, hypothesis testing, and argumentation](ai-enhances-higher-order-scientific-skills.md) — a broader claim this one bears on
 - [Teachers reported that simulations, adaptive feedback, and hands-on STEM activities supported students' conceptual understanding and engagement with scientific problem solving](simulations-adaptive-feedback-support-engagement.md) — related
 - [Open inquiry improves students' conceptual understanding of science, supported by seven reviewed studies](open-inquiry-improves-conceptual-understanding.md) — related
-- [Open inquiry enhances students' scientific and thinking skills, including metacognitive and creative thinking](open-inquiry-scientific-thinking-skills.md) — related
+- [Reviewed studies report higher metacognitive skills under open inquiry than under conventional models, and progress in inquiry performance and creative thinking](open-inquiry-scientific-thinking-skills.md) — related
 - [On a post-intervention self-report survey, students in QIMS inquiry-based classes rated their self-directed learning and creative thinking higher than students in a non-QIMS class](qims-lessons-increase-self-directed-learning-creative-thinking.md) — related
 - [Sport science students' analytical thinking scores rose from pre-test to post-test after a Context Based Learning physics model, with a high-category N-gain of 0.78, in a single-group pre-post study](cbl-sport-context-improves-analytical-thinking-n-gain-078.md) — related
 - [Students' questionnaire responses attribute listening improvement to the demands of interpreting tasks, corroborating the quantitative gains](student-questionnaires-corroborate-listening-gains.md) — related
 - [Rubric-graded PowerPoint team presentations in all three biology courses showed learning gains in knowledge integration and synthesis](mbcl-presentations-show-deep-learning-gains.md) — related
-- [Emphasizing scientific modeling as a shared practice helps students achieve an integrated understanding across physics and biology](modeling-shared-practice-bridges-physics-biology.md) — related
+- [Emphasizing scientific modeling as a shared practice is proposed as a way to help students reach an integrated understanding across physics and biology](modeling-shared-practice-bridges-physics-biology.md) — related
 - [All six scientific creativity indicators rose from pre-test to post-test in every group, with n-gains above 0.47 (medium category) and unusual use reaching high n-gain (0.72), in one uncontrolled pre-post study](ccl-phet-indicator-level-gains.md) — related
 - [The CCL model integrated with PhET simulation is practical, implemented in all five phases with very practical and reliable categories across all four groups](ccl-phet-practicality-all-phases.md) — related
 - [Students taught with the Progressive Inquiry Model and a chatbot scored higher than a traditionally taught group on all four deep understanding dimensions, with 17% (application) to 44% (interpretation) of variance associated with group](pim-chatbot-dimension-effect-sizes.md) — related

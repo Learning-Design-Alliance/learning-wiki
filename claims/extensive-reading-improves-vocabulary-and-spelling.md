@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Extensive reading improves vocabulary acquisition and spelling through repeated meaningful exposure
-description: Extensive reading improves vocabulary acquisition and spelling through repeated meaningful exposure
+title: "Extensive reading is reported to build vocabulary through repeated exposure to words in context, and is strongly related to better spelling"
+description: "Extensive reading is reported to build vocabulary through repeated exposure to words in context, and is strongly related to better spelling"
 id: extensive-reading-improves-vocabulary-and-spelling
 status: review
 generated:
@@ -29,7 +29,7 @@ sources:
     rigour: 1
 ---
 
-# Extensive reading improves vocabulary acquisition and spelling through repeated meaningful exposure
+# Extensive reading is reported to build vocabulary through repeated exposure to words in context, and is strongly related to better spelling
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · review `r1` · `q2`
@@ -48,7 +48,7 @@ Hardy, J. E., & Rodrigo, V. (2025). Incorporating Extensive Reading into the For
 
 `q2 · i?` · `review · r1`
 
-The review reports, citing Grabe & Stoller (1997), Horst (2005), Krashen (1989), Nagy, Herman, & Anderson (1985), Nation (2014), Pigada & Schmitt (2006), and Rodrigo (2009), that ER builds vocabulary because "repeated exposure in various contexts is essential for vocabulary learning". No effect sizes are printed.
+The review reports, citing Grabe & Stoller (1997), Horst (2005), Krashen (1989), Nagy, Herman, & Anderson (1985), Nation (2014), Pigada & Schmitt (2006), and Rodrigo (2009), that extensive reading builds vocabulary. It adds, citing Schmitt & Schmitt (2020), that "repeated exposure in various contexts is essential for vocabulary learning". No effect sizes are printed.
 
 > "By exposing learners to a large amount of words in meaningful, varied and repeated contexts, extensive reading helps learners internalize new vocabulary, enlarge their vocabulary size, and correct spelling"
 

@@ -47,4 +47,4 @@ Quasi-experimental pretest-posttest study with 44 fifth-grade students in Istanb
 ## Related Claims
 - [Both computer game practice and classical homework practice produce statistically significant pretest-to-posttest achievement gains in basic mathematics skills](both-practice-methods-significant-pre-post-gains.md) — related
 - [ASSISTments use in grade 7 math homework produces a statistically significant long-term positive effect on grade 8 state test scores one year after the intervention ends](assistments-long-term-math-impact-grade-8.md) — related
-- [Playing mathematical board games at school significantly improved 3rd-grade students' ability to solve additive-change (transformation) problems](board-games-improve-additive-change-problem-solving.md) — related
+- [Third graders who played mathematical board games at school for two months did better on additive-change (transformation) problems than a comparison group](board-games-improve-additive-change-problem-solving.md) — related

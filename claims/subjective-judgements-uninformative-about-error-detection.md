@@ -84,5 +84,5 @@ Same Site A sample (n = 639): the printed correlation of self-rated quality with
 
 ## Related Claims
 - [Students who evaluated whole AI-generated drafts caught more planted errors than all other arms, while students who only adjudicated AI-proposed localised edits were statistically equivalent to the no-AI control on detection](whole-text-diagnosis-builds-error-detection-adjudication-does-not.md) — related
-- [In two secondary-school writing studies, peer reviewers' own performance predicted how helpful their feedback was but not how accurately it identified problems](peer-feedback-accuracy-depends-on-expertise.md) — related
+- [In one secondary-school study, peer reviewers' own writing performance predicted how helpful their feedback was but not how accurately it identified problems; in another, peer ratings were about as reliable in lower- as in higher-performing schools](peer-feedback-accuracy-depends-on-expertise.md) — related
 - [A formative assessment script increases the quantity and quality of peer feedback vocational students generate on a peer's draft](fas-improves-peer-feedback-generation.md) — related

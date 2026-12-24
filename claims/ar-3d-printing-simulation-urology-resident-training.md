@@ -48,7 +48,7 @@ Narrative review synthesis reporting the reviewed meta-analysis (Xiong et al.) f
 
 ## Related Claims
 - [AR training accelerates learning curves, with gains retained when AR is removed](ar-accelerates-learning-curve-retention.md) — a narrower finding that bears on this claim
-- [Three comparative studies reported superior outcomes for distance simulation over traditional training, involving augmented reality telementoring, remote robotic teaching, and a virtual classroom](distance-simulation-superior-outcomes-three-studies.md) — related
+- [Distance simulation matched on-site training in 29 of 32 studies of technical skills, and three studies using augmented reality telementoring, remote robotic teaching, or a virtual classroom reported superior outcomes](distance-simulation-superior-outcomes-three-studies.md) — related
 - [Simulation-based training with the McGill Laparoscopic Inguinal Hernia Simulator improved operating-room GOALS-GH scores by a mean of 3.4 points in a randomised trial](mcgill-lihs-simulation-improves-goals-gh-scores.md) — a broader claim this one bears on
 - [A simulation-based mastery-learning curriculum using the Guildford MATTU TEP model produced faster TEP repair, higher GOALS scores and fewer complications than standard apprenticeship training](guildford-mattu-mastery-learning-improves-tep-outcomes.md) — a broader claim this one bears on
 - [Simulation-based training should be incorporated into surgical curricula targeting novice learners](simulation-training-should-be-incorporated-into-curricula.md) — a broader claim this one bears on

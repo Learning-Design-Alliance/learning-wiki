@@ -12,7 +12,7 @@ newest_evidence: 2014
 sources:
   - id: vahideh-sadat-vahedi-2014
     resource: "https://doi.org/10.18052/www.scipress.com/ilshs.13.10"
-    title: "Vahideh Sadat Vahedi, Behzad Ghonsooly, and Reza Pishghadam. (2014). Vocabulary Glossing: A Meta-Analysis of the Relative Effectiveness of Different Gloss Types on L2 Vocabulary Acquisition. Teaching English with Technology, 16(1), 3-25. http://www.tewtjournal.org [doi:10.18052/www.scipress.com/ilshs.13.10](https://doi.org/10.18052/www.scipress.com/ilshs.13.10)"
+    title: "Vahideh Sadat Vahedi, Behzad Ghonsooly, and Reza Pishghadam. (2014). Vocabulary Glossing: A Meta-Analysis of the Relative Effectiveness of Different Gloss Types on L2 Vocabulary Acquisition. Teaching English with Technology, 16(1), 3-25. https://eric.ed.gov/?id=EJ1135927 [doi:10.18052/www.scipress.com/ilshs.13.10](https://doi.org/10.18052/www.scipress.com/ilshs.13.10)"
     author: Vahideh Sadat Vahedi, Behzad Ghonsooly, and Reza Pishghadam
     q: 3
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Vahideh Sadat Vahedi 2014
 
-Vahideh Sadat Vahedi, Behzad Ghonsooly, and Reza Pishghadam. (2014). Vocabulary Glossing: A Meta-Analysis of the Relative Effectiveness of Different Gloss Types on L2 Vocabulary Acquisition. Teaching English with Technology, 16(1), 3-25. http://www.tewtjournal.org [doi:10.18052/www.scipress.com/ilshs.13.10](https://doi.org/10.18052/www.scipress.com/ilshs.13.10)
+Vahideh Sadat Vahedi, Behzad Ghonsooly, and Reza Pishghadam. (2014). Vocabulary Glossing: A Meta-Analysis of the Relative Effectiveness of Different Gloss Types on L2 Vocabulary Acquisition. Teaching English with Technology, 16(1), 3-25. https://eric.ed.gov/?id=EJ1135927 [doi:10.18052/www.scipress.com/ilshs.13.10](https://doi.org/10.18052/www.scipress.com/ilshs.13.10)
 
 `q3 · i?` · `quant-synthesis · r3`
 
@@ -45,7 +45,7 @@ Moderator analysis grouping studies with sample size greater than 60 as large (n
 
 
 ## Related Claims
-- [Learning context (ESL vs EFL) does not significantly moderate the gloss effect, though EFL contexts showed a nominally larger effect](learning-context-not-significant-gloss-moderator.md) — related
+- [The advantage of text-plus-visual glosses over text-only glosses does not differ significantly between ESL and EFL contexts, though it was nominally larger in EFL](learning-context-not-significant-gloss-moderator.md) — related
 - [Research design does not significantly moderate the gloss effect: randomized (ES = 1.16) versus matched (ES = 0.71) studies do not differ significantly](research-design-not-significant-gloss-moderator.md) — related
 - [Program intensity is a significant moderator: high-duration gloss interventions yield larger effects (ES = 1.48) than low-duration ones (ES = 0.57)](program-intensity-moderates-gloss-effect.md) — related
 - [Sampling size is not an effective moderator of AR effects, with large samples (50+) at 0.647 and small samples (1-49) at 0.262](ar-effect-sample-size-not-effective.md) — related

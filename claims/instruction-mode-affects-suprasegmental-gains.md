@@ -45,6 +45,6 @@ MANOVA with univariate tests on aspect-level gains across the three instruction 
 
 
 ## Related Claims
-- [Combined teacher-plus-software instruction significantly outperformed software alone on pronunciation performance](combined-instruction-beats-software-alone.md) — related
+- [Students taught by teacher plus software gained more in pronunciation than software-only students on a planned contrast, but no more than teacher-only students, and the overall difference between modes was not significant](combined-instruction-beats-software-alone.md) — related
 - [Software-only instruction produced significantly greater gains on segmental than on suprasegmental pronunciation aspects](software-gains-segmental-over-suprasegmental.md) — related
 - [CAPT software shows promising results for segmental pronunciation, while prosodic features and fluency still require further research and development](capt-strong-segmentals-weak-prosody.md) — a broader claim this one bears on

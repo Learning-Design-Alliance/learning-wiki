@@ -43,7 +43,7 @@ The authors' forward-looking recommendation is that the results should encourage
 - [Emotional gains under MIT-based instruction varied by intelligence style, with Logical-mathematical and Spatial styles most favoured and Bodily-kinesthetic nearly unaffected](../claims/emotional-gains-vary-by-intelligence-style.md) [+W]
 - [Content-acquisition gains segmented by intelligence style reached significance only for Interpersonal and Intrapersonal IS](../claims/knowledge-gains-by-is-mostly-nonsignificant.md) [+W]
 - [MIT-based instruction produced a statistically significant post-test emotional-yield advantage over traditional instruction](../claims/mit-emotional-posttest-advantage.md) [+W]
-- [MI theory lacks empirical theory-testing research supporting its intelligences as autonomous faculties](../claims/mi-lacks-empirical-theory-testing.md) [-W]
+- [Critics of multiple intelligences theory argue that little empirical research has tested whether its intelligences are autonomous faculties](../claims/mi-lacks-empirical-theory-testing.md) [-W]
 - [Gardner holds intelligences are not interchangeable, so one intelligence cannot substitute for another in learning a domain](../claims/intelligences-not-interchangeable.md) [+W]
 
 ## Related Strategies

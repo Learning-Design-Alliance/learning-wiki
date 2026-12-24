@@ -47,4 +47,4 @@ Study 1, a quantitative questionnaire study testing a TTAT-derived model of phis
 ## Related Claims
 - [Usually 56.04 percent of phishing attacks contain some form of target name in the URL, so end-user phishing URL awareness should be considered to combat phishing threats](phishing-urls-contain-target-name.md) — related
 - [Threat perception, safeguard effectiveness, self-efficacy, perceived severity and perceived susceptibility positively impact threat avoidance behaviour, whereas safeguard cost negatively impacts it](framework-elements-impact-avoidance-behaviour.md) — related
-- [The mobile game is somewhat effective in enhancing the user's phishing awareness](mobile-game-somewhat-effective-phishing-awareness.md) — related
+- [Participants who played an anti-phishing mobile game raised their score at telling phishing from legitimate websites from 55% to 84%, while a group who read an anti-phishing website barely changed](mobile-game-somewhat-effective-phishing-awareness.md) — related

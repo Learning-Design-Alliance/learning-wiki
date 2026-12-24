@@ -13,7 +13,7 @@ generated:
 # ForceSense objective force and time measuring system
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 3 claims (3 for) · 2 studies (1 causal, 1 associational), `q2`–`q3` · 0 of 2 report an effect size · 3 claims rest on one study
+> **Evidence** · 3 claims (3 for) · 2 studies (1 causal, 1 associational), `q2` · 0 of 2 report an effect size · 3 claims rest on one study
 
 ## Description
 ForceSense, made by Medishield in Delft, is an instrumented surgical-simulation assessment system that measures force- and time-based performance parameters and records trials for feedback and learning-curve analysis.
@@ -25,7 +25,7 @@ ForceSense, made by Medishield in Delft, is an instrumented surgical-simulation 
 - **ForceSense force, motion and time tracking system for laparoscopic box trainers**: ForceSense (MediShield B.V., Delft) is a tracking, monitoring and assessment system for box trainers that the article describes as providing "world's first force, motion, and time-based surgical assessment". It measures maximum absolute force, mean force during tissue manipulation, distances traveled by instrument tips, and task time, logs all data with captured video to an online database, and gives trainees visual force feedback on a connected tablet with penalty thresholds for excessive force. In this study it continuously tracked every trial during a six-task at-home laparoscopic training curriculum. (Hardon Sem F. et al. (2018))
 
 ### Claims
-- [Force-based parameters distinguish novices, intermediates and experts on a robotic suturing task, establishing construct validity](../claims/force-parameters-distinguish-robotic-surgery-experience-groups.md) [+M]
+- [On a robotic suturing task, completion time, mean force, maximum impulse and force volume differed between novices, intermediates and experts, supporting their use in assessing tissue handling](../claims/force-parameters-distinguish-robotic-surgery-experience-groups.md) [+M]
 - [In novice residents, at-home box trainer training significantly reduced maximum exerted force on several laparoscopic tasks](../claims/at-home-training-reduced-max-force-laparoscopic-tasks.md) [+M]
 - [Instrument handling outcomes (time and motion parameters) decreased significantly in five of six tasks after at-home training](../claims/time-motion-parameters-decreased-after-training.md) [+M]
 

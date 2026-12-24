@@ -64,7 +64,7 @@ Same G1 regression analyses with confidence-scored pretest. The discussion state
 
 
 ## Related Claims
-- [The prerequisite test model did not statistically significantly predict performance in the second game, G2, limiting generalizability](g2-model-not-significant-generalizability-limited.md) — related
+- [A short prerequisite quiz predicted players' performance in one cybersecurity game but not in a second, so its predictive value may not generalize](g2-model-not-significant-generalizability-limited.md) — related
 - [Self-assessment does not statistically significantly predict performance in cybersecurity games](self-assessment-not-reliable-cybersecurity-game-predictor.md) — reports the opposite
 - [Pretest scores correlate moderately with game score and finished levels, and all performance predictors negatively correlate with perceived game difficulty](pretest-correlations-game-score-difficulty.md) — related
 - [Case analysis of individual game events reveals anomalies — high-pretest players quitting and low-pretest players succeeding — that may add noise to regression models](game-event-case-anomalies-noise-in-models.md) — related

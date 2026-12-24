@@ -45,7 +45,7 @@ Two-level multilevel model of French exam grades (1–10 scale) over the school 
 
 
 ## Related Claims
-- [Providing grade estimates after each exam improved secondary students' calibration accuracy over a school year, regardless of the level of reflection support](grade-estimates-improve-calibration-secondary.md) — related
+- [Secondary students who estimated their grade after each French exam became better calibrated over a school year, whatever the level of reflection support](grade-estimates-improve-calibration-secondary.md) — related
 - [Calibration accuracy improvements on French did not transfer to German and Math courses without the intervention, arguing against a maturation explanation](no-calibration-transfer-german-math.md) — related
 - [The level of reflection support (practice-only, grade comparison, or reflection prompts) did not differentially affect the improvement of secondary students' calibration accuracy over time](reflection-support-no-differential-calibration-gain.md) — related
 - [Students in the Reflection condition became more confident in their grade estimates over the school year, unlike students in the Practice and Grade comparison conditions](reflection-condition-increased-second-order-judgements.md) — related

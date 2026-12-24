@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.48550/arxiv.1110.2764"
     title: "Moore, J. C., & Rubbo, L. J. (2011). Scientific reasoning abilities of non-science majors in physics-based courses. https://arxiv.org/abs/1110.2764 [doi:10.48550/arxiv.1110.2764](https://doi.org/10.48550/arxiv.1110.2764)"
     author: "Moore, J. C., & Rubbo, L. J."
-    q: 2
+    q: 1
     i: "?"
     kind: associational
     rigour: 1
@@ -23,12 +23,12 @@ sources:
 # In physics-based courses for non-science majors taught with active-engagement pedagogy, normalized gains were 0.38–0.42 on content tests but 0.06 on a scientific-reasoning test
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r1` · `q2`
+> **Evidence** · 1 study · associational `r1` · `q1`
 > **Currency** · newest study 2011 · not yet checked against its sources · not reviewed by a person
 <!-- title before 2026-10-15: Research-verified active-engagement pedagogy yields significant content gains (g ≈ 0.38–0.42) but essentially zero gains on the LCTSR (g = 0.06) without explicit reasoning instruction -->
 
 ## Subclaims
-`q2 i?` Average normalized gains of 0.38 (DIRECT), 0.42 (TUG-K), and 0.39 (SPCI) were achieved under reformed pedagogy, while LCTSR gains were 0.06, essentially equivalent to zero. [→ Moore 2011](#moore-2011)
+`q1 i?` Average normalized gains of 0.38 (DIRECT), 0.42 (TUG-K), and 0.39 (SPCI) were achieved under reformed pedagogy, while LCTSR gains were 0.06, essentially equivalent to zero. [→ Moore 2011](#moore-2011)
 
 ## Evidence
 
@@ -36,9 +36,9 @@ sources:
 
 Moore, J. C., & Rubbo, L. J. (2011). Scientific reasoning abilities of non-science majors in physics-based courses. https://arxiv.org/abs/1110.2764 [doi:10.48550/arxiv.1110.2764](https://doi.org/10.48550/arxiv.1110.2764)
 
-`q2 · i?` · `associational · r1`
+`q1 · i?` · `associational · r1`
 
-Table II reports average normalized gains for students in the authors' courses over three years: DIRECT g=0.38 (N=40), TUG-K g=0.42 (N=38), SPCI g=0.39 (N=36), and LCTSR g=0.06 (N=62, matched data from both courses). Content gains were significant though lower than some active-engagement algebra/calculus-based courses. These g values are normalized gains (the share of possible pre-to-post improvement achieved), not standardized effect sizes, and there is no comparison group, so no impact code is given (was i2).
+Table II reports average normalized gains for students in the authors' courses over three years: DIRECT g=0.38 (N=40), TUG-K g=0.42 (N=38), SPCI g=0.39 (N=36), and LCTSR g=0.06 (N=62, matched data from both courses). Content gains were significant though lower than some active-engagement algebra/calculus-based courses. These g values are normalized gains (the share of possible pre-to-post improvement achieved), not standardized effect sizes, and there is no comparison group, so no impact code is given.
 
 > "Even though we have been relatively successful with content, we have failed to improve reasoning ability. Average normalized gains on the LCTSR for both physics and astronomy students are essentially equivalent to zero."
 
@@ -76,7 +76,7 @@ Table II reports average normalized gains for students in the authors' courses o
 - [The Lawson test is inadequate as a diagnostic of proportional reasoning as used in physics](lawson-test-inadequate-proportional-diagnostic.md) — related
 - [Student difficulties on the test are not strongly dependent on student population or calculus background, except for honors and active-engagement classes](difficulty-independent-of-calculus-background.md) — related
 - [Teaching by telling is not an effective approach to helping students learn physics; PER-based curricula instead build on interactive engagement](teaching-by-telling-ineffective-physics.md) — related
-- [Students in the reformed Lecture/Studio IPLS course perform at least at the same level on the FCI as interactive-engagement classes teaching traditional content, so the biological focus did not reduce fundamental physics understanding](ipls-biological-focus-no-fci-decrease.md) — related
+- [FCI gains in a reformed Lecture/Studio physics course with a biological focus were at least as high as in an earlier interactive-engagement semester teaching traditional content](ipls-biological-focus-no-fci-decrease.md) — related
 - [Participants' scores on dataset skills and astronomy content questions rose from pre-test to post-test, with larger gains on content, in one single-group pre-post study](dataset-skills-content-simultaneous-gains.md) — related
 - [Overall pre/post-test scores rose from 61% to 80% for the full sample after a three-phase astronomy dataset activity, in one uncontrolled pre-post study](astronomy-dataset-activity-overall-learning-gains.md) — related
 - [CLASS attitude scores are strongly related to change in TUG-K graph-interpretation scores for non-science majors](class-favorability-explains-tug-k-variance.md) — related

@@ -46,5 +46,4 @@ Authors' interpretive discussion of the results of their randomised pilot (35 st
 
 ## Related Claims
 - [Language classes using PeLe mobile testing with enquiry-based post-test activities improved final-test scores while a pen-and-paper control group's scores fell, though the gain is not attributable to PeLe specifically](pele-support-improves-final-test-performance.md) — related
-- [Students reported positive views of the mobile formative assessment model, citing motivation and exam preparation benefits](pele-student-questionnaire-positive-attitudes.md) — related
 - [The authors attribute the observed positive dynamics possibly to the innovative lesson format and emotional background rather than to neural-network use itself](gains-attributed-to-innovative-format-not-neural-networks.md) — related

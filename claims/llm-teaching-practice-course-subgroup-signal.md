@@ -46,7 +46,7 @@ Exploratory subgroup analysis within the pooled score-based synthesis, stratifie
 
 ## Related Claims
 - [LLM-based teaching is associated with higher post-course score-based outcomes than non-AI teaching in an exploratory pooled synthesis (SMD 0.90), with very high heterogeneity](llm-teaching-exploratory-post-course-score-advantage.md) — a broader claim this one bears on
-- [Flipped classrooms are associated with improved procedural/technical skills in medical education (pooled SMD = 1.80), with larger effects among residents and in theoretical-course settings](flipped-classroom-procedural-skills-medical-education.md) — reports the opposite
+- [Flipped classrooms are associated with improved procedural/technical skills in medical education (pooled SMD = 1.80 across four studies), with very wide variation between studies](flipped-classroom-procedural-skills-medical-education.md) — reports the opposite
 - [Flipped classroom significantly improves practical exam scores over lecture-based learning (pooled SMD 0.50)](fc-practical-exam-smd-050.md) — related
 - [Flipped classrooms are associated with higher learner satisfaction in medical education (pooled SMD = 0.69), with residents showing larger improvement than undergraduates (SMD 1.69 vs 0.37)](flipped-classroom-learner-satisfaction-residents.md) — related
 - [Strict knowledge acquisition shows a smaller positive pooled signal for LLM-based teaching (SMD 0.80)](llm-teaching-strict-knowledge-acquisition-signal.md) — related

@@ -17,7 +17,7 @@ sources:
 # Design future cybersecurity PD with contextual guidance, AI-related topics, and up-to-date resource alternatives
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 2 studies (1 associational, 1 design), `q2` · 0 of 2 report an effect size · 3 claims rest on one study
+> **Evidence** · 3 claims (3 for) · 2 studies (1 associational, 1 design), `q1`–`q2` · 0 of 2 report an effect size · 3 claims rest on one study
 
 ## Description
 Based on interview and survey findings about challenges and needs, the authors recommend that future cybersecurity PD incorporate case studies and interactive activities tailored to participants' specific roles, add AI-related content, and keep resources current. Participants "emphasized the need for contextual guidance, including real-world cybersecurity examples, AI-related topics addressing risks like data breaches, and regular updates to resources with alternatives for tools blocked by their school districts". They also stressed clear communication and transparency when commonly used resources are blocked for security reasons.

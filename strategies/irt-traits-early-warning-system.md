@@ -43,7 +43,7 @@ The article proposes that the copying and guessing traits estimated by the 2P3TL
 ## Claims
 
 - [Copying occurs on average about 12% of initial submissions nearly independent of ability, while low-ability students guess more than high-ability students](../claims/copying-12-percent-guessing-ability-dependent.md) [+W]
-- [Adding a copying trait to IRT improves the predictive power of first-attempt homework ability relative to exam-derived ability](../claims/copying-trait-improves-homework-ability-prediction.md) [+W]
+- [Adding a copying trait to an IRT model slightly improves how well first-attempt homework ability predicts exam ability](../claims/copying-trait-improves-homework-ability-prediction.md) [+W]
 - [Adding a guessing trait alone does not improve the correlation between homework-derived and exam-derived ability](../claims/guessing-trait-does-not-improve-ability-correlation.md) [+W]
 - [Early in the semester, first-attempt homework data yields the highest ability-estimate agreement found in the study (cosine similarity 0.72), supporting an early-warning system for learners-at-risk](../claims/early-semester-first-attempt-highest-agreement.md) [+W]
 

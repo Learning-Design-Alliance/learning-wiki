@@ -45,5 +45,5 @@ The editorial reports Overdijk et al.'s analysis of a student dyad using plannin
 
 
 ## Related Claims
-- [Material arrangement of artifacts (strips centered and ordered by length, worksheets held close) affords and stabilizes the initial pattern of activity; later decentralization enables new patterns](material-arrangement-affords-stability.md) — related
+- [In one group of four physics students, keeping paper strips ordered at the table center helped sustain their first way of reasoning, and separating the strips later opened new ways of working together](material-arrangement-affords-stability.md) — related
 - [Dyads collaborating via flexible written paper media exhibit invariant communicative practices across media, participants and topics](invariant-communicative-practices-artifact-mediated-collaboration.md) — related

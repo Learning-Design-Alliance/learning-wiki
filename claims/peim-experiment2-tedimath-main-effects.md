@@ -48,4 +48,4 @@ Zaragoza charter-school study with 92 students divided into four groups (46 firs
 ## Related Claims
 - [In Experiment 1, the three PEIM experimental groups exceeded the two control groups significantly in verbal problem-solving means at end-of-course evaluation](peim-experiment1-experimental-groups-exceed-control.md) — related
 - [In Experiment 2, verbal problem-solving gains were statistically significant for both first- and second-grade PEIM groups on the Mann-Whitney test](peim-experiment2-problem-solving-gains-significant.md) — related
-- [Repeated measures ANOVA shows significant time-of-testing effect and significant time-by-group interaction on word-problem scores](time-by-group-interaction-problem-solving-plan.md) — related
+- [In six sixth-grade classes, how word-problem scores changed from a first to a second test depended on gender combined with whether the test with a printed problem-solving plan came first or second](time-by-group-interaction-problem-solving-plan.md) — related

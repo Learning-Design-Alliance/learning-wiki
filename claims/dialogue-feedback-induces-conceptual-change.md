@@ -45,7 +45,7 @@ Qualitative dialogue comparison in Table 1 (10% unlearning split): the agent mov
 
 
 ## Related Claims
-- [Coach-guided interactive teaching yields higher and more progressive recovery than static relearning, particularly under moderate forgetting levels (10%–30%)](coach-guided-relearning-beats-static.md) — related
+- [In a simulation where a language model played the novice student, coach-guided dialogue restored more of its suppressed Python knowledge than static retraining, particularly under moderate forgetting levels (10%–30%)](coach-guided-relearning-beats-static.md) — related
 - [Peer Discussion Improves Conceptual Understanding](peer-discussion-improves-conceptual-understanding.md) — related
 - [Conflict-based instruction improves science conceptual learning, though staged contradictions helped only learners who reported being confused, and no study isolates disequilibrium as the mechanism](cognitive-disequilibrium-motivates-conceptual-change.md) — a broader claim this one bears on
 - [Sycophantic failure manifests as indiscriminate correct flips rather than explicit sycophantic agreement, and SFT shifts behavior toward pushback and maintain under non-targeted feedback](sycophancy-via-correct-flip-not-verbal-agreement.md) — related
@@ -53,4 +53,4 @@ Qualitative dialogue comparison in Table 1 (10% unlearning split): the agent mov
 - [Instruction that confronts science misconceptions (conceptual-conflict interventions, refutation text) produces conceptual change more often than standard exposition](misconceptions-interfere-with-new-learning.md) — a broader claim this one bears on
 - [Machine unlearning induces progressively stronger novice-level performance in an LLM teachable agent, with accuracy and F1 declining as the unlearning ratio increases](unlearning-induces-novice-level-degradation.md) — related
 - [Feedback probing for deeper conceptual understanding is reported to be particularly effective in classwide peer feedback, though cognitively more demanding](deep-probing-feedback-especially-effective.md) — related
-- [The deterministic reflection gate reliably distinguished low-effort defenses from substantive ones during validation, coaching filler answers rather than unlocking](reflection-gate-distinguishes-low-effort-defenses.md) — related
+- [In the developers' own testing with sample essays, a rule-based reflection gate coached filler answers and unlocked guidance only for reasoned defenses](reflection-gate-distinguishes-low-effort-defenses.md) — related

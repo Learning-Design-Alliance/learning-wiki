@@ -1,7 +1,7 @@
 ---
 type: claim
-title: ChatGPT assistance disproportionately benefits dental students with low spatial ability; high spatial ability learners show no significant difference between modes
-description: ChatGPT assistance disproportionately benefits dental students with low spatial ability; high spatial ability learners show no significant difference between modes
+title: "Dental students with low spatial ability scored higher on an operational test with ChatGPT added to videos, while those with high spatial ability showed no significant difference; the two effects were not compared directly"
+description: "Dental students with low spatial ability scored higher on an operational test with ChatGPT added to videos, while those with high spatial ability showed no significant difference; the two effects were not compared directly"
 id: chatgpt-benefits-low-spatial-ability-learners-most
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-11-06
 evidence_strength: moderate
 newest_evidence: 2025
-source_checked: 2026-12-05
 sources:
   - id: qiao-j-2025
     resource: "https://doi.org/10.2196/68538"
@@ -29,11 +28,11 @@ sources:
     rigour: 2
 ---
 
-# ChatGPT assistance disproportionately benefits dental students with low spatial ability; high spatial ability learners show no significant difference between modes
+# Dental students with low spatial ability scored higher on an operational test with ChatGPT added to videos, while those with high spatial ability showed no significant difference; the two effects were not compared directly
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
-> **Currency** · newest study 2025 · checked against its sources 2026-12-05 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Among low spatial ability learners, the ChatGPT group scored higher on the operational test than the control group (mean 70.20, SD 10.71 vs mean 55.41, SD 13.31; P<.001). [→ Qiao J 2025](#qiao-j-2025)
@@ -47,7 +46,7 @@ Qiao J, Bajpai M, Metcalf M, Yin R, Huang S, Wen C, Bai X, Li S, Wang S, Wang X,
 
 `q3 · i?` · `causal · r2`
 
-Median split on the Purdue Spatial Visualization Test: Rotations divided participants into high and low spatial ability groups; independent samples t tests compared modes within each group. The low-ability contrast was statistically significant (P<.001, df 91 per Table 2).
+Median split on the Purdue Spatial Visualization Test: Rotations divided participants into high and low spatial ability groups; independent samples t tests compared modes within each group, and no test of the interaction between spatial ability and mode is reported. The low-ability contrast was statistically significant (P<.001, df 91 per Table 2).
 
 > "With regard to those with low spatial abilities, the operational scores achieved by the ChatGPT group (mean 70.20, SD 10.71) were found to be higher than those attained by the control group (mean 55.41, SD 13.31)."
 

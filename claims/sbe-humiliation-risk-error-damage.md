@@ -45,7 +45,7 @@ Discussion of the 327-narrative dataset: humiliation narratives (8/327) were ass
 
 
 ## Related Claims
-- [Five mechanisms supported learning in powerful SBE narratives: verisimilitude; feedback, debriefing and facilitation; observation of self and others; repetition of activities; and role-playing the patient](sbe-learning-mechanism-themes.md) — related
+- [Learners' accounts of powerful simulation experiences credited five mechanisms for learning: verisimilitude; feedback, debriefing and facilitation; observation of self and others; repetition; and role-playing the patient](sbe-learning-mechanism-themes.md) — related
 - [Stress and anxiety are the predominant emotions reported in simulation-based education research and affect academic outcomes mainly in an obstructive way](stress-anxiety-predominant-sbe-review.md) — related
 - [Powerful SBE experiences narrated by health professionals fall into four categories, dominated by progress narratives (81%), with transformation, practice and humiliation narratives each around 8% or less](sbe-narrative-categories-progress-dominant.md) — related
 - [Powerful SBE narratives share recurrent features regardless of category: early-training timing, dramatic scenarios, developing appreciation of SBE, highly emotional experiences, things going wrong, and ongoing reflection](sbe-powerful-narrative-recurrent-features.md) — related

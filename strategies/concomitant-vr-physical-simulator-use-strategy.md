@@ -40,7 +40,7 @@ The review recommends combining simulator types rather than choosing one: "conco
 
 - [VR and physical simulators show skill transferability and an additive effect when used together in urological training](../claims/vr-physical-simulator-skill-transferability-additive.md) [+M]
 - [An immersive VR PCNL simulator outperformed conventional VR in ratings but did not differ from a porcine physical model](../claims/immersive-vr-pcnl-vs-porcine-ratings.md) [~W]
-- [Digital effectiveness depends on the skill taught: virtual training matched face-to-face for suturing and knot-tying, but computer-based learning fell short for CPR](../claims/skill-type-moderates-digital-effectiveness-suturing-cpr.md) [~W]
+- [Live virtual classroom training matched face-to-face training for suturing and knot-tying, but computer-based learning fell short for suturing and CPR](../claims/skill-type-moderates-digital-effectiveness-suturing-cpr.md) [~W]
 
 ## Related Strategies
 

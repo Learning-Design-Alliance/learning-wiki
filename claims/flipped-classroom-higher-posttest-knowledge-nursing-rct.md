@@ -45,7 +45,7 @@ A single-blind parallel-group pretest-posttest RCT with 58 nursing students (29 
 
 
 ## Related Claims
-- [Flipped ESL/EFL grammar instruction produced significant achievement gains on a grammar test while nonflipped in-class mini-lectures did not](flipped-classroom-grammar-achievement-gains-esl-efl.md) — related
+- [ESL/EFL students in flipped classes gained significantly on a grammar test while students in nonflipped classes with in-class mini-lectures did not](flipped-classroom-grammar-achievement-gains-esl-efl.md) — related
 - [After adjusting for pre-test differences, there was no statistically significant difference in writing improvement between students of experienced and inexperienced flipped-learning teachers](no-teacher-experience-difference-flipped-ancova.md) — related
 - [Both groups improved significantly from pretest to posttest, but improvement was significantly greater in the flipped classroom condition](flipped-rct-greater-within-group-gain.md) — related
 - [Gamification in a flipped learning environment produced higher knowledge-evaluation scores than gamification, flipped class and lecture methods in nursing students learning health assessment](gamification-flipped-environment-higher-knowledge-scores.md) — related

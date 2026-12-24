@@ -1,7 +1,7 @@
 ---
 type: claim
-title: DBT-based video tutorials significantly improve procedural knowledge for software tasks from pre-test to practice and post-tests
-description: DBT-based video tutorials significantly improve procedural knowledge for software tasks from pre-test to practice and post-tests
+title: "Students scored higher on software formatting tasks after demonstration-based video tutorials than before them, both during practice and two weeks later"
+description: "Students scored higher on software formatting tasks after demonstration-based video tutorials than before them, both during practice and two weeks later"
 id: dbt-video-tutorials-improve-procedural-knowledge
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.1007/s11251-016-9394-9"
     title: "Hans van der Meij, Jan van der Meij. (2016). Demonstration-based training (DBT) in the design of a video tutorial for software training. Instr Sci 44:527–542. https://doi.org/10.1007/s11251-016-9394-9"
     author: Hans van der Meij, Jan van der Meij
-    q: 3
+    q: 1
     i: 3
     kind: causal
     rigour: 2
 ---
 
-# DBT-based video tutorials significantly improve procedural knowledge for software tasks from pre-test to practice and post-tests
+# Students scored higher on software formatting tasks after demonstration-based video tutorials than before them, both during practice and two weeks later
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
+> **Evidence** · 1 study · causal `r2` · `q1` · `i3` large
 > **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i3` Compared with pre-test scores, participants' scores after working with the tutorials were higher at all three subsequent testing points, with the delayed post-test gain at d = 1.15. [→ Hans van der Meij 2016](#hans-van-der-meij-2016)
+`q1 i3` Compared with pre-test scores, participants' scores after working with the tutorials were higher at all three subsequent testing points, with the delayed post-test gain at d = 1.15. [→ Hans van der Meij 2016](#hans-van-der-meij-2016)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Hans van der Meij, Jan van der Meij. (2016). Demonstration-based training (DBT) in the design of a video tutorial for software training. Instr Sci 44:527–542. https://doi.org/10.1007/s11251-016-9394-9
 
-`q3 · i3` · `causal · r2`
+`q1 · i3` · `causal · r2`
 
-Quasi-experimental study of 55 German school students learning Word formatting via video tutorials. A repeated measures ANOVA showed a significant main effect of time; "compared with pre-test scores, participants' scores after working with the tutorials were higher at all three subsequent testing points."
+Study of 55 German school students learning Word formatting via one of two video tutorials, with no untrained comparison group. A repeated measures ANOVA showed a significant main effect of time; "compared with pre-test scores, participants' scores after working with the tutorials were higher at all three subsequent testing points."
 
 > "Even the lowest of these three scores (i.e., delayed post-test) was signiﬁcantly higher than the pre-test score, F(1, 53) = 41.72, p \ 0.001, d = 1.15."
 

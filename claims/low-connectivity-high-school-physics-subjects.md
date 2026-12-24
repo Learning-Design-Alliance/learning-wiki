@@ -46,5 +46,5 @@ Projected subject network analysis using edge weight and edge random-walk betwee
 
 
 ## Related Claims
-- [Integrated Science is weakly connected or disconnected from other science subjects, raising concerns it cannot fulfill its intended bridging role](integrated-science-weak-connectivity-bridging.md) — related
+- [In South Korea's 2022 curriculum, the achievement standards for Integrated Science connect weakly or not at all with those of earlier Science and high school physics subjects, so the subject may not bridge them as intended](integrated-science-weak-connectivity-bridging.md) — related
 - [Middle school Science serves as a core component connecting elementary school Science to high school physics subjects](middle-school-science-core-connector.md) — related

@@ -64,7 +64,7 @@ End-of-program written responses from the same reflection analysis showed a mark
 
 
 ## Related Claims
-- [Short online pedagogy courses shifted university teachers’ interpretations of a learning-focused teaching video from knowledge transmission toward learning facilitation](short-online-training-shifts-interpretations-learning-focused-video.md) — related
+- [After short online pedagogy courses, more university teachers interpreted a learning-focused teaching video as learning facilitation rather than knowledge transmission](short-online-training-shifts-interpretations-learning-focused-video.md) — related
 - [Professional learning experiences shift teachers' beliefs away from traditional views toward practice-based science and increase implementation confidence, with gains leveling off after initial workshops](openscied-pd-shifts-teacher-beliefs-confidence.md) — a broader claim this one bears on
 - [Team-based professional development is associated with shifts toward more student-centered teaching in qualitative studies, but not in one quantitative online-training study](team-pd-teaching-approach-shift.md) — a broader claim this one bears on
 - [Longer-serving clinical faculty show lower preference for teacher-centeredness, suggesting teaching conceptions shift with experience](longer-serving-faculty-less-teacher-centered.md) — related

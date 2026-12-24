@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1016/j.compedu.2023.104985"
     title: "Wilson, J., Zhang, F., Palermo, C., Cordero, T. C., Myers, M. C., Eacker, H., Potter, A., & Coles, J. (2024). Predictors of middle school students’ perceptions of automated writing evaluation. Computers & Education, 211, 104985. https://doi.org/10.1016/j.compedu.2023.104985"
     author: "Wilson, J., Zhang, F., Palermo, C., Cordero, T. C., Myers, M. C., Eacker, H., Potter, A., & Coles, J."
-    q: 3
+    q: 1
     i: "?"
     kind: associational
     rigour: 2
@@ -23,11 +23,11 @@ sources:
 # Students tended to make more edits than substantive revisions when responding to MI Write's automated feedback
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r2` · `q3`
+> **Evidence** · 1 study · associational `r2` · `q1`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Using latent semantic analysis with a cosine distance criterion of at least 0.01, the average number of prompts completed with at least two revisions was approximately two with a mode of zero, indicating students made more surface-level edits than substantive revisions. [→ Wilson 2024](#wilson-2024)
+`q1 i?` Using latent semantic analysis with a cosine distance criterion of at least 0.01, the average number of prompts completed with at least two revisions was approximately two with a mode of zero, indicating students made more surface-level edits than substantive revisions. [→ Wilson 2024](#wilson-2024)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Wilson, J., Zhang, F., Palermo, C., Cordero, T. C., Myers, M. C., Eacker, H., Potter, A., & Coles, J. (2024). Predictors of middle school students’ perceptions of automated writing evaluation. Computers & Education, 211, 104985. https://doi.org/10.1016/j.compedu.2023.104985
 
-`q3 · i?` · `associational · r2`
+`q1 · i?` · `associational · r2`
 
 NLP analysis using bag-of-words vectorization and cosine distance to distinguish edits from revisions across student drafts. Students completed approximately two prompts with at least two revisions on average, with a mode of zero.
 

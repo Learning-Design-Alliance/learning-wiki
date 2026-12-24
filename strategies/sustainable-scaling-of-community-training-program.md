@@ -17,7 +17,7 @@ sources:
 # Scale training sustainably through geographic spread, online delivery, community growth and a supported core team
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (1 for, 1 mixed, 1 against) · 2 studies (1 qualitative, 1 design), `q2` · 0 of 2 report an effect size · 3 claims rest on one study
+> **Evidence** · 3 claims (1 for, 1 mixed, 1 against) · 2 studies (1 qualitative, 1 design), `q1`–`q2` · 0 of 2 report an effect size · 3 claims rest on one study
 
 ## Description
 For long-term sustainability, the article recommends spreading training events and expertise geographically to keep costs low, moving to an online training model to reduce the financial burdens of in-person training, and structuring training so a minimal set of people is needed for maintenance and per-event costs are minimized. It further recommends growing the community, providing recognition and possible financial incentives, building a core team focused on the mission, and scaling mentorship and leadership at local and regional levels, including engaging more labs and institutes and promoting equity, diversity, inclusion and accessibility.
@@ -40,7 +40,7 @@ For long-term sustainability, the article recommends spreading training events a
 
 - [The HSF/IRIS-HEP program has trained over 1000 HEP participants with nearly 100 educators across about a dozen events](../claims/hep-training-reached-over-1000-participants.md) [+W]
 - [Virtual training events reach more participants more equitably than in-person events, but attendance is typically only 50% of registrations](../claims/virtual-training-broader-reach-lower-attendance.md) [~W]
-- [Geographic distance and insufficient internet bandwidth can derail rural schools' plans for cross-school professional learning communities](../claims/rural-distance-and-bandwidth-derail-plans-for-cross-school-plcs.md) [-W]
+- [At one remote rural school, too little internet bandwidth delayed an online professional learning community planned to overcome the distance to other schools](../claims/rural-distance-and-bandwidth-derail-plans-for-cross-school-plcs.md) [-W]
 
 ## Related Strategies
 

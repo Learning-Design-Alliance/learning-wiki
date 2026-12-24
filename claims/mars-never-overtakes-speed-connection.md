@@ -45,4 +45,4 @@ Qualitative observation of the gamified overtaking activity with French 12-year-
 
 
 ## Related Claims
-- [In the enacted overtaking activity, the concept of alignment with the Sun emerged from the learners themselves](alignment-concept-emerged-from-learners-overtaking.md) — related
+- [When pupils acted out planets overtaking one another, they came to state that the two planets line up with the Sun, in most groups after the teacher drew attention to the positions](alignment-concept-emerged-from-learners-overtaking.md) — related

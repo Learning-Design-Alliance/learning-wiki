@@ -21,7 +21,7 @@ sources:
     rigour: 1
   - id: shih-yin-lin-and-chandralekha-singh-2016
     resource: "https://doi.org/10.48550/arXiv.1609.00018"
-    title: "Shih-Yin Lin and Chandralekha Singh. (2016). Can Free-Response Questions Be Approximated by Multiple-Choice Equivalents? Department of Physics and Astronomy, University of Pittsburgh. Originally published 2010. [doi:10.48550/arXiv.1609.00018](https://doi.org/10.48550/arXiv.1609.00018)"
+    title: "Shih-Yin Lin and Chandralekha Singh. (2016). Can Free-Response Questions Be Approximated by Multiple-Choice Equivalents? Department of Physics and Astronomy, University of Pittsburgh. [doi:10.48550/arXiv.1609.00018](https://doi.org/10.48550/arXiv.1609.00018)"
     author: Shih-Yin Lin and Chandralekha Singh
     q: 2
     i: 3
@@ -29,7 +29,7 @@ sources:
     rigour: 1
   - id: shih-yin-lin-and-chandralekha-singh-2016-2
     resource: "https://doi.org/10.48550/arXiv.1609.00018"
-    title: "Shih-Yin Lin and Chandralekha Singh. (2016). Can Free-Response Questions Be Approximated by Multiple-Choice Equivalents? Department of Physics and Astronomy, University of Pittsburgh. Originally published 2010. [doi:10.48550/arXiv.1609.00018](https://doi.org/10.48550/arXiv.1609.00018)"
+    title: "Shih-Yin Lin and Chandralekha Singh. (2016). Can Free-Response Questions Be Approximated by Multiple-Choice Equivalents? Department of Physics and Astronomy, University of Pittsburgh. [doi:10.48550/arXiv.1609.00018](https://doi.org/10.48550/arXiv.1609.00018)"
     author: Shih-Yin Lin and Chandralekha Singh
     q: 2
     i: 3
@@ -65,7 +65,7 @@ Correlation analysis (N=153) in course A between rubric-graded free-response per
 
 ### Shih-Yin Lin and Chandralekha Singh 2016
 
-Shih-Yin Lin and Chandralekha Singh. (2016). Can Free-Response Questions Be Approximated by Multiple-Choice Equivalents? Department of Physics and Astronomy, University of Pittsburgh. Originally published 2010. [doi:10.48550/arXiv.1609.00018](https://doi.org/10.48550/arXiv.1609.00018)
+Shih-Yin Lin and Chandralekha Singh. (2016). Can Free-Response Questions Be Approximated by Multiple-Choice Equivalents? Department of Physics and Astronomy, University of Pittsburgh. [doi:10.48550/arXiv.1609.00018](https://doi.org/10.48550/arXiv.1609.00018)
 
 `q2 · i3` · `causal · r1`
 
@@ -75,7 +75,7 @@ Correlation analysis (N=153) in course A between rubric-graded free-response sco
 
 ### Shih-Yin Lin and Chandralekha Singh 2016 (2)
 
-Shih-Yin Lin and Chandralekha Singh. (2016). Can Free-Response Questions Be Approximated by Multiple-Choice Equivalents? Department of Physics and Astronomy, University of Pittsburgh. Originally published 2010. [doi:10.48550/arXiv.1609.00018](https://doi.org/10.48550/arXiv.1609.00018)
+Shih-Yin Lin and Chandralekha Singh. (2016). Can Free-Response Questions Be Approximated by Multiple-Choice Equivalents? Department of Physics and Astronomy, University of Pittsburgh. [doi:10.48550/arXiv.1609.00018](https://doi.org/10.48550/arXiv.1609.00018)
 
 `q2 · i3` · `causal · r2`
 
@@ -84,8 +84,7 @@ Dichotomous simulation correlations in the same Table IX analysis (N=153): the c
 > "When it comes to the correlation between the rubric -graded FR performance and the dichotomous multiple-choice simulation, the correlation coefficient for Question 1 is similarly high but the correlation coefficient for Question 2 drops to 0.483."
 
 ## Discussion
-
-
+Problems in the article itself, found on checking this page against it: Both scores come from the same written answers, and the weights were set to match the rubric, so a higher weighted correlation is partly built in; the authors say so for the between-course comparison.
 
 ## Related Claims
 

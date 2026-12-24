@@ -53,5 +53,5 @@ Interview study with three teachers and twelve students: "The interviews reveale
 - [Teachers ranked all whole class visualizations higher than any of the equity visualizations despite the equity visualizations' role in prompting equity reflections](teachers-prefer-whole-class-visualizations.md) — related
 - [Students find reflective prompts accompanied by visual elements more actionable and easier to interpret than plain-text prompts](visual-prompts-more-actionable-than-plain-text.md) — related
 - [Students preferred charts and props over visual media because they found them more practical and more helpful for understanding](students-prefer-charts-props-over-visual.md) — related
-- [Radar charts after feedback helped novice nurses identify strengths, weaknesses and track progress across clinical domains](mini-cex-dops-radar-charts-progress-tracking.md) — related
+- [Educators said radar charts of assessment scores show novice nurses their strengths, weaknesses and progress](mini-cex-dops-radar-charts-progress-tracking.md) — related
 - [Adding a radar chart to the diagnostic page design A improves all four measured engagement factors in an A/B test on Santa users](radar-chart-improves-engagement-santa.md) — related

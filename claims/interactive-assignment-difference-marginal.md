@@ -46,5 +46,5 @@ Descriptive comparison of assignment performance in the same randomized two-grou
 
 ## Related Claims
 - [Eighth-grade geometry students taught with the think-talk-write strategy show higher mathematical representation ability than students taught with the expository strategy](ttw-beats-expository-mathematical-representation.md) — related
-- [Higher proportion of student-generated text in prompts is marginally associated with learning gains, and the structured interface increased self-written input only while in use](self-generated-prompt-input-marginal-learning-association.md) — related
+- [Students who wrote more of their prompts themselves tended to gain more, but not significantly, and a structured interface increased self-written input only while in use](self-generated-prompt-input-marginal-learning-association.md) — related
 - [Higher e-module engagement clusters had marginally higher final course grades, with significant differences for the Journal Article assignment and Concept Map modules](engagement-final-grade-differences-journal-concept-map.md) — related

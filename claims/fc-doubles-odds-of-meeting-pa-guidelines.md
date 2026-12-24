@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Flipped classroom students are nearly twice as likely to meet physical activity recommendations as traditional-instruction students immediately post-course.
-description: Flipped classroom students are nearly twice as likely to meet physical activity recommendations as traditional-instruction students immediately post-course.
+title: "Flipped classroom students had 1.87 times the odds of reporting enough physical activity to meet guidelines, compared with traditional-instruction students, immediately after the course"
+description: "Flipped classroom students had 1.87 times the odds of reporting enough physical activity to meet guidelines, compared with traditional-instruction students, immediately after the course"
 id: fc-doubles-odds-of-meeting-pa-guidelines
 status: review
 generated:
@@ -15,19 +15,19 @@ sources:
     title: "Yang Hechong, Cheng Shuaichao, Cheng Guangxin. (2026). The impact of the flipped classroom model on college students' physical exercise behavior: a chain mediation effect of self-directed learning ability and exercise motivation. Frontiers in Public Health. https://doi.org/10.3389/fpubh.2026.1804884"
     author: Yang Hechong, Cheng Shuaichao, Cheng Guangxin
     q: 3
-    i: 2
+    i: 1
     kind: causal
     rigour: 2
 ---
 
-# Flipped classroom students are nearly twice as likely to meet physical activity recommendations as traditional-instruction students immediately post-course.
+# Flipped classroom students had 1.87 times the odds of reporting enough physical activity to meet guidelines, compared with traditional-instruction students, immediately after the course
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium
+> **Evidence** · 1 study · causal `r2` · `q3` · `i1` small
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i2` The odds of meeting physical activity guidelines were 1.87 times higher in the flipped classroom group than control. [→ Yang Hechong 2026](#yang-hechong-2026)
+`q3 i1` The odds of meeting physical activity guidelines, by self-report, were 1.87 times higher in the flipped classroom group than control. [→ Yang Hechong 2026](#yang-hechong-2026)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Yang Hechong, Cheng Shuaichao, Cheng Guangxin. (2026). The impact of the flipped classroom model on college students' physical exercise behavior: a chain mediation effect of self-directed learning ability and exercise motivation. Frontiers in Public Health. https://doi.org/10.3389/fpubh.2026.1804884
 
-`q3 · i2` · `causal · r2`
+`q3 · i1` · `causal · r2`
 
-Generalized linear mixed model on the binary IPAQ-SF-derived indicator (≥150 min/week MVPA), adjusted for baseline PA, sex, BMI, and class-level clustering. The odds ratio of 1.87 indicates flipped students were nearly twice as likely to achieve recommended activity levels.
+Generalized linear mixed model on the binary IPAQ-SF-derived indicator (≥150 min/week MVPA), adjusted for baseline PA, sex, BMI, and class-level clustering. The odds ratio of 1.87 compares odds, not probabilities, and activity was self-reported on a questionnaire.
 
 > "The odds of meeting PA guidelines were 1.87 times higher in FC group than control (95% CI [1.21, 2.89], p = 0.004)."
 

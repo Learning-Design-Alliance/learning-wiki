@@ -45,5 +45,5 @@ Self-reported outcomes from the final questionnaire on environmental habits admi
 
 
 ## Related Claims
-- [Participation in the A-BASE-DE-PROS service-learning project increased students' knowledge of the SDGs, which before participation was around 50%](aps-sdg-knowledge-increase-abase-de-pros.md) — related
+- [Students' knowledge of the SDGs, around 50% beforehand, was higher after taking part in the A-BASE-DE-PROS service-learning project](aps-sdg-knowledge-increase-abase-de-pros.md) — related
 - [The intervention increased students' declared intentions to adopt eco-responsible behaviors across water economy, pollution prevention and forest preservation](intervention-increases-eco-responsible-behavior-intentions.md) — related

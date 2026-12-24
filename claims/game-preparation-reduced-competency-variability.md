@@ -49,5 +49,5 @@ Same pretraining scenario assessment in the quasi-experimental study (18 reading
 - [Residents preparing with the serious game spent 2.5 extra hours on self-study compared with manual-only preparation](game-preparation-increased-self-study-time.md) — related
 - [Adding a serious game to manual-based preparation improves residents' clinical emergency care competencies before classroom training (Glass's d = 0.62)](serious-game-preparation-higher-clinical-competency.md) — related
 - [Standard clinical training reduced variability of competency scores more than traditional training, suggesting homogenization of new graduate nurses' competencies](standard-training-reduces-competency-score-variability.md) — related
-- [Differentiated instruction reduced the experimental group's score standard deviation (6.30 to 4.73) while the control group's stayed nearly unchanged (6.44 to 6.47)](di-reduced-classroom-diversity-sd.md) — related
+- [Score spread narrowed in the class taught with differentiated instruction (standard deviation 6.30 to 4.73) and stayed nearly unchanged in the comparison class (6.44 to 6.47)](di-reduced-classroom-diversity-sd.md) — related
 - [Serious-game preparation shows no effect on communication competencies or global performance before training](no-game-effect-communication-global-performance.md) — related

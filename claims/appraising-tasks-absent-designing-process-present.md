@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1016/j.learninstruc.2023.101823"
     title: "Van Hooijdonk, M., Mainhard, T., Kroesbergen, E. H., & Van Tartwijk, J. (2023). Creative problem solving in primary school students. Learning and Instruction, 88, 101823. https://doi.org/10.1016/j.learninstruc.2023.101823"
     author: "Van Hooijdonk, M., Mainhard, T., Kroesbergen, E. H., & Van Tartwijk, J."
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 2
@@ -23,11 +23,11 @@ sources:
 # No think-aloud student showed 'appraising tasks' utterances, though all showed 'designing process' utterances within planning your approach
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · qualitative `r2` · `q2`
+> **Evidence** · 1 study · qualitative `r2` · `q1`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Within the planning your approach element, no students questioned whether CPS was a suitable choice for the task (appraising tasks), but all students showed metacognitive designing-process utterances. [→ Van Hooijdonk 2023](#van-hooijdonk-2023)
+`q1 i?` Within the planning your approach element, no students questioned whether CPS was a suitable choice for the task (appraising tasks), but all students showed metacognitive designing-process utterances. [→ Van Hooijdonk 2023](#van-hooijdonk-2023)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Van Hooijdonk, M., Mainhard, T., Kroesbergen, E. H., & Van Tartwijk, J. (2023). Creative problem solving in primary school students. Learning and Instruction, 88, 101823. https://doi.org/10.1016/j.learninstruc.2023.101823
 
-`q2 · i?` · `qualitative · r2`
+`q1 · i?` · `qualitative · r2`
 
 Coded utterance analysis of the 13 think-aloud protocols in Study 1. The study reports "no students showed utterances belonging to the 'appraising tasks' category" while all students showed designing-process utterances (ranging from 3 to 10 utterances, M = 5.31). No effect size is printed.
 

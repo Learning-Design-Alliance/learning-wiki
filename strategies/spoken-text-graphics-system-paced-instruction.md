@@ -17,7 +17,7 @@ sources:
 # Use audio-visual (spoken text with graphics) presentation for system-paced, high element interactivity instruction
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (3 for, 2 mixed) · 4 studies (2 quant-synthesis, 1 causal, 1 review), `q2`–`q3` · 2 of 4 report an effect size · 4 claims rest on one study
+> **Evidence** · 5 claims (3 for, 2 mixed) · 8 studies (5 causal, 2 quant-synthesis, 1 review), `q2`–`q3` · 5 of 8 report an effect size · 2 claims rest on one study
 
 ## Description
 The meta-analysis supports presenting textual information through an auditory mode while graphical information is presented visually, particularly when materials are system-paced and high in element interactivity. The author notes the strong observed effect under system-paced conditions "must be weighed against the additional cost of developing audio-visual instructional materials", and points to inexpensive implementation routes such as tape-recorded instructions and recorded comments in PowerPoint slideshows or Camstudio files stored on websites.

@@ -48,8 +48,8 @@ Wilcoxon–Mann–Whitney comparison of 30 participants stratified into novices 
 - [Prior Knowledge](../learner-variables/prior-knowledge.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
-- [Robotic simulation training independently associated with higher OSATS and TSM scores after adjustment](robotic-simulation-training-higher-performance.md) — related
-- [Task-specific metrics show excellent inter-rater reliability for simulated laparoscopic crural repair assessment](tsm-excellent-inter-rater-reliability-crural-repair.md) — related
+- [Surgeons and residents with robotic simulation training scored higher on a simulated laparoscopic crural repair than those with no simulation training, after adjusting for training level](robotic-simulation-training-higher-performance.md) — related
+- [Three trained graders agreed well when scoring simulated laparoscopic crural repair with task-specific metrics (ICC = 0.85)](tsm-excellent-inter-rater-reliability-crural-repair.md) — related
 - [TSM and OSATS scores strongly positively correlated (Spearman's ρ = 0.88)](tsm-osats-strong-correlation.md) — related
 - [No significant difference in cognitive workload between novices and experienced participants across NASA-TLX domains](no-nasa-tlx-difference-novice-experienced.md) — related
 - [Novices and experienced participants rated the simulator similarly with no significant differences in perceptions](similar-simulator-perceptions-novice-experienced.md) — related

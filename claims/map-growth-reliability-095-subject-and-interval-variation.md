@@ -54,7 +54,6 @@ The report's reliability chapter summary reports marginal (IRT internal consiste
 - [Spanish MAP Growth Reading test-retest reliability ranges from 0.50 at Grade K to 0.83 at Grade 5, with no estimate for Grades 6–8](spanish-map-reading-test-retest-reliability-050-083.md) — a narrower finding that bears on this claim
 - [Fall 2020 MAP Growth tests showed high levels of marginal reliability across all grades in both remote and in-person administration](map-growth-fall-2020-high-marginal-reliability.md) — a narrower finding that bears on this claim
 - [Between-term score correlations are moderate and lowest for Phonological Awareness](spanish-foundational-skills-between-term-correlations.md) — related
-- [The study's self-developed achievement test was judged reliable with a printed correlation coefficient of 0.69](self-developed-test-reliability-069.md) — related
-- [The CSL-LTS demonstrates strong temporal stability with an intraclass correlation coefficient of 0.991 over a 15-day test–retest interval](csl-lts-temporal-stability-icc.md) — related
+- [The Clinical Simulation Learning Leadership and Teamwork Scale, a self-administered questionnaire for nursing students, gave highly stable scores over a 15-day test–retest interval (ICC 0.991)](csl-lts-temporal-stability-icc.md) — related
 - [Students testing as Apparent-expert have a high probability (around 90%) of retesting as A on their next test, regardless of initial grade level](apparent-expert-persistence-90-percent.md) — related
 - [MAP Growth score reliability averages about 0.95, with slightly lower values in Science and early grades](map-growth-reliability-0-95.md) — possibly the same claim (merge candidate)

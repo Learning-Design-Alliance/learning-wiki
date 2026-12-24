@@ -6,10 +6,9 @@ id: learning-diary-alone-no-significant-srl-gains-online-math-prep-course
 status: review
 generated:
   by: claude/unspecified
-  at: 2026-09-24
+  at: 2026-12-24
 evidence_strength: moderate
-newest_evidence: 2022
-source_checked: 2026-12-04
+newest_evidence: 2024
 sources:
   - id: bellhäuser-2022
     resource: "https://doi.org/10.3389/fpsyg.2022.813381"
@@ -19,16 +18,26 @@ sources:
     i: "?"
     kind: causal
     rigour: 2
+  - id: gentner-et-al-2024
+    resource: "https://doi.org/10.1007/s11251-024-09671-x"
+    title: "Gentner, N. M., Respondek, L., & Seufert, T. (2024). Effects of short- and long-term prompting in learning journals on strategy use, self-efficacy, and learning outcomes. *Instructional Science, 52*(6), 919-950. [https://doi.org/10.1007/s11251-024-09671-x](https://doi.org/10.1007/s11251-024-09671-x)"
+    author: "Gentner, N. M., Respondek, L., & Seufert, T."
+    q: 3
+    i: 3
+    n: 74 university students
+    kind: causal
+    rigour: 2
 ---
 
 # A daily learning diary alone (Group D) did not produce statistically significant pre-post gains on any measured outcome in an online mathematics preparation course
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2022 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person
+> **Evidence** · 2 studies · 2 causal `r2` · `q3` · `i3` large · n=74 university students
+> **Currency** · newest study 2024 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Groups C and D showed no statistically significant increases in any dependent variable in the planned gain contrasts. [→ Bellhäuser 2022](#bellhauser-2022)
+`q3 i3` In a weekly journal with strategy prompts but no other training, self-reported strategy use rose over four weeks and then fell, and self-efficacy did not improve. [→ Gentner et al. 2024](#gentner-et-al-2024)
 
 ## Evidence
 
@@ -42,8 +51,21 @@ Planned pre-to-post gain contrasts in the randomized four-group trial: "Groups C
 
 > "Groups C and D showed no statistically significant increases in any dependent variable."
 
+### Gentner et al. 2024
+
+Gentner, N. M., Respondek, L., & Seufert, T. (2024). Effects of short- and long-term prompting in learning journals on strategy use, self-efficacy, and learning outcomes. *Instructional Science, 52*(6), 919-950. [https://doi.org/10.1007/s11251-024-09671-x](https://doi.org/10.1007/s11251-024-09671-x)
+
+`q3 · randomised comparison of two journal conditions; the changes over time have no control group without a journal` · `i3 · rise in self-reported metacognitive strategy use over four weeks, ηp² = 0.30 (within one group)` · `n=74 university students` · `causal · r2`
+
+Seventy-four university students training as teachers kept a compulsory weekly online learning journal for eight weeks, with no separate self-regulation course. All journals had strategy prompts in the first four weeks, and a randomly chosen group of 40 kept them afterwards. In the first four weeks self-reported metacognitive strategy use rose (ηp² = 0.30), while self-efficacy did not change (p = .09). In the second four weeks self-reported strategy use and self-efficacy fell in both groups, and exam grades did not differ (p = .60). No group went without a journal, and the journals asked students to write about lecture content with prompts, so this is not a plain daily diary.
+
+> "Analysis indicated no main effect of time, F(2.72,198.68) = 2.27, p = .09, ηp² = 0.03. The results indicate no change in learners’ self-reported self-efficacy during unit 1, see Fig. 6."
+
 ## Discussion
+
 Problems in the article itself, found on checking this page against it: The time-investment contrast between Groups D and TD is printed as p = 0.02, but means of 28.23 h (SD 14.13, n 28) and 29.32 h (SD 17.79, n 40) differ by 1.09 h, which cannot be significant; C versus D (p < 0.01) is also not reproducible from the printed means and SDs.
+
+A second study limits this result. In a weekly journal that prompted specific strategies, students reported using more strategies for the first four weeks, then less, and their self-efficacy did not improve. The difference may lie in the prompts, but that study had no group without a journal, so it cannot show that the journal caused either change.
 
 ## Related Claims
 
@@ -64,7 +86,7 @@ Problems in the article itself, found on checking this page against it: The time
 - [Learning paths used for SRL improved accuracy and performance without increasing effort, and tutoring-system benefits required sustained practice](learning-paths-srl-accuracy-without-effort.md) — related
 - [In association-rule mining of survey data from 530 college students in online courses, goal setting, environment structuring and time management were the strategies most often associated with lower digital distraction](srl-strategies-associated-lower-digital-distraction.md) — related
 - [Instructional lecture produced no immediate significant change in metacognitive knowledge or regulation of cognition](instructional-no-immediate-mkc-mrc-change.md) — related
-- [Using the chatbot-based journaling system improves self-reported SRL strategy use from pre-survey to 12-week follow-up in all groups, including baseline](journaling-system-improves-srl-all-groups.md) — related
+- [Students who used a chatbot-based journaling app for three weeks reported more use of cognitive and metacognitive learning strategies 12 weeks later than before, with no comparison group that did not journal](journaling-system-improves-srl-all-groups.md) — related
 - [The GenAI feedback group showed a statistically significant post-intervention improvement in the Task Strategies dimension of SRL compared with the tutor group](genai-feedback-improved-task-strategies-srl.md) — a narrower finding that bears on this claim
 - [A survey of agentic AI in education reports an unidentified randomized trial (86 K-12 students) finding a significant SRL-strategy gain from agentic coaching](agentic-srl-coaching-rct-86-significant-strategy-gain.md) — related
 - [The combined training-plus-diary condition improved specific SRL components: SRL knowledge, metacognitive strategies, cognitive strategies (elaboration, organisation, critical thinking), and resource management strategies (time-management, effort regulation)](combined-condition-improved-specific-srl-components.md) — related
@@ -89,7 +111,7 @@ Problems in the article itself, found on checking this page against it: The time
 - [Self-efficacy and performance goal motivation did not change significantly in any of the three groups](no-change-self-efficacy-performance-goal.md) — related
 - [The course showed no significant pre-post interaction effects on intercultural sensitivity, with only a marginal endpoint difference on acceptance and adaptation](sis-course-no-intercultural-sensitivity-interaction.md) — related
 - [Control-group students without the tolerance course showed essentially no change in tolerance over the academic year](control-group-tolerance-unchanged-without-course.md) — related
-- [Lower achieving students who wrote weekly reflective diaries during software design achieved overall course scores statistically comparable to higher achieving students who did not.](reflective-diary-comparable-overall-scores.md) — related
+- [Seven lower-achieving students who wrote weekly reflective diaries during software design had overall course scores not significantly different from those of six higher-achieving students who wrote none](reflective-diary-comparable-overall-scores.md) — related
 - [The Education Management Model group showed a considerable increase in average mathematics score from pre-test to post-test, while lesson study and control groups did not.](emm-pre-post-gain-descriptive.md) — related
 - [Grade 10 students showed significant pre-to-post changes in the intended direction on nearly all causal attribution, self-regulation, and achievement motivation variables after an eight-session intervention, in one uncontrolled pre-post study](intervention-improves-attributions-self-regulation-motivation.md) — related
 - [Students' motivation and restedness declined significantly over the course of the online training session](motivation-restedness-decline-over-session.md) — related
@@ -105,3 +127,6 @@ Problems in the article itself, found on checking this page against it: The time
 - [Feedback-enhanced reflective journaling produced higher post-test perceived performance beliefs than journaling alone](feedback-enhanced-journaling-perceived-performance-taekwondo.md) — related
 - [Feedback-enhanced reflective journaling produced higher post-test self-reported self-regulation than reflective journaling alone among Taekwondo athletes](feedback-enhanced-journaling-self-regulation-taekwondo.md) — related
 - [University students who watched a self-regulated learning modeling video gained more SRL strategy knowledge than those who watched a control video](modeling-video-increases-strategy-knowledge.md) — related
+- [Short-term prompting in weekly learning journals increases university students' self-reported metacognitive strategy use over time](short-term-journal-prompts-increase-metacognitive-strategy-use.md) — a prompted weekly journal did go with more reported strategy use
+- [University students' self-efficacy showed no significant change during a unit of short-term prompting in learning journals](short-term-prompts-do-not-change-self-efficacy.md) — same null on self-efficacy with a prompted journal
+- [Diary keeping has no significant effect on cognitive strategies such as rehearsal, elaboration, organization, and critical thinking](diaries-no-effect-cognitive-strategies.md) — narrower: diary keeping and cognitive strategies in student teachers

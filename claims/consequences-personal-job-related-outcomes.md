@@ -46,7 +46,7 @@ The concept analysis reports that "New graduates with clinical readiness practic
 
 ## Related Claims
 - [Training outcomes extend from individual clinical care to teaching, quality improvement, and specialty development roles](transfer-extends-to-specialty-development-roles.md) — related
-- [Simulation-based education increases post-registration nurses' odds of satisfactory observed delirium-care practice at 6 weeks in a cluster RCT](sbe-delirium-odds-satisfactory-practice-rct.md) — related
+- [Adding a one-to-one simulated-patient exercise with feedback to group education raised the share of nurses giving satisfactory delirium care at 6 weeks (51.3% against 34.9%) in one cluster trial](sbe-delirium-odds-satisfactory-practice-rct.md) — related
 - [In an RCT of ICU nurses summarised by a scoping review, the simulation-based education group improved within-group in knowledge, confidence and competence but did not differ from the video-only control at 6 weeks](sbe-icu-within-group-gains-no-between-group.md) — related
 - [Proposed definition: clinical readiness for practice is acquiring professional knowledge, skills, communication, self-management, and confident application](proposed-definition-clinical-readiness-nursing-students.md) — related
 - [Graduating nurses often lack clinical skills and readiness for practice](graduating-nurses-lack-clinical-readiness.md) — related

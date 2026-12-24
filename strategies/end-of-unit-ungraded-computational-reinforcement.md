@@ -41,7 +41,7 @@ The teacher scheduled coding activities as "culminating activities to studying a
 
 - [Computation made some students question their physics competence, feeling worse at physics when they could not translate known formulas into code](../claims/computation-diminishes-perceived-physics-competence.md) [+W]
 - [Computation in high school physics is a double-edged sword: it makes learning more authentic for familiar students but generates frustration and aversion for unfamiliar ones](../claims/computation-double-edged-sword-high-school-physics.md) [~W]
-- [Computational activities added stress that students perceived as uncalled for, prompting some to disengage by copying others' solutions](../claims/computation-uncalled-stress-disengagement.md) [+W]
+- [In one high school physics class, students described computational activities as uncalled-for stress, and one coped by copying others' solutions](../claims/computation-uncalled-stress-disengagement.md) [+W]
 - [Students without prior experience in the integrated programming language felt behind and disadvantaged in computational activities, even with other computational background](../claims/no-prior-language-experience-feeling-behind.md) [~W]
 
 ## Related Strategies

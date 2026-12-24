@@ -52,4 +52,3 @@ Instructor and student survey items on GbL knowledge and willingness. Willingnes
 - [Participants rated GBL positively: most would recommend it, found it enjoyable, and believed it improves test interpretation](gbl-positive-perceptions.md) — related
 - [Nurses substantially overestimated their end-of-life care competence: about 80% rated themselves competent or confident while only 15% passed the knowledge quiz](nurses-overestimate-eol-competence.md) — related
 - [Instructors and students show moderate-to-low familiarity with NbS and perceive it mainly as direct interaction with nature](nbs-familiarity-moderate-low-nature-interaction.md) — related
-- [76.2% of intervention students reported positive perceptions of the puzzle-based GBL experience](positive-perceptions-puzzle-gbl-cardiology.md) — related

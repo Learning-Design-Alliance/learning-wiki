@@ -41,8 +41,8 @@ The article describes a four-step implementation sequence: "preparation, present
 ## Claims
 
 - [Prior research on graphic organizers shows generally positive but not unanimous effects on vocabulary learning](../claims/go-prior-research-mixed-positive.md) [+W]
-- [Graphic organizer strategy instruction improved vocabulary building scores of Jordanian university EFL students compared with traditional instruction](../claims/go-strategy-improved-efl-vocabulary-building.md) [+M]
-- [Graphic organizer strategy produced greater incremental growth in vocabulary building over time than traditional instruction](../claims/go-strategy-incremental-vocabulary-growth.md) [+M]
+- [A class of Jordanian university EFL students taught vocabulary with graphic organizers scored higher on a vocabulary test than a class taught traditionally](../claims/go-strategy-improved-efl-vocabulary-building.md) [+M]
+- [More students in a class taught with graphic organizers made large vocabulary test gains over a semester than in a class taught traditionally](../claims/go-strategy-incremental-vocabulary-growth.md) [+M]
 
 ## Related Strategies
 

@@ -48,6 +48,6 @@ Summative assessment of the 42-student activity using a four-level rubric coveri
 - [The most efficient student-built insulation box kept a sheep organ in a hypothermic state for three hours](best-insulation-box-three-hours-hypothermic.md) — related
 - [A design-and-test insulation-box project enabled grade-seven students to apply thermodynamics concepts and scientific and engineering practices](insulation-box-project-applies-thermodynamics-concepts.md) — related
 - [Performance-based assessments score low on generalizability, reliability, and standardization, with rater effects influencing scores](pba-psychometric-weaknesses.md) — related
-- [Rubrics enhance grading consistency and inter-rater reliability in dental education assessment](rubrics-enhance-grading-consistency-dental-education.md) — related
+- [Rubric-based grading in dental education mostly showed high inter-rater reliability, especially among faculty](rubrics-enhance-grading-consistency-dental-education.md) — related
 - [Formative feedback dominates authentic assessment designs while sustainable feedback is rare](aa-formative-feedback-dominates-sustainable-rare.md) — related
 - [In engineering maker-based inquiry in physics, only participation in the legitimate form of an engineer contributed to students' learning of the related physics, while participation solely as a technician did not](embii-engineer-vs-technician-participation-learning.md) — related

@@ -22,7 +22,7 @@ Feynman Bot is an LLM-based conversational learning bot developed by Akshaya Raj
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [Self-regulated learners who discussed lecture material with the Feynman Bot achieved higher mean learning gains than passive learners studying the same material for the same time](../claims/feynman-bot-higher-learning-gain.md) [+M]
+- [In a small trial with 14 working adults, those who discussed lectures with the Feynman Bot had a higher mean learning gain than passive learners, with no significance test reported](../claims/feynman-bot-higher-learning-gain.md) [+M]
 - [A majority of Feynman Bot users reported feeling comfortable enough with the material to teach it to new learners, and over 80% preferred the bot over rewatching or rereading](../claims/feynman-bot-comfort-and-preference.md) [+M]
 
 ## Related Products and Programmes

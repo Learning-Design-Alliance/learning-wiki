@@ -41,7 +41,7 @@ The article proposes "a five-step process for constructing chatbots, enabling ed
 - [Chatbot information reliability poses obstacles in subjects with high academic content such as physics](../claims/chatbot-reliability-obstacle-high-academic-content.md) [-W]
 - [Chatbot usage improves tenth-grade students' knowledge quality in physics self-study](../claims/chatbot-usage-improves-physics-knowledge-quality.md) [+M]
 - [Participants show a high level of readiness to use chatbots for self-learning](../claims/high-student-readiness-chatbot-self-learning.md) [+M]
-- [AI chatbots provide students detailed feedback, step-by-step homework solutions, and self-quizzing support](../claims/chatbot-homework-study-assistance.md) [+M]
+- [Reviewed papers name detailed feedback, step-by-step homework solutions and self-quizzing as main ways AI chatbots can support students](../claims/chatbot-homework-study-assistance.md) [+M]
 - [Usability testing with educators and developers identified chatbot strengths for independent challenge-solving but limited feedback for low-participation learners](../claims/usability-test-strengths-and-limits.md) [~M]
 - [AI chatbots support skills development in writing, problem-solving, and group discussion facilitation](../claims/chatbot-skills-development.md) [+M]
 

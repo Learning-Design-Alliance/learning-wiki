@@ -45,5 +45,5 @@ Afirmación del eBook en su capítulo sobre IA y micro-credenciales, citando a B
 
 
 ## Related Claims
-- [Les LLMs utilisés comme juges d'évaluation scientifique présentent douze types de biais qui désavantagent les productions s'écartant des canons dominants](llm-as-a-judge-twelve-bias-types.md) — related
+- [Les LLMs utilisés comme juges présentent douze types de biais, dont plusieurs peuvent désavantager les productions scientifiques s'écartant des canons dominants](llm-as-a-judge-twelve-bias-types.md) — related
 - [AI is currently not best practice for competency-based micro-credential assessment; human assessors remain indispensable](ai-not-best-practice-competency-based-assessment.md) — possibly the same claim (merge candidate)

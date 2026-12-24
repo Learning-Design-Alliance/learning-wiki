@@ -68,7 +68,7 @@ In three experiments, learners read a passage that came either with author-provi
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does building a representation of the content teach more than studying one that is provided?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **7 distinct studies** (3 quant-synthesis, 3 causal, 1 design), `q2`–`q4`, 4 of 7 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Should learners construct the map themselves, study a provided one, or build it with the teacher or a peer?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **7 distinct studies** (3 quant-synthesis, 3 causal, 1 design), `q2`–`q4`, 4 of 7 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -120,7 +120,7 @@ In three experiments, learners read a passage that came either with author-provi
 - [Generative Learning Improves Comprehension](generative-processing-improves-learning.md) — related
 - [Productive Failure Improves Conceptual Learning](productive-failure-improves-conceptual-learning.md) — related
 - [Self-constructing a complete concept map produces better delayed recall than completing, sorting a map, or writing a summary, with the largest effect in the I+C structure](self-constructed-cm-better-recall.md) — a narrower finding that bears on this claim
-- [Merely adding an expert example concept map does not add to the value of students creating their own concept maps for this population](expert-example-alone-no-learning-gain-concept-mapping.md) — related
+- [Adding an expert example map to students' own concept maps did not significantly raise learning gains for technical vocational students](expert-example-alone-no-learning-gain-concept-mapping.md) — related
 - [An ICAP theory article reports, second-hand and without describing the design, a study in which concept mapping with a peer enhanced learning more than concept mapping alone](interactive-beats-constructive-concept-mapping.md) — related
 - [Active-processing focus-support techniques such as testing, self-explaining, concept mapping, and drawing show positive effects on learning](focus-support-active-processing-techniques-positive-effects.md) — related
 - [Self-generated concept mapping benefits learning from grade 4 onwards with similar effect sizes across grades 4–8, 9–12, and college](concept-mapping-effective-grade-4-onwards.md) — related

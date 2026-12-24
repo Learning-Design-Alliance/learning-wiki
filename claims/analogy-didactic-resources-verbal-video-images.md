@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Analogies in science teaching are implemented through verbal instructions, videos, and images or illustrations, often combined within one analogy
-description: Analogies in science teaching are implemented through verbal instructions, videos, and images or illustrations, often combined within one analogy
+title: "Analogies in science teaching are implemented through the teacher's verbal instructions, videos, and images or illustrations, and instructions and images can be used in the same analogy"
+description: "Analogies in science teaching are implemented through the teacher's verbal instructions, videos, and images or illustrations, and instructions and images can be used in the same analogy"
 id: analogy-didactic-resources-verbal-video-images
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Analogies in science teaching are implemented through verbal instructions, videos, and images or illustrations, often combined within one analogy
+# Analogies in science teaching are implemented through the teacher's verbal instructions, videos, and images or illustrations, and instructions and images can be used in the same analogy
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
@@ -47,4 +47,4 @@ Answer to RQ4 of the mapping, supported by eighteen cited studies; the passage a
 ## Related Claims
 - [Undergraduate students taught organic chemistry with an analogy instructional strategy achieved significantly higher post-test scores than students taught by traditional lecture methods](analogy-strategy-improves-organic-chemistry-achievement.md) — related
 - [An a posteriori video analysis found the worksheet instructor used significantly more analogies, but a causal link between analogy use and students' Real-World Connections attitudes could not be confirmed](analogy-use-associated-real-world-connections.md) — related
-- [Analogical bridges were the most frequently used mechanism of interest integration, with illustrative examples and contextualizing scenarios also employed](interest-integration-mechanisms-frequency.md) — related
+- [Tutors asked to teach through a student's interest used analogies most often (38 of 71 instances), then illustrative examples (23) and scenarios (10)](interest-integration-mechanisms-frequency.md) — related

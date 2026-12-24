@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The two human raters of ASAP D7 showed an average inter-rater agreement of 0.60 QWK across rubrics, with rubric-level agreements ranging from 0.46 (Ideas–Conventions) to 0.79 (Ideas–Organization)
-description: The two human raters of ASAP D7 showed an average inter-rater agreement of 0.60 QWK across rubrics, with rubric-level agreements ranging from 0.46 (Ideas–Conventions) to 0.79 (Ideas–Organization)
+title: "Two human raters of the ASAP D7 essays agreed at 0.60 QWK on average across four rubrics, from 0.54 for Style to 0.69 for Ideas"
+description: "Two human raters of the ASAP D7 essays agreed at 0.60 QWK on average across four rubrics, from 0.54 for Style to 0.69 for Ideas"
 id: d7-human-rater-agreement-qwk-060
 status: review
 generated:
@@ -21,14 +21,14 @@ sources:
     rigour: 2
 ---
 
-# The two human raters of ASAP D7 showed an average inter-rater agreement of 0.60 QWK across rubrics, with rubric-level agreements ranging from 0.46 (Ideas–Conventions) to 0.79 (Ideas–Organization)
+# Two human raters of the ASAP D7 essays agreed at 0.60 QWK on average across four rubrics, from 0.54 for Style to 0.69 for Ideas
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
 > **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2023**: tool and model accuracy changes quickly
 
 ## Subclaims
-`q2 i?` Human-human QWK agreement on D7 averaged 0.60 per rubric, and inter-rubric agreements ranged from 0.46 to 0.79, indicating moderate-strong rubric interdependence. [→ Kumar 2020](#kumar-2020)
+`q2 i?` Agreement between the two human raters averaged 0.60 QWK across the four rubrics; separately, the scores of different rubrics agreed with each other at 0.46 to 0.79 QWK, so the rubrics overlap. [→ Kumar 2020](#kumar-2020)
 
 ## Evidence
 
@@ -38,7 +38,7 @@ Kumar, V. S., & Boulanger, D. (2020). Automated Essay Scoring and the Deep Learn
 
 `q2 · i?` · `design · r2`
 
-Descriptive analysis of D7's hand-graded rubric scores: Table 7 prints pairwise QWK among rubrics (Ideas–Organization 0.79 highest; Ideas–Conventions 0.46 lowest) and per-rubric averages (Ideas 0.62, Organization 0.73, Style 0.69, Conventions 0.60).
+Descriptive analysis of D7's hand-graded rubric scores. Table 10 prints agreement between the two human raters: Ideas 0.69, Organization 0.58, Style 0.54, Conventions 0.57, average 0.60. Table 7 prints a different figure, the agreement between the scores of different rubrics (Ideas–Organization 0.79 highest; Ideas–Conventions 0.46 lowest).
 
 > "Table 7 also indicates that the rubrics generally have moderate-strong levels of agreement, suggesting that an AES system could naively predict 4 as the rubric score for each rubric and a holistic score of 16"
 

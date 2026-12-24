@@ -39,9 +39,9 @@ The article describes the concrete ways socio-scientific issues were integrated 
 
 ## Claims
 
-- [As socio-scientific issues were integrated, students' classroom interactions shifted from passivity to active communication with the teacher](../claims/ssi-classroom-interaction-activation.md) [+M]
+- [As socio-scientific issues were integrated, students' classroom interactions shifted from passivity to active communication with the teacher](../claims/ssi-classroom-interaction-activation.md) [+W]
 - [Before the intervention, the SSI and Conventional groups did not differ significantly on bioethical decision-making pretest scores](../claims/ssi-conventional-pretest-comparability.md) [~M]
-- [Integrating socio-scientific issues in biology lessons significantly improves Grade 8 students' bioethical decision-making skills compared with conventional instruction](../claims/ssi-integration-improves-bioethical-decision-making.md) [+M]
+- [A Grade 8 class taught biology through socio-scientific issues scored higher on a bioethical decision-making questionnaire than a class taught conventionally](../claims/ssi-integration-improves-bioethical-decision-making.md) [+M]
 - [Both the SSI and Conventional groups showed significant pre-to-post gains in bioethical decision-making scores, with the SSI Group's gain reaching a higher mean](../claims/within-group-dmss-gains-both-groups.md) [+M]
 
 ## Related Strategies

@@ -85,8 +85,8 @@ Independent-samples t-test on post-test MSLQ learning-strategies responses found
 
 ## Related Claims
 - [Overall MSLQ motivation and learning-strategies scale scores were higher for the Bashayer group than for the control group](bashayer-mslq-total-scale-differences.md) — related
-- [MSLQ learning strategy scores improved significantly pre- to post-course, with practice effects ruled out for cognitive and resource management strategies but possibly contributing to metacognitive strategy gains](ssc-improved-mslq-learning-strategies.md) — related
-- [Using the chatbot-based journaling system improves self-reported SRL strategy use from pre-survey to 12-week follow-up in all groups, including baseline](journaling-system-improves-srl-all-groups.md) — related
+- [Students' self-rated learning strategies on the MSLQ rose significantly from before to after a Student Success Course, though repeated testing may explain part of the metacognitive gain](ssc-improved-mslq-learning-strategies.md) — related
+- [Students who used a chatbot-based journaling app for three weeks reported more use of cognitive and metacognitive learning strategies 12 weeks later than before, with no comparison group that did not journal](journaling-system-improves-srl-all-groups.md) — related
 - [Postgraduate students using the Bashayer chatbot reported higher task value and self-efficacy for learning and performance than control-group peers in traditional instruction](bashayer-higher-task-value-self-efficacy.md) — related
 - [Experimental-group students scored significantly higher than controls on all three MSLQ subscales (cognitive, metacognitive, resource management)](srl-lms-raises-all-mslq-subscale-scores.md) — related
 - [Chatbot-based instruction produced higher post-test scientific passion than traditional instruction, including its harmonious and obsessive subscales, with large effect sizes](chatbot-instruction-improves-scientific-passion.md) — related

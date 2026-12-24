@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Students completing the KSP Mün-landing project express satisfaction, frustration at physics restrictions, and demonstrate deep understanding of their orbital maneuvers in reflections
-description: Students completing the KSP Mün-landing project express satisfaction, frustration at physics restrictions, and demonstrate deep understanding of their orbital maneuvers in reflections
+title: "An astronomy instructor reports that students' reflections on a Kerbal Space Program Mün-landing project showed satisfaction, frustration at the restrictions of physics, and a deep understanding of their orbital maneuvers"
+description: "An astronomy instructor reports that students' reflections on a Kerbal Space Program Mün-landing project showed satisfaction, frustration at the restrictions of physics, and a deep understanding of their orbital maneuvers"
 id: ksp-project-student-reflections
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 1
 ---
 
-# Students completing the KSP Mün-landing project express satisfaction, frustration at physics restrictions, and demonstrate deep understanding of their orbital maneuvers in reflections
+# An astronomy instructor reports that students' reflections on a Kerbal Space Program Mün-landing project showed satisfaction, frustration at the restrictions of physics, and a deep understanding of their orbital maneuvers
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r1` · `q1`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q1 i?` In written reflections, students who completed the project expressed satisfaction at completing the skill combined with frustration at the restrictions of physics, and demonstrated deep understanding of their orbital maneuvers. [→ Brian DiGiorgio Zanger 2026](#brian-digiorgio-zanger-2026)
+`q1 i?` The author reports that, in written reflections, students who completed the project expressed satisfaction at completing the skill combined with frustration at the restrictions of physics, and in his judgment showed a deep understanding of their orbital maneuvers. [→ Brian DiGiorgio Zanger 2026](#brian-digiorgio-zanger-2026)
 
 ## Evidence
 

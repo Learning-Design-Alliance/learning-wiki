@@ -44,7 +44,7 @@ Learners who take part in school peer-tutoring programs, as tutees or as tutors,
 
 `q3 i?` A meta-analysis of 65 independent tutoring-program evaluations found tutoring raised tutees' academic performance and attitudes relative to controls, with parallel gains for the students who served as tutors. [→ Cohen et al. 1982](#cohen-et-al-1982)
 
-`q4 i1` A meta-analysis of 50 peer-tutoring studies in mathematics found a small-to-moderate average positive effect on academic achievement, moderated by educational stage, study design, program duration, tutor knowledge level, time of day and sample size. [→ Alegre-Ansuategui et al. 2017](#alegre-ansuategui-et-al-2017)
+`q4 i1` A meta-analysis of 50 peer-tutoring studies in mathematics found a small average positive effect on academic achievement (g = 0.333). Educational stage, study design, program duration, tutor knowledge level, time of day and sample size were significant moderators in the fixed-effects model, but no moderator was significant in the mixed-effects model. [→ Alegre-Ansuategui et al. 2017](#alegre-ansuategui-et-al-2017)
 
 ## Evidence
 
@@ -62,12 +62,12 @@ Alegre-Ansuategui, F. J., Moliner, L., Lorenzo, G., & Maroto, A. (2017). Peer Tu
 
 `q4 · meta-analysis` · `i1 · small effect, Hedge's g = 0.333` · `n=50 studies` · `quant-synthesis · r?`
 
-A meta-analysis of 50 independent studies of peer-tutoring programs in mathematics across multiple educational stages found that 88% of the programs had a positive effect on participants' academic performance, with a pooled Hedge's g of 0.333. Moderator analyses found tutee/tutor age, assigned roles, tutee ability level (disabled/at-risk vs. not), session length and frequency were not significant moderators, while educational stage, study design, program duration, tutor knowledge level, time of day (in-school vs. out-of-school) and sample size were significant moderators of the effect. Crossref carries no page range for this record; the article's own header gives pp. 337–354 (2018;14(1)), which is noted here but not asserted as the Crossref-verified value.
+A meta-analysis of 50 independent studies of peer-tutoring programs in mathematics across multiple educational stages found that 88% of the programs had a positive effect on participants' academic performance, with a pooled Hedge's g of 0.333. Moderator analyses found tutee/tutor age, assigned roles, tutee ability level (disabled/at-risk vs. not), session length and frequency were not significant moderators, while educational stage, study design, program duration, tutor knowledge level, tutor training, time of day (in-school vs. out-of-school) and sample size were significant moderators in the fixed-effects model only; none was significant in the mixed-effects model. Crossref carries no page range for this record; the article's own header gives pp. 337–354 (2018;14(1)), which is noted here but not asserted as the Crossref-verified value.
 
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does structured peer tutoring, a paired form of cooperative work, raise achievement, and does its structure matter?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **4 distinct studies** (4 quant-synthesis), `q3`–`q4`, 2 of 4 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does structured peer tutoring, a paired form of cooperative work, raise achievement, and does its structure matter?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **6 distinct studies** (5 quant-synthesis, 1 causal), `q2`–`q4`, 4 of 6 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -75,6 +75,8 @@ A meta-analysis of 50 independent studies of peer-tutoring programs in mathemati
 | [Alegre-Ansuategui et al. 2017](https://doi.org/10.12973/ejmste/79805) | q4 · quant-synthesis · r? | i1 · small effect, Hedge's g = 0.333 | this claim |
 | [Ginsburg-Block et al. 2006](https://doi.org/10.1037/0022-0663.98.4.732) | q3 · quant-synthesis · r? | i? | [Structured Peer Tutoring Outperforms Unstructured](structured-peer-tutoring-outperforms-unstructured.md) (supports) |
 | What Works Clearinghouse 2007 | q3 · quant-synthesis · r1 | i?; i2; i0 | [Peer Tutoring and Response Groups has positive effects on English language development for](peer-tutoring-response-groups-positive-eld-effects.md) (supports); [Cross-age peer tutoring by either bilingual or English-only tutors shows no statistically ](cross-level-peer-tutoring-null-oral-proficiency.md) (qualifies) |
+| [Cole 2018](https://doi.org/10.3897/rio.4.e29375) | q3 · quant-synthesis · r2 | i2 · medium effect, mean effect size .578; i3 · large effect for peer tutoring, mean effect size .837 | [Peer Tutoring and Response Groups has positive effects on English language development for](peer-tutoring-response-groups-positive-eld-effects.md) (supports); [Cross-age peer tutoring by either bilingual or English-only tutors shows no statistically ](cross-level-peer-tutoring-null-oral-proficiency.md) (qualifies) |
+| [Jennings 2004](https://doi.org/10.12794/metadc4696) | q2 · causal · r1 | i1 · small effect, 1 minus Wilks' lambda = .04 | [Peer Tutoring and Response Groups has positive effects on English language development for](peer-tutoring-response-groups-positive-eld-effects.md) (supports); [Cross-age peer tutoring by either bilingual or English-only tutors shows no statistically ](cross-level-peer-tutoring-null-oral-proficiency.md) (qualifies) |
 <!-- synthesis:end -->
 
 ## Discussion
@@ -108,7 +110,7 @@ A meta-analysis of 50 independent studies of peer-tutoring programs in mathemati
 - [Intelligent tutoring systems improve achievement over non-individualised instruction](adaptive-learning-improves-outcomes.md) — related
 - [Engelmann's Direct Instruction curricula improve academic outcomes across reading, mathematics, language and spelling](direct-instruction-improves-outcomes.md) — a broader claim this one bears on
 - [Learning By Teaching Improves Tutor Learning](learning-by-teaching-improves-tutor-learning.md) — related
-- [Mastery Learning Improves Outcomes](mastery-learning-improves-outcomes.md) — related
+- [Mastery learning improves achievement on average, with larger effects on tests made for the course than on standardized tests](mastery-learning-improves-outcomes.md) — related
 - [The quality of feedback students give peers predicts gains in their own work, but no recorded study isolates a causal benefit of the assessor role](peer-assessment-benefits-assessor.md) — related
 - [A descriptive report defines peer assisted learning and asserts, without a tested result, that it promotes knowledge construction, collaboration ability and interpersonal interaction](peer-assisted-learning-improves-learning-outcomes.md) — a broader claim this one bears on
 - [Structured Peer Tutoring Outperforms Unstructured](structured-peer-tutoring-outperforms-unstructured.md) — related
@@ -123,7 +125,7 @@ A meta-analysis of 50 independent studies of peer-tutoring programs in mathemati
 - [Cognitive apprenticeship](../theories/cognitive-apprenticeship.md) — modeling, coaching, and fading map onto the tutor's role progression
 - [The different elements of the Engagement Framework are interrelated in practice, with gains in one dimension reinforcing others](framework-elements-interrelated-in-practice.md) — related
 - [Sociocultural learning theory holds that knowledge develops through engagement in social interaction with others, so English learners benefit from meaningful interaction with peers](el-collaborative-discussion-sociocultural-benefit.md) — related
-- [Tutoring is highly effective, and hiring older peers as tutors supports learning gains for both older and younger students](tutoring-and-cross-age-peer-tutors-effective.md) — a narrower finding that bears on this claim
+- [Tutoring can be highly effective, and hiring older peers as tutors supports learning gains for both older and younger students](tutoring-and-cross-age-peer-tutors-effective.md) — a narrower finding that bears on this claim
 - [Tutoring programs consistently outperform common school-based alternatives such as class-size reduction and summer school, per the review's synthesis of Kraft](tutoring-outperforms-class-size-reduction-summer-school.md) — a narrower finding that bears on this claim
 - [The article advances a five-part rationale for benefits of adding a peer element to extensive reading](five-rationales-peer-element-er.md) — related
 - [The review reports that college tutors who espoused a malleable view of intelligence to their tutees improved their own academic performance, with benefits for tutees as well](tutor-espousing-malleable-intelligence-gains.md) — related

@@ -17,7 +17,7 @@ sources:
 # Run dialogic argumentation interventions on low-affect neutral topics first, then transfer to sensitive local issues
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 The intervention strategy sequences argumentation practice on topics with minimal personal and affective investment before addressing emotionally charged local controversies. The authors "choose topics for the intervention in which the participants were likely to show limited affective engagement, given empirical evidence suggesting that high negative affect toward a topic is not conducive to effective thinking," hypothesizing that reasoning gains would transfer to a more personal topic. Sessions used electronic dialogues, Q&A evidence cards, reflection sheets, and a class showdown, with a final transfer session on Turkish settlers.
@@ -39,7 +39,7 @@ The intervention strategy sequences argumentation practice on topics with minima
 ## Claims
 
 - [Students made more evaluative comments after the dialogic argumentation intervention, but their evaluations still favored their own position](../claims/more-evaluative-comments-post-intervention-still-biased.md) [+W]
-- [After the intervention, some students shifted from one-sided to two-sided reasoning: comments against their own side doubled and own-side support halved when reading the other-side text](../claims/shift-to-two-sided-reasoning-after-intervention.md) [+M]
+- [After an argumentation programme, some pupils moved from one-sided to two-sided comments on a contested history, but the changes in comment counts were small and not significant](../claims/shift-to-two-sided-reasoning-after-intervention.md) [+W]
 
 ## Related Strategies
 

@@ -46,7 +46,7 @@ An argumentative communication opposing restricting intelligence tests to traine
 
 
 ## Related Claims
-- [The Binet-Simon scale accurately graded fairly minute individual differences in mental ability within same-age groups, as validated against teacher and principal judgments](binet-simon-grades-individual-differences.md) — related
+- [In 194 children under twelve, average Binet-Simon results fell in step with teachers' ratings from very bright to very dull](binet-simon-grades-individual-differences.md) — related
 - [The Binet scale is heavily verbal — 43 of its 54 tests use words rather than acts — a criticism Ayres raises and the reviewer partially rebuts](binet-scale-43-of-54-tests-verbal.md) — related
 - [The Binet-Simon scale measured intelligence development from ages seven to eleven with at least 96 per cent efficiency under the study's conditions](binet-simon-accurate-ages-7-11.md) — related
 - [Thorndike found correlations between Binet age and language tests higher than those between Binet age and a construction test, and therefore judged the Binet scale inadequate.](thorndike-binet-age-correlates-higher-with-language-than-construction-tests.md) — reports the opposite

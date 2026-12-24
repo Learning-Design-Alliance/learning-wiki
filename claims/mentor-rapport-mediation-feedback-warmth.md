@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Increased mentor rapport is the pathway through which self-disclosure promotes warmer feedback
-description: Increased mentor rapport is the pathway through which self-disclosure promotes warmer feedback
+title: "Mutual self-disclosure is linked to warmer mentor feedback indirectly, through higher mentor rapport"
+description: "Mutual self-disclosure is linked to warmer mentor feedback indirectly, through higher mentor rapport"
 id: mentor-rapport-mediation-feedback-warmth
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 1
 ---
 
-# Increased mentor rapport is the pathway through which self-disclosure promotes warmer feedback
+# Mutual self-disclosure is linked to warmer mentor feedback indirectly, through higher mentor rapport
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
@@ -56,7 +56,7 @@ Leitner JB, Ayduk Ö, Boykin CM, Mendoza-Denton R. (2018). Reducing negative aff
 
 `q3 · i?` · `quant-synthesis · r1`
 
-Study 4 meta-analysis pooling mentor effects across Studies 2 and 3 (interracial dyad conditions only). The rapport indirect path to feedback warmth held across online and face-to-face contexts, "ab = .22, SE = .10, 95% CI [.07, .48]".
+Study 4 meta-analysis pooling mentor effects across Studies 2 and 3 (interracial dyad conditions only). The rapport indirect path to feedback warmth held across online and face-to-face contexts, "ab = .22, SE = .10, 95% CI [.07, .48]". In Study 3 on its own, neither the total nor the direct effect of self-disclosure on warmth was significant.
 
 > "Furthermore, across Studies 2 and 3, increased self-disclosure predicted increased rapport, which in turn, predicted the provision of warmer feedback (shown in Figs 2 and 4B), ab = .22, SE = .10, 95% CI [.07, .48]."
 

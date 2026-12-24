@@ -55,7 +55,7 @@ Sensitivity analysis comparing achievement gap estimates unconditional and condi
 - [Disengaged test-taking rates varied greatly by subgroup, grade, and term in this sample](disengagement-rates-vary-subgroup-grade-term.md) — related
 - [Rapid guessing can be examined over three years using six test administrations to distinguish trait-like from situational disengagement](six-administrations-three-years-rapid-guessing-design.md) — related
 - [Accounting for test disengagement had minimal impact on estimates of school growth contributions, achievement gaps, and summer learning loss](disengagement-corrections-minimal-impact-effectiveness-estimates.md) — a broader claim this one bears on
-- [Motivation filtering reversed the estimated Black-White fall-to-fall growth gap direction in later grades](filtering-reverses-black-white-growth-gap.md) — reports the opposite
+- [Removing disengaged reading tests changed the estimated Black-White difference in yearly growth from near zero to significantly greater growth for Black students](filtering-reverses-black-white-growth-gap.md) — reports the opposite
 - [Disengaged responding biases observed scores from achievement tests and surveys in practically and statistically significant ways](disengaged-responding-biases-observed-scores.md) — reports the opposite
 - [A feedback loop between rapid guessing and the mastery-criteria algorithm drove rapid guessing to nearly half of all attempts on some knowledge components, blocking mastery](rapid-guessing-mastery-feedback-loop.md) — related
 - [Accounting for rapid guessing left estimated ability differences between girls and boys essentially unchanged](rapid-guessing-filtering-minimal-impact-gender-ability-gaps.md) — a narrower finding that bears on this claim

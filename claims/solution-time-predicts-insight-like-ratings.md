@@ -51,7 +51,7 @@ Exploratory correlational analysis across the 100 participants: solution time co
 - [Across participants, RAPM scores correlate positively with Certainty but not with Intuition or Suddenness](rapm-score-correlates-certainty-only.md) — related
 - [Suddenness and Certainty ratings decrease as RAPM item difficulty increases, with Certainty showing a strong effect](suddenness-certainty-decrease-rapm-difficulty.md) — related
 - [Nasty task environments increased negative affect and improved complex problem solving performance relative to nice environments](nasty-environments-improve-cps-performance.md) — related
-- [Intuition ratings are unaffected by RAPM item difficulty, indicating stable strategy across items](intuition-unaffected-rapm-difficulty.md) — related
+- [Adults' ratings of how intuitively they solved Raven's matrices did not vary with item difficulty and were generally low](intuition-unaffected-rapm-difficulty.md) — related
 - [The four-dimensional subjective-experience ratings are validated against classic insight and analytic problems, with Intuition and Suddenness differentiating the problem categories](subjective-ratings-validated-insight-analytic.md) — related
 - [Fast solution attempts were not associated with poorer correctness or learning: 60% of fast attempts were correct versus 62% of deliberate attempts](try-step-abuse-not-correlated-with-learning.md) — related
 - [Metacognitive difficulty counts correlate with longer completion time, lower course grade, and negative self-efficacy](metacognitive-difficulties-correlates.md) — related

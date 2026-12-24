@@ -46,4 +46,4 @@ Single randomized trial (Enter and colleagues) in which 45 medical students were
 
 ## Related Claims
 - [The coronary anastomosis learning curve on a simulator stabilizes after about 30 anastomoses](learning-curve-stabilizes-after-30-anastomoses.md) — related
-- [Simulation improves trainee scores on individual technical subtasks of coronary anastomosis](simulation-improves-anastomosis-subtask-scores.md) — related
+- [Trainees' scores on individual technical subtasks of coronary anastomosis were higher after simulation training than before it](simulation-improves-anastomosis-subtask-scores.md) — related

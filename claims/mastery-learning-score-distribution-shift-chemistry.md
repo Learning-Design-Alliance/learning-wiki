@@ -42,7 +42,7 @@ Frequency distribution of post-test scores (Table 2) for the 207-student mastery
 > "Table 2 shows that 69.08% of the students in the ma stery learning group scored 80% and above in the po st-test while only 17.53% of the students in the control gr oup attained this level."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The printed effect size of 0.60 does not fit the printed means and SDs as a standardised mean difference (78.2, SD 9.90 v 58.4, SD 16.07 gives about 1.5); it matches r computed from t(399) = 14.92.
 
 ## Related Claims
 - [In eSpark quests requiring three post-quiz attempts, students reached the 80 percent mastery criterion only 14 percent of the time](espark-post-quiz-mastery-failure-rate.md) — related

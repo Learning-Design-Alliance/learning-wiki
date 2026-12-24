@@ -38,7 +38,7 @@ Based on the finding that pictorial stories significantly raised second-grade Ar
 
 ## Claims
 
-- [Posttest speaking and writing achievement was significantly higher for students taught through short stories than for control-group students](../claims/short-stories-posttest-mean-difference.md) [+W]
+- [Students taught through short stories scored higher on speaking and writing posttests than an untreated class that had also started lower](../claims/short-stories-posttest-mean-difference.md) [+W]
 
 ## Related Strategies
 

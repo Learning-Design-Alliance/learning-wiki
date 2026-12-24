@@ -48,6 +48,6 @@ Regression interaction from the same cluster-randomized classroom experiment (Mo
 ## Related Claims
 
 - [Prior proportional reasoning knowledge predicts later probabilistic knowledge even after controlling for prior probability knowledge](proportional-reasoning-predicts-probability-learning.md)
-- [Students using a worked-example revised probability textbook improved more in probabilistic reasoning than students using the standard textbook](worked-example-textbook-improves-probability-learning.md) — related
+- [A probability textbook revised with worked examples raised probabilistic reasoning more than the standard textbook, mainly for students with weaker proportional reasoning](worked-example-textbook-improves-probability-learning.md) — related
 - [In Experiment 2, low prior knowledge students improved more from worked-example assignments than higher prior knowledge peers](prior-knowledge-moderates-worked-example-benefit.md) — related
 - [Children with lower prior certainty beliefs benefited more from the intervention than those with higher prior certainty beliefs](lower-prior-certainty-benefited-more.md) — related

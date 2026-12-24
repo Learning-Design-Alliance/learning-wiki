@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i1` For the full sample, SBI students scored significantly higher than control students on the GMADE general problem-solving posttest (g = 0.32). [→ Jitendra 2017](#jitendra-2017)
+`q3 i1` For the full sample, SBI students scored significantly higher than control students on the GMADE general problem-solving posttest after adjustment for pretest and other covariates (g = 0.32). [→ Jitendra 2017](#jitendra-2017)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Jitendra, A. K., Harwell, M. R., Karl, S. R., Simonson, G. R., & Slater, S. C. (
 
 `q3 · i1` · `causal · r2`
 
-Multilevel analysis of the GMADE Process and Applications posttest in the randomized cluster trial; the difference was ".32 SD". The article reports this as g = 0.32 and notes it contrasts with prior SBI studies, with only one-third of GMADE items reflecting concepts taught.
+Multilevel analysis of the GMADE Process and Applications posttest in the randomized cluster trial; the difference was ".32 SD". The article reports this as g = 0.32 and notes it contrasts with prior SBI studies, with only one-third of GMADE items reflecting concepts taught. SBI students began behind on the pretest (10.26 against 11.72 points), and the unadjusted posttest means were nearly equal (12.28 against 12.43), so the difference appears only after adjustment.
 
 > "For the GMADE posttest Table 5 shows that SBI was a significant predictor with an SBI vs. control difference of .32 SD or 63% of SBI students scored above the mean of control students."
 

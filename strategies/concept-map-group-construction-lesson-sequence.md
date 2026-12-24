@@ -44,8 +44,8 @@ A repeatable History lesson sequence: after set induction the teacher explains o
 ## Claims
 
 - [Concept map teaching significantly raised Form Two students' interest in learning History compared with conventional teaching](../claims/concept-maps-raise-interest-in-history.md) [+W]
-- [Concept map teaching significantly raised Form Two students' overall History achievement compared with conventional teaching](../claims/concept-maps-raise-overall-history-achievement.md) [+W]
-- [Concept map teaching significantly raised Form Two students' structured-question History scores compared with conventional teaching](../claims/concept-maps-raise-structured-question-history-scores.md) [+W]
+- [Form Two students taught History with concept maps scored higher overall than students taught conventionally at another school](../claims/concept-maps-raise-overall-history-achievement.md) [+W]
+- [Form Two students taught History with concept maps scored higher on structured questions than students taught conventionally at another school](../claims/concept-maps-raise-structured-question-history-scores.md) [+W]
 - [At pre-test the groups did not differ significantly on History achievement components but did differ significantly on interest](../claims/concept-map-history-pre-test-balance.md) [~W]
 
 ## Related Strategies

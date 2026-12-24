@@ -46,7 +46,7 @@ The introduction reports, citing Van der Graaf et al. (2023), a read-and-write t
 
 ## Related Claims
 - [Higher compliance with MetaTutor's revise-summary prompt is associated with larger proportional learning gains](revise-summary-compliance-predicts-learning-gains.md) — related
-- [A DLS with multiple scaffolds improved achievement and SRL attitudes, with high-achieving students beating traditional teaching but not flipped classroom](multiple-scaffolds-dls-achievement-srl.md) — related
+- [In one three-class study, the class using a digital learning system with multiple scaffolds scored higher on achievement and self-regulated learning, and its high achievers outscored those taught traditionally but not those in a flipped classroom](multiple-scaffolds-dls-achievement-srl.md) — related
 - [Higher compliance with MetaTutor's suggest-subgoal prompt is associated with larger proportional learning gains](suggest-subgoal-compliance-predicts-learning-gains.md) — related
 - [In the generalized condition, executing several suggested actions tended to go with higher essay scores in exploratory tests, with one exception: note-taking after the last scaffold was associated with lower essay scores](compliance-suggested-actions-essay-scores-mixed.md) — related
 - [Higher compliance with MetaTutor's review-notes prompt is associated with larger proportional learning gains](review-notes-compliance-predicts-learning-gains.md) — related

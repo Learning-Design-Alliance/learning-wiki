@@ -17,7 +17,7 @@ sources:
 # Scripted 14-lesson morphological intervention embedded in a science unit
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 A teacher-delivered supplement to a district science unit (NSRC Land and Water kit) consisting of "14 lessons, with each containing two to four activities that required approximately ten minutes". Lessons used scripted scripts calling attention to the structure of multi-morpheme science words (e.g., erosion, conservation), defining words and morphemes, and having students identify stems, match related words to definitions, complete sentences with appropriate grammatical forms, and write sentences using instructed words. No isolated morphemes were taught except the prefix un-.

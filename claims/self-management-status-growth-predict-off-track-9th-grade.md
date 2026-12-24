@@ -65,7 +65,7 @@ Same district-cohort SEM analysis predicting GPA below a C; the printed Table 5 
 
 ## Related Claims
 - [In a pooled multivariate model, the combined self-efficacy/self-management growth predicts about 80% lower odds of suspension, while the growth mindset intercept unexpectedly increases suspension odds](pooled-model-suspension-growth-mindset-paradox.md) — related
-- [No SEL construct status or growth significantly predicted chronic absenteeism in 9th grade after controlling for background characteristics](sel-no-prediction-chronic-absenteeism.md) — related
+- [Middle school growth in growth mindset, self-efficacy and self-management did not significantly predict 9th-grade chronic absenteeism](sel-no-prediction-chronic-absenteeism.md) — related
 - [Background characteristics independently predict 9th-grade off-track indicators: boys are 1.7 times as likely to be suspended and 3.5 times as likely to have a GPA below a C than girls](background-covariates-predict-off-track.md) — related
 - [Growth in self-management predicts 9th-grade off-track status above and beyond 6th-grade status on that construct](self-management-growth-predictive-beyond-status.md) — a narrower finding that bears on this claim
 - [Growth in self-management between 6th and 8th grade predicts being off track academically in 9th grade above and beyond 6th-grade self-management status](self-management-growth-predicts-off-track-beyond-status.md) — a narrower finding that bears on this claim

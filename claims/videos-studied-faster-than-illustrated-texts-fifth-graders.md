@@ -49,7 +49,7 @@ Mixed-effects analysis of frame-by-frame coded screen recordings from a within-s
 - [Text amount and slide position strongly influenced studying durations, but picture type did not affect studying rate in either modality](slide-characteristics-drive-studying-duration.md)
 - [Fifth graders review videos mostly linearly forward, whereas review of illustrated texts combines varied strategies](review-strategies-vary-by-modality.md) — related
 - [Faster initial-pass studying rate predicted better retention, delayed retention, and transfer and lower cognitive load, but the effect was mostly due to modality](faster-studying-rate-predicts-outcomes-and-load.md) — related
-- [Videos were especially beneficial for slower readers, with the largest studying-rate advantages at the lowest percentiles](videos-especially-beneficial-slower-readers.md) — a narrower finding that bears on this claim
+- [The studying-rate advantage of videos over illustrated texts was largest at the slow end: 37% at the 25th percentile and 3% at the 75th](videos-especially-beneficial-slower-readers.md) — a narrower finding that bears on this claim
 - [Preservice teachers rated the video as simpler and more superficial than the text with the same content](video-rated-simpler-than-text-study2.md) — related
 - [Fifth and sixth graders showed higher delayed retention and lower cognitive load when learning science from videos than from illustrated texts](video-better-retention-lower-load-classroom.md) — related
 - [No significant difference between e-learning and video groups in satisfaction, perceived duration, or perceived difficulty](no-difference-satisfaction-duration-difficulty.md) — related

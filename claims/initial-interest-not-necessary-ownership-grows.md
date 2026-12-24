@@ -49,7 +49,7 @@ Second major finding of the cross-case thematic analysis of three Optics/Lasers 
 - [Motivation](../learner-variables/motivation.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
-- [Coupling division of labor with collective brainstorming can help balance student agency, instructor mentorship, and peer collaboration on multiweek lab projects](division-of-labor-collective-brainstorming-balance-ownership.md) — related
+- [In three successful optics lab projects, students balanced their own agency with instructor mentorship and peer collaboration by dividing labor and brainstorming solutions together](division-of-labor-collective-brainstorming-balance-ownership.md) — related
 - [Learners invest more effort in tasks they perceive as interesting, personally important, or useful to their future goals.](task-value-increases-motivation-and-engagement.md) — a broader claim this one bears on
 - [Letting students choose their simulation scenario topic from real-world sources increases interest, motivation, and felt responsibility for learning CPR](student-chosen-scenario-increases-motivation-responsibility.md) — related
 - [Students remained cautious about relying on GenAI throughout the creative process, citing imperfect outputs and perceived loss of ownership](student-cautions-genai-ownership-and-output-quality.md) — related

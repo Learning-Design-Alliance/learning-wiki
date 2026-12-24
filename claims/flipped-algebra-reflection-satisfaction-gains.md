@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Students in the flipped algebra course showed significant increases in quality of reflections and satisfaction
-description: Students in the flipped algebra course showed significant increases in quality of reflections and satisfaction
+title: "In one flipped algebra course, students' reflection journals improved over the semester, while their mid-term satisfaction was mixed"
+description: "In one flipped algebra course, students' reflection journals improved over the semester, while their mid-term satisfaction was mixed"
 id: flipped-algebra-reflection-satisfaction-gains
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.1007/s11423-016-9502-1"
     title: "Lee, J., Lim, C., & Kim, H. (2017). Development of an instructional design model for flipped learning in higher education. Education Tech Research Dev. https://doi.org/10.1007/s11423-016-9502-1"
     author: "Lee, J., Lim, C., & Kim, H."
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 3
 ---
 
-# Students in the flipped algebra course showed significant increases in quality of reflections and satisfaction
+# In one flipped algebra course, students' reflection journals improved over the semester, while their mid-term satisfaction was mixed
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r3` · `q2`
+> **Evidence** · 1 study · design `r3` · `q1`
 > **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` The article reports significant increases in the maturity of mathematical views, quality of reflections, and satisfactions of students following implementation of the model-designed course. [→ Lee 2017](#lee-2017)
+`q1 i?` Combined scores for the quality and punctuality of weekly reflection journals rose overall across the 15 weeks, and journals moved from summaries toward critical reflection; mid-term survey responses about the course were mixed. [→ Lee 2017](#lee-2017)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Lee, J., Lim, C., & Kim, H. (2017). Development of an instructional design model for flipped learning in higher education. Education Tech Research Dev. https://doi.org/10.1007/s11423-016-9502-1
 
-`q2 · i?` · `design · r3`
+`q1 · i?` · `design · r3`
 
-Summary statement of external validation outcomes from the abstract; the detailed reflection and satisfaction results appear in a truncated section of the article beyond the supplied text.
+External field evaluation of one 15-week flipped algebra course with no comparison group. Journal scores (70% quality, 30% punctuality) increased overall through the semester, with no significance test reported. Satisfaction was surveyed once, in week seven: some students complained about workload and limited problem-solving time, while others valued replaying the lecture clips and the discussions. In interviews at the end of the semester, all five selected students, including the two least satisfied, expressed great satisfaction. The abstract describes these results as significant increases.
 
 > "The implementation of an algebra class in a Korean university designed by the ﬁnal model resulted in signiﬁcant increases in the maturity of mathe- matical views, quality of reﬂections, and satisfactions of students."
 

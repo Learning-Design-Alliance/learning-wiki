@@ -45,5 +45,5 @@ The review reports this finding from the included study by Coyte & Lowry (2024) 
 
 
 ## Related Claims
-- [Among students receiving at least 24 hours of Air Tutors tutoring, the program showed no significant impact on statewide summative assessments but a positive, statistically significant impact on district benchmark assessments in both districts (effect sizes 0.13 and 0.33)](air-tutors-24-hour-dosage-benchmark-gains.md) — related
+- [Students who received at least 24 hours of Air Tutors tutoring grew more on district benchmark tests than matched untutored students (effect sizes 0.13 and 0.33) but did not differ significantly on state tests](air-tutors-24-hour-dosage-benchmark-gains.md) — related
 - [Technology-based assessment innovations, including digital question banks, machine learning-assisted systems, LMS-based assessments and game-based quizzes, are increasingly adopted in general chemistry assessment](digital-assessment-innovation-trend-general-chemistry.md) — related

@@ -40,7 +40,7 @@ sources:
 `q3 i2` At-risk fourth graders taught supported self-explaining outscored the word-problem condition on fraction magnitude comparison accuracy (ES = 0.43). [→ Fuchs 2016](#fuchs-2016)
 `q3 i3` Both intervention conditions outperformed control on comparison accuracy (ES = 1.37 for EXP vs. control; 0.89 for WP vs. control). [→ Fuchs 2016](#fuchs-2016)
 
-`q3 i2` Children in the explaining intervention condition scored higher on magnitude comparison accuracy than children in the word-problem condition, with a small-to-moderate effect size of 0.43. [→ Fuchs 2015](#fuchs-2015)
+`q3 i2` Children in the explaining intervention condition scored higher on magnitude comparison accuracy than children in the word-problem condition, with a moderate effect size of 0.43. [→ Fuchs 2015](#fuchs-2015)
 
 ## Evidence
 
@@ -50,7 +50,7 @@ Fuchs, L. S., Malone, A., Schumacher, R. F., Namkung, J., Hamlett, C. L., Jordan
 
 `q3 · i2` · `causal · r2`
 
-Randomized controlled trial (the abstract says 212 were randomly assigned; the participants section reports 236): 236 at-risk fourth graders from 52 classrooms in 14 schools were randomly assigned at the individual level to EXP (n = 79), WP (n = 79) or CON (n = 78); 18 who moved before the end of the study were omitted, leaving 218 analysed (73 EXP, 74 WP, 71 CON); 1-way ANOVA on posttest comparison accuracy with Fisher LSD follow-ups. The article reports "EXP outscored WP (ES = 0.43)" and both conditions beat control.
+Randomized controlled trial (the abstract says 212 were randomly assigned; the participants section reports 236): 236 at-risk fourth graders from 52 classrooms in 14 schools were randomly assigned at the individual level to EXP (n = 79), WP (n = 79) or CON (n = 78); 18 who moved before the end of the study were omitted, leaving a stated final sample of 218 (73 EXP, 74 WP, 71 CON), although the results table lists 212 (73 EXP, 69 WP, 70 CON); 1-way ANOVA on posttest comparison accuracy with Fisher LSD follow-ups. The article reports "EXP outscored WP (ES = 0.43)" and both conditions beat control.
 
 > "On comparison accuracy, EXP outscored WP (ES = 0.43), and both intervention conditions outperformed CON (ES = 1.37 for EXP vs. control; 0.89 for WP vs. control)."
 
@@ -65,8 +65,7 @@ One-way ANOVA on posttest comparison accuracy in the RCT, with Fisher LSD follow
 > "On comparison accuracy, EXP outscored WP (ES = 0.43), and both intervention conditions outperformed CON (ES = 1.37 for EXP vs. control; 0.89 for WP vs. control)."
 
 ## Discussion
-
-
+Problems in the article itself, found on checking this page against it: The article is inconsistent on its sample: abstract 212 randomised, participants section 236 randomised and 218 final, results table and ANOVA df 212.
 
 ## Learner Variables
 

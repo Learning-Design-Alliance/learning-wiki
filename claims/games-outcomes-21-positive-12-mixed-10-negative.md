@@ -45,5 +45,5 @@ The review's success scoring of the 43 included studies, classifying effects on 
 
 
 ## Related Claims
-- [E-learning improves nurses' skills in continuing education, but effects are mixed, with worse defibrillation performance under long-distance learning and lower first-attempt cannulation success with computer-based simulation](e-learning-nurse-skills-mixed-effects.md) — related
+- [Reviews of e-learning for practising nurses report mixed effects on skills: nine of 22 found gains, two found worse performance and two found no effect](e-learning-nurse-skills-mixed-effects.md) — related
 - [No reviewed game study measured behavioural change or patient/health-care outcomes; most measured knowledge and skills](no-behaviour-or-patient-outcomes-game-studies.md) — related

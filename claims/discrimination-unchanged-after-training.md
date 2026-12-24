@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Children's ability to discriminate between correct and incorrect answers did not change over training regardless of group"
-description: "Children's ability to discriminate between correct and incorrect answers did not change over training regardless of group"
+title: "Feedback training on monitoring did not change kindergarteners' ability to tell their correct from their incorrect answers between pretest and posttest"
+description: "Feedback training on monitoring did not change kindergarteners' ability to tell their correct from their incorrect answers between pretest and posttest"
 id: discrimination-unchanged-after-training
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Children's ability to discriminate between correct and incorrect answers did not change over training regardless of group
+# Feedback training on monitoring did not change kindergarteners' ability to tell their correct from their incorrect answers between pretest and posttest
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
@@ -38,7 +38,7 @@ Kristin Kolloff, Ebru Ger, Claudia M. Roebers. (2025). The role of metacognitive
 
 `q3 · i?` · `causal · r2`
 
-Linear mixed model on relative monitoring accuracy found measurement point and both feedback conditions were non-significant predictors. The article states children's ability to discriminate between correct and incorrect answers did not change over training, contrary to expectations.
+Linear mixed model on relative monitoring accuracy found measurement point and both feedback conditions were non-significant predictors. The article states children's ability to discriminate between correct and incorrect answers did not change over training, contrary to expectations. Across the 12 training sessions themselves, the monitoring feedback group's discrimination rose slightly compared with the performance feedback group's (γ = 0.02, p = 0.03).
 
 > "measurement point was not a significant predictor (γ = 0.02, SE = 0.10, t (214) = 0.19, p = 0.85). Further, we found no main effects for MC Monitoring Feedback yielded (γ = 0.03, SE = 0.15, t(214) = 2.13, p = 0.83)"
 

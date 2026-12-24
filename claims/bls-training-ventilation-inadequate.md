@@ -46,10 +46,10 @@ Manikin-based two-minute CPR cycle assessment of 80 students immediately after A
 
 
 ## Related Claims
-- [Real-time feedback training does not improve ventilation quality; both groups fail the 500–600 mL tidal volume target](real-time-feedback-no-ventilation-improvement.md) — related
+- [Ventilation quality did not differ between medical students with and without real-time CPR feedback, and both groups fell well short of the 500–600 mL tidal volume target](real-time-feedback-no-ventilation-improvement.md) — related
 - [Gaza doctors and nurses show significant BLS knowledge gaps in resuscitation sequence, compression depth, advanced-airway ventilation and choking response](gaza-hcw-bls-knowledge-gaps.md) — related
 - [In hidden-first participants ventilating a term manikin, visible RFM feedback significantly increased mean expired tidal volume](visible-rfm-feedback-increases-mean-vte-term-manikin.md) — related
-- [In hidden-first participants ventilating a preterm manikin, visible RFM feedback significantly reduced breath-to-breath variability in tidal volume and mask leak](visible-rfm-feedback-reduces-ventilation-variability-preterm.md) — related
+- [Clinicians who first ventilated a preterm manikin without monitor feedback were steadier once the display became visible; no such change appeared with a term manikin](visible-rfm-feedback-reduces-ventilation-variability-preterm.md) — related
 - [Ventilation outcomes after PBL with high-fidelity simulation are mixed: lower ventilation rate and tidal volume, with both groups below ERC recommendations](pbl-simulation-ventilation-quality-mixed.md) — related
 - [Bag-valve-mask ventilation proved difficult in simulation, with 60 of 70 participants failing to achieve adequate tidal volume in a paediatric manikin](bag-valve-mask-ventilation-difficult-in-simulation.md) — related
 - [Tidal volumes delivered by rural EMS providers during simulated CPR significantly exceeded the recommended maximum of 600 ml](rural-ems-tidal-volume-exceeded-600ml.md) — related

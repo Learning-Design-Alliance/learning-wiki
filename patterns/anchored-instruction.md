@@ -29,7 +29,7 @@ grain_size: lesson
 # Anchored Instruction
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 19 claims (7 for, 11 mixed, 1 against) · 38 studies (17 causal, 8 quant-synthesis, 6 review, 3 qualitative, 2 theoretical, 1 associational, 1 design), `q1`–`q4` · 7 of 38 report an effect size · 13 claims rest on one study
+> **Evidence** · 19 claims (7 for, 11 mixed, 1 against) · 47 studies (24 causal, 10 quant-synthesis, 6 review, 3 qualitative, 2 theoretical, 1 associational, 1 design), `q1`–`q4` · 15 of 47 report an effect size · 9 claims rest on one study
 
 ## Description and scope
 
@@ -73,7 +73,7 @@ Each step carries its evidence status. The steps are the earlier page's sequence
 ## Choosing configurations from evidence
 
 - **Whether to expect anything from the anchor itself.** No claim recorded here compares anchored instruction with another format, or an anchored problem with the same problem posed plainly. Plan and evaluate a specific configuration; do not promise a gain from the label or from the scenario's realism.
-- **Amount of guidance.** [Minimal guidance is less effective for novices than explicit instruction](../claims/minimal-guidance-less-effective-for-novices.md) [~S]: a meta-analysis pooled 580 comparisons in which explicit instruction outperformed unassisted discovery (d = 0.38 in favour of explicit instruction) and 360 in which discovery enhanced with feedback, worked examples, scaffolding or elicited explanations outperformed other instruction (d = 0.30); with 112 third- and fourth-graders learning to design unconfounded experiments, many more mastered the procedure by direct instruction than by discovery, and those taught directly did as well on a later transfer task. This rules out an anchor in which novices must find the essential concept unsupported; it does not rule out guided work inside an anchor. The meta-analysis is not broken down by prior knowledge on the claim page, and no study it reports used an anchor.
+- **Amount of guidance.** [Minimal guidance is less effective for novices than explicit instruction](../claims/minimal-guidance-less-effective-for-novices.md) [~S]: a meta-analysis pooled 580 comparisons in which explicit instruction outperformed unassisted discovery (d = 0.38 in favour of explicit instruction) and 360 in which discovery enhanced with feedback, worked examples, scaffolding or elicited explanations outperformed other instruction (d = 0.30); with 112 third- and fourth-graders learning to design unconfounded experiments, many more mastered the procedure by direct instruction than by discovery, and those taught directly did as well on a later transfer task. This rules out an anchor in which novices must find the essential concept unsupported; it does not rule out guided work inside an anchor. The meta-analysis reports results by age but not by prior knowledge, and no study it reports used an anchor.
 - **Facilitation.** [Contingent scaffolding improves learning more than fixed or absent support](../claims/contingent-scaffolding-improves-learning.md) [+M]: in one-to-one tutoring of fourth and fifth graders on long division (8 per condition), fully contingent support beat fixed, moderate and no support at immediate and one-month tests; in a second small study a contingent, questioning style gave similar immediate learning and better transfer. A dynamic-assessment meta-analysis found explicit strategy training more effective than scaffolding. The evidence comes from one-to-one tutoring; whether a teacher can be contingent with groups working in an anchor is not recorded.
 - **Rich detail.** [Interesting but irrelevant details can impair comprehension and transfer, with effects that vary with the material and the learner](../claims/seductive-details-effect.md) [~M]: a meta-analysis found that seductive additions can hinder learning, with the effect depending on format and design features; decorative pictures neither helped nor harmed 7th and 8th graders overall but weakened the benefit of instructional pictures, most for learners with lower prior knowledge; in undergraduates a small harm (η² = .04) appeared, and in a harder follow-up only for students with low attentional inhibition. These are decorative additions to texts and e-learning, not narrative anchors whose details carry the problem's data, so they argue for checking each detail's purpose, not for stripping the anchor.
 - **Connecting the anchor to the concept.** [Manipulatives require connection to concept](../claims/manipulatives-require-connection-to-concept.md) [~M]: a systematic review of concreteness fading in mathematics and science argues that concrete materials aid learning only when explicitly and gradually connected to the abstract representation, not left unconnected. It concerns manipulatives and concrete-to-symbolic sequences; applying it to a narrative anchor is an analogy that no recorded study tests. A single designers' reflection, with no learner data, found that the context of a real-life mathematics task [dropped out once the mathematical relationships were recognized](../claims/contextualized-real-life-task-reverted-to-pure-mathematics-and-felt-too-school.md) [~W]: a reason to decide in advance whether the anchor is meant to stay in play or to be left behind.
@@ -118,7 +118,7 @@ No claim in the wiki tests an anchored unit against another format, so these row
 <!-- Restored 2026-10-02 (maintainer's decision): claims this page cited before the 2026-10-02 rewrite, which kept only claims whose sources it had re-read. Each marker keeps its old direction, capped by the claim's recorded evidence (strength_cap); each label says how far the claim's own entries have been checked against their sources by check_load_bearing.py. None has been re-read for the conditional model above, so treat them as candidates for it, not as part of it. -->
 Claims this page cited before it was rewritten as a conditional model. They are evidence about the relationship, but none has yet been re-read against the model above; each says how far its own sources have been checked.
 
-- [A training-design argument, not tested by any study recorded here, holds that practising whole complex tasks improves transfer of complex skills](../claims/whole-task-performance-improves-transfer.md) [~M] — checked by the judge: all 1 entries pass (abstract)
+- [Courses built around whole tasks with the 4C/ID model raised performance on average in one meta-analysis, but no study recorded here isolates whole-task practice as the cause of better transfer](../claims/whole-task-performance-improves-transfer.md) [~M] — checked by the judge: all 1 entries pass (abstract)
 - [Prompting learners to self-explain improves understanding and problem solving on immediate tests by a moderate average amount, with little evidence yet on delayed or classroom gains.](../claims/self-explanation-improves-conceptual-understanding.md) [~S] — not settled: the text available could not confirm the entries (abstract)
 - [Co-design tools for standards analysis, student-interest data, and launch rehearsal support balancing standards alignment with student interests](../claims/co-design-tools-support-balancing-standards-and-student-interests.md) [+M]
 - [OpenSciEd enactment faces key challenges: project fatigue, unit length and pacing, pseudoagency, and gaps in student sensemaking practices](../claims/openscied-enactment-challenges-fatigue-pacing-pseudoagency.md) [~W]
@@ -139,10 +139,10 @@ This pattern is scoped to lessons and units built around one shared scenario, wi
 
 ## Claims
 
-- [In the Reading in Four Voices task, students connected story values to a distance–time graph by engaging in both literacy and oracy](../claims/reading-four-voices-connects-story-and-graph.md) [~W]
-- [Anchored discussion strengthens referrals to content and prompts rereading of relevant passages](../claims/anchored-discussion-content-referrals-rereading.md) [+W]
+- [The Reading in Four Voices task is designed to have students connect story values to a distance–time graph through both literacy and oracy](../claims/reading-four-voices-connects-story-and-graph.md) [~W]
+- [Discussing a text in an anchored discussion tool, compared with a regular forum, produces more direct reference to the content of the text and of other messages, and students report rereading passages more often before replying](../claims/anchored-discussion-content-referrals-rereading.md) [+W]
 - [Students in both treatment groups were highly engaged with the stories, with no marked difference between approaches](../claims/sre-engagement-both-groups.md) [~M]
-- [Students receiving Enhanced Anchored Instruction outscored business-as-usual counterparts on the curriculum-based Fractions Computation test](../claims/eai-fractions-computation-posttest-advantage.md) [+W]
+- [Middle school students with maths disabilities in schools assigned to Enhanced Anchored Instruction outscored business-as-usual students on a researcher-made fractions computation test](../claims/eai-fractions-computation-posttest-advantage.md) [+W]
 
 ## Related Patterns
 
@@ -258,7 +258,7 @@ The pattern is useful when learners need to reason through messy situations rath
 # Storyline Science Curriculum Design
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 2 claims (1 for, 1 mixed) · 2 studies (1 review, 1 qualitative), `q2` · 0 of 2 report an effect size · 2 claims rest on one study
+> **Evidence** · 4 claims (1 for, 3 mixed) · 8 studies (3 causal, 2 review, 1 quant-synthesis, 1 qualitative, 1 theoretical), `q2`–`q4` · 0 of 8 report an effect size · 3 claims rest on one study
 
 ## Description
 Rather than sequencing a science unit around disciplinary topics, a storyline unit is organized around a coherent sequence of questions that students themselves raise in response to an anchoring phenomenon — the curriculum materials are written from the student's own perspective (using "we" pronouns: "we figure out," "we wonder about"), and each lesson's activities exist to answer a question the class has already asked, not to introduce content the curriculum has pre-decided is next. Standards coverage is achieved by backward design: only phenomena that require the target disciplinary ideas to explain are selected as anchors in the first place.
@@ -324,7 +324,7 @@ Unit (a several-week instructional unit; the source co-design process itself spa
 # Goal-Based Scenarios
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 6 claims (3 for, 3 mixed) · 13 studies (4 causal, 4 review, 2 quant-synthesis, 2 theoretical, 1 qualitative), `q1`–`q4` · 1 of 13 report an effect size · 3 claims rest on one study
+> **Evidence** · 4 claims (1 for, 3 mixed) · 8 studies (3 causal, 2 review, 1 quant-synthesis, 1 qualitative, 1 theoretical), `q2`–`q4` · 0 of 8 report an effect size · 3 claims rest on one study
 
 ## Description
 Goal-Based Scenarios organize learning around a mission or role-based objective pursued inside a realistic scenario. This page serves as the canonical short-form pattern target for references that point to the GBS family without the explicit acronym.
@@ -376,7 +376,7 @@ Goal-Based Scenarios organize learning around a mission or role-based objective 
 - Some learners need more direct explanation or guided practice before complex scenarios become productive.
 
 ### Claims
-- [A training-design argument, not tested by any study recorded here, holds that practising whole complex tasks improves transfer of complex skills](../claims/whole-task-performance-improves-transfer.md) [+M]
+- [Courses built around whole tasks with the 4C/ID model raised performance on average in one meta-analysis, but no study recorded here isolates whole-task practice as the cause of better transfer](../claims/whole-task-performance-improves-transfer.md) [+M]
 - [Contingent scaffolding improves learning more than fixed or absent support.](../claims/contingent-scaffolding-improves-learning.md) [~M]
 - [Part-task practice reduces cognitive load for absolute novices during initial skill acquisition.](../claims/part-task-practice-reduces-load-for-novices.md) [~M]
 
@@ -402,7 +402,7 @@ Goal-Based Scenarios organize learning around a mission or role-based objective 
 
 ## The evidence by question
 
-- *Does organising training around whole tasks (4C/ID) produce better learning and transfer than lectures or part- and topic-centred instruction?* [A training-design argument, not tested by any study recorded here, holds that practising whole complex tasks improves transfer of complex skills](../claims/whole-task-performance-improves-transfer.md) [+M]
+- *Does organising training around whole tasks (4C/ID) produce better learning and transfer than lectures or part- and topic-centred instruction?* [Courses built around whole tasks with the 4C/ID model raised performance on average in one meta-analysis, but no study recorded here isolates whole-task practice as the cause of better transfer](../claims/whole-task-performance-improves-transfer.md) [+M]
 - *How much guidance do novices need inside a problem-centred design?* [Minimal guidance is less effective for novices than explicit instruction](../claims/minimal-guidance-less-effective-for-novices.md) [+S]
 
 ## Related Patterns

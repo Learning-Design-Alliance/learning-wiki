@@ -12,7 +12,7 @@ newest_evidence: 2014
 sources:
   - id: marušić-and-sliško-2014
     resource: "https://doi.org/10.20308/ejpe.15333"
-    title: "Mirko Marušić & Josip Sliško. (2014). High-School Students Believe School Physics Helps in Developing Logical But not Creative Thinking: Active Learning Can Change This Idea. European J of Physics Education, Volume 5 Issue 4. http://www.edpsycinteractive.org/topics/affect/humed.html [doi:10.20308/ejpe.15333](https://doi.org/10.20308/ejpe.15333)"
+    title: "Mirko Marušić & Josip Sliško. (2014). High-School Students Believe School Physics Helps in Developing Logical But not Creative Thinking: Active Learning Can Change This Idea. European J of Physics Education, Volume 5 Issue 4. https://eric.ed.gov/?id=EJ1068156 [doi:10.20308/ejpe.15333](https://doi.org/10.20308/ejpe.15333)"
     author: "Mirko Marušić & Josip Sliško"
     q: 2
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Marušić and Sliško 2014
 
-Mirko Marušić & Josip Sliško. (2014). High-School Students Believe School Physics Helps in Developing Logical But not Creative Thinking: Active Learning Can Change This Idea. European J of Physics Education, Volume 5 Issue 4. http://www.edpsycinteractive.org/topics/affect/humed.html [doi:10.20308/ejpe.15333](https://doi.org/10.20308/ejpe.15333)
+Mirko Marušić & Josip Sliško. (2014). High-School Students Believe School Physics Helps in Developing Logical But not Creative Thinking: Active Learning Can Change This Idea. European J of Physics Education, Volume 5 Issue 4. https://eric.ed.gov/?id=EJ1068156 [doi:10.20308/ejpe.15333](https://doi.org/10.20308/ejpe.15333)
 
 `q2 · i?` · `causal · r1`
 
@@ -45,5 +45,5 @@ Quasi-experimental pre/post study of the RPQ group (N=91) using two 5-point Like
 
 
 ## Related Claims
-- [ED produces significantly better attitude shifts than RPQ across reasoning levels, while RPQ concrete-operational thinkers show a -4.2% drop on creative-thinking attitudes](ed-outperforms-rpq-especially-concrete-thinkers.md) — related
+- [Students in Experimenting and Discussing (ED) classes shifted more toward positive attitudes than students in Reading, Presenting and Questioning (RPQ) classes at every reasoning level, and RPQ concrete-operational thinkers did not gain on the creative-thinking item](ed-outperforms-rpq-especially-concrete-thinkers.md) — related
 - [One semester of ED active learning shifts high-school students' positive attitudes toward physics developing logical thinking by 31.7% and creative thinking by 36.4%](ed-shifts-attitudes-logical-creative-thinking.md) — related

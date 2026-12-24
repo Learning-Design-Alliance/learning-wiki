@@ -46,7 +46,7 @@ Review synthesis of explanation quality across four studies. Subramani et al not
 
 ## Related Claims
 - [Students found ChatGPT responses useful but insufficient in depth and detail compared with TA responses](students-find-chatgpt-useful-but-lacking-depth.md) — related
-- [In a small proof-of-concept study, AI analysis of graduate students' explanations of BCI answers was rapid, informative, and provided actionable feedback on student thinking.](ai-analyzed-explanations-proof-of-concept.md) — related
+- [In a small proof-of-concept study, the authors judged AI analysis of graduate students' explanations of BCI answers to be rapid, informative and actionable, without checking its accuracy](ai-analyzed-explanations-proof-of-concept.md) — related
 - [Gen-AI hallucinates sources and values and produces convincing but incorrect explanations, risking student misinformation](genai-hallucination-convincing-incorrect-explanations.md) — related
 - [ChatGPT-4 outperformed Bing Chat in response quality, context understanding, subject comprehension, and overall performance in Physics problem dialogues.](chatgpt4-outperformed-bing-chat-physics-responses.md) — related
 - [General-purpose LLMs show accuracy and reliability limits, including hallucinations and task-specific accuracy below perfect, making them risky as expert advice sources](llm-accuracy-hallucination-coaching-risk.md) — related

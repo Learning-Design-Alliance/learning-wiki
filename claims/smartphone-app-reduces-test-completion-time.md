@@ -66,5 +66,5 @@ Complete-case analysis of the secondary endpoint, average time to answer clinica
 ## Related Claims
 - [Medical interns randomised to a smartphone application of EUNACOM-style internal medicine vignettes improve exam-simulation scores more than interns receiving no intervention](smartphone-vignette-app-improves-exam-scores.md) — related
 - [The experimental group spent significantly more time per problem and completed significantly fewer problems than the control group](se-prompts-increase-time-per-problem.md) — related
-- [Nurses trained with NIVR simulation completed the six OSCE tasks significantly faster than conventionally trained nurses](nivr-training-faster-total-task-completion.md) — related
+- [Nurses trained with NIVR simulation completed six OSCE tasks in less total time than conventionally trained nurses, with significant gains on two of the six tasks and no difference in scores](nivr-training-faster-total-task-completion.md) — related
 - [Trauma-informed training before simulation does not increase time to scenario completion relative to control](tic-training-no-simulation-time-penalty.md) — related

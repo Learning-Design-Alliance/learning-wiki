@@ -64,6 +64,6 @@ Descriptive comparison of grade-band proportions shown in Figure 1, described in
 
 
 ## Related Claims
-- [Low-scoring students (pre-test 60–79) improved more than average/high-scoring students under game-based instruction](low-score-group-gains-game-based-instruction.md) — related
+- [Low-scoring students (pre-test 60–79) gained more points than higher-scoring students under game-based instruction, and to a smaller extent under an e-textbook](low-score-group-gains-game-based-instruction.md) — related
 - [A higher proportion of SPOC+PBL students scored 91–100 points on the neurology unit test than LBL students](spoc-pbl-more-top-band-unit-test-scores.md) — related
 - [A larger share of the SPOC+TBL group reached excellent or good overall grades](spoc-tbl-excellent-good-rate-ophthalmology.md) — related

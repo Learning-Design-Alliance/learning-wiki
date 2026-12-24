@@ -47,6 +47,6 @@ Collaborative qualitative video analysis of 18 debriefing sessions from two Swed
 ## Related Claims
 - [Debriefing as algorithm interrupts students' own narratives, while laissez-faire accommodates individual learning needs to a greater extent](algorithm-interrupts-laissez-faire-accommodates-narratives.md) — related
 - [Neither RCDP nor TRD is meaningfully better than the other for improving teamwork knowledge or team performance in interprofessional pediatric emergency department simulation training](rcdp-vs-trd-no-meaningful-difference.md) — related
-- [Structured briefing and debriefing were largely absent from studies showing stress-impaired performance, and may contribute to impaired outcomes](briefing-debriefing-absent-impaired-studies.md) — related
+- [Only two of 11 studies finding impaired performance under stressful simulation reported both a structured briefing and a debriefing, which the reviewers suggest may have contributed](briefing-debriefing-absent-impaired-studies.md) — related
 - [Focus-group participants in the RLC group attributed their improvements to the model's learner-centred, incremental reflective structure, psychological safety, and support for equitable participation in multicultural groups](qualitative-rlc-incremental-psychological-safety.md) — related
 - [Time constraints from complex simulation logistics act on debriefing and may jeopardise its learning potential](time-constraint-acts-on-debriefing-practice.md) — related

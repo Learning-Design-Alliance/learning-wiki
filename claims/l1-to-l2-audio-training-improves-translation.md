@@ -47,8 +47,8 @@ Post-hoc Tukey/Kramer analysis of the Translate from Ukrainian exam sub-section 
 ## Related Claims
 - [The advantage of listening while physically active depended on the exam sub-section: significant for both oral comprehension sections and for translating from Ukrainian, not for the other five](lwpa-by-exam-subsection-interaction.md) — related
 - [Listening to vocabulary lessons while physically active improves End-of-Unit exam performance over traditional intentional learning alone](lwpa-outperforms-traditional-vocabulary-learning.md) — related
-- [ESL students using a spaced L2 vocabulary acquisition strategy with monthly incidental listening outperformed comparison students on the End-of-Experiment test](svas-spaced-listening-outperforms-comparison-end-of-experiment.md) — related
+- [ESL students who replayed audio vocabulary lessons once a month scored higher on an end-of-experiment vocabulary test than students who rarely met the words again](svas-spaced-listening-outperforms-comparison-end-of-experiment.md) — related
 - [The LWPA advantage on the End-of-Unit exam persists after removing oral comprehension scores](lwpa-advantage-persists-without-oral-comprehension.md) — related
 - [The SVAS group outperformed the comparison group across oral comprehension and vocabulary rubrics, with the largest gaps in answering questions and translating from Ukrainian](svas-advantage-across-test-rubrics.md) — a broader claim this one bears on
 - [Amount of listening time while active was not significantly related to End-of-Unit exam performance](listening-time-not-significantly-related-to-exam-score.md) — related
-- [L1 translation instruction produced higher free active vocabulary scores than L2 definitions](l1-translation-boosts-free-active-vocabulary.md) — related
+- [Intermediate English learners taught 20 nouns through L1 translations named more of them on a timed picture test than learners given L2 definitions (9.23 vs 5.95)](l1-translation-boosts-free-active-vocabulary.md) — related

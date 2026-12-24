@@ -45,7 +45,7 @@ Theme 1 of the semi-inductive thematic analysis (Braun and Clarke six-step frame
 
 
 ## Related Claims
-- [Thematic analysis of focus groups and open-ended responses identified immersion, clinical communication practice and safe decision-making environments as key perceived benefits](vr-pilot-qualitative-benefit-themes.md) — related
+- [Eleven medical students in a virtual-reality patient simulation pilot valued immersion, practice in clinical communication and a safe place to make decisions](vr-pilot-qualitative-benefit-themes.md) — related
 - [Students reported cognitive overload from processing multiple simultaneous cues, HMD adaptation difficulties, and a realism gap as challenges of the IVR simulation](ivr-ctg-challenges-cognitive-overload-adaptation-realism-gap.md) — related
 - [Interviewed students described IVR as offering a richer sense of possible actions, and DVR as cognitively easier to control and more comfortable](ivr-possible-actions-dvr-comfort-qualitative.md) — related
 - [Medical students experienced strong immersion in VR simulation due to realistic environments, but reduced interactivity constrained authenticity](vr-immersion-strong-but-interactivity-limited.md) — related

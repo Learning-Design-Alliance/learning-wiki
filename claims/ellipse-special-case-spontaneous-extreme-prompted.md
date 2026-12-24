@@ -48,6 +48,6 @@ In the interview study, all students spontaneously used the special case a = b f
 - [Students showed strong and accurate physical intuitions for extreme or special cases across multiple physics problems](strong-accurate-intuitions-extreme-cases.md) — related
 - [Many students fail to spontaneously activate boundary conditions when not explicitly prompted, especially outside the wave context](students-fail-to-activate-bcs-without-explicit-prompt.md) — related
 - [Students check units more readily than limiting behavior when reflecting on reflection and transmission coefficients](students-struggle-checking-unphysical-limits.md) — related
-- [Professors initially employed systematic problem-solving heuristics (visualizing, considering conservation laws, examining limiting cases) that students rarely used](expert-systematic-heuristics-under-intuition-failure.md) — related
+- [Faced with a physics problem that defeated their intuition, professors still began with systematic heuristics (visualizing, looking for conservation laws, examining limiting cases) that introductory students rarely used](expert-systematic-heuristics-under-intuition-failure.md) — related
 - [Student repurposed extreme cases game from evaluating solutions to constraining unknown solutions](extreme-cases-repurposed-constraining-solutions.md) — related
 - [Students struggled to match correct physical intuition to equations in the springs-in-series problem despite extreme case reasoning](springs-series-intuition-equation-mismatch.md) — related

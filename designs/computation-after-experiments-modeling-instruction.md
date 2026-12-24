@@ -17,7 +17,7 @@ sources:
 # Computational assignments following in-class experiments in Modeling Instruction force and motion
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The article describes a suite of VPython computational assignments that complement and enhance Modeling Instruction's force and motion treatment, covering constant velocity, constant acceleration, balanced forces, and unbalanced forces models. "Computational as signments followed in-class experiments and problem-solving sessions": students graphed wind-up car data, then built a computational model to reproduce the data and make predictions. All activities used Euler-Cromer integration and updated velocity with net force divided by mass.
@@ -38,7 +38,7 @@ The article describes a suite of VPython computational assignments that compleme
 - Using numerical computation to solve physics problems
 
 ### Claims
-- [Third Of Ninth Graders Succeed Vpython Proctored Model](../claims/third-of-ninth-graders-succeed-vpython-proctored-model.md) [+M]
+- [Third Of Ninth Graders Succeed Vpython Proctored Model](../claims/third-of-ninth-graders-succeed-vpython-proctored-model.md) [+W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

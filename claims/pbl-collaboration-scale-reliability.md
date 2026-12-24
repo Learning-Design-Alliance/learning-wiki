@@ -46,5 +46,5 @@ Reliability analysis of the Malay-validated five-item scale adapted for PBL, usi
 
 
 ## Related Claims
-- [The scale demonstrates strong reliability and validity evidence including internal consistency, composite reliability, and average variance extracted](reliability-validity-evidence-generative-ai-teacher-scale.md) — a broader claim this one bears on
+- [The Teachers' Generative AI Professional Competence Scale showed high internal consistency and good convergent and discriminant validity among 648 Saudi teachers](reliability-validity-evidence-generative-ai-teacher-scale.md) — a broader claim this one bears on
 - [The post-study survey instrument showed high internal consistency (alpha = 0.90)](cyberagents-survey-alpha-090.md) — related

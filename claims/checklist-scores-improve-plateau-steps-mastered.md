@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Procedural checklist scores improve over the sessions with similar plateauing, and all steps except the timed basket catch are accomplished
-description: Procedural checklist scores improve over the sessions with similar plateauing, and all steps except the timed basket catch are accomplished
+title: "Medical students' checklist scores in simulated ureterorenoscopy rose over six sessions and then plateaued, with every step accomplished except the timed basket catch"
+description: "Medical students' checklist scores in simulated ureterorenoscopy rose over six sessions and then plateaued, with every step accomplished except the timed basket catch"
 id: checklist-scores-improve-plateau-steps-mastered
 status: review
 generated:
@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1186/s12909-019-1752-2"
     title: "Takashige Abe, Faizan Dar, Passakorn Amnattrakul, Abdullatif Aydin, Nicholas Raison, Nobuo Shinohara, Muhammad Shamim Khan, Kamran Ahmed, Prokar Dasgupta. (2019). The effect of repeated full immersion simulation training in ureterorenoscopy on mental workload of novice operators. BMC Medical Education. https://doi.org/10.1186/s12909-019-1752-2"
     author: Takashige Abe, Faizan Dar, Passakorn Amnattrakul, Abdullatif Aydin, Nicholas Raison, Nobuo Shinohara, Muhammad Shamim Khan, Kamran Ahmed, Prokar Dasgupta
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 2
@@ -22,21 +22,21 @@ sources:
     resource: "https://doi.org/10.1186/s12909-019-1752-2"
     title: "Takashige Abe, Faizan Dar, Passakorn Amnattrakul, Abdullatif Aydin, Nicholas Raison, Nobuo Shinohara, Muhammad Shamim Khan, Kamran Ahmed, Prokar Dasgupta. (2019). The effect of repeated full immersion simulation training in ureterorenoscopy on mental workload of novice operators. BMC Medical Education. https://doi.org/10.1186/s12909-019-1752-2"
     author: Takashige Abe, Faizan Dar, Passakorn Amnattrakul, Abdullatif Aydin, Nicholas Raison, Nobuo Shinohara, Muhammad Shamim Khan, Kamran Ahmed, Prokar Dasgupta
-    q: 2
+    q: 1
     i: "?"
     kind: causal
     rigour: 1
 ---
 
-# Procedural checklist scores improve over the sessions with similar plateauing, and all steps except the timed basket catch are accomplished
+# Medical students' checklist scores in simulated ureterorenoscopy rose over six sessions and then plateaued, with every step accomplished except the timed basket catch
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
+> **Evidence** · 1 study (2 entries) · causal `r1` · `q1`
 > **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Checklist scores improved over the training sessions with plateauing similar to the OSATS scores. [→ Takashige Abe 2019](#takashige-abe-2019)
-`q2 i?` All procedural steps except "Insert the basket and catch the stone with it (two-minute time limit)" were accomplished over the training sessions. [→ Takashige Abe 2019 (2)](#takashige-abe-2019-2)
+`q1 i?` Checklist scores improved over the training sessions with plateauing similar to the OSATS scores. [→ Takashige Abe 2019](#takashige-abe-2019)
+`q1 i?` All procedural steps except "Insert the basket and catch the stone with it (two-minute time limit)" were accomplished over the training sessions. [→ Takashige Abe 2019 (2)](#takashige-abe-2019-2)
 
 ## Evidence
 
@@ -44,9 +44,9 @@ sources:
 
 Takashige Abe, Faizan Dar, Passakorn Amnattrakul, Abdullatif Aydin, Nicholas Raison, Nobuo Shinohara, Muhammad Shamim Khan, Kamran Ahmed, Prokar Dasgupta. (2019). The effect of repeated full immersion simulation training in ureterorenoscopy on mental workload of novice operators. BMC Medical Education. https://doi.org/10.1186/s12909-019-1752-2
 
-`q2 · i?` · `design · r2`
+`q1 · i?` · `design · r2`
 
-Checklist performance (13 points for task 1, 8 points for task 2, one point per correctly and independently performed step) was scored by both authors each session; "Checklist scores also improved over the sessions with similar plateauing in score progression (Fig. 4)."
+One group of 17 medical students with no comparison group. Checklist performance (13 points for task 1, 8 points for task 2, one point per correctly and independently performed step) was scored by both authors each session; "Checklist scores also improved over the sessions with similar plateauing in score progression (Fig. 4)."
 
 > "Checklist scores also improved over the sessions with similar plateauing in score progression (Fig. 4)."
 
@@ -54,7 +54,7 @@ Checklist performance (13 points for task 1, 8 points for task 2, one point per 
 
 Takashige Abe, Faizan Dar, Passakorn Amnattrakul, Abdullatif Aydin, Nicholas Raison, Nobuo Shinohara, Muhammad Shamim Khan, Kamran Ahmed, Prokar Dasgupta. (2019). The effect of repeated full immersion simulation training in ureterorenoscopy on mental workload of novice operators. BMC Medical Education. https://doi.org/10.1186/s12909-019-1752-2
 
-`q2 · i?` · `causal · r1`
+`q1 · i?` · `causal · r1`
 
 Step-by-step pass rates plotted across sessions showed that "All the steps except" the two-minute basket catch "were accomplished over the training sessions, as shown in Fig. 5."
 

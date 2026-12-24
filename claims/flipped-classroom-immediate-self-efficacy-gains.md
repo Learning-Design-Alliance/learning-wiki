@@ -47,4 +47,4 @@ Same quasi-experimental study of 151 nurses. Posttest self-efficacy mean was 89.
 ## Related Claims
 - [Both flipped classroom and traditional instruction groups improve EBN knowledge and self-efficacy after training, with scores declining by one month](both-groups-improve-then-decline-ebn.md) — related
 - [Flipped classroom teaching produces significantly higher immediate post-course EBN knowledge scores than traditional lecture-based instruction](flipped-classroom-immediate-ebn-knowledge-gains.md) — related
-- [The flipped classroom advantage in EBN knowledge disappears by one month after the course](flipped-classroom-knowledge-advantage-fades-one-month.md) — related
+- [Nurses taught evidence-based nursing in a flipped classroom scored higher on knowledge than a lecture group right after the course, but not one month later](flipped-classroom-knowledge-advantage-fades-one-month.md) — related

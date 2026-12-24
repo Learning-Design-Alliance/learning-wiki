@@ -46,5 +46,5 @@ Cluster randomised controlled trial with 12 boards and 57 members analysed, GEE 
 
 ## Related Claims
 - [Health service board members rated the simulation-based training as relevant and useful, and reported behaviour change in board meetings](board-members-rated-simulation-training-useful.md) — related
-- [Simulation-based training modestly improved board members' perceived skills and confidence in communicating during board meetings (d=0.40, one-sided p=0.068)](simulation-training-communication-skills-confidence.md) — related
+- [After simulation-based training, board members rated their own communication skills and confidence slightly higher than a wait-list group, but the confidence interval included no effect (d=0.40)](simulation-training-communication-skills-confidence.md) — related
 - [Simulation training effects on board communication were smaller than typical simulation effects in clinical settings, possibly due to self-assessed outcomes and brief dosage](simulation-effect-smaller-than-clinical-meta-analyses.md) — related

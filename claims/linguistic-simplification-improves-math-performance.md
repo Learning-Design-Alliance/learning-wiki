@@ -47,7 +47,7 @@ This is a conceptual paper that proposes hypothetical studies on three digital l
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [anchor-lang](https://doi.org/10.51388/20.500.12265/206) | q2 · theoretical · r2 | i? | this claim |
-| [Arifani 2016](https://doi.org/10.5539/ies.v9n2p111) | q2 · design · r3 | i? | [Simplifying journal articles and providing glossaries of unfamiliar terms preceded the sec](simplification-and-glossary-supported-second-cycle-gains.md) (supports) |
+| [Arifani 2016](https://doi.org/10.5539/ies.v9n2p111) | q2 · design · r3 | i? | [Second-cycle gains in proposal writing followed several changes, including simplified journal articles, glossaries, clearer worksheets and more practice](simplification-and-glossary-supported-second-cycle-gains.md) (supports) |
 | Ellis 1991 | q2 · review · r3 | i? | [Interactionally modified input aids comprehension but shows no advantage for retention amo](interactionally-modified-input-aids-comprehension-not-retention.md) (qualifies); [Interactionally adjusted and premodified input yield statistically comparable comprehensio](negotiation-benefit-limited-lower-ability-learners.md) (qualifies) |
 | Gagne 1981 | q2 · causal · r? | i? | [Passage cohesion showed no effect on delayed recall; means showed greater recall from less](cohesion-no-effect-delayed-recall.md) (counts against) |
 <!-- synthesis:end -->
@@ -58,7 +58,7 @@ This is a conceptual paper that proposes hypothetical studies on three digital l
 
 - [Spoken–written advantages are larger for second-language and nonfluent first-language readers and for low prior knowledge learners](reader-fluency-prior-knowledge-moderate-redundancy.md) — the general claim this finding bears on, with the studies behind it
 - [Prior meta-analytic and experimental evidence reports positive effects of linguistic simplification on learning outcomes, attributed by the review literature cited in this article](linguistic-simplification-positive-learning-outcomes-prior-evidence.md) — a broader claim this one bears on
-- [Simplifying journal articles and providing glossaries of unfamiliar terms preceded the second-cycle improvement in proposal writing](simplification-and-glossary-supported-second-cycle-gains.md) — a narrower finding that bears on this claim
+- [Second-cycle gains in proposal writing followed several changes, including simplified journal articles, glossaries, clearer worksheets and more practice](simplification-and-glossary-supported-second-cycle-gains.md) — a narrower finding that bears on this claim
 - [Interactionally modified input aids comprehension but shows no advantage for retention among beginner learners](interactionally-modified-input-aids-comprehension-not-retention.md) — related
 - [Interactionally adjusted and premodified input yield statistically comparable comprehension overall, with negotiation benefiting lower-ability learners](negotiation-benefit-limited-lower-ability-learners.md) — related
 - [The article reviews evidence that aspects of the learning environment most closely associated with successful development of early academic competence differ by socioeconomic background](ses-differences-access-academically-auspicious-environments.md) — related

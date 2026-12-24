@@ -16,6 +16,7 @@ import io
 import re
 import sys
 import time
+import urllib.parse
 from pathlib import Path
 
 import requests
@@ -35,6 +36,21 @@ class FetchError(RuntimeError):
     pass
 
 
+def _guarded_get(url: str) -> requests.Response:
+    """One GET that follows redirects itself, so every address on the way is checked against its own
+    host's robots.txt and rate floor. requests follows them unasked, and a doi.org link then reached
+    publishers that refuse automated clients (found 2026-12-24)."""
+    with requests.Session() as session:
+        for _ in range(10):
+            compliance.guard(url)
+            resp = session.get(url, headers={"User-Agent": compliance.USER_AGENT}, timeout=TIMEOUT,
+                               allow_redirects=False)
+            if not resp.is_redirect:
+                return resp
+            url = urllib.parse.urljoin(url, resp.headers["Location"])
+    raise requests.TooManyRedirects(f"more than 10 redirects, last to {url}")
+
+
 def _get(url: str) -> requests.Response:
     """A bounded, Retry-After-respecting retry on 429/503 — not a hammer,
     just enough to survive a transient rate hiccup. Empirically justified,
@@ -45,8 +61,7 @@ def _get(url: str) -> requests.Response:
     own bookkeeping does. compliance.guard() re-runs on every attempt, so a
     retry still respects our own rate floor on top of any explicit backoff."""
     for attempt in range(MAX_RETRIES + 1):
-        compliance.guard(url)
-        resp = requests.get(url, headers={"User-Agent": compliance.USER_AGENT}, timeout=TIMEOUT)
+        resp = _guarded_get(url)
         if resp.status_code in (429, 503) and attempt < MAX_RETRIES:
             retry_after = resp.headers.get("Retry-After")
             try:

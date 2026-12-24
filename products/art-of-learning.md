@@ -22,7 +22,7 @@ Art of Learning is a 12-week arts-rich creative learning programme developed by 
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [The intervention group showed significantly greater improvement in behavioral regulation (BRI) than controls, contrary to the authors' hypothesis](../claims/aol-greater-bri-improvement.md) [+M]
+- [Children in schools given an arts-based programme improved more in teacher-rated behavioural regulation than children in control schools, contrary to the authors' hypothesis](../claims/aol-greater-bri-improvement.md) [+M]
 - [Children receiving the Art of Learning intervention showed significantly greater improvement in global executive composite scores than controls over the study period](../claims/aol-greater-gec-improvement.md) [+M]
 
 ## Related Products and Programmes

@@ -41,7 +41,7 @@ The article's intervention model combines immersive offline role-playing simulat
 - Patient-centered empathy and experiential understanding of patients' daily experiences with diabetes
 
 ### Claims
-- [Roleplay Physician Training Hba1C Control 6 Months](../claims/roleplay-physician-training-hba1c-control-6-months.md) [+S]
+- [Roleplay Physician Training Hba1C Control 6 Months](../claims/roleplay-physician-training-hba1c-control-6-months.md) [+M]
 - [Roleplay Training Physician Knowledge Behavior Gains](../claims/roleplay-training-physician-knowledge-behavior-gains.md) [+M]
 
 ## Related Designs

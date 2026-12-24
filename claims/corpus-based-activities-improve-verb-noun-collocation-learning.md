@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Corpus-based instruction using COCA concordance lines improved EFL students' verb-noun collocation recognition more than traditional instruction"
-description: "Corpus-based instruction using COCA concordance lines improved EFL students' verb-noun collocation recognition more than traditional instruction"
+title: "EFL students taught verb-noun collocations with COCA concordance lines scored higher on a collocation recognition test than students taught with dictionary meanings and coursebook exercises"
+description: "EFL students taught verb-noun collocations with COCA concordance lines scored higher on a collocation recognition test than students taught with dictionary meanings and coursebook exercises"
 id: corpus-based-activities-improve-verb-noun-collocation-learning
 status: review
 generated:
@@ -21,7 +21,7 @@ sources:
     rigour: 1
 ---
 
-# Corpus-based instruction using COCA concordance lines improved EFL students' verb-noun collocation recognition more than traditional instruction
+# EFL students taught verb-noun collocations with COCA concordance lines scored higher on a collocation recognition test than students taught with dictionary meanings and coursebook exercises
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
@@ -38,7 +38,7 @@ Uçar, S., & Yükselir, C. (2015). The Effect of Corpus-based Activities on Verb
 
 `q2 · i?` · `causal · r1`
 
-A two-group pre-test/post-test comparison of 30 pre-intermediate preparatory-class students (15 experimental, 15 control) at a Turkish university School of Foreign Languages. The paper says the participants "were randomly classified into two groups", which it labels prep A (experimental) and prep C (control), and does not describe how the allocation was made. The experimental group taught with COCA concordance lines scored M=65.93 (SD=20.126) versus M=41.20 (SD=15.608) for the control group on the 15-item collocation test, "a stat istically significant difference" (t(28)=-3.761, p<0.05).
+A two-group pre-test/post-test comparison of 30 pre-intermediate preparatory-class students (15 experimental, 15 control) at a Turkish university School of Foreign Languages. The paper says the participants "were randomly classified into two groups", which it labels prep A (experimental) and prep C (control), and does not describe how the allocation was made. Teaching took two two-hour sessions, and pre-test scores were similar. The experimental group taught with COCA concordance lines scored M=65.93 (SD=20.126) versus M=41.20 (SD=15.608) for the control group on the 15-item collocation test, "a stat istically significant difference" (t(28)=-3.761, p<0.05).
 
 > "Table 4 indicated that there is a stat istically significant difference between the collocation post test scores of control group (M=41.20, SD=15.608)  and experimental group (M=65.93, SD=20.126) with respect to the type of the treatment. ( t (28)=-3.761, p<0.05)."
 
@@ -55,6 +55,6 @@ A two-group pre-test/post-test comparison of 30 pre-intermediate preparatory-cla
 - [Corpus-based DDL activities outperformed traditional activities for learning verb-adverb collocations in a Macedonian university study](ddl-collocations-daskalovska.md) — related
 - [DDL effects are consistent under specific conditions: limited native-speaker instructors, higher-level learners, both computer- and paper-based concordancing, and vocabulary/lexicogrammar uses](ddl-effective-conditions.md) — related
 - [Corpus-based DDL shows large effects on L2 learning outcomes in meta-analytic evidence](ddl-meta-analysis-large-effects.md) — related
-- [Teaching semantic prosody of English verbs through the DDL approach significantly improves EFL learners' vocabulary choice appropriateness compared with traditional instruction](ddl-semantic-prosody-improves-vocabulary-choice.md) — related
+- [An EFL class that learned the semantic prosody of English verbs from corpus lines (DDL) gained more in choosing appropriate verbs than a class that learned it from dictionaries](ddl-semantic-prosody-improves-vocabulary-choice.md) — related
 - [Chatbot-assisted self-regulated learning improves EFL learners' receptive knowledge of collocations more than traditional instruction](chatbot-srl-improves-collocation-knowledge.md) — related
 - [Business English students used content-word collocates of 'price' more often in essays after a semester of corpus-informed mediated instruction than before, in one group with no comparison group](business-english-disciplinary-collocates-more-frequent-after-corpus-course.md) — related

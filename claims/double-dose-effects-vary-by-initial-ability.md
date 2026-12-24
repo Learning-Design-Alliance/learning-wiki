@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1080/19345740802676739"
     title: "Nomi, T., & Allensworth, E. (2009). “Double-dose” algebra as an alternative strategy to remediation: Effects on students’ academic outcomes. *Journal of Research on Educational Effectiveness, 2*(2), 111–148. [doi:10.1080/19345740802676739](https://doi.org/10.1080/19345740802676739)"
     author: "Nomi, T., & Allensworth, E."
-    q: 3
+    q: 2
     i: "?"
     kind: causal
     rigour: 2
@@ -23,12 +23,12 @@ sources:
 # Policy effects on grades and failure rates differed by incoming ability: most below-norm students' grades improved slightly, but the very lowest-ability students' algebra grades declined
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3`
+> **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2009 · not yet checked against its sources · not reviewed by a person
 > **Design limits** · Nomi & Allensworth 2009: the intervention came bundled with another change (read from the study by two models, 2026-10-25)
 
 ## Subclaims
-`q3 i?` Among all but the very lowest-ability below-norm groups, algebra grades increased by .05 to .06 points, while the very lowest-ability students showed declines in algebra grades of .08 points with no significant changes in failure. [→ Nomi & Allensworth 2009](#nomi-allensworth-2009)
+`q2 i?` Among all but the very lowest-ability below-norm groups, algebra grades increased by .05 to .06 GPA points, while the very lowest-ability students showed declines in algebra grades of .08 points with no significant changes in failure. [→ Nomi & Allensworth 2009](#nomi-allensworth-2009)
 
 ## Evidence
 
@@ -36,7 +36,7 @@ sources:
 
 Nomi, T., & Allensworth, E. (2009). “Double-dose” algebra as an alternative strategy to remediation: Effects on students’ academic outcomes. *Journal of Research on Educational Effectiveness, 2*(2), 111–148. [doi:10.1080/19345740802676739](https://doi.org/10.1080/19345740802676739)
 
-`q3 · i?` · `causal · r2`
+`q2 · i?` · `causal · r2`
 
 Percentile-rank-group cohort comparison (equations 3 and 4) contrasting post-policy with pre-policy outcomes for six ability groups; the lowest group's grade decline contrasts with gains of .05 to .06 points for other below-norm groups. No effect size printed.
 

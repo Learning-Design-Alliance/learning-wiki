@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Homogeneous CS-major groups reported higher CPSE in collaborative programming than homogeneous non-CS and heterogeneous groups, with no significant difference between the latter two
-description: Homogeneous CS-major groups reported higher CPSE in collaborative programming than homogeneous non-CS and heterogeneous groups, with no significant difference between the latter two
+title: "In a study of 13 adults, computer science majors grouped together rated their programming self-efficacy higher after collaborative programming than non-CS or mixed groups did"
+description: "In a study of 13 adults, computer science majors grouped together rated their programming self-efficacy higher after collaborative programming than non-CS or mixed groups did"
 id: cpse-cs-major-groups-higher-collaborative
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 1
 ---
 
-# Homogeneous CS-major groups reported higher CPSE in collaborative programming than homogeneous non-CS and heterogeneous groups, with no significant difference between the latter two
+# In a study of 13 adults, computer science majors grouped together rated their programming self-efficacy higher after collaborative programming than non-CS or mixed groups did
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` In collaborative learning with RTC, CPSE differed significantly among the three grouping types (Kruskal-Wallis chi-squared=6.380, p=0.041), with the homogeneous CS-major group (c) outperforming the homogeneous non-CS (a) and heterogeneous (b) groups; non-CS and heterogeneous groups did not differ significantly. [→ Ting-Chia Hsu 2021](#ting-chia-hsu-2021)
+`q2 i?` After programming together in a real-time collaboration (RTC) tool, self-rated computer programming self-efficacy (CPSE) differed significantly among the three grouping types (Kruskal-Wallis chi-squared=6.380, p=0.041), with the homogeneous CS-major group (c) rating itself higher than the homogeneous non-CS (a) and heterogeneous (b) groups; non-CS and heterogeneous groups did not differ significantly. [→ Ting-Chia Hsu 2021](#ting-chia-hsu-2021)
 
 ## Evidence
 
@@ -37,12 +37,12 @@ Ting-Chia Hsu, Hal Abelson, Evan Patton, Shih-Chu Chen, Hsuan-Ning Chang. (2021)
 
 `q2 · i?` · `causal · r1`
 
-Kruskal-Wallis test on post-collaboration CPSE of 13 participants in three grouping types (Table 7: homogeneous non-CS n=4, heterogeneous n=4, homogeneous CS n=5), noting the contrast "(c>a) (c>b)". Groups had been balanced on CPSE beforehand (chi-squared=3.544; p=0.170>0.05).
+Kruskal-Wallis test on post-collaboration CPSE of 13 participants in three grouping types (Table 7: homogeneous non-CS n=4, heterogeneous n=4, homogeneous CS n=5), noting the contrast "(c>a) (c>b)". Groups were formed by background, not at random. Their ratings did not differ significantly after individual programming (chi-squared=3.544; p=0.170>0.05), although the CS-major group already had the highest mean (4.71, against 4.27 and 3.97). Across all 13 participants, self-efficacy did not change significantly from individual to collaborative programming.
 
 > "the population mean CPSE was significantly different for the three types of grouping in collaborative learning based on the Kruskal-Wallis Test ( The chi-squared test of groups =6.380 *; p=0. 041<0.05)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The text and Fig. 4 say individual programming ran only from selecting/moving a block (BMO) to adding a conditional block (BCC), but Table 5 shows the reverse (BCC to BMO z = 8.32; BMO to BCC z = -3.47). The two-way loop in group work is supported by Table 6.
 
 ## Related Claims
 - [Students in homogeneous prior-knowledge groups made greater learning gains and showed more distributed collaboration than heterogeneous groups](homogeneous-groups-greater-learning-gains-than-heterogeneous.md) — related

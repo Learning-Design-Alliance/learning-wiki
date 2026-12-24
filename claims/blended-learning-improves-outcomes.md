@@ -20,8 +20,8 @@ sources:
     kind: quant-synthesis
     rigour: "?"
   - id: means-2009
-    resource: "https://www.ed.gov/about/offices/list/opepd/ppss/reports.html"
-    title: "Means, Toyama, Murphy, Bakia, & Jones. (2009). Evaluation of Evidence-Based Practices in Online Learning: A Meta-Analysis and Review of Online Learning Studies. U.S. Department of Education. https://www.ed.gov/about/offices/list/opepd/ppss/reports.html"
+    resource: "https://eric.ed.gov/?id=ED505824"
+    title: "Means, Toyama, Murphy, Bakia, & Jones. (2009). Evaluation of Evidence-Based Practices in Online Learning: A Meta-Analysis and Review of Online Learning Studies. U.S. Department of Education. https://eric.ed.gov/?id=ED505824"
     author: "Means, Toyama, Murphy, Bakia, & Jones"
     q: 3
     i: 1
@@ -51,13 +51,13 @@ Means, B., Toyama, Y., Murphy, R., & Bakia, M. (2013). The Effectiveness of Onli
 
 `q3 · meta-analysis of experimental and quasi-experimental studies (not pre-registered)` · `i2 · medium effect, g+=0.35, p<.0001` · `n=23 contrasts` · `quant-synthesis · r?`
 
-A meta-analysis (part of a US Department of Education-commissioned review) synthesized studies published 1996–2008 comparing online or blended instruction with face-to-face instruction: 50 effects from 45 experimental or quasi-experimental studies, whose learners were, in the abstract's words, "about evenly split between students in college or earlier years of education and learners in graduate programs or professional training" (average learner age 13 to 44). Of the corpus, 23 independent contrasts specifically compared a blended condition (face-to-face instruction supplemented or partly replaced by online activities) against a face-to-face-only control; the mean effect size for these was g+ = +0.35 (p < .0001), significantly larger than the g+ = +0.14 found for purely-online-vs-face-to-face contrasts (Q = 4.98, p < .05). The authors caution that blended conditions in these studies typically also included additional learning time and instructional resources not given to the control condition, so the advantage cannot be cleanly attributed to the blended format itself rather than to these confounded extras.
+A meta-analysis (part of a US Department of Education-commissioned review) synthesized studies published 1996–2008 comparing online or blended instruction with face-to-face instruction: 50 effects from 45 experimental or quasi-experimental studies, whose learners were, in the abstract's words, "about evenly split between students in college or earlier years of education and learners in graduate programs or professional training" (average learner age 13 to 44). Of the corpus, 23 independent contrasts specifically compared a blended condition (face-to-face instruction supplemented or partly replaced by online activities) against a face-to-face-only control; the mean effect size for these was g+ = +0.35 (p < .0001), significantly larger than the g+ = +0.05 (p = .46, not significant) found for the 27 purely-online-vs-face-to-face contrasts (Q = 8.37, p < .01). The authors caution that blended conditions in these studies typically also included additional learning time and instructional resources not given to the control condition, so the advantage cannot be cleanly attributed to the blended format itself rather than to these confounded extras.
 
 *Note on the citation:* the fourth author is Marianne Bakia, as the ERIC record of the underlying report (ED505824) gives it; the Crossref record for this DOI misspells the surname as "Baki".
 
 ### Means 2009
 
-Means, Toyama, Murphy, Bakia, & Jones. (2009). Evaluation of Evidence-Based Practices in Online Learning: A Meta-Analysis and Review of Online Learning Studies. U.S. Department of Education. https://www.ed.gov/about/offices/list/opepd/ppss/reports.html
+Means, Toyama, Murphy, Bakia, & Jones. (2009). Evaluation of Evidence-Based Practices in Online Learning: A Meta-Analysis and Review of Online Learning Studies. U.S. Department of Education. https://eric.ed.gov/?id=ED505824
 
 `q3 · i1` · `quant-synthesis · r2`
 
@@ -113,11 +113,11 @@ Meta-analysis of 51 contrasts (28 purely online, 23 blended per the report's spl
 - [Some blended learning interventions improve student outcomes, but whether a positive effect exists varies across interventions and domains of achievement](blended-learning-effects-vary-by-intervention-and-domain.md) — related
 - [Effect sizes were larger in studies where online and face-to-face conditions differed in curriculum materials and instructional approach (+0.42) than where curriculum and instruction were nearly identical (+0.20; Q = 5.40, p < .05).](curriculum-equivalence-moderates-effect-size.md) — related
 - [OER efficacy studies are frequently confounded by simultaneous changes in pedagogy or delivery method.](oer-adoption-confounded-with-pedagogy-change.md) — related
-- [Meta-analyses indicate the flipped classroom approach has a small effect on learning outcomes, which the authors attribute partly to varying design quality](fc-meta-analyses-small-effect-size.md) — related
-- [A First Principles of Instruction-based flipped approach produced greater student achievement in three of four high school subject areas](lo-2018-fpi-fc-greater-achievement.md) — related
-- [A blended/hybrid flipped calculus course with an FC Orientation module improved student learning performance and perceptions significantly over the traditional lecture format](spencer-2022-hybrid-fc-improved-performance.md) — a narrower finding that bears on this claim
+- [Meta-analyses indicate the flipped classroom approach has a small effect on learning outcomes, which the authors argue may be partly due to varying design quality](fc-meta-analyses-small-effect-size.md) — related
+- [High school courses flipped with a First Principles of Instruction approach showed greater student achievement in three of four subject areas](lo-2018-fpi-fc-greater-achievement.md) — related
+- [Students in a blended/hybrid flipped calculus course with a flipped-classroom orientation module performed better and had more favourable perceptions than in the traditional lecture format](spencer-2022-hybrid-fc-improved-performance.md) — a narrower finding that bears on this claim
 - [A review suggests putting theory in self-paced e-learning before hands-on practical training in anaesthesia education](blended-flipped-classroom-anaesthesia.md) — a narrower finding that bears on this claim
-- [OER-based blended learning with Quipper School raised grade XI physics students' attention motivation significantly higher than face-to-face classroom learning](oer-blended-quipper-attention-motivation.md) — related
+- [Grade XI physics students in an OER-based blended class with Quipper School reported higher attention than students in a face-to-face class](oer-blended-quipper-attention-motivation.md) — related
 - [The flipped classroom has two components: direct video instruction outside class and active face-to-face learning inside class](flipped-classroom-two-components.md) — a narrower finding that bears on this claim
 - [Replacing passive homework with interactive online preparation did not diminish the need for face-to-face meetings, contrary to expectations](face-to-face-need-not-diminished-by-blended-preparation.md) — a narrower finding that bears on this claim
 - [Perceived alignment between online and face-to-face components differed per module and was judged insufficient by some students](online-face-to-face-alignment-perceived-insufficient.md) — related

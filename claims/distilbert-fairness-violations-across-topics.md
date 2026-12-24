@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The DistilBERT model shows indications of fairness violations when comparing human and AI scores across different topics
-description: The DistilBERT model shows indications of fairness violations when comparing human and AI scores across different topics
+title: "A DistilBERT essay-scoring model agreed with human raters less well on some essay topics than others and over-scored some topics"
+description: "A DistilBERT essay-scoring model agreed with human raters less well on some essay topics than others and over-scored some topics"
 id: distilbert-fairness-violations-across-topics
 status: review
 generated:
@@ -21,14 +21,14 @@ sources:
     rigour: 2
 ---
 
-# The DistilBERT model shows indications of fairness violations when comparing human and AI scores across different topics
+# A DistilBERT essay-scoring model agreed with human raters less well on some essay topics than others and over-scored some topics
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r2` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person · recheck by 2029: tool and model accuracy changes quickly
 
 ## Subclaims
-`q2 i?` Comparing human and AI scores across different essay topics reveals indications of violations of fairness (prediction invariance). [→ Debelak Rudolf 2026](#debelak-rudolf-2026)
+`q2 i?` Agreement between the model's high/low ratings and human ratings ranged from 73.0% to 92.4% across eight essay topics in the test set, and on some topics the model gave more positive ratings than the human raters. [→ Debelak Rudolf 2026](#debelak-rudolf-2026)
 
 ## Evidence
 
@@ -38,7 +38,7 @@ Debelak Rudolf, Ziegler Matthias. (2026). Testing standards for AI-based scores 
 
 `q2 · i?` · `theoretical · r2`
 
-Subgroup analysis stratifying the Hewlett Foundation dataset by essay topic. The article reports 'indications for violations of fairness' when comparing human and AI scores across topics, though no specific effect size is printed.
+Test-set comparison by essay topic in the Hewlett Foundation dataset. When scores were split into high and low, accuracy was lowest for Topics 8 (73.0%) and 2 (73.3%), and the model over-predicted high ratings most on Topic 8 (by 12.2 percentage points). When scores were treated as continuous, the authors found no systematic bias. Essay topic stood in for learner groups because the data hold no demographic information, and the authors say the analysis is not a substantive evaluation of test fairness.
 
 > "We further found empirical evidence for the validity of the evaluation model, but also indications for violations of fairness when comparing the human and AI scores across different topics."
 

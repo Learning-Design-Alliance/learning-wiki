@@ -45,7 +45,7 @@ Quasi-experimental pretest-posttest study of 524 9th graders in 2 public high sc
 
 
 ## Related Claims
-- [Writing to younger students produced better mixture understanding than writing to the teacher, while younger-student and peer audiences did not differ](younger-audience-beats-teacher-audience-posttest.md) — related
+- [Students who wrote to younger students scored higher on a mixture test than students who wrote to the teacher, while younger-student and peer audiences did not differ](younger-audience-beats-teacher-audience-posttest.md) — related
 - [Writing scores differed significantly by audience, with younger-student letters rated highest and teacher-directed letters lowest](writing-scores-differ-by-audience.md) — related
-- [Students learned chemistry content from the game-based learning session, with significant pretest-to-posttest gains](learning-occurred-cosmiclean-session.md) — related
+- [Secondary students' chemistry knowledge scores rose from pretest to posttest around a single game-based session, with no group that did not play for comparison](learning-occurred-cosmiclean-session.md) — related
 - [A brain-based learning teaching-learning program produced statistically significantly higher chemistry achievement than traditional teaching for 9th-grade female students](bbl-program-improves-chemistry-achievement-grade9.md) — related

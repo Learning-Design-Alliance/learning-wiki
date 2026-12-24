@@ -46,5 +46,5 @@ Pilot cluster-randomized controlled trial with 96 first-to-fourth graders; repea
 ## Related Claims
 - [Children receiving the Art of Learning intervention showed significantly greater improvement in global executive composite scores than controls over the study period](aol-greater-gec-improvement.md) — possibly the same claim (merge candidate)
 - [No significant change in teacher-rated executive function scores between the SEL intervention and control groups](sel-program-teacher-rated-ef-no-effect.md) — related
-- [The intervention group showed significantly greater improvement in behavioral regulation (BRI) than controls, contrary to the authors' hypothesis](aol-greater-bri-improvement.md) — related
+- [Children in schools given an arts-based programme improved more in teacher-rated behavioural regulation than children in control schools, contrary to the authors' hypothesis](aol-greater-bri-improvement.md) — related
 - [Parent-rated EF behavior and general problem behavior improved significantly over time in all conditions, without differing between treatment conditions](bgb-ef-and-problem-behavior-nonspecific-gains.md) — reports the opposite

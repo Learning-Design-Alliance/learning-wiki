@@ -39,7 +39,7 @@ The European Workshop of Advanced Plastic Surgery (EWAPS), established in 1986, 
 
 ### Claims
 - [Closed Membership Social Activities Atmosphere Cme](../claims/closed-membership-social-activities-atmosphere-cme.md) [+M]
-- [Short Presentation Long Discussion Cme Format](../claims/short-presentation-long-discussion-cme-format.md) [+M]
+- [Short Presentation Long Discussion Cme Format](../claims/short-presentation-long-discussion-cme-format.md) [+W]
 - [Skills Workshops Experiential Peer Learning Cme](../claims/skills-workshops-experiential-peer-learning-cme.md) [+M]
 
 ## Sequence

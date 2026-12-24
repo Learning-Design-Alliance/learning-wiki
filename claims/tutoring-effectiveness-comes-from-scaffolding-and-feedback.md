@@ -1,6 +1,6 @@
 ---
 type: claim
-title: "Human tutoring has a medium effect over no tutoring, and in one small study students learned as well when tutors only prompted them as when tutors also explained and gave feedback"
+title: "Human tutoring has a medium effect over no tutoring, and one small study found no reliable difference in learning when tutors only prompted students instead of explaining and giving feedback"
 status: review
 generated:
   by: claude/unspecified
@@ -29,20 +29,20 @@ sources:
     rigour: "?"
 ---
 
-# Human tutoring has a medium effect over no tutoring, and in one small study students learned as well when tutors only prompted them as when tutors also explained and gave feedback
+# Human tutoring has a medium effect over no tutoring, and one small study found no reliable difference in learning when tutors only prompted students instead of explaining and giving feedback
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 1 causal `r1`, 1 quant-synthesis `r?` · `q2`–`q3` · `i2` medium
-> **Currency** · newest study 2011 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2011 · not yet checked against its sources · not reviewed by a person
 <!-- deprecated title (2026-10-05, overstated its evidence): Tutoring Effectiveness Comes From Scaffolding And Feedback -->
 
 <!-- deprecated (2026-10-05, overstated its evidence): The learning benefits of tutoring are attributed to the tutor's ability to scaffold tasks within the learner's zone of proximal development and to provide immediate, adaptive feedback — not merely to one-on-one attention. -->
 
-The two studies recorded here show that human tutoring outperforms no tutoring by a medium amount (VanLehn 2011), and that in one small study of 8th-graders students learned as well when tutors were told to withhold explanations and feedback and only prompt as when tutors explained and gave feedback (Chi et al. 2001). Neither study shows that tutor feedback is a source of tutoring's effect; the Chi et al. result points to scaffolded student construction instead.
+The two studies recorded here show that human tutoring outperforms no tutoring by a medium amount (VanLehn 2011), and one small study of 8th-graders found no reliable difference in learning when tutors were told to withhold explanations and feedback and only prompt (Chi et al. 2001). Neither study shows that tutor feedback is a source of tutoring's effect; the Chi et al. result points to scaffolded student construction instead.
 
 ## Subclaims
 
-`q2 i?` In naturalistic human tutoring of 8th-graders, tutor explanations and students' scaffolded responses each correlated with shallow learning gains beyond prior knowledge and reading ability, but suppressing tutor feedback and explanations in favor of pure scaffolding prompts did not reduce learning — students learned just as well from scaffolding-only tutoring. [→ Chi et al. 2001](#chi-et-al-2001)
+`q2 i?` In naturalistic human tutoring of 8th-graders, tutor explanations and students' scaffolded responses each correlated with shallow learning gains beyond prior knowledge and reading ability, but suppressing tutor feedback and explanations in favor of prompts made no reliable difference to posttest scores (11 different students in each style, not randomized). [→ Chi et al. 2001](#chi-et-al-2001)
 
 `q3 i2` Across the tutoring-research literature, human tutoring produces a medium-sized learning advantage over no-tutoring instruction (d = 0.79), a substantially smaller benchmark than the often-cited two-sigma (d = 2.0) figure, and close in magnitude to intelligent tutoring systems (d = 0.76). [→ VanLehn 2011](#vanlehn-2011)
 
@@ -54,7 +54,7 @@ Chi, M. T. H., Siler, S. A., Jeong, H., Yamauchi, T., & Hausmann, R. G. (2001). 
 
 `q2 · quasi-experimental / naturalistic tutoring study with a follow-up manipulation` · `i? · no standardized effect size (d/g/r/OR) reported; findings reported as regression R² changes and correlations` · `n=11 tutor–student dyads (Study 1), 11 dyads (Study 2)` · `causal · r1`
 
-Two studies of one-to-one human tutoring on the human circulatory system with 8th-graders and unskilled college-student tutors. Study 1 coded naturalistic tutoring dialogues and used step-wise regression to show that, beyond prior knowledge and reading ability, tutors' explanations predicted shallow learning and students' scaffolded (elicited) responses and reflective comments predicted shallow and deep learning respectively. Study 2 then manipulated tutoring style: tutors were instructed to suppress explanations and feedback entirely and instead use content-free prompts to elicit student construction (pure [scaffolding](../elements/demonstration.md)-style prompting). Students in this feedback-suppressed condition learned just as well as students in Study 1's ordinary explanation-and-feedback tutoring, which the authors attribute to deeper and more frequent scaffolding-elicited construction and greater self-directed reading.
+Two studies of one-to-one human tutoring on the human circulatory system with 8th-graders and unskilled college-student tutors. Study 1 coded naturalistic tutoring dialogues and used step-wise regression to show that, beyond prior knowledge and reading ability, tutors' explanations predicted shallow learning and students' scaffolded (elicited) responses and reflective comments predicted shallow and deep learning respectively. Study 2 then manipulated tutoring style: tutors were instructed to suppress explanations and feedback entirely and instead use content-free prompts to elicit student construction (pure [scaffolding](../elements/demonstration.md)-style prompting). Posttest scores of these students did not differ significantly from those of Study 1's students on any of four question types; the comparison is between 11 different students in each study, not randomized, and there was no untutored group. The authors attribute the similar learning to deeper and more frequent scaffolding-elicited construction and greater self-directed reading.
 
 ### VanLehn 2011
 
@@ -88,7 +88,7 @@ A review of experiments comparing human tutoring, several classes of computer tu
 
 **Boundary conditions.** The claim is about *effective* tutoring. Human tutors vary enormously in quality, and observational studies of naturalistic tutoring show that many tutors do relatively little scaffolding — much tutor talk is didactic telling rather than contingent responding. The claim therefore does not imply that any one-on-one arrangement produces gains; the mechanism is the instructional moves, not the staffing ratio. Similarly, computer-based tutoring systems (e.g., intelligent tutoring systems) capture some of the benefit by modeling learner knowledge and adapting hints and feedback, but typically fall short of expert human tutors on measures of deep conceptual change.
 
-**Interaction with mastery learning.** Bloom's original two-sigma result combined tutoring with mastery learning, so the canonical benchmark conflates two active ingredients. Any claim that tutoring *alone* produces two-sigma gains overstates the evidence; the tutoring-plus-mastery combination is the well-documented configuration (see [Mastery learning improves outcomes](mastery-learning-improves-outcomes.md)).
+**Interaction with mastery learning.** Bloom's original two-sigma result combined tutoring with mastery learning, so the canonical benchmark conflates two active ingredients. Any claim that tutoring *alone* produces two-sigma gains overstates the evidence; the tutoring-plus-mastery combination is the well-documented configuration (see [Mastery learning improves achievement on average, with larger effects on tests made for the course than on standardized tests](mastery-learning-improves-outcomes.md)).
 
 **Scaffolding implies fading.** Scaffolding is not permanent support: the construct, from Wood, Bruner, and Ross's original formulation, requires that assistance be withdrawn as competence grows. Tutoring that maintains a fixed level of hinting indefinitely risks fostering dependence rather than independence — the same expertise-reversal logic that applies to [worked examples](../elements/demonstration.md) applies to tutor-provided hints (see [Expertise reversal effect](../theories/expertise-reversal-effect.md)). Effective tutoring is therefore defined by *contingent shifting*: more support when the learner struggles, less as performance stabilizes.
 
@@ -99,7 +99,7 @@ A review of experiments comparing human tutoring, several classes of computer tu
 - [Scaffolding improves learning](scaffolding-improves-learning.md) — the general claim this finding bears on, with the studies behind it
 
 - [Feedback improves learning.](feedback-improves-learning.md) — feedback is one of the two proposed active ingredients of tutoring
-- [Mastery learning improves outcomes.](mastery-learning-improves-outcomes.md) — mastery learning was combined with tutoring in Bloom's original two-sigma work
+- [Mastery learning improves achievement on average, with larger effects on tests made for the course than on standardized tests](mastery-learning-improves-outcomes.md) — mastery learning was combined with tutoring in Bloom's original two-sigma work
 - [Adaptive learning improves outcomes.](adaptive-learning-improves-outcomes.md) — machine-adaptive systems attempt to replicate the contingency of human tutoring
 - [Cognitive load theory.](../theories/cognitive-load-theory.md) — scaffolding manages working-memory load during guided practice
 - [Cognitive apprenticeship.](../patterns/cognitive-apprenticeship.md) — a broader instructional pattern built on modeling, coaching (scaffolding), and fading
@@ -108,7 +108,6 @@ A review of experiments comparing human tutoring, several classes of computer tu
 - [PAIR-C scaffolding improved near transfer and, by the authors' account, deep understanding and misconception reduction in emergent-phenomena instruction](pair-c-scaffolding-shows-mixed-evidence-for-emergent-phenomena-instruction.md) — related
 - [Scaffold use correlated significantly with mastery of attributes 1, 3, and 4, but not attributes 2 and 5](scaffolding-correlates-mastery-three-of-five-attributes.md) — related
 - [Standalone LLM tutors replicate Phase II's profile: strong single-interaction intelligence without systematic control over the learning trajectory](standalone-llm-tutors-lack-trajectory-control.md) — related
-- [AI's key contribution in STEM education is intelligent scaffolding that lowers the threshold for understanding knowledge, driving a shift from knowledge transmission to capability development](ai-intelligent-scaffolding-lowers-knowledge-threshold.md) — related
 - [Intelligent tutoring systems can improve learning outcomes, particularly with immediate actionable feedback](its-improve-learning-outcomes-with-actionable-feedback.md) — related
 - [One-to-one human tutoring lifts an ordinary student well beyond the average classroom with an effect of about d = 0.79 (VanLehn, 2011, as reported)](human-tutoring-effect-d-079.md) — related
 - [The AI's nonjudgmental conversational tone and adaptive prompting fostered risk-taking and productive struggle in a psychologically safe environment](nonjudgmental-ai-tone-risk-taking.md) — related
@@ -121,8 +120,8 @@ A review of experiments comparing human tutoring, several classes of computer tu
 - [Learning benefits of Cognitive Tutor interactivity are supported to varying extents by a growing body of experimental studies](cognitive-tutor-interactivity-benefits-varying-extents.md) — related
 - [Teacher and researcher coaches both used a cognitive apprenticeship approach but differed in scaffolding style](bioworld-coaching-styles-cognitive-apprenticeship.md) — related
 - [Students who discussed the prompts answered them more often and gave more domain-related answers, and domain-relatedness predicted learning gain](domain-related-prompt-answers-predict-learning-gain.md) — related
-- [Pedagogical experts tutoring in biology generated less deep learning than less pedagogically expert, more interactive tutors](pedagogical-experts-less-deep-learning-tutoring.md) — related
-- [Tutoring is highly effective, and hiring older peers as tutors supports learning gains for both older and younger students](tutoring-and-cross-age-peer-tutors-effective.md) — related
+- [Pedagogical experts tutoring in biology fell back on explaining, and less deep learning followed than with less expert but more interactive tutors](pedagogical-experts-less-deep-learning-tutoring.md) — related
+- [Tutoring can be highly effective, and hiring older peers as tutors supports learning gains for both older and younger students](tutoring-and-cross-age-peer-tutors-effective.md) — related
 - [Contingency is not treated as a necessary condition of scaffolding in bilingual education research, unlike broader educational research](contingency-not-necessary-condition-bilingual-education-scaffolding.md) — related
 - [Expert modeling, feedback, hints, and multiple strategies improve cognitive outcomes, but question prompts show no evident difference from control](scaffolding-strategy-moderator-question-prompts-null.md) — related
 - [Feedback features shift with age: scaffolds (prompts, audio, physical demonstrations) cluster in ages 3-7 while written and paper-based feedback appears only from age 8](feedback-features-tailored-by-age.md) — related

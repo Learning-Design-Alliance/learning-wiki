@@ -45,6 +45,6 @@ Post-activity general questioning in the trial yielded positive comments; "The f
 
 
 ## Related Claims
-- [Directed observer and active participant roles produced statistically comparable knowledge gains in bowel preparation counselling in an interprofessional simulation trial](observer-role-knowledge-gains-equivalent-rct.md) — related
-- [Self-efficacy gains from directed observer participation matched those of active participation in bowel preparation counselling training](observer-role-self-efficacy-gains-equivalent-rct.md) — related
+- [Knowledge gains in bowel preparation counselling did not differ significantly between directed observers and active participants in a small randomised interprofessional simulation trial](observer-role-knowledge-gains-equivalent-rct.md) — related
+- [Self-efficacy gains in bowel preparation counselling did not differ significantly between directed observers and active participants in a small randomised simulation trial](observer-role-self-efficacy-gains-equivalent-rct.md) — related
 - [Teachers observing game-based lessons reported that authentic childhood games motivated and entertained students and eased English learning, but required strong classroom management](teacher-views-authentic-childhood-games.md) — related

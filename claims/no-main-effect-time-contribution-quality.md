@@ -45,4 +45,4 @@ In the same mixed between-within subjects ANOVA of the 74-student intervention s
 
 
 ## Related Claims
-- [Quality of individual contributions in PBL tutorial groups rose from pre-test to post-test only for students with a below-average initial score after midterm peer process feedback combined with goal setting, in one pre-post study with no comparison group](peer-process-feedback-improves-low-pretest-contributors.md) — related
+- [Peer-rated quality of contributions in PBL tutorial groups rose only for students with a low initial rating after midterm peer process feedback combined with goal setting, in one pre-post study with no comparison group](peer-process-feedback-improves-low-pretest-contributors.md) — related

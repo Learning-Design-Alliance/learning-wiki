@@ -78,7 +78,6 @@ Publication-bias assessment within the 173-study meta-analysis using a funnel pl
 ## Related Claims
 
 - [Smaller, underpowered studies report larger flipped classroom effect sizes, indicating small-study and publication bias](small-study-bias-inflates-flipped-classroom-effects.md) — possibly the same claim (merge candidate)
-- [Publication bias tests indicate the pooled flipped classroom effect is unlikely to be inflated by publication bias](flipped-classroom-meta-analysis-publication-bias-robust.md) — reports the opposite
 - [Funnel-plot asymmetry ran contrary to small-study effects because larger-sample studies reported larger effect sizes, likely reflecting longer training programs](funnel-asymmetry-contrary-to-small-study-effects.md) — related
 - [Publication bias inflates the blended learning effect estimate: trim-and-fill adjusted SMD is 0.41](publication-bias-trim-fill-adjustment.md) — related
 - [Publication bias inflates flipped classroom effect estimates for knowledge outcomes but not for baseline knowledge.](flipped-classroom-publication-bias-knowledge-outcomes.md) — possibly the same claim (merge candidate)

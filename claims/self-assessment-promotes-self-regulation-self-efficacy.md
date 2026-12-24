@@ -49,4 +49,4 @@ The meta-review's synthesis of findings produced through the psychological disco
 - [Self-Regulation](../learner-variables/self-regulation.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [SEL interventions improve attitudes, self-regulation, behaviour, and academic performance across reported effect-size ranges](sel-interventions-improve-school-outcomes.md) — related
+- [A review of meta-analyses links socio-emotional learning interventions with better attitudes, behaviour and academic performance, with effects from near zero to large](sel-interventions-improve-school-outcomes.md) — related

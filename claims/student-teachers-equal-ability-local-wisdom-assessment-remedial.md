@@ -12,7 +12,7 @@ newest_evidence: 2017
 sources:
   - id: toharudin-and-kurniawan-2017
     resource: "https://doi.org/10.11591/ijere.v6i1.6349"
-    title: "Uus Toharudin, Iwan Setia Kurniawan. (2017). Values of Local Wisdom: A Potential to Develop an Assessment and Remedial. International Journal of Evaluation and Research in Education (IJERE), Vol.6, No.1. http://iaesjournal.com/online/index.php/IJERE [doi:10.11591/ijere.v6i1.6349](https://doi.org/10.11591/ijere.v6i1.6349)"
+    title: "Uus Toharudin, Iwan Setia Kurniawan. (2017). Values of Local Wisdom: A Potential to Develop an Assessment and Remedial. International Journal of Evaluation and Research in Education (IJERE), Vol.6, No.1. https://eric.ed.gov/?id=EJ1139360 [doi:10.11591/ijere.v6i1.6349](https://doi.org/10.11591/ijere.v6i1.6349)"
     author: Uus Toharudin, Iwan Setia Kurniawan
     q: 2
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Toharudin and Kurniawan 2017
 
-Uus Toharudin, Iwan Setia Kurniawan. (2017). Values of Local Wisdom: A Potential to Develop an Assessment and Remedial. International Journal of Evaluation and Research in Education (IJERE), Vol.6, No.1. http://iaesjournal.com/online/index.php/IJERE [doi:10.11591/ijere.v6i1.6349](https://doi.org/10.11591/ijere.v6i1.6349)
+Uus Toharudin, Iwan Setia Kurniawan. (2017). Values of Local Wisdom: A Potential to Develop an Assessment and Remedial. International Journal of Evaluation and Research in Education (IJERE), Vol.6, No.1. https://eric.ed.gov/?id=EJ1139360 [doi:10.11591/ijere.v6i1.6349](https://doi.org/10.11591/ijere.v6i1.6349)
 
 `q2 · i?` · `causal · r1`
 
@@ -45,6 +45,6 @@ Quasi-experimental study of biology student teachers at Pasundan University; two
 
 
 ## Related Claims
-- [Student teachers' local-wisdom-based assessment development reaches the Good category while remedial development reaches only Sufficient](assessment-good-remedial-sufficient-local-wisdom.md) — reports the opposite
+- [Biology student teachers scored about the same on designing assessments and remedial teaching based on local wisdom, though the two were rated Good and Sufficient against different cut-offs](assessment-good-remedial-sufficient-local-wisdom.md) — reports the opposite
 - [In local-wisdom-based remedial development, implementation scores highest (71.54%) and originality lowest](remedial-aspects-implementation-highest-originality-lowest.md) — related
 - [In local-wisdom-based assessment development, integration of local wisdom values scores highest (71.92%) and validity lowest (56.92%)](assessment-aspects-integration-highest-validity-lowest.md) — related

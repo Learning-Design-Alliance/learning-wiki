@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The improvement after wet-laboratory training is largest among second-year residents, who show significantly lower complications and better PCIOL placement
-description: The improvement after wet-laboratory training is largest among second-year residents, who show significantly lower complications and better PCIOL placement
+title: "The difference between resident cataract surgeries before and after wet-laboratory training began was largest for second-year residents, with fewer complications and more posterior chamber lenses implanted after it"
+description: "The difference between resident cataract surgeries before and after wet-laboratory training began was largest for second-year residents, with fewer complications and more posterior chamber lenses implanted after it"
 id: wet-lab-benefit-largest-second-year-residents
 status: review
 generated:
@@ -28,15 +28,15 @@ sources:
     rigour: 1
 ---
 
-# The improvement after wet-laboratory training is largest among second-year residents, who show significantly lower complications and better PCIOL placement
+# The difference between resident cataract surgeries before and after wet-laboratory training began was largest for second-year residents, with fewer complications and more posterior chamber lenses implanted after it
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
 > **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Second-year residents showed the maximum difference between groups, with a statistically significant lower incidence of complications, especially PC rupture and vitreous loss. [→ Ramani Soumya; Pradeep Thanuja Gopal; Sundaresh Divya D 2018](#ramani-soumya-pradeep-thanuja-gopal-sundaresh-divya-d-2018)
-`q2 i?` A statistically significant difference in PCIOL placement by residency level was seen in second-year residents, with more in Group B placing a PCIOL. [→ Ramani Soumya; Pradeep Thanuja Gopal; Sundaresh Divya D 2018 (2)](#ramani-soumya-pradeep-thanuja-gopal-sundaresh-divya-d-2018-2)
+`q2 i?` Second-year residents showed the maximum difference between groups, with a statistically significant lower incidence of complications after wet-laboratory training was introduced, especially PC rupture and vitreous loss. [→ Ramani Soumya; Pradeep Thanuja Gopal; Sundaresh Divya D 2018](#ramani-soumya-pradeep-thanuja-gopal-sundaresh-divya-d-2018)
+`q2 i?` Among second-year residents, significantly more operations after wet-laboratory training was introduced (Group B) ended with a posterior chamber intraocular lens (PCIOL) implanted. [→ Ramani Soumya; Pradeep Thanuja Gopal; Sundaresh Divya D 2018 (2)](#ramani-soumya-pradeep-thanuja-gopal-sundaresh-divya-d-2018-2)
 
 ## Evidence
 

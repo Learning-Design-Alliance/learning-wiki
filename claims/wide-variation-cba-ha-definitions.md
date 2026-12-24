@@ -47,6 +47,6 @@ Systematic review of 166 peer-reviewed articles on CBA and HA in health professi
 
 ## Related Claims
 - [Little evidence demonstrates effectiveness of CBA/HA in admitting well-prepared students](little-evidence-cba-ha-effectiveness.md) — related
-- [Training reviewers and using rubrics reduces inconsistent evaluation and bias in CBA/HA](reviewer-training-rubrics-reduce-bias.md) — related
+- [Health professions programmes use reviewer training, explicit instructions and rubrics to counter inconsistent and biased admissions review, though the review reports no measured effect on bias](reviewer-training-rubrics-reduce-bias.md) — related
 - [CBA and HA implementation is associated with increased diversity of admitted students](cba-ha-increased-diversity.md) — related
 - [Standardized personal statements and letters of recommendation improve inter-rater reliability and mitigate bias](standardized-admissions-tools-reliability.md) — related

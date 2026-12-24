@@ -46,6 +46,6 @@ The review's adaptivity synthesis (Table 7) categorizes games by whether difficu
 
 ## Related Claims
 - [In-game behaviors collected unobtrusively in serious games show promising relationships with candidate ability level in the target professional competency](in-game-behavior-indicates-ability.md) — related
-- [Serious games are frequently successful in teaching, training, or assessing professional competencies, with reported success rates of 84% for cognitive skills, 83% for knowledge, and 100% for motor skills](serious-games-successful-professional-competencies.md) — related
+- [Most studies in a systematic review of serious games for professional competencies reported success: 21 of 25 for cognitive skills, 30 of 36 for knowledge and 4 of 4 for motor skills](serious-games-successful-professional-competencies.md) — related
 - [Serious games can provide an authentic physical context and task for professional competencies, though a few successful games lacked an authentic physical context or an authentic task](serious-games-authentic-context-task.md) — related
 - [The rule-based adaptive difficulty system adjusted difficulty multiple times per play session in both games](adaptive-difficulty-adjustment-frequency.md) — related

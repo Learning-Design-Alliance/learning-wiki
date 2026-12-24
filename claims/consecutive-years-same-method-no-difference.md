@@ -46,6 +46,6 @@ Student t-tests comparing consecutive years under the same method for both cours
 
 
 ## Related Claims
-- [Flip teaching in laboratory sessions produces significantly higher laboratory grades than traditional methodology in Physics and Electricity courses.](flipped-lab-teaching-higher-lab-grades.md) — related
+- [Engineering cohorts taught laboratory sessions with flip teaching earned higher laboratory grades than earlier cohorts taught traditionally, in both Physics and Electricity](flipped-lab-teaching-higher-lab-grades.md) — related
 - [The effect of flip teaching on laboratory grades does not interact with students' final-grade level (high vs low).](no-method-by-grade-level-interaction.md) — related
-- [Flip teaching's effect size on laboratory performance varies by course and grade level, being medium for low-grade Physics and high-grade Electricity students and lesser for the other groups.](ft-effect-size-varies-by-subgroup.md) — related
+- [Flipped lab cohorts scored higher than earlier traditional cohorts by a small margin among low-grade Physics and high-grade Electricity students, and by less than d = 0.2 in the other two groups](ft-effect-size-varies-by-subgroup.md) — related

@@ -48,6 +48,6 @@ Pearson correlations (Table 5 also prints Spearman values of .616 and .423, all 
 - [Syntax](../learner-variables/syntax.md) — outcome: instruction changes it
 
 ## Related Claims
-- [Flipped ESL/EFL grammar instruction produced significant achievement gains on a grammar test while nonflipped in-class mini-lectures did not](flipped-classroom-grammar-achievement-gains-esl-efl.md) — related
+- [ESL/EFL students in flipped classes gained significantly on a grammar test while students in nonflipped classes with in-class mini-lectures did not](flipped-classroom-grammar-achievement-gains-esl-efl.md) — related
 - [Both flipped and nonflipped ESL/EFL students showed statistically significant increases in self-reported grammar confidence over the semester](grammar-confidence-increased-both-groups.md) — related
 - [The control group's grammar scores also rose significantly from pretest to posttest under traditional instruction](control-group-grammar-gain-significant.md) — related

@@ -48,4 +48,4 @@ Interview evidence from a museum Education Officer reported in the meso-level ev
 - [Students found Myartspace easy to use and reported the visit was more engaging than traditional museum visits](myartspace-easy-to-use-and-engaging.md) — related
 - [Myartspace enabled students to gather substantial multimedia evidence during a museum visit](myartspace-effective-gathering-museum-evidence.md) — related
 - [Collecting with Myartspace prompted collaborative and competitive negotiation among students about what to collect](collecting-prompts-negotiation-and-competition.md) — related
-- [The post-visit lesson supported reflection and synthesis, but students could not effectively process all collected items in one lesson](post-visit-reflection-limited-by-item-volume.md) — related
+- [Students said a post-visit lesson helped them reflect on what they collected at a museum, but one lesson was too short to work through all the items](post-visit-reflection-limited-by-item-volume.md) — related

@@ -45,7 +45,7 @@ Matched-group comparison reported in Table 6. Mean gains were 1.63 (lecture-disc
 
 
 ## Related Claims
-- [Reflective learning produces significantly higher mean gains in conceptual understanding than lecture-discussion among prospective teachers](reflective-learning-higher-conceptual-understanding-gains.md) — related
+- [Prospective teachers in a reflective learning class gained more in conceptual understanding than matched students in a lecture-discussion class](reflective-learning-higher-conceptual-understanding-gains.md) — related
 - [Reflective learning produces significantly higher mean gains in mathematical communication skill than lecture-discussion](reflective-learning-higher-math-communication-gains.md) — related
 - [Reflective learning produces significantly higher mean gains in problem solving than lecture-discussion](reflective-learning-higher-problem-solving-gains.md) — related
 - [Both teaching approaches significantly improve all four mathematical skills within groups](both-approaches-improve-all-four-skills.md) — related

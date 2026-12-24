@@ -1,7 +1,7 @@
 ---
 type: claim
-title: AI-generated and prebuilt simulations produced higher immediate conceptual-assessment scores than physical laboratory work, but the advantage did not persist in later examinations
-description: AI-generated and prebuilt simulations produced higher immediate conceptual-assessment scores than physical laboratory work, but the advantage did not persist in later examinations
+title: "Students in AI-generated and prebuilt simulation labs scored higher on immediate conceptual questions than students in a physical lab, but the difference did not persist in later examinations"
+description: "Students in AI-generated and prebuilt simulation labs scored higher on immediate conceptual questions than students in a physical lab, but the difference did not persist in later examinations"
 id: simulation-advantage-immediate-not-sustained
 aliases: [conceptual-gains-vanished-on-midterm-and-final]
 status: review
@@ -10,7 +10,6 @@ generated:
   at: 2026-10-10
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-12-04
 sources:
   - id: malikova-z-2026
     resource: "https://doi.org/10.3389/feduc.2026.1964629"
@@ -38,11 +37,11 @@ sources:
     rigour: 1
 ---
 
-# AI-generated and prebuilt simulations produced higher immediate conceptual-assessment scores than physical laboratory work, but the advantage did not persist in later examinations
+# Students in AI-generated and prebuilt simulation labs scored higher on immediate conceptual questions than students in a physical lab, but the difference did not persist in later examinations
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies (3 entries) · 1 causal `r1`, 1 review `r3` · `q2`
-> **Currency** · newest study 2026 · checked against its sources 2026-12-04 (automated, 3 of 3 entries) · not reviewed by a person
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 
@@ -50,7 +49,7 @@ sources:
 
 `q2 i?` Median midterm performance did not differ significantly across lab types (H(2)=0.837, p=.658), nor did final exam performance (H(2)=3.302, p=.192). [→ Yossi Ben-Zion 2026](#yossi-ben-zion-2026)
 
-`q2 i?` The lab-induced differences on conceptual questions vanished on subsequent exams, which the authors attribute to continued lecture, homework, and interactive instruction after the lab. [→ Yossi Ben-Zion 2026 (2)](#yossi-ben-zion-2026-2)
+`q2 i?` The lab-induced differences on conceptual questions vanished on subsequent exams, and the authors suggest that continued lecture, homework, and interactive instruction after the lab may explain this. [→ Yossi Ben-Zion 2026 (2)](#yossi-ben-zion-2026-2)
 
 ## Evidence
 
@@ -80,7 +79,7 @@ Yossi Ben-Zion, Turhan K. Carroll, Colin G. West, Jesse Wong, and Noah D. Finkel
 
 `q2 · i?` · `causal · r1`
 
-The authors contrast this non-persistence with earlier simulation studies where learning differences persisted through the term, explaining that in this course the lab was followed by continued discussion in lectures, homework, and exam reviews using interactive methods; the differences "vanished on the subsequent midterm and final exam questions".
+The authors contrast this non-persistence with earlier simulation studies where learning differences persisted through the term, and offer as a plausible explanation that in this course the lab was followed by continued discussion in lectures, homework, and exam reviews using interactive methods; the differences "vanished on the subsequent midterm and final exam questions".
 
 > "the differences in conceptual performance difference among the treatment groups that showed up following the lab vanished on the subsequent midterm and final exam questions."
 
@@ -100,7 +99,7 @@ The authors contrast this non-persistence with earlier simulation studies where 
 - [No significant difference between virtual simulation and authentic video on the basic observation dimension of assignments](vs-av-no-difference-observation-dimension.md) — related
 - [Simulation Based Education Improves Outcomes](simulation-based-education-improves-outcomes.md) — a broader claim this one bears on
 - [Higher levels of technology support during simulation are associated with greater effects on learning outcomes](technology-support-associated-with-greater-effects.md) — related
-- [Student participation in validating and iteratively refining AI-generated simulations promotes physics understanding and problem-solving skills](student-validation-of-ai-simulations-promotes-understanding.md) — related
+- [The authors argue that having students validate and iteratively refine AI-generated simulations strengthens physics understanding and problem-solving skills](student-validation-of-ai-simulations-promotes-understanding.md) — related
 - [In an electric-potentials laboratory, students who used either a prebuilt simulation or an AI-generated simulation scored significantly higher on immediate conceptual questions than students using physical equipment (η² = 0.359).](ai-and-prebuilt-sims-outperform-physical-lab-on-conceptual-questions.md) — possibly the same claim (merge candidate)
 - [The null lab effect persists when final-exam analysis is restricted to conceptual questions only](labs-no-conceptual-benefit-final-exams.md) — related
 - [In the final- and midterm-exam ANOVAs, the significant variance in difference scores is attributable to instructor and exam factors, not lab enrollment](instructor-exam-effects-lab-difference-scores.md) — related

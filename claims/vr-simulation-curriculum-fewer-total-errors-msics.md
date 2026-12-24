@@ -47,7 +47,7 @@ Multicenter investigator-masked RCT; 10 trainees in the simulation group and 9 i
 ## Related Claims
 - [The simulation-based curriculum showed no statistically significant reduction in minor errors compared with conventional training](simulation-training-minor-errors-not-significant.md) — related
 - [Simulation-based training significantly reduced major errors during tunnel construction compared with conventional training](simulation-training-reduced-major-errors-significantly.md) — related
-- [The authors attribute the observed error reduction to guided deliberate practice on the simulator, in which trainees repeated each tunnel-construction step until competent](guided-deliberate-practice-explanation-error-reduction.md) — related
+- [The authors of a small randomized trial attribute fewer major surgical errors after simulator training to guided deliberate practice, an explanation the trial did not test](guided-deliberate-practice-explanation-error-reduction.md) — related
 - [Virtual reality training reduces intraoperative error counts compared with no additional training in laparoscopic cholecystectomy](vrt-reduces-intraoperative-errors-versus-nat.md) — related
-- [Novices made fewer total errors in VR than in cross-sectional viewing, with a trend approaching significance](novices-fewer-errors-vr-trend.md) — related
+- [Novices' total errors were not significantly lower in VR than in cross-sectional viewing of temporal bones, although their fiducial measurement errors were](novices-fewer-errors-vr-trend.md) — related
 - [IVR-trained residents made fewer critical procedural errors in guide pin insertion, glenoid reaming, and baseplate sizing than video-trained controls](ivr-training-fewer-critical-errors-rsa.md) — related

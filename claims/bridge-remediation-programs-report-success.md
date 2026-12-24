@@ -46,6 +46,6 @@ Narrative review synthesis of remediation-focused bridge programs. Programs typi
 
 ## Related Claims
 - [Remediation programs with cognitive skill goals showed significant positive effects, while programs with non-cognitive goals showed no significant effects on test scores](cognitive-goals-effective-non-cognitive-null.md) — a broader claim this one bears on
-- [In one NVCC summer bridge cohort, 100 percent of students continued to the next semester, described as much higher than normal retention rates](nvcc-bridge-program-full-retention.md) — related
+- [In one NVCC summer bridge cohort, 100 percent of students who completed the program were reported to continue to the next semester, described as much higher than normal retention](nvcc-bridge-program-full-retention.md) — related
 - [Grade retention and tracking students into remedial instruction undermine achievement, while formative assessment with acceleration strategies improves learning](retention-and-downtracking-undermine-achievement.md) — reports the opposite
 - [Most incoming students do not understand that placement test performance determines which classes they can take](students-unaware-placement-stakes.md) — related

@@ -1,15 +1,14 @@
 ---
 type: claim
-title: Student-centred approaches (problem-based learning, guided inquiry, cooperative learning) outperformed teacher-centred methods in the reviewed studies
-description: Student-centred approaches (problem-based learning, guided inquiry, cooperative learning) outperformed teacher-centred methods in the reviewed studies
+title: "Three studies in a 20-article review reported higher achievement with problem-based learning, guided inquiry or cooperative learning than with traditional teaching or control groups"
+description: "Three studies in a 20-article review reported higher achievement with problem-based learning, guided inquiry or cooperative learning than with traditional teaching or control groups"
 id: student-centred-methods-outperform-teacher-centred
 status: review
 generated:
-  by: "process:wiki-ingest"
-  at: 2026-11-03
+  by: claude/unspecified
+  at: 2026-12-24
 evidence_strength: weak
-newest_evidence: 2018
-source_checked: 2026-11-05
+newest_evidence: 2019
 sources:
   - id: hassan-and-ibrahim-2018
     resource: "https://eric.ed.gov/?id=EJ1165738"
@@ -19,16 +18,34 @@ sources:
     i: "?"
     kind: review
     rigour: 2
+  - id: bernard-et-al-2019
+    resource: "https://doi.org/10.1002/cl2.1017"
+    title: "Bernard, R. M., Borokhovski, E., Schmid, R. F., Waddington, D. I., & Pickup, D. I. (2019). Twenty-first century adaptive teaching and individualized learning operationalized as specific blends of student-centered instructional events: A systematic review and meta-analysis. *Campbell Systematic Reviews, 15*(1–2), e1017. [https://doi.org/10.1002/cl2.1017](https://doi.org/10.1002/cl2.1017)"
+    author: "Bernard, R. M., Borokhovski, E., Schmid, R. F., Waddington, D. I., & Pickup, D. I."
+    q: 4
+    i: 2
+    n: 43,175 students, 365 effect sizes from 299 studies
+    kind: quant-synthesis
+    rigour: 3
+  - id: oliver-et-al-2019
+    resource: "https://doi.org/10.1007/s11165-019-09901-0"
+    title: "Oliver, M., McConney, A., & Woods-McConney, A. (2019). The Efficacy of Inquiry-Based Instruction in Science: a Comparative Analysis of Six Countries Using PISA 2015. *Research in Science Education, 51*(S2), 595–616. [https://doi.org/10.1007/s11165-019-09901-0](https://doi.org/10.1007/s11165-019-09901-0)"
+    author: "Oliver, M., McConney, A., & Woods-McConney, A."
+    q: 2
+    i: "?"
+    n: 4520 to 20,058 students in each of six countries
+    kind: associational
+    rigour: 2
 ---
 
-# Student-centred approaches (problem-based learning, guided inquiry, cooperative learning) outperformed teacher-centred methods in the reviewed studies
+# Three studies in a 20-article review reported higher achievement with problem-based learning, guided inquiry or cooperative learning than with traditional teaching or control groups
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · review `r2` · `q2`
-> **Currency** · newest study 2018 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Evidence** · 3 studies · 1 quant-synthesis `r3`, 1 review `r2`, 1 associational `r2` · `q2`–`q4` · `i2` medium
+> **Currency** · newest study 2019 · 1 of 3 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` PBL groups obtained higher scores and teamwork than control groups; guided inquiry showed significant supremacy over traditional teaching; cooperative learning enhanced mathematics achievement. [→ Hassan and Ibrahim 2018](#hassan-and-ibrahim-2018)
+`q2 i?` In three separate studies, a problem-based learning group had higher mathematics scores and teamwork ratings than the control group, guided inquiry outperformed traditional teaching on the structure of matter, and cooperative learning improved mathematics achievement. [→ Hassan and Ibrahim 2018](#hassan-and-ibrahim-2018)
 
 ## Evidence
 
@@ -38,12 +55,32 @@ Sharifah Sariah Syed Hassan, Ahmad Abdullahi Ibrahim. (2018). The Art of Teachin
 
 `q2 · i?` · `review · r2`
 
-The review reports, citing Vlassi and Karaliota (2012), a comparative study of guided inquiry versus traditional teaching of the structure of matter with 8th grade Greek students, finding "significant supremacy of guided inquiry". It similarly reports PBL and cooperative learning advantages from Abdullah et al. (2010) and Zakaria et al. (2010).
+The review reports, citing Vlassi and Karaliota (2012), a comparative study of guided inquiry versus traditional teaching of the structure of matter with 8th grade Greek students, finding "significant supremacy of guided inquiry". It similarly reports PBL and cooperative learning advantages from Abdullah et al. (2010) and Zakaria et al. (2010), both in mathematics. In the PBL study the traditionally taught group showed the higher interest in mathematics. No effect sizes are given and nothing is pooled.
 
 > "Vlassi and Karaliota (2012) in their comparative research between guided inquiry and traditional method, they discovered significant supremacy of guided inquiry against the traditional teaching method."
 
-## Discussion
+### Bernard et al. 2019
 
+Bernard, R. M., Borokhovski, E., Schmid, R. F., Waddington, D. I., & Pickup, D. I. (2019). Twenty-first century adaptive teaching and individualized learning operationalized as specific blends of student-centered instructional events: A systematic review and meta-analysis. *Campbell Systematic Reviews, 15*(1–2), e1017. [https://doi.org/10.1002/cl2.1017](https://doi.org/10.1002/cl2.1017)
+
+`q4 · Campbell systematic review and meta-analysis` · `i2 · medium effect, g = 0.44` · `n=43,175 students, 365 effect sizes from 299 studies` · `quant-synthesis · r3`
+
+This Campbell review pooled 365 comparisons from 299 studies of K–12 classes (43,175 students, 2000 to 2017) in which one group's teaching was more student-centred than the other's. The more student-centred groups achieved more (g = 0.44, 95% CI 0.38 to 0.50), with very uneven results (I² = 88.22). A larger role for the teacher as guide went with bigger gains, while giving students more control over pace went with smaller ones. The review rated how student-centred each class was; it did not test problem-based learning, guided inquiry and cooperative learning one by one. The three studies the page's review names (Vlassi and Karaliota, Abdullah et al., Zakaria et al.) do not appear in the text read; the full list of included studies is in a supplement that was not read, so a small overlap is possible.
+
+> "more Student‐Centered instructional conditions (i.e., the treatment described above) outperform less Student‐Centered to a moderate extent"
+
+### Oliver et al. 2019
+
+Oliver, M., McConney, A., & Woods-McConney, A. (2019). The Efficacy of Inquiry-Based Instruction in Science: a Comparative Analysis of Six Countries Using PISA 2015. *Research in Science Education, 51*(S2), 595–616. [https://doi.org/10.1007/s11165-019-09901-0](https://doi.org/10.1007/s11165-019-09901-0)
+
+`q2 · secondary analysis of survey data with statistical controls` · `i? · no effect size reported` · `n=4520 to 20,058 students in each of six countries` · `associational · r2`
+
+This analysis used PISA 2015 data on 15-year-olds in Australia, Canada, Ireland, New Zealand, the UK and the USA. With socioeconomic status held constant, students who reported more frequent inquiry activities had lower science scores in every country (from − 13.44 points in Ireland to − 25.68 in New Zealand per unit of the index), and students who reported more teacher-directed lessons had higher ones (8.07 to 11.72 points). These are associations at one point in time, based on what students reported. They do not show that inquiry lowered scores: weaker classes may simply be taught differently.
+
+> "students who reported experiencing high frequencies of inquiry strategies in their classrooms consistently evidenced lower levels of scientific literacy across the six countries"
+
+## Discussion
+Problems in the article itself, found on checking this page against it: Titled a meta-analysis, but it is a descriptive count and summary of 20 articles; no effects are extracted or pooled.
 
 ## Related Claims
 - [Physics students taught with the Inquiry Training model based on JITT show higher problem-solving ability than students taught with cooperative learning in General Physics II](it-jitt-higher-problem-solving-than-cooperative.md) — related
@@ -55,3 +92,7 @@ The review reports, citing Vlassi and Karaliota (2012), a comparative study of g
 - [Pre-service teachers showed higher self-efficacy with a traditional approach than with first-time use of Cooperative Learning, per Cohen and Zach (2012)](cl-pe-preservice-self-efficacy-lower.md) — related
 - [No significant differences were found between the modelling-centred PBL with rotational roles group and the traditional instruction group in inquiry-oriented thinking, although both groups improved over time](no-group-difference-inquiry-oriented-thinking.md) — reports the opposite
 - [In a quasi-experimental study of gifted eighth-grade students, the effectiveness of modelling-centred PBL with rotational roles on scientific creativity varied depending on students' baseline creativity levels (significant Group × Pre-test interaction)](modelling-pbl-rotational-roles-baseline-creativity-interaction.md) — a narrower finding that bears on this claim
+- [Inquiry Based Teaching Improves Science Achievement](inquiry-based-teaching-improves-science-achievement.md) — narrower: inquiry teaching in science
+- [The relation between frequency of inquiry activities and science achievement is curvilinear, with the highest gains where inquiry combines with direct teacher-based instruction](pisa-curvilinear-inquiry-achievement.md) — qualifies: more frequent inquiry is not always linked with higher scores
+- [Teacher guidance more than doubles the effect of inquiry-based learning in science](teacher-guidance-moderates-inquiry-based-science-learning.md) — condition: teacher guidance increases the gain
+- [Across 82 studies and 201 outcomes, meta-analytic findings favor problem-based learning with a small pooled effect (d = 0.13)](pbl-meta-analysis-small-positive-effect-82-studies.md) — narrower: problem-based learning, small average gain

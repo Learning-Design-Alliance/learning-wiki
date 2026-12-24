@@ -23,7 +23,7 @@ STEMHub is a modular AI-enhanced personalised and adaptive learning platform dev
 - **AI-enhanced personalised and adaptive learning platform: layered architecture integrating fine-tuned Pidgin-aware LLM, RAG, bilingual translation engine, and rule-based adaptive assessment**: A modular, layered educational platform (presentation, application, AI services, data, and integration layers) delivering conversational AI, adaptive assessment, and multilingual content delivery. Its chatbot operates in Translate, Ask, and Ask/Translate modes, with web-based retrieval triggered "when the similarity score falls below a 60% threshold". RAG grounds LLM outputs in a vector database (Qdrant) to address static curricula and hallucination-prone generation, and the full implementation is publicly accessible as STEMHub. (Nwogo et al. (2026))
 
 ### Claims
-- [Integrating cognitive scores with non-cognitive learner attributes enables the system to dynamically adapt AI-generated explanations in tone, depth and instructional strategy to individual learner performance](../claims/cognitive-noncognitive-integration-adapts-ai-explanations.md) [+W]
+- [In a demonstration with two student cases, adding a combined cognitive and non-cognitive performance score to an AI tutor's prompt gave explanations that differed in tone, depth and scaffolding](../claims/cognitive-noncognitive-integration-adapts-ai-explanations.md) [+W]
 - [Native speakers rated outputs of LLMs fine-tuned on Nigerian Pidgin English as understandable and context-aware, though no non-fine-tuned baseline was evaluated](../claims/pidgin-fine-tuning-improves-linguistic-alignment.md) [+M]
 
 ## Related Products and Programmes

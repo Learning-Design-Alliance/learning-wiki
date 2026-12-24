@@ -17,7 +17,7 @@ sources:
 # Connect force, motion, and iterative processes during instruction to facilitate computational thinking
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (4 for) · 2 studies (1 associational, 1 design), `q2`–`q3` · 0 of 2 report an effect size · 4 claims rest on one study
+> **Evidence** · 4 claims (4 for) · 2 studies (1 associational, 1 design), `q1`–`q3` · 0 of 2 report an effect size · 4 claims rest on one study
 
 ## Description
 From the essay findings, the authors recommend that the concepts of force, motion, and iterative processes be connected during instruction to facilitate computational thinking. The article states these concepts "should be  connected during instruction", because observing how students make the connections requires questioning them while they engage in computational modeling. Successful students employed local rules, where only the net-force rule needs changing for new problems.

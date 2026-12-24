@@ -12,8 +12,8 @@ newest_evidence: 2008
 source_checked: 2026-11-05
 sources:
   - id: reilly-2008
-    resource: "https://www.blm.gov/education"
-    title: "Reilly, K., Wooster, B., Andrews, E., Bourdeau, V., Conley, R., & Thompson, M. (2008). Holding onto the GREEN Zone Leader Guide: A Youth Program for the Study and Stewardship of Community Riparian Areas. Bureau of Land Management. https://www.blm.gov/education"
+    resource: "https://eric.ed.gov/?id=ED527223"
+    title: "Reilly, K., Wooster, B., Andrews, E., Bourdeau, V., Conley, R., & Thompson, M. (2008). Holding onto the GREEN Zone Leader Guide: A Youth Program for the Study and Stewardship of Community Riparian Areas. Bureau of Land Management. https://eric.ed.gov/?id=ED527223"
     author: "Reilly, K., Wooster, B., Andrews, E., Bourdeau, V., Conley, R., & Thompson, M."
     q: 1
     i: "?"
@@ -35,7 +35,7 @@ sources:
 
 ### Reilly 2008
 
-Reilly, K., Wooster, B., Andrews, E., Bourdeau, V., Conley, R., & Thompson, M. (2008). Holding onto the GREEN Zone Leader Guide: A Youth Program for the Study and Stewardship of Community Riparian Areas. Bureau of Land Management. https://www.blm.gov/education
+Reilly, K., Wooster, B., Andrews, E., Bourdeau, V., Conley, R., & Thompson, M. (2008). Holding onto the GREEN Zone Leader Guide: A Youth Program for the Study and Stewardship of Community Riparian Areas. Bureau of Land Management. https://eric.ed.gov/?id=ED527223
 
 `q1 · i?` · `design · r1`
 
@@ -50,7 +50,6 @@ The guide asserts, citing a 4-H SERIES curriculum introduction, that the learnin
 - [Inquiry Based Teaching Improves Science Achievement](inquiry-based-teaching-improves-science-achievement.md) — a broader claim this one bears on
 - [In one community college chemistry study, sections using conceptual change strategies in cooperative groups had fewer misconceptions at posttest than comparison sections, but poor group leadership undermined discussion](cooperative-conceptual-change-chemistry-misconceptions.md) — related
 - [Instruction that confronts science misconceptions (conceptual-conflict interventions, refutation text) produces conceptual change more often than standard exposition](misconceptions-interfere-with-new-learning.md) — related
-- [The packet's authors assert that pre-, on-site, and post-visit activities build on students' newly gained knowledge when performed in series](field-trip-activity-series-builds-knowledge.md) — a narrower finding that bears on this claim
 - [Well-structured collaborative learning is extremely effective, especially for learning concepts and complex problem solving](well-structured-collaborative-learning-effective.md) — related
 - [Conflict-based instruction improves science conceptual learning, though staged contradictions helped only learners who reported being confused, and no study isolates disequilibrium as the mechanism](cognitive-disequilibrium-motivates-conceptual-change.md) — related
 - [Peer Discussion Improves Conceptual Understanding](peer-discussion-improves-conceptual-understanding.md) — related

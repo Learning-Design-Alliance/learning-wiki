@@ -48,4 +48,3 @@ An eight-item pre-test and nine-item post-test questionnaire (post-test α=.90) 
 - [Virtual exchange participation develops student teachers' intercultural competence](virtual-exchange-develops-intercultural-competence-student-teachers.md) — related
 - [Ongoing assessment showed students could exchange information but struggled to maintain basic conversation with the native speaker, with pronunciation and limited vocabulary as main problems](ongoing-assessment-conversation-club-limits.md) — related
 - [Virtual exchange participation develops student teachers' digital-pedagogical competence (TPACK)](virtual-exchange-develops-tpack-student-teachers.md) — related
-- [Students respond positively to e-mail exchanges, guest speaker interviews, and video projects aimed at cross-cultural awareness](positive-student-response-cross-cultural-activities.md) — related

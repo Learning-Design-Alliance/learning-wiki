@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Students' epistemologies about math-physics-biology connections can shift through biologically authentic instruction, though many introductory biology students initially see no connection"
-description: "Students' epistemologies about math-physics-biology connections can shift through biologically authentic instruction, though many introductory biology students initially see no connection"
+title: "One student reported that biologically authentic instruction changed how she saw physics and math in biology, while another still saw equations as separate from biology"
+description: "One student reported that biologically authentic instruction changed how she saw physics and math in biology, while another still saw equations as separate from biology"
 id: student-epistemology-shifts-interdisciplinary-biology
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-11-16
 evidence_strength: weak
 newest_evidence: 2011
-source_checked: 2026-12-04
 sources:
   - id: jessica-watkins-2011
     resource: "https://doi.org/10.48550/arXiv.1109.4983"
@@ -29,15 +28,15 @@ sources:
     rigour: 2
 ---
 
-# Students' epistemologies about math-physics-biology connections can shift through biologically authentic instruction, though many introductory biology students initially see no connection
+# One student reported that biologically authentic instruction changed how she saw physics and math in biology, while another still saw equations as separate from biology
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · qualitative `r2` · `q1`–`q2`
-> **Currency** · newest study 2011 · checked against its sources 2026-12-04 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2011 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Pre-course survey results suggest many introductory biology students do not see the connection between biology and math or physics. [→ Jessica Watkins 2011](#jessica-watkins-2011)
-`q1 i?` Interview case study of one student (Jenny) shows she initially viewed physics and math as completely separate from biology and reported that the course's use of physics to explain biological principles changed her view of what math and physics afford in biology. [→ Jessica Watkins 2011 (2)](#jessica-watkins-2011-2)
+`q1 i?` Interview case study of one student (Jenny) shows she initially viewed physics and math as completely separate from biology and reported that the course's use of physics to explain biological principles changed her view of what math and physics afford in biology; a second student (Ashlyn) still saw equations only as memory aids and as unappealing in biology. [→ Jessica Watkins 2011 (2)](#jessica-watkins-2011-2)
 
 ## Evidence
 
@@ -47,7 +46,7 @@ Jessica Watkins, Janet E. Coffey, Edward F. Redish, & Todd J. Cooke. (2011). Dis
 
 `q2 · i?` · `qualitative · r?`
 
-The article cites pre-course survey results from the studied course context, attributing the finding that many introductory biology students do not initially perceive biology-math-physics connections; it also notes textbook treatments often set math apart in side boxes.
+The article mentions pre-course survey results, without printing any figures, as suggesting that many introductory biology students do not see the connection between biology and math or physics; it also notes textbook treatments often set math apart in side boxes.
 
 > "Pre-course survey results suggest that many introductory biology students do not see the connection between biology and math or physics"
 
@@ -57,7 +56,7 @@ Jessica Watkins, Janet E. Coffey, Edward F. Redish, & Todd J. Cooke. (2011). Dis
 
 `q1 · i?` · `qualitative · r2`
 
-Qualitative case analysis of one videotaped interview with a sophomore ecology major who earned a B in the honors course. She reported being "really amazed at how many different physics principles" were involved and described physics as linked to the course's unity-and-diversity framework. The article presents her as representative of students after traditional instruction whose ideas shifted.
+Qualitative case analysis of one videotaped interview with a sophomore ecology major who earned a B in the honors course. She reported having "really been amazed at how many different physics principles" were involved and described physics as linked to the course's unity-and-diversity framework. The authors believe her initial view, that biology and physics are separate, is representative of many biology students after traditional instruction, and they chose her interview for the shift she described. They contrast her with Ashlyn, a freshman in the earlier spring course, who said the only function of equations is to "put the concept into words".
 
 > "What also made this really different from the AP biology course is that they've used physics and math a lot more."
 
@@ -91,7 +90,7 @@ Qualitative case analysis of one videotaped interview with a sophomore ecology m
 - [About 23% of life science majors in introductory algebra-based physics explicitly perceive no relevance of the course to their majors](23-percent-introductory-physics-irrelevant-to-major.md) — related
 - [Students often resist using equations to think with, yet delight when math explains something they already knew](student-resistance-and-delight-with-math-in-science.md) — related
 - [A student who had not made the physics/math blend valued mathematical functional dependence once it was connected to a concrete authentic example](student-valued-math-when-explained-scaling.md) — a narrower finding that bears on this claim
-- [Despite curricular intentions for cross-curricular teaching in Greece, everyday school practice implements very little interdisciplinary connection between mathematics and other sciences](greek-school-interdisciplinarity-gap.md) — related
+- [The author of a Greek teaching experiment observes that, despite curricular intentions, schools rarely connect mathematics with other sciences](greek-school-interdisciplinarity-gap.md) — related
 - [In the authors' third-year mathematical biology course, initial informal student feedback suggests VisualPDE significantly enhanced students' understanding of course topics](visualpde-informal-feedback-enhanced-understanding.md) — related
 - [In the studied organismal biology course, active-engagement pedagogy but not lecture improved principles and interdisciplinary reasoning expectations, while all versions deteriorated relevance attitudes](mbex-active-engagement-gains-relevance-decline.md) — related
 - [Instructors observed a shift in students' epistemology from memorization and grade-focus toward learning through experiments and applying models](epistemology-shift-toward-process-of-science.md) — a narrower finding that bears on this claim

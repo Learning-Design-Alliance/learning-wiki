@@ -45,7 +45,7 @@ The article reports, citing a systematic review (Rowe et al., per the article's 
 
 
 ## Related Claims
-- [High-fidelity simulation particularly enhances core clinical competencies such as CPR, infection control, and diagnostic reasoning](high-fidelity-simulation-enhances-core-competencies.md) — related
+- [A systematic review reports gains in nursing students' clinical judgement, including CPR, infection control and diagnostic reasoning, after high-fidelity or scenario-based simulation](high-fidelity-simulation-enhances-core-competencies.md) — related
 - [LLMs help bridge the gap between theoretical curricula and real-world skills by creating simulated scenarios, cases and problem contexts that are hard to reproduce in traditional classrooms](llm-simulations-bridge-theory-practice-gap.md) — related
 - [Teaching approaches, assessment, feedback, constructive alignment, theory–practice gap and reflective practice showed no significant relationship with development of clinical competence.](no-significant-relationship-teaching-assessment-feedback-alignment-gap-reflection.md) — reports the opposite
 - [In qualitative studies, learners valued safe, repeatable, nonjudgmental AI practice environments and said they felt less anxious and better able to bridge theory and practice](ai-simulation-safe-practice-environments.md) — related

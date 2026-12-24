@@ -1,7 +1,7 @@
 ---
 type: claim
-title: WebQuest-based instruction improves 7th-grade science achievement more than classical curriculum-based teaching
-description: WebQuest-based instruction improves 7th-grade science achievement more than classical curriculum-based teaching
+title: "Seventh graders in a class taught with WebQuests scored higher on a science achievement test than a class taught by the usual methods"
+description: "Seventh graders in a class taught with WebQuests scored higher on a science achievement test than a class taught by the usual methods"
 id: webquest-improves-science-achievement-grade-7
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# WebQuest-based instruction improves 7th-grade science achievement more than classical curriculum-based teaching
+# Seventh graders in a class taught with WebQuests scored higher on a science achievement test than a class taught by the usual methods
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
@@ -37,7 +37,7 @@ Ahmet Unal, Melek Altıparmak Karakuş. (2016). Interacting Science through Web 
 
 `q2 · i?` · `causal · r1`
 
-Quasi-experimental pre-test/post-test study with control group; 49 7th graders (24 experimental, 25 control) in a public elementary school in Mugla, Turkey. Post-test means favored the WebQuest group and "the difference was found to be significant (p<.05)"; no effect size printed.
+Quasi-experimental pre-test/post-test study with control group; 49 7th graders in two intact classes (24 experimental, 25 control) in a public elementary school in Mugla, Turkey. The pre-test difference (16.58 vs 13.08) was not significant. Post-test means favored the WebQuest group (24.17 vs 16.80) and "the difference was found to be significant (p<.05)"; no effect size printed.
 
 > "The mean score of the experimental group (X=24,17) was calculated to be higher than the mean score of the control group (X=16,80). In order to see if this difference is significant or not,  t-test was performed and the difference was found to be significant (p<.05)."
 
@@ -45,12 +45,12 @@ Quasi-experimental pre-test/post-test study with control group; 49 7th graders (
 
 
 ## Related Claims
-- [WebQuest instruction improves 7th-graders' attitudes towards web supported education more than classical teaching](webquest-improves-attitude-web-supported-education.md) — related
+- [Seventh graders in a class taught with WebQuests reported more positive attitudes towards web supported education than a class taught by the usual methods](webquest-improves-attitude-web-supported-education.md) — related
 - [WebQuest instruction does not significantly change 7th-graders' attitudes towards science compared with classical teaching](webquest-no-gain-attitude-towards-science.md) — related
 - [An educational programme based on independent activities produced significantly higher post-test grades in pedagogical subjects than classic methods for 11th-grade pedagogical-profile students](independent-activities-programme-higher-post-test-grades.md) — related
 - [WebQuest instruction shows no significant immediate effect on ninth-grade mathematics achievement at posttest](webquests-no-immediate-achievement-effect.md) — reports the opposite
 - [Smart board-supported teaching of the 7th-grade unit 'electricity in our lives' produced higher post-test achievement than the 2005 Science and Technology curriculum](smart-board-higher-posttest-achievement-electricity-unit.md) — related
-- [Using a WebQuest significantly enhances 4th graders' spiritual intelligence in favor of the experimental group](webquest-enhances-spiritual-intelligence-experimental.md) — related
+- [4th graders who used a WebQuest rated themselves higher on a spiritual intelligence scale than an untreated control group](webquest-enhances-spiritual-intelligence-experimental.md) — related
 - [A gain- and activity-based web-assisted virtual material produced significantly higher 6th-grade achievement on the 'Systems in our body' unit than usual teaching](web-assisted-virtual-material-achievement-gain.md) — related
-- [Inquiry-based learning yields greater achievement gains than traditional teaching in a 7th-grade science and technology course](inquiry-greater-achievement-gains-than-traditional.md) — related
+- [7th graders in inquiry-based science classes gained more on an achievement test than those in a traditionally taught class, though no test of the difference is printed](inquiry-greater-achievement-gains-than-traditional.md) — related
 - [Assisted active learning with a web simulation yields significantly higher normalized learning changes than direct instruction for novice students learning the electric force](assisted-active-learning-higher-normalized-change-electric-force.md) — related

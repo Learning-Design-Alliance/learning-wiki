@@ -65,7 +65,7 @@ Subdomain analysis in the same pre/post cohort comparison: PBL students scored h
 
 ## Related Claims
 - [PBL students reported greater prescribing confidence and preparedness and completed more drug prescriptions during training, but confidence did not correlate with assessed skill](pbl-confidence-preparedness.md) — related
-- [Students in problem-based learning curricula outperform students in traditional curricula on the European Prescribing Exam](pbl-curriculum-higher-prescribing-exam-scores.md) — related
+- [Across 16 European medical schools, students in problem-based curricula scored higher on a prescribing exam than students in traditional curricula, a difference the study could not separate from other school differences](pbl-curriculum-higher-prescribing-exam-scores.md) — related
 - [PBL produces higher examination scores than LBL in undergraduate pharmacology education (SMD = 2.03)](pbl-higher-examination-scores-pharmacology.md) — a broader claim this one bears on
 - [Integrated online-PBL-CBL teaching yields higher total theoretical examination scores than traditional lecture-based teaching in breast surgery education](online-pbl-cbl-higher-theoretical-exam-scores-breast-surgery.md) — related
 - [European final‐year medical students show an overall lack of essential prescribing knowledge, averaging 69.6% on knowledge questions with a low of 50.0% on interactions and contraindications](european-final-year-students-lack-prescribing-knowledge.md) — related

@@ -46,7 +46,7 @@ Yearly comparison of median door-to-needle times in the prospective registry (Ta
 
 ## Related Claims
 - [Simulation attendance is associated with a significant reduction in door-to-needle time across experience levels](simulation-attendance-reduces-dnt-21-8-percent.md) — related
-- [Clinical experience does not significantly moderate the benefit of team simulation training on door-to-needle time](no-experience-simulation-interaction-on-dnt.md) — related
+- [The association between team simulation training and shorter door-to-needle time did not differ significantly by registrars' clinical experience](no-experience-simulation-interaction-on-dnt.md) — related
 - [Shortened door-to-needle time after simulation training did not compromise safety: parenchymal haemorrhage occurred in 3.5% of trained-centre patients versus 5.4% in untrained centres (p=0.054)](simulation-training-no-safety-compromise-parenchymal-haemorrhage.md) — related
 - [In 2018, door-to-needle time was shorter in simulation-trained stroke centres (24 min, IQR 18) than in non-trained centres (26 min, IQR 22; p=0.006)](dnt-2018-shorter-in-trained-centres.md) — related
 - [Stroke centres that completed simulation-based team training improved their door-to-needle time by 30 min from 2015 to 2018, versus 20 min in centres without the training (p=0.01)](simulation-training-improved-dnt-change-versus-control.md) — related

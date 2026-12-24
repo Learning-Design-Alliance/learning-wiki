@@ -65,5 +65,5 @@ Analysis of instances where graduate students who selected different incorrect a
 
 ## Related Claims
 - [Graduate students' identification of introductory students' alternate conceptions on the FCI rose from the individual task to group discussion in one group with no comparison group](group-discussion-improves-pck.md) — possibly the same claim (merge candidate)
-- [Graduate students' PCK performance on the TUG-K task was significantly better in groups than individually, and discussions tended to shift answers toward more common introductory difficulties](group-work-improves-gs-pck-tugk.md) — related
+- [Physics graduate students identified common introductory difficulties with kinematics graphs better in groups than when working alone just before, and groups that had disagreed more often settled on the more common difficulty](group-work-improves-gs-pck-tugk.md) — related
 - [Physics instructors and graduate TAs perform better than random guessing at identifying introductory students' most common incorrect FCI answers, but both average only about two-thirds of the maximum possible PCK score](instructors-tas-above-chance-fci-pck.md) — related

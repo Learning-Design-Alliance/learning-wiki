@@ -69,4 +69,4 @@ Partial correlation analyses controlling for TA in the boys' subsample found the
 - [Test anxiety correlates negatively with mathematics performance more strongly in girls than in boys](ta-performance-correlation-gender-difference.md) — related
 - [The negative concurrent correlation between mathematical competence and evaluation anxiety is stronger in girls than in boys in sixth grade](competence-evaluation-anxiety-link-stronger-girls.md) — related
 - [MA is a significant regression predictor of mathematics performance for girls but not for boys](ma-predicts-performance-girls-regression.md) — possibly the same claim (merge candidate)
-- [Math anxiety correlates negatively with math performance at a pooled r = −.30 across 169 independent samples](math-anxiety-negative-correlation-math-performance.md) — a broader claim this one bears on
+- [Math anxiety correlates negatively with math performance at a pooled r = −.30 across 169 independent samples](math-anxiety-degrades-performance.md) — a broader claim this one bears on

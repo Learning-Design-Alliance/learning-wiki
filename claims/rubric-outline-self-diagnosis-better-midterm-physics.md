@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Introductory physics students given a diagnosis rubric and solution outline during in-class self-diagnosis performed significantly better on a subsequent isomorphic midterm problem than a control group
-description: Introductory physics students given a diagnosis rubric and solution outline during in-class self-diagnosis performed significantly better on a subsequent isomorphic midterm problem than a control group
+title: "Introductory physics students given a diagnosis rubric and solution outline for self-diagnosis scored higher than a control group on a later midterm problem (0.53 against 0.42), but the difference was not statistically significant (p = 0.112)"
+description: "Introductory physics students given a diagnosis rubric and solution outline for self-diagnosis scored higher than a control group on a later midterm problem (0.53 against 0.42), but the difference was not statistically significant (p = 0.112)"
 id: rubric-outline-self-diagnosis-better-midterm-physics
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# Introductory physics students given a diagnosis rubric and solution outline during in-class self-diagnosis performed significantly better on a subsequent isomorphic midterm problem than a control group
+# Introductory physics students given a diagnosis rubric and solution outline for self-diagnosis scored higher than a control group on a later midterm problem (0.53 against 0.42), but the difference was not statistically significant (p = 0.112)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
@@ -28,7 +28,7 @@ sources:
 > **Design limits** · E. Yerushalmi 2008: groups were assigned but students were analysed as independent (read from the study by two models, 2026-11-18)
 
 ## Subclaims
-`q2 i?` Group B, provided with a rubric and solution outline for self-diagnosis, scored significantly higher on the midterm physics problem than control group A. [→ E. Yerushalmi 2008](#e-yerushalmi-2008)
+`q2 i?` Group B, provided with a rubric and solution outline for self-diagnosis, had a higher mean score on the midterm physics problem than control group A (0.526 against 0.424), a difference that was not statistically significant (p = 0.112). [→ E. Yerushalmi 2008](#e-yerushalmi-2008)
 
 ## Evidence
 
@@ -38,12 +38,12 @@ E. Yerushalmi, A. Mason, E. Cohen, C. Singh. (2008). Effect of Self Diagnosis on
 
 `q2 · i?` · `causal · r1`
 
-Classroom quasi-experiment comparing treatment groups against control within one TA's sections; ANCOVA p-value comparison of midterm physics scores. The article reports group B "did significantly better than the control group A"; Table 4 lists p = 0.112 for that comparison.
+Classroom quasi-experiment in which whole recitation sections, with no random assignment reported, were given different self-diagnosis tasks; group B and the control group had the same TA; ANCOVA p-value comparison of midterm physics scores. The article reports group B "did significantly better than the control group A"; but Table 4 lists p = 0.112 for that comparison, which does not reach the usual 0.05 level.
 
 > "Table 4 shows ANCOVA p-value comparisons between group B and the control group and between group C and group D, respectively. They show that indeed group B, that was provided with a rubric and solution outline, did significantly better than the control group A."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The article says group B did 'significantly better' than the control group, but its own Table 4 prints p = 0.112.
 
 ## Related Claims
 - [Students given a complete worked-out solution during self-diagnosis fared worse on a subsequent isomorphic midterm problem than students with only notes and textbooks, plausibly because the elaborated solution permitted superficial diagnosis](minimal-support-group-outperformed-worked-example-on-transfer.md) — related

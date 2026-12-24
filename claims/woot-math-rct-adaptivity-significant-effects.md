@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "A multi-site randomized controlled trial found Woot Math's adaptivity contributed significant effects in learning and retention"
-description: "A multi-site randomized controlled trial found Woot Math's adaptivity contributed significant effects in learning and retention"
+title: "Woot Math reports that a multi-site randomized trial found significant effects of its adaptivity on learning and retention"
+description: "Woot Math reports that a multi-site randomized trial found significant effects of its adaptivity on learning and retention"
 id: woot-math-rct-adaptivity-significant-effects
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: "?"
 ---
 
-# A multi-site randomized controlled trial found Woot Math's adaptivity contributed significant effects in learning and retention
+# Woot Math reports that a multi-site randomized trial found significant effects of its adaptivity on learning and retention
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r?` · `q3`
@@ -43,7 +43,6 @@ Company-reported evaluation study: Woot Math, funded by an NSF SBIR grant, condu
 > "We conducted a multi- site randomized controlled trial that demonstrated that Woot Math’s adaptivity (i.e., its ability to adjust to a student’s needs) contributed significant effects in learning and retention."
 
 ## Discussion
-
 ## Related Claims
 
 - [Intelligent tutoring systems improve achievement over non-individualised instruction](adaptive-learning-improves-outcomes.md) — the general claim this finding bears on, with the studies behind it

@@ -47,7 +47,7 @@ Field experiment in a university online course: 61 students in 16 groups (topic 
 ## Related Claims
 
 - [More unequal distribution of participation in online collaboration groups is associated with lower satisfaction with the collaboration](unequal-participation-lower-satisfaction.md)
-- [Tentative evidence that groups receiving the collaboration support more often achieved near-equal participation, since most groups failing the gini criterion were controls](tentative-support-equal-participation.md) — reports the opposite
+- [A group awareness tool, with or without adaptive prompts, did not significantly change how evenly online groups participated](tentative-support-equal-participation.md) — reports the opposite
 - [Participation within teams was fairly equal in all conditions, with Gini coefficients close to zero and no significant between-condition differences](equal-participation-across-collaboration-conditions.md) — possibly the same claim (merge candidate)
 - [Courses with higher posting participation show more subgroups and more unequal communication than expected by chance, while high-interactivity courses show more equal participation](participation-unequal-communication-interactivity-equal.md) — related
 - [Online collaborative tools positively and significantly influence student interaction in work groups.](collaborative-tools-boost-group-interaction.md) — related

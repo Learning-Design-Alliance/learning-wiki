@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Guided inquiry learning produced higher science learning achievement than conventional teaching in fifth-grade science
-description: Guided inquiry learning produced higher science learning achievement than conventional teaching in fifth-grade science
+title: "Fifth graders taught science with guided inquiry scored higher than those taught conventionally, but only among students with a reflective cognitive style"
+description: "Fifth graders taught science with guided inquiry scored higher than those taught conventionally, but only among students with a reflective cognitive style"
 id: guided-inquiry-beats-conventional-science-achievement
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 1
 ---
 
-# Guided inquiry learning produced higher science learning achievement than conventional teaching in fifth-grade science
+# Fifth graders taught science with guided inquiry scored higher than those taught conventionally, but only among students with a reflective cognitive style
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Fifth-grade students taught with guided inquiry achieved significantly higher science learning achievement than those taught with conventional teaching (F = 13.27, p<0.05). [→ Margunayasa 2019](#margunayasa-2019)
+`q2 i?` Fifth-grade students taught with guided inquiry scored significantly higher on a science achievement test than those taught with conventional teaching (F = 13.27, p<0.05); the difference held for reflective students (26.54 vs 21.91) and not for impulsive students (21.66 vs 22.83, not significant). [→ Margunayasa 2019](#margunayasa-2019)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Margunayasa, I G., Dantes, N., Marhaeni, A.A.I.N., & Suastra, I W. (2019). The E
 
 `q2 · i?` · `causal · r1`
 
-Hypothesis test by two-way ANOVA (SPSS 20.0) in a quasi-experimental 2×2 factorial study of fifth-grade students in Singaraja City; Table 1 shows the guided inquiry group's overall mean was higher than the conventional group's, and the article reports a "significant difference in science learning achievement" between the models.
+Hypothesis test by two-way ANOVA (SPSS 20.0) in a quasi-experimental 2×2 factorial study of fifth-grade students in Singaraja City; four schools were taught with guided inquiry and four conventionally, with a posttest only. Table 1 shows the guided inquiry group's overall mean was higher than the conventional group's (23.93 vs 22.35), and the article reports a "significant difference in science learning achievement" between the models. Teaching model and cognitive style interacted (F = 37.56, p<0.05): the difference was significant for reflective students only.
 
 > "there is a significant difference in science learning achievement between the students who learned through guided inquiry learning model and those who learned through conventional teaching (F = 13.27 and p<0.05)"
 

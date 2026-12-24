@@ -51,7 +51,7 @@ Process evaluation using monthly coordinator ratings on 13 items rated on a 4-po
 - [Tutoring sessions were implemented with high procedural fidelity (mean 93.4%)](treatment-fidelity-peer-tutoring-sessions.md)
 - [Schools trained in SWPBIS implement the model with high, sustained fidelity on the School-Wide Evaluation Tool](swpbis-training-high-fidelity-set.md) — related
 - [NBA Math Hoops was implemented with high fidelity: teachers completed an average of 8.31 of 10 lessons and played 14.5 games per classroom over roughly 15 days](nba-math-hoops-high-implementation-fidelity.md) — related
-- [CBC and behavioral plan implementation were delivered with high fidelity in the rural trial](cbc-fidelity-high-rural-trial.md) — related
+- [In a rural trial, teachers in the consultation condition delivered 82% of observed behaviour-plan steps, two thirds of them at a quality rated highly effective](cbc-fidelity-high-rural-trial.md) — related
 - [Minimally trained, non-education-major college tutors implemented the structured program with high fidelity (average 96.3%)](minimally-trained-tutors-high-fidelity.md) — related
 - [The course was delivered with high fidelity: 81% of participants reported minimal problems, and objective assessment outcomes were consistent across all six sessions with a median score of 40/40.](us-pivc-course-implementation-fidelity.md) — related
 - [PATHS was implemented with high fidelity, quality, responsiveness and reach but roughly half the recommended lesson dosage](paths-implementation-high-fidelity-low-dosage.md) — related

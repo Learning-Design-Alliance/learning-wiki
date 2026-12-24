@@ -45,4 +45,4 @@ Randomized controlled trial at Shahid Sadoughi University: 57 surgical nursing s
 
 ## Related Claims
 - [Both lecture and game groups improved reasoning scores pre- to post-intervention, with a significantly larger gain in the game group](gbl-prepost-gain-larger-than-lecture.md) — a narrower finding that bears on this claim
-- [Simulation training across medical and surgical scenarios yields significantly higher OSCE scores than didactic lectures across two year groups](simulation-higher-osce-scores-zhang.md) — a broader claim this one bears on
+- [Medical students at sites with simulation training scored higher on OSCE stations than those at sites with didactic lectures, in two year groups](simulation-higher-osce-scores-zhang.md) — a broader claim this one bears on

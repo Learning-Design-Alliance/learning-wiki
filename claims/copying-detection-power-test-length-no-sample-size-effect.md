@@ -47,4 +47,4 @@ Simulation power analysis comparing 40- and 80-item tests and N = 100 versus 500
 
 ## Related Claims
 - [Detection power increased as more items were copied, and was low when only 10% of the items were copied](copying-detection-power-increases-with-percent-copied.md) — related
-- [Test length, focal group distribution, number of DIF items, and direction of DIF had little effect on detection rates](polytomous-dfit-factors-little-effect.md) — reports the opposite
+- [In a simulation of the polytomous DFIT method, test length, focal group distribution, number of DIF items and direction of DIF had little effect on detection rates, while the type of DIF did](polytomous-dfit-factors-little-effect.md) — reports the opposite

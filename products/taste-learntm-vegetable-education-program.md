@@ -25,7 +25,7 @@ A teacher-led, five-week classroom vegetable-education programme for Australian 
 ### Claims
 
 - [Teacher acceptability of the Taste & Learn vegetable education program was good, with all but one item rated at or near 4 on a 5-point scale](../claims/teacher-acceptability-taste-and-learn-good.md) [+M]
-- [Taste-testing showed large effects on behavioral outcomes but was usually combined with other experiential strategies](../claims/taste-testing-large-behavioral-effects-usually-combined.md) [+W]
+- [Most programmes that included taste-testing had small effects on children's eating behaviour, and the one with a large effect also involved gardening](../claims/taste-testing-large-behavioral-effects-usually-combined.md) [+W]
 - [Successful interventions combined multiple experiential strategies, involved parents, used theory, and were shorter but more intense](../claims/successful-intervention-features-multiple-strategies-parents-intensity.md) [+W]
 - [Cooking, taste-testing, games, role-playing, and gardening had the greatest effects on nutrition outcomes in primary school children](../claims/cooking-taste-testing-games-role-playing-gardening-effective-primary-school.md) [+W]
 

@@ -15,7 +15,7 @@ sources:
     resource: "https://doi.org/10.48550/arxiv.2607.21349"
     title: "Eugenio Tufino, Paola Damiani. (2026). Embodied inquiry with AI as facilitator: an exploratory case study. https://arxiv.org/abs/2607.21349 [doi:10.48550/arxiv.2607.21349](https://doi.org/10.48550/arxiv.2607.21349)"
     author: Eugenio Tufino, Paola Damiani
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 2
@@ -24,11 +24,11 @@ sources:
 # A remote individual working from photographs completed a full and physically correct ISLE cycle, but the inquiry was disembodied
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · qualitative `r2` · `q2`
+> **Evidence** · 1 study · qualitative `r2` · `q1`
 > **Currency** · newest study 2026 · checked against its sources 2026-10-20 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Case D, working alone and remotely with photographs and balance readings provided by the instructor, completed an epistemically intact ISLE cycle while missing the embodied and social dimension. [→ Eugenio Tufino 2026](#eugenio-tufino-2026)
+`q1 i?` Case D, working alone and remotely with photographs and balance readings provided by the instructor, completed an epistemically intact ISLE cycle while missing the embodied and social dimension. [→ Eugenio Tufino 2026](#eugenio-tufino-2026)
 
 ## Evidence
 
@@ -36,7 +36,7 @@ sources:
 
 Eugenio Tufino, Paola Damiani. (2026). Embodied inquiry with AI as facilitator: an exploratory case study. https://arxiv.org/abs/2607.21349 [doi:10.48550/arxiv.2607.21349](https://doi.org/10.48550/arxiv.2607.21349)
 
-`q2 · i?` · `qualitative · r2`
+`q1 · i?` · `qualitative · r2`
 
 Contrasting single case: one participant, working remotely on a different day from instructor-provided photographs and balance readings. The transcript analysis found the epistemic structure intact; what was missing was the embodied and social dimension described in Section 3.
 

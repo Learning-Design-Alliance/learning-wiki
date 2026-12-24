@@ -63,7 +63,7 @@ Key finding from the randomized controlled trial of LLI in Oakland secondary sch
 
 ## Related Claims
 
-- [Secondary students who received more LLI or were pulled out of other classes were particularly negatively affected, possibly from missing grade-level content](lli-more-dosage-pullout-negatively-affected.md) — a narrower finding that bears on this claim
+- [Secondary students who received more LLI did worse on ELA/literacy standards, and those taught in pullout groups did worse on both reading tests, possibly from missing grade-level content](lli-more-dosage-pullout-negatively-affected.md) — a narrower finding that bears on this claim
 - [In an RCT in Oakland secondary schools, LLI had no impact on students' reading comprehension](lli-no-impact-adolescent-reading-comprehension.md) — related
 - [Most Oakland secondary students receiving LLI fell short of the recommended minimum number of sessions](lli-students-fell-short-recommended-sessions.md) — related
 - [Secondary schools faced implementation challenges producing variation in LLI duration, intensity, and fidelity](lli-secondary-implementation-challenges-variation.md) — related

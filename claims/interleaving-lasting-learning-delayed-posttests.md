@@ -72,6 +72,6 @@ The commentary summarizes four experiments on second-language grammar acquisitio
 - [Alternating example-practice pairs produce faster and more accurate near-transfer solutions than blocked presentation of examples followed by practice](alternating-example-problem-pairs.md) — related
 - [Interleaved practice produces higher mathematics test scores than blocked practice in a classroom experiment](interleaved-practice-higher-math-test-scores.md) — related
 - [The interleaving benefit is not caused by spacing, and the benefit extends to delayed tests](interleaving-not-spacing-persists-over-delay.md) — a broader claim this one bears on
-- [Transfer to untrained words occurs for spelling but not for reading outcomes](morphology-transfer-untrained-words-spelling-not-reading.md) — related
+- [Morphology instruction shows a significant effect on spelling untrained words, but the effect on reading untrained words is not statistically reliable](morphology-transfer-untrained-words-spelling-not-reading.md) — related
 - [Training effects on flexibility and word problem solving are delayed, appearing at four-week follow-up but not directly after the training](delayed-training-effects-word-problems.md) — a narrower finding that bears on this claim
-- [Interleaved practice yields better auscultation performance than blocked practice in nursing students' diagnostic training](interleaved-practice-better-auscultation-than-blocked.md) — related
+- [Nursing students taught with interleaved lung sounds identified new sounds more accurately than students taught with blocked sounds](interleaved-practice-better-auscultation-than-blocked.md) — related

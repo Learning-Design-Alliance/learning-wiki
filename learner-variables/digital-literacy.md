@@ -13,7 +13,7 @@ generated:
 # Digital Literacy
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 142 claims (106 show a difference, 19 mixed, 17 no difference) · 110 studies (37 causal, 25 associational, 16 qualitative, 13 review, 9 design, 5 quant-synthesis, 5 theoretical), `q1`–`q4` · 21 of 110 report an effect size · 134 claims rest on one study
+> **Evidence** · 142 claims (106 show a difference, 19 mixed, 17 no difference) · 116 studies (43 causal, 25 associational, 16 qualitative, 13 review, 9 design, 5 quant-synthesis, 5 theoretical), `q1`–`q4` · 24 of 116 report an effect size · 132 claims rest on one study
 
 ## Description
 Whether a learner can *operate* the interface — distinct from [access](access.md), which is whether they can load it at all. It covers navigation, file handling, knowing what is clickable, and the confidence to explore without fear of breaking something. Every course here is delivered digitally, so this is never out of scope, and it is the dimension most often assumed away: a designer fluent in the interface cannot see it.
@@ -57,7 +57,7 @@ Whether a learner can *operate* the interface — distinct from [access](access.
 - [AI literacy is strongly associated with students' critical AI evaluation in generative-AI-supported learning](../claims/ai-literacy-enhances-critical-ai-evaluation.md) [+M] — learners who differ on it differ in outcomes
 - [Recognition of AI's role in entertainment platforms rose from pre-test to post-test for both genders after the workshop, and females' recognition of TikTok also rose, in one uncontrolled pre-post study](../claims/platform-recognition-gains-netflix-spotify.md) [+M] — instruction changes it
 - [Both male and female students rated their AI knowledge and confidence significantly higher after a one-day AI literacy workshop, which had no comparison group](../claims/both-genders-gain-ai-knowledge-confidence-workshop.md) [+M] — instruction changes it
-- [Training improved accuracy in every digital-forensics experience group and most generative-AI familiarity groups, with the largest estimated gains among analysts with no forensics experience and frequent generative-AI users](../claims/training-gains-across-experience-levels-largest-for-novices.md) [+M] — an instructional effect differs with it
+- [Estimated training gains in accuracy were positive in every digital-forensics experience group and most generative-AI familiarity groups, and largest among analysts with no forensics experience and frequent generative-AI users, though some intervals include zero](../claims/training-gains-across-experience-levels-largest-for-novices.md) [+M] — an instructional effect differs with it
 - [AI literacy interventions recalibrate reliance on ML systems rather than simply increasing trust](../claims/ai-literacy-recalibrates-rather-than-increases-trust.md) [+M] — instruction changes it
 - [Students taught with a structured AI-supported writing workflow rated their own digital critical thinking and AI literacy much higher at posttest than traditionally taught students](../claims/structured-ai-workflow-dcts-gains-efl.md) [+M] — instruction changes it
 - [Participation in the short INSIGHT training session is associated with a significant pre-post increase in teachers’ perceived ease of use of AI-based technologies](../claims/insight-training-increases-perceived-ease-of-use-ai.md) [+W] — instruction changes it

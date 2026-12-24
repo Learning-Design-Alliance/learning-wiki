@@ -46,4 +46,4 @@ Qualitative observations from both studies during Phase 2, where students modele
 
 ## Related Claims
 - [Constant-speed shape-drawing activities in ViMAP develop agent-based thinking and debugging in elementary and high school novices](vimap-constant-speed-shapes-agent-thinking-debugging.md) — related
-- [Student participation in validating and iteratively refining AI-generated simulations promotes physics understanding and problem-solving skills](student-validation-of-ai-simulations-promotes-understanding.md) — a broader claim this one bears on
+- [The authors argue that having students validate and iteratively refine AI-generated simulations strengthens physics understanding and problem-solving skills](student-validation-of-ai-simulations-promotes-understanding.md) — a broader claim this one bears on

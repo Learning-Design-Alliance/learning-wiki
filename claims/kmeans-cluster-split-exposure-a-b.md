@@ -45,5 +45,5 @@ K-means cluster analysis of HS-EBP data in the quasi-experimental study, perform
 
 
 ## Related Claims
-- [A 40-hour EBP training program produces statistically significant posttest improvements in all five HS-EBP competency domains relative to no intervention in hospital nurses](40-hour-ebp-training-improves-all-five-hs-ebp-domains.md) — related
+- [Hospital nurses who took a 40-hour evidence-based practice training program rated themselves higher in all five HS-EBP domains afterwards than nurses who had no training](40-hour-ebp-training-improves-all-five-hs-ebp-domains.md) — related
 - [Among lower-baseline nurses (exposure A), the training program yielded the largest gains in the science (MD=29.93) and assess (MD=25.04) domains](exposure-a-largest-gains-science-assess.md) — related

@@ -80,5 +80,5 @@ Interview results: likely because chess rules remain fixed and algorithmic analy
 - [Emergency nurses hold a cautious acceptance attitude toward human-machine collaboration and manually verify AI outputs](nurses-cautious-acceptance-verify-ai-outputs.md) — related
 - [Game lifecycle volatility and the metagame cycle make coaching expertise a continuously depreciating asset whose expiration speed varies by title](metagame-cycle-depreciates-coaching-expertise.md) — related
 - [Thematic coding of student reflections shows peers seen as understanding context and AI feedback seen as actionable, with one quarter of reflections expressing skepticism of AI](pairr-reflections-show-critical-interrogation-of-ai-feedback.md) — related
-- [Students oppose preferring AI videos over instructor-recorded videos and distrust AI video information as much as human-presented information](students-oppose-ai-videos-replacing-instructors.md) — related
+- [Most surveyed computing students would not prefer AI-generated videos to instructor-recorded ones, or trust them as much as human-presented information](students-oppose-ai-videos-replacing-instructors.md) — related
 - [Student resistance to feedback and demands for proof of skill make coaching authority fragile, prompting coaches to curate visible markers of expertise](student-resistance-fragile-coaching-authority.md) — related

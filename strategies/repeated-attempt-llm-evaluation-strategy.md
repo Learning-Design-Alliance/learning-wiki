@@ -17,7 +17,7 @@ sources:
 # Evaluate LLMs for educational use with repeated-attempt consistency testing rather than single-attempt performance only
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (3 for, 1 mixed) · 4 studies (2 design, 1 causal, 1 associational), `q2`–`q3` · 0 of 4 report an effect size · 4 claims rest on one study
+> **Evidence** · 3 claims (2 for, 1 mixed) · 3 studies (1 causal, 1 associational, 1 design), `q2`–`q3` · 0 of 3 report an effect size · 3 claims rest on one study
 
 ## Description
 The article recommends evaluating LLM reliability through repeated administration of the same assessment. The authors ran each of the 210 questions through each model 30 times, initiating "a new conversation window was initiated for every test instance" to limit carryover, and measured consistency as the proportion of questions answered correctly in all 30 attempts. They argue this repeated-measures design "revealed granular differences in LLM reliability" that single-attempt studies miss.
@@ -40,7 +40,6 @@ The article recommends evaluating LLM reliability through repeated administratio
 
 - [LLM-based essay grading is not fully reproducible: repeated ChatGPT sessions on the same submissions show only moderate consistency (Krippendorff's alpha 0.625)](../claims/llm-grading-session-variability-limited-reproducibility.md) [+W]
 - [Pooling Repeated LLM Grades Does Not Improve Agreement on Short Answers](../claims/pooling-repeated-llm-grades-does-not-improve-agreement.md) [~W]
-- [Within-judge variance of the repeated LLM-judge rubric is negligible, but cross-model-family agreement remains untested](../claims/within-judge-stability-llm-rubric.md) [+W]
 - [Gemini 1.5 Pro shows the highest response consistency across 30 repeated exam attempts, significantly exceeding GPT-4o but statistically comparable to Claude](../claims/gemini-highest-response-consistency-repeated-attempts.md) [+W]
 
 ## Related Strategies

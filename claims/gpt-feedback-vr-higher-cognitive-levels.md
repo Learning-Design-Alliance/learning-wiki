@@ -51,12 +51,12 @@ Randomized controlled trial in which 81 undergraduate students were randomly ass
 - [Unrestricted GPT-4 access in high-school mathematics raised assisted practice performance but left students worse off after withdrawal](gpt4-access-harms-learning-after-withdrawal.md) — related
 - [Review reports a randomized trial in which unrestricted ChatGPT study produced lower delayed retention than traditional methods](chatgpt-unrestricted-lower-delayed-retention-rct.md) — related
 - [AI access raises immediate unaided test scores by 7.2 percentage points (0.28 SD) after a timed learning phase](genai-access-raises-immediate-test-scores.md) — related
-- [In the first assessment stage, peer group and ChatGPT-4o feedback showed no significant difference in quality](stage1-no-significant-difference-peer-ai-feedback-quality.md) — related
+- [In the first assessment stage, students rated peer group and ChatGPT-4o feedback as similar in quality](stage1-no-significant-difference-peer-ai-feedback-quality.md) — related
 - [AI applications contributed to STEM students' higher-order thinking, including problem-solving, computational thinking, and self-regulated learning](ai-stem-higher-order-thinking-effects.md) — related
 - [Students using GCLA rated their higher-order thinking skills—critical thinking, problem-solving, and creativity—higher than students using traditional ChatGPT](gcla-improves-hots.md) — related
 - [All four instructional quality dimensions (ILEQ, IIFQ, FSQ, ASA) significantly and positively predict Dual Empowerment in VR-based welding training](instructional-quality-dimensions-predict-dual-empowerment.md) — related
 - [VR temporal demands during short testing quizzes are significantly lower than traditional paper-based testing](vr-short-testing-quizzes-lower-temporal-demands.md) — related
-- [Feedback-based pedagogy significantly improves knowledge mastery in nanomedicine education compared to traditional didactic instruction](feedback-pedagogy-improves-nanomedicine-knowledge-mastery.md) — related
+- [Graduate students who engaged more with structured feedback scored higher on a nanomedicine knowledge test, in a regression within one trial](feedback-pedagogy-improves-nanomedicine-knowledge-mastery.md) — related
 - [ChatGPT and Google groups significantly outperformed the control group on the immediate knowing-and-understanding (Task 1) assessment](chatgpt-google-outperform-control-task1-assessment.md) — related
 - [Among second-year vocational students learning through design thinking and VR technology, engineering drawing ability was significantly higher at post-test than at pre-test within that group](design-thinking-vr-raises-vocational-engineering-drawing-ability.md) — related
 - [Students taught history with VR scored higher on a historical knowledge test than a non-randomised group taught with text and lectures](vr-enhances-historical-retention.md) — related

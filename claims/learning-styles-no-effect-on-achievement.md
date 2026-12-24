@@ -50,4 +50,4 @@ Conclusion summarising the quasi-experiment's two-way ANOVA results; the article
 ## Related Claims
 - [Learning style and form of teaching show no statistically significant interaction effect on university students' academic achievement](no-learning-style-form-interaction-on-achievement.md) — related
 - [Only competitive learning style correlated significantly with achievement, and only in the online group](competitive-style-correlation-online-only.md) — related
-- [Instruction tailored to students' learning styles shows a large pooled random-effects effect on academic achievement (d = 1.029) across 29 Turkish experimental studies](learning-styles-instruction-large-pooled-achievement-effect.md) — reports the opposite
+- [Instruction tailored to students' learning styles shows a large pooled random-effects effect on academic achievement (d = 1.029) across 29 Turkish studies, most of them quasi-experimental](learning-styles-instruction-large-pooled-achievement-effect.md) — reports the opposite

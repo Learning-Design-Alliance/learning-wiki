@@ -47,4 +47,4 @@ This is an author interpretation in the discussion section, motivated by the obs
 ## Related Claims
 - [Knowledge scores are positively associated with self-reported screening and counselling practice among dental interns](knowledge-practice-association-dental-interns-opmd.md) — related
 - [Dental interns in India demonstrate moderate overall knowledge of OPMDs and oral cancer, with a specific gap regarding leukoplakia malignant transformation rates](dental-interns-moderate-knowledge-opmd-oscc-leukoplakia-gap.md) — related
-- [Hybrid simulation of breast examination produces better lesion reporting and malignant-feature identification than traditional teaching](hybrid-breast-exam-simulation-beats-tabletop-model.md) — related
+- [Medical students who practised breast examination in hybrid simulation did better at lesion reporting and malignant-feature identification than those who used a tabletop breast model](hybrid-breast-exam-simulation-beats-tabletop-model.md) — related

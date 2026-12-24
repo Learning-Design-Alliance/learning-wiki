@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Confidence ratings do not impede category learning per se: no condition differences in training accuracy or on unambiguous and trained transfer items"
-description: "Confidence ratings do not impede category learning per se: no condition differences in training accuracy or on unambiguous and trained transfer items"
+title: "Confidence ratings did not lower training accuracy or scores on unambiguous and trained items in category learning, but they did lower scores on ambiguous items that show rule learning"
+description: "Confidence ratings did not lower training accuracy or scores on unambiguous and trained items in category learning, but they did lower scores on ambiguous items that show rule learning"
 id: no-confidence-rating-effect-training-or-unambiguous-items
 status: review
 generated:
@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1007/s11409-025-09413-5"
     title: "Kit S. Double, Micah B. Goldwater, Damian P. Birney. (2025). Reactivity to confidence ratings: evidence of impaired rule-learning. Metacognition and Learning. https://doi.org/10.1007/s11409-025-09413-5"
     author: Kit S. Double, Micah B. Goldwater, Damian P. Birney
-    q: 3
+    q: 4
     i: "?"
     kind: causal
     rigour: 3
@@ -22,21 +22,21 @@ sources:
     resource: "https://doi.org/10.1007/s11409-025-09413-5"
     title: "Kit S. Double, Micah B. Goldwater, Damian P. Birney. (2025). Reactivity to confidence ratings: evidence of impaired rule-learning. Metacognition and Learning. https://doi.org/10.1007/s11409-025-09413-5"
     author: Kit S. Double, Micah B. Goldwater, Damian P. Birney
-    q: 3
+    q: 4
     i: "?"
     kind: causal
     rigour: 3
 ---
 
-# Confidence ratings do not impede category learning per se: no condition differences in training accuracy or on unambiguous and trained transfer items
+# Confidence ratings did not lower training accuracy or scores on unambiguous and trained items in category learning, but they did lower scores on ambiguous items that show rule learning
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r3` · `q3`
+> **Evidence** · 1 study (2 entries) · causal `r3` · `q4`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Training accuracy showed no significant main effect of condition and no condition × block interaction. [→ Kit S. Double 2025](#kit-s-double-2025)
-`q3 i?` On unambiguous and trained transfer items, no pairwise condition differences were significant. [→ Kit S. Double 2025 (2)](#kit-s-double-2025-2)
+`q4 i?` Training accuracy showed no significant main effect of condition and no condition × block interaction. [→ Kit S. Double 2025](#kit-s-double-2025)
+`q4 i?` On unambiguous and trained transfer items, no pairwise condition differences were significant; on ambiguous transfer items, the confidence rating group scored lower than both other groups. [→ Kit S. Double 2025 (2)](#kit-s-double-2025-2)
 
 ## Evidence
 
@@ -44,7 +44,7 @@ sources:
 
 Kit S. Double, Micah B. Goldwater, Damian P. Birney. (2025). Reactivity to confidence ratings: evidence of impaired rule-learning. Metacognition and Learning. https://doi.org/10.1007/s11409-025-09413-5
 
-`q3 · i?` · `causal · r3`
+`q4 · i?` · `causal · r3`
 
 Preliminary 3 (condition) × 6 (training block) mixed ANOVA on training accuracy in the full sample. Accuracy increased across blocks (main effect of block, F(5,3585) = 975.294, p <.001, ηp2 = 0.580), but condition did not differ.
 
@@ -54,7 +54,7 @@ Preliminary 3 (condition) × 6 (training block) mixed ANOVA on training accuracy
 
 Kit S. Double, Micah B. Goldwater, Damian P. Birney. (2025). Reactivity to confidence ratings: evidence of impaired rule-learning. Metacognition and Learning. https://doi.org/10.1007/s11409-025-09413-5
 
-`q3 · i?` · `causal · r3`
+`q4 · i?` · `causal · r3`
 
 Post-hoc comparisons (Table 3) showed no significant differences between the confidence rating, JOL, and no-rating groups on unambiguous or trained transfer items in either the full sample or the criterion-met subset; the authors' inference is quoted from the Discussion.
 

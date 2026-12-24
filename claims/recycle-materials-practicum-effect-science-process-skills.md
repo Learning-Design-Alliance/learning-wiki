@@ -12,7 +12,7 @@ newest_evidence: 2017
 sources:
   - id: setiyo-prajoko-2017
     resource: "https://doi.org/10.11591/ijere.v6i1.6340"
-    title: "Setiyo Prajoko, Mohamad Amin, Fatchur Rohman, Muhana Gipayana. (2017). The Usage of Recycle Materials for Science Practicum: Is There Any Effect on Science Process Skills? International Journal of Evaluation and Research in Education (IJERE), Vol.6, No.1. http://iaesjournal.com/online/index.php/IJERE [doi:10.11591/ijere.v6i1.6340](https://doi.org/10.11591/ijere.v6i1.6340)"
+    title: "Setiyo Prajoko, Mohamad Amin, Fatchur Rohman, Muhana Gipayana. (2017). The Usage of Recycle Materials for Science Practicum: Is There Any Effect on Science Process Skills? International Journal of Evaluation and Research in Education (IJERE), Vol.6, No.1. https://eric.ed.gov/?id=EJ1139357 [doi:10.11591/ijere.v6i1.6340](https://doi.org/10.11591/ijere.v6i1.6340)"
     author: Setiyo Prajoko, Mohamad Amin, Fatchur Rohman, Muhana Gipayana
     q: 3
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Setiyo Prajoko 2017
 
-Setiyo Prajoko, Mohamad Amin, Fatchur Rohman, Muhana Gipayana. (2017). The Usage of Recycle Materials for Science Practicum: Is There Any Effect on Science Process Skills? International Journal of Evaluation and Research in Education (IJERE), Vol.6, No.1. http://iaesjournal.com/online/index.php/IJERE [doi:10.11591/ijere.v6i1.6340](https://doi.org/10.11591/ijere.v6i1.6340)
+Setiyo Prajoko, Mohamad Amin, Fatchur Rohman, Muhana Gipayana. (2017). The Usage of Recycle Materials for Science Practicum: Is There Any Effect on Science Process Skills? International Journal of Evaluation and Research in Education (IJERE), Vol.6, No.1. https://eric.ed.gov/?id=EJ1139357 [doi:10.11591/ijere.v6i1.6340](https://doi.org/10.11591/ijere.v6i1.6340)
 
 `q3 · i?` · `causal · r2`
 
@@ -49,5 +49,4 @@ Randomized posttest-only control group experiment with 83 Open University Suraka
 - [Experimental-class students scored higher on average (78 vs 70) on the science process skills test](recycle-practicum-higher-average-score.md) — related
 - [Score distributions differed: the experimental class majority scored in the 80–90 range (49%) while the control class majority scored in the 70–80 range (64%)](recycle-practicum-score-distribution-shift.md) — related
 - [Students responded positively to using recycle materials in science practicum (questionnaire mean 2.82 of 3)](recycle-materials-practicum-positive-student-feedback.md) — related
-- [The basic science process skills test used showed a Cronbach's Alpha of 0.876 across 10 items](basic-science-process-skills-test-reliability-0876.md) — related
 - [Using recyclable materials in some prototypes called community attention to the advantages of recycling and reinforced sustainability teaching](cl-recyclable-materials-sustainability-attention.md) — related

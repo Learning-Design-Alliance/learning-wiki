@@ -47,8 +47,8 @@ Quasi-experiment in two Nigerian schools with intact SS1 classes, analyzed by on
 
 
 ## Related Claims
-- [Students taught the mole concept with mastery learning instructional strategy performed better (mean score 15.50) than controls taught conventionally (mean score 7.04) in a quasi-experimental Nigerian study.](mastery-learning-better-mole-concept-achievement-nigeria.md) — related
-- [Discussion method produced higher chemistry achievement than lecture method in a quasi-experiment with SSII students](discussion-method-beats-lecture-chemistry-achievement.md) — related
+- [Students taught the mole concept with a mastery learning strategy gained more (mean gain 15.50) than controls taught conventionally (mean gain 7.04) in a quasi-experimental Nigerian study.](mastery-learning-better-mole-concept-achievement-nigeria.md) — related
+- [Senior secondary students taught organic chemistry naming by discussion gained more on an achievement test than students in lecture classes](discussion-method-beats-lecture-chemistry-achievement.md) — related
 - [Undergraduates taught with blended learning significantly outperformed those taught with traditional teaching in an educational technology course](blended-learning-outperformed-traditional-teaching-nigerian-undergraduates.md) — related
 - [First graders taught science with educational games achieved higher scientific concepts acquisition than those taught by traditional method](educational-games-improve-first-grade-concept-acquisition.md) — related
 - [Students taught with CTCA perceived its cultural, technological, and contextual components as vital to their success, with three themes emerging from interviews](ctca-student-perceptions-three-themes.md) — related

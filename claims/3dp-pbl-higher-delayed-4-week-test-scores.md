@@ -47,7 +47,7 @@ In the same RCT, the delayed test administered four weeks after the course to as
 
 ## Related Claims
 - [Learner-reported self-evaluation outcomes favour 3D printing-integrated PBL over lecture-based teaching in 9 of 10 dimensions](3dp-pbl-favours-learner-reported-outcomes-nine-of-ten.md) — related
-- [Active learning-based education shows a more permanent effect on achievement than traditional methods four weeks after instruction](active-learning-permanence-effect-my-town-unit.md) — a broader claim this one bears on
+- [Fifth graders taught an English unit with active learning still scored higher than a matched class taught by direct instruction four weeks after the post-test](active-learning-permanence-effect-my-town-unit.md) — a broader claim this one bears on
 - [3D printing integrated with PBL yields higher immediate post-course knowledge scores than lecture-based teaching for AGP trainees on thoracolumbar fractures](3dp-pbl-higher-immediate-post-course-scores.md) — related
 - [Students taught with the Learning Together technique retained significantly more psychology knowledge on a delayed test than lecture-taught students](learning-together-greater-knowledge-retention.md) — related
 - [No difference between 3DP and lecture-based groups in self-reported mastery of basic knowledge](3dp-pbl-no-difference-basic-knowledge-mastery.md) — related

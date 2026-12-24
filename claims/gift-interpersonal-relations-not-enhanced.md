@@ -50,7 +50,6 @@ Null finding reported in the Discussion of the quasi-experimental evaluation. Th
 - [Social Awareness and Relationship Skills](../learner-variables/social-awareness-and-relationship-skills.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [Cooperation compared with individualistic efforts typically results in higher achievement, greater retention, and greater social competence and self-esteem](cooperation-versus-individualistic-effort-outcomes.md) — reports the opposite
 - [The review reports that jigsaw classrooms produced gains in self-esteem, interpersonal attraction, empathy, and minority academic achievement without cost to majority students](jigsaw-classroom-benefits-reported.md) — related
 - [The program significantly improved personal and social life skills versus control](childrens-literature-program-improves-personal-social-skills.md) — related
 - [The program significantly improved linguistic life skills (oral interpersonal communication) versus control](childrens-literature-program-improves-oral-communication.md) — related

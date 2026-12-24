@@ -9,13 +9,12 @@ generated:
   at: 2026-11-21
 evidence_strength: weak
 newest_evidence: 2025
-source_checked: 2026-12-05
 sources:
   - id: megan-t-valentine-and-rae-m-robertson-anderson-2025
     resource: "https://doi.org/10.48550/arXiv.2505.01365"
     title: "Megan T. Valentine and Rae M. Robertson-Anderson. (2025). Hacktive Matter: data-driven discovery through hackathon-based cross-disciplinary coding. [doi:10.48550/arXiv.2505.01365](https://doi.org/10.48550/arXiv.2505.01365)"
     author: Megan T. Valentine and Rae M. Robertson-Anderson
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 3
@@ -23,7 +22,7 @@ sources:
     resource: "https://doi.org/10.48550/arXiv.2505.01365"
     title: "Megan T. Valentine and Rae M. Robertson-Anderson. (2025). Hacktive Matter: data-driven discovery through hackathon-based cross-disciplinary coding. [doi:10.48550/arXiv.2505.01365](https://doi.org/10.48550/arXiv.2505.01365)"
     author: Megan T. Valentine and Rae M. Robertson-Anderson
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 2
@@ -31,7 +30,7 @@ sources:
     resource: "https://doi.org/10.48550/arXiv.2505.01365"
     title: "Megan T. Valentine and Rae M. Robertson-Anderson. (2025). Hacktive Matter: data-driven discovery through hackathon-based cross-disciplinary coding. [doi:10.48550/arXiv.2505.01365](https://doi.org/10.48550/arXiv.2505.01365)"
     author: Megan T. Valentine and Rae M. Robertson-Anderson
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 3
@@ -48,13 +47,13 @@ sources:
 # Hackathon participants reported increases in understanding, interest, skills, and confidence, and most expected to apply what they learned within the following year
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (4 entries) · design `r2`–`r3` · `q1`–`q2`
-> **Currency** · newest study 2025 · checked against its sources 2026-12-05 (automated, 4 of 4 entries) · not reviewed by a person
+> **Evidence** · 1 study (4 entries) · design `r2`–`r3` · `q1`
+> **Currency** · newest study 2025 · 1 of 4 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Across three annual hackathons, end-of-hackathon survey respondents consistently reported increases in understanding, interest, skills, and confidence. [→ Megan T. Valentine and Rae M. Robertson-Anderson 2025](#megan-t-valentine-and-rae-m-robertson-anderson-2025)
-`q2 i?` Nearly half of respondents anticipated using what they learned immediately upon returning to their labs, and over 80% anticipated using it within the following year. [→ Megan T. Valentine and Rae M. Robertson-Anderson 2025 (2)](#megan-t-valentine-and-rae-m-robertson-anderson-2025-2)
-`q2 i?` The internal evaluation surveys had 12, 13, and 12 respondents in Years 1, 2, and 3, respectively. [→ Megan T. Valentine and Rae M. Robertson-Anderson 2025 (3)](#megan-t-valentine-and-rae-m-robertson-anderson-2025-3)
+`q1 i?` Across three annual hackathons, end-of-hackathon survey respondents consistently reported increases in understanding, interest, skills, and confidence. [→ Megan T. Valentine and Rae M. Robertson-Anderson 2025](#megan-t-valentine-and-rae-m-robertson-anderson-2025)
+`q1 i?` Nearly half of respondents anticipated using what they learned immediately upon returning to their labs, and over 80% anticipated using it within the following year. [→ Megan T. Valentine and Rae M. Robertson-Anderson 2025 (2)](#megan-t-valentine-and-rae-m-robertson-anderson-2025-2)
+`q1 i?` The internal evaluation surveys had 12, 13, and 12 respondents in Years 1, 2, and 3, respectively. [→ Megan T. Valentine and Rae M. Robertson-Anderson 2025 (3)](#megan-t-valentine-and-rae-m-robertson-anderson-2025-3)
 `q1 i?` The authors assert that the open-ended, problem-centered hackathon format fosters critical thinking, teamwork, and communication. [→ Megan T. Valentine and Rae M. Robertson-Anderson 2025 (4)](#megan-t-valentine-and-rae-m-robertson-anderson-2025-4)
 
 ## Evidence
@@ -63,7 +62,7 @@ sources:
 
 Megan T. Valentine and Rae M. Robertson-Anderson. (2025). Hacktive Matter: data-driven discovery through hackathon-based cross-disciplinary coding. [doi:10.48550/arXiv.2505.01365](https://doi.org/10.48550/arXiv.2505.01365)
 
-`q2 · i?` · `design · r3`
+`q1 · i?` · `design · r3`
 
 Internal evaluation using anonymous surveys conducted at the end of each hackathon, summarized across three annual events; respondents "consistently reported increases in understanding, interest, skills and confidence as a result of their participation." No effect sizes are printed.
 
@@ -73,7 +72,7 @@ Internal evaluation using anonymous surveys conducted at the end of each hackath
 
 Megan T. Valentine and Rae M. Robertson-Anderson. (2025). Hacktive Matter: data-driven discovery through hackathon-based cross-disciplinary coding. [doi:10.48550/arXiv.2505.01365](https://doi.org/10.48550/arXiv.2505.01365)
 
-`q2 · i?` · `design · r2`
+`q1 · i?` · `design · r2`
 
 The same survey series asked about anticipated use of what was learned: "nearly half of the respondents anticipated using what they learned immediately upon their return to their labs, and >80% anticipated using what they learned within the following year."
 
@@ -83,7 +82,7 @@ The same survey series asked about anticipated use of what was learned: "nearly 
 
 Megan T. Valentine and Rae M. Robertson-Anderson. (2025). Hacktive Matter: data-driven discovery through hackathon-based cross-disciplinary coding. [doi:10.48550/arXiv.2505.01365](https://doi.org/10.48550/arXiv.2505.01365)
 
-`q2 · i?` · `design · r3`
+`q1 · i?` · `design · r3`
 
 The program evaluation summary (Figure 3) of the annual hackathon surveys reports that the "Number of respondents was 12, 13, and 12 in Years 1, 2, and 3, respectively."
 
@@ -105,4 +104,4 @@ The authors' assertion, supported by cited literature, that "the open-ended prob
 ## Related Claims
 - [In an online cybersecurity course, students attribute learning benefits, teamwork support, and maintained participation and interest to a series of integrated online hackathon interventions](hackathon-interventions-perceived-learning-teamwork.md) — related
 - [Grassroots quantum organizations employ a broad mix of teaching and learning methods including lectures, journal clubs, hackathons, games, and online and offline events](grassroots-quantum-teaching-methods-mix.md) — a broader claim this one bears on
-- [Participatory events such as hackathons foster cross-disciplinary mixing and experimentation confidence, while conventional lectures were poorly attended](participatory-events-over-lectures-for-mixing.md) — related
+- [One university's research makerspace team judged hackathons critical for mixing disciplines and building confidence in experimenting, and dropped conventional lectures that were poorly attended](participatory-events-over-lectures-for-mixing.md) — related

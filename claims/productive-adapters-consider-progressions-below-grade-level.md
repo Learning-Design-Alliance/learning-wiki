@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Teachers who made productive adaptations were more likely to consider learning progressions and adapt lessons to below-grade-level content
-description: Teachers who made productive adaptations were more likely to consider learning progressions and adapt lessons to below-grade-level content
+title: "Middle school maths teachers whose lesson adaptations followed learning progressions more often said they had considered the standards or progressions, and more often moved to below-grade-level content, than teachers whose adaptations did not"
+description: "Middle school maths teachers whose lesson adaptations followed learning progressions more often said they had considered the standards or progressions, and more often moved to below-grade-level content, than teachers whose adaptations did not"
 id: productive-adapters-consider-progressions-below-grade-level
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: "?"
 ---
 
-# Teachers who made productive adaptations were more likely to consider learning progressions and adapt lessons to below-grade-level content
+# Middle school maths teachers whose lesson adaptations followed learning progressions more often said they had considered the standards or progressions, and more often moved to below-grade-level content, than teachers whose adaptations did not
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r?` · `q2`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Productive adapters were more likely to consider learning progressions and to adapt lessons to below-grade-level content. [→ Riley Stone 2024](#riley-stone-2024)
+`q2 i?` Of 30 adapted lessons, 21 adaptations were productive, meaning that they followed the learning progression; 67 percent of these moved to below-grade-level content, against 33 percent of the nonproductive ones. The 13 teachers who made productive adaptations said they had considered standards or progressions, and the seven who made nonproductive ones did not. [→ Riley Stone 2024](#riley-stone-2024)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Riley Stone, Doug Van Dine, Jose Aguayo. (2024). Mathematical Learning Progressi
 
 `q2 · i?` · `associational · r?`
 
-Key finding contrasting productive adapters: they "were more likely to consider learning progressions and adapt lessons to below-grade-level content." Reported from the study's mixed-methods analysis; no effect size printed.
+Key finding contrasting productive adapters: they "were more likely to consider learning progressions and adapt lessons to below-grade-level content." The study observed 85 lessons by 37 teachers in 14 urban middle schools and interviewed the teachers; 30 of the lessons were adapted. The comparison is descriptive, with no significance test, and student learning was not measured.
 
 > "Teachers who made productive adaptations were more likely to consider learning progressions and adapt lessons to below-grade-level content."
 

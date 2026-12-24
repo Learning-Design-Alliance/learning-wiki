@@ -52,7 +52,7 @@ The articles do not agree. VanPatten (eric-ej912912) argues that applying skill 
 - [Explicit teaching of grammar rules enhances their learning, and rules are learned faster and better when repeated in communicative tasks](../claims/explicit-rules-learned-faster-in-communicative-tasks.md) [+M]
 - [Structured repetition gains in fluency depend on repeating the same task](../claims/structured-repetition-fluency-task-specific.md) [+M]
 - [Task rehearsal improves fluency and complexity on the repeated task but does not transfer to a new task of the same type](../claims/task-repetition-fluency-complexity-same-task-only.md) [+M]
-- [Immediate task repetition benefits oral performance, including fluency, self-correction and reduced anxiety](../claims/immediate-repetition-benefits-oral-performance.md) [+M]
+- [Studies of task repetition in second-language speaking report better fluency, and repeating a task may prompt self-correction and ease anxiety](../claims/immediate-repetition-benefits-oral-performance.md) [+M]
 - [Automatization of the phonological component through pronunciation practice improves ESP students' reading comprehension more than traditional translation-based instruction](../claims/phonological-automatization-improves-esp-reading-comprehension.md) [+M]
 - [Procedural memory predicts immediate regular-past-tense UGJT posttest scores, controlling for pretest, only under metalinguistic prompts](../claims/procedural-memory-predicts-regular-past-ugjt-metalinguistic-prompts.md) [~M]
 - [Skill develops through engaging in the target activity itself; drill of isolated components serves only to perfect what is already in place](../claims/skill-develops-through-engagement-not-drill.md) [~W]

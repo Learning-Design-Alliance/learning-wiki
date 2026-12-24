@@ -290,7 +290,7 @@ actions:
         - available
     source:
       anchor: Fitting the design to a situation
-      quote: Correct the answer straight away and explain it; confident errors corrected this way are well remembered
+      quote: Correct the answer and explain it, at once or later
     evidence:
     - claim: high-confidence-errors-improve-retention
       marker: +M

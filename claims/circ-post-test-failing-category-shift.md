@@ -65,6 +65,6 @@ Achievement-category counts in the Findings section for the control group: "25 s
 
 ## Related Claims
 - [The experimental group's total score increased 510 points (32.58%) under CIRC versus 225 points (16.69%) for the control group](circ-larger-score-gain-than-classical-method.md) — related
-- [The CIRC technique significantly affected students' reading descriptive text achievement compared with the classical method (t-observed 4.539 > t-table 1.671, df = 58)](circ-significant-reading-descriptive-text-achievement.md) — related
+- [Junior high school students taught with CIRC scored higher on a descriptive-text reading post-test than students taught with the classical method, but they had also started ahead on the pre-test](circ-significant-reading-descriptive-text-achievement.md) — related
 - [The cooperative learning component's added benefit over direct instruction alone with CIRC materials was not statistically significant on main idea identification](circ-cooperative-component-benefit-unconfirmed.md) — related
 - [The PhET experimental group was more homogeneous and had no failing students on the post-test, while about 33% of the control group failed](phet-homogeneity-failure-rates.md) — related

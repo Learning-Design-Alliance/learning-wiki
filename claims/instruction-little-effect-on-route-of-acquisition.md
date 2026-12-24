@@ -47,7 +47,7 @@ The paper reports, citing Ellis and LaPorte (1997), that "it has been demonstrat
 
 
 ## Related Claims
-- [Successes of form-focused manipulation of input in adult L2 are illusory with respect to linguistic competence, affecting only performance](form-focused-input-manipulation-illusory-for-competence.md) — a narrower finding that bears on this claim
+- [A 1999 conference paper argues that gains from form-focused manipulation of input in adult L2 learning change performance but not underlying linguistic competence](form-focused-input-manipulation-illusory-for-competence.md) — a narrower finding that bears on this claim
 - [A 1982 bilingual-education teacher-training packet asserts, citing Krashen, that repetitive drill and grammar-focused instruction are ineffective for second language acquisition](drill-and-grammar-focus-ineffective-for-l2-acquisition.md) — related
 - [Comprehensible input alone is insufficient for acquisition of high levels of grammatical proficiency](comprehensible-input-insufficient-grammar-acquisition.md) — related
 - [Effects of linguistic comprehension instruction differ by outcome domain: small for vocabulary and grammar, moderate for narrative and listening comprehension](differential-language-outcomes-small-vocabulary-grammar-moderate-narrative-listening.md) — related

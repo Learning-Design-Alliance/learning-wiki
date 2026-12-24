@@ -47,4 +47,4 @@ Lecturer opinions were collected with a questionnaire developed for the study. T
 ## Related Claims
 - [Hiding residents' answers until all had responded encouraged participation by all residents, in contrast to traditional lectures where only one or two students respond](hidden-answers-encourage-all-participation.md) — related
 - [Students report a far higher likelihood of answering questions in class when handsets are used than when responding by raising hands or verbally](evs-raises-participation-likelihood-vs-hands-verbal.md) — related
-- [Pre-reading annotations made with VPEN revealed students' prior knowledge and preparation, helping the instructor prepare the lecture in advance](prereading-annotations-inform-instructor.md) — related
+- [One instructor reported that students' pre-reading annotations in VPEN showed him their prior knowledge and preparation and helped him plan the lecture](prereading-annotations-inform-instructor.md) — related

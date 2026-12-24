@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Simulation-based teaching significantly reduces test times and improves skill development in medical trainees across 26 randomized trials
-description: Simulation-based teaching significantly reduces test times and improves skill development in medical trainees across 26 randomized trials
+title: "In a review of 26 randomized trials of medical simulation, most reported significant gains in skill or time, and six found little or no benefit"
+description: "In a review of 26 randomized trials of medical simulation, most reported significant gains in skill or time, and six found little or no benefit"
 id: simulation-improves-skill-scores-rct-review
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Simulation-based teaching significantly reduces test times and improves skill development in medical trainees across 26 randomized trials
+# In a review of 26 randomized trials of medical simulation, most reported significant gains in skill or time, and six found little or no benefit
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q3`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Of 26 randomized clinical trials reviewed, 21 that met methodological rigor showed significant differences in reducing test times and improving skill development. [→ Mawyin-Muñoz CE 2025](#mawyin-munoz-ce-2025)
+`q3 i?` Of 26 randomized clinical trials reviewed, the authors count 21 with significant differences in reducing test times and improving skill development, and six with no real or only negligible benefit. [→ Mawyin-Muñoz CE 2025](#mawyin-munoz-ce-2025)
 
 ## Evidence
 
@@ -37,12 +37,12 @@ Mawyin-Muñoz CE, Salmerón-Escobar FJ, Hidalgo-Acosta JA, Calderon-León MF. (2
 
 `q3 · i?` · `review · r2`
 
-Descriptive synthesis of 26 randomized clinical trials on simulation in medical education, analyzed with Excel tables and GRADE. The review reports that "Only 21 trials that met methodological rigor showed significant differences in reducing test times and improving skill development."
+Descriptive synthesis of 26 randomized clinical trials on simulation in medical education, analyzed with Excel tables and GRADE and counting p values without pooling effects. The trials covered students, residents, practising clinicians and paramedics, and many compared two kinds of simulation or training rather than simulation with none. The review reports that "Only 21 trials that met methodological rigor showed significant differences in reducing test times and improving skill development."
 
 > "Only 21 trials that met methodological rigor showed significant differences in reducing test times and improving skill development, demonstrating that the positive results are significantly greater."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The review's counts do not agree: 21 trials with significant gains and six with no benefit out of 26. It sets p <= .05 as a cutoff "to eliminate statistical heterogeneity", and two trials it includes are of patients (one of childbirth education), not trainees.
 
 ## Related Claims
 - [Digital teaching of clinical skills improves medical trainees' assessment outcomes compared with other formats, with a pooled mean difference of 1.93](digital-clinical-skills-teaching-assessment-outcome-md-1-93.md) — related

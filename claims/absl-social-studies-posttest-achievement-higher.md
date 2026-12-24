@@ -65,7 +65,7 @@ Tukey multiple-comparison post-hoc test on the same post-test data. Mean differe
 
 
 ## Related Claims
-- [Summative academic performance in the AI-supported Reproduction module does not significantly differ from traditionally taught modules](no-significant-summative-performance-difference-ai-module.md) — related
+- [In one cohort of 47 medical students, final grades in a module with an AI tutor did not differ significantly from the same students' grades in two traditionally taught modules](no-significant-summative-performance-difference-ai-module.md) — related
 - [Seventh-grade social studies students using an interactive e-book achieved significantly higher post-test knowledge scores than students using printed textbooks](interactive-ebook-higher-posttest-social-studies.md) — related
 - [Fifteen of 19 studies showed statistically significant posttest differences favoring AI groups, with effect sizes ranging from g = –0.244 to g = 6.470](ai-effect-sizes-favor-experimental-groups-forest-plot.md) — a broader claim this one bears on
 - [Trainee teachers whose course included an emotional intelligence programme scored higher on the course content test than those without it (d = 1.30)](ei-integration-does-not-harm-academic-performance.md) — related

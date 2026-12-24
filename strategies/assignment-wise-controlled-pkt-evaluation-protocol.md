@@ -41,7 +41,7 @@ This strategy is the article's controlled evaluation protocol for reliable and c
 ## Claims
 
 - [Code-DKT's attention softmax applied across the temporal dimension (dim=1) is causally invalid and inflates reported performance; rectifying it to the path dimension (dim=2) removes the artificial gain](../claims/pkt-attention-softmax-dimension-causal-flaw.md) [+W]
-- [Failing to sort student attempt sequences by ServerTimestamp violates temporal causality and can systematically overestimate PKT model performance](../claims/pkt-temporal-causality-violation-inflates-performance.md) [+W]
+- [Failing to sort student attempts by ServerTimestamp lets a programming knowledge tracing model see future attempts, though correcting the order changed measured performance inconsistently](../claims/pkt-temporal-causality-violation-inflates-performance.md) [+W]
 - [Task-specific hyperparameter optimization substantially raises baseline DKT performance, indicating prior DKT-vs-PKT gaps partly reflect insufficient baseline tuning](../claims/task-specific-hyperparameter-tuning-raises-dkt-baseline.md) [+W]
 
 ## Related Strategies

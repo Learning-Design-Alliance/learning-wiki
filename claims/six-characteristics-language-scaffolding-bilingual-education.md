@@ -47,4 +47,3 @@ The review's own synthesis of bilingual secondary education studies, organized b
 ## Related Claims
 - [The review identifies six means and four goals of language scaffolding in bilingual secondary education](six-means-four-goals-language-scaffolding.md) — related
 - [Contingency is not treated as a necessary condition of scaffolding in bilingual education research, unlike broader educational research](contingency-not-necessary-condition-bilingual-education-scaffolding.md) — related
-- [In bilingual education, scaffolding denotes support that allows learners to engage with content in a language they only partially know](scaffolding-support-partially-known-language-bilingual-education.md) — related

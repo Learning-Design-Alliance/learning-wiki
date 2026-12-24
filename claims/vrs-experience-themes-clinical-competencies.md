@@ -45,7 +45,7 @@ Phase 2 qualitative phenomenography: semistructured interviews (42-62 minutes) w
 
 
 ## Related Claims
-- [Interviews with intervention-group interns yield 9 core themes in four clusters about how situational simulation with CBL supported learning](qualitative-nine-themes-four-clusters-simulation-cbl.md) — related
+- [Interns trained in CPR with simulation and case-based learning said that taking different team roles, correcting one another's errors and working in realistic scenarios helped them learn](qualitative-nine-themes-four-clusters-simulation-cbl.md) — related
 - [Qualitative findings indicate SVVR immersion enhanced engagement, concentration, perceived realism, patient assessment, clinical decision-making, and interdisciplinary collaboration](qualitative-immersion-enhanced-engagement-realism.md) — related
 - [Participant experiences of integrated simulation with TBL cluster into four themes: reflection and feedback, highly simulated scenarios, improved clinical thinking, and teamwork and communication](four-theme-clusters-simulation-tbl-experience.md) — related
 - [Students noted more strengths in their open comments during the video-assisted debriefing than after the scenario, while the frequency of weaknesses was very similar](vad-qualitative-deeper-reflection-categories.md) — related

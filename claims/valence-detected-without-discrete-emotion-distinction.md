@@ -64,7 +64,7 @@ Bonferroni-corrected pairwise t-tests on frustrated-instructor ratings in the sa
 
 
 ## Related Claims
-- [Recognizing a frustrated instructor's emotional tone required the embodied onscreen agent, contradicting the voice hypothesis for that emotion](frustrated-emotion-recognition-requires-embodied-agent.md) — related
+- [Viewers rated a frustrated instructor as more frustrated than happy or content only when the onscreen agent was visible, not from voice alone](frustrated-emotion-recognition-requires-embodied-agent.md) — related
 - [Participants rated frustrated and bored instructors higher on negative than positive emotion scales, with the frustrated effect stronger when the agent was on screen](positivity-effect-negative-instructors-rated-higher-on-negative-scales.md) — related
 - [Participants rated happy and content instructors higher on positive than negative emotion scales, supporting the positivity hypothesis](positivity-effect-positive-instructors-rated-higher-on-positive-scales.md) — related
 - [Voice alone conveys the emotional tone of happy, content, and bored instructors as accurately as voice plus an embodied onscreen agent](voice-alone-conveys-happy-content-bored-emotion.md) — related

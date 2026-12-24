@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Nursing students taught with Think-Pair-Show gained significantly more critical thinking over a 17-week course than students taught without it
-description: Nursing students taught with Think-Pair-Show gained significantly more critical thinking over a 17-week course than students taught without it
+title: "Nursing students taught with Think-Pair-Share gained significantly more on a critical thinking test over a 17-week course than students taught without it"
+description: "Nursing students taught with Think-Pair-Share gained significantly more on a critical thinking test over a 17-week course than students taught without it"
 id: tps-greater-ct-gain-nursing-students
 status: review
 generated:
@@ -29,7 +29,7 @@ sources:
     rigour: 2
 ---
 
-# Nursing students taught with Think-Pair-Show gained significantly more critical thinking over a 17-week course than students taught without it
+# Nursing students taught with Think-Pair-Share gained significantly more on a critical thinking test over a 17-week course than students taught without it
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2`
@@ -62,13 +62,13 @@ Because CT scores slightly deviated from normal distribution, the researcher ran
 > "The Mann- Whitney result was consistent with the independent t-test result (Z = 4.391, p < 0.001)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The Method section gives the sample as 86; the abstract, Table 1 and Limitations give 91 (45 and 46).
 
 ## Learner Variables
 - [Critical Thinking](../learner-variables/critical-thinking.md) — outcome: instruction changes it
 
 ## Related Claims
-- [TPS students scored significantly higher than Non-TPS students on posttest CT subscale scores](tps-posttest-subscale-significant.md) — related
+- [Nursing students in a class section taught with think-pair-share scored higher at posttest than a comparison section on four of five critical thinking subscales](tps-posttest-subscale-significant.md) — related
 - [Non-traditional teaching methods significantly improve critical thinking dispositions in nursing students compared to control groups](non-traditional-methods-improve-ct-dispositions.md) — a broader claim this one bears on
 - [ACBL participants increased critical thinking test scores significantly more than controls over five-year follow-up](acbl-critical-thinking-gains.md) — related
 - [In the experimental group, critical thinking scores did not significantly change from posttest to follow-up](ctss-gains-sustained-at-follow-up.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: CoP participation shifted from peripheral, support-seeking engagement to central, contributing membership recognized by peers
-description: CoP participation shifted from peripheral, support-seeking engagement to central, contributing membership recognized by peers
+title: "In a five-year case study, one physics teacher's participation in a community of practice shifted from support-seeking to contributing membership recognized by peers"
+description: "In a five-year case study, one physics teacher's participation in a community of practice shifted from support-seeking to contributing membership recognized by peers"
 id: cop-participation-peripheral-to-central-shift
 status: review
 generated:
@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.48550/arXiv.2607.08924"
     title: "Talafian, H., Mahmood, M., Kuo, E., Lundsgaard, M., & Stelzer, T. (2026). Teacher Leader Identity Development in a Physics Teaching Community of Practice: A Narrative Case Study. University of Illinois Urbana-Champaign. [doi:10.48550/arXiv.2607.08924](https://doi.org/10.48550/arXiv.2607.08924)"
     author: "Talafian, H., Mahmood, M., Kuo, E., Lundsgaard, M., & Stelzer, T."
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 2
@@ -22,21 +22,21 @@ sources:
     resource: "https://doi.org/10.48550/arXiv.2607.08924"
     title: "Talafian, H., Mahmood, M., Kuo, E., Lundsgaard, M., & Stelzer, T. (2026). Teacher Leader Identity Development in a Physics Teaching Community of Practice: A Narrative Case Study. University of Illinois Urbana-Champaign. [doi:10.48550/arXiv.2607.08924](https://doi.org/10.48550/arXiv.2607.08924)"
     author: "Talafian, H., Mahmood, M., Kuo, E., Lundsgaard, M., & Stelzer, T."
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 2
 ---
 
-# CoP participation shifted from peripheral, support-seeking engagement to central, contributing membership recognized by peers
+# In a five-year case study, one physics teacher's participation in a community of practice shifted from support-seeking to contributing membership recognized by peers
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · qualitative `r2` · `q2`
+> **Evidence** · 1 study (2 entries) · qualitative `r2` · `q1`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Kayla's participation moved from silent observation and resource use toward contributing her own instructional resources, volunteering to share ideas, and leading meetings. [→ Talafian 2026](#talafian-2026)
-`q2 i?` Peers and the facilitator recognized Kayla as a legitimate contributor, citing her concrete sharing of what worked and what did not. [→ Talafian 2026 (2)](#talafian-2026-2)
+`q1 i?` The participation of Kayla, a high school physics teacher, moved from silent observation and resource use toward contributing her own instructional resources, volunteering to share ideas, and leading meetings. [→ Talafian 2026](#talafian-2026)
+`q1 i?` Peers and the facilitator recognized Kayla as a legitimate contributor, citing her concrete sharing of what worked and what did not. [→ Talafian 2026 (2)](#talafian-2026-2)
 
 ## Evidence
 
@@ -44,7 +44,7 @@ sources:
 
 Talafian, H., Mahmood, M., Kuo, E., Lundsgaard, M., & Stelzer, T. (2026). Teacher Leader Identity Development in a Physics Teaching Community of Practice: A Narrative Case Study. University of Illinois Urbana-Champaign. [doi:10.48550/arXiv.2607.08924](https://doi.org/10.48550/arXiv.2607.08924)
 
-`q2 · i?` · `qualitative · r2`
+`q1 · i?` · `qualitative · r2`
 
 Narrative analysis of interviews and colleague accounts tracing Kayla's participation patterns from 2021 onward, including her creation and sharing of an 'accelerating airplane lab' with the CoP. Qualitative single-case finding; no effect size printed.
 
@@ -54,7 +54,7 @@ Narrative analysis of interviews and colleague accounts tracing Kayla's particip
 
 Talafian, H., Mahmood, M., Kuo, E., Lundsgaard, M., & Stelzer, T. (2026). Teacher Leader Identity Development in a Physics Teaching Community of Practice: A Narrative Case Study. University of Illinois Urbana-Champaign. [doi:10.48550/arXiv.2607.08924](https://doi.org/10.48550/arXiv.2607.08924)
 
-`q2 · i?` · `qualitative · r2`
+`q1 · i?` · `qualitative · r2`
 
 Colleague interview (Francesca, 2024) triangulated with facilitator observations, describing peer recognition of Kayla's session leadership and her transparent 'sharing struggles' as more helpful than polished presentations. Qualitative peer-perception data.
 

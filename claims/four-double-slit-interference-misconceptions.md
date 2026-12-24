@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Students commonly hold four misconceptions about double-slit interference, the most damaging being that constructive interference requires both pathlengths to be integer multiples of the wavelength
-description: Students commonly hold four misconceptions about double-slit interference, the most damaging being that constructive interference requires both pathlengths to be integer multiples of the wavelength
+title: "Two physics instructors describe four common student misconceptions about double-slit interference, and judge the most damaging to be that constructive interference requires both pathlengths to be integer multiples of the wavelength"
+description: "Two physics instructors describe four common student misconceptions about double-slit interference, and judge the most damaging to be that constructive interference requires both pathlengths to be integer multiples of the wavelength"
 id: four-double-slit-interference-misconceptions
 status: review
 generated:
@@ -15,20 +15,20 @@ sources:
     resource: "https://doi.org/10.1119/5.0050803"
     title: "Beth Parks and Hans Benze. (2022). Visualizing Double-Slit Interference on a Shoestring. Phys. Teach. 60, 338–339. https://doi.org/10.1119/5.0050803"
     author: Beth Parks and Hans Benze
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 1
 ---
 
-# Students commonly hold four misconceptions about double-slit interference, the most damaging being that constructive interference requires both pathlengths to be integer multiples of the wavelength
+# Two physics instructors describe four common student misconceptions about double-slit interference, and judge the most damaging to be that constructive interference requires both pathlengths to be integer multiples of the wavelength
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r1` · `q2`
+> **Evidence** · 1 study · design `r1` · `q1`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person · recheck by 2027: baselines and conditions change
 
 ## Subclaims
-`q2 i?` Instructors observe that students commonly believe constructive interference requires both pathlengths to be integer multiples of the wavelength rather than only the pathlength difference, and are confused about the validity limits of the d sin θ and sin θ = y/D approximations. [→ Beth Parks and Hans Benze 2022](#beth-parks-and-hans-benze-2022)
+`q1 i?` Instructors observe that students commonly believe constructive interference requires both pathlengths to be integer multiples of the wavelength rather than only the pathlength difference, and are confused about the validity limits of the d sin θ and sin θ = y/D approximations. [→ Beth Parks and Hans Benze 2022](#beth-parks-and-hans-benze-2022)
 
 ## Evidence
 
@@ -36,7 +36,7 @@ sources:
 
 Beth Parks and Hans Benze. (2022). Visualizing Double-Slit Interference on a Shoestring. Phys. Teach. 60, 338–339. https://doi.org/10.1119/5.0050803
 
-`q2 · i?` · `design · r1`
+`q1 · i?` · `design · r1`
 
 Instructors' observational report of misconceptions seen in their own teaching, listing four common errors including the belief "that constructive interference requires both pathlengths to be integer multiples of the wavelength". No effect size is reported.
 

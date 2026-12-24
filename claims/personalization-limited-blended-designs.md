@@ -47,6 +47,6 @@ Discussion of research question 4 findings from the 20-study review. In these fi
 
 ## Related Claims
 - [In most blended learning designs the instructor, not the learner, controls the realization of the blend](instructor-controls-blend-realization.md) — related
-- [Personalized Learning Effects Vary With Fidelity](personalized-learning-effects-vary-with-fidelity.md) — related
+- [One evaluation suggests personalized learning works better where schools implement it more fully; another found no clear relationship](personalized-learning-effects-vary-with-fidelity.md) — related
 - [Reviewed literature identifies personalisation, adaptive support, rapid feedback, and teacher-facing automation as recurring pedagogical opportunities of AI in mathematics education](ai-math-pedagogical-opportunities-personalisation-feedback.md) — reports the opposite
 - [AI technologies in education enhance teaching and learning through personalization and data analytics while reshaping administrative functions and decision-making](ai-enhances-teaching-administration-education.md) — reports the opposite

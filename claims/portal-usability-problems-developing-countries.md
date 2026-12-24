@@ -45,7 +45,7 @@ A comparative usability evaluation of selected portals from Nigeria, Kenya, Ghan
 
 
 ## Related Claims
-- [Integrating the IDSA into an existing learning management system limited usability, as the platform predefined frontend structure and navigation](idsa-lms-integration-usability-tradeoff.md) — related
+- [Integrating a digital study assistant into an existing learning management system limited its usability, its developers report, because the platform partly predefined the frontend structure and navigation](idsa-lms-integration-usability-tradeoff.md) — related
 - [Health professional students' use of an online learning repository peaks at times of increased academic need such as examinations](repository-usage-peaks-exam-periods.md) — related
 - [Hardware and software problems including small screens and system crashes hinder mLearning](hardware-software-problems-hinder-mlearning.md) — related
 - [During spring 2020 remote instruction, internet connectivity and hardware/software problems interfered with course participation for large shares of undergraduates](remote-covid-technology-access-problems-widespread.md) — related

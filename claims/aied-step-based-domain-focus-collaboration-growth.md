@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The field moved toward step-based problem solving and increased support for collaboration, while focusing on domain-level knowledge
-description: The field moved toward step-based problem solving and increased support for collaboration, while focusing on domain-level knowledge
+title: "Papers in the International Journal of Artificial Intelligence in Education moved toward step-based problem solving and supported collaboration between 1994 and 2014, while still targeting domain knowledge"
+description: "Papers in the International Journal of Artificial Intelligence in Education moved toward step-based problem solving and supported collaboration between 1994 and 2014, while still targeting domain knowledge"
 id: aied-step-based-domain-focus-collaboration-growth
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# The field moved toward step-based problem solving and increased support for collaboration, while focusing on domain-level knowledge
+# Papers in the International Journal of Artificial Intelligence in Education moved toward step-based problem solving and supported collaboration between 1994 and 2014, while still targeting domain knowledge
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · review `r2` · `q2`
@@ -46,7 +46,7 @@ Ido Roll & Ruth Wylie. (2016). Evolution and Revolution in Artificial Intelligen
 
 `q2 · i?` · `review · r2`
 
-Interaction-style and collaborative-structure coding of the 47 papers (Tables 5 and 6): 60% of 2014 empirical papers were step-based, and 2014 included 50% synchronous n-learners:n-computers empirical papers, which the authors call very welcomed.
+Interaction-style and collaborative-structure coding of the 47 papers (Tables 5 and 6): 60% of 2014 empirical papers were step-based, and 2014 included 50% synchronous n-learners:n-computers empirical papers, a trend the authors welcome. They note that a 2014 special issue on learning in groups contributes to the collaboration figure. Only 14 papers were from 2014, and only one 1994 paper was empirical.
 
 > "As can be seen, we have been moving towards increasing the focus on step-based systems. This is natural, given the success in this type of work."
 

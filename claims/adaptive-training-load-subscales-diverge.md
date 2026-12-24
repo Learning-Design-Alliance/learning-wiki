@@ -51,6 +51,6 @@ Cognitive-load subscale comparisons at T2 in the field experiment (three-factor 
 - [Self-reported extraneous cognitive load correlates negatively with germane load and with expected probability of success in an algebra task](extraneous-cognitive-load-correlates-negatively-with-germane-load-and-probability-of-success.md) — related
 - [Reducing extraneous load can also remove affordances for germane processes](extraneous-load-reduction-may-remove-germane-affordances.md) — related
 - [Reducing extraneous cognitive load is not a significant moderator of drawing support effects on comprehension](extraneous-load-reduction-non-significant-moderator.md) — related
-- [Learning with tree diagrams increased experienced cognitive load across intrinsic, extraneous, germane, and overall measures](tree-diagrams-increase-cognitive-load.md) — related
+- [Learners given tree diagrams rated their intrinsic, extraneous, germane, and overall cognitive load higher than learners given text with equations](tree-diagrams-increase-cognitive-load.md) — related
 - [Correlations among cognitive load types partially contradict theory-based assumptions of the additivity hypothesis](load-type-correlations-partially-contradict-clt.md) — related
 - [Informed rating after CLT training differentiated intrinsic, extraneous and germane cognitive load across learning scenarios as the designs intended, evidence that it seems to be a valid measure](informed-rating-valid-differentiated-load.md) — related

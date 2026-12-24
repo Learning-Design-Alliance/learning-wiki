@@ -11,16 +11,16 @@ evidence_strength: moderate
 newest_evidence: 2017
 sources:
   - id: garet-2017
-    resource: "http://ies.ed.gov/ncee"
-    title: "Garet, M.S., Wayne, A.J., Brown, S., Rickles, J., Song, M., and Manzeske, D. (2017). The Impact of Providing Performance Feedback to Teachers and Principals (NCEE 2018-4001). Washington, DC: National Center for Education Evaluation and Regional Assistance, Institute of Education Sciences, U.S. Department of Education. http://ies.ed.gov/ncee"
+    resource: "https://eric.ed.gov/?id=ED578873"
+    title: "Garet, M.S., Wayne, A.J., Brown, S., Rickles, J., Song, M., and Manzeske, D. (2017). The Impact of Providing Performance Feedback to Teachers and Principals (NCEE 2018-4001). Washington, DC: National Center for Education Evaluation and Regional Assistance, Institute of Education Sciences, U.S. Department of Education. https://eric.ed.gov/?id=ED578873"
     author: Garet, M.S., Wayne, A.J., Brown, S., Rickles, J., Song, M., and Manzeske, D.
     q: 3
     i: "?"
     kind: causal
     rigour: 3
   - id: garet-2017-2
-    resource: "http://ies.ed.gov/ncee"
-    title: "Garet, M.S., Wayne, A.J., Brown, S., Rickles, J., Song, M., and Manzeske, D. (2017). The Impact of Providing Performance Feedback to Teachers and Principals (NCEE 2018-4001). Washington, DC: National Center for Education Evaluation and Regional Assistance, Institute of Education Sciences, U.S. Department of Education. http://ies.ed.gov/ncee"
+    resource: "https://eric.ed.gov/?id=ED578873"
+    title: "Garet, M.S., Wayne, A.J., Brown, S., Rickles, J., Song, M., and Manzeske, D. (2017). The Impact of Providing Performance Feedback to Teachers and Principals (NCEE 2018-4001). Washington, DC: National Center for Education Evaluation and Regional Assistance, Institute of Education Sciences, U.S. Department of Education. https://eric.ed.gov/?id=ED578873"
     author: Garet, M.S., Wayne, A.J., Brown, S., Rickles, J., Song, M., and Manzeske, D.
     q: 3
     i: "?"
@@ -42,7 +42,7 @@ sources:
 
 ### Garet 2017
 
-Garet, M.S., Wayne, A.J., Brown, S., Rickles, J., Song, M., and Manzeske, D. (2017). The Impact of Providing Performance Feedback to Teachers and Principals (NCEE 2018-4001). Washington, DC: National Center for Education Evaluation and Regional Assistance, Institute of Education Sciences, U.S. Department of Education. http://ies.ed.gov/ncee
+Garet, M.S., Wayne, A.J., Brown, S., Rickles, J., Song, M., and Manzeske, D. (2017). The Impact of Providing Performance Feedback to Teachers and Principals (NCEE 2018-4001). Washington, DC: National Center for Education Evaluation and Regional Assistance, Institute of Education Sciences, U.S. Department of Education. https://eric.ed.gov/?id=ED578873
 
 `q3 · i?` · `causal · r3`
 
@@ -52,7 +52,7 @@ Student achievement impact analysis in the randomized experiment covering grades
 
 ### Garet 2017 (2)
 
-Garet, M.S., Wayne, A.J., Brown, S., Rickles, J., Song, M., and Manzeske, D. (2017). The Impact of Providing Performance Feedback to Teachers and Principals (NCEE 2018-4001). Washington, DC: National Center for Education Evaluation and Regional Assistance, Institute of Education Sciences, U.S. Department of Education. http://ies.ed.gov/ncee
+Garet, M.S., Wayne, A.J., Brown, S., Rickles, J., Song, M., and Manzeske, D. (2017). The Impact of Providing Performance Feedback to Teachers and Principals (NCEE 2018-4001). Washington, DC: National Center for Education Evaluation and Regional Assistance, Institute of Education Sciences, U.S. Department of Education. https://eric.ed.gov/?id=ED578873
 
 `q3 · i?` · `causal · r2`
 

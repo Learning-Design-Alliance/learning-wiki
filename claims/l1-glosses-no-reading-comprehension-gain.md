@@ -50,7 +50,7 @@ Reading comprehension posttest (5 multiple-choice items) for the combined 135 pa
 - [All three L1 gloss conditions significantly improve immediate vocabulary recall over a no-gloss control in EFL reading](l1-glosses-improve-immediate-vocabulary-recall.md) — related
 - [Learners hold positive attitudes toward glosses, but whether they can judge which gloss type works best was not established](gloss-perceptions-mismatch-performance.md) — related
 - [Multimedia glosses improve EFL students' immediate vocabulary acquisition relative to reading the same texts without glosses](multimedia-glosses-improve-efl-vocabulary-acquisition.md) — related
-- [Proficiency moderates gloss effects: vocabulary benefits appear at Levels 2 and 3 but not Levels 1 and 4](proficiency-moderates-gloss-vocabulary-effects.md) — related
+- [In one study, the vocabulary benefits of glosses appeared at proficiency Levels 2 and 3 but not Levels 1 and 4](proficiency-moderates-gloss-vocabulary-effects.md) — related
 - [Multimedia glosses improve EFL students' vocabulary retention two weeks after treatment relative to no glosses](multimedia-glosses-improve-efl-vocabulary-retention.md) — related
 - [Vocabulary retention declines between immediate and first delayed recall, then rises slightly between the first and second delayed tests](vocabulary-forgetting-pattern-decline-then-rise.md) — related
 - [Experimental and control groups were equivalent in vocabulary before the glossing treatment](gloss-study-groups-equivalent-at-pretest.md) — related
@@ -58,6 +58,6 @@ Reading comprehension posttest (5 multiple-choice items) for the combined 135 pa
 - [All three gloss conditions, traditional and multimedia, outperformed no gloss on reading comprehension](all-gloss-conditions-beat-no-gloss.md) — reports the opposite
 - [L1 glossing produces a medium-to-large overall improvement in L2 reading comprehension (g = .68) across experimental and quasi-experimental studies](l1-glossing-overall-effect-size-068.md) — reports the opposite
 - [In Salem's (2006) CALL study, adding more gloss types beyond L1 textual glosses progressively lowered reading comprehension scores](salem-more-gloss-types-lower-scores.md) — related
-- [Multimedia glosses of all three types improved EFL learners' reading comprehension from pre-test to post-test](multimedia-glosses-improve-efl-reading-comprehension.md) — related
+- [EFL learners scored higher on reading passages when multimedia glosses were available than on the same passages without glosses earlier that day](multimedia-glosses-improve-efl-reading-comprehension.md) — related
 - [A one-way ANOVA reveals a statistically significant difference in reading comprehension among Saudi EFL students reading under four gloss conditions (L1, L2, combined L1 and L2, no gloss).](gloss-conditions-omnibus-anova-reading-comprehension.md) — reports the opposite
 - [Saudi EFL learners in glossed-text groups scored significantly higher on reading comprehension than learners in the no-gloss control group.](gloss-groups-outperform-no-gloss-saudi-efl.md) — reports the opposite

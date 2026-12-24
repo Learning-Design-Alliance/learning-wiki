@@ -49,8 +49,8 @@ Random-effects meta-analysis of 27 studies (2995 students; 1787 ECE, 1211 contro
 - [ECE improves theoretical knowledge, clinical practice performance and self-efficacy, with the largest effect on self-efficacy](ece-competency-domain-effects.md) — related
 - [All three ECE modalities show significant positive effects, with real clinical interactions showing the largest pooled effect](ece-types-subgroup-effects.md) — a narrower finding that bears on this claim
 - [Early clinical exposure is associated with higher empathy scores regardless of gender and academic year](ece-higher-empathy-scores.md) — related
-- [Early clinical exposure improves the clinical skills of medical students compared with traditional teaching](ece-improves-clinical-skills.md) — related
-- [Early clinical exposure increases medical knowledge test scores and motivates learning](ece-improves-knowledge-motivation.md) — related
+- [Medical students given early clinical exposure scored higher on clinical skills tests than traditionally taught students in two studies in India](ece-improves-clinical-skills.md) — related
+- [Medical students' knowledge test scores were higher after early clinical exposure than before it in one study, and students in several studies said it motivated their learning](ece-improves-knowledge-motivation.md) — related
 - [Early clinical exposure in undergraduate dental education shows evidence of effectiveness in knowledge, psychomotor skills, and affective domains](ece-dental-effectiveness-cognitive-psychomotor-affective.md) — related
 - [ECE reduces transition stress from preclinical to clinical training and supports smoother student transition](ece-reduces-transition-stress.md) — related
 - [Preclinical HVRS training significantly improves endodontic access cavity preparation scores on real patients](hvrs-training-improves-access-cavity-scores.md) — a narrower finding that bears on this claim

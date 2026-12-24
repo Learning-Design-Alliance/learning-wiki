@@ -17,7 +17,7 @@ sources:
 # Catalyse member projects with small-scale seed grants and skilled cross-disciplinary fellows
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (2 for, 1 against) · 3 studies (3 design), `q1` · 0 of 3 report an effect size · 3 claims rest on one study
+> **Evidence** · 2 claims (1 for, 1 against) · 2 studies (2 design), `q1` · 0 of 2 report an effect size · 2 claims rest on one study
 
 ## Description
 Twice-yearly competitions award project-support prizes of £500-1000, with a permissive success criterion of whether the idea is exciting and feasible; the authors discovered promising ideas also arose in pure-research projects after initially preferencing commercial outcomes. Highly skilled cross-disciplinary fellows give technical and project advice, support spaces, deliver courses and events, and test new protocols and technologies.
@@ -38,7 +38,6 @@ Twice-yearly competitions award project-support prizes of £500-1000, with a per
 
 ## Claims
 
-- [The authors' mentored projects show high competition placement rates and frequent publication](../claims/mentored-science-project-outcome-rates.md) [+W]
 - [A Best Project competition across simulation methods proved impractical because fair competition across unequal methods is difficult to design](../claims/best-project-competition-impractical.md) [-W]
 - [Students won multiple OTDK prizes in 2019 and 2021, with more first places in 2021](../claims/konkoly-students-otdk-prizes.md) [+W]
 

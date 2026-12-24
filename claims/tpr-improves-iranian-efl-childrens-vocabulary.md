@@ -1,18 +1,18 @@
 ---
 type: claim
-title: "TPR instruction significantly improves EFL young learners' L2 vocabulary knowledge from pretest to posttest"
-description: "TPR instruction significantly improves EFL young learners' L2 vocabulary knowledge from pretest to posttest"
+title: "Iranian EFL children's vocabulary scores rose from pretest to posttest over 12 weeks of TPR instruction, and by more than under the direct method"
+description: "Iranian EFL children's vocabulary scores rose from pretest to posttest over 12 weeks of TPR instruction, and by more than under the direct method"
 id: tpr-improves-iranian-efl-childrens-vocabulary
 status: review
 generated:
   by: "process:wiki-ingest"
   at: 2026-11-02
 evidence_strength: moderate
-newest_evidence: 2015
+newest_evidence: 2016
 sources:
-  - id: naeini-and-shahrokhi-2016
-    resource: "http://dx.doi.org/10.7575/aiac.alls.v.7n.1p.60"
-    title: "Nazgol Nekoui Naeini, Mohsen Shahrokhi. (2015). Relationship between Gender and Vocabulary Teaching Methodology among Iranian EFL Children: A Comparison of TPR and Direct Method. Advances in Language and Literary Studies 7(1). http://dx.doi.org/10.7575/aiac.alls.v.7n.1p.60"
+  - id: nazgol-nekoui-naeini-2016
+    resource: "https://doi.org/10.7575/aiac.alls.v.7n.1p.60"
+    title: "Nazgol Nekoui Naeini, Mohsen Shahrokhi. (2016). Relationship between Gender and Vocabulary Teaching Methodology among Iranian EFL Children: A Comparison of TPR and Direct Method. Advances in Language and Literary Studies 7(1). https://doi.org/10.7575/aiac.alls.v.7n.1p.60"
     author: Nazgol Nekoui Naeini, Mohsen Shahrokhi
     q: 2
     i: "?"
@@ -20,24 +20,24 @@ sources:
     rigour: 1
 ---
 
-# TPR instruction significantly improves EFL young learners' L2 vocabulary knowledge from pretest to posttest
+# Iranian EFL children's vocabulary scores rose from pretest to posttest over 12 weeks of TPR instruction, and by more than under the direct method
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` EFL learners' vocabulary scores in the TPR group increased significantly from pretest to posttest. [→ Naeini and Shahrokhi 2016](#naeini-and-shahrokhi-2016)
+`q2 i?` EFL learners' vocabulary scores in the TPR group increased significantly from pretest to posttest, and their adjusted posttest scores were higher than those of a direct-method group. [→ Nazgol Nekoui Naeini 2016](#nazgol-nekoui-naeini-2016)
 
 ## Evidence
 
-### Naeini and Shahrokhi 2016
+### Nazgol Nekoui Naeini 2016
 
-Nazgol Nekoui Naeini, Mohsen Shahrokhi. (2015). Relationship between Gender and Vocabulary Teaching Methodology among Iranian EFL Children: A Comparison of TPR and Direct Method. Advances in Language and Literary Studies 7(1). http://dx.doi.org/10.7575/aiac.alls.v.7n.1p.60
+Nazgol Nekoui Naeini, Mohsen Shahrokhi. (2016). Relationship between Gender and Vocabulary Teaching Methodology among Iranian EFL Children: A Comparison of TPR and Direct Method. Advances in Language and Literary Studies 7(1). https://doi.org/10.7575/aiac.alls.v.7n.1p.60
 
 `q2 · i?` · `causal · r1`
 
-Paired samples t-test on pretest and posttest scores of the 20-student TPR group in a quasi-experimental study; Table 1 reports pretest M = 10.10 and posttest M = 15.30 (SD = 2.732 and 2.203). The article reports a statistically significant increase, "statistically significant ( P < .05) for the TPR group".
+Paired samples t-test on pretest and posttest scores of the 20-student TPR group in a quasi-experimental study; Table 1 reports pretest M = 10.10 and posttest M = 15.30 (SD = 2.732 and 2.203). The article reports a statistically significant increase, "statistically significant ( P < .05) for the TPR group". The 20-student direct-method group also rose, from 8.10 to 11.10; adjusted for pretest, the posttest means were 14.65 (TPR) and 11.75 (direct method), F = 17.71, p < .001. The article does not say how students were divided into the two groups.
 
 > "The results of the paired sample t-test in Table 4.2 reveal that the differences between pretest and posttest scores are statistically significant ( P < .05) for the TPR group."
 

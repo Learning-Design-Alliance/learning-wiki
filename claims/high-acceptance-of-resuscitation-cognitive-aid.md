@@ -46,4 +46,4 @@ Secondary outcome: a 12-statement, 5-point Likert questionnaire completed by par
 
 ## Related Claims
 - [Using the Emergency Protocols Handbook during simulated resuscitation crises significantly reduced team error rates, with an estimated relative reduction of 54.0%](cognitive-aid-handbook-halves-resuscitation-error-rates.md) — related
-- [Students and teachers respond favorably to embedded aids: approximately 90% of students reported no difficulty understanding or using the aids, and over 75% wanted similar aids throughout the book.](embedded-aids-are-acceptable-to-students-and-teachers.md) — related
+- [Tenth graders found embedded text aids easy to use and rated summaries, vocabulary help and notes highly, but gave low ratings to cloze-like deletions and research ideas](embedded-aids-are-acceptable-to-students-and-teachers.md) — related

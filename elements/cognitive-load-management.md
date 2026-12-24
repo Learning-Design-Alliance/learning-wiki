@@ -13,7 +13,7 @@ generated:
 # Cognitive Load Management
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 12 claims (10 for, 1 mixed, 1 against) · 17 studies (5 causal, 5 quant-synthesis, 3 review, 1 associational, 1 qualitative, 1 design, 1 theoretical), `q2`–`q4` · 5 of 17 report an effect size · 7 claims rest on one study
+> **Evidence** · 12 claims (10 for, 1 mixed, 1 against) · 21 studies (9 causal, 5 quant-synthesis, 3 review, 1 associational, 1 qualitative, 1 design, 1 theoretical), `q2`–`q4` · 7 of 21 report an effect size · 5 claims rest on one study
 
 ## Description
 Cognitive load management is the element in which instruction is designed to reduce unnecessary processing and preserve effort for learning-relevant work.

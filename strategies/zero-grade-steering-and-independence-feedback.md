@@ -42,7 +42,7 @@ For the student exclusively focused on getting the right result, the article sta
 ## Claims
 
 - [Doubling the number of Participation Grades relaxes the fairness constraint on their allowable uncertainty (numerical curves, Fig. 1)](../claims/more-participation-grades-relax-constraint.md) [+W]
-- [A fairness criterion on the weight and number of Participation Grades keeps their volatility from affecting the reliability of the final laboratory grade (analytical derivation)](../claims/performance-grade-fairness-criterion.md) [+W]
+- [A derivation shows that a lab participation grade worth 5 to 10% of the total, given at least as often as ordinary grades, can fluctuate widely without affecting the reliability of the final grade](../claims/performance-grade-fairness-criterion.md) [+W]
 
 ## Related Strategies
 

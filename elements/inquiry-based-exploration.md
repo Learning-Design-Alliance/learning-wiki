@@ -13,7 +13,7 @@ generated:
 # Inquiry-Based Exploration
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 19 claims (11 for, 6 mixed, 2 against) · 24 studies (7 causal, 7 review, 5 quant-synthesis, 3 associational, 1 qualitative, 1 theoretical), `q1`–`q4` · 7 of 24 report an effect size · 15 claims rest on one study
+> **Evidence** · 19 claims (11 for, 6 mixed, 2 against) · 28 studies (9 causal, 7 quant-synthesis, 7 review, 3 associational, 1 qualitative, 1 theoretical), `q1`–`q4` · 11 of 28 report an effect size · 13 claims rest on one study
 
 ## Description
 Inquiry-based exploration places learners in front of an open-ended problem, question, or phenomenon and asks them to investigate it — gathering information, forming hypotheses, testing ideas, and generating solutions — rather than first receiving a fully worked explanation. The instructor's role shifts from transmitter to designer of the problem and facilitator of the investigation.
@@ -58,7 +58,7 @@ Inquiry can build deep conceptual understanding and durable engagement because l
 - [Open-ended tasks produce higher AI literacy performance than structured tasks](../claims/oet-outperforms-stt-ai-literacy-performance.md) [+M]
 - [The study's findings suggest AI-supported inquiry-based learning mainly supports creativity and affective development, with limited effect on problem-solving skills](../claims/ai-ibi-mainly-supports-creativity-and-affect.md) [-W]
 - [ChatGPT use in STEAM IBL is reported to enhance learner outcomes including motivation, critical thinking, engagement, and problem-solving](../claims/chatgpt-steam-ibl-learner-advantages.md) [+W]
-- [Learners have a strong natural tendency to induce a rationale from discovered relations, which can evoke erroneous hypotheses about undiscovered relations and reduce inquiry success](../claims/natural-tendency-to-induce-rationale-evokes-error-prone-hypotheses.md) [-W]
+- [Experimenters' informal observations suggest that learners tend to infer a rationale from relations they have discovered, which can lead to wrong hypotheses about relations not yet discovered](../claims/natural-tendency-to-induce-rationale-evokes-error-prone-hypotheses.md) [-W]
 - [Open-ended tasks are associated with higher disciplinary engagement in the same observation interval](../claims/open-ended-tasks-higher-disciplinary-engagement.md) [+W]
 - [In open-ended constructivist activities, task success or failure is not a reliable indicator of learning, so learner models based only on performance risk misjudging learners](../claims/performance-not-indicator-learning-open-ended.md) [~W]
 - [Task type did not affect time on task, number of unique experiments, duplicated experiments, or percentage of unspecified hypotheses](../claims/task-type-no-effect-time-and-experiment-counts.md) [~W]

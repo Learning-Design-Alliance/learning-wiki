@@ -45,5 +45,5 @@ The editorial's connection-to-practice section reports this conclusion, attribut
 
 
 ## Related Claims
-- [The editorial reports that successful collaborative making teams resolved coordination challenges through intertwined social-discursive and materially mediated processes](making-team-success-coordination-entanglement.md) — a narrower finding that bears on this claim
+- [In seventh-grade teams' collaborative making, talk and work with materials were intertwined, an editorial reports of a qualitative study](making-team-success-coordination-entanglement.md) — a narrower finding that bears on this claim
 - [Education research has had negligible impact on educational practice, a pattern confirmed across multiple reviews](negligible-impact-education-research-practice.md) — related

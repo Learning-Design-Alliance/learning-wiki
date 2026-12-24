@@ -49,6 +49,5 @@ The review's analysis of the University of Ghana reports "covering 80% of distan
 - [A learning management system is implemented in two of the three reviewed Ghanaian universities](lms-two-of-three-ghanaian-universities.md) — related
 - [KNUST conducts almost 90% of classroom activity via virtual classroom without a learning management system](knust-90-percent-virtual-classroom-no-lms.md) — related
 - [Physiotherapy students prefer a combination of online e-learning and lecture-style learning formats for chronic disease management](physiotherapy-students-prefer-blended-e-learning-lecture-formats.md) — related
-- [Interns in the flipped classroom group report high acceptance of online pre-class videos and offline interactive sessions](fc-questionnaire-high-acceptance-interns.md) — related
 - [UPSA's blended learning program for postgraduate Business Administration achieves 70% online learning activity in five-week course models](upsa-70-percent-online-postgraduate.md) — related
 - [Blended learning via the Moodle learning management system is the most widely used mode of web-based distance education in higher education](blended-learning-moodle-most-used-higher-education.md) — related

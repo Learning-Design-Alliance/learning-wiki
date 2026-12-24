@@ -52,4 +52,4 @@ Inter-rater reliability analysis using Pearson's correlation and Cohen's kappa b
 - [Blinded grading of simulator videos using a standardized grading system showed high inter-rater reliability](standardized-grading-high-inter-rater-reliability-icc-0862.md) — related
 - [Blind OSATS global rating scoring of simulator sessions showed high interrater agreement between two expert observers](osats-high-interrater-agreement-bg-pdt-simulator.md) — related
 - [Onsite and blinded expert OSATS ratings show high inter-rater reliability for the simulation assessments](osats-onsite-blinded-rater-agreement-high.md) — related
-- [Agreement between software-generated and expert-assigned performance scores was moderate to poor, limiting the system's concurrent validity](software-expert-score-agreement-poor.md) — related
+- [In a haptic dental implant simulator, software-generated scores agreed only moderately to poorly with scores from an expert's rubric, so automated scores need expert oversight](software-expert-score-agreement-poor.md) — related

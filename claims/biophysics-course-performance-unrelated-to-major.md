@@ -49,4 +49,3 @@ Comparison of final percentage scores by declared major from Table I (2008–201
 - [In Biology, elementary education majors earned grades similar to STEM majors, lower than business majors, and higher than all other major types](eled-biology-grades-similar-to-stem.md) — related
 - [In Physical Science, elementary education majors earned lower grades than business and STEM majors but higher grades than all other major types](eled-physical-science-grades-lower-than-stem.md) — related
 - [Mean course grades differ significantly across the six general education courses, with the lowest means in History and Statistics and the highest in Biology, Humanities, and Physical Science](gen-ed-course-mean-grades-differ-six-courses.md) — related
-- [Second-year students rate a co-taught interdisciplinary biophysics course highly, with 91% positive overall ratings over six years](current-topics-biophysics-high-student-satisfaction.md) — related

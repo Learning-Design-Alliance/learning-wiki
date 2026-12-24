@@ -45,11 +45,11 @@ Qualitative transcript analysis (RQ4). Illustrative cases include student D poin
 
 
 ## Related Claims
-- [Structured GenAI scaffolding training raises sophomore STEM students' posttest CSEM electromagnetism scores over problem-solving training (d = 0.81)](genai-scaffolding-training-improves-revision-performance.md) — related
+- [Structured GenAI scaffolding training raises sophomore STEM students' scores on electromagnetism answers revised with AI help, compared with problem-solving training (d = 0.81)](genai-scaffolding-training-improves-revision-performance.md) — related
 - [Reviewed literature reports risks of overreliance, AI errors in complex tasks, and students' uncritical acceptance of AI-generated outputs](ai-math-risks-overreliance-errors-uncritical-trust.md) — a broader claim this one bears on
 - [Problem-solving-prepared students often accepted the AI solution uncritically or critiqued it based on their own misconceptions](problem-solving-preparation-yields-uncritical-or-misconception-based-critiques.md) — related
 - [Low comment rewriting does not imply a smooth process: students describe the main effort as verifying generated code rather than revising prompts](verification-burden-shifts-work-from-rewriting-to-reviewing.md) — related
 - [MLLMs show recurring failures in fine-grained quantitative estimation, often identifying the encoding and measurement strategy but misestimating precise values](mllm-fine-grained-quantitative-misestimation-scivis.md) — related
 - [MAPS-guided critique preparation led students to identify more expert-aligned weaknesses in an AI solution than independent problem-solving preparation](maps-guided-critique-supports-expert-aligned-evaluation-of-ai-solutions.md) — a narrower finding that bears on this claim
-- [Using the given criteria, students identified deficiencies in ChatGPT’s answers on clarity, correctness, appropriateness, and precision for a grade-7 energy-and-power task](criteria-reveal-chatgpt-didactic-deficiencies.md) — a narrower finding that bears on this claim
+- [Prospective physics teachers given four criteria criticised ChatGPT’s answers to a grade-7 energy-and-power planning task for lacking clarity, correctness, appropriateness, and precision](criteria-reveal-chatgpt-didactic-deficiencies.md) — a narrower finding that bears on this claim
 - [GenAI services can be used to verify the quality of generated isomorphic problems, identifying and correcting erroneous items](genai-verification-of-generated-item-quality.md) — related

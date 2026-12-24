@@ -17,7 +17,7 @@ sources:
 # ISLE (Investigative Science Learning Environment): inquiry organized around observational, testing and application experiments
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (1 for, 1 against) · 1 study (1 qualitative), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (1 for, 1 against) · 1 study (1 qualitative), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 ISLE is an approach to physics teaching in which students build and test physics knowledge the way physicists do, starting from phenomena they observe with their own eyes and hands. It is organized around three kinds of experiment: observational experiments where students look for patterns and propose multiple explanations; testing experiments where each explanation is put at risk in hypothetico-deductive form, aiming to falsify; and application experiments where the surviving model solves a practical problem. In this study, the laboratory session on statics of fluids followed the ISLE sequence, with the AI facilitator configured to follow it. It rests on four foundations: the epistemology of physics, findings of cognitive science, theories of learning communities, and universal design.
@@ -38,8 +38,8 @@ ISLE is an approach to physics teaching in which students build and test physics
 - thinking scientifically through observation, testing and application experiments
 
 ### Claims
-- [Ai Gem Scaffolds Isle Epistemic Core](../claims/ai-gem-scaffolds-isle-epistemic-core.md) [+M]
-- [Ai Facilitation Fragile Invents Data](../claims/ai-facilitation-fragile-invents-data.md) [-M]
+- [Ai Gem Scaffolds Isle Epistemic Core](../claims/ai-gem-scaffolds-isle-epistemic-core.md) [+W]
+- [Ai Facilitation Fragile Invents Data](../claims/ai-facilitation-fragile-invents-data.md) [-W]
 
 ## Patterns Used
 - [Modeling Cycle](../patterns/modeling-cycle.md): students construct explanatory models from observed phenomena, derive predictions, test them with experiments that put the models at risk, and revise until discrepancies resolve before applying the surviving model

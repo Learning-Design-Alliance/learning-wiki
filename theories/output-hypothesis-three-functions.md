@@ -17,7 +17,7 @@ sources:
 # Swain's output hypothesis with three functions of output in second-language acquisition
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 5 claims (5 for) · 2 studies (1 review, 1 qualitative), `q2` · 0 of 2 report an effect size · 5 claims rest on one study
+> **Evidence** · 5 claims (5 for) · 2 studies (1 review, 1 qualitative), `q1`–`q2` · 0 of 2 report an effect size · 5 claims rest on one study
 
 ## Description
 The article's theoretical framework presents Swain's output hypothesis, which assigns production of language a significant role in second-language acquisition alongside comprehensible input. It identifies three functions: a hypothesis-testing function, a metalinguistic function, and the noticing/triggering function, in which "learners may notice a gap between what they want to say and what they can say". The study tests the third function in EFL writing.
@@ -41,8 +41,8 @@ The article's theoretical framework presents Swain's output hypothesis, which as
 - [Output Noticing Predominantly Lexical](../claims/output-noticing-predominantly-lexical.md) [+M]
 - [Rewriting Solves More Lexical Gaps](../claims/rewriting-solves-more-lexical-gaps.md) [+M]
 - [Comprehensible input alone is insufficient for acquisition of high levels of grammatical proficiency](../claims/comprehensible-input-insufficient-grammar-acquisition.md) [+W]
-- [Notetaking as a feedback tool facilitates resolution of lexical problems but leaves grammatical problems unresolved, suggesting reformulation as an alternative](../claims/notetaking-feedback-limits-grammar-resolution.md) [+W]
-- [Comparing original texts to model paragraphs prompted noticing that was again focused on lexical features](../claims/model-comparison-noticing-lexical.md) [+W]
+- [For one EFL learner, taking notes while comparing his writing with a model text resolved mostly lexical problems and left some grammatical ones unresolved](../claims/notetaking-feedback-limits-grammar-resolution.md) [+W]
+- [Comparing his own texts with model paragraphs led one EFL learner to notice mainly lexical features](../claims/model-comparison-noticing-lexical.md) [+W]
 
 ## Related Theories
 

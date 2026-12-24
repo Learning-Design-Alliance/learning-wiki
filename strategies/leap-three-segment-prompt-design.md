@@ -41,7 +41,7 @@ The article describes a systematic way to write prompts for LLM-based feedback b
 
 - [Feedback quality in LLM-generated lessons improved with three or more segments compared to one- or two-segment prompting](../claims/feedback-improves-three-or-more-segments.md) [+M]
 - [Task decomposition into three segments yields the highest-rated LLM-generated tutor training lessons, while single-step generation yields the lowest](../claims/three-segment-decomposition-highest-rated-llm-lessons.md) [+M]
-- [The highest decomposition level (five segments) performed slightly worse than the three-segment approach, suggesting non-monotonic benefits of decomposition](../claims/five-segment-decomposition-slightly-worse-than-three.md) [~M]
+- [LLM-generated tutor-training lessons built in five segments were rated slightly lower than those built in three segments, across only three lessons](../claims/five-segment-decomposition-slightly-worse-than-three.md) [~M]
 
 ## Related Strategies
 - Leap Llm Formative Feedback Platform

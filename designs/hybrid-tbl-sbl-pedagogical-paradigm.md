@@ -17,7 +17,7 @@ sources:
 # Hybrid TBL-SBL pedagogical paradigm for complex clinical education
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q1` · 1 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 The article proposes an integrated pedagogy that sequences team-based learning's knowledge-assurance steps (pre-class preparation, IRAT, TRAT, immediate feedback) with simulation-based learning's phases (pre-briefing, scenario, debriefing). The authors state its "primary contribution is the creation of an innovative hybrid pedagogical paradigm" for enhancing knowledge and confidence in infant dysphagia care, arguing TBL characteristics address shortcomings of SBL identified by Bae et al. at the pre-briefing, scenario and debriefing stages.
@@ -39,7 +39,7 @@ The article proposes an integrated pedagogy that sequences team-based learning's
 - collaborative clinical reasoning and shared decision-making
 
 ### Claims
-- [Tbl Sbl Clinic Knowledge Gain Whole Class](../claims/tbl-sbl-clinic-knowledge-gain-whole-class.md) [+M]
+- [Tbl Sbl Clinic Knowledge Gain Whole Class](../claims/tbl-sbl-clinic-knowledge-gain-whole-class.md) [+W]
 - [Tbl Sbl Clinic Confidence Gain Overall](../claims/tbl-sbl-clinic-confidence-gain-overall.md) [+M]
 
 ## Patterns Used

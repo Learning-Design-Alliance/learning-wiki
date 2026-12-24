@@ -47,7 +47,7 @@ Quasi-experimental study of two intact undergraduate EFL groups (28 experimental
 ## Related Claims
 - [On a delayed delayed-post-test covering all 30 items, the PBL group (mean 23.80) outperformed the control group (mean 17.15)](pbl-delayed-delayed-posttest-outperformance.md) — related
 - [PBL-taught Iranian EFL learners achieved significantly higher vocabulary recall (total post-test) than conventionally taught learners](pbl-improves-efl-vocabulary-recall.md) — related
-- [Authentic problem-based vocabulary tasks improve immediate vocabulary recall of intermediate Iranian EFL learners compared with conventional input-based tasks](pbl-tasks-improve-vocabulary-recall-efl.md) — related
+- [Intermediate Iranian EFL learners taught with authentic problem-based vocabulary tasks scored higher on an immediate vocabulary test than learners taught with conventional input-based tasks](pbl-tasks-improve-vocabulary-recall-efl.md) — related
 - [Experimental group significantly outperformed control group on post-test vocabulary learning strategies questionnaire total score](experimental-group-outperformed-control-vls-posttest.md) — related
 - [Experimental group significantly outperformed control group on post-test vocabulary test score](experimental-group-outperformed-control-vocabulary-posttest.md) — related
-- [Experimental-group students who received metacognitive strategy training outperformed control-group students on the post-training vocabulary test](metacognitive-training-vocabulary-posttest-gain.md) — related
+- [Chinese college students taught metacognitive as well as cognitive vocabulary strategies scored higher on a vocabulary post-test than a class taught cognitive strategies only](metacognitive-training-vocabulary-posttest-gain.md) — related

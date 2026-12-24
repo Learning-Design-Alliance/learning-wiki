@@ -38,7 +38,7 @@ Rakib, M. A. N., Akter, S., Sridhar, E. P., Biswas, S., Raihan, M. R., & Rahman,
 
 `q1 · i?` · `qualitative · r3`
 
-This is an authors' interpretation (type e) drawn from Theme 3 of the thematic analysis, where participants distinguished between helpful videos and MR visualization that did not always translate into problem-solving success.
+This is the authors' interpretation, not a tested result. The call for communication loops comes from Theme 2 of the thematic analysis, and the call to surface misconceptions from Theme 3, where participants distinguished between helpful videos and MR visualization that did not always translate into problem-solving success.
 
 > "These findings suggest that immersive learning tools should not only provide visual and interactive representations but also incorporate mechanisms to surface misconceptions and trac k where learners encounter difficulties, enabling instructors to adapt teaching and assessment accordingly."
 

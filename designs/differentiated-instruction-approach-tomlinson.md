@@ -17,7 +17,7 @@ sources:
 # Differentiated instruction as a pedagogical approach modifying content, process, products, and environment
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The article defines differentiated instruction as an approach in which "teachers modify the curriculum, teaching methods, resources, learning activities, and student outcomes to address the diverse needs of each student" (citing Bearne, 1996; Tomlinson, 1999). It is a pedagogical rather than organizational approach, adjusting teaching content, progress, and evaluation to individual differences. Differentiated classrooms are characterized as learner-centered, knowledge-centered, assessment-centered, and community-centered. The study applies this framework by grouping students heterogeneously and varying activities.
@@ -40,7 +40,7 @@ The article defines differentiated instruction as an approach in which "teachers
 
 ### Claims
 
-- [Educators' adaptations of the modified Hero Elementary resources, including accommodations and modifications, provided students with greater access to the virtual learning content](../claims/educator-adaptations-greater-access-virtual-content.md) [+W]
+- [Educators running a virtual science programme adapted its activities to their students' capacities, which the authors suggest gave students greater access to the content](../claims/educator-adaptations-greater-access-virtual-content.md) [+W]
 
 ## Related Designs
 

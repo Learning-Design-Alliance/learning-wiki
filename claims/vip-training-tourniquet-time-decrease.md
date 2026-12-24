@@ -48,5 +48,5 @@ Continuous secondary outcome in the same single-arm VIP cohort, analyzed with a 
 - [Successful tourniquet application among high school teachers rose from 68% before to 96% after VIP skills training](vip-training-tourniquet-success-68-to-96-percent.md) — related
 - [Inadequate tightness, the primary tourniquet failure reason, decreased from 18% to 2% after VIP training](vip-training-tourniquet-failure-reasons-decreased.md) — related
 - [Correct direct pressure application rose from 56% before to 100% after VIP skills training](vip-training-direct-pressure-56-to-100-percent.md) — related
-- [Three-hour simulation-based tourniquet training significantly improves medical interns' knowledge, skills, attitudes, self-confidence and self-efficacy](simulation-tourniquet-training-improves-intern-outcomes.md) — related
+- [Medical interns' tourniquet knowledge and checklist-scored skills, and their self-rated attitudes, self-confidence and self-efficacy, rose after a three-hour simulation-based training](simulation-tourniquet-training-improves-intern-outcomes.md) — related
 - [Junctional tourniquet skill scores rose from 1.7 ± 2.1 to 10.8 ± 0.9 and were 10.4 ± 1.0 at two-month follow-up in one single-group pre-post study](junctional-tourniquet-skill-retention-two-months.md) — related

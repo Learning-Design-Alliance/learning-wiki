@@ -47,7 +47,7 @@ Machine-coded free-text workflow responses (pre n=100, post n=99) from the adjud
 ## Related Claims
 - [Within a single LLM session, students' help-seeking shifts toward answer- and verification-seeking while explicit self-regulation modestly increases](within-session-hs-shifts-toward-closure-srl-increases.md) — related
 - [Participants used the Flowcode LLM across all stages of their design process, most frequently asking for code explanations](llm-use-across-design-stages.md) — related
-- [Student dialogue prompted educators to reconstruct teaching beliefs about assessment, debugging instruction, and active learning](reconstructed-teaching-beliefs-llm-era.md) — related
+- [Dialogue with a student prompted two programming educators to rethink assessment, debugging instruction, and active learning](reconstructed-teaching-beliefs-llm-era.md) — related
 - [Student appraisals became more critical over the semester, with actionable-support themes falling from 67% to 43%](ai-feedback-appraisals-shift-negative-over-semester.md) — related
 - [Students' reported checking of AI output did not rise uniformly with their reported use: descriptions of only minimal or conditional verification more than doubled (5 to 12) over the semester](verification-lagged-rising-ai-use.md) — related
 - [Students describe concrete verification behaviors for GenAI explanations, treating evaluation as an iterative filter rather than a single accept-or-reject judgment](iterative-verification-of-genai-explanations.md) — related

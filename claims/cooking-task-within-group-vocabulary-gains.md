@@ -12,15 +12,15 @@ newest_evidence: 2012
 sources:
   - id: nor-fadzlinda-ishak-and-paul-seedhouse-2012
     resource: "https://doi.org/10.14705/rpnet.2012.000041"
-    title: "Nor Fadzlinda Ishak and Paul Seedhouse. (2012). Interactive Digital Kitchen: The impact on Language learning. EUROCALL Conference, Gothenburg, Sweden, Proceedings. https://digitalinstitute.ncl.ac.uk/ilablearn/kitchen [doi:10.14705/rpnet.2012.000041](https://doi.org/10.14705/rpnet.2012.000041)"
+    title: "Nor Fadzlinda Ishak and Paul Seedhouse. (2012). Interactive Digital Kitchen: The impact on Language learning. EUROCALL Conference, Gothenburg, Sweden, Proceedings. https://eric.ed.gov/?id=ED574910 [doi:10.14705/rpnet.2012.000041](https://doi.org/10.14705/rpnet.2012.000041)"
     author: Nor Fadzlinda Ishak and Paul Seedhouse
     q: 3
     i: "?"
     kind: causal
     rigour: 1
   - id: nor-fadzlinda-ishak-and-paul-seedhouse-2012-2
-    resource: "https://digitalinstitute.ncl.ac.uk/ilablearn/kitchen"
-    title: "Nor Fadzlinda Ishak and Paul Seedhouse. (2012). Interactive Digital Kitchen: The impact on Language learning. EUROCALL Conference, Gothenburg, Sweden, Proceedings. https://digitalinstitute.ncl.ac.uk/ilablearn/kitchen"
+    resource: "https://eric.ed.gov/?id=ED574910"
+    title: "Nor Fadzlinda Ishak and Paul Seedhouse. (2012). Interactive Digital Kitchen: The impact on Language learning. EUROCALL Conference, Gothenburg, Sweden, Proceedings. https://eric.ed.gov/?id=ED574910"
     author: Nor Fadzlinda Ishak and Paul Seedhouse
     q: 3
     i: "?"
@@ -42,7 +42,7 @@ sources:
 
 ### Nor Fadzlinda Ishak and Paul Seedhouse 2012
 
-Nor Fadzlinda Ishak and Paul Seedhouse. (2012). Interactive Digital Kitchen: The impact on Language learning. EUROCALL Conference, Gothenburg, Sweden, Proceedings. https://digitalinstitute.ncl.ac.uk/ilablearn/kitchen [doi:10.14705/rpnet.2012.000041](https://doi.org/10.14705/rpnet.2012.000041)
+Nor Fadzlinda Ishak and Paul Seedhouse. (2012). Interactive Digital Kitchen: The impact on Language learning. EUROCALL Conference, Gothenburg, Sweden, Proceedings. https://eric.ed.gov/?id=ED574910 [doi:10.14705/rpnet.2012.000041](https://doi.org/10.14705/rpnet.2012.000041)
 
 `q3 · i?` · `causal · r1`
 
@@ -52,7 +52,7 @@ Within-group paired t-test on the experimental group's pre- and post-test scores
 
 ### Nor Fadzlinda Ishak and Paul Seedhouse 2012 (2)
 
-Nor Fadzlinda Ishak and Paul Seedhouse. (2012). Interactive Digital Kitchen: The impact on Language learning. EUROCALL Conference, Gothenburg, Sweden, Proceedings. https://digitalinstitute.ncl.ac.uk/ilablearn/kitchen
+Nor Fadzlinda Ishak and Paul Seedhouse. (2012). Interactive Digital Kitchen: The impact on Language learning. EUROCALL Conference, Gothenburg, Sweden, Proceedings. https://eric.ed.gov/?id=ED574910
 
 `q3 · i?` · `causal · r1`
 
@@ -65,5 +65,5 @@ Within-group paired t-test on the control group's scores. The article notes "the
 
 ## Related Claims
 - [Intermediate EFL learners using the Digital Kitchen achieved significantly higher immediate post-test vocabulary gains than learners using a printed recipe in a normal kitchen](digital-kitchen-post-test-vocabulary-gains.md) — related
-- [Both groups lost a statistically significant number of learnt words between the immediate post-test and the delayed test ten days later](vocabulary-loss-delayed-post-test-both-groups.md) — related
+- [Learners in both a digital-kitchen group and an ordinary-kitchen group scored significantly lower on a vocabulary test ten days after a cooking lesson than immediately after it](vocabulary-loss-delayed-post-test-both-groups.md) — related
 - [On the delayed test ten days later, the control group's actual delayed score exceeded the experimental group's, although the authors conclude the experimental group acquired more lexical items](digital-kitchen-delayed-test-inconsistency.md) — related

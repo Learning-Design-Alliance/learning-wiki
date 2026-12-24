@@ -84,5 +84,5 @@ The review reports that training and monitoring efforts "have been largely succe
 
 
 ## Related Claims
-- [The GED essay is scored holistically on a six-point scale by two independent readers](ged-essay-holistic-six-point-two-readers.md) — related
+- [The 1988 GED essay was to be scored holistically on a six-point scale by two independent readers, with a third when their scores differed by more than one point](ged-essay-holistic-six-point-two-readers.md) — related
 - [AEEGS scores show high absolute agreement with 12 human expert raters' scores on mathematical Economics essay items (average-measures ICC = 0.863)](aeegs-high-agreement-human-raters-icc-0863.md) — related

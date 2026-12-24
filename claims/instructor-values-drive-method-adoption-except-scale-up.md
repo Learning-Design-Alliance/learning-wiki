@@ -65,6 +65,6 @@ Interview coding of reasons for method use among the four SCALE-UP users (Fig. 5
 
 ## Related Claims
 - [All interviewed implementers received at least one form of implementation support, with community support and instructor agency the most commonly reported across methods](implementation-supports-community-and-agency-most-common.md) — related
-- [Method-specific training differs across named active learning methods: no SCALE-UP users had formal professional development, while all ISLE users trained through direct engagement with multiple training forms](method-specific-training-varies-scale-up-isle.md) — related
+- [In interviews with physics instructors, none of the four SCALE-UP users had formal professional development in the method, while all five ISLE users had learned it by direct engagement and at least one other form of training](method-specific-training-varies-scale-up-isle.md) — related
 - [Instruction type is not significantly related to the named active learning method (ISLE, Peer Instruction, Tutorials, or SCALE-UP)](instruction-type-not-related-to-named-method.md) — related
 - [Instructors first learn about named active learning methods most often through direct engagement and professional development, with the dominant avenue differing by method](initial-exposure-pathways-vary-by-method.md) — related

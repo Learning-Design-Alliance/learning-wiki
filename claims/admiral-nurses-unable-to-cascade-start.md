@@ -64,5 +64,5 @@ Authors' Discussion interpretation of the interview findings: for admiral nurses
 
 
 ## Related Claims
-- [Train-the-trainer workshops reached 134 clinical psychologists and 39 admiral nurses, and survey respondents cascaded START to 75 staff and 136 carers](start-train-the-trainer-cascade-reach.md) — related
+- [After train-the-trainer workshops in START for 173 clinicians, 40 answered the one-year follow-up survey and 16 of them had trained colleagues](start-train-the-trainer-cascade-reach.md) — related
 - [In three areas where attendees had trained colleagues no carers received START, with set-up time, staffing shortfalls and competing service priorities cited as barriers](start-implementation-barriers-time-and-resources.md) — related

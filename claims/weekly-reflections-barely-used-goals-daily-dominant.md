@@ -45,6 +45,6 @@ Descriptive analysis of log data from 15 students: "All students used learning g
 
 
 ## Related Claims
-- [Smartphone-based reflection app lowered practical barriers to structural reflection and decreased the mental burden of self-regulated learning for nursing students on clinical placement](reflection-app-lowers-barriers-structural-reflection-nursing-placement.md) — related
+- [Nursing students on clinical placement said a smartphone reflection app made regular reflection easier and lowered their mental workload](reflection-app-lowers-barriers-structural-reflection-nursing-placement.md) — related
 - [SEC-focused app use was limited (7 of 15 students) but involved students used the app longer and reported greater benefits](sec-focused-use-limited-but-longer-and-greater-benefit.md) — related
 - [Actual app use was sporadic and short — about once per week for 10–15 minutes, roughly 120 minutes total — which the authors say cannot explain the significant difference between groups](busuu-low-usage-cannot-explain-gains.md) — related

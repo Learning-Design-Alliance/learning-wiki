@@ -45,7 +45,7 @@ Descriptive result from the cross-sectional survey of 850 health science student
 
 
 ## Related Claims
-- [PBL students are more likely to be academically satisfied with their type of curriculum than LBL students in Ethiopian health science colleges](pbl-students-more-likely-academically-satisfied-curriculum-ethiopia.md) — reports the opposite
+- [Health science students in a problem-based curriculum had higher adjusted odds of being academically satisfied than those in a lecture-based one, though the raw rates were nearly equal](pbl-students-more-likely-academically-satisfied-curriculum-ethiopia.md) — reports the opposite
 - [PBL raises student satisfaction and learning interest, and both correlate positively with final overall academic performance](pbl-satisfaction-interest-correlate-performance.md) — reports the opposite
 - [Students report higher class satisfaction with CBL than with LBL (RR = 1.63)](cbl-higher-class-satisfaction-than-lbl.md) — related
 - [IWCL+CBL students report higher satisfaction with the teaching model than LBL+CBL students](iwcl-cbl-higher-teaching-satisfaction.md) — related

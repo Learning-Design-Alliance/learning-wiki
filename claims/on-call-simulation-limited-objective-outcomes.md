@@ -10,10 +10,10 @@ generated:
 evidence_strength: weak
 newest_evidence: 2024
 sources:
-  - id: sebastian-p-2024
+  - id: priest-2024
     resource: "https://doi.org/10.1186/s12909-024-05495-y"
-    title: "Sebastian P, Wells L, Huszka H, Tovell N, Okorie M. (2024). Preparing clinicians for practice: effectiveness and design of on-call simulation. BMC Medical Education. https://doi.org/10.1186/s12909-024-05495-y"
-    author: Sebastian P, Wells L, Huszka H, Tovell N, Okorie M.
+    title: "Priest, S., Wells, L., Huszka, H., Tovell, N., & Okorie, M. (2024). Preparing clinicians for practice: effectiveness and design of on-call simulation. BMC Medical Education, 24, 623. https://doi.org/10.1186/s12909-024-05495-y"
+    author: "Priest, S., Wells, L., Huszka, H., Tovell, N., & Okorie, M."
     q: 2
     i: "?"
     kind: review
@@ -27,13 +27,13 @@ sources:
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Only three reviewed publications reported improvements in participant performance assessments, none examined patient-related outcomes, and only one introduced an objective scoring system. [→ Sebastian P 2024](#sebastian-p-2024)
+`q2 i?` Only three reviewed publications reported improvements in participant performance assessments, none examined patient-related outcomes, and only one introduced an objective scoring system. [→ Priest 2024](#priest-2024)
 
 ## Evidence
 
-### Sebastian P 2024
+### Priest 2024
 
-Sebastian P, Wells L, Huszka H, Tovell N, Okorie M. (2024). Preparing clinicians for practice: effectiveness and design of on-call simulation. BMC Medical Education. https://doi.org/10.1186/s12909-024-05495-y
+Priest, S., Wells, L., Huszka, H., Tovell, N., & Okorie, M. (2024). Preparing clinicians for practice: effectiveness and design of on-call simulation. BMC Medical Education, 24, 623. https://doi.org/10.1186/s12909-024-05495-y
 
 `q2 · i?` · `review · r2`
 

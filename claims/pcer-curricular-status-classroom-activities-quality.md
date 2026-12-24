@@ -66,5 +66,5 @@ OLS regression analyses of PCER classroom processes on curricular status with te
 ## Related Claims
 - [In NCEDL, classrooms using a published curriculum scored higher on ECERS quality but showed no significant differences in math and literacy activities or CLASS subscales](ncedl-curricular-status-quality-null-activities.md) — related
 - [In NCEDL state fixed-effects models, children's math, literacy, and social skills did not differ by curricular status, though teachers reported fewer problem behaviors with a curriculum in use](ncedl-state-fe-child-outcomes-curricular-status.md) — related
-- [Across all five samples, whole-child curricular packages differed significantly in math activity quantity and classroom quality, but no package was a consistent top performer](package-anova-differences-no-top-performer.md) — related
+- [Classroom quality differed across preschool curricula in all five samples, and math activity in the four that measured it, but no package was a consistent top performer](package-anova-differences-no-top-performer.md) — related
 - [Currently available preschool quality measures may inadequately capture the instructional practices that foster school readiness skills](quality-measures-miss-instructional-practices.md) — related

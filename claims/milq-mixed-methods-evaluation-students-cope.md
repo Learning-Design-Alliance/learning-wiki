@@ -46,5 +46,5 @@ Overview of the evaluation program reported in Section 8: teaching experiments w
 
 ## Related Claims
 - [After the milq course, grade-13 high-school students reached a mean overall conception index of +55.8, significantly higher than first-year university physics students who had not yet attended quantum courses (+35.2, d = 0.97)](milq-students-outperform-university-comparison-group-conception-index.md) — related
-- [Qualitative interviews with 23 students support the survey results, indicating the digital tutor supported students' learning processes](qualitative-interviews-support-learning-support.md) — related
+- [In 23 interviews, students generally said the digital tutor supported their learning](qualitative-interviews-support-learning-support.md) — related
 - [In the milq evaluation, all four conception sub-indices (structure of the atom, determinism/indeterminism, quantum mechanical properties, uncertainty relation) differed significantly between high-school and comparison groups, with medium to large effect sizes](milq-subindices-medium-to-large-effect-sizes.md) — related

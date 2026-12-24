@@ -50,4 +50,4 @@ Author-stated disadvantage in the 'Poor social skills' section; presented as a c
 ## Related Claims
 - [The article claims the WeChat–PBL model increases learning enthusiasm and works for students with poor self-motivation](wechat-pbl-learning-enthusiasm.md) — related
 - [Teens with ASD are described as vulnerable to compulsive internet use that limits in-person social interaction](asd-teens-vulnerable-compulsive-internet-use.md) — related
-- [Representative learning design preserves perception-action coupling needed for real-world clinical skill](representative-learning-design-clinical.md) — related
+- [From an ecological perspective, clinical skill is best learned in settings that represent real practice, because practising isolated parts out of context breaks the link between perception and action](representative-learning-design-clinical.md) — related

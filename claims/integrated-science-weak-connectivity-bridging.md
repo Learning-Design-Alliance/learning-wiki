@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Integrated Science is weakly connected or disconnected from other science subjects, raising concerns it cannot fulfill its intended bridging role
-description: Integrated Science is weakly connected or disconnected from other science subjects, raising concerns it cannot fulfill its intended bridging role
+title: "In South Korea's 2022 curriculum, the achievement standards for Integrated Science connect weakly or not at all with those of earlier Science and high school physics subjects, so the subject may not bridge them as intended"
+description: "In South Korea's 2022 curriculum, the achievement standards for Integrated Science connect weakly or not at all with those of earlier Science and high school physics subjects, so the subject may not bridge them as intended"
 id: integrated-science-weak-connectivity-bridging
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Integrated Science is weakly connected or disconnected from other science subjects, raising concerns it cannot fulfill its intended bridging role
+# In South Korea's 2022 curriculum, the achievement standards for Integrated Science connect weakly or not at all with those of earlier Science and high school physics subjects, so the subject may not bridge them as intended
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q2`

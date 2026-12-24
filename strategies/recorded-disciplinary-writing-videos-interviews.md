@@ -40,7 +40,7 @@ This strategy moves discipline-specific writing instruction outside the classroo
 
 - [Students in blended composition sections reported using and perceiving a wider range of learning materials as helpful than F2F students](../claims/blended-composition-wider-learning-tool-range.md) [+W]
 - [Blended-section students reported somewhat greater confidence in genre-based writing skills, with one third rating their research-genre skills advanced versus one fifth of control students](../claims/blended-genre-skill-confidence-advanced.md) [+W]
-- [Student satisfaction remained high in the blended format, with teaching evaluation scores above the program average in both groups](../claims/blended-teq-above-program-average.md) [+W]
+- [Students rated their instructor above the program average in both the face-to-face and the blended sections of a first-year composition course](../claims/blended-teq-above-program-average.md) [+W]
 - [LMS tracking confirmed that blended-section students selected discipline-specific writing materials according to their own interests and future plans](../claims/lms-tracking-disciplinary-materials-by-interest.md) [+W]
 
 ## Related Strategies

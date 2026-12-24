@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Item-level generalized linear mixed model finds no Testing Condition × Semantic Relatedness interaction, and item-level proportions correct show no pervasive ceiling effect
-description: Item-level generalized linear mixed model finds no Testing Condition × Semantic Relatedness interaction, and item-level proportions correct show no pervasive ceiling effect
+title: "Within a set of highly related word pairs, the benefit of testing over restudy did not shrink as item relatedness rose, and no pervasive item-level ceiling effect appeared"
+description: "Within a set of highly related word pairs, the benefit of testing over restudy did not shrink as item relatedness rose, and no pervasive item-level ceiling effect appeared"
 id: item-level-glimmix-no-relatedness-compression
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Item-level generalized linear mixed model finds no Testing Condition × Semantic Relatedness interaction, and item-level proportions correct show no pervasive ceiling effect
+# Within a set of highly related word pairs, the benefit of testing over restudy did not shrink as item relatedness rose, and no pervasive item-level ceiling effect appeared
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` The item-level interaction between training condition and item semantic relatedness was not statistically significant, showing no compression of the testing effect for higher-relatedness items. [→ Gupta 2026](#gupta-2026)
+`q3 i?` Within the high-relatedness group, the item-level interaction between training condition and item semantic relatedness was not statistically significant, showing no compression of the testing effect for higher-relatedness items. [→ Gupta 2026](#gupta-2026)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Gupta, M.W., Pan, S.C., & Rickard, T.C. (2026). Semantic relatedness and the eff
 
 `q3 · i?` · `causal · r2`
 
-Generalized linear mixed model (SAS Proc GLIMMIX) over all high-relatedness-group items with random intercepts for subjects and items; significant effects of relatedness (F(1, 8733) = 24.54) and training condition (F(1, 8733) = 82.77), but "The interaction, however, was not statistically significant."
+Generalized linear mixed model (SAS Proc GLIMMIX) over all high-relatedness-group items with random intercepts for subjects and items; significant effects of relatedness (F(1, 8733) = 24.54) and training condition (F(1, 8733) = 82.77), but "The interaction, however, was not statistically significant." The authors use this to rule out an item-level ceiling as the reason for their main, model-based result: testing helped less for the highly related pairs than for the weakly related ones (a benefit 26% smaller).
 
 > "The interaction, however, was not statistically significant, F(1, 8733) = 0.05, p = .82. Hence there is no evidence for compression of the TE for higher relatedness items."
 

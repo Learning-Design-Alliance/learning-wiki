@@ -52,5 +52,5 @@ Matched pre-post online questionnaire of eleven undergraduate medical students i
 ## Related Claims
 - [Perceived realism of virtual patient scenarios and comfort interacting in VR rose substantially from pre to post (realism 2.9 to 4.4; VR comfort 3.0 to 4.6)](vr-pilot-realism-comfort-gains.md) — related
 - [Students rated Meta Quest 3 headset usability and comfort very highly (mean 4.7 ± 0.5) and openness to curricular VR integration rose from 3.6 to 4.4](vr-pilot-headset-usability-openness.md) — related
-- [Thematic analysis of focus groups and open-ended responses identified immersion, clinical communication practice and safe decision-making environments as key perceived benefits](vr-pilot-qualitative-benefit-themes.md) — related
+- [Eleven medical students in a virtual-reality patient simulation pilot valued immersion, practice in clinical communication and a safe place to make decisions](vr-pilot-qualitative-benefit-themes.md) — related
 - [All eleven pilot participants recommended curricular integration of VR, and matched self-reported reflections on perceived usefulness shifted from hesitant or uninformed pre-course views to strongly positive post-course views in a single-group pre-post study](vr-pilot-unanimous-curricular-endorsement.md) — related

@@ -11,16 +11,16 @@ evidence_strength: weak
 newest_evidence: 2008
 sources:
   - id: alfonso-cuervo-2008
-    resource: "http://www.journal.lapen.org.mx"
-    title: "Alfonso Cuervo, César Mora y R. García-Salcedo. (2008). Analysis of the Educative Reform in the Secondary School Education in Mexico and its implications in Science II in the new curriculum. http://www.journal.lapen.org.mx"
+    resource: "https://doi.org/10.48550/arXiv.0906.0382"
+    title: "Alfonso Cuervo, César Mora y R. García-Salcedo. (2008). Analysis of the Educative Reform in the Secondary School Education in Mexico and its implications in Science II in the new curriculum. https://doi.org/10.48550/arXiv.0906.0382"
     author: Alfonso Cuervo, César Mora y R. García-Salcedo
     q: 2
     i: "?"
     kind: theoretical
     rigour: 1
   - id: alfonso-cuervo-2008-2
-    resource: "http://www.journal.lapen.org.mx"
-    title: "Alfonso Cuervo, César Mora y R. García-Salcedo. (2008). Analysis of the Educative Reform in the Secondary School Education in Mexico and its implications in Science II in the new curriculum. http://www.journal.lapen.org.mx"
+    resource: "https://doi.org/10.48550/arXiv.0906.0382"
+    title: "Alfonso Cuervo, César Mora y R. García-Salcedo. (2008). Analysis of the Educative Reform in the Secondary School Education in Mexico and its implications in Science II in the new curriculum. https://doi.org/10.48550/arXiv.0906.0382"
     author: Alfonso Cuervo, César Mora y R. García-Salcedo
     q: 2
     i: "?"
@@ -43,7 +43,7 @@ sources:
 
 ### Alfonso Cuervo 2008
 
-Alfonso Cuervo, César Mora y R. García-Salcedo. (2008). Analysis of the Educative Reform in the Secondary School Education in Mexico and its implications in Science II in the new curriculum. http://www.journal.lapen.org.mx
+Alfonso Cuervo, César Mora y R. García-Salcedo. (2008). Analysis of the Educative Reform in the Secondary School Education in Mexico and its implications in Science II in the new curriculum. https://doi.org/10.48550/arXiv.0906.0382
 
 `q2 · i?` · `theoretical · r1`
 
@@ -53,7 +53,7 @@ The article cites the SEP's fifth national report on school monitoring (cycle 20
 
 ### Alfonso Cuervo 2008 (2)
 
-Alfonso Cuervo, César Mora y R. García-Salcedo. (2008). Analysis of the Educative Reform in the Secondary School Education in Mexico and its implications in Science II in the new curriculum. http://www.journal.lapen.org.mx
+Alfonso Cuervo, César Mora y R. García-Salcedo. (2008). Analysis of the Educative Reform in the Secondary School Education in Mexico and its implications in Science II in the new curriculum. https://doi.org/10.48550/arXiv.0906.0382
 
 `q2 · i?` · `review · r2`
 
@@ -65,9 +65,9 @@ Drawing on the fourth national report (cycle 2006-2007), the article states that
 
 
 ## Related Claims
-- [The SEP Ciencias II work guide packs many expected learnings into few class hours (e.g., 5 learnings in 6 hours for Block 1 and 8 in 5 hours for Block 2), which teachers find hard to cover](ciencias-ii-guide-overloaded-sequences.md) — related
+- [The example teaching sequences in the SEP Ciencias II work guide pack many expected learnings into few class hours (e.g., 5 in 6 hours for a Block 1 topic and 8 in 5 hours for a Block 2 topic), which the authors judge a considerable challenge for teachers](ciencias-ii-guide-overloaded-sequences.md) — related
 - [Inexperienced teachers report having an insufficient repertoire of classroom management strategies for misbehaving students](inexperienced-teachers-insufficient-management-repertoire.md) — related
-- [A threefold staff development plan of immersion, peer monitoring and review, and manual contribution supported instructors' implementation of cooperative learning structures](threefold-cooperative-learning-staff-development-plan.md) — related
-- [The review reports that insufficient prep time, curriculum-alignment difficulty, and low teacher confidence with new technologies are barriers to implementing simulations in K-12](teacher-time-confidence-barriers-simulation-implementation.md) — related
+- [A project report judged a threefold staff development plan of immersion, peer monitoring and review, and manual contribution essential for instructors to follow through with cooperative learning, without measuring implementation](threefold-cooperative-learning-staff-development-plan.md) — related
+- [The review reports that insufficient prep time, curriculum-alignment difficulty, and low teacher confidence with new technologies are barriers to game-based implementations in K-12](teacher-time-confidence-barriers-simulation-implementation.md) — related
 - [Las micro-credenciales apoyaron la práctica profesional de una educadora como desarrollo profesional a propio ritmo](microcredentials-self-paced-educator-pd-testimonial.md) — related
 - [Los estudiantes de secundaria tienen dificultades persistentes para reconocer los cambios observables en el movimiento aparente del Sol y los momentos singulares del año](students-difficulties-solar-movement-observable-changes.md) — related

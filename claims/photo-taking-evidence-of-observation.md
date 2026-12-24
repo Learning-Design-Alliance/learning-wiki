@@ -46,9 +46,9 @@ Case-study observation across the 17 families' video data: per the article, "All
 
 
 ## Related Claims
-- [Families' geoscience sense-making during learning-on-the-move was shaped by the immersive qualities of a mobile AR app](mobile-ar-families-immersive-geoscience-lotm.md) — related
+- [Families' talk about geologic time and geoscience processes during a garden walk was shaped by the immersive features of a mobile AR app, according to an editorial's summary of a qualitative study](mobile-ar-families-immersive-geoscience-lotm.md) — related
 - [Families engaged in multiple immersive processes at the same microsites, combining sense-making conversations, observational inquiry, and deep geoscience engagement.](multiple-immersive-processes-at-microsites.md) — related
 - [Sensory immersion prompted by the MAR app supported families' geoscientific talk and observation of rock features during place-based LOTM.](sensory-immersion-prompted-geoscientific-observation.md) — related
 - [Multivoiced boundary crossing supports holistic nature connection and ethical reflection](multivoiced-boundary-crossing-supports-holistic-nature-connection-and-ethical-reflection.md) — related
 - [All families in the dataset successfully used the GPS wayfinding map for actional immersion, including a 5-year-old who took over wayfinding while his mother cared for a younger sibling.](gps-wayfinding-actional-immersion-accessible.md) — related
-- [Anchoring activities in familiar contexts, such as photos of the children's own school, immediately engaged every child](familiar-contexts-boost-engagement.md) — related
+- [In a kindergarten robot activity, replacing an imaginary school with photos of the children's own school immediately engaged every child](familiar-contexts-boost-engagement.md) — related

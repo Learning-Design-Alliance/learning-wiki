@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Once students commit to and externalize an answer, they become emotionally invested and pay far more attention to subsequent discussion
-description: Once students commit to and externalize an answer, they become emotionally invested and pay far more attention to subsequent discussion
+title: "A bulletin on classroom communication systems argues that students who commit to an answer become invested in the problem and attend more to the discussion that follows"
+description: "A bulletin on classroom communication systems argues that students who commit to an answer become invested in the problem and attend more to the discussion that follows"
 id: ccs-answer-commitment-boosts-attention
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Once students commit to and externalize an answer, they become emotionally invested and pay far more attention to subsequent discussion
+# A bulletin on classroom communication systems argues that students who commit to an answer become invested in the problem and attend more to the discussion that follows
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r2` · `q1`
 > **Currency** · newest study 2005 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q1 i?` Committing to an externalized answer, even a guess, makes students emotionally invested in the problem and far more attentive to the discussion and resolution that follow. [→ Ian Beatty 2005](#ian-beatty-2005)
+`q1 i?` The author argues that committing to an externalized answer, even a guess, makes students emotionally invested in the problem and far more attentive to the discussion and resolution that follow. [→ Ian Beatty 2005](#ian-beatty-2005)
 
 ## Evidence
 

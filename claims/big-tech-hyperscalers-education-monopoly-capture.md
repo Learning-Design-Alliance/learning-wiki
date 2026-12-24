@@ -47,6 +47,6 @@ Interpretive argument in the Economics section, citing Pfotenhauer et al. (2022)
 
 ## Related Claims
 - [The burden of ethical and regulatory compliance for AI in education falls on schools while edtech and Big Tech companies remain largely unaffected](aied-data-governance-power-asymmetry.md) — related
-- [Teachers tended to adopt district-provided tools, and single-application step-by-step training supported uptake of Forms](district-provided-tools-single-tool-training.md) — related
+- [Interviewed teachers tended to use the tools their district provided, and one technology coach found training on a single tool, step by step, more effective than showing many tools](district-provided-tools-single-tool-training.md) — related
 - [Contrary to claims that AI will automatically engender a more democratic, equal, and sustainable world, the editorial argues these technologies tend to exacerbate existing inequalities, environmental degradation, and labour precarity](ai-exacerbates-inequalities-environmental-degradation.md) — a broader claim this one bears on
 - [AI in adult education risks reinforcing existing inequalities via the digital divide, particularly for rural, low-income, and marginalized learners](ai-digital-divide-reinforces-inequality.md) — related

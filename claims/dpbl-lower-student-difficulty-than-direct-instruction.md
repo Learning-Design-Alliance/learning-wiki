@@ -50,4 +50,3 @@ Problems in the article itself, found on checking this page against it: Table 1'
 - [DPBL students scored higher than direct instruction students on questionnaire measures of knowledge, creative thinking, and teamwork in a Computer Networks course](dpbl-outperformed-direct-instruction-outcomes.md) — related
 - [The author proposes that students in flipped classes perceive less learning because they experience difficulty during class-time problem solving, whereas lecture students perceive understanding while following lectures](difficulty-in-class-lowers-perceived-learning.md) — related
 - [Medical students' satisfaction scores with DPBL exhibit marked variability ranging from 50 to 100%](dpbl-satisfaction-scores-marked-variability.md) — related
-- [Students reported that the DPBL approach improved knowledge, creative thinking and teamwork skills](dpbl-improves-knowledge-creative-thinking-teamwork.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "WebQuest instruction improves 7th-graders' attitudes towards web supported education more than classical teaching"
-description: "WebQuest instruction improves 7th-graders' attitudes towards web supported education more than classical teaching"
+title: "Seventh graders in a class taught with WebQuests reported more positive attitudes towards web supported education than a class taught by the usual methods"
+description: "Seventh graders in a class taught with WebQuests reported more positive attitudes towards web supported education than a class taught by the usual methods"
 id: webquest-improves-attitude-web-supported-education
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# WebQuest instruction improves 7th-graders' attitudes towards web supported education more than classical teaching
+# Seventh graders in a class taught with WebQuests reported more positive attitudes towards web supported education than a class taught by the usual methods
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
@@ -46,4 +46,4 @@ Same quasi-experiment, measured with the 40-item Attitude towards Web Supported 
 
 ## Related Claims
 - [WebQuest instruction does not significantly change 7th-graders' attitudes towards science compared with classical teaching](webquest-no-gain-attitude-towards-science.md) — related
-- [WebQuest-based instruction improves 7th-grade science achievement more than classical curriculum-based teaching](webquest-improves-science-achievement-grade-7.md) — related
+- [Seventh graders in a class taught with WebQuests scored higher on a science achievement test than a class taught by the usual methods](webquest-improves-science-achievement-grade-7.md) — related

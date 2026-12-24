@@ -50,4 +50,4 @@ One-way ANOVAs on CASUX subscale scores from 31 of 33 teachers in a between-subj
 - [Teachers drawing Black- and Indian-accented agents predominantly depicted them as human, while British-accented agents were drawn as technology](accent-shapes-drawn-agent-form-human-vs-technology.md) — related
 - [A British-accented agent was framed as a background technological helper and othered rather than integrated as a peer](british-accent-agent-framed-as-technological-helper.md) — related
 - [An Indian-accented agent was integrated as a trustworthy conversational peer through repeated, contextually useful contributions](indian-accent-agent-integrated-as-trusted-peer.md) — related
-- [Role ambiguity for a Black-accented agent destabilized trust, culminating in breakdown after the agent inaccurately tracked group decisions](role-ambiguity-black-accent-trust-breakdown.md) — related
+- [In one group of teachers, shifting views of a Black-accented AI agent's role were followed by a breakdown of trust when it kept tracking the group's ranking wrongly](role-ambiguity-black-accent-trust-breakdown.md) — related

@@ -39,7 +39,7 @@ The article organises cognitive learning strategies by the depth of processing t
 ### Claims
 
 - [Cognitive prompts activating deep learning strategies produce a marginally significant immediate exam advantage over prompts activating shallow strategies in a real psychology course](../claims/deep-prompts-marginal-immediate-exam-advantage.md) [+W]
-- [The immediate advantage of deep-processing prompts does not persist at a 5-month follow-up, with a Bayesian test confirming the null](../claims/deep-prompt-advantage-fades-at-follow-up.md) [~W]
+- [A marginal exam advantage for deep-processing over shallow-processing prompts was gone at a 5-month follow-up](../claims/deep-prompt-advantage-fades-at-follow-up.md) [~W]
 - [Question prompts improve learning](../claims/question-prompts-improve-learning.md) [+M]
 
 ## Related Theories

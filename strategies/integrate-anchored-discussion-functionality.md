@@ -42,7 +42,7 @@ The authors recommend that, to increase the availability of anchored discussion 
 ## Claims
 
 - [Anchored discussion supports greater communicative efficiency but not higher mutual understanding](../claims/anchored-discussion-communicative-efficiency.md) [~W]
-- [Anchored discussion strengthens referrals to content and prompts rereading of relevant passages](../claims/anchored-discussion-content-referrals-rereading.md) [+W]
+- [Discussing a text in an anchored discussion tool, compared with a regular forum, produces more direct reference to the content of the text and of other messages, and students report rereading passages more often before replying](../claims/anchored-discussion-content-referrals-rereading.md) [+W]
 - [Anchored discussion produces more meaning-oriented discussion of academic texts than traditional forum discussion](../claims/anchored-discussion-more-meaning-oriented.md) [+W]
 - [Forum discussion contains more social and regulative comments and longer messages; anchored discussion is briefer with more messages](../claims/forum-more-social-regulative-comments.md) [~W]
 

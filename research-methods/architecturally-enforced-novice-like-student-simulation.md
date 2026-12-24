@@ -27,8 +27,8 @@ The article's central design recommendation is that realistic synthetic student 
 - [Ablations show the semi-Markov controller is the primary driver of behavioral fidelity (removal pushes DKL to 6.81) and Strategist/Executor separation is essential for epistemic fidelity and realism](../claims/beagle-ablation-semi-markov-and-decoupling.md) [+M]
 - [Machine unlearning induces progressively stronger novice-level performance in an LLM teachable agent, with accuracy and F1 declining as the unlearning ratio increases](../claims/unlearning-induces-novice-level-degradation.md) [+M]
 - [Teachable agents measurably but incompletely relearn unlearned knowledge, with the recovery gap to the base model widening under higher unlearning ratios (30%–50%)](../claims/relearning-recovers-knowledge-incompletely.md) [+M]
-- [Coach-guided interactive teaching yields higher and more progressive recovery than static relearning, particularly under moderate forgetting levels (10%–30%)](../claims/coach-guided-relearning-beats-static.md) [+M]
-- [The competence paradox: broadly capable LLMs cannot genuinely unknow expert knowledge when simulating novices](../claims/competence-paradox-llm-student-simulation.md) [+W]
+- [In a simulation where a language model played the novice student, coach-guided dialogue restored more of its suppressed Python knowledge than static retraining, particularly under moderate forgetting levels (10%–30%)](../claims/coach-guided-relearning-beats-static.md) [+M]
+- [The authors argue that broadly capable LLMs cannot genuinely unknow expert knowledge when simulating novices (the competence paradox)](../claims/competence-paradox-llm-student-simulation.md) [+W]
 - [Baseline LLM reflective responses were highly detectable, and persona and typo prompts progressively reduced separability from real student responses](../claims/reflection-prompt-reduces-detectability.md) [+W]
 
 ## Related Research Methods

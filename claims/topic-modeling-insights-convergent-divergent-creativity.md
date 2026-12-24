@@ -46,5 +46,5 @@ Authors' interpretation stated in the abstract and echoed in the conclusion; no 
 
 
 ## Related Claims
-- [Phenomenographic analysis revealed qualitatively different levels of student understanding, from descriptive recall to causal interpretation to abstract inference](phenomenographic-levels-analogical-reasoning.md) — related
+- [In a black-box activity modelling Rutherford's experiment, 15 students' worksheets ranged from descriptive recall to causal interpretation to abstract inference about hidden structure](phenomenographic-levels-analogical-reasoning.md) — related
 - [AI-assisted outputs are more similar to each other than purely human-authored ones, indicating a homogenization risk](ai-assisted-outputs-homogenization-risk.md) — related

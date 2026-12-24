@@ -65,5 +65,5 @@ Descriptive frequencies of biggest challenges across projects 1-3. The article r
 
 ## Related Claims
 - [Teamwork challenges were the most frequently reported socio-emotional challenge type in project-based collaborative learning](pbcl-challenges-teamwork-most-frequent.md) — related
-- [Students' question types shift from confusion-reporting toward procedural and task-oriented inquiry as tasks progress, though the session difference did not reach conventional significance](inquiry-types-shift-across-cs2-sessions.md) — related
+- [CS2 students' prompts to an AI assistant included more procedural and fewer verification questions in the second of two lab sessions, though the session difference did not reach conventional significance](inquiry-types-shift-across-cs2-sessions.md) — related
 - [Students in PBCL reported all three regulation forms, with self-regulation and socially-shared regulation more frequent than co-regulation](sr-ssr-more-frequent-than-cor-pbcl.md) — related

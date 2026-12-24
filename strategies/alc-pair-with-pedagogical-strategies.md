@@ -42,7 +42,7 @@ The review recommends that improving PA outcomes in ALCs "may require the implem
 - [Active Learning Classrooms predominantly reduce sitting time and increase standing time in children and adolescents](../claims/alc-reduce-sitting-increase-standing.md) [+W]
 - [Learning Space Redesign Alone Insufficient](../claims/learning-space-redesign-alone-insufficient.md) [+W]
 - [Teachers in ALCs use more student-centred and collaborative pedagogies than in traditional classrooms](../claims/alc-student-centred-pedagogy.md) [+W]
-- [Classroom physical activity increases children's on-task behaviour, with no consistent gain on attention or other cognitive tests](../claims/classroom-physical-activity-improves-attention.md) [+M]
+- [Classroom physical activity increases children's on-task behaviour, with mixed results on attention and other cognitive tests](../claims/classroom-physical-activity-improves-attention.md) [+M]
 
 ## Related Strategies
 

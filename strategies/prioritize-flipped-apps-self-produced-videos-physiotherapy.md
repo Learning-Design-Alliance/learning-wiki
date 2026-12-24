@@ -42,7 +42,7 @@ Based on its meta-analytic findings, the review recommends that digital learning
 
 ## Claims
 
-- [Flipped classrooms improve knowledge acquisition in physiotherapy education compared to traditional classroom teaching](../claims/flipped-classroom-knowledge-acquisition-physiotherapy.md) [+W]
+- [Physiotherapy students in flipped classrooms scored higher on multiple-choice knowledge tests than those in traditional classes, across three non-randomised cohort studies](../claims/flipped-classroom-knowledge-acquisition-physiotherapy.md) [+W]
 - [Interactive websites/apps in blended learning improve practical skills in physiotherapy education compared to traditional teaching](../claims/interactive-websites-apps-practical-skills-physiotherapy.md) [+W]
 - [Student self-produced videos improve practical skills for a cervical spine scenario but not for a vestibular implant scenario](../claims/self-produced-videos-practical-skills-scenario-dependent.md) [+W]
 - [Websites improve practical skills performance in physiotherapy education](../claims/websites-improve-practical-skills-physiotherapy.md) [+W]

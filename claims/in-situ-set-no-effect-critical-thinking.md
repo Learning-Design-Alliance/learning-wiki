@@ -1,7 +1,7 @@
 ---
 type: claim
-title: In situ simulated emergency training does not significantly improve critical thinking in junior nurses
-description: In situ simulated emergency training does not significantly improve critical thinking in junior nurses
+title: "In situ simulated emergency training added to routine training does not significantly raise self-rated critical thinking disposition in junior nurses"
+description: "In situ simulated emergency training added to routine training does not significantly raise self-rated critical thinking disposition in junior nurses"
 id: in-situ-set-no-effect-critical-thinking
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# In situ simulated emergency training does not significantly improve critical thinking in junior nurses
+# In situ simulated emergency training added to routine training does not significantly raise self-rated critical thinking disposition in junior nurses
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` After training, there was no significant difference in critical thinking scores between the intervention and control groups. [→ Shen Meiyu 2026](#shen-meiyu-2026)
+`q3 i?` After training, there was no significant difference in self-rated critical thinking disposition scores (a 70-item Likert inventory) between the intervention and control groups. [→ Shen Meiyu 2026](#shen-meiyu-2026)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Shen Meiyu, Tan Xiaolin, Xianyu Yunyan, Chen Qiuxiang, Fang Yu, Zeng Chao, Yang 
 
 `q3 · i?` · `causal · r2`
 
-In the randomized controlled study of 82 junior nurses, the between-group post-training difference in critical thinking was not statistically significant (z = -0.867, p > 0.05), despite a significant within-group increase in the intervention group.
+In the randomized controlled study of 82 junior nurses, the between-group post-training difference in self-rated critical thinking disposition was not statistically significant (z = -0.867, p > 0.05), despite a significant within-group increase in the intervention group.
 
 > "There was no significant difference between the CT (z = -0.867, p > 0.05) and CC (z = -1.612, p > 0.05) scores."
 
@@ -45,6 +45,6 @@ In the randomized controlled study of 82 junior nurses, the between-group post-t
 
 
 ## Related Claims
-- [In situ simulated emergency training does not significantly improve clinical communication in junior nurses](in-situ-set-no-effect-clinical-communication.md) — related
+- [In situ simulated emergency training added to routine training does not significantly raise self-rated clinical communication in junior nurses](in-situ-set-no-effect-clinical-communication.md) — related
 - [In situ simulated emergency training added to routine training raises self-rated clinical reasoning in junior nurses](in-situ-set-improves-clinical-reasoning-junior-nurses.md) — related
 - [Significant improvements in confidence, performance, management, communication, anxiety and knowledge scores were reported following ISS, but four controlled comparisons found no significant difference versus control or comparison training](iss-ntos-outcomes-mixed-controlled-comparisons.md) — related

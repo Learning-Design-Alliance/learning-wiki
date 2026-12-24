@@ -45,4 +45,4 @@ In the randomized trial's post-training assessment on the Uro-Scopic Trainer, th
 
 
 ## Related Claims
-- [Procedural checklist scores improve over the sessions with similar plateauing, and all steps except the timed basket catch are accomplished](checklist-scores-improve-plateau-steps-mastered.md) — related
+- [Medical students' checklist scores in simulated ureterorenoscopy rose over six sessions and then plateaued, with every step accomplished except the timed basket catch](checklist-scores-improve-plateau-steps-mastered.md) — related

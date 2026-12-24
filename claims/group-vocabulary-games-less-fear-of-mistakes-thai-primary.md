@@ -47,6 +47,6 @@ Thematic analysis of focus groups: students said team games "supported their lea
 
 ## Related Claims
 - [Pronunciation Tasks Anxiety Multimodal Vocabulary Thai Primary](pronunciation-tasks-anxiety-multimodal-vocabulary-thai-primary.md)
-- [Collaboration and private speech fostered a supportive classroom climate](sct-tblt-classroom-climate.md) — related
+- [In a reading class using collaboration and private speech, the authors observed a friendly climate in which students took part more willingly and feared mistakes less](sct-tblt-classroom-climate.md) — related
 - [EFL students report that games reduce speaking stress and improve speaking skills](games-reduce-speaking-stress-improve-skills.md) — related
 - [AI reduces foreign language anxiety and strengthens self-efficacy and self-confidence, supporting the Affective Foundation Pathway](ai-reduces-fl-anxiety-private-practice.md) — a broader claim this one bears on

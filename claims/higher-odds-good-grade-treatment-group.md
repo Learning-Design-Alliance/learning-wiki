@@ -47,4 +47,4 @@ Logistic regression on the same four-problem final-exam subset, controlling for 
 
 ## Related Claims
 - [Ideas-first section outperformed combined control sections on final-exam problems 5-8 with higher than 99.9% confidence](treatment-beats-combined-controls-problems-5-8.md) — possibly the same claim (merge candidate)
-- [Introducing physics ideas largely qualitatively for the first six weeks before four weeks of computationally complicated practice raised final-exam scores over a control section organized topic-by-topic](qualitative-first-organization-higher-final-exam-scores.md) — related
+- [A physics section that met ideas largely qualitatively for six weeks before four weeks of computationally complicated practice scored higher on the final exam than a section taught topic by topic](qualitative-first-organization-higher-final-exam-scores.md) — related

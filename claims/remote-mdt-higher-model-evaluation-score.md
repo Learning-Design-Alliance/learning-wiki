@@ -51,4 +51,4 @@ Questionnaire component of the dual-track assessment using common items complete
 - [Remote MDT teaching raises theoretical knowledge scores in urology postgraduate trainees relative to conventional teaching](remote-mdt-higher-theoretical-knowledge-urology.md) — related
 - [In the same RCT, the experimental group reported higher scores than the control group across all five dimensions of teaching satisfaction (all P < 0.05)](pbl-virtual-simulation-satisfaction-all-dimensions-trauma-orthopedics.md) — related
 - [Remote MDT teaching shows no significant difference in practical skills compared with conventional teaching](remote-mdt-no-practical-skills-gain.md) — reports the opposite
-- [CBE-MDT teaching yields higher trainee satisfaction than traditional teaching](cbe-mdt-higher-satisfaction-radiation-oncology.md) — related
+- [A 2024 radiation oncology cohort taught with CBE-MDT reported higher satisfaction than a 2023 cohort taught traditionally](cbe-mdt-higher-satisfaction-radiation-oncology.md) — related

@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1145/3788679"
     title: "Raj Gupta, Harshita Goyal, Dhruv Kumar, Apurv mehra, Sanchit Sharma, Kashish Mittal, and Jagat Sesh Challa. (2026). Sakshm AI: Advancing AI-Assisted Coding Education for Engineering Students in India Through Socratic Tutoring and Comprehensive Feedback. arXiv preprint. Originally published 2025. [doi:10.1145/3788679](https://doi.org/10.1145/3788679)"
     author: Raj Gupta, Harshita Goyal, Dhruv Kumar, Apurv mehra, Sanchit Sharma, Kashish Mittal, and Jagat Sesh Challa
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 2
@@ -23,11 +23,11 @@ sources:
 # Users report that Disha's Socratic hint-based guidance fosters independent thinking and critical problem-solving
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · qualitative `r2` · `q2`
+> **Evidence** · 1 study · qualitative `r2` · `q1`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Fifteen of twenty-five interview participants appreciated the Socratic approach because it fosters independent thinking and critical problem-solving skills. [→ Raj Gupta 2026](#raj-gupta-2026)
+`q1 i?` Fifteen of twenty-five interview participants appreciated the Socratic approach because it fosters independent thinking and critical problem-solving skills. [→ Raj Gupta 2026](#raj-gupta-2026)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Raj Gupta, Harshita Goyal, Dhruv Kumar, Apurv mehra, Sanchit Sharma, Kashish Mittal, and Jagat Sesh Challa. (2026). Sakshm AI: Advancing AI-Assisted Coding Education for Engineering Students in India Through Socratic Tutoring and Comprehensive Feedback. arXiv preprint. Originally published 2025. [doi:10.1145/3788679](https://doi.org/10.1145/3788679)
 
-`q2 · i?` · `qualitative · r2`
+`q1 · i?` · `qualitative · r2`
 
 Thematic analysis of 25 semi-structured interviews (424.16 minutes of recordings) with Sakshm AI users. Participants reported that "the hint-based guidance encouraged them to approach problems methodically"; no effect size is reported.
 
@@ -45,7 +45,7 @@ Thematic analysis of 25 semi-structured interviews (424.16 minutes of recordings
 
 
 ## Related Claims
-- [Adult learners perceive conversational AI as thinking partners that support problem exploration without direct instruction](ai-thinking-partners-support-problem-exploration.md) — related
+- [Adult learners designing AI for productive failure saw conversational AI as a possible thinking partner for exploring problems before formal instruction](ai-thinking-partners-support-problem-exploration.md) — related
 - [Peer leaders attribute critical thinking change to interacting with others, utilizing different approaches to learning, and problem solving](peer-leaders-attributed-ct-factors-three-themes.md) — related
 - [Teachers and students expect PAs to scaffold self-regulated learning by providing hints and questions rather than directly giving solutions](pa-scaffolding-hints-not-solutions.md) — related
 - [Prompt-literacy guidance was associated with higher transcript-coded rule-following compliance than unrestricted LLM access, mainly in process-over-answer and stepwise-hint behaviors](guided-llm-training-raises-rule-following-compliance.md) — related

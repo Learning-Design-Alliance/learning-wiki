@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Short online pedagogy courses shifted university teachers’ interpretations of a learning-focused teaching video from knowledge transmission toward learning facilitation
-description: Short online pedagogy courses shifted university teachers’ interpretations of a learning-focused teaching video from knowledge transmission toward learning facilitation
+title: "After short online pedagogy courses, more university teachers interpreted a learning-focused teaching video as learning facilitation rather than knowledge transmission"
+description: "After short online pedagogy courses, more university teachers interpreted a learning-focused teaching video as learning facilitation rather than knowledge transmission"
 id: short-online-training-shifts-interpretations-learning-focused-video
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.1007/s11251-019-09496-z"
     title: "Henna Vilppu, Ilona Södervik, Liisa Postareff, Mari Murtonen. (2019). The effect of short online pedagogical training on university teachers’ interpretations of teaching–learning situations. Instructional Science. https://doi.org/10.1007/s11251-019-09496-z"
     author: Henna Vilppu, Ilona Södervik, Liisa Postareff, Mari Murtonen
-    q: 2
+    q: 1
     i: "?"
     kind: causal
     rigour: 1
 ---
 
-# Short online pedagogy courses shifted university teachers’ interpretations of a learning-focused teaching video from knowledge transmission toward learning facilitation
+# After short online pedagogy courses, more university teachers interpreted a learning-focused teaching video as learning facilitation rather than knowledge transmission
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q2`
+> **Evidence** · 1 study · causal `r1` · `q1`
 > **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` After participating in the online courses, eight participants changed their interpretation of the learning-focused video from a knowledge-transmission to a learning-facilitation view. [→ Henna Vilppu 2019](#henna-vilppu-2019)
+`q1 i?` After participating in the online courses, eight of 48 participants changed their interpretation of the learning-focused video from a knowledge-transmission to a learning-facilitation view. [→ Henna Vilppu 2019](#henna-vilppu-2019)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Henna Vilppu, Ilona Södervik, Liisa Postareff, Mari Murtonen. (2019). The effect of short online pedagogical training on university teachers’ interpretations of teaching–learning situations. Instructional Science. https://doi.org/10.1007/s11251-019-09496-z
 
-`q2 · i?` · `causal · r1`
+`q1 · i?` · `causal · r1`
 
-Pre–post analysis of written interpretations of a 41-s video in which a teacher activates the class to discuss a student question. Responses were theory-driven coded; the article reports the count of changed interpretations, and illustrates it with participant P13’s shift toward “activate the class by referring the question to the students”.
+Single-group pre–post analysis, with no control group, of written interpretations of a 41-s video in which a teacher activates the class to discuss a student question. Responses were theory-driven coded; eight of 48 participants moved from knowledge transmission to learning facilitation and none moved the other way (McNemar p = .008); the article illustrates this with participant P13’s shift toward “activate the class by referring the question to the students”.
 
 > "Eight participants changed their interpretation from knowledge transmission to a learning facilitation view of teaching after participating in university pedagogy course(s)."
 
@@ -49,7 +49,7 @@ Pre–post analysis of written interpretations of a 41-s video in which a teache
 - [The authors argue that analysing interpretations of video situations gives a more reliable view of teachers’ conceptions than self-report Likert questionnaires](video-interpretation-more-reliable-than-self-report-conceptions.md) — related
 - [Professional learning experiences shift teachers' beliefs away from traditional views toward practice-based science and increase implementation confidence, with gains leveling off after initial workshops](openscied-pd-shifts-teacher-beliefs-confidence.md) — related
 - [After training, better professional vision and reasoning are correlated with more learning-centered conception changes and fewer misconceptions](posttest-correlations-vision-conceptions.md) — related
-- [Blended teaching shifted the teacher's self-identity from facilitator to co-facilitator and co-designer with students](blended-teaching-shifts-identity-to-co-facilitator.md) — related
+- [In a single-teacher case study, a teacher said that teaching a blended class led her to see students as co-facilitators and as co-designers of the curriculum](blended-teaching-shifts-identity-to-co-facilitator.md) — related
 - [Team-based professional development is associated with shifts toward more student-centered teaching in qualitative studies, but not in one quantitative online-training study](team-pd-teaching-approach-shift.md) — related
 - [Training facilitates belief change particularly when it encourages reflection of beliefs and teachers gain practical experience in inclusive classrooms](belief-change-reflection-plus-practical-inclusive-experience.md) — related
 - [A course-in-a-box TPD initiative trained 673 faculty and produced 169 new online courses since 2019](cib-673-faculty-169-courses.md) — related

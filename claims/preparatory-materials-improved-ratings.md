@@ -64,7 +64,7 @@ The authors' interpretation in the Discussion of the before-iteration comparison
 
 
 ## Related Claims
-- [Residents rated the Calgary Simulation Curriculum highly on educational value, teaching quality, and preparatory materials across three annual iterations](csc-face-validity-high-ratings.md) — related
+- [Residents rated a surgical simulation curriculum highly, and rated its teaching materials higher once every session had preparatory materials and learning objectives](csc-face-validity-high-ratings.md) — related
 - [Resident qualitative feedback requested additional preparatory materials and raised simulation realism concerns related to mannequin fidelity and cadaver quality](resident-realism-concerns-qualitative.md) — related
 - [A proportion of residents reported being unaware of predefined session learning objectives despite their existence, most prominently in the NF/SPAL and ND sessions](residents-unaware-learning-objectives.md) — related
 - [Lasting pedagogical change is more likely when teachers try out strategies, receive feedback, and iteratively improve across multiple workshops](iterative-follow-up-supports-lasting-change.md) — a broader claim this one bears on

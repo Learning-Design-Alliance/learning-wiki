@@ -50,4 +50,3 @@ Questionnaire survey of referees, team leaders, participating students, and volu
 - [Cooperation was the personal ability most frequently reported as enhanced by the competition, endorsed by roughly 89–93% of team leaders, students, and volunteers](guanghua-cup-cooperation-most-reported-benefit.md) — related
 - [Mean operative skill scores improved significantly from the 2nd to the 3rd Guanghua Cup at the periodontology, prosthodontics, and dental anatomy stations (p < 0.05)](guanghua-cup-operative-scores-improved-stations-2-4-5.md) — related
 - [Participation in the Guanghua Cup grew across its three years, reaching 24 schools and 228 undergraduate dental students from all geographical regions of China](guanghua-cup-participation-growth-24-schools.md) — related
-- [Participating schools invested substantial non-working-time precompetition training, averaging 44.76 ± 8.09 hours per participating student](guanghua-cup-precompetition-training-44-76-hours.md) — related

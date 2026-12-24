@@ -12,8 +12,8 @@ newest_evidence: 2009
 source_checked: 2026-11-01
 sources:
   - id: means-2009
-    resource: "https://www.ed.gov/about/offices/list/opepd/ppss/reports.html"
-    title: "Means, Toyama, Murphy, Bakia, & Jones. (2009). Evaluation of Evidence-Based Practices in Online Learning: A Meta-Analysis and Review of Online Learning Studies. U.S. Department of Education. https://www.ed.gov/about/offices/list/opepd/ppss/reports.html"
+    resource: "https://eric.ed.gov/?id=ED505824"
+    title: "Means, Toyama, Murphy, Bakia, & Jones. (2009). Evaluation of Evidence-Based Practices in Online Learning: A Meta-Analysis and Review of Online Learning Studies. U.S. Department of Education. https://eric.ed.gov/?id=ED505824"
     author: "Means, Toyama, Murphy, Bakia, & Jones"
     q: 3
     i: "?"
@@ -34,7 +34,7 @@ sources:
 
 ### Means 2009
 
-Means, Toyama, Murphy, Bakia, & Jones. (2009). Evaluation of Evidence-Based Practices in Online Learning: A Meta-Analysis and Review of Online Learning Studies. U.S. Department of Education. https://www.ed.gov/about/offices/list/opepd/ppss/reports.html
+Means, Toyama, Murphy, Bakia, & Jones. (2009). Evaluation of Evidence-Based Practices in Online Learning: A Meta-Analysis and Review of Online Learning Studies. U.S. Department of Education. https://eric.ed.gov/?id=ED505824
 
 `q3 · i?` · `quant-synthesis · r2`
 
@@ -46,6 +46,6 @@ Moderator analyses within the meta-analysis testing 13 online learning practices
 
 
 ## Related Claims
-- [Task motivation and time on task are proposed as factors potentially influencing SRL intervention effectiveness](task-motivation-time-on-task-moderators-hypothesis.md) — related
+- [Extra time on task and task motivation are proposed, but untested, explanations for part of the effect of self-regulated learning interventions on achievement](task-motivation-time-on-task-moderators-hypothesis.md) — related
 - [Blended Learning Improves Outcomes](blended-learning-improves-outcomes.md) — related
 - [Most included asynchronous e-learning studies used pure online delivery rather than blended learning](pure-online-delivery-dominates-nurse-elearning.md) — related

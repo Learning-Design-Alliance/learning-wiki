@@ -26,7 +26,7 @@ A framework developed by Summer Learning et al. for designing intellectually rig
 - [Children learn more effectively when they feel secure and have positive feelings about the people and content they encounter](../claims/security-and-positive-feelings-support-learning.md) [+M]
 - [Learning happens best when students feel a sense of belonging, while alienation and exclusion create cognitive barriers](../claims/belonging-reduces-cognitive-barriers.md) [+M]
 - [Reinstating high-stakes testing to measure learning loss narrows the curriculum and does not benefit long-term achievement](../claims/high-stakes-testing-narrows-curriculum.md) [+M]
-- [Tutoring is highly effective, and hiring older peers as tutors supports learning gains for both older and younger students](../claims/tutoring-and-cross-age-peer-tutors-effective.md) [+M]
+- [Tutoring can be highly effective, and hiring older peers as tutors supports learning gains for both older and younger students](../claims/tutoring-and-cross-age-peer-tutors-effective.md) [+M]
 
 ## Related Products and Programmes
 -

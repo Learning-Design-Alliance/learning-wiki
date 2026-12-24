@@ -9,13 +9,12 @@ generated:
   at: 2026-09-26
 evidence_strength: moderate
 newest_evidence: 2021
-source_checked: 2026-12-10
 sources:
   - id: uyen-2021
     resource: "https://doi.org/10.12973/eu-jer.10.3.1287"
     title: "Uyen, B. P., Tong, D. H., & Tram, N. T. B. (2021). Developing mathematical communication skills for students in grade 8 in teaching congruent triangle topics. European Journal of Educational Research, 10(3), 1287-1302. https://doi.org/10.12973/eu-jer.10.3.1287"
     author: "Uyen, B. P., Tong, D. H., & Tram, N. T. B."
-    q: 2
+    q: 1
     i: "?"
     kind: causal
     rigour: 1
@@ -24,11 +23,11 @@ sources:
 # Students' mathematical vocabulary use shifted from lower to higher rubric levels after the intervention
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2021 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
+> **Evidence** · 1 study · causal `r1` · `q1`
+> **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` On the four-level rubric, no post-test student remained at Level 1 or 2 in math vocabulary, whereas 16 did on the pre-test. [→ Uyen 2021](#uyen-2021)
+`q1 i?` On the four-level rubric, no post-test student remained at Level 1 or 2 in math vocabulary, whereas 16 did on the pre-test. [→ Uyen 2021](#uyen-2021)
 
 ## Evidence
 
@@ -36,9 +35,9 @@ sources:
 
 Uyen, B. P., Tong, D. H., & Tram, N. T. B. (2021). Developing mathematical communication skills for students in grade 8 in teaching congruent triangle topics. European Journal of Educational Research, 10(3), 1287-1302. https://doi.org/10.12973/eu-jer.10.3.1287
 
-`q2 · i?` · `causal · r1`
+`q1 · i?` · `causal · r1`
 
-Rubric-based scoring of the 40 students' pre- and post-tests on the math vocabulary criterion (Table 5). Pre-test counts across Levels 1-4 were 4, 12, 17, 7; post-test counts were 0, 0, 29, 11, showing movement into Levels 3 and 4.
+One class was tested before and after the lessons, with no comparison group, so the change cannot be credited to the teaching alone. Rubric-based scoring of the 40 students' pre- and post-tests on the math vocabulary criterion (Table 5). Pre-test counts across Levels 1-4 were 4, 12, 17, 7; post-test counts were 0, 0, 29, 11, showing movement into Levels 3 and 4.
 
 > "Math vocabulary Pre-test 4 12 17 7 (Words, terms) Post-test 0 0 29 11"
 

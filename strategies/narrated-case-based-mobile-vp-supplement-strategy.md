@@ -17,7 +17,7 @@ sources:
 # Use narrated case-based mobile virtual patient applications as a supplement to traditional instruction to improve clinical reasoning skills
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (5 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 5 claims rest on one study
+> **Evidence** · 4 claims (4 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 4 claims rest on one study
 
 ## Description
 The article's first recommendation is that "Narrated case-based mobile virtual patient applications can be used to improve students' clinical reasoning skills", positioned as an assistive technology added to, not replacing, the traditional environment. The strategy involves students working narrated, realistic cases on their own smartphones with instant feedback, at a time and pace of their choosing. The authors also recommend seeking educators' opinions and ensuring device and IT infrastructure prerequisites.
@@ -43,7 +43,6 @@ The article's first recommendation is that "Narrated case-based mobile virtual p
 - [Supplementing traditional instruction with a mobile virtual patient application produces a significant group-by-measurement interaction in physiotherapy students' achievement](../claims/mobile-vp-interaction-achievement-gains.md) [+W]
 - [Posttest achievement scores of the mobile-application group were significantly higher than the control group (t(50) = 4.09, p < .001, d = 1.135)](../claims/mobile-vp-posttest-ttest-difference.md) [+W]
 - [Students reported the application increased self-confidence before meeting real patients and supported case-solving ability](../claims/mobile-vp-qualitative-confidence-case-solving.md) [+W]
-- [Students reported that the narrated cases created a perception of reality and supported learning the story organization](../claims/mobile-vp-qualitative-realism-story-organization.md) [+W]
 - [Experimental-group students gained far more within-group achievement than control students (d = 1.215 vs d = .464)](../claims/mobile-vp-within-group-effect-sizes.md) [+W]
 
 ## Related Patterns

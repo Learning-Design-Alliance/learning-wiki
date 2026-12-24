@@ -46,6 +46,6 @@ Self-reported retrospective summary of live SICS procedures over 12 months, anal
 
 ## Related Claims
 - [Simulation-based training improves live surgical competency on patients at 12 months, though scores are complex to interpret due to supervisory takeover](simulation-training-improves-live-surgical-competency-12-months.md) — related
-- [Simulation-based training reduces posterior capsule rupture rates by 70.7% among trainee cataract surgeons](simulation-training-reduces-posterior-capsule-rupture-rates.md) — related
+- [Simulation-based training lowers the posterior capsule rupture rate that trainee cataract surgeons report over their first year, from 26.6% to 7.8% of operations](simulation-training-reduces-posterior-capsule-rupture-rates.md) — related
 - [Across separate studies, complication rates were lower after virtual reality simulation training than in supervised cataract surgery training on patients](vrs-safer-than-supervised-cataract-training.md) — related
 - [Prior VR simulator training is associated with lower PCR rates in live cataract surgery (2.2% vs 4.8%, p = 0.032), as reported by a cited study](vr-simulation-training-lower-pcr-rates-cited.md) — related

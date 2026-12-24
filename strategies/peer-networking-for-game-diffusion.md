@@ -40,7 +40,7 @@ The review's forward-looking recommendation for game developers: because games a
 
 ## Claims
 
-- [Game implementations were mostly single-institution and single-setting, limiting evidence quality and diffusion](../claims/single-institution-single-setting-implementations.md) [+W]
+- [Most serious-game projects in medical education were implemented at only one institution, which lowered the rated quality of their evidence](../claims/single-institution-single-setting-implementations.md) [+W]
 - [Public access to medical games is limited and no access standard exists](../claims/limited-public-access-medical-games.md) [+W]
 
 ## Related Strategies

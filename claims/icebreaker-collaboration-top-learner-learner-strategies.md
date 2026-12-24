@@ -38,7 +38,7 @@ Martin, F., & Bolliger, D. U. (2018). Engagement Matters: Student Perceptions on
 
 `q2 · i?` · `associational · r?`
 
-Student ratings from the 155-respondent survey identified the top learner-to-learner strategies: "Icebreaker/introduction discussions and working collaboratively using online communication tools." No effect size or ranking statistics are printed in the available text.
+Student ratings from the 155-respondent survey identified the top learner-to-learner strategies: "Icebreaker/introduction discussions and working collaboratively using online communication tools." On the 1 to 5 importance scale, icebreaker discussions had the highest mean (4.08), followed by working collaboratively with online communication tools (3.94).
 
 > "Icebreaker/introduction discussions and working collaboratively using online communication tools was rated the most beneficial engagement strategy in the learner-to-learner category"
 
@@ -48,6 +48,6 @@ Student ratings from the 155-respondent survey identified the top learner-to-lea
 ## Related Claims
 - [Students rated regular announcements/e-mail reminders and grading rubrics for all assignments as the most beneficial learner-to-instructor strategies](announcements-rubrics-top-learner-instructor-strategies.md) — related
 - [Students rated real-world projects and discussions with structured or guiding questions as the most beneficial learner-to-content strategies](real-world-projects-structured-questions-top-content-strategies.md) — related
-- [Students most often rated collaboration opportunities, content interest, and class belonging as worse online](collaboration-interest-belonging-worse-online.md) — related
+- [After STEM courses moved online in spring 2020, undergraduates most often rated collaboration opportunities, content interest, and class belonging as worse than before](collaboration-interest-belonging-worse-online.md) — related
 - [Positive learning communities and collaborative social interaction drive learning](social-connection-and-collaboration-drive-learning.md) — related
 - [Online students value learner-to-instructor engagement strategies most among the three interaction categories](learner-to-instructor-strategies-most-valued-online.md) — a broader claim this one bears on

@@ -22,7 +22,7 @@ sources:
 # Help Seeking
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 38 claims (10 for, 26 mixed, 2 against) · 25 studies (10 causal, 8 associational, 4 review, 2 design, 1 quant-synthesis), `q2`–`q3` · 6 of 25 report an effect size · 38 claims rest on one study
+> **Evidence** · 38 claims (10 for, 26 mixed, 2 against) · 28 studies (13 causal, 8 associational, 4 review, 2 design, 1 quant-synthesis), `q1`–`q3` · 9 of 28 report an effect size · 36 claims rest on one study
 
 ## Conditional relationship
 
@@ -47,7 +47,7 @@ Ask for three facts when the brief omits them: **what help will be available, an
 | Help comes from a generative AI chatbot | Prompt learners to state what they are stuck on and to judge the answer before using it; chatbot users skipped diagnosing their question and evaluating the help | [Chatbot users bypassed metacognitive stages of help seeking](../claims/genai-chatbot-increased-executive-help-seeking-reduced-metacognition.md) [~M]; [AI help seeking is itself a skill](../claims/ai-help-seeking-is-a-skill.md) [~M] |
 | An AI tutor gives hints and may be wrong | Saying the agent can make mistakes raised hint requests, with the system unchanged; decide whether more requests are what you want | [A fallibility warning increased hint requests](../claims/ai-fallibility-warning-increases-help-seeking.md) [~M] |
 | Learners can choose between asking for help and answering "don't know" | Expect them to ask less than they withhold, and expect withholding, not help, to raise the accuracy of what they submit | [Help seeking was used less often than withholding](../claims/help-seeking-less-frequent-than-withholding.md) [~M]; [Withholding, not help seeking, raised output accuracy](../claims/withholding-improves-output-bound-accuracy-help-seeking-not.md) [~M] |
-| A short session with an AI coach that guides how to ask | Use a coach that structures the request; in one study it raised one-week retention | [HelpCoach raised one-week retention](../claims/helpcoach-greater-knowledge-retention-one-week.md) [+M] |
+| A short session with an AI coach that guides how to ask | Use a coach that structures the request; in one small randomised study, the 30 of 40 participants who returned a week later had kept more of their knowledge gain with it, though gains right after the session did not differ significantly | [HelpCoach raised one-week retention](../claims/helpcoach-greater-knowledge-retention-one-week.md) [+M] |
 | Learners study the final, bottom-out hint | Give time to read it; time on bottom-out hints correlated positively with learning, read as self-explaining the worked step | [Bottom-out hint time related to learning](../claims/bottom-out-hint-time-positive-learning-relation.md) [~M] |
 
 ## Default design, while the dose is untested
@@ -55,11 +55,11 @@ Ask for three facts when the brief omits them: **what help will be available, an
 A proposal. The wiki's claims test feedback on help seeking and describe who seeks help; none tests a hint structure or a schedule directly, so those steps are labelled.
 
 1. **Offer graded help on demand:** a first hint that points at the relevant principle, a second that names the step, a last that gives it. Untested as a structure in the claims here; on-demand hints in tutors carry a positive average effect in one meta-analysis ([on-demand features showed significant effects](../claims/its-on-demand-features-significant-effects.md) [+M]).
-2. **Make the answer cost a moment:** require the learner to read each hint level before the next opens. The Help Tutor feedback that lengthened hint reading is the nearest evidence ([+M] above).
-3. **Give feedback on help-seeking errors** during the first weeks: on asking before trying a familiar step, on skipping hint text, and on persisting without help after repeated errors. Evidence: the Help Tutor claims [+M]; no domain gain was found, so pair it with domain instruction rather than replacing any.
+2. **Make the answer cost a moment:** require the learner to read each hint level before the next opens. The Help Tutor feedback that lengthened hint reading is the nearest evidence (linked in the table above).
+3. **Give feedback on help-seeking errors** during the first weeks: on asking before trying a familiar step, on skipping hint text, and on persisting without help after repeated errors. Evidence: the Help Tutor claims linked in the table above; no domain gain was found, so pair it with domain instruction rather than replacing any.
 4. **Watch for the two extremes in the logs:** learners who click through to the answer and learners who never ask while failing. Untested as a policy; the claims above describe both patterns.
 5. **Progression across sessions: feedback on, then off.** Run feedback for a unit or a month, then remove it and check whether hint reading and help-seeking errors hold. Untested as a schedule; the Roll studies supported months 1 and 3 and tested transfer in month 4.
-6. **Frame asking as expected.** Say at the start that using help well is part of the task, and keep the teacher visible as a helper. Evidence: the goal and teacher-help claims [~M]/[+M], all associational.
+6. **Frame asking as expected.** Say at the start that using help well is part of the task, and keep the teacher visible as a helper. Evidence: the goal and teacher-help claims linked in the table above, all associational.
 
 ## Observation, state and explanation
 
@@ -93,7 +93,7 @@ A proposal. The wiki's claims test feedback on help seeking and describe who see
 
 - [Adaptive help seeking is distinct from dependent help seeking](../claims/adaptive-versus-dependent-help-seeking.md) [~M]
 - [Math achievement related negatively to avoiding help](../claims/math-achievement-negatively-related-avoidance-help-seeking.md) [~M]
-- [Students avoided asking even when they needed help](../claims/students-avoid-help-seeking-despite-need.md) [~M]
+- [Most of 15 computing students surveyed said they sometimes avoided asking for help even when they needed it](../claims/students-avoid-help-seeking-despite-need.md) [~W]
 - [Help Tutor improved in-tutor help seeking for some action types](../claims/help-tutor-improved-in-tutor-help-seeking.md) [+M]
 - [Help seeking indexed learning transfer](../claims/help-seeking-indexes-learning-transfer.md) [~M]
 - [Uncontrolled hint use reduced learning](../claims/uncontrolled-hint-use-reduces-learning.md) [~M]

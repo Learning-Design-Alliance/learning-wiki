@@ -39,7 +39,7 @@ The course structured learning as five weekly live video-conference lectures and
 
 ## Claims
 
-- [Masked grading of simulation videos shows residents' surgical competency scores increased by 6.95 points after distance wet lab training](../claims/distance-wet-lab-improves-masked-oscar-competency-scores.md) [+W]
+- [Residents' masked-graded surgical simulation scores were 6.95 points higher (on a 0–32 scale) after a distance wet lab course, in one uncontrolled pre-post study](../claims/distance-wet-lab-improves-masked-oscar-competency-scores.md) [+W]
 - [Residents who took the course showed a 17% absolute increase in day one BCVA ≥20/60 outcomes compared with residents in the previous two years](../claims/distance-wet-lab-improves-real-world-surgical-outcomes-vs-historical.md) [+W]
 - [92% of post-training resident phacoemulsification surgeries achieved day one post-operative best corrected visual acuity of 20/60 or better](../claims/distance-wet-lab-post-training-bcva-who-criterion.md) [+W]
 - [All surveyed residents would recommend the distance wet lab training to others](../claims/resident-satisfaction-distance-wet-lab.md) [+W]

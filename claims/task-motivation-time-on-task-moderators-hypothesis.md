@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Task motivation and time on task are proposed as factors potentially influencing SRL intervention effectiveness
-description: Task motivation and time on task are proposed as factors potentially influencing SRL intervention effectiveness
+title: "Extra time on task and task motivation are proposed, but untested, explanations for part of the effect of self-regulated learning interventions on achievement"
+description: "Extra time on task and task motivation are proposed, but untested, explanations for part of the effect of self-regulated learning interventions on achievement"
 id: task-motivation-time-on-task-moderators-hypothesis
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: "?"
 ---
 
-# Task motivation and time on task are proposed as factors potentially influencing SRL intervention effectiveness
+# Extra time on task and task motivation are proposed, but untested, explanations for part of the effect of self-regulated learning interventions on achievement
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r?` · `q1`
@@ -37,7 +37,7 @@ Jansen, R. S., van Leeuwen, A., Janssen, J., Jak, S., & Kester, L. (2019). Self-
 
 `q1 · i?` · `quant-synthesis · r?`
 
-This is the authors' interpretation offered in the abstract after the moderator analyses; the article states that "Other factors, such as task motivation and time on task, potentially in ﬂuence the eﬀ ectiveness of SRL interventions." No evidence or test for this proposition is printed in the available text.
+This is the authors' interpretation, offered in the abstract and discussion after SRL activity proved only a partial mediator; the article states that "Other factors, such as task motivation and time on task, potentially in ﬂuence the eﬀ ectiveness of SRL interventions." It was not tested: the authors report that none of the included intervention studies measured or reported time on task.
 
 > "Other factors, such as task motivation and time on task, potentially in ﬂuence the eﬀ ectiveness of SRL interventions."
 

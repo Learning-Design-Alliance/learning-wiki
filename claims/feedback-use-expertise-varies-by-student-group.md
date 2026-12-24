@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Students' ability to elicit and make use of feedback varied across groups, with the LL student and HL group less able than the HH group"
-description: "Students' ability to elicit and make use of feedback varied across groups, with the LL student and HL group less able than the HH group"
+title: "In interviews on a first-year programming module, the three low-achieving students seemed less able to elicit or use feedback than the seven students with high attendance and high achievement"
+description: "In interviews on a first-year programming module, the three low-achieving students seemed less able to elicit or use feedback than the seven students with high attendance and high achievement"
 id: feedback-use-expertise-varies-by-student-group
 status: review
 generated:
@@ -18,14 +18,14 @@ sources:
     rigour: 2
 ---
 
-# Students' ability to elicit and make use of feedback varied across groups, with the LL student and HL group less able than the HH group
+# In interviews on a first-year programming module, the three low-achieving students seemed less able to elicit or use feedback than the seven students with high attendance and high achievement
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r2` · `q2`
 > **Currency** · no dated study recorded · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` The LL student and HL group were less able to elicit or make use of feedback in the nuanced way the HH group did, implying students differ in expertise in how they learn from feedback. [→ Beate Grawemeyer 2022](#beate-grawemeyer-2022)
+`q2 i?` The one student with low attendance and low achievement (LL) and the two with high attendance but low achievement (HL) were less able to elicit or make use of feedback in the nuanced way the seven with high attendance and high achievement (HH) did, which the authors take to imply that students differ in expertise in how they learn from feedback. [→ Beate Grawemeyer 2022](#beate-grawemeyer-2022)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ Beate Grawemeyer, John Halloran, Matthew England, and David Croft. 2022. Feedbac
 
 `q2 · i?` · `qualitative · r2`
 
-Thematic analysis of interviews across the six categories found the LL student and HL group were "less able to either elicit or make use of feedback in the nuanced way the HH group did", indicating feedback-use expertise differs between student groups.
+Thematic analysis of interviews with 27 students in six attendance-by-achievement categories (one LL, two HL and seven HH students) found the LL student and HL group were "less able to either elicit or make use of feedback in the nuanced way the HH group did", indicating feedback-use expertise differs between student groups.
 
 > "This student as well as the HL group were less able to either elicit or make use of feedback in the nuanced way the HH group did"
 

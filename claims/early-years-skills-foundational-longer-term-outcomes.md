@@ -52,14 +52,13 @@ The brief asserts, citing recent research it summarizes, that early academic and
 ## Related Claims
 - [Attendance in preschool and kindergarten is framed as important to young learners' school success](prek-kindergarten-attendance-spells-success.md) — related
 - [Attendance in pre-kindergarten and kindergarten is important, and early-grade chronic absenteeism has identifiable risk factors](early-grades-chronic-absenteeism-risk-factors.md) — related
-- [Many children enter kindergarten without the foundational mathematics skills needed to succeed](children-enter-kindergarten-without-foundational-math-skills.md) — related
 - [Early ability to delay gratification predicts later academic and social outcomes, but the association is weaker and more context-dependent than originally reported.](early-delay-of-gratification-predicts-later-outcomes.md) — a narrower finding that bears on this claim
 - [Block Play Predicts Math Achievement](block-play-predicts-math-achievement.md) — related
 - [NELS indicators of math skills, work habits, leadership, teamwork and sports-related skills, and locus of control are related to postsecondary earnings and to the likelihood of attending and completing postsecondary education](nels-competencies-predict-postsecondary-attainment-earnings.md) — related
 - [Early childhood educators' formal preparation and child development skills are particularly important for successful public preschool programs](ec-educator-preparation-important-for-preschool-success.md) — related
 - [Preschool emotion knowledge predicts kindergarten academic achievement one year later](preschool-emotion-knowledge-predicts-kindergarten-achievement.md) — a narrower finding that bears on this claim
 - [Children's adult-reported and observed effortful control in early elementary school prospectively predicts academic achievement 6 years later](ec-prospective-achievement-six-year.md) — a narrower finding that bears on this claim
-- [The impact of AI on learning, motivation, and meaning differs by life stage: AI functions as a supplement for those with established skills but risks bypassing foundational experiences for younger learners](ai-benefits-differ-by-developmental-stage.md) — related
+- [The impact of AI on learning, motivation, and meaning may differ by life stage: the authors argue that AI can supplement those with established skills but risks letting younger learners bypass foundational experiences](ai-benefits-differ-by-developmental-stage.md) — related
 - [Parents play an important role in young children's math development](parents-role-early-math-development.md) — related
 - [Multiple non-academic competencies (leadership, sports-related skills, work habits, prosocial behavior, locus of control) appear to predict students' later success in higher education and the labor market](non-academic-competencies-predict-later-success.md) — a narrower finding that bears on this claim
 - [Early math exposure in young children is linked to development, math confidence, and later math use (authors' assertion)](early-math-exposure-supports-development-confidence-later-use.md) — a narrower finding that bears on this claim

@@ -38,7 +38,7 @@ sources:
 
 ## Subclaims
 `q2 i?` LLMKT significantly outperforms all existing KT methods (BKT, DKT, DKVMN, AKT, SAINT, simpleKT) and generally outperforms DKT-Sem on both datasets. [→ Alexander Scarlatos 2024](#alexander-scarlatos-2024)
-`q2 i?` On the larger MathDial dataset, LLMKT still maintains a large advantage over all other KT methods. [→ Alexander Scarlatos 2024 (2)](#alexander-scarlatos-2024-2)
+`q2 i?` On the larger MathDial dataset, whose students were simulated by GPT-3.5, LLMKT still maintains a large advantage over all other KT methods (AUC 76.71 against 66.18 for the next best). [→ Alexander Scarlatos 2024 (2)](#alexander-scarlatos-2024-2)
 
 ## Evidence
 
@@ -58,7 +58,7 @@ Alexander Scarlatos, Ryan S. Baker, and Andrew Lan. (2024). Exploring Knowledge 
 
 `q2 · i?` · `design · r2`
 
-MathDial results from the same benchmark comparison, where existing methods improve with more data: "LLMKT still maintains a large advantage over all other KT methods". No test statistic or effect size is printed in this sentence.
+MathDial results from the same benchmark comparison, where existing methods improve with more data: "LLMKT still maintains a large advantage over all other KT methods". In Table 2 LLMKT reaches AUC 76.71 and accuracy 68.41, against 66.18 and 62.17 for DKT-Sem, the next best. The students in MathDial were simulated by GPT-3.5, with crowd workers acting as tutors. No effect size is printed.
 
 > "However, LLMKT still maintains a large advantage over all other KT methods."
 

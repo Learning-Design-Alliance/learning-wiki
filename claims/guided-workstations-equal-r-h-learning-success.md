@@ -45,6 +45,6 @@ Mann-Whitney-U comparison of R (n=31) and H (n=62) subgroups within the guided w
 
 
 ## Related Claims
-- [Guided learning at workstations (G2) produced significantly higher post- and retention-test knowledge than conventional workstations (G1) and teacher-centered instruction (G3) in low achievers](guided-workstations-best-cognitive-outcome-low-achievers.md) — related
+- [Low-achieving eighth graders taught with guided workstations scored higher on post- and retention knowledge tests than those taught with conventional workstations or teacher-centered lessons](guided-workstations-best-cognitive-outcome-low-achievers.md) — related
 - [Regular-level (R) low achievers achieved significantly higher actual and persistent learning success in guided workstations than in both conventional workstations and teacher-centered lessons](r-students-guided-beats-both-alternatives.md) — related
 - [For higher-level (H) low achievers, guided workstations beat conventional workstations but matched teacher-centered instruction in short- and long-term learning](h-students-guided-versus-teacher-centered-equal.md) — related

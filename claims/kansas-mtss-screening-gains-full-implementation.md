@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Universal screening data from full-implementation schools show average fall-to-spring gains in reading and math, largest in kindergarten
-description: Universal screening data from full-implementation schools show average fall-to-spring gains in reading and math, largest in kindergarten
+title: "In a sample of Kansas schools fully implementing MTSS, the share of students at benchmark on reading and math screening rose from fall to spring in 2013/2014, most in kindergarten, with no comparison schools"
+description: "In a sample of Kansas schools fully implementing MTSS, the share of students at benchmark on reading and math screening rose from fall to spring in 2013/2014, most in kindergarten, with no comparison schools"
 id: kansas-mtss-screening-gains-full-implementation
 status: review
 generated:
@@ -15,20 +15,20 @@ sources:
     resource: "http://www.kansasmtss.org/pdf/ex_eval/2015_KS_MTSS_Eval_Report.pdf"
     title: "Reedy, K., & Lacireno-Paquet, N. (2015). Evaluation Brief: Implementation and Outcomes of Kansas Multi-Tier System of Supports: 2011–2014. San Francisco: WestEd. http://www.kansasmtss.org/pdf/ex_eval/2015_KS_MTSS_Eval_Report.pdf"
     author: "Reedy, K., & Lacireno-Paquet, N."
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 3
 ---
 
-# Universal screening data from full-implementation schools show average fall-to-spring gains in reading and math, largest in kindergarten
+# In a sample of Kansas schools fully implementing MTSS, the share of students at benchmark on reading and math screening rose from fall to spring in 2013/2014, most in kindergarten, with no comparison schools
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r3` · `q2`
+> **Evidence** · 1 study · design `r3` · `q1`
 > **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2020**: baselines and conditions change
 
 ## Subclaims
-`q2 i?` Universal screening assessment data from a sample of schools at full implementation show average fall-to-spring gains in reading and math (except third-grade math), with the largest gains in kindergarten (Figure 2, 2013/2014). [→ Reedy 2015](#reedy-2015)
+`q1 i?` In a sample of schools at full implementation, the percentage of students at benchmark on universal screening rose on average from fall to spring in reading and math (except third-grade math), with the largest gains in kindergarten (Figure 2, 2013/2014). [→ Reedy 2015](#reedy-2015)
 
 ## Evidence
 
@@ -36,9 +36,9 @@ sources:
 
 Reedy, K., & Lacireno-Paquet, N. (2015). Evaluation Brief: Implementation and Outcomes of Kansas Multi-Tier System of Supports: 2011–2014. San Francisco: WestEd. http://www.kansasmtss.org/pdf/ex_eval/2015_KS_MTSS_Eval_Report.pdf
 
-`q2 · i?` · `design · r3`
+`q1 · i?` · `design · r3`
 
-Authors' analyses of grade-level universal screening data collected annually from selected schools, plotted for kindergarten through fifth grade in reading and math for 2013/2014. Gains were average across grades except third-grade math; no effect sizes are printed.
+Authors' analyses of grade-level universal screening data collected annually from selected schools, plotted for kindergarten through fifth grade in reading and math for 2013/2014. The figure shows the change in the percentage of students at benchmark, which rose on average except in third-grade math. No effect sizes or comparison schools are reported, and the authors say that state assessment data were inconclusive.
 
 > "Universal screening assessment data from a sample of schools at full implementation shows gains on average for reading and math (except third-grade math), with the largest gains evidenced in kindergarten (see Figure 2)."
 

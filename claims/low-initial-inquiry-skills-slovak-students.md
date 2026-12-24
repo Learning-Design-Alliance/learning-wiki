@@ -46,6 +46,6 @@ Descriptive pre-test results from the two-group study: experimental group mean r
 
 
 ## Related Claims
-- [Teaching with FACTs produces significantly better inquiry-skill post-test results than teacher-centred teaching without FACTs in upper-secondary science](facts-improve-inquiry-skills-teacher-centred.md) — related
-- [A teacher-led sourcing intervention increased upper secondary students' use of source features in search queries during online inquiry](sourcing-intervention-improves-search-queries.md) — related
+- [Upper-secondary classes taught with formative assessment classroom techniques (FACTs) scored higher on an inquiry-skills post-test than classes taught by the same teachers without them](facts-improve-inquiry-skills-teacher-centred.md) — related
+- [Upper secondary students taught a teacher-led sourcing unit used source features in search queries more often at post-test than a non-randomised comparison group](sourcing-intervention-improves-search-queries.md) — related
 - [Students with the weakest pre-intervention sourcing skills showed the clearest positive change during the intervention](weakest-sourcing-skills-benefited-most.md) — related

@@ -46,4 +46,4 @@ End-of-pilot administration of the written strategy survey, analysed with the Ma
 
 
 ## Related Claims
-- [Adult ESL students who read a short story could use incidentally acquired words in sentences, while students who learned word meanings in isolation could not](incidental-reading-enables-productive-word-use.md) — related
+- [Adult ESL students who read a short story gained in using its words in sentences, while students who studied dictionary meanings of the words did not gain significantly](incidental-reading-enables-productive-word-use.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: In Study 2, scaffolded prompts before error-based self-explanation improved self-explanation quality and monitoring accuracy relative to comparisons, with no comprehension differences across prompt conditions
-description: In Study 2, scaffolded prompts before error-based self-explanation improved self-explanation quality and monitoring accuracy relative to comparisons, with no comprehension differences across prompt conditions
+title: "In Study 2, scaffolded prompts before error-based self-explanation improved explanation quality over standard and no prompts, and monitoring accuracy over no prompts only, with no comprehension differences"
+description: "In Study 2, scaffolded prompts before error-based self-explanation improved explanation quality over standard and no prompts, and monitoring accuracy over no prompts only, with no comprehension differences"
 id: scaffolded-prompts-error-based-self-explanation-study2
 status: review
 generated:
@@ -28,14 +28,14 @@ sources:
     rigour: 2
 ---
 
-# In Study 2, scaffolded prompts before error-based self-explanation improved self-explanation quality and monitoring accuracy relative to comparisons, with no comprehension differences across prompt conditions
+# In Study 2, scaffolded prompts before error-based self-explanation improved explanation quality over standard and no prompts, and monitoring accuracy over no prompts only, with no comprehension differences
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Scaffolded prompts significantly improved self-explanation quality relative to both standard and no-prompt conditions and improved metacognitive monitoring accuracy relative to the no-prompt group. [→ Liu et al. 2026](#liu-et-al-2026)
+`q3 i?` Scaffolded prompts significantly improved self-explanation quality relative to both standard and no-prompt conditions (ηp² = 0.456 across conditions) and improved metacognitive monitoring accuracy relative to the no-prompt group but not the standard-prompt group (ηp² = 0.075 across conditions). [→ Liu et al. 2026](#liu-et-al-2026)
 `q3 i?` No significant differences in critical reading comprehension were observed across the scaffolded, standard, and no-prompt conditions. [→ Liu et al. 2026 (2)](#liu-et-al-2026-2)
 
 ## Evidence
@@ -46,7 +46,7 @@ Caiyan Liu, Tao Xin and Zhihui Cai. (2026). GenAI-supported self-explanation and
 
 `q3 · i?` · `causal · r2`
 
-Study 2, a randomized between-subjects experiment (N=113; scaffolded n=39, standard n=37, no-prompt n=37) comparing three GPT-4.1-based chatbot prompt conditions in an error-based learning context with the same four texts as Study 1. Detailed pairwise statistics appear in a section beyond the supplied text.
+Study 2, a randomized between-subjects experiment (N=113; scaffolded n=39, standard n=37, no-prompt n=37) comparing three GPT-4.1-based chatbot prompt conditions in an error-based learning context with the same four texts as Study 1. All three groups explained their errors and then received chatbot feedback. Explanation quality averaged 1.87 with scaffolded prompts, 1.40 with standard prompts and 1.10 with no prompt (both contrasts with the scaffolded group p < .001). Monitoring error was lower with scaffolded prompts than with no prompt (2.2 vs 3.6, p = .012); neither group differed significantly from the standard-prompt group.
 
 > "Scaffolded prompts significantly improved self-explanation quality relative to both comparison groups and metacognitive monitoring accuracy relative to the no-prompt group. However, no significant differences in critical reading comprehension were observed across conditions."
 
@@ -56,7 +56,7 @@ Caiyan Liu, Tao Xin and Zhihui Cai. (2026). GenAI-supported self-explanation and
 
 `q3 · i?` · `causal · r2`
 
-Study 2 randomized between-subjects experiment (N=113) comparing scaffolded, standard, and no-prompt conditions on critical reading comprehension. The article reports no significant differences across conditions; no effect size was printed for this null contrast.
+Study 2 randomized between-subjects experiment (N=113) comparing scaffolded, standard, and no-prompt conditions on critical reading comprehension. The article reports no significant differences across conditions (F(2,108) = 2.18, p > .05, ηp² = 0.039).
 
 > "However, no significant differences in critical reading comprehension were observed across conditions."
 

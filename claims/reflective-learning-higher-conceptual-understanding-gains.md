@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Reflective learning produces significantly higher mean gains in conceptual understanding than lecture-discussion among prospective teachers
-description: Reflective learning produces significantly higher mean gains in conceptual understanding than lecture-discussion among prospective teachers
+title: "Prospective teachers in a reflective learning class gained more in conceptual understanding than matched students in a lecture-discussion class"
+description: "Prospective teachers in a reflective learning class gained more in conceptual understanding than matched students in a lecture-discussion class"
 id: reflective-learning-higher-conceptual-understanding-gains
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Reflective learning produces significantly higher mean gains in conceptual understanding than lecture-discussion among prospective teachers
+# Prospective teachers in a reflective learning class gained more in conceptual understanding than matched students in a lecture-discussion class
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
@@ -37,7 +37,7 @@ Junsay, M. L. (2016). Reflective Learning and Prospective Teachers' Conceptual U
 
 `q2 · i?` · `causal · r2`
 
-Quasi-experimental matched comparison of two intact classes (n=30 per group) reported in Table 5. The mean gain difference of 3.40 was significant, t(29)=2.15, p=.040, favouring the reflective learning group. No effect size was printed.
+Quasi-experimental comparison of two intact mathematics classes taught by the same teacher, one per approach, with 30 pairs of students matched on sex and earlier examination results (Table 5). The mean gain difference of 3.40 was significant, t(29)=2.15, p=.040, favouring the reflective learning group. No effect size was printed.
 
 > "the mean gain scores of the prospective teachers in conceptual understanding exposed to the reflective learning approach (Mgain=15.03) was higher by 3.40 than the mean gain of the scores of prospective teachers exposed in the lecture-discussion approach (Mgain=11.63)"
 

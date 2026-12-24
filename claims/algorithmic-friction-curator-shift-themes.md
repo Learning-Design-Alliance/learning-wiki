@@ -66,7 +66,7 @@ Second theme, "Algorithmic Friction and Cultural Fidelity": base-model outputs w
 ## Related Claims
 - [Thematic analysis of gameplay interviews identifies three core characteristics of AI virtual characters in intangible cultural heritage serious games: anthropomorphism, interactivity, and cultural authenticity](ai-virtual-character-three-core-characteristics.md) — related
 - [Physical Strain, reported by 120 participants, comprises visual fatigue and session exhaustion from reading and verifying AI outputs](physical-strain-visual-fatigue-session-exhaustion.md) — related
-- [Distributed epistemic agency emerges as learners attribute authority to AI outputs and shift responsibility for knowledge validation, though some engage dialogically](distributed-epistemic-agency-machine-authority.md) — related
+- [In one observed lower secondary class, students tended to treat AI outputs as reliable authority, though some used them as a tool for inquiry](distributed-epistemic-agency-machine-authority.md) — related
 - [Design students' self-rated aesthetic appreciation rose more in classes using a VSD-guided generative AI pipeline than in classes using traditional methods over a 12-week course](vsd-generative-ai-aesthetic-appreciation-gains.md) — related
 - [Design students' self-rated confidence in implementing heritage designs rose more in classes using a VSD-guided generative AI pipeline than in classes using traditional methods](vsd-generative-ai-aesthetic-implementation-gains.md) — related
 - [Self-rated cultural identity rose more in classes using the VSD-guided AI pipeline than in classes using traditional methods, though a ceiling effect bounds interpretation](vsd-generative-ai-cultural-identity-gains-ceiling.md) — related

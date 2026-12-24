@@ -53,7 +53,7 @@ Competency-domain subgroup analysis of the 27 included studies, assessed via exa
 - [All three ECE modalities show significant positive effects, with real clinical interactions showing the largest pooled effect](ece-types-subgroup-effects.md) — related
 - [Early clinical exposure significantly improves dental students' overall competency compared with traditional teaching (SMD = 1.25), though evidence certainty is low](ece-improves-dental-student-competency-meta.md) — related
 - [The positive effect of ECE holds in both randomised and nonrandomised study designs](ece-effect-both-rct-and-nrsi.md) — related
-- [Early clinical exposure improves the clinical skills of medical students compared with traditional teaching](ece-improves-clinical-skills.md) — related
-- [Early clinical exposure increases medical knowledge test scores and motivates learning](ece-improves-knowledge-motivation.md) — a narrower finding that bears on this claim
+- [Medical students given early clinical exposure scored higher on clinical skills tests than traditionally taught students in two studies in India](ece-improves-clinical-skills.md) — related
+- [Medical students' knowledge test scores were higher after early clinical exposure than before it in one study, and students in several studies said it motivated their learning](ece-improves-knowledge-motivation.md) — a narrower finding that bears on this claim
 - [Early clinical exposure in undergraduate dental education shows evidence of effectiveness in knowledge, psychomotor skills, and affective domains](ece-dental-effectiveness-cognitive-psychomotor-affective.md) — possibly the same claim (merge candidate)
 - [ECE reduces transition stress from preclinical to clinical training and supports smoother student transition](ece-reduces-transition-stress.md) — related

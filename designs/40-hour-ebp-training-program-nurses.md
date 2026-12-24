@@ -17,7 +17,7 @@ sources:
 # 40-hour EBP training program combining lectures, hands-on practice, and mentored consultation
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 A 40-hour evidence-based practice training program for clinical nurses delivered over 2 weeks, built around the five EBP steps and the PICO format. It comprised "20 hours of face-to-face lectures, 10 hours of group and individual consulting, and 10 hours of hands-on training and participation in evidence-based campaigns and nursing conferences." Participants worked in four teams, "each team mentored by a well-trained, evidence-based nursing facilitator," with debriefing meetings after each class and consultation by appointment.

@@ -46,4 +46,4 @@ The review reports on one retrospective cohort study of post-residency patient o
 
 ## Related Claims
 - [One study found significantly higher patient breastfeeding rates among physicians who participated in case-based PBL training](pbl-patient-outcomes-breastfeeding-rates-holmes.md) — related
-- [An intensive 5-day cataract surgery simulation program lowered posterior capsule rupture rates versus standard training, with competency gains normalizing by 15 months](cataract-simulation-lower-rupture-competency-normalizes.md) — related
+- [Adding an intensive 5-day cataract surgery simulation program to standard training lowered posterior capsule rupture rates versus standard training alone, with the difference in competency scores gone by 15 months](cataract-simulation-lower-rupture-competency-normalizes.md) — related

@@ -52,7 +52,7 @@ Social Cognitive Theory is not a fully unified theory: the literature offers no 
 
 ## Claims
 
-- [Witnessing mentor teachers model advocacy actions shaped novice ESL teachers' advocacy beliefs and practices](../claims/mentor-modeling-shapes-novice-advocacy-beliefs.md) [+W]
+- [Two of six novice ESL teachers said that seeing experienced teachers advocate for emergent bilinguals influenced their own beliefs and practices](../claims/mentor-modeling-shapes-novice-advocacy-beliefs.md) [+W]
 - [Observation behavior is predominantly associated with copied rather than original models, while Construction and Exploration draw more on original models](../claims/observation-pattern-predominantly-copied-models.md) [~W]
 - [Exposure to a video model improves trainee teachers’ skill in using questioning for retrieval by 0.80 SD relative to restudying the evidence summary](../claims/video-model-improves-retrieval-questioning-skill.md) [+M] — attached 2026-10-18 from Sam Sims et al. (2026), which proposed "Pluralistic theoretical framework of modelling drawing on practice-based, social learning and cognitive theories"; tests this page's relationship.
 - [Video models with integrated theory do not improve trainee teachers’ knowledge of questioning for retrieval relative to restudy](../claims/video-model-no-knowledge-gain.md) [-M] — attached 2026-10-18 from Sam Sims et al. (2026), which proposed "Pluralistic theoretical framework of modelling drawing on practice-based, social learning and cognitive theories"; tests this page's relationship.

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Buzz group pre-writing technique improves descriptive writing scores more than conventional teaching
-description: Buzz group pre-writing technique improves descriptive writing scores more than conventional teaching
+title: "In one small study, a class using buzz-group pre-writing gained more in writing scores than a conventionally taught class"
+description: "In one small study, a class using buzz-group pre-writing gained more in writing scores than a conventionally taught class"
 id: buzz-group-improves-descriptive-writing-scores
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 1
 ---
 
-# Buzz group pre-writing technique improves descriptive writing scores more than conventional teaching
+# In one small study, a class using buzz-group pre-writing gained more in writing scores than a conventionally taught class
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` The buzz group experimental class improved its mean writing score from 63.2 on the pre-test to 77.2 on the post-test, a 14-point gain attributed to the buzz group pre-writing treatment. [→ Tagor Pangaribuan & Sondang Manik 2018](#tagor-pangaribuan-sondang-manik-2018)
+`q2 i?` The buzz group experimental class improved its mean writing score from 63.2 on the pre-test to 77.2 on the post-test, a 14-point gain, against 62.6 to 67.7 in the conventionally taught class. [→ Tagor Pangaribuan & Sondang Manik 2018](#tagor-pangaribuan-sondang-manik-2018)
 
 ## Evidence
 
@@ -37,12 +37,12 @@ Tagor Pangaribuan & Sondang Manik. (2018). The Effect of Buzz Group Technique an
 
 `q2 · i?` · `causal · r1`
 
-Quasi-experimental study of 20 students in the buzz group class at SMA HKBP 1 Tarutung, with pre-test and post-test writing scores compared after eight meetings of treatment. The article reports "the means post test score was 77.2" against a pre-test mean of 63.2.
+Quasi-experimental study at SMA HKBP 1 Tarutung with one class per condition, assigned by drawing lots, and 20 students listed in the buzz group class; writing was scored before and after about eight meetings. The printed analysis of variance contains arithmetic errors (F is given as 78.19, but its mean squares give 7.82), so the size of the difference is uncertain. The article reports "the means post test score was 77.2" against a pre-test mean of 63.2.
 
 > "The means score of pre-test was 63.2 and the means post test score was 77.2 the gap between the means of score pre-test and post-test was 14. The range of this data indicated there was significant process during teaching and learning using buzz group."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Prints statistics that cannot be right: Table 10 gives F = 78.19 for mean squares 457.59 and 58.52 (which give 7.82), and other F values elsewhere; the totals 1218, 1389 and 1341 match the stated means only for 18 students, while the tables list 20; the within-group df of 48 implies 51 students.
 
 ## Related Claims
 - [ANOVA shows a statistically significant difference in writing scores across buzz group, clustering, and control groups](anova-significant-writing-difference-three-groups.md) — related

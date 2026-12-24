@@ -48,7 +48,7 @@ Second-stage analysis comparing intervention and control groups using t tests an
 - [Prior studies reviewed report that summer bridge participants persist to the second year and earn higher GPAs than non-participants](prior-studies-bridge-persistence-gpa.md) — a broader claim this one bears on
 - [Fall-to-fall retention was significantly higher for the 2015 Summer Bridge cohort than for controls](summer-bridge-fall-to-fall-retention-cohort-2015.md) — related
 - [Summer Bridge participants at a Hispanic-serving community college outperformed non-participants in gatekeeper course pass rates, with gains growing across cohorts](summer-bridge-gatekeeper-pass-rates-hispanic-community-college.md) — possibly the same claim (merge candidate)
-- [In one NVCC summer bridge cohort, 100 percent of students continued to the next semester, described as much higher than normal retention rates](nvcc-bridge-program-full-retention.md) — related
+- [In one NVCC summer bridge cohort, 100 percent of students who completed the program were reported to continue to the next semester, described as much higher than normal retention](nvcc-bridge-program-full-retention.md) — related
 - [Credits earned and GPA are strongly correlated (r = .59) in Dutch higher education](credits-earned-gpa-strongly-correlated-dutch-higher-education.md) — related
 - [Most programs measuring GPA reported success, but seven compared bridge students to others without controlling for prior academic ability](bridge-gpa-outcomes-methodological-variation.md) — related
 - [UASP participants earn higher first-year GPAs and pass rates, with medium effects](uasp-higher-gpa-pass-rates.md) — related

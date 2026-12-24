@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Year-averaged classroom observation scores provided reliable information to distinguish overall teacher performance (reliabilities .53–.61 and .70–.77), but dimension-level differences had limited reliability (.35–.43 and .18–.30)
-description: Year-averaged classroom observation scores provided reliable information to distinguish overall teacher performance (reliabilities .53–.61 and .70–.77), but dimension-level differences had limited reliability (.35–.43...
+title: "Classroom observation scores averaged over four observations gave some reliable information about overall teacher performance (reliabilities .53–.61 and .70–.77), but differences between dimensions had limited reliability (.35–.43 and .18–.30)"
+description: "Classroom observation scores averaged over four observations gave some reliable information about overall teacher performance (reliabilities .53–.61 and .70–.77), but differences between dimensions had limited reliability (.35–.43 and .18–.30)"
 id: observation-scores-reliable-overall-not-dimension
 status: review
 generated:
@@ -12,40 +12,40 @@ newest_evidence: 2017
 recheck_by: 2020
 sources:
   - id: garet-2017
-    resource: "http://ies.ed.gov/ncee"
-    title: "Garet, M.S., Wayne, A.J., Brown, S., Rickles, J., Song, M., and Manzeske, D. (2017). The Impact of Providing Performance Feedback to Teachers and Principals (NCEE 2018-4001). Washington, DC: National Center for Education Evaluation and Regional Assistance, Institute of Education Sciences, U.S. Department of Education. http://ies.ed.gov/ncee"
+    resource: "https://eric.ed.gov/?id=ED578873"
+    title: "Garet, M.S., Wayne, A.J., Brown, S., Rickles, J., Song, M., and Manzeske, D. (2017). The Impact of Providing Performance Feedback to Teachers and Principals (NCEE 2018-4001). Washington, DC: National Center for Education Evaluation and Regional Assistance, Institute of Education Sciences, U.S. Department of Education. https://eric.ed.gov/?id=ED578873"
     author: Garet, M.S., Wayne, A.J., Brown, S., Rickles, J., Song, M., and Manzeske, D.
-    q: 3
+    q: 1
     i: "?"
     kind: causal
     rigour: 2
   - id: garet-2017-2
-    resource: "http://ies.ed.gov/ncee"
-    title: "Garet, M.S., Wayne, A.J., Brown, S., Rickles, J., Song, M., and Manzeske, D. (2017). The Impact of Providing Performance Feedback to Teachers and Principals (NCEE 2018-4001). Washington, DC: National Center for Education Evaluation and Regional Assistance, Institute of Education Sciences, U.S. Department of Education. http://ies.ed.gov/ncee"
+    resource: "https://eric.ed.gov/?id=ED578873"
+    title: "Garet, M.S., Wayne, A.J., Brown, S., Rickles, J., Song, M., and Manzeske, D. (2017). The Impact of Providing Performance Feedback to Teachers and Principals (NCEE 2018-4001). Washington, DC: National Center for Education Evaluation and Regional Assistance, Institute of Education Sciences, U.S. Department of Education. https://eric.ed.gov/?id=ED578873"
     author: Garet, M.S., Wayne, A.J., Brown, S., Rickles, J., Song, M., and Manzeske, D.
-    q: 3
+    q: 1
     i: "?"
     kind: causal
     rigour: 3
 ---
 
-# Year-averaged classroom observation scores provided reliable information to distinguish overall teacher performance (reliabilities .53–.61 and .70–.77), but dimension-level differences had limited reliability (.35–.43 and .18–.30)
+# Classroom observation scores averaged over four observations gave some reliable information about overall teacher performance (reliabilities .53–.61 and .70–.77), but differences between dimensions had limited reliability (.35–.43 and .18–.30)
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r2`–`r3` · `q3`
+> **Evidence** · 1 study (2 entries) · causal `r2`–`r3` · `q1`
 > **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2020**: tool and model accuracy changes quickly
 
 ## Subclaims
-`q3 i?` Overall classroom observation scores averaged over the year had Year 2 reliabilities of .53 to .61 and .70 to .77 for the two rubrics. [→ Garet 2017](#garet-2017)
-`q3 i?` Differences in teachers' observation ratings across dimensions had limited reliability even when averaged over the year, with Year 2 reliabilities of .35 to .43 and .18 to .30. [→ Garet 2017 (2)](#garet-2017-2)
+`q1 i?` Overall classroom observation scores averaged over the year's four observations had Year 2 reliabilities of .53 to .61 (CLASS) and .70 to .77 (FFT), against .33 and .51 for a single observation. [→ Garet 2017](#garet-2017)
+`q1 i?` Differences in teachers' observation ratings across dimensions had limited reliability even when averaged over the year, with Year 2 reliabilities of .35 to .43 and .18 to .30. [→ Garet 2017 (2)](#garet-2017-2)
 
 ## Evidence
 
 ### Garet 2017
 
-Garet, M.S., Wayne, A.J., Brown, S., Rickles, J., Song, M., and Manzeske, D. (2017). The Impact of Providing Performance Feedback to Teachers and Principals (NCEE 2018-4001). Washington, DC: National Center for Education Evaluation and Regional Assistance, Institute of Education Sciences, U.S. Department of Education. http://ies.ed.gov/ncee
+Garet, M.S., Wayne, A.J., Brown, S., Rickles, J., Song, M., and Manzeske, D. (2017). The Impact of Providing Performance Feedback to Teachers and Principals (NCEE 2018-4001). Washington, DC: National Center for Education Evaluation and Regional Assistance, Institute of Education Sciences, U.S. Department of Education. https://eric.ed.gov/?id=ED578873
 
-`q3 · i?` · `causal · r2`
+`q1 · i?` · `causal · r2`
 
 Reliability analysis of the study's two classroom observation rubrics, reported in the executive summary; year-averaged overall scores showed reliabilities of ".53 to .61 and .70 to .77" for the two rubrics, with similar Year 1 reliabilities.
 
@@ -53,9 +53,9 @@ Reliability analysis of the study's two classroom observation rubrics, reported 
 
 ### Garet 2017 (2)
 
-Garet, M.S., Wayne, A.J., Brown, S., Rickles, J., Song, M., and Manzeske, D. (2017). The Impact of Providing Performance Feedback to Teachers and Principals (NCEE 2018-4001). Washington, DC: National Center for Education Evaluation and Regional Assistance, Institute of Education Sciences, U.S. Department of Education. http://ies.ed.gov/ncee
+Garet, M.S., Wayne, A.J., Brown, S., Rickles, J., Song, M., and Manzeske, D. (2017). The Impact of Providing Performance Feedback to Teachers and Principals (NCEE 2018-4001). Washington, DC: National Center for Education Evaluation and Regional Assistance, Institute of Education Sciences, U.S. Department of Education. https://eric.ed.gov/?id=ED578873
 
-`q3 · i?` · `causal · r3`
+`q1 · i?` · `causal · r3`
 
 The same reliability analysis found dimension-level score differences had limited reliability for identifying areas for improvement, with Year 2 reliabilities of ".35 to .43 and .18 to .30"; observation score reliabilities were similar in Year 1.
 

@@ -46,5 +46,5 @@ The authors' theoretical argument (type e) motivating a new framework: existing 
 
 ## Related Claims
 - [Existing ACLS taxonomies describe support dimensions but fall short of an integrated instructional framework grounded in learning theory](acls-taxonomies-lack-integrated-framework.md) — related
-- [The universality of a single computational thinking framework is problematic when applying it to a different context](ct-framework-universality-problematic-across-contexts.md) — related
+- [Weller and colleagues argue that one computational thinking framework does not carry over well to a different context, such as an introductory physics class](ct-framework-universality-problematic-across-contexts.md) — related
 - [Most CBIs provide little to no information about how theory was applied in their design](cbis-lack-theory-application-detail.md) — related

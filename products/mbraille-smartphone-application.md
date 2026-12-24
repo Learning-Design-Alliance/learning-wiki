@@ -23,7 +23,7 @@ mBRAILLE is a smartphone-based interactive application developed to teach early 
 - **mBRAILLE smartphone application for teaching early Braille-writing skills in English and Bangla**: mBRAILLE is a smartphone-based interactive application for teaching early Braille-writing skills in English and Bangla, developed to provide "a cheap and affordable technology to the visually impaired (VI) students in Bangladesh". The application was evaluated in a two-stage study covering five usability criteria and teaching ability, and the authors conclude it "can be implemented in Bangladesh to assist VI students". (Nahar et al. (2019))
 
 ### Claims
-- [Five blind first-graders wrote more Braille letters correctly in the mBRAILLE app after an hour of training and two follow-up sessions than at first use, with no comparison group](../claims/mbraille-teaching-ability-positive.md) [+M]
+- [Five blind first-graders wrote more Braille letters correctly in the mBRAILLE app after an hour of training and two follow-up sessions than at first use, with no comparison group](../claims/mbraille-teaching-ability-positive.md) [+W]
 
 ## Related Products and Programmes
 -

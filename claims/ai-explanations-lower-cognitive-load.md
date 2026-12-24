@@ -65,7 +65,7 @@ In the same study, extrinsic cognitive load was measured with three adapted item
 
 ## Related Claims
 - [ADA use shows a modest non-significant tendency toward increased intrinsic and extrinsic cognitive load, contrary to prior chatbot research](ada-cognitive-load-slightly-increased-non-significant.md) — related
-- [GenAI training leaves total cognitive load comparable while marginally raising intrinsic cognitive load](genai-training-comparable-load-marginal-intrinsic-increase.md) — related
+- [GenAI scaffolding training did not significantly change students' cognitive load during AI-assisted problem solving](genai-training-comparable-load-marginal-intrinsic-increase.md) — related
 - [Learning with AI-generated explanations raises situational interest compared with textbook materials](ai-explanations-raise-situational-interest.md) — related
 - [Learning with AI-generated explanations raises sixth-graders' positive-activating emotions compared with textbook materials](ai-explanations-raise-positive-activating-emotions.md) — related
 - [Using the AI chatbot ADA significantly enhances ninth-graders' situational interest in mathematics compared with conventional differentiation materials](ada-significantly-raises-situational-interest.md) — related

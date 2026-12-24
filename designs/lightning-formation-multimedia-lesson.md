@@ -17,7 +17,7 @@ sources:
 # The lightning-formation multimedia lesson used in Mayer and Moreno's 1998 split-attention study
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 review), `q3` · 1 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 4 studies (3 causal, 1 review), `q3` · 3 of 4 report an effect size
 
 ## Description
 This is the multimedia lesson on lightning formation that Moreno developed for her first major study on multimedia learning with Mayer, published in the Journal of Educational Psychology in 1998. The editorial opens the lesson with the sentence "Cool moist air moves over a warmer surface and becomes heated" and reproduces early words and graphics from it as Fig. 1. Mayer reports that "the lightning passage has been used in more than a dozen published experiments conducted at UCSB and around the world," making it a widely reused stimulus in multimedia learning research.

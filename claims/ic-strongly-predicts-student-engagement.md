@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Instructional communication strongly predicts perceived student engagement (β = 0.82)
-description: Instructional communication strongly predicts perceived student engagement (β = 0.82)
+title: "Teachers who rate their own instructional communication more highly also rate their students as more engaged (β = 0.82)"
+description: "Teachers who rate their own instructional communication more highly also rate their students as more engaged (β = 0.82)"
 id: ic-strongly-predicts-student-engagement
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Instructional communication strongly predicts perceived student engagement (β = 0.82)
+# Teachers who rate their own instructional communication more highly also rate their students as more engaged (β = 0.82)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` IC strongly predicted student engagement (β = 0.82, p < .001), explaining 71.7% of variance in perceived engagement. [→ Aynalem Workineh Birhanu 2026](#aynalem-workineh-birhanu-2026)
+`q2 i?` Teachers' ratings of their instructional communication (IC) strongly predicted their ratings of student engagement (β = 0.82, p < .001), explaining 71.7% of its variance. [→ Aynalem Workineh Birhanu 2026](#aynalem-workineh-birhanu-2026)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Aynalem Workineh Birhanu, Tolla Tiruwork Tamiru, Abebe Amare Sahile. (2026). The
 
 `q2 · i?` · `associational · r2`
 
-SEM analysis in the same study of 278 Ethiopian college teachers. The model showed a "strong positive effect (β = 0.82, p <.001)" of IC on SE, with IC explaining 71.7% of variance in SE. Engagement was measured via teacher perceptions only.
+SEM analysis in the same study of 278 Ethiopian college teachers. The model showed a "strong positive effect (β = 0.82, p <.001)" of IC on SE, with IC explaining 71.7% of variance in SE. Communication and engagement were both rated by the same teachers in one survey, and students were not asked, so part of the association may come from shared self-report.
 
 > "IC → SE: strong positive effect (β = 0.82, p <.001)."
 

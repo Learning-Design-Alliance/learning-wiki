@@ -45,5 +45,5 @@ The article cites preliminary evidence from development pilot series of internet
 
 
 ## Related Claims
-- [Serious-game training improved economy of time and motion and reduced the help needed from the supervising surgeon](serious-game-economy-and-independence.md) — related
+- [Training with a chest-tube serious-game app improved ratings of economy of time and motion and reduced the help students needed, compared with an unrelated app module](serious-game-economy-and-independence.md) — related
 - [Competence was sustained through peer supervision, which supported wellbeing, though non-specialist supervisors were felt to lack relevant expertise](peer-supervision-sustains-competence-and-wellbeing.md) — related

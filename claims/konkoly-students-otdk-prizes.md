@@ -47,4 +47,3 @@ Descriptive tally by the program organizers of student awards at the national Sc
 
 ## Related Claims
 - [A student meteor-research project presented at the 2019 MAES won first place in the state-school student group category](maes-2019-meteor-project-first-place-state-schools.md) — related
-- [The authors' mentored projects show high competition placement rates and frequent publication](mentored-science-project-outcome-rates.md) — a broader claim this one bears on

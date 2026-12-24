@@ -45,4 +45,4 @@ Within-experimental-group testing across three testing points (April 2014, July 
 
 
 ## Related Claims
-- [The flipped-learning experimental group improved TOEIC scores significantly more than the paper-based control group](flipped-course-toeic-gain-exceeds-control.md) — related
+- [Students in a flipped TOEIC course with mobile courseware and self-evaluation scored higher on the post-test than students following the same course design on paper (d = .56)](flipped-course-toeic-gain-exceeds-control.md) — related

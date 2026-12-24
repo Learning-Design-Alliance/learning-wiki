@@ -12,7 +12,7 @@ newest_evidence: 2025
 sources:
   - id: marina-babayeva-2025
     resource: "https://doi.org/10.48550/arXiv.2506.16193"
-    title: "Marina Babayeva. (2025). Enhancing Physics Hand-on Lab through Online Educational Tools. Originally published 2023. [doi:10.48550/arXiv.2506.16193](https://doi.org/10.48550/arXiv.2506.16193)"
+    title: "Marina Babayeva. (2025). Enhancing Physics Hand-on Lab through Online Educational Tools. [doi:10.48550/arXiv.2506.16193](https://doi.org/10.48550/arXiv.2506.16193)"
     author: Marina Babayeva
     q: 2
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Marina Babayeva 2025
 
-Marina Babayeva. (2025). Enhancing Physics Hand-on Lab through Online Educational Tools. Originally published 2023. [doi:10.48550/arXiv.2506.16193](https://doi.org/10.48550/arXiv.2506.16193)
+Marina Babayeva. (2025). Enhancing Physics Hand-on Lab through Online Educational Tools. [doi:10.48550/arXiv.2506.16193](https://doi.org/10.48550/arXiv.2506.16193)
 
 `q2 · i?` · `design · r2`
 
@@ -45,4 +45,4 @@ Following the pilot, Nearpod was adopted as the primary environment for content 
 
 
 ## Related Claims
-- [Integrating the IDSA into an existing learning management system limited usability, as the platform predefined frontend structure and navigation](idsa-lms-integration-usability-tradeoff.md) — related
+- [Integrating a digital study assistant into an existing learning management system limited its usability, its developers report, because the platform partly predefined the frontend structure and navigation](idsa-lms-integration-usability-tradeoff.md) — related

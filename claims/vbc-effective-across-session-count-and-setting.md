@@ -47,5 +47,5 @@ Subgroup analyses reported in the Results section assessed number of sessions an
 ## Related Claims
 - [VBC advantage over controls is largest against no-specific-feedback controls and non-significant against controls receiving supplementary training material](vbc-advantage-varies-by-control-feedback-type.md) — related
 - [Video-based coaching produces significantly higher final surgical technical performance scores than control feedback methods](vbc-higher-final-performance-scores.md) — a broader claim this one bears on
-- [Video-based coaching produces significantly larger improvement from baseline to final assessment than control feedback](vbc-larger-change-scores-baseline.md) — a broader claim this one bears on
+- [In surgical training, video-based coaching produces significantly larger improvement in technical skill from baseline to final assessment than control conditions](vbc-larger-change-scores-baseline.md) — a broader claim this one bears on
 - [The overwhelming majority of VBC participants across the studies found VBC a useful training tool](vbc-perceived-usefulness-positive.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Students' self-reports of task effortfulness do not validly indicate a task's object-level cognitive requirements"
-description: "Students' self-reports of task effortfulness do not validly indicate a task's object-level cognitive requirements"
+title: "Students' self-reports of task effortfulness may reflect their feelings and motivational beliefs as well as the task's cognitive requirements"
+description: "Students' self-reports of task effortfulness may reflect their feelings and motivational beliefs as well as the task's cognitive requirements"
 id: effort-self-reports-not-valid-cognitive-requirements
 status: review
 generated:
@@ -21,7 +21,7 @@ sources:
     rigour: 3
 ---
 
-# Students' self-reports of task effortfulness do not validly indicate a task's object-level cognitive requirements
+# Students' self-reports of task effortfulness may reflect their feelings and motivational beliefs as well as the task's cognitive requirements
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r3` · `q2`

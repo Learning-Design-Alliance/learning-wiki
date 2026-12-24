@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Senior residents report engagement with simulation declines unless activities are highly realistic and tailored to advanced learning needs
-description: Senior residents report engagement with simulation declines unless activities are highly realistic and tailored to advanced learning needs
+title: "Neurosurgical experts and junior residents say senior residents disengage from simulation unless it is highly realistic and tailored to advanced learning needs"
+description: "Neurosurgical experts and junior residents say senior residents disengage from simulation unless it is highly realistic and tailored to advanced learning needs"
 id: senior-resident-engagement-declines-without-realism-yield
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 3
 ---
 
-# Senior residents report engagement with simulation declines unless activities are highly realistic and tailored to advanced learning needs
+# Neurosurgical experts and junior residents say senior residents disengage from simulation unless it is highly realistic and tailored to advanced learning needs
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r3` · `q2`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Senior residents reported that engagement with simulation declines unless the activities are highly realistic and tailored to advanced learning needs, with perceived educational value and relevance as motivators. [→ Roche Adam F. 2025](#roche-adam-f-2025)
+`q2 i?` Interviewed experts and junior residents described senior residents' engagement with simulation as declining unless the activities are highly realistic and tailored to advanced learning needs, with perceived educational value and relevance as motivators. [→ Roche Adam F. 2025](#roche-adam-f-2025)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Roche Adam F., Kavanagh Dara O., Crimmins Darach, McGuire Barry B., O'Brien Donn
 
 `q2 · i?` · `qualitative · r3`
 
-Inductive thematic analysis of interviews with neurosurgical experts and residents: senior residents "reported that engagement with simulation declines unless the activities are highly realistic and tailored to advanced learning needs", with perceived educational value and relevance as motivators.
+Inductive thematic analysis of 13 interviews, with nine neurosurgical experts and four junior residents (years three and four of an eight-year programme). The article says senior residents "reported that engagement with simulation declines unless the activities are highly realistic and tailored to advanced learning needs", with perceived educational value and relevance as motivators.
 
 > "Senior residents reported that engagement with simulation declines unless the activities are highly realistic and tailored to advanced learning needs."
 
@@ -46,7 +46,7 @@ Inductive thematic analysis of interviews with neurosurgical experts and residen
 
 ## Related Claims
 - [Neurosurgical residents and experts report that simulation-based education improves technical competence and confidence](see-improves-technical-competence-confidence-neurosurgery.md) — related
-- [Perceived realism and transferability to clinical practice influenced residents' motivation to use VR simulation](realism-transferability-shape-vr-motivation.md) — related
+- [First-year residents interviewed described realism and transferability to clinical practice as important to their motivation to use VR simulation](realism-transferability-shape-vr-motivation.md) — related
 - [Specialty nurses and their trainers reported that the closer training content is to authentic clinical scenarios, the smoother its translation into practice](contextualized-teaching-facilitates-transfer.md) — related
 - [Participants most cited improved teamwork and exposure to rare clinical scenarios as key benefits](simulation-participants-valued-teamwork-and-rare-scenario-exposure.md) — related
 - [Open-ended learner feedback revealed four themes: trust in AI scaffolding, feedback clarity, engagement, and task authenticity](cyberagents-qualitative-four-themes.md) — related

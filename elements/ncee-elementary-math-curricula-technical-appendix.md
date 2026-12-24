@@ -39,7 +39,7 @@ A technical appendix published by the U.S. Department of Education's Institute o
 ## Claims
 
 - [Teachers dedicating more time to whole-class instruction is associated with increased student math achievement](../claims/more-whole-class-instruction-time-higher-math-achievement.md) [+W]
-- [Using more representations of mathematical ideas is associated with increased student math achievement](../claims/more-representations-mathematical-ideas-higher-achievement.md) [+W]
+- [In 2nd grade, but not 1st, teachers demonstrating more representations of mathematical ideas was associated with higher student math achievement](../claims/more-representations-mathematical-ideas-higher-achievement.md) [+W]
 - [Teachers suggesting specific practices in response to students' work is associated with higher math achievement in 1st grade only](../claims/suggesting-specific-practices-first-grade-higher-achievement.md) [+W]
 
 ## Related Elements

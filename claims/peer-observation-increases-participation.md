@@ -12,7 +12,7 @@ newest_evidence: 2015
 sources:
   - id: vani-2015
     resource: "https://doi.org/10.26634/jelt.5.3.3562"
-    title: "V. Vijaya Vani. (2015). The Impact of Peer Observation and Feedback on Technical Seminar Presentations: A Constructive Model. i-manager's Journal of English Language Teaching, Vol. 5, No. 3, July-September. https://www.teachingenglish.org.uk/article/peer-observation [doi:10.26634/jelt.5.3.3562](https://doi.org/10.26634/jelt.5.3.3562)"
+    title: "V. Vijaya Vani. (2015). The Impact of Peer Observation and Feedback on Technical Seminar Presentations: A Constructive Model. i-manager's Journal of English Language Teaching, Vol. 5, No. 3, July-September. https://eric.ed.gov/?id=EJ1097370 [doi:10.26634/jelt.5.3.3562](https://doi.org/10.26634/jelt.5.3.3562)"
     author: V. Vijaya Vani
     q: 2
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Vani 2015
 
-V. Vijaya Vani. (2015). The Impact of Peer Observation and Feedback on Technical Seminar Presentations: A Constructive Model. i-manager's Journal of English Language Teaching, Vol. 5, No. 3, July-September. https://www.teachingenglish.org.uk/article/peer-observation [doi:10.26634/jelt.5.3.3562](https://doi.org/10.26634/jelt.5.3.3562)
+V. Vijaya Vani. (2015). The Impact of Peer Observation and Feedback on Technical Seminar Presentations: A Constructive Model. i-manager's Journal of English Language Teaching, Vol. 5, No. 3, July-September. https://eric.ed.gov/?id=EJ1097370 [doi:10.26634/jelt.5.3.3562](https://doi.org/10.26634/jelt.5.3.3562)
 
 `q2 · i?` · `design · r2`
 
@@ -46,6 +46,6 @@ Author's concluding interpretation of the two-spell study with 20 third-year B.T
 
 ## Related Claims
 - [Students reported feeling more comfortable giving technical seminars before peers than before teachers](students-more-comfortable-presenting-to-peers.md) — related
-- [Unstructured peer observation without guidance produces vague, negative feedback that is unhelpful to presenters](unstructured-peer-feedback-vague-negative.md) — reports the opposite
+- [When ten engineering students gave feedback on peers' seminars without guidance on what to observe, the author judged it vague, mostly negative and unhelpful to presenters](unstructured-peer-feedback-vague-negative.md) — reports the opposite
 - [A structured feedback format enabled peer observers to observe systematically and helped presenters identify areas to improve](structured-peer-feedback-format-improves-presentations.md) — related
 - [Student teachers viewed delayed video-based feedback favorably, citing reduced anxiety and comfort, but noted technical and observational limitations](social-validity-delayed-video-feedback.md) — related

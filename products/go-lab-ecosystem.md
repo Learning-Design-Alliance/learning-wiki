@@ -13,7 +13,7 @@ generated:
 # Go-Lab ecosystem
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 3 claims (3 for) · 2 studies (1 causal, 1 review), `q2` · 0 of 2 report an effect size · 3 claims rest on one study
+> **Evidence** · 3 claims (3 for) · 2 studies (1 causal, 1 review), `q1`–`q2` · 0 of 2 report an effect size · 3 claims rest on one study
 
 ## Description
 The Go-Lab ecosystem, including the Graasp authoring and implementation platform and Golabz repository, is a technology environment developed and maintained to help teachers create and use inquiry-based STEM learning spaces.
@@ -27,7 +27,7 @@ The Go-Lab ecosystem, including the Graasp authoring and implementation platform
 ### Claims
 - [Re-used Inquiry Learning Spaces were about four times more likely to be implemented than those created from scratch, and scaffolding increased the implementation rate](../claims/reused-ils-four-times-more-likely-implemented-scaffolding-increases.md) [+W]
 - [The higher the maturation level of an Inquiry Learning Space (create, share, co-create, publish), the higher its probability of being implemented in a classroom](../claims/higher-maturation-level-higher-ils-implementation-probability.md) [+W]
-- [9th-grade students' photosynthesis knowledge was statistically significantly higher after a three-hour inquiry-based photosynthesis intervention via the Go-LAB platform than before it, in one single-group pre-post study with no comparison group](../claims/golab-inquiry-photosynthesis-pre-post-gain.md) [+M]
+- [9th-grade students' photosynthesis knowledge was statistically significantly higher after a three-hour inquiry-based photosynthesis intervention via the Go-LAB platform than before it, in one single-group pre-post study with no comparison group](../claims/golab-inquiry-photosynthesis-pre-post-gain.md) [+W]
 
 ## Related Products and Programmes
 

@@ -39,7 +39,7 @@ When learners systematically observe and record their own attention or behavior 
 
 ## Subclaims
 
-`q3 i?` A meta-analysis of six single-case studies (14 single-case designs, 14 students with or at risk for disabilities) found a technology-based self-monitoring intervention (I-Connect) produced a consistent, abrupt increase in on-task behavior, with a positive effect in every A-B comparison and no reported reversals. [→ Scheibel et al. 2023](#scheibel-et-al-2023)
+`q3 i?` A meta-analysis of six single-case studies (14 single-case designs, 14 students with or at risk for disabilities) found a technology-based self-monitoring intervention (I-Connect) produced a consistent, abrupt increase in on-task behavior, with a positive effect in every A-B comparison. [→ Scheibel et al. 2023](#scheibel-et-al-2023)
 
 `q3 i?` A meta-analytic review of nine single-case studies using tactile-cued self-monitoring devices found generally large increases in on-task/behavioral outcomes from baseline to intervention (median Phi = 0.74 across 27 instituting-intervention comparisons), though two of nine studies reported weak or no effect sizes. [→ McDougall et al. 2015](#mcdougall-et-al-2015)
 
@@ -51,7 +51,7 @@ Scheibel, G., Zimmerman, K. N., & Wills, H. P. (2023). Increasing on-task behavi
 
 `q3 · peer-reviewed meta-analysis of single-case designs` · `i? · reported effect is a log response ratio (LRRi = 0.86, 95% CI [0.68, 1.04]), not a d/g/r/OR-family statistic, so no numeric i is coded` · `n=6 studies (14 single-case designs, 14 students)` · `quant-synthesis · r1`
 
-Students with or at risk for disabilities (grades 4–12) used I-Connect, a mobile/desktop self-monitoring app, to rate their own on-task behavior at scheduled intervals (mostly every 15–60 seconds) after 20–45 minutes of training. Pooling 14 A-B single-case comparisons across six studies in a random-effects multilevel meta-analysis, the authors found a functional relation and an abrupt increase in on-task behavior for all 14 designs, with the average within-case effect (log response ratio, LRRi = 0.86) corresponding to an unweighted average 198% increase in on-task behavior (range 19%–834%) once self-monitoring was introduced. Effects were similar whether or not reinforcement was added to the self-monitoring procedure.
+Students with or at risk for disabilities (ages 9–17, elementary and secondary) used I-Connect, a mobile/desktop self-monitoring app, to rate their own on-task behavior at scheduled intervals (mostly every 15–60 seconds) after 20–45 minutes of training. Pooling 14 A-B single-case comparisons across six studies in a random-effects multilevel meta-analysis, the authors found a functional relation and an abrupt increase in on-task behavior for all 14 designs, with an average within-case effect (log response ratio) of LRRi = 0.86. The unweighted average increase in on-task behavior across comparisons was 198% (range 19%–834%) once self-monitoring was introduced. Effects were similar whether or not reinforcement was added to the self-monitoring procedure.
 
 ### McDougall et al. 2015
 
@@ -100,7 +100,7 @@ The evidence recorded above comes from single-case designs with students with or
 - [Behaviorism](../theories/behaviorism.md) — self-monitoring interventions derive from behavioral self-control techniques in which recording and feedback function as contingent consequences.
 - [Achievable micro-goals](../strategies/achievable_micro-goals.md) — monitoring on-task behavior pairs naturally with setting short, concrete work goals.
 - [Disruptive student behavior is associated with less academic engaged time and lower achievement](disruptive-behavior-lowers-engagement-and-achievement.md) — related
-- [Classroom physical activity increases children's on-task behaviour, with no consistent gain on attention or other cognitive tests](classroom-physical-activity-improves-attention.md) — related
+- [Classroom physical activity increases children's on-task behaviour, with mixed results on attention and other cognitive tests](classroom-physical-activity-improves-attention.md) — related
 - [Self-determination skills instruction for students with disabilities increases self-determination on some measures but not others](self-determination-instruction-improves-outcomes.md) — related
 - [Single-case effects of self-management interventions are moderated by student race and special education status, with more pronounced effects for African American students and students receiving special education services](sm-effects-moderated-race-special-education.md) — related
 - [School-based self-management interventions significantly and positively impact classroom behaviors of school-age students with challenging behaviors (single-case design synthesis)](sm-interventions-improve-classroom-behaviors-scd-meta.md) — a broader claim this one bears on
@@ -112,4 +112,4 @@ The evidence recorded above comes from single-case designs with students with or
 - [Self-management interventions significantly and positively impact academic outcomes (achievement and work completion) in single-case design studies](sm-interventions-improve-academic-outcomes-scd.md) — related
 - [Monitoring tools produce a moderate effect on academic achievement (d = 0.42), supporting a reactivity effect](monitoring-tools-achievement-d042.md) — related
 - [Instituting TCSM produced larger Phi effects (Md = 0.74) than removing TCSM in reversal designs (Md = 0.32)](tcsm-instituting-larger-phi-than-removing.md) — related
-- [Teachers and students reported that self-monitoring strategies supported academic self-monitoring but produced little behavioral change and were not used for self-regulation](qualitative-views-self-monitoring-strategies.md) — reports the opposite
+- [Teachers saw self-monitoring strategies as academically helpful to fifth graders, but teachers and students reported little change in behavior](qualitative-views-self-monitoring-strategies.md) — reports the opposite

@@ -10,13 +10,12 @@ generated:
   at: 2026-11-19
 evidence_strength: weak
 newest_evidence: 2022
-source_checked: 2026-12-22
 sources:
   - id: daniel-e-reichart-2021
     resource: "https://doi.org/10.1119/10.0007416"
     title: "Daniel E. Reichart. (2021). Robotic Telescope Labs for Survey-Level Undergraduates. [doi:10.1119/10.0007416](https://doi.org/10.1119/10.0007416)"
     author: Daniel E. Reichart
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 1
@@ -24,7 +23,7 @@ sources:
     resource: "https://doi.org/10.48550/arXiv.2202.09257"
     title: "Daniel E. Reichart. (2022). Next-Level, Robotic Telescope-Based Observing Experiences to Boost STEM Enrollments and Majors on a National Scale. Originally published 2021. [doi:10.48550/arXiv.2202.09257](https://doi.org/10.48550/arXiv.2202.09257)"
     author: Daniel E. Reichart
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 2
@@ -33,14 +32,14 @@ sources:
 # Introducing the OPIS! robotic-telescope curriculum at UNC-Chapel Hill coincided with a >100% increase in introductory astronomy enrollment over five years and an ≈300% increase in astronomy-track majors and minors
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 2 studies · 2 design `r1`–`r2` · `q2`
-> **Currency** · newest study 2022 · checked against its sources 2026-12-22 (automated, 2 of 2 entries) · not reviewed by a person
+> **Evidence** · 2 studies · 2 design `r1`–`r2` · `q1`
+> **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 
-`q2 i?` After OPIS! was introduced, introductory astronomy enrollment rose more than 100% over five years, and astronomy-track majors and minors grew from ≈10 to ≈40 (≈50% female). [→ Daniel E. Reichart 2021](#daniel-e-reichart-2021)
+`q1 i?` After OPIS! was introduced, introductory astronomy enrollment rose more than 100% over five years, and astronomy-track majors and minors grew from ≈10 to ≈40 (≈50% female). [→ Daniel E. Reichart 2021](#daniel-e-reichart-2021)
 
-`q2 i?` In the first five years of OPIS! use, introductory astronomy enrollments increased by more than 100% and astronomy-track majors and minors increased by about 300%, from about 10 to about 40. [→ Daniel E. Reichart 2021](#daniel-e-reichart-2022-2)
+`q1 i?` In the first five years of OPIS! use, introductory astronomy enrollments increased by more than 100% and astronomy-track majors and minors increased by about 300%, from about 10 to about 40, a rise the author does not credit to OPIS! alone. [→ Daniel E. Reichart 2021](#daniel-e-reichart-2022-2)
 
 ## Evidence
 
@@ -48,7 +47,7 @@ sources:
 
 Daniel E. Reichart. (2021). Robotic Telescope Labs for Survey-Level Undergraduates. [doi:10.1119/10.0007416](https://doi.org/10.1119/10.0007416)
 
-`q2 · i?` · `design · r1`
+`q1 · i?` · `design · r1`
 
 Institutional enrollment reporting in the article's OPIS! section: the author states a ">100% increase in enrollment over a fi ve-year period" and that majors and minors rose "from ≈10 to ≈40, ≈50% female". These are descriptive counts with no statistical test, so no effect size is reported.
 
@@ -58,9 +57,9 @@ Institutional enrollment reporting in the article's OPIS! section: the author st
 
 Daniel E. Reichart. (2022). Next-Level, Robotic Telescope-Based Observing Experiences to Boost STEM Enrollments and Majors on a National Scale. Originally published 2021. [doi:10.48550/arXiv.2202.09257](https://doi.org/10.48550/arXiv.2202.09257)
 
-`q2 · i?` · `design · r2`
+`q1 · i?` · `design · r2`
 
-Institutional before-and-after enrollment counts reported in the project narrative, not a controlled comparison. The article prints percentage increases and counts (">100%", "≈300%", "from ≈10 to ≈40") but no effect size or significance test, so no standardized impact is reported.
+Institutional before-and-after enrollment counts reported in the project narrative, not a controlled comparison. The author states that OPIS! cannot be claimed as "solely responsible" for the increase in majors and minors, because many returning students also attended a weeklong radio astronomy field experience. The article prints percentage increases and counts (">100%", "≈300%", "from ≈10 to ≈40") but no effect size or significance test, so no standardized impact is reported.
 
 > "In UNC-Chapel Hill's first five years using OPIS!, introductory astronomy enrollments increased by >100% – now one in six UNC-Chapel Hill students take at least one of our introductory astronomy courses – and astronomy-track majors and minors increased by ≈300% (from ≈10 to ≈40 ; however, see below)."
 

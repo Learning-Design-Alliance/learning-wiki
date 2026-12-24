@@ -46,6 +46,6 @@ The review's synthesis of 19 included studies (18 RCTs, one quasi-experimental) 
 
 ## Related Claims
 - [Self-affirmation effects are mixed in some contexts: Dee (2015) found positive outcomes for Hispanic 8th graders but negative effects for female 8th graders, and four studies found no attendance improvement](affirmation-mixed-null-subgroup-effects.md) — related
-- [A brief values-affirmation writing exercise raised African American seventh-graders' grades in two small field experiments, but a large same-district replication found no effect](self-affirmation-improves-outcomes.md) — related
+- [A brief values-affirmation writing exercise raised African American seventh-graders' grades in two small field experiments, but a large replication in another district found no effect, one year after the same team had found a small benefit there](self-affirmation-improves-outcomes.md) — related
 - [Positive ethnic-racial affect is usually promotive but was linked to declining academic adjustment for Latino early adolescents in one study](eri-affirmation-academic-adjustment-context-dependent.md) — related
 - [A large-scale replication of self-affirmation writing exercises found no evidence of treatment benefits for potentially threatened students in the new cohort 2 study.](cohort-2-self-affirmation-null-replication.md) — related

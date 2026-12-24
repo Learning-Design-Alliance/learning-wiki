@@ -115,7 +115,7 @@ Behavioral experiment in which 27 healthy humans trained on a sequential key-pre
 ## Related Claims
 
 - [Random termination of practice periods does not reduce micro-offline gains, ruling out preemptive motor slowing](unpredictable-practice-termination-rules-out-preemptive-slowing.md) — related
-- [Halving practice-period duration from 10 s to 5 s leaves micro-offline gains unchanged, arguing against recovery from motor fatigue](micro-offline-gains-independent-of-practice-duration.md) — related
+- [Micro-offline gains were equivalent with 5 s and 10 s practice periods, which argues against recovery from motor fatigue as their source](micro-offline-gains-independent-of-practice-duration.md) — related
 - [Micro-offline gains are inconsistent with a dominant contribution of latent motor slowing, supporting consolidation as their driver](micro-offline-gains-support-consolidation-not-fatigue-recovery.md) — related
 - [Lower resting GABAB-mediated inhibition in M1 (measured as LICI) is strongly negatively associated with micro-offline motor consolidation gains during early learning](m1-gabab-basal-level-predicts-micro-offline-consolidation.md) — related
 - [Retroactive interference immediately after practice reduces the learning rate relative to interference after 10 s of rest, indicating within-seconds memory stabilization](microscale-stabilization-early-versus-late-interference.md) — related

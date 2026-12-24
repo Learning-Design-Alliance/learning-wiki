@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Students predominantly used iterative formative feedback (Evaluate My Work) over more solution-revealing tools, with participation declining across assignment problems
-description: Students predominantly used iterative formative feedback (Evaluate My Work) over more solution-revealing tools, with participation declining across assignment problems
+title: "In one optional extra-credit physics assignment, students used iterative feedback (Evaluate My Work) far more than solution-revealing tools, and participation fell across the problems"
+description: "In one optional extra-credit physics assignment, students used iterative feedback (Evaluate My Work) far more than solution-revealing tools, and participation fell across the problems"
 id: evaluate-my-work-dominant-formative-usage
 status: review
 generated:
@@ -36,14 +36,14 @@ sources:
     rigour: "?"
 ---
 
-# Students predominantly used iterative formative feedback (Evaluate My Work) over more solution-revealing tools, with participation declining across assignment problems
+# In one optional extra-credit physics assignment, students used iterative feedback (Evaluate My Work) far more than solution-revealing tools, and participation fell across the problems
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · design `r?` · `q2`
-> **Currency** · newest study 2026 · 1 of 3 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` All 61 students attempting problem 1 of Extra Credit 4 used Evaluate My Work (152 total uses), engaging in multiple rounds of revision and self-correction. [→ Atharva Dange 2026](#atharva-dange-2026)
+`q2 i?` All 61 students attempting problem 1 of Extra Credit 4 used Evaluate My Work (152 total uses), which the authors take to show that most of them went through several rounds of revision and self-correction. [→ Atharva Dange 2026](#atharva-dange-2026)
 `q2 i?` Far fewer students used directive tools: Next Step was used by only 9 students (33 total uses), and AI Tutor Chat and Hint were rarely used. [→ Atharva Dange 2026 (2)](#atharva-dange-2026-2)
 `q2 i?` Participation gradually decreased across the Extra Credit 4 assignment, from 61 students on the first problem to 46 on the final problem. [→ Atharva Dange 2026 (3)](#atharva-dange-2026-3)
 

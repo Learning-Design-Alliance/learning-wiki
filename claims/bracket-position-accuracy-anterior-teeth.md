@@ -46,6 +46,6 @@ Secondary analysis of 3D-scanned bracket positions per tooth, comparing post-tra
 
 ## Related Claims
 - [Virtual simulation training reduced incisor mesiodistal bracket placement deviation compared with traditional training in a pilot RCT](virtual-simulation-reduced-incisor-mesiodistal-deviation.md) — related
-- [An augmented reality bracket navigation system enhanced bracket placement accuracy for novice orthodontists compared with a conventional method](ar-bracket-navigation-enhances-novice-placement-accuracy.md) — related
+- [Novice orthodontists placed brackets more accurately with an augmented reality navigation system than with a conventional method, in one study reported by a scoping review](ar-bracket-navigation-enhances-novice-placement-accuracy.md) — related
 - [No statistically significant difference in vertical bracket placement deviation between virtual simulation and traditional training](no-vertical-deviation-difference-virtual-traditional.md) — related
 - [Post-training bracket bonding scores improved by approximately 50% over pre-training baseline in a before-and-after study of 26 orthodontic postgraduates](vr-bracket-bonding-training-50-percent-gain.md) — related

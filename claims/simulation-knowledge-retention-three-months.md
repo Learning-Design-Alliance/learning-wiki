@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Knowledge gains from a one-day simulation curriculum persist at three months among pre-health students who completed follow-up.
-description: Knowledge gains from a one-day simulation curriculum persist at three months among pre-health students who completed follow-up.
+title: "Pre-health students' knowledge test scores were still higher three months after a one-day lecture and simulation course than before it, in a study with no comparison group"
+description: "Pre-health students' knowledge test scores were still higher three months after a one-day lecture and simulation course than before it, in a study with no comparison group"
 id: simulation-knowledge-retention-three-months
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.1371/journal.pone.0354377"
     title: "Tomobi Oluwakemi, DeFazio Sarah, Lin Dena, Brashear Alyssa, Smart Klint, Epps Gregory, Woodberry Kerri. (2026). Advancing health equity through simulation-based education for pre-health students. PLOS One. https://doi.org/10.1371/journal.pone.0354377"
     author: Tomobi Oluwakemi, DeFazio Sarah, Lin Dena, Brashear Alyssa, Smart Klint, Epps Gregory, Woodberry Kerri
-    q: 2
+    q: 1
     i: "?"
     kind: causal
     rigour: 1
 ---
 
-# Knowledge gains from a one-day simulation curriculum persist at three months among pre-health students who completed follow-up.
+# Pre-health students' knowledge test scores were still higher three months after a one-day lecture and simulation course than before it, in a study with no comparison group
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q2`
+> **Evidence** · 1 study · causal `r1` · `q1`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Three-month posttest scores remained significantly higher than pretest scores, indicating long-term retention. [→ Tomobi Oluwakemi 2026](#tomobi-oluwakemi-2026)
+`q1 i?` Among the 36 of 43 students who took the three-month test, scores (mean 16.2) were close to the immediate posttest (16.4) and significantly higher than the pretest (10.6). [→ Tomobi Oluwakemi 2026](#tomobi-oluwakemi-2026)
 
 ## Evidence
 
@@ -35,20 +35,20 @@ sources:
 
 Tomobi Oluwakemi, DeFazio Sarah, Lin Dena, Brashear Alyssa, Smart Klint, Epps Gregory, Woodberry Kerri. (2026). Advancing health equity through simulation-based education for pre-health students. PLOS One. https://doi.org/10.1371/journal.pone.0354377
 
-`q2 · i?` · `causal · r1`
+`q1 · i?` · `causal · r1`
 
-Follow-up assessment of the same quasi-experimental cohort: 36 of 43 students (83.7% response rate) completed the 3-month posttest. Table 4 reports M3 = 16.2 +/- 2.57 versus M1 = 10.6, p < 0.001; no standardized effect size is printed.
+Follow-up of one group of students tested before and after a one-day course of lectures and simulations, with no comparison group: 36 of 43 students (83.7% response rate) completed the 3-month posttest. Table 4 reports M3 = 16.2 +/- 2.57 versus M1 = 10.6, p < 0.001; no standardized effect size is printed.
 
 > "Thirty-six students completed the 3-month posttest (drop-out rate of 16.3%), demonstrating long term retention in this latter group."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The abstract gives the pretest mean as 10.4; the results text and Table 4 give 10.6.
 
 ## Related Claims
 - [A one-day clinical simulation curriculum significantly improves pre-health students' basic-science knowledge immediately after the intervention.](simulation-improves-prehealth-knowledge-immediate.md) — related
 - [High-fidelity simulation training produced knowledge and skill gains in nursing students that persisted at three months](high-fidelity-simulation-cpr-gains-retained-3-months.md) — related
 - [Zlotos study found confidence gains at post-test and 6-month follow-up, with knowledge peaking immediately then declining but staying above pretest](zlotos-confidence-knowledge-trajectory.md) — related
-- [Knowledge gains declined significantly from post-training to 3-month follow-up while remaining above baseline](pr-knowledge-decline-at-3-months-above-baseline.md) — related
+- [Clinicians' pulmonary rehabilitation knowledge scores were still above baseline three months after a short training program, with a small decline since training that was not significant after correction](pr-knowledge-decline-at-3-months-above-baseline.md) — related
 - [Knowledge gains from both Jigsaw and traditional teaching persist to three months, with a small decline from post-intervention](knowledge-retention-three-months-both-methods.md) — related
 - [EEG total score gains declined by the 3-month retention test but remained above pretest levels](poceeg-skill-retention-declines-but-persists-3-months.md) — a narrower finding that bears on this claim
 - [Nursing students' knowledge of bleeding control rose from pre-training to immediately post-training and remained above pre-training levels at three months after training with a low-cost haemorrhage-control task simulator in a high-fidelity scenario, in one uncontrolled pre-post study](task-simulator-improves-bleeding-control-knowledge.md) — related

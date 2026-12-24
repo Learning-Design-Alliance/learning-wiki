@@ -24,7 +24,7 @@ A Unity application developed by Pascal Riachi et al. that provides spoken, embo
 ### Claims
 
 - [GPT-4o mini achieved the lowest ACT balance MAE (6.12) in replicating human supervisor ratings across 49 full transcripts](../claims/gpt-4o-mini-lowest-act-balance-mae.md) [+W]
-- [Expert evaluation found the virtual patient realistic and immediate ACT feedback increased therapists' awareness of intervention choices](../claims/expert-evaluation-realism-and-feedback-awareness.md) [+W]
+- [Two psychologists rated an AI virtual patient as realistic and said its immediate ACT feedback made them more aware of their intervention choices](../claims/expert-evaluation-realism-and-feedback-awareness.md) [+W]
 - [GPT-4o mini showed progressive turn-level convergence with accumulating context while larger models showed increasing or stable error](../claims/turn-level-convergence-gpt-4o-mini.md) [+W]
 
 ## Related Products and Programmes

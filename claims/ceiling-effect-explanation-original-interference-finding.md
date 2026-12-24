@@ -47,5 +47,5 @@ Authors' interpretation (type e) in the Discussion, contrasting training criteri
 ## Related Claims
 - [Sleep does not protect word-pair memories against retroactive interference: the detrimental effect of interference learning is essentially the same after sleep and after wake](sleep-fails-to-protect-against-interference-replication.md) — related
 - [Where baseline team performance is already high, pit-crew training may have limited opportunity to produce a measurable improvement (authors' proposed explanation)](pit-crew-ceiling-high-baseline-performance.md) — related
-- [Item-level generalized linear mixed model finds no Testing Condition × Semantic Relatedness interaction, and item-level proportions correct show no pervasive ceiling effect](item-level-glimmix-no-relatedness-compression.md) — related
+- [Within a set of highly related word pairs, the benefit of testing over restudy did not shrink as item relatedness rose, and no pervasive item-level ceiling effect appeared](item-level-glimmix-no-relatedness-compression.md) — related
 - [Sleep mitigates the negative effect of interference on recall, shown by a significant Sleep-by-Interference interaction](sleep-by-interference-interaction.md) — related

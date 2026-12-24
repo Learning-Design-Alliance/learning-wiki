@@ -46,7 +46,7 @@ The article concludes that where VR presents barriers, a well-produced 2D video 
 - [Heart rate did not differ between VR and 2D video groups, but skin conductance responses were significantly more frequent in the 2D video group](../claims/scr-higher-in-2d-video-group-hr-no-difference.md) [~W]
 - [Self-reported mental health knowledge (MAKS part I) rose significantly in the group that used VR, although no explicit diagnostic information was provided](../claims/vr-improves-maks-knowledge-part-i.md) [+W]
 - [VR simulation of psychotic symptoms significantly increased positive attitudes toward people with schizophrenia in health students (Cohen's D = 0.478)](../claims/vr-simulation-increases-attitudes-toward-schizophrenia.md) [+W]
-- [Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (d = -0.10 across 9 tests)](../claims/immersion-principle-no-vr-benefit.md) [+W]
+- [Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (effect size -0.10 across 9 tests)](../claims/immersion-principle-no-vr-benefit.md) [+W]
 - [Qualitative responses indicated all participants had positive experiences, perceiving the simulation as realistic, and several reported feeling present in the scenario.](../claims/360-video-realism-presence-qualitative.md) [+W]
 
 ## Related Strategies

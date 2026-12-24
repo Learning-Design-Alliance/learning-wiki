@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Algebra-based FCI normalized gain reaches the interactive-engagement region (0.36) only when RT labs plus recitations are combined with PER-informed lecture instruction
-description: Algebra-based FCI normalized gain reaches the interactive-engagement region (0.36) only when RT labs plus recitations are combined with PER-informed lecture instruction
+title: "Large algebra-based physics lecture sections reached the interactive-engagement range on the FCI (normalized gain 0.36) only where RT labs and recitations were combined with PER-informed lectures"
+description: "Large algebra-based physics lecture sections reached the interactive-engagement range on the FCI (normalized gain 0.36) only where RT labs and recitations were combined with PER-informed lectures"
 id: combined-rt-labs-perl-lecture-ie-region-fci
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# Algebra-based FCI normalized gain reaches the interactive-engagement region (0.36) only when RT labs plus recitations are combined with PER-informed lecture instruction
+# Large algebra-based physics lecture sections reached the interactive-engagement range on the FCI (normalized gain 0.36) only where RT labs and recitations were combined with PER-informed lectures
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
@@ -28,7 +28,7 @@ sources:
 > **Design limits** · Beth Thacker 2012: groups were assigned but students were analysed as independent (read from the study by two models, 2026-11-17)
 
 ## Subclaims
-`q2 i?` With both RT labs plus recitations and PER-informed lecture instruction, algebra-based FCI normalized gain rises to 0.36, a 64% increase over T labs with PERL, entering the IE region. [→ Beth Thacker 2013](#beth-thacker-2013)
+`q2 i?` With both RT labs plus recitations and PER-informed lecture instruction, large algebra-based sections had an FCI normalized gain of 0.36, in the interactive-engagement range, against 0.22 with traditional labs and PER-informed lectures and 0.18 with RT labs, recitations and traditional lectures. [→ Beth Thacker 2013](#beth-thacker-2013)
 
 ## Evidence
 
@@ -38,7 +38,7 @@ Beth Thacker, Hani Dulli, Dave Pattillo, and Keith West. (2013). Lessons from a 
 
 `q2 · i?` · `causal · r1`
 
-Pre/post FCI assessment of algebra-based large lecture sections comparing T labs with RT labs plus recitations under PER-informed lecture; the article reports a gain of "0.36 +/- 0.02", a "64% increase". No standardized effect size is printed.
+Pre/post FCI assessment of algebra-based large lecture sections comparing T labs with RT labs plus recitations under PER-informed lecture; the article reports a gain of "0.36 +/- 0.02", a "64% increase". Sections were not randomly assigned, came from different semesters, and had no recitations when labs were traditional. A small inquiry-based class taught separately reached a similar gain (0.34). No standardized effect size is printed.
 
 > "When T labs are replaced by RT labs plus recitations, the gain increases to 0.36 +/- 0.02, a 64% increase. With both RT labs and PERL instruction, normalized gain is in the interactive engagement region on a "Hake" plot."
 

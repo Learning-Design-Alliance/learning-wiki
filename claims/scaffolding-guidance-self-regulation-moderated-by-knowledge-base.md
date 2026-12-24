@@ -50,7 +50,7 @@ Meta-analytic moderator analysis comparing scaffolding types positioned on a sel
 - [In Experiment 2, the heuristic worked examples condition significantly affected socio-discursive MAS, with maximal worked examples descriptively best and no significant post-hoc differences](maximal-worked-examples-descriptively-best-socio-discursive-mas.md) — related
 - [Self-regulated learning improves achievement](self-regulated-learning-improves-achievement.md) — related
 - [Instructional guidance that helps novices can become redundant or counterproductive as expertise grows.](expertise-reversal-effect.md) — a broader claim this one bears on
-- [Blended implementation models matched to learner skill level: high-touch blended for lowest-skilled learners, online courses for more advanced students](blended-high-touch-lowest-skilled-adults.md) — related
+- [A high-touch blended model is recommended for the lowest-skilled adult learners, and online courses are thought to suit more advanced students filling gaps](blended-high-touch-lowest-skilled-adults.md) — related
 - [Teacher Guided Inquiry Outperforms Student Led](teacher-guided-inquiry-outperforms-student-led.md) — related
 - [Instructional support has a moderate positive effect on diagnostic competences in higher education (g = 0.39)](instructional-support-moderate-effect-diagnostic-competences.md)
 - [The degree and type of guidance determines the effectiveness of digital inquiry, moderated by learners' prior knowledge](guidance-moderates-digital-inquiry.md) — possibly the same claim (merge candidate)

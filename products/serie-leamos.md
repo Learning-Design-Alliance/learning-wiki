@@ -28,7 +28,7 @@ Serie Leamos is a free digital Spanish library created by Georgia State Universi
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [Extensive reading improves vocabulary acquisition and spelling through repeated meaningful exposure](../claims/extensive-reading-improves-vocabulary-and-spelling.md) [+W]
+- [Extensive reading is reported to build vocabulary through repeated exposure to words in context, and is strongly related to better spelling](../claims/extensive-reading-improves-vocabulary-and-spelling.md) [+W]
 
 ## Related Products and Programmes
 -
@@ -66,7 +66,7 @@ Serie Leamos (www.serieleamos.gsu.edu) is "a free digital Spanish library of eng
 
 ## Claims
 
-- [Extensive reading improves vocabulary acquisition and spelling through repeated meaningful exposure](../claims/extensive-reading-improves-vocabulary-and-spelling.md) [+W]
+- [Extensive reading is reported to build vocabulary through repeated exposure to words in context, and is strongly related to better spelling](../claims/extensive-reading-improves-vocabulary-and-spelling.md) [+W]
 
 ## Related Elements
 - 

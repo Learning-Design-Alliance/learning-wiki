@@ -47,7 +47,7 @@ Authors' discussion-section interpretation attributing this to Gazzaley and Rose
 ## Related Claims
 
 - [Academics most often name smartphones and personal computers as the tools they use to realise physiological needs](academics-prefer-smartphones-pcs-physiological.md) — related
-- [Smartphone use during class is a distraction with potential to compromise grades (review attribution)](smartphone-class-distraction-grades.md) — related
+- [Smartphone use during class is a distraction with potential to compromise grades (attributed to an earlier paper in a framework paper)](smartphone-class-distraction-grades.md) — related
 - [Adolescents classified as impatient are more likely to drop out of high school even when they state an intention to finish](adolescent-impatience-predicts-high-school-dropout.md)
 - [Excessive smartphone use in adolescents is associated with reduced frontostriatal connectivity and greater cortisol-related withdrawal symptoms](excessive-smartphone-frontostriatal-cortisol.md)
 - [A majority of young children make choices consistent with hyperbolic discounting, preferring immediate over larger delayed rewards](children-hyperbolic-discounting-bettinger-slonim.md) — related

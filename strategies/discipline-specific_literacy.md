@@ -12,7 +12,7 @@ generated:
 # Discipline-Specific Literacy
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 5 studies (2 causal, 2 quant-synthesis, 1 review), `q3`–`q4` · 2 of 5 report an effect size · 1 claim rests on one study
+> **Evidence** · 3 claims (3 for) · 6 studies (3 causal, 2 quant-synthesis, 1 review), `q3`–`q4` · 2 of 6 report an effect size
 
 ## Description
 Discipline-specific literacy (also called disciplinary literacy) teaches students how texts are constructed, interpreted, and used within a particular field — how historians source documents, how scientists read data and methods sections, how mathematicians parse proofs. It rests on the finding that literacy skills are not generic: the strategies that make a strong reader in one discipline can be counterproductive in another Shanahan & Shanahan, 2008. Instruction typically pairs [mentor texts](mentor-texts.md) with explicit modeling of disciplinary reading and writing moves, followed by guided practice and feedback.

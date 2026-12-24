@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Microgenetic case studies of students with disabilities suggest conceptual advantages from coordinating egocentric actions with distal avatar enactment
-description: Microgenetic case studies of students with disabilities suggest conceptual advantages from coordinating egocentric actions with distal avatar enactment
+title: "Case studies of two students with cognitive disabilities suggest conceptual advantages from coordinating their own movements with those of an on-screen avatar"
+description: "Case studies of two students with cognitive disabilities suggest conceptual advantages from coordinating their own movements with those of an on-screen avatar"
 id: moves-nl-perspectival-coordination-case-studies
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Microgenetic case studies of students with disabilities suggest conceptual advantages from coordinating egocentric actions with distal avatar enactment
+# Case studies of two students with cognitive disabilities suggest conceptual advantages from coordinating their own movements with those of an on-screen avatar
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q1`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q1 i?` Microgenetic case studies indicate conceptual advantages for participants who successfully coordinated egocentric proximal actions with perception of distal semiotic enactment, regardless of disability status. [→ Anton 2026](#anton-2026)
+`q1 i?` In two case studies, students with cognitive disabilities who coordinated walking a floor number line with watching an avatar mirror their steps went on to solve integer problems correctly. [→ Anton 2026](#anton-2026)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Anton, J., Cosentino, G., Gelsomini, M., Sharma, K., Giannakos, M. N., & Abraham
 
 `q1 · i?` · `design · r2`
 
-Two microgenetic case studies of students with cognitive disabilities (Fred and Ali) were analyzed through collaborative microgenetic analysis of audio-video data, showing "conceptual advantages enjoyed by participants in both groups" who coordinated perspectives.
+Two microgenetic case studies of students with cognitive disabilities (Fred and Ali) were analyzed through collaborative microgenetic analysis of audio-video data, and were chosen by the researchers as paradigmatic episodes. The authors conclude that coordinating perspectives brought conceptual advantages "regardless of disability status", but no case of a student without a disability is presented.
 
 > "Microgenetic case studies indicate conceptual advantages enjoyed by participants in both groups who successfully coordinated egocentric proximal actions (walking a floor-based number line) with perception of distal semiotic enactment (of an avatar mirror-walking their action on its own number line)"
 

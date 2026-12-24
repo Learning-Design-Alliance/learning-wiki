@@ -45,7 +45,7 @@ Findings from the mixed-methods survey and interview study of OU Stage 2 and Sta
 
 
 ## Related Claims
-- [Students accept virtual experiments for hands-on activities when the interfaces approximate real instruments, the data are genuinely messy, differences from realistic portrayal are clarified, and the tool is flagged as training](ve-acceptance-messy-data.md) — related
+- [In surveys and interviews, distance learning students accepted a telescope simulator for hands-on work when it resembled the real interface, gave messy data, made clear how it differed from reality and was flagged as training](ve-acceptance-messy-data.md) — related
 - [Free or low-cost robotic telescope access equalises instrumentation access across socioeconomic and physical barriers](robotic-telescope-equity-access.md) — related
 - [Students agreeing that virtual experiments make practical work more enjoyable tend to obtain higher module grades, and students replying that remote experiments are not effective for teaching collaboration tend to obtain lower grades](enjoyment-grade-correlation.md) — related
 - [Older distance students agree more that virtual and remote experiments make practical science enjoyable, while younger students prefer co-location with equipment](age-trend-remote-lab-enjoyment.md) — related

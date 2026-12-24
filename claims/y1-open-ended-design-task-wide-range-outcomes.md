@@ -45,7 +45,7 @@ Case study analysis of Y1 focal groups across three classrooms found that the op
 
 
 ## Related Claims
-- [A focused design task supported by explicit and targeted disciplinary supports led to a student technology design process driven by disciplinary understanding](focused-task-disciplinary-understanding-drives-design.md) — related
+- [In three yearly case groups, students' robot designs drew more on disciplinary understanding as the design task was narrowed and targeted supports were added](focused-task-disciplinary-understanding-drives-design.md) — related
 - [While completing the robotics open-ended project, teachers developed learning strategies including case-based reasoning, sketches, trial and error, and evaluating capacity](robotics-open-ended-project-learning-strategies.md) — related
 - [The Y1 curriculum's engineering design goals were too extensive for an integrated project](y1-ed-goals-too-extensive-for-integration.md) — a broader claim this one bears on
 - [Narrowing the design task in Y2 to a digging robot with targeted biology resources supported students in completing structure–function analyses and biomimetic designs](y2-narrowed-design-task-supported-discipline-driven-design.md) — related

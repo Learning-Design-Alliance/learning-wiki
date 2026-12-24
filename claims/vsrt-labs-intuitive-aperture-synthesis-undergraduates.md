@@ -48,5 +48,4 @@ Report of a Fall 2010 independent-study group of undergraduate students at Union
 - [Lab #1: students discover that detected power depends on a source's position within the antenna primary beam](vsrt-lab1-primary-beam.md) — related
 - [Physical Experience Enhances Science Learning](physical-experience-enhances-science-learning.md) — a broader claim this one bears on
 - [Medical students reported familiarity and confidence after virtual labs, but the labs did not fully replace hands-on experimental learning](virtual-labs-cannot-replace-hands-on-learning.md) — related
-- [Students rate the digital simulation course positively but remain neutral about it replacing hands-on instruction](students-positive-but-neutral-on-replacing-hands-on.md) — related
 - [Mentored inquiry with staged mechanistic sensemaking supports the transition from intuitive to formal equation reasoning](mentored-inquiry-supports-transition-from-intuitive-to-formal-equation-reasoning.md) — related

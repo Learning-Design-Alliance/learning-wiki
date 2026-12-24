@@ -123,11 +123,11 @@ In five experiments, adults read a short passage and then took tests of affectiv
 - [Cognitive flexibility theory: multiple cases.](cognitive-flexibility-theory-multiple-cases.md) — multiple ill-structured cases as a route to flexible knowledge, parallel to fiction's varied social scenarios
 - [Discussion-based learning.](../principles/collaborative-learning.md) — a natural instructional pairing for converting momentary priming into articulated social inference
 - [Act it out.](../elements/act-it-out.md) — embodied perspective-taking that may exercise the same mental-state inference processes as literary reading
-- [False-belief training improves preschoolers' theory of mind scores but the review reports it has no effect on language skills](false-belief-training-no-language-effect.md) — related
+- [False-belief training improved preschoolers' theory of mind scores but not their language skills, according to one study cited in the article](false-belief-training-no-language-effect.md) — related
 - [Brief intervention improves empathic discipline and cuts suspensions.](brief-intervention-empathic-discipline-cuts-suspensions.md) — empathy can be shifted by brief interventions in educational settings
 - [Case-based learning improves exam performance.](case-based-learning-improves-exam-performance.md) — narrative cases as a vehicle for perspective-taking and situated understanding
-- [Perspective taking increases the creativity of dyadic interactions](perspective-taking-increases-dyad-creativity.md) — related
-- [High-quality pretend play is an important facilitator of perspective taking and later abstract thought](pretend-play-facilitates-perspective-taking-abstract-thought.md) — related
+- [Perspective taking was reported to increase the creativity of interactions between dyads (Hawlina et al., 2017)](perspective-taking-increases-dyad-creativity.md) — related
+- [A 2002 review concludes that high-quality pretend play probably supports perspective taking and later abstract thought, without an experiment showing that play causes them](pretend-play-facilitates-perspective-taking-abstract-thought.md) — related
 - [Expressively oriented literary programs improved ToM, emotion understanding, and self-reported insight in children and adolescents](expressive-literary-programs-improve-tom-empathy.md) — related
 - [Lifetime exposure to narrative fiction correlates with ToM and empathy, but correlational designs preclude causal conclusions](fiction-exposure-correlates-tom-empathy.md) — related
 - [Fiction-transportation interaction on one-week empathy replicated in Study 2 with a different story, controlling for reading emotions](saramago-fiction-transportation-empathy-replication.md) — related

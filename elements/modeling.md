@@ -13,7 +13,7 @@ generated:
 # Modeling
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 24 claims (12 for, 11 mixed, 1 against) · 21 studies (12 causal, 5 review, 2 quant-synthesis, 1 associational, 1 theoretical), `q1`–`q3` · 6 of 21 report an effect size · 21 claims rest on one study
+> **Evidence** · 24 claims (12 for, 11 mixed, 1 against) · 22 studies (13 causal, 5 review, 2 quant-synthesis, 1 associational, 1 theoretical), `q1`–`q4` · 7 of 22 report an effect size · 20 claims rest on one study
 
 ## Description
 Modeling is the instructional element in which an instructor, expert, or advanced peer demonstrates expert thinking and behavior — making both the actions and the reasoning behind them visible. It functions as the observational entry point to skill acquisition: learners study a competent performance, including its decision points and self-monitoring, before producing their own attempts.
@@ -59,7 +59,7 @@ Modeling provides structured exposure to expert-level reasoning, reducing the un
 - [Students with good-quality or moderately positive profiles self-assessed more accurately after studying video modeling examples than students with poor-quality or moderately negative profiles](../claims/motivational-profile-self-assessment-accuracy.md) [+W]
 - [The authors argue instructor presence is unlikely to improve learning outcomes unless the instructor's visible behavior provides information learners can directly use for the task](../claims/instructor-presence-requires-usable-task-relevant-information.md) [~W]
 - [Novice secondary students show large pretest-to-posttest gains in learning and near transfer of probability calculation after studying a video modeling example, regardless of model or observer gender](../claims/video-modeling-examples-large-gains-probability-novices.md) [+W]
-- [Adding theory annotations to a video model yields no additional skill benefit over the same unannotated model](../claims/theory-annotation-no-extra-skill-benefit.md) [~W]
+- [Adding theory annotations to a video model yields no statistically significant additional skill benefit over the same unannotated model](../claims/theory-annotation-no-extra-skill-benefit.md) [~W]
 - [Judgment-of-learning accuracy after video modeling examples does not differ by model or observer gender, and students of both genders predict their performance accurately](../claims/jol-accuracy-unaffected-by-gender-video-modeling.md) [~W]
 - [Cognitive modeling raised division skill more than didactic instruction while both raised self-efficacy equally, with self-efficacy mediating treatment effects](../claims/cognitive-modeling-versus-didactic-instruction-division.md) [+W]
 - [Peer models raised self-efficacy and skill better than teacher models, but model-competence findings conflict across studies](../claims/peer-model-similarity-effects-mixed-evidence.md) [~W]

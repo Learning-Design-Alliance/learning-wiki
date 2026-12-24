@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Student-developed specialized modules attract substantial online use and are slated for cMOOC reuse with data-based evaluation
-description: Student-developed specialized modules attract substantial online use and are slated for cMOOC reuse with data-based evaluation
+title: "A course website of student-written content drew over 10,000 views a year, and some student-built modules were being chosen for reuse on edX"
+description: "A course website of student-written content drew over 10,000 views a year, and some student-built modules were being chosen for reuse on edX"
 id: student-modules-online-use-cmooc-reuse
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Student-developed specialized modules attract substantial online use and are slated for cMOOC reuse with data-based evaluation
+# A course website of student-written content drew over 10,000 views a year, and some student-built modules were being chosen for reuse on edX
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q1`
 > **Currency** · newest study 2013 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q1 i?` The edX platform's usage monitoring will enable evaluation of the modules' educational impact with a large sample of online users, to be reported in a follow-up publication. [→ Nathan E. Sanders 2013](#nathan-e-sanders-2013)
+`q1 i?` The course website carrying student content received more than 10,000 views a year; use and educational impact of the software modules had not yet been evaluated and were to be studied through edX usage data. [→ Nathan E. Sanders 2013](#nathan-e-sanders-2013)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Nathan E. Sanders, Chris Faesi, Alyssa A. Goodman. (2013). A New Approach to Dev
 
 `q1 · i?` · `design · r2`
 
-Authors' forward-looking plan, not a reported result: the team is working with HarvardX to re-cast suitable modules for high user demand, and plans to report usage and evaluation results "in a follow-up publication after suﬃcient data has been collected."
+The authors report more than 10,000 views a year for the course website, which holds web pages written by students in the 2011 and 2013 courses. The rest is a plan, not a result: the team is working with HarvardX to re-cast suitable modules for high user demand, and plans to report usage and evaluation results "in a follow-up publication after suﬃcient data has been collected."
 
 > "The edX platform allows for detailed monitoring of who uses what material and how, including the data needed to search for correlations between usage of each module and individual student performance across all courses throughout the edX environment."
 
@@ -45,7 +45,7 @@ Authors' forward-looking plan, not a reported result: the team is working with H
 
 
 ## Related Claims
-- [Graduate students can effectively develop interactive educational online software modules as a curriculum component of an advanced science course](graduate-students-develop-interactive-modules-as-course-project.md) — related
+- [Fifteen graduate students in one advanced astronomy course each built an interactive educational software module as their term project](graduate-students-develop-interactive-modules-as-course-project.md) — related
 - [Prior cross-sectional between-group research on the platform found a positive usage–test-score relationship but could not rule out unobserved confounding](prior-cross-sectional-platform-usage-achievement-link.md) — related
 - [Consolidating edtech tools enabled DPS to pursue vendor partnerships that systematically compare app usage with student data to evaluate tool effectiveness](dps-consolidation-enables-impact-analysis.md) — related
 - [No evaluation of use, comprehensibility or effectiveness of RehAmpTT has been conducted in the main target group](rehamptt-no-evaluation-conducted.md) — related

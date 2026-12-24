@@ -28,7 +28,7 @@ sources:
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person · recheck by 2028: baselines and conditions change
 
 ## Subclaims
-`q3 i?` Across 141 included studies, the most common SDL assessment method was a student perception survey developed by the researchers (31.4% Perception-internal), with internally-developed knowledge exams second (23.3%). [→ Taylor 2023](#taylor-2023)
+`q3 i?` Across 141 included studies, the most common SDL assessment method was a student perception survey developed by the researchers, with internally-developed knowledge exams second. The abstract gives the survey figure as 49.6%; the results text gives 31.4% for these surveys and 23.3% for the exams. [→ Taylor 2023](#taylor-2023)
 
 ## Evidence
 

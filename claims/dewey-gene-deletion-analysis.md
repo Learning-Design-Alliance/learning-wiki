@@ -45,6 +45,6 @@ Dewey's analysis (Supplement 4) of graduate students' explanations for the secon
 
 
 ## Related Claims
-- [In a small proof-of-concept study, AI analysis of graduate students' explanations of BCI answers was rapid, informative, and provided actionable feedback on student thinking.](ai-analyzed-explanations-proof-of-concept.md) — a broader claim this one bears on
+- [In a small proof-of-concept study, the authors judged AI analysis of graduate students' explanations of BCI answers to be rapid, informative and actionable, without checking its accuracy](ai-analyzed-explanations-proof-of-concept.md) — a broader claim this one bears on
 - [The Dewey bot's analysis of student explanations of a genetic drift/diffusion BCI question identified misconceptions about directed movement, barriers, and direction in diffusion, with bot-estimated percentages.](dewey-genetic-drift-diffusion-analysis.md) — related
 - [Student explanations of the tautochrone property revealed numerous misconceptions, including constant-acceleration beliefs and velocity-acceleration confusion](tautochrone-question-misconceptions.md) — related

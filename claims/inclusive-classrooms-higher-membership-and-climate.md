@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Fully inclusive classrooms scored higher than less inclusive classrooms on observed peer membership and classroom climate
-description: Fully inclusive classrooms scored higher than less inclusive classrooms on observed peer membership and classroom climate
+title: "Fully inclusive classrooms were rated higher than less inclusive ones on classroom climate and on having typical peers close by during instruction"
+description: "Fully inclusive classrooms were rated higher than less inclusive ones on classroom climate and on having typical peers close by during instruction"
 id: inclusive-classrooms-higher-membership-and-climate
 aliases: [inclusive-classroom-quality-membership-climate]
 status: review
@@ -29,7 +29,7 @@ sources:
     rigour: 2
 ---
 
-# Fully inclusive classrooms scored higher than less inclusive classrooms on observed peer membership and classroom climate
+# Fully inclusive classrooms were rated higher than less inclusive ones on classroom climate and on having typical peers close by during instruction
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · associational `r1`–`r2` · `q2`
@@ -37,7 +37,7 @@ sources:
 
 ## Subclaims
 
-`q2 i?` Mean membership scores were 4.7 in fully inclusive classes versus 1.9 in less inclusive classes, a statistically significant difference, t(90) = 2.66, p < .01; no effect size is printed. [→ Strain 2017](#strain-2017)
+`q2 i?` Mean membership scores were 4.7 in fully inclusive classes versus 1.9 in less inclusive classes, a statistically significant difference, t(90) = 2.66, p < .01; no effect size is printed. The scale rates whether typical peers were near during instruction, so it largely restates how inclusive a class was. [→ Strain 2017](#strain-2017)
 `q2 i?` Mean classroom climate ratings were 4.3 in fully inclusive settings versus 3.1 in autism classes, a statistically significant difference, t(90) = 2.01, p < .05; no effect size is printed. [→ Strain 2017 (2)](#strain-2017-2)
 
 `q2 i?` Mean membership scores were 4.7 in fully inclusive classes versus 1.9 in less than fully inclusive classes, t(90) = 2.66, p < .01. [→ Strain 2017](#strain-2017-2)
@@ -52,7 +52,7 @@ Phillip S. Strain. (2017). Four-Year Follow-Up of Children in the LEAP Randomize
 
 `q2 · i?` · `associational · r1`
 
-Classroom quality observations by observers trained to 80%+ agreement with a gold standard found fully inclusive classes averaged a membership score of 4.7 versus 1.9 in less inclusive classes, "significant (t[90] = 2.66, p < .01)". The author notes inclusive academic performance occurred largely without isolated instruction.
+Classroom quality observations by observers trained to 80%+ agreement with a gold standard found fully inclusive classes averaged a membership score of 4.7 versus 1.9 in less inclusive classes, "significant (t[90] = 2.66, p < .01)". The 5-point scale runs from no typical peers present during instruction (1) to full peer participation (5), and the author treats the gap as confirming the definition of an inclusive class. He also notes that inclusive academic performance occurred largely without isolated instruction.
 
 > "In fully inclusive classes, the mean “membership” score was 4.7, with a range of 3 to 5. By contrast, the mean “membership” score in less than fully inclusive classes was 1.9 with a range of 1 to 4. Using a two-tailed t test, these mean differences are significant (t[90] = 2.66, p < .01)."
 
@@ -91,8 +91,7 @@ Classroom quality observations by observers trained to 80%-or-better agreement w
 -->
 
 ## Discussion
-
-
+Problems in the article itself, found on checking this page against it: The two t values look too small for the figures printed: means of 4.7 (range 3 to 5) and 1.9 (range 1 to 4) with 90 degrees of freedom should give a t far above 2.66, and likewise 4.3 against 3.1 for the climate rating (t = 2.01). The direction is not in doubt. Two subclaims of inclusive-classrooms-higher-membership-and-climate are also written twice, and the second membership line links to the climate entry.
 
 ## Related Claims
 

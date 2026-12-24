@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Peer tutors using Peyton's four-step method taught basic suturing skills to undergraduates as effectively as faculty, with no significant OSCE score difference between PAL and FAL groups"
-description: "Peer tutors using Peyton's four-step method taught basic suturing skills to undergraduates as effectively as faculty, with no significant OSCE score difference between PAL and FAL groups"
+title: "Undergraduates taught basic suturing with Peyton's four-step method by peer tutors or by faculty did not differ significantly in OSCE scores"
+description: "Undergraduates taught basic suturing with Peyton's four-step method by peer tutors or by faculty did not differ significantly in OSCE scores"
 id: pal-fal-equivalent-suturing-osce
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Peer tutors using Peyton's four-step method taught basic suturing skills to undergraduates as effectively as faculty, with no significant OSCE score difference between PAL and FAL groups
+# Undergraduates taught basic suturing with Peyton's four-step method by peer tutors or by faculty did not differ significantly in OSCE scores
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
@@ -37,7 +37,7 @@ Vijayan Santhosh Thekkoot, Kattuparambil Jithin Joshy, Mani Praveen Thichur, Chi
 
 `q3 · i?` · `causal · r2`
 
-Quasi-experimental randomized comparison of 60 phase 2 MBBS students (30 per group) trained in suturing by peer tutors or faculty using Peyton's method; proficiency assessed via 15-point OSCE checklist. The article reports "The mean competence score did not differ significantly between the two groups for all three procedures assessed."
+Quasi-experimental randomized comparison of 60 phase 2 MBBS students (30 per group) trained in suturing by peer tutors or faculty using Peyton's method; proficiency assessed via 15-point OSCE checklist by faculty who did not know which training each student had received. Equivalence was not tested. The article reports "The mean competence score did not differ significantly between the two groups for all three procedures assessed."
 
 > "The mean competence score did not differ significantly between the two groups for all three procedures assessed."
 

@@ -13,7 +13,7 @@ generated:
 # Mentice VIST G5
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 Mentice VIST G5 is a virtual-reality endovascular intervention simulator made by Mentice for procedural skills training and metric-based performance assessment.
@@ -23,7 +23,7 @@ Mentice VIST G5 is a virtual-reality endovascular intervention simulator made by
 - **Mentice VIST G5 VR thrombectomy simulator curriculum with metric-based automated performance registration**: A VR task-training simulator used for endovascular thrombectomy skill training at three Norwegian stroke centers. The software includes nine endovascular stroke cases with middle cerebral artery occlusions and aortic arch types 1, 2, and 3, and "automatically registers metric-based data parameters" including procedural steps completed, handling errors, contrast volume, fluoroscopy time, and radiation dose. Participants completed a minimum of 30 training cases over five months; the median number performed was 38. (Olav Søvik et al. (2023))
 
 ### Claims
-- [VR simulator performance of interventional radiologists improved significantly from pretest to posttest on all outcome measures in both test cases, except contrast volume in case 1](../claims/vr-simulator-performance-improves-after-thrombectomy-training.md) [+M]
+- [VR simulator performance of interventional radiologists improved significantly from pretest to posttest on all outcome measures in both test cases, except contrast volume in case 1](../claims/vr-simulator-performance-improves-after-thrombectomy-training.md) [+W]
 
 ## Related Products and Programmes
 -

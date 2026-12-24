@@ -39,7 +39,7 @@ The review describes a recently proposed "cognitive theory of pretense" (Nichols
 
 ### Claims
 
-- [High-quality pretend play is an important facilitator of perspective taking and later abstract thought](../claims/pretend-play-facilitates-perspective-taking-abstract-thought.md) [+M]
+- [A 2002 review concludes that high-quality pretend play probably supports perspective taking and later abstract thought, without an experiment showing that play causes them](../claims/pretend-play-facilitates-perspective-taking-abstract-thought.md) [+M]
 
 ## Related Theories
 

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: US residents trained with PBL combined with LBL scored significantly higher on the posttest theory examination than residents trained with LBL alone during pandemic-era online training
-description: US residents trained with PBL combined with LBL scored significantly higher on the posttest theory examination than residents trained with LBL alone during pandemic-era online training
+title: "Ultrasound residents trained with PBL combined with LBL scored significantly higher on the posttest theory examination than residents trained with LBL alone during pandemic-era online training"
+description: "Ultrasound residents trained with PBL combined with LBL scored significantly higher on the posttest theory examination than residents trained with LBL alone during pandemic-era online training"
 id: pbl-lbl-higher-posttest-theory-ultrasound-residents
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# US residents trained with PBL combined with LBL scored significantly higher on the posttest theory examination than residents trained with LBL alone during pandemic-era online training
+# Ultrasound residents trained with PBL combined with LBL scored significantly higher on the posttest theory examination than residents trained with LBL alone during pandemic-era online training
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
@@ -37,15 +37,15 @@ Lin Zi-mei, Hong Yu-rong, Liu Chun-mei, Luo Zhi-yan, Zhang Ying, Xie Xiao-jie, H
 
 `q2 · i?` · `causal · r1`
 
-Prospective single-center study of 50 US residents (25 per group) in a 30-day online training program; medians were 89 (observation) vs 83 (control) on the posttest. The article reports "The posttest score of the observation group was significantly higher than that of the control group (P = 0.02)."
+Prospective single-center study in China of 50 ultrasound residents (25 per group) in a 30-day online training program; residents were not individually randomized, and the groups differed in sex and degree; medians were 89 (observation) vs 83 (control) on the posttest. The article reports "The posttest score of the observation group was significantly higher than that of the control group (P = 0.02)."
 
 > "There was no significant difference in the pretest score between the control group and the observation group (P = 0.12). The posttest score of the observation group was significantly higher than that of the control group (P = 0.02)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Satisfaction counts of 24/25 and 20/25 give P of about .08 (chi-square) or .19 (Fisher), not P < 0.05; the three-category table gives about .13.
 
 ## Related Claims
-- [US residents trained with PBL combined with LBL scored significantly higher on the proctored practical ultrasound examination than residents trained with LBL alone](pbl-lbl-higher-practical-score-ultrasound-residents.md) — related
+- [Ultrasound residents trained with PBL combined with LBL scored significantly higher on the proctored practical ultrasound examination than residents trained with LBL alone](pbl-lbl-higher-practical-score-ultrasound-residents.md) — related
 - [Eight new teaching methods (PBL + CBL, PBL + CP, CBL + WeChat, PBL + WeChat, TBL, PBL, PBL + EBM, CBL) each significantly outperform LBL on residents' theoretical scores](new-methods-outperform-lbl-theoretical-scores.md) — related
 - [Hybrid PBL+LBL pedagogy yields significantly better clinical theoretical knowledge assessment scores than LBL alone in Chinese medical students](pbl-lbl-hybrid-better-theory-scores-china.md) — related
 - [Integrated PBL and medical humanities teaching produced no significant between-group difference in post-intervention theoretical examination scores compared with LBL](integrated-pbl-humanities-no-difference-theoretical-scores.md) — related

@@ -64,5 +64,5 @@ Interview 4 narrative data in which Kayla attributes the systems-thinking shift 
 
 
 ## Related Claims
-- [CoP participation shifted from peripheral, support-seeking engagement to central, contributing membership recognized by peers](cop-participation-peripheral-to-central-shift.md) — related
+- [In a five-year case study, one physics teacher's participation in a community of practice shifted from support-seeking to contributing membership recognized by peers](cop-participation-peripheral-to-central-shift.md) — related
 - [Sustained strategic persistence within CoP support secured school-board approval for AP Physics after 3.5 years](strategic-persistence-ap-physics-approval.md) — related

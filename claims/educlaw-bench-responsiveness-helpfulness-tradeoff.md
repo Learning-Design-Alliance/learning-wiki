@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Responsiveness and helpfulness trade off: always-answer adapters score lowest on helpfulness while withholding adapters score highest"
-description: "Responsiveness and helpfulness trade off: always-answer adapters score lowest on helpfulness while withholding adapters score highest"
+title: "In a benchmark with simulated learners, AI tutor agents on frontier models that answered nearly every help request were rated lowest on helpfulness, while agents that withheld some answers were rated highest"
+description: "In a benchmark with simulated learners, AI tutor agents on frontier models that answered nearly every help request were rated lowest on helpfulness, while agents that withheld some answers were rated highest"
 id: educlaw-bench-responsiveness-helpfulness-tradeoff
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Responsiveness and helpfulness trade off: always-answer adapters score lowest on helpfulness while withholding adapters score highest
+# In a benchmark with simulated learners, AI tutor agents on frontier models that answered nearly every help request were rated lowest on helpfulness, while agents that withheld some answers were rated highest
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
@@ -37,7 +37,7 @@ Lee, U.; Lee, S.; Jeong, Y.; Lee, E.; Shin, M.; Kwon, H. (2026). EduClaw-Bench: 
 
 `q2 · i?` · `design · r2`
 
-Benchmark results on frontier tiers showing the inverse relationship between responsiveness (fraction of help-requests answered) and helpfulness (29-item LearnLM rubric). Always-answer adapters reach near-100% responsiveness but score 1.5–2 points lower on helpfulness.
+Benchmark results on frontier tiers showing the inverse relationship between responsiveness (fraction of help-requests answered) and helpfulness (29-item LearnLM rubric). Always-answer adapters reach 99-100% responsiveness and score 3.76-4.58 on helpfulness, against 5.63-6.11 for the withholding adapters, which still answer about 90% of requests. Learners were simulated and helpfulness was scored by a panel of LLM judges.
 
 > "Responsiveness spans25–100%and runs inversely to Helpfulness on the frontier tiers, where the always-answer adapters (picoclaw, deeptutor, ironclaw) scorelowestonHelp(3.8–4.6)andthewithholdingadapters (openclaw,zeroclaw)highest(5.6–6.1),whiledirectleakage staysnegligible(0.05%hand-over)."
 

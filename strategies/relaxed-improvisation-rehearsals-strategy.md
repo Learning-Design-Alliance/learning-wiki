@@ -17,7 +17,7 @@ sources:
 # Relaxed, improvisation-rich rehearsals with teacher checking conceptual consistency
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 2 studies (2 qualitative), `q2` · 0 of 2 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 2 studies (2 qualitative), `q1`–`q2` · 0 of 2 report an effect size · 2 claims rest on one study
 
 ## Description
 To motivate students to learn the physics concepts, the teacher conducted rehearsals in a relaxed way, with games, always stimulating students to improvise their lines and acting. The article reports that "o professor conduziu os ensaios de maneira descontraída, com brincadeiras, sempre estimulando os mesmos a fazerem improvisações em suas falas e atuações." This favored a more independent dynamic in which students privileged understanding and exposing the concepts in their own words rather than memorizing the original text, while the teacher analyzed the consistency of the improvised lines so that the proposed concepts were not addressed with errors.
@@ -40,7 +40,7 @@ To motivate students to learn the physics concepts, the teacher conducted rehear
 
 ## Claims
 
-- [Improvisation led student-actors to engage intellectually, physically and intuitively with the play's theme and was essential for performing the scenes correctly.](../claims/improvisation-intellectual-physical-engagement.md) [+M]
+- [In a school physics play, the teacher observed that improvisation engaged student-actors intellectually, physically and intuitively with the theme](../claims/improvisation-intellectual-physical-engagement.md) [+W]
 - [Embodied dance improvisation supports physics engagement and sense-making](../claims/embodied-dance-improvisation-supports-physics-engagement-and-sensemaking.md) [+W]
 
 ## Related Patterns

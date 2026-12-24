@@ -47,4 +47,4 @@ Conditional-effects analysis within the moderation regression on 575 students' f
 ## Related Claims
 - [TBL participation frequency moderates the relationship between perceived systematic TBL management and active class participation](tbl-participation-frequency-moderates-management-participation-link.md) — possibly the same claim (merge candidate)
 - [Both perceived systematic TBL management and TBL participation frequency positively predict active class participation](tbl-management-and-frequency-main-effects.md) — related
-- [Medical students' perception of systematic TBL class management is positively correlated with active class participation](tbl-systematic-management-correlates-active-participation.md) — related
+- [Medical students who see team-based learning sessions as systematically managed also rate their own participation as more active](tbl-systematic-management-correlates-active-participation.md) — related

@@ -45,5 +45,4 @@ Descriptive account of Case 1 (discitis-osteomyelitis), a 55-year-old man with n
 
 
 ## Related Claims
-- [A CBCL session on spinal infection was feasible and well accepted in a Brazilian radiology residency program](cbcl-feasible-accepted-brazilian-radiology-residency.md) — related
 - [Participant feedback yielded four central themes: engagement, clinical reasoning development, collaborative learning, and professional relevance](cbcl-feedback-four-themes-radiology-residency.md) — related

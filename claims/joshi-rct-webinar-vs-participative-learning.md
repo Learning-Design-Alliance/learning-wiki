@@ -46,6 +46,6 @@ Second-hand report: the article attributes this to Joshi et al.'s randomized con
 
 ## Related Claims
 - [VR module matched a textbook on anatomy knowledge at pre-, post- and retention testing while being rated more engaging and motivating (Stepan et al.)](stepan-vr-equal-knowledge-higher-motivation.md) — related
-- [Cited studies report home microsurgical training produced outcomes similar to laboratory-microscope training](home-microsurgery-training-similar-outcomes-cited.md) — related
+- [A cited trial reports similar outcomes from home and laboratory-microscope microsurgical training, and another cited study found no significant difference between unstructured home practice and structured learning](home-microsurgery-training-similar-outcomes-cited.md) — related
 - [Prior trials cited by the authors report equivalent HF and LF outcomes, with one exception favoring HF practical performance in interns](mixed-prior-evidence-on-fidelity.md) — related
 - [A randomized controlled trial found VR and conventional 2D approaches both improved orthognathic diagnosis and treatment planning understanding with no significant difference between groups](vr-versus-conventional-orthognathic-planning-no-difference.md) — related

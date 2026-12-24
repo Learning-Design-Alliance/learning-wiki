@@ -48,7 +48,7 @@ Authors' interpretation (type e) in the Discussion, offered as an explanation fo
 - [Weisser et al. 3D-printed pediatric MIS curriculum: expert surgeons outperformed residents on all tasks with high interrater reliability](susiped1-experts-outperform-residents.md) — related
 - [Prior basic SuSiPed training significantly increases performance on the more advanced pediatric MIS simulator (SuSiPed 2.0)](susiped2-prior-basic-training-improves-advanced-performance.md) — related
 - [Systematic review of 72 studies finds no universal MIS training model for neonates and infants, supporting structured proficiency-based curricula](no-universal-neonatal-mis-training-model.md) — related
-- [Visuo-spatial ability impacts operative simulator performance in minimally invasive surgery, mainly in inexperienced novices](vsa-predicts-mis-simulator-performance-novices.md) — related
+- [In a systematic review, visuo-spatial ability was related to performance on minimally invasive surgery simulators, mainly among inexperienced novices](vsa-predicts-mis-simulator-performance-novices.md) — related
 - [3D-printed pediatric chest model with embedded force sensors distinguished skill levels where a conventional box trainer did not](takazawa-chest-model-skill-differentiation.md) — related
 - [Composite adverse outcomes, recovery, reintervention and readmission were comparable between trainee- and specialist-performed laparoscopic pyloromyotomy](trainee-lp-comparable-recovery-outcomes.md) — related
 - [Trainee-performed laparoscopic pyloromyotomy takes modestly longer than specialist-performed cases (median +5 minutes)](trainee-lp-longer-operative-time.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Participants raised three concerns about the PCR class: low confidence to use learned expressions in real communication, insufficient grammar development, and doubts about roleplay tests"
-description: "Participants raised three concerns about the PCR class: low confidence to use learned expressions in real communication, insufficient grammar development, and doubts about roleplay tests"
+title: "Some participants raised three concerns about a pragmatic consciousness-raising class: low confidence to use learned expressions in real communication, too little grammar, and doubts about roleplay tests"
+description: "Some participants raised three concerns about a pragmatic consciousness-raising class: low confidence to use learned expressions in real communication, too little grammar, and doubts about roleplay tests"
 id: pcr-participant-concerns-three-aspects
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Participants raised three concerns about the PCR class: low confidence to use learned expressions in real communication, insufficient grammar development, and doubts about roleplay tests
+# Some participants raised three concerns about a pragmatic consciousness-raising class: low confidence to use learned expressions in real communication, too little grammar, and doubts about roleplay tests
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q1`
 > **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q1 i?` Interviewed participants expressed concerns in three aspects of learning through PCR. [→ Noonkong et al. 2017](#noonkong-et-al-2017)
+`q1 i?` Some of the twelve interviewed participants were worried about using what they had learned in real communication, wanted more grammar in class, and doubted that roleplay tests could judge real communicative ability. [→ Noonkong et al. 2017](#noonkong-et-al-2017)
 
 ## Evidence
 

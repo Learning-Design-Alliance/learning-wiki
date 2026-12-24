@@ -45,5 +45,5 @@ Procedure section reporting placement test results for the 30 students. The arti
 
 
 ## Related Claims
-- [All 30 students passed their assigned CIEP levels and 17 students moved out of the elementary level by passing level 103](ciep-level-progression-outcomes-thirty-students.md) — related
+- [Thirty low-scoring Malaysian secondary students all passed their level and scored higher on an English placement test after a four-week intensive programme, in one group with no comparison](ciep-level-progression-outcomes-thirty-students.md) — related
 - [A one-month intensive English program significantly improved general English proficiency scores of low-scoring Malaysian secondary students](intensive-english-program-significant-pre-post-gains-malaysian-secondary.md) — related

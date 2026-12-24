@@ -49,7 +49,7 @@ Kirkpatrick level 4 patient-safety outcome from the same nationwide registry coh
 - [In 2018, door-to-needle time was shorter in simulation-trained stroke centres (24 min, IQR 18) than in non-trained centres (26 min, IQR 22; p=0.006)](dnt-2018-shorter-in-trained-centres.md) — related
 - [In a sensitivity analysis excluding centres with baseline DNT below 50 min, 2018 DNT remained shorter in simulation-trained centres (25 vs 29 min, p<0.001)](dnt-sensitivity-analysis-excluding-fast-baseline-centres.md) — related
 - [No symptomatic intracranial hemorrhage occurred in IVT-treated stroke-mimic patients; only two asymptomatic ICH cases appeared after simulation training](no-sich-in-ivt-treated-stroke-mimics.md) — related
-- [Clinical experience does not significantly moderate the benefit of team simulation training on door-to-needle time](no-experience-simulation-interaction-on-dnt.md) — related
+- [The association between team simulation training and shorter door-to-needle time did not differ significantly by registrars' clinical experience](no-experience-simulation-interaction-on-dnt.md) — related
 - [Nontechnical-skills simulation of ruptured AAA with the Resusci Anne Simulator directly improved patient outcomes, reducing door-to-occlusion time, door-to-needle time, and 30-day mortality (LoE 4/5)](nts-rraa-simulation-patient-outcomes.md) — related
 - [Patients treated by inexperienced registrars had longer door-to-needle times than patients treated by experienced registrars](inexperienced-registrars-longer-dnt.md) — related
 - [Simulation attendance is associated with a significant reduction in door-to-needle time across experience levels](simulation-attendance-reduces-dnt-21-8-percent.md) — related

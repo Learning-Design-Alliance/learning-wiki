@@ -23,7 +23,7 @@ The article adapts the Graesser et al. taxonomy, which "classifies student quest
 
 ### Claims
 - [A small subset of question types accounts for the majority of student inquiries to AI, with Assertion the most frequent category in both CS2 sessions](../claims/few-question-types-dominate-student-ai-inquiries.md) [+M]
-- [Students' question types shift from confusion-reporting toward procedural and task-oriented inquiry as tasks progress, though the session difference did not reach conventional significance](../claims/inquiry-types-shift-across-cs2-sessions.md) [+M]
+- [CS2 students' prompts to an AI assistant included more procedural and fewer verification questions in the second of two lab sessions, though the session difference did not reach conventional significance](../claims/inquiry-types-shift-across-cs2-sessions.md) [+M]
 - [Continuing-generation students showed higher usage of procedural and directive question types, while first-generation students leaned toward verification and expectational questions](../claims/generation-differences-in-question-type-usage.md) [+M]
 
 ## Related Research Methods

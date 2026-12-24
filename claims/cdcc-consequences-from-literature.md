@@ -47,5 +47,5 @@ Narrative synthesis from the theoretical phase: the article reports that "The li
 ## Related Claims
 - [Literature identifies antecedents of delirium-care competence including foundational knowledge, clinical exposure, experiential learning and supportive environments](cdcc-antecedents-from-literature.md) — related
 - [Theoretical-phase synthesis of 26 publications identified four preliminary conceptual domains of delirium-care competence](cdcc-theoretical-phase-four-domains.md) — related
-- [Simulation-based education increases post-registration nurses' odds of satisfactory observed delirium-care practice at 6 weeks in a cluster RCT](sbe-delirium-odds-satisfactory-practice-rct.md) — related
+- [Adding a one-to-one simulated-patient exercise with feedback to group education raised the share of nurses giving satisfactory delirium care at 6 weeks (51.3% against 34.9%) in one cluster trial](sbe-delirium-odds-satisfactory-practice-rct.md) — related
 - [Repeated clinical exposure reduces fear and develops professional self-efficacy in nursing students managing delirium](repeated-exposure-builds-delirium-self-efficacy.md) — related

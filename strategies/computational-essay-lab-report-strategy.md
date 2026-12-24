@@ -17,7 +17,7 @@ sources:
 # Use a computational essay as the lab-report format for assessing the DFT vibration-analysis task
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · 3 claims (3 for) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 3 claims rest on one study
 
 ## Description
 The article recommends that for full laboratory implementations "a computational essay is suggested as the lab report format for assessment". A computational essay is defined as "a type of essay or report that explicitly incorporates live code to support its thesis, usually written in a notebook environment", so code and code output appear directly in the body of text. The notebook itself doubles as an example of this format.

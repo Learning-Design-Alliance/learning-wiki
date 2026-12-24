@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Students reported recognizing writing improvements after revising in response to AI feedback, with observed rubric-score gains on resubmission
-description: Students reported recognizing writing improvements after revising in response to AI feedback, with observed rubric-score gains on resubmission
+title: "Students across five schools reported that rubric-based AI feedback helped them see where to improve their writing, and some saw higher rubric scores after revising"
+description: "Students across five schools reported that rubric-based AI feedback helped them see where to improve their writing, and some saw higher rubric scores after revising"
 id: students-recognize-writing-improvement-ai-feedback
 status: review
 generated:
@@ -29,7 +29,7 @@ sources:
     rigour: 3
 ---
 
-# Students reported recognizing writing improvements after revising in response to AI feedback, with observed rubric-score gains on resubmission
+# Students across five schools reported that rubric-based AI feedback helped them see where to improve their writing, and some saw higher rubric scores after revising
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · qualitative `r3` · `q2`

@@ -16,7 +16,7 @@ sources:
     resource: "https://consortium.uchicago.edu/publications/preschool-attendance-chicago-public-schools-relationships-learning-outcomes-and-reasons"
     title: "Ehrlich, S. B., Gwynne, J. A., Pareja, A. S., Allensworth, E. M., Moore, P., Jagesic, S., & Sorice, E. (2014). Preschool Attendance in Chicago Public Schools: Relationships with Learning Outcomes and Reasons for Absences. UChicago CCSR Research Report. https://consortium.uchicago.edu/publications/preschool-attendance-chicago-public-schools-relationships-learning-outcomes-and-reasons"
     author: "Ehrlich, S. B., Gwynne, J. A., Pareja, A. S., Allensworth, E. M., Moore, P., Jagesic, S., & Sorice, E."
-    q: 3
+    q: 2
     i: "?"
     kind: associational
     rigour: 2
@@ -33,15 +33,15 @@ sources:
 # Four-year-olds who miss more preschool score lower on kindergarten readiness measures of math, letter recognition, and social-emotional development, even after controlling for incoming skills
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · associational `r2` · `q3`
+> **Evidence** · 1 study (2 entries) · associational `r2` · `q2`–`q3`
 > **Currency** · newest study 2014 · checked against its sources 2026-10-19 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 
-`q3 i?` Among students with similar incoming skills and backgrounds, students who missed 10 percent or more of school performed significantly worse on the math and letter recognition portions of the KRT than students with the best attendance. [→ Ehrlich 2014](#ehrlich-2014)
-`q3 i?` For pre-literacy outcomes, once children's beginning-of-year letter recognition skills were taken into account, there was no significant relationship between attendance and end-of-year scores. [→ Ehrlich 2014 (2)](#ehrlich-2014-2)
+`q2 i?` Among students with similar incoming skills and backgrounds, students who missed 10 percent or more of school performed significantly worse on the math and letter recognition portions of the KRT than students with the best attendance. [→ Ehrlich 2014](#ehrlich-2014)
+`q2 i?` For pre-literacy outcomes, once children's beginning-of-year letter recognition skills were taken into account, there was no significant relationship between attendance and end-of-year scores. [→ Ehrlich 2014 (2)](#ehrlich-2014-2)
 
-`q3 i?` Controlling for entering skills and background, missing more preschool remained significantly associated with lower year-end scores on the math and letter recognition portions of the Kindergarten Readiness Tool (significant from 10 percent absence, against the best attenders), and on the social-emotional portion only for students missing at least 20 percent of school. [→ Ehrlich 2014](#ehrlich-2014)
+`q2 i?` Controlling for entering skills and background, missing more preschool remained significantly associated with lower year-end scores on the math and letter recognition portions of the Kindergarten Readiness Tool (significant from 10 percent absence, against the best attenders), and on the social-emotional portion only for students missing at least 20 percent of school. [→ Ehrlich 2014](#ehrlich-2014)
 
 ## Evidence
 
@@ -49,7 +49,7 @@ sources:
 
 Ehrlich, S. B., Gwynne, J. A., Pareja, A. S., Allensworth, E. M., Moore, P., Jagesic, S., & Sorice, E. (2014). Preschool Attendance in Chicago Public Schools: Relationships with Learning Outcomes and Reasons for Absences. UChicago CCSR Research Report. https://consortium.uchicago.edu/publications/preschool-attendance-chicago-public-schools-relationships-learning-outcomes-and-reasons
 
-`q3 · i?` · `associational · r2`
+`q2 · i?` · `associational · r2`
 
 Analysis of 1,265 four-year-olds in the CPS Preschool Longitudinal Study (2010-11), using Woodcock-Johnson III fall scores as controls and the Kindergarten Readiness Tool at year end. After controls, the social-emotional difference was significant only for students missing at least 20 percent of school, compared with those who missed the least. Descriptively, best attenders answered 88 percent of math items correctly versus 75 percent for students missing at least 20 percent of school.
 
@@ -60,7 +60,7 @@ Analysis of 1,265 four-year-olds in the CPS Preschool Longitudinal Study (2010-1
 
 Ehrlich, S. B., Gwynne, J. A., Pareja, A. S., & Allensworth, E. M. (2014). Preschool Attendance in Chicago Public Schools: Relationships with Learning Outcomes and Reasons for Absences. UChicago CCSR Research Report. https://eric.ed.gov/?id=ED555650
 
-`q3 · i?` · `associational · r2`
+`q2 · i?` · `associational · r2`
 
 Analysis of 1,265 four-year-olds in CPS's Preschool Longitudinal Study (2010-11), using Woodcock-Johnson III fall scores as controls and the KRT spring assessment. The report finds missing more school "still significantly associated with lower scores in math, letter recognition, and social-emotional development" after controls.
 
@@ -87,9 +87,9 @@ Null result from the same PLS analysis (n=1,265): the pre-literacy subscale show
 
 - [Children who attend pre-kindergarten are more ready for kindergarten at the end of their pre-k year than children who do not attend](prek-attendance-kindergarten-readiness.md) — the general claim this finding bears on, with the studies behind it
 
-- [Good attendance is more strongly related to academic gains for students who enter preschool with lower incoming skills than for those entering with higher skills](attendance-benefits-strongest-low-incoming-skills.md) — related
+- [Good preschool attendance is more strongly related to math and letter recognition scores for students who enter with lower incoming skills than for those entering with higher skills](attendance-benefits-strongest-low-incoming-skills.md) — related
 - [Freshmen who miss more than two weeks of school per semester fail at least two classes on average, regardless of incoming test scores](two-weeks-absence-course-failure.md) — related
-- [Pre-K benefits at the start of kindergarten diminish by a little more than half during the kindergarten year](pre-k-benefits-diminish-by-half-during-kindergarten.md) — related
+- [Pre-K attenders' advantage over non-attenders at the start of kindergarten shrank by a little over half during the kindergarten year](pre-k-benefits-diminish-by-half-during-kindergarten.md) — related
 - [Students chronically absent (10%+) in the prior year start the following school year 0.22 to 0.47 SDs lower in mathematics than peers with no prior-year absences](prior-year-chronic-absence-lower-fall-math-achievement.md) — related
 - [Enrolling in CPS pre-k before age four is associated with stronger kindergarten readiness in English language development and early reading for ELs](earlier-prek-enrollment-el-kindergarten-readiness.md) — related
 - [Full-day pre-k attendance is associated with stronger pre-k attendance and kindergarten readiness in English language development and early literacy for ELs](full-day-prek-associated-el-kindergarten-readiness.md) — related

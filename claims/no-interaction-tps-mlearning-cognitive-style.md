@@ -47,7 +47,7 @@ Two-way ANOVA on 80 students (20 FI and 20 FD per condition) found a non-signifi
 ## Related Claims
 - [Field independent students outperform field dependent students on trigonometry concept understanding in both conditions](fi-outperform-fd-trigonometry-understanding.md) — related
 - [Under dynamic task-type instruction, field-dependent learners significantly outperform field-independent learners, while within the static group FI learners significantly outperform FD learners](fd-outperforms-fi-under-dynamic-instruction.md) — related
-- [Collaboration TPS Learning Model with Android-based m-Learning yields higher understanding of trigonometry concepts than conventional expository teaching](tps-android-mlearning-trigonometry-understanding.md) — related
+- [Pre-service mathematics teachers taught with Think-Pair-Share and Android-based m-learning scored higher on a trigonometry concepts test than those taught by conventional expository teaching](tps-android-mlearning-trigonometry-understanding.md) — related
 - [Field-independent learners show no significant vocabulary difference between static and dynamic task-type instruction, with only a marginal trend favouring static](field-independent-learners-insensitive-to-task-type.md) — related
 - [Before intervention, mathematics performance differed by cognitive style, with field independent students scoring highest and field dependent students lowest](math-pretest-field-dependence-gradient.md) — related
 - [Classical field-dependent learners show no significant knowledge or competence gains after M-TEL, unlike classical field-independent learners](classical-fd-learners-no-significant-gains.md) — related

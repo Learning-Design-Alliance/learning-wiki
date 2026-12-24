@@ -49,4 +49,4 @@ Randomized pretest-posttest gastroscopy arm: 3,515 gastroscopies (1,878 phase 1,
 - [Weekly automated Endo.Adm quality feedback doubled endoscopists' adenoma detection rate while control endoscopists' ADR stayed unchanged](endo-adm-feedback-doubled-adr.md) — related
 - [Endo.Adm feedback also improved advanced adenoma detection and polyp detection rate in the feedback group only](endo-adm-feedback-advanced-adr-pdr.md) — related
 - [Photodocumentation completeness improved in both feedback and control groups, but gastroscopic inspection time did not improve in either](endo-adm-photodoc-improved-inspection-time-not.md) — related
-- [Endo.Adm feedback increased colonoscopy withdrawal time but did not significantly improve cecal intubation rate](endo-adm-feedback-withdrawal-time-not-cir.md) — related
+- [Among endoscopists given weekly Endo.Adm feedback, colonoscopy withdrawal time rose from baseline but cecal intubation rate did not change significantly](endo-adm-feedback-withdrawal-time-not-cir.md) — related

@@ -69,10 +69,10 @@ Table 1 reports mean games played per active day of 73.18 for males (N=1528) ver
 ## Related Claims
 - [Gender disparities in CT education show a very small but statistically significant overall effect favoring males (g = 0.106)](small-significant-gender-gap-ct-overall.md) — reports the opposite
 - [In the task-based ESP class, male learners significantly outperformed female learners on the technical vocabulary post-test](male-outperform-female-tblt-vocabulary.md) — reports the opposite
-- [Gender differences in learning success differ by method: favoring females in Laban Section III and males throughout the traditional group](gender-differences-by-method.md) — related
+- [In two small folk dance groups, women scored higher than men in one dance section when taught with Laban notation, and men scored higher overall when taught traditionally](gender-differences-by-method.md) — related
 - [The flipped format alleviates the gender disparity in exam scores: female students underperform males in the standard class but do not differ significantly on two of three exams in the flipped class](flipped-format-alleviates-gender-disparity-exam-scores.md) — related
 - [Gender differences in skill scores were not statistically significant overall, though female participants in one group scored lower at retention](gender-score-differences-null-with-one-retention-exception.md) — related
-- [Students playing the quantum guessing game developed progressively more sophisticated measurement and guessing strategies](students-develop-strategies-quantum-guessing-game.md) — related
+- [In informal classroom observations, students playing the quantum guessing game moved to more sophisticated measurement and guessing strategies after a couple of rounds](students-develop-strategies-quantum-guessing-game.md) — related
 - [Secondary students' expectations of educational games differ by gender](gender-differences-game-expectations-secondary.md) — related
 - [Females used more misconceptions than males in DIRECT interviews, and males outperformed females on the test](direct-gender-misconception-differences.md) — related
 - [Female EFL learners outperform male peers in vocabulary learning, with a significant gender effect (F(1,168)=28.40, partial η²=.145)](female-learners-outperform-males-vocabulary-gain.md) — possibly the same claim (merge candidate)

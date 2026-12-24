@@ -87,4 +87,4 @@ Session 1 discourse analysis: 'The three-year-old children tended to establish s
 - [Preschool children aged three to five can engage in inquiry activities, posing hypotheses and making predictions with teacher support](preschool-inquiry-hypotheses-predictions-woodlice.md) — related
 - [Preschool children showed difficulties understanding the purpose of experiments and drawing conclusions, though some children succeeded](preschool-experiment-purpose-conclusion-difficulties.md) — related
 - [Five-year-old children led experimental planning while three- and four-year-olds contributed design ideas with teacher guidance](five-year-olds-lead-experiment-planning.md) — related
-- [Anthropomorphic explanations appear in older children but less frequently, with only a minority of 14-year-olds' fuse explanations anthropomorphic](anthropomorphic-explanations-lessen-with-age.md) — related
+- [Anthropomorphic explanations appear in older children but less frequently; one of four quoted explanations of fuses by 14-year-olds was anthropomorphic](anthropomorphic-explanations-lessen-with-age.md) — related

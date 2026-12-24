@@ -47,5 +47,5 @@ The authors assert, citing references [8,9], that the RHIC perfect-fluid finding
 ## Related Claims
 - [Students commonly hold a granular-matter mental model of gases, in which molecules rub and give off heat, and extended consideration of molecular dynamics leads most students to replace it with an energy-conserving model](granular-matter-model-replaced-by-md.md) — related
 - [Introductory physics students can engage in genuine theoretical inquiry by deriving empirical gas laws from a simple particle model of gases](intro-physics-theoretical-inquiry-gas-laws.md) — related
-- [Dialogic inquiry course activities led students to an unexpected dark-matter inference from ICM X-ray temperatures](unexpected-dark-matter-discovery-icm-activity.md) — related
+- [In an instructor's account, inquiry activities that leave space for unexpected results brought physics students to infer unseen matter from the X-ray emission of hot gas in galaxy clusters](unexpected-dark-matter-discovery-icm-activity.md) — related
 - [Introductory students’ grasp of the proportionality between internal energy and temperature for an ideal gas is weak and strongly context-dependent](weak-context-dependent-e-t-proportionality.md) — related

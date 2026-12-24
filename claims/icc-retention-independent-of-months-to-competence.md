@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Once competence in infant chest compression is achieved, the likelihood of retaining it at follow-up does not differ by how many months it took to achieve competence
-description: Once competence in infant chest compression is achieved, the likelihood of retaining it at follow-up does not differ by how many months it took to achieve competence
+title: "Most healthcare students who reached infant chest compression competence retained it at follow-up, with no significant difference by how many months they took to reach it"
+description: "Most healthcare students who reached infant chest compression competence retained it at follow-up, with no significant difference by how many months they took to reach it"
 id: icc-retention-independent-of-months-to-competence
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Once competence in infant chest compression is achieved, the likelihood of retaining it at follow-up does not differ by how many months it took to achieve competence
+# Most healthcare students who reached infant chest compression competence retained it at follow-up, with no significant difference by how many months they took to reach it
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Retention of iCC competence at follow-up did not differ significantly across groups achieving competence at months 1-4 (Fisher exact test, p = 0.13). [→ Gugelmin-Almeida Debora 2022](#gugelmin-almeida-debora-2022)
+`q2 i?` Retention of iCC competence at follow-up was 96%, 86%, 67% and 80% for groups achieving competence at months 1, 2, 3 and 4; the difference was not significant (Fisher exact test, p = 0.13). [→ Gugelmin-Almeida Debora 2022](#gugelmin-almeida-debora-2022)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Gugelmin-Almeida Debora, Jones Michael, Clark Carol, Rolfe Ursula, Williams Jona
 
 `q2 · i?` · `design · r2`
 
-Observational 12-month simulation study of 118 healthcare students; groups were formed by the month (1-4) in which two consecutive monthly 'PASSES' were achieved. The Fisher exact test found no significant difference between groups for skill retention at follow-up (p = 0.13); equivalence was not tested.
+Observational 12-month simulation study of 118 healthcare students; groups were formed by the month (1-4) in which two consecutive monthly 'PASSES' were achieved. The Fisher exact test found no significant difference between groups for skill retention at follow-up (p = 0.13); equivalence was not tested. The groups at follow-up were small (24, 35, 9 and 10 students), and those who took longer were followed up sooner (6-7 months at month 4, against 9-10 months at month 1).
 
 > "Application of the Fisher exact test demonstrated no significant difference between groups for skill retention at follow-up (p = 0.13), indicating that once competence was achieved, the likelihood of retaining the skills at follow-up was no different across the groups."
 

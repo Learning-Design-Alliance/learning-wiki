@@ -46,7 +46,7 @@ Univariate tests in the three-group quasi-experiment (N = 71) showed vigor rose 
 
 ## Related Claims
 - [Burnout (exhaustion and cynicism) decreased in both the intervened group and the stressed control group, but not the healthy control group](burnout-decreased-in-intervened-and-stressed-controls.md) — related
-- [Third- and fourth-year physiotherapy students showed consistent significant improvements across most self-efficacy, engagement, and empathy dimensions after simulation-based learning, with effect sizes approaching medium magnitude in fourth-year students](sbl-improves-outcomes-advanced-year-students.md) — related
+- [Third- and fourth-year physiotherapy students reported higher self-efficacy and academic engagement after simulation-based learning than before it, with small effects, while total empathy scores were higher only in the fourth year](sbl-improves-outcomes-advanced-year-students.md) — related
 - [Higher self-regulation is associated with higher engagement and lower burnout in university students](self-regulation-engagement-burnout.md) — related
 - [Simulation-based learning is associated with statistically significant improvements in self-efficacy, engagement (vigor, absorption, total), and empathy (compassionate care, total) among undergraduate physiotherapy students, with small effect sizes](sbl-improves-self-efficacy-engagement-empathy-pt-students.md) — related
 - [Learning engagement (UWES-S) did not differ between VR and video instruction, with only a nonsignificant absorption trend favoring VR](uwes-engagement-null-vr-video-older-adults.md) — related

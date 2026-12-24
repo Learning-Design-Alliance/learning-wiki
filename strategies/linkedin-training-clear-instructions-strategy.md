@@ -17,7 +17,7 @@ sources:
 # Provide training and clear instructions on LinkedIn use to enhance student confidence and engagement
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 2 studies (2 causal), `q2`–`q3` · 0 of 2 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 2 studies (1 causal, 1 qualitative), `q2`–`q3` · 0 of 2 report an effect size · 2 claims rest on one study
 
 ## Description
 The study recommends that educators support students with training on the functionality of LinkedIn, which may enhance students' confidence and engagement levels. Providing clear instructions on the use of LinkedIn can mitigate challenges such as privacy concerns and lack of competencies that discourage students from engaging with social media educational communities.
@@ -41,7 +41,7 @@ The study recommends that educators support students with training on the functi
 ## Claims
 
 - [International students with prior LinkedIn experience show higher levels of engagement within the experimental LinkedIn group](../claims/international-students-higher-linkedin-engagement.md) [+W]
-- [Qualitative findings: ease of use supports engagement and confidence, but challenge must be tailored to ability and content must be culturally relatable](../claims/koku-qualitative-acceptability-themes.md) [+W]
+- [In interviews, older adults said a digital falls-prevention programme's ease of use supported their engagement and confidence and asked for challenge matched to ability, while care staff asked for cultural adaptation](../claims/koku-qualitative-acceptability-themes.md) [+W]
 
 ## Related Strategies
 

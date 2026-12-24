@@ -1,7 +1,7 @@
 ---
 type: claim
-title: AI chatbots provide students detailed feedback, step-by-step homework solutions, and self-quizzing support
-description: AI chatbots provide students detailed feedback, step-by-step homework solutions, and self-quizzing support
+title: "Reviewed papers name detailed feedback, step-by-step homework solutions and self-quizzing as main ways AI chatbots can support students"
+description: "Reviewed papers name detailed feedback, step-by-step homework solutions and self-quizzing as main ways AI chatbots can support students"
 id: chatbot-homework-study-assistance
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# AI chatbots provide students detailed feedback, step-by-step homework solutions, and self-quizzing support
+# Reviewed papers name detailed feedback, step-by-step homework solutions and self-quizzing as main ways AI chatbots can support students
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` AI-powered chatbots provide detailed feedback on assignments, step-by-step solutions, and can be used for self-quizzing to reinforce knowledge. [→ Lasha Labadze 2023](#lasha-labadze-2023)
+`q2 i?` Among the benefits most often named in the reviewed papers, AI chatbots can give detailed feedback on assignments, offer step-by-step solutions to homework questions, and be used for self-quizzing. [→ Lasha Labadze 2023](#lasha-labadze-2023)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Lasha Labadze, Maya Grigolia and Lela Machaidze. (2023). Role of AI chatbots in 
 
 `q2 · i?` · `review · r2`
 
-Narrative synthesis within the systematic review, drawing on cited studies of ChatGPT and similar tools. The review reports chatbots providing "detailed feedback on student assignments" and assisting with homework questions through step-by-step solutions and self-quizzing.
+Narrative synthesis within the systematic review, drawing on cited studies of ChatGPT and similar tools. The review reports chatbots providing "detailed feedback on student assignments" and assisting with homework questions through step-by-step solutions and self-quizzing. These are benefits named by the reviewed authors, not measured effects on learning, and the review also reports concerns about over-reliance on AI-generated information.
 
 > "AI-powered chatbots can provide detailed feedback on student assignments, highlighting areas of improvement and offering suggestions for further learning"
 

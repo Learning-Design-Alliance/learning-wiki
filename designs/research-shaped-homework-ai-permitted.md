@@ -17,7 +17,7 @@ sources:
 # Research-shaped homework: self-contained undergraduate problems combining multiple methods, data representations, and workflows with AI permitted as a partner
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (1 for, 1 against) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (1 for, 1 against) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 A homework design in which assignments are "self-contained pieces" of professional research practice, combining several methods, data representations, and workflows rather than routine applications of one known method. In KT1, ten such sheets covered literature work, modeling, plotting, detector interpretation, derivations, analysis-style measurements, and scientific communication, with AI explicitly allowed and students responsible for verifying results. The instructor tested candidate tasks beforehand and found a single prompt did not reliably yield a complete solution.
@@ -40,8 +40,8 @@ A homework design in which assignments are "self-contained pieces" of profession
 - foundational nuclear and particle physics knowledge
 
 ### Claims
-- [Kt1 Sustained Engagement Research Homework](../claims/kt1-sustained-engagement-research-homework.md) [+M]
-- [Kt1 Exam Low Unaided Performance Warning](../claims/kt1-exam-low-unaided-performance-warning.md) [-M]
+- [Kt1 Sustained Engagement Research Homework](../claims/kt1-sustained-engagement-research-homework.md) [+W]
+- [Kt1 Exam Low Unaided Performance Warning](../claims/kt1-exam-low-unaided-performance-warning.md) [-W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

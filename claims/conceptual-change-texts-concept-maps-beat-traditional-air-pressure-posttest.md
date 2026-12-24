@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Conceptual change texts with concept maps produced significantly higher post-test concept scores than traditional teaching for air pressure
-description: Conceptual change texts with concept maps produced significantly higher post-test concept scores than traditional teaching for air pressure
+title: "A 9th-grade class taught air pressure with conceptual change texts and concept maps scored higher on a concept post-test than a class taught traditionally"
+description: "A 9th-grade class taught air pressure with conceptual change texts and concept maps scored higher on a concept post-test than a class taught traditionally"
 id: conceptual-change-texts-concept-maps-beat-traditional-air-pressure-posttest
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Conceptual change texts with concept maps produced significantly higher post-test concept scores than traditional teaching for air pressure
+# A 9th-grade class taught air pressure with conceptual change texts and concept maps scored higher on a concept post-test than a class taught traditionally
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`

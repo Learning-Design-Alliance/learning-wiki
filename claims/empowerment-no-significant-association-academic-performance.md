@@ -46,7 +46,7 @@ Multivariable Poisson regression with robust variance among 255 medical students
 
 ## Related Claims
 - [Peer tutoring benefits extend to the tutors themselves, including confidence, autonomy, leadership, teamwork, and empowerment](peer-tutor-role-benefits-to-tutors.md) — related
-- [Frequency and intensity dimensions show no significant adjusted association with GPA, unlike regulatory difficulty](frequency-intensity-no-significant-gpa-association.md) — related
+- [Among Chinese secondary students, self-rated frequency and intensity of digital engagement show no significant adjusted association with GPA, whereas difficulty regulating that engagement does](frequency-intensity-no-significant-gpa-association.md) — related
 - [High academic abuse is associated with lower probability of adequate academic performance among medical students in Lima](high-academic-abuse-lower-adequate-performance-medical-students.md) — related
 - [AI-attitude profiles differ significantly in career crafting, with High-Perception High-Vigilance and Positive Empowerment highest and Low-Perception Detached lowest](profiles-differ-in-career-crafting.md) — related
 - [AI Prompting Literacy is indirectly and significantly associated with Deep Revision Engagement through Perceived Competence, Intrinsic Motivation, and Psychological Safety](apl-parallel-mediation-deep-revision.md) — related

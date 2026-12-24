@@ -50,5 +50,5 @@ As-implemented sensitivity analysis of the same stepped-wedge trial, using the d
 - [PROMPT training implementation showed no significant reduction in term babies with Apgar<7 at 5 min in the intention-to-treat analysis of 12 Scottish maternity units](prompt-itt-non-significant-apgar-reduction.md) — related
 - [Duration of exposure to PROMPT training did not affect the Apgar<7 at 5 min outcome](prompt-exposure-duration-null.md) — related
 - [Local implementation of PROMPT varied widely across units, including omission of core components such as fetal monitoring](heterogeneous-local-prompt-implementation.md) — related
-- [Simulation-based obstetric team training shows a positive but statistically non-significant effect on Apgar scores less than 7 at 5 minutes, with moderate certainty evidence](obstetric-team-training-apgar-score-no-significant-effect.md) — related
+- [Simulation-based obstetric team training did not significantly reduce the risk of an Apgar score below 7 at 5 minutes, with moderate-certainty evidence](obstetric-team-training-apgar-score-no-significant-effect.md) — related
 - [The THISTLE stepped-wedge cluster randomised trial is designed to test whether PROMPT training reduces the rate of term infants born with 5-min Apgar scores <7 at scale across Scotland](thistle-stepped-wedge-prompt-low-apgar-protocol.md) — related

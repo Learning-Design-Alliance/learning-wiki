@@ -46,5 +46,5 @@ Cross-case finding: Matthew constructed a force diagram and translated it into a
 
 ## Related Claims
 - [In a completed physics problem-solving attempt, engagement with the Denotative Function and Demonstration components of modeling co-occurs with the explanation-generation stage of sensemaking, and the Inferential Function co-occurs with resolution](modeling-components-co-occur-sensemaking-stages-matthew.md) — possibly the same claim (merge candidate)
-- [Self-constructed representations can be easier for students to use effectively than externally provided representations](self-constructed-beats-provided-representations.md) — related
+- [First-year physics students given mechanics problems without free-body diagrams, most of whom drew their own, outscored students given ready-made diagrams](self-constructed-beats-provided-representations.md) — related
 - [Barriers experienced in modeling can inhibit students' sustained sensemaking: a student who could not relate the forces abandoned the problem without making a claim](modeling-barriers-inhibit-sustained-sensemaking.md) — related

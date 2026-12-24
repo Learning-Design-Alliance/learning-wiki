@@ -46,4 +46,3 @@ Program-level outcome report by the program founders describing four semesters o
 
 ## Related Claims
 - [Peer pressure within project groups was often more motivational than faculty guidance, and allowing group splits rescued motivated members](peer-pressure-group-splits-motivation.md) — related
-- [The authors' mentored projects show high competition placement rates and frequent publication](mentored-science-project-outcome-rates.md) — related

@@ -17,7 +17,7 @@ sources:
 # 45-minute immersive VR training based on TeamSTEPPS principles with pre- and postdebriefing
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 3 claims (2 for, 1 mixed) · 3 studies (1 causal, 1 quant-synthesis, 1 review), `q2`–`q3` · 1 of 3 report an effect size · 3 claims rest on one study
+> **Evidence** · 3 claims (2 for, 1 mixed) · 5 studies (3 causal, 1 quant-synthesis, 1 review), `q2`–`q3` · 2 of 5 report an effect size · 2 claims rest on one study
 
 ## Description
 The intervention is a 45-minute immersive VR-based training delivered via a head-mounted display (Pico Neo 3 Pro Eye with 6DoF), built from 360° filmed scenes of a surgical error whose contributing factors are explained by the Swiss Cheese Model and HFACS. As the article states, "Participants were exposed to a 45-minute immersive VR-based training based on TeamSTEPPS principles to improve safety behaviors." Training included a standardized pre- and postbriefing grounded in TeamSTEPPS principles, in which participants interpreted the TENTS- and HFACS-related factors behind the depicted patient safety incident.

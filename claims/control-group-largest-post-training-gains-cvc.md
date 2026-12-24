@@ -64,7 +64,7 @@ Self-rated confidence change (1–10 scale) from pre- to post-training questionn
 
 
 ## Related Claims
-- [Pre-class videos raise pre-training checklist scores in ultrasound-guided CVC, with the POV group highest](pre-class-video-higher-pre-training-checklist-cvc.md) — related
+- [Pre-class videos, whether filmed from a first-person or side view, raise pre-training checklist scores in ultrasound-guided CVC compared with no video](pre-class-video-higher-pre-training-checklist-cvc.md) — related
 - [Both video groups report higher pre-training self-rated confidence than controls, with no POV–F-t-F difference](pre-class-video-higher-pre-training-confidence-cvc.md) — related
 - [Brief written rubric-based assessments may have limited sensitivity to detect incremental effects of serious-game add-ons due to potential ceiling effects](brief-rubric-assessment-limited-sensitivity-ceiling.md) — related
 - [Both PLAN A and control trainees improve significantly on case-based airway assessment from pre- to post-training](plan-a-within-group-pre-post-gains-both-groups.md) — related

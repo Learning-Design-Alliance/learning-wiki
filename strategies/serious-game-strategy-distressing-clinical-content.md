@@ -41,7 +41,7 @@ The authors recommend incorporating serious games into nursing curricula for con
 
 - [BAM game group achieved higher burn-assessment knowledge scores than the feedback lecture group](../claims/bam-game-higher-burn-assessment-knowledge.md) [+W]
 - [Nursing students using the BAM serious game achieved higher burn-assessment skill scores than students receiving feedback lectures](../claims/bam-game-higher-burn-assessment-skills.md) [+W]
-- [BAM game skill advantage held at eight of ten OSCE stations but not at the burn extent and depth stations](../claims/bam-game-station-level-skill-advantage.md) [+W]
+- [A burn assessment game gave nursing students higher OSCE skill ranks than feedback lectures at eight of ten stations, and at all ten after adjustment for student characteristics](../claims/bam-game-station-level-skill-advantage.md) [+W]
 - [Both teaching approaches raised mean knowledge scores above the 70% sufficiency threshold, but only the game group's mean skill score did](../claims/both-methods-knowledge-above-threshold-only-game-skills.md) [+W]
 - [Knowledge score correlated strongly and positively with skills total score](../claims/knowledge-skills-positive-correlation-burn-assessment.md) [+W]
 - [Graduate SLP students perceive the learning mode of computer-based simulation as highly beneficial because it allows unlimited attempts without grade penalty](../claims/simucase-learning-mode-perceived-beneficial.md) [+W]

@@ -46,7 +46,7 @@ Pre-test/post-test quasi-experimental study with a nonequivalent control group c
 
 ## Related Claims
 - [Conceptual change instruction reduced specific air pressure misconceptions more than traditional instruction](conceptual-change-reduces-specific-air-pressure-misconceptions.md) — related
-- [Conceptual change texts with concept maps produced significantly higher post-test concept scores than traditional teaching for air pressure](conceptual-change-texts-concept-maps-beat-traditional-air-pressure-posttest.md) — related
+- [A 9th-grade class taught air pressure with conceptual change texts and concept maps scored higher on a concept post-test than a class taught traditionally](conceptual-change-texts-concept-maps-beat-traditional-air-pressure-posttest.md) — related
 - [All three instructional methods reduced or shifted students' misconceptions about pressure-related topics](all-three-methods-reduced-pressure-misconceptions.md) — related
 - [Traditional instruction was associated with increases in some air pressure misconceptions](misconceptions-can-increase-in-traditional-instruction.md) — related
 - [After instruction, none of the students formed new misconceptions about pressure](no-new-misconceptions-after-pressure-instruction.md) — related

@@ -46,7 +46,7 @@ Episode Section 1, Part 3: Lisa revised the question to ask for "the strengths a
 
 ## Related Claims
 - [Challenging the epistemic activity of finding the one correct answer defuses the risk of being wrong](challenging-epistemic-activity-defuses-risk.md) — a narrower finding that bears on this claim
-- [Simulated student reasoning shifted teachers from task-solvers to teacher-reasoners who interpreted misconceptions as student logic](simulated-student-reasoning-pck-rehearsal.md) — related
+- [Teachers in AI-guided professional development said that responding to simulated student errors moved them from solving the task to reasoning about the logic behind a student's mistake](simulated-student-reasoning-pck-rehearsal.md) — related
 - [Generative instructors used pedagogical knowledge while teaching, creating opportunities to develop new pedagogical content knowledge in the moment](generative-instructors-develop-new-pck-while-teaching.md) — related
 - [Analysis of one PD episode identifies four types of comfort-building moves that mitigate socio-emotional risk](four-comfort-building-move-types.md) — related
 - [Course-based emphasis on reframing and stakeholder inquiry shifts pre-service teachers toward informed-designer stances](course-emphasis-on-reframing-shifts-teachers-toward-designerly-stances.md) — related

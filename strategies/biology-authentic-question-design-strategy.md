@@ -17,7 +17,7 @@ sources:
 # Design interdisciplinary exam and homework questions that ask students to use physics and mathematics for biological ends, such as explaining organismal structure, function, and diversity
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (5 for) · 3 studies (2 qualitative, 1 theoretical), `q2` · 0 of 3 report an effect size · 5 claims rest on one study
+> **Evidence** · 5 claims (5 for) · 3 studies (2 qualitative, 1 theoretical), `q1`–`q2` · 0 of 3 report an effect size · 5 claims rest on one study
 
 ## Description
 This strategy operationalizes disciplinary authenticity in course materials: rather than adding biology-flavored contexts to physics-style calculation problems, questions should require students to use mathematical and physical tools for uniquely biological purposes. The article's exemplars ask students to relate equations to biological systems — for example, to "explain how the circulatory system of mammals is able to generate a higher flow rate than the circulatory systems of trees" using the Hagen-Poiseuille equation, or to describe the constraints diffusion places on worm size and shape. Such questions convey that physics and mathematics offer insight into organismal diversity.
@@ -45,7 +45,7 @@ This strategy operationalizes disciplinary authenticity in course materials: rat
 - [About half of the analyzed questions used mathematics and physics for biologically authentic sense-making of organisms, a use differing from typical physics-course uses of the same tools](../claims/biologically-authentic-sense-making-prevalent.md) [+W]
 - [In the studied organismal biology course, instructors' uses of mathematics and physics fell into four categories: recalling, synthesizing data, calculating, and making sense of biological phenomena](../claims/four-categories-math-physics-use-biology-course.md) [+W]
 - [An IPLS exam problem used to illustrate how such courses typically use physics tools can be physically authentic yet not biologically authentic, because it does not require using physics tools for biological ends](../claims/physically-authentic-not-biologically-authentic.md) [+W]
-- [Students' epistemologies about math-physics-biology connections can shift through biologically authentic instruction, though many introductory biology students initially see no connection](../claims/student-epistemology-shifts-interdisciplinary-biology.md) [+W]
+- [One student reported that biologically authentic instruction changed how she saw physics and math in biology, while another still saw equations as separate from biology](../claims/student-epistemology-shifts-interdisciplinary-biology.md) [+W]
 - [In a reformed introductory biology course, instructors used equations as referents for reasoning about biological systems rather than for problem-solving with precise answers, unlike typical introductory physics use](../claims/biology-equations-as-referents-not-problem-solving.md) [+W]
 
 ## Related Patterns

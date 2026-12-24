@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Participants made connections to the learning material quicker because the basketball scenario was familiar and relevant
-description: Participants made connections to the learning material quicker because the basketball scenario was familiar and relevant
+title: "Students in a small focus group said a familiar basketball scenario helped them make connections to a mathematics assignment quicker"
+description: "Students in a small focus group said a familiar basketball scenario helped them make connections to a mathematics assignment quicker"
 id: sport-c-relevancy-quicker-connections
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-11-19
 evidence_strength: weak
 newest_evidence: 2023
-source_checked: 2026-12-22
 sources:
   - id: jeffrey-basoah-2023
     resource: "https://doi.org/10.48550/arXiv.2307.11755"
@@ -21,14 +20,14 @@ sources:
     rigour: 1
 ---
 
-# Participants made connections to the learning material quicker because the basketball scenario was familiar and relevant
+# Students in a small focus group said a familiar basketball scenario helped them make connections to a mathematics assignment quicker
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q1`
-> **Currency** · newest study 2023 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q1 i?` In the relevancy theme, all focus-group participants said familiarity with basketball let them make connections to the assignment quicker. [→ Jeffrey Basoah 2023](#jeffrey-basoah-2023)
+`q1 i?` In the relevancy theme, all three focus-group participants said they were familiar with basketball, and participants said this let them make connections to the assignment quicker. [→ Jeffrey Basoah 2023](#jeffrey-basoah-2023)
 
 ## Evidence
 
@@ -38,7 +37,7 @@ Jeffrey Basoah, Dr. William Scherer, Dr. Karis Boyd-Sinkler, Dr. Reid Bailey. (2
 
 `q1 · i?` · `causal · r1`
 
-Qualitative finding from the three-participant focus group, coded under the relevancy theme. Participant 1 said the assignment was "something you know that's like in our world and tangible", and Participant 2 reported making sense of it faster. No effect size is printed.
+Self-reports from a focus group of three students in one mathematics class, coded under the relevancy theme. Participant 1 said the assignment was "something you know that's like in our world and tangible", and Participant 2 reported making sense of it faster. No effect size is printed.
 
 > "Participants expressed be ing able to make connections “quicker” as the topic was something they were all familiar with."
 

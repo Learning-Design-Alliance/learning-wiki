@@ -1,7 +1,7 @@
 ---
 type: claim
-title: End-of-rotation OSCE total score correlated moderately with FCB-CHOPS (r = 0.61) and mini-CEX (r = 0.48), indicating overlapping but non-identical constructs
-description: End-of-rotation OSCE total score correlated moderately with FCB-CHOPS (r = 0.61) and mini-CEX (r = 0.48), indicating overlapping but non-identical constructs
+title: "In one small radiation oncology cohort, end-of-rotation OSCE scores correlated moderately with workplace-based plan-review (FCB-CHOPS, r = 0.61) and mini-CEX (r = 0.48) scores"
+description: "In one small radiation oncology cohort, end-of-rotation OSCE scores correlated moderately with workplace-based plan-review (FCB-CHOPS, r = 0.61) and mini-CEX (r = 0.48) scores"
 id: osce-correlates-fcb-chops-mini-cex
 status: review
 generated:
@@ -21,14 +21,14 @@ sources:
     rigour: 1
 ---
 
-# End-of-rotation OSCE total score correlated moderately with FCB-CHOPS (r = 0.61) and mini-CEX (r = 0.48), indicating overlapping but non-identical constructs
+# In one small radiation oncology cohort, end-of-rotation OSCE scores correlated moderately with workplace-based plan-review (FCB-CHOPS, r = 0.61) and mini-CEX (r = 0.48) scores
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r1` · `q2` · `i3` large
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person · recheck by 2029: tool and model accuracy changes quickly
 
 ## Subclaims
-`q2 i3` OSCE total score correlated moderately with FCB-CHOPS (r = 0.61, P < 0.001) and somewhat more weakly with mini-CEX (r = 0.48, P < 0.001). [→ Ma Chen-ying 2026](#ma-chen-ying-2026)
+`q2 i3` OSCE total score correlated moderately with FCB-CHOPS (r = 0.61) and somewhat more weakly with mini-CEX (r = 0.48). [→ Ma Chen-ying 2026](#ma-chen-ying-2026)
 
 ## Evidence
 
@@ -38,12 +38,12 @@ Ma Chen-ying, Chen Jie, Fu Yi, Liu Lou, Zhang Jing-wen, Zhou Ju-ying. (2026). Ev
 
 `q2 · i3` · `associational · r1`
 
-Exploratory correlation analysis within the intervention cohort relating end-of-rotation OSCE total score to workplace-based tools; the article reports r = 0.61 and r = 0.48, both P < 0.001, and interprets the tools as capturing overlapping but not identical aspects of competence.
+Exploratory correlation analysis relating end-of-rotation OSCE total score to workplace-based tools; the article reports r = 0.61 and r = 0.48 without stating how many trainees or observations they rest on (the intervention cohort had 21 trainees), and interprets the tools as capturing overlapping but not identical aspects of competence.
 
 > "End-of-rotation OSCE total score showed a moderate correlation with FCB-CHOPS score (r = 0.61, P < 0.001) and a somewhat weaker but still meaningful correlation with mini-CEX (r = 0.48, P < 0.001)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed P values do not follow from the printed data: r = 0.48 cannot give P < 0.001 with 21 (or even 40) trainees, and OSCE 79.4 ± 6.8 (n = 21) vs 76.2 ± 7.0 (n = 19) gives about P = 0.15, not the printed 0.021.
 
 ## Related Claims
 - [AI scores correlated significantly with Mini-CEX scores (r = 0.579, p < 0.001)](ai-scores-correlate-minicex-r-0579.md) — related

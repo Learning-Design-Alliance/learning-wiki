@@ -46,5 +46,4 @@ Item 1 of the same 30-respondent SUS survey, displayed in Figure 1: although mos
 
 ## Related Claims
 - [Lm Mean Sus Score 80 9](lm-mean-sus-score-80-9.md)
-- [Students rated AISSA's usability as excellent, with an average SUS score of 83.38 from 30 of 46 pilot students](aissa-sus-usability-83.md) — related
-- [After design adjustments, the LAD achieved good–excellent usability (SUS M = 4.13, equal to 78.25%)](thermos-lad-sus-good-excellent-usability.md) — related
+- [Students rated a study-behaviour dashboard good to excellent on usability but were neutral on average about wanting to use it frequently](thermos-lad-sus-good-excellent-usability.md) — related

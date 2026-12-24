@@ -50,5 +50,5 @@ Problems in the article itself, found on checking this page against it: The doma
 - [VR education shows no significant advantage over other education methods for nursing skills (pooled SMD=0.01)](vr-no-advantage-nursing-skills.md) — related
 - [Exploratory subgroup analyses suggest larger pooled VR effects for residents (SMD = 1.06) than students (SMD = 0.37), but this is confounded by outcome-domain distribution](vr-subgroup-residents-students-exploratory.md) — related
 - [Virtual simulations and mannequins or real persons show no significant difference in improving knowledge in medical and nursing education](vs-mannequin-rp-no-difference-knowledge.md) — related
-- [VR instruction shows a statistically significant difference in nursing students' practical skills versus traditional methods, though the pooled estimate is small (SMD = 0.15)](vr-practical-skills-pooled-effect.md) — related
+- [Pooled trials do not show a clear advantage of VR over traditional teaching for nursing students' practical skills (SMD = 0.15, 95% CI -0.21 to 0.51)](vr-practical-skills-pooled-effect.md) — related
 - [Virtual patients blended with traditional education improve knowledge more than traditional education alone (pooled SMD 0.73 in Kononowicz et al. 2019, 0.62 in Vallée et al. 2020)](vp-blended-knowledge-advantage.md) — related

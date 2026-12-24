@@ -49,26 +49,26 @@ Quasi-experimental control-group study: 31 experimental learners used TMM softwa
 - [Vocabulary](../learner-variables/vocabulary.md) — outcome: instruction changes it
 
 ## Related Claims
-- [Authentic problem-based vocabulary tasks improve immediate vocabulary recall of intermediate Iranian EFL learners compared with conventional input-based tasks](pbl-tasks-improve-vocabulary-recall-efl.md) — related
+- [Intermediate Iranian EFL learners taught with authentic problem-based vocabulary tasks scored higher on an immediate vocabulary test than learners taught with conventional input-based tasks](pbl-tasks-improve-vocabulary-recall-efl.md) — related
 - [PBL-taught Iranian EFL learners achieved significantly higher vocabulary recall (total post-test) than conventionally taught learners](pbl-improves-efl-vocabulary-recall.md) — related
 - [Instruction through Telegram groups produces significantly higher intermediate EFL reading comprehension post-test scores than traditional classroom instruction](telegram-group-instruction-improves-reading-comprehension-posttest.md) — related
 - [Intermediate EFL learners taught vocabulary through online Wikipedia texts outperformed learners taught with printed Wikipedia handouts on a researcher-made vocabulary posttest](wikipedia-online-texts-improve-efl-vocabulary.md) — related
 - [Intermediate EFL learners using the Digital Kitchen achieved significantly higher immediate post-test vocabulary gains than learners using a printed recipe in a normal kitchen](digital-kitchen-post-test-vocabulary-gains.md) — a narrower finding that bears on this claim
 - [Authentic-video instruction produced significantly higher post-test prosodic ability than traditional instruction for Iranian intermediate EFL learners](authentic-videos-improve-prosodic-ability.md) — related
-- [Game-based vocabulary tasks improve young elementary-level EFL learners' vocabulary achievement compared with traditional instruction](game-based-tasks-improve-young-learner-vocabulary-achievement.md) — related
+- [Young elementary-level EFL learners who practised new words with games scored higher on a vocabulary post-test than a comparison group taught without games](game-based-tasks-improve-young-learner-vocabulary-achievement.md) — related
 - [Contextual vocabulary teaching produced statistically significant pretest-to-posttest vocabulary gains in Iranian intermediate EFL learners](contextual-vocabulary-teaching-significant-gains-iranian-efl.md) — related
 - [Dynamic task-type vocabulary instruction produces significantly better vocabulary gains than static task-type instruction among intermediate EFL learners](dynamic-task-type-better-vocabulary-gains.md) — related
 - [At the start of the school year the two groups differed significantly in three vocabulary learning strategies](pilot-start-of-year-strategy-differences.md) — related
 - [Experimental group significantly outperformed control group on post-test vocabulary learning strategies questionnaire total score](experimental-group-outperformed-control-vls-posttest.md) — related
 - [Experimental group significantly outperformed control group on post-test vocabulary test score](experimental-group-outperformed-control-vocabulary-posttest.md) — related
-- [Authentic video materials significantly improve vocabulary learning of Iranian EFL learners compared with no video treatment](authentic-video-improves-efl-vocabulary.md) — related
+- [Iranian EFL learners shown authentic videos scored higher on a vocabulary post-test than learners taught the same words through drills, in groups not described as randomly assigned](authentic-video-improves-efl-vocabulary.md) — related
 - [Instructional video materials significantly improve vocabulary learning of Iranian EFL learners compared with no video treatment](instructional-video-improves-efl-vocabulary.md) — related
 - [Vocabulary gains from the didactic model emerged only at post-test, supported by contextual-clue strategies](didactic-model-vocabulary-delayed-gains.md) — related
 - [PBL is reported to improve specific EFL language skills, including vocabulary, speaking, persuasive writing, and reading comprehension](pbl-improves-efl-language-skills.md) — related
 - [Evidence for vocabulary instruction effects in the upper elementary grades is limited to a single study](vocabulary-instruction-limited-evidence-one-study.md) — related
-- [Process writing approach combined with video-based mobile learning produced higher post-test writing scores than conventional process writing instruction for Indonesian vocational EFL learners](video-based-mobile-learning-process-writing-improves-efl-writing.md) — related
+- [Indonesian vocational EFL learners taught process writing with video-based mobile learning scored higher on a writing post-test than a class taught conventional process writing](video-based-mobile-learning-process-writing-improves-efl-writing.md) — related
 - [Ten sessions of compensation and determination strategy instruction improved Iranian upper-intermediate EFL learners' vocabulary scores in both experimental groups](strategy-instruction-improves-efl-vocabulary-gains.md) — related
-- [Eighth-grade EFL students taught reading with an Englishgame-based mobile application achieved higher reading post-test scores than students taught conventionally](ebma-improves-reading-achievement-jhs.md) — related
+- [Eighth graders who used an English-game mobile app scored higher on a reading post-test than a conventionally taught group, but they had started 11 points ahead and gained less](ebma-improves-reading-achievement-jhs.md) — related
 - [Song-based instruction significantly improved intermediate EFL learners' vocabulary post-test scores compared with traditional instruction](songs-improve-efl-vocabulary-posttest.md) — related
 - [Both the ChatGPT-assisted and the conventionally taught groups improved significantly from pre-test to post-test](significant-prepost-writing-gains-both-groups.md) — related
 - [Omani EFL students receiving instruction through an interactive WhatsApp chatbot completed more voluntary assignments than students receiving face-to-face instruction](chatbot-higher-voluntary-task-completion.md) — related

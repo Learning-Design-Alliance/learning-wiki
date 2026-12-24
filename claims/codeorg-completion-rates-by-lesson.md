@@ -65,4 +65,4 @@ Per-participant completion statistics from the same dashboard data (Table 6). Th
 
 ## Related Claims
 - [The free, self-paced micro-courses showed an 82% completion retention rate, and most participants found the online, asynchronous format appealing](micro-courses-high-retention-and-format-appeal.md) — related
-- [After computational homework, many introductory mechanics students could model a new physical situation they had no prior experience with](computational-homework-novel-situation-modeling.md) — related
+- [After computational homework, about 60% of introductory mechanics students correctly modeled a new physical situation in a proctored programming assignment](computational-homework-novel-situation-modeling.md) — related

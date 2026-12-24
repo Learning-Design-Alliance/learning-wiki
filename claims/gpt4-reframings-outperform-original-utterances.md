@@ -46,7 +46,7 @@ Survey-based evaluation in which 174 teachers and 1,006 students rated four resp
 
 
 ## Related Claims
-- [Model reframings consistently receive better ratings than expert-teacher reframings, including 23% higher challenge-seeking behavior](model-reframings-beat-expert-teacher-reframings.md) — related
-- [One round of self-critique improves GPT-4's GMSL reframings, and nearly doubles students' hypothetical challenge-seeking relative to original utterances](self-critique-improves-gmsl-reframings.md) — related
+- [Teachers and students rated GPT-4's reframings of unsupportive teacher utterances better than two expert teachers' reframings, and students were more likely to say they would choose a harder assignment](model-reframings-beat-expert-teacher-reframings.md) — related
+- [One round of self-critique raised ratings of GPT-4's growth-mindset reframings only slightly (1-6%), and the reframings nearly doubled students' hypothetical choice of a hard assignment relative to the original utterances](self-critique-improves-gmsl-reframings.md) — related
 - [Reframings contain more explicit growth mindset supportive language than original utterances, with model reframings using the most GMSL diction](reframings-contain-more-gmsl-lexicon.md) — related
 - [About 22.8% of task-related teacher utterances in the elementary math transcripts contained unsupportive language](high-rate-unsupportive-language-transcripts.md) — related

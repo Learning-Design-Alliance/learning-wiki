@@ -47,7 +47,7 @@ Focus group interview findings (interview 1, two weeks after SBTT). Participants
 ## Related Claims
 - [Anaesthesia personnel experience interprofessional in situ SBTT as a contributor to enhancing anaesthesia practice and transfer of learning](in-situ-sbtt-contributor-enhance-anaesthesia-practice.md) — a broader claim this one bears on
 - [Mindset and emotional barriers, including fear of being tested, deter learners from participating in in situ simulation](mental-barriers-in-situ-participation.md) — related
-- [SBTT increases awareness of teamwork through role clarification and precise communication, including a defined team leader](sbtt-awareness-teamwork-roles-communication.md) — related
+- [Anaesthesia personnel report that in situ simulation-based team training made them more aware of teamwork through role clarification and precise communication, including a defined team leader](sbtt-awareness-teamwork-roles-communication.md) — related
 - [Students experience anxiety and nervousness during simulation but recognize emotional regulation as central to safe patient interaction](simulation-emotional-regulation-anxiety.md) — related
 - [Repeated clinical exposure reduces fear and develops professional self-efficacy in nursing students managing delirium](repeated-exposure-builds-delirium-self-efficacy.md) — related
 - [Coping-skills scores did not change significantly from pre-test to post-test on the simulation measure but rose significantly with a large pre-post difference on the scenario test, in one group with no comparison group](coping-skills-instrument-divergence.md) — related

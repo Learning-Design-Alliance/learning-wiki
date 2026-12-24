@@ -47,7 +47,7 @@ Pilot study within Study 3 (in-service physics teachers) conducted during physic
 ## Related Claims
 - [Pre-service physics teachers rate Jupyter best on Novelty and Efficiency and weakest on Perspicuity and Attractiveness in UEQ benchmarks](ueq-benchmark-jupyter-novelty-best-perspicuity-weakest.md) — related
 - [Achievement and gender significantly affect pre-service teachers' UEQ ratings of Jupyter, with large effects on Attractiveness, Novelty and gender differences in Novelty](achievement-gender-factors-ueq-jupyter.md) — related
-- [A previous direct-lesson introduction of Audacity produced weak engagement and no materials, while the flipped-classroom format produced engagement and educational materials](direct-lesson-vs-flipped-engagement-contrast.md) — related
+- [In one pre-service physics course, a direct lesson on Audacity was followed by weak engagement and no materials, while a later flipped cohort of four teachers each made a learning path](direct-lesson-vs-flipped-engagement-contrast.md) — related
 - [Educator involvement in choosing a pilot tool is associated with higher engagement and implementation fidelity, while lack of autonomy contributed to low usage and negative feelings](educator-buy-in-engagement-fidelity-edtech-pilots.md) — a broader claim this one bears on
 - [Most pre-service teachers report Jupyter helped their understanding, improved their digital skills, and has transfer potential to other subjects](jupyter-positive-personal-reflections-pre-service.md) — related
 - [Replacing a point-and-click environment with Jupyter notebooks plus continual advising led Ph.D. candidates to full acceptance of data science tools and creative analysis](jupyter-intervention-full-acceptance-creativity.md) — related

@@ -49,4 +49,4 @@ Same quasi-experimental study (n=61); MANCOVA on the self-regulated learning sca
 - [Self-Regulation](../learner-variables/self-regulation.md) — outcome: instruction changes it
 
 ## Related Claims
-- [Unscaffolded GenAI access did not significantly change pre-service teachers' self-regulated learning relative to traditional learning](unscaffolded-genai-no-srl-change.md) — related
+- [Pre-service teachers allowed to use GenAI without scaffolding did not differ in self-reported self-regulated learning from a class that did not use it](unscaffolded-genai-no-srl-change.md) — related

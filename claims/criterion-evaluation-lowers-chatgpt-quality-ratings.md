@@ -47,5 +47,5 @@ Pre/post questionnaire ratings from the exploratory study of 39 prospective phys
 ## Related Claims
 - [Students’ perception of ChatGPT’s helpfulness also decreased slightly after criterion-based evaluation, without statistical significance](criterion-evaluation-lowers-chatgpt-helpfulness-ratings.md) — related
 - [Prospective physics teachers recognized ChatGPT’s failure to use measurable operational verbs in learning goals, but 38 of 39 missed its lack of context orientation](students-detect-operational-verbs-not-missing-context.md) — related
-- [Using the given criteria, students identified deficiencies in ChatGPT’s answers on clarity, correctness, appropriateness, and precision for a grade-7 energy-and-power task](criteria-reveal-chatgpt-didactic-deficiencies.md) — related
+- [Prospective physics teachers given four criteria criticised ChatGPT’s answers to a grade-7 energy-and-power planning task for lacking clarity, correctness, appropriateness, and precision](criteria-reveal-chatgpt-didactic-deficiencies.md) — related
 - [Students with positive prior ChatGPT experience showed confirmation bias, maintaining or improving quality ratings despite recognizing deficiencies](confirmation-bias-in-chatgpt-evaluation.md) — related

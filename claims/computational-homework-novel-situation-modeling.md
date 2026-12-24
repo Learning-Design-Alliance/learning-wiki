@@ -1,7 +1,7 @@
 ---
 type: claim
-title: After computational homework, many introductory mechanics students could model a new physical situation they had no prior experience with
-description: After computational homework, many introductory mechanics students could model a new physical situation they had no prior experience with
+title: "After computational homework, about 60% of introductory mechanics students correctly modeled a new physical situation in a proctored programming assignment"
+description: "After computational homework, about 60% of introductory mechanics students correctly modeled a new physical situation in a proctored programming assignment"
 id: computational-homework-novel-situation-modeling
 status: review
 generated:
@@ -9,13 +9,12 @@ generated:
   at: 2026-11-16
 evidence_strength: moderate
 newest_evidence: 2011
-source_checked: 2026-12-05
 sources:
   - id: marcos-daniel-caballero-2011
     resource: "https://doi.org/10.48550/arXiv.1112.5593"
     title: "Marcos Daniel Caballero. (2011). Evaluating and Extending a Novel Course Reform of Introductory Mechanics. Georgia Institute of Technology. [doi:10.48550/arXiv.1112.5593](https://doi.org/10.48550/arXiv.1112.5593)"
     author: Marcos Daniel Caballero
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 2
@@ -23,22 +22,22 @@ sources:
     resource: "https://doi.org/10.48550/arXiv.1112.5593"
     title: "Marcos Daniel Caballero. (2011). Evaluating and Extending a Novel Course Reform of Introductory Mechanics. Georgia Institute of Technology. [doi:10.48550/arXiv.1112.5593](https://doi.org/10.48550/arXiv.1112.5593)"
     author: Marcos Daniel Caballero
-    q: 2
+    q: 1
     i: "?"
     kind: causal
     rigour: 2
 ---
 
-# After computational homework, many introductory mechanics students could model a new physical situation they had no prior experience with
+# After computational homework, about 60% of introductory mechanics students correctly modeled a new physical situation in a proctored programming assignment
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r2` · `q2`
-> **Currency** · newest study 2011 · checked against its sources 2026-12-05 (automated, 2 of 2 entries) · not reviewed by a person
+> **Evidence** · 1 study (2 entries) · causal `r2` · `q1`
+> **Currency** · newest study 2011 · not yet checked against its sources · not reviewed by a person
 > **Design limits** · Marcos Daniel Caballero 2011 (2): no comparison group (read from the study by two models, 2026-11-16)
 
 ## Subclaims
-`q2 i?` Many students who worked through the suite of computational homework problems were able to model a new physical situation with which they had no experience. [→ Marcos Daniel Caballero 2011](#marcos-daniel-caballero-2011)
-`q2 i?` On a final proctored lab assignment, students completed a partially constructed VPython program modeling motion under a central force, with randomized initial conditions, force sign and distance dependence. [→ Marcos Daniel Caballero 2011 (2)](#marcos-daniel-caballero-2011-2)
+`q1 i?` After a suite of computational homework problems, 820 of 1,357 students (60.4%) correctly modeled a new physical situation with which they had no experience; there was no comparison group. [→ Marcos Daniel Caballero 2011](#marcos-daniel-caballero-2011)
+`q1 i?` On a final proctored lab assignment, students completed a partially constructed VPython program modeling motion under a central force, with randomized initial conditions, force sign and distance dependence. [→ Marcos Daniel Caballero 2011 (2)](#marcos-daniel-caballero-2011-2)
 
 ## Evidence
 
@@ -46,9 +45,9 @@ sources:
 
 Marcos Daniel Caballero. (2011). Evaluating and Extending a Novel Course Reform of Introductory Mechanics. Georgia Institute of Technology. [doi:10.48550/arXiv.1112.5593](https://doi.org/10.48550/arXiv.1112.5593)
 
-`q2 · i?` · `design · r2`
+`q1 · i?` · `design · r2`
 
-The thesis summary states the outcome of the computational homework evaluation in Chapter 4: "many were able to model a new physical situation with which they had no experience." This is the thesis's own characterization of the Chapter 4 assessment results.
+The thesis summary states the outcome of the computational homework evaluation in Chapter 4: "many were able to model a new physical situation with which they had no experience." Chapter 4 reports that 820 of 1,357 students (60.4%) modeled the graded case correctly over three semesters (64.3%, 51.0% and 64.2%). The first semester's figure was likely inflated because some students could work the problem twice.
 
 > "After students worked through a suite of computational homework problems, many were able to model a new physical situation with which they had no experience."
 
@@ -56,7 +55,7 @@ The thesis summary states the outcome of the computational homework evaluation i
 
 Marcos Daniel Caballero. (2011). Evaluating and Extending a Novel Course Reform of Introductory Mechanics. Georgia Institute of Technology. [doi:10.48550/arXiv.1112.5593](https://doi.org/10.48550/arXiv.1112.5593)
 
-`q2 · i?` · `causal · r2`
+`q1 · i?` · `causal · r2`
 
 A final proctored lab assignment (Table 6) used a "partially constructed program" defining objects, constants and the integration loop, with the "sign ( ±) and distance dependence ( rn) of the force and object names ... randomized on a per student basis" across three semester versions.
 

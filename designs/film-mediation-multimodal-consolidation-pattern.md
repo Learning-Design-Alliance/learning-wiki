@@ -17,7 +17,7 @@ sources:
 # Film-plus-mediation lesson pattern: view, discuss with teacher, then consolidate with 2D/3D models, colouring tokens, and a mnemonic
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 A lesson-level instructional pattern in which an animated film is first viewed, then reviewed and discussed with the teacher, and finally consolidated with complementary materials. The article describes using a geographical globe and 3D model to explain Earth's rotation, schematic drawings of the planets, colouring tokens for each planet, and a mnemonic phrase. The authors state the second activity used "the animation film, 2D and 3D representati on of the Solar System" addressed to several analysers (auditory, visual, tactile, kinaesthetic), which helped capture and maintain attention.
@@ -40,7 +40,7 @@ A lesson-level instructional pattern in which an animated film is first viewed, 
 - understanding how days and nights form
 
 ### Claims
-- [Teacher Mediated Animation Film Solar System Gains](../claims/teacher-mediated-animation-film-solar-system-gains.md) [+M]
+- [Teacher Mediated Animation Film Solar System Gains](../claims/teacher-mediated-animation-film-solar-system-gains.md) [+W]
 - [Individual Viewing Animation Low Gains](../claims/individual-viewing-animation-low-gains.md) [+M]
 
 ## Sequence

@@ -45,4 +45,4 @@ Paired t-test reported in Table (4) for the 19-student control group, which rece
 
 
 ## Related Claims
-- [Paper-and-pencil concept mapping at the pre-writing stage significantly improved EFL students' argumentative essay performance across five writing aspects](concept-mapping-prewriting-improves-efl-argumentative-essays.md) — a broader claim this one bears on
+- [EFL students taught paper-and-pencil concept mapping before writing raised their argumentative essay scores significantly on five writing aspects, while the randomly assigned control group did not](concept-mapping-prewriting-improves-efl-argumentative-essays.md) — a broader claim this one bears on

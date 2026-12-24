@@ -46,4 +46,4 @@ Qualitative phenomenographic analysis of video-audio observations and interviews
 
 ## Related Claims
 - [Four qualitatively distinct ways of expounding on physics were identified across students and researchers](four-categories-expounding-physics-students-researchers.md) — related
-- [Phenomenographic analysis revealed qualitatively different levels of student understanding, from descriptive recall to causal interpretation to abstract inference](phenomenographic-levels-analogical-reasoning.md) — related
+- [In a black-box activity modelling Rutherford's experiment, 15 students' worksheets ranged from descriptive recall to causal interpretation to abstract inference about hidden structure](phenomenographic-levels-analogical-reasoning.md) — related

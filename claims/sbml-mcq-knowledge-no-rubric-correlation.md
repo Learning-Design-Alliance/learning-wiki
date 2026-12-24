@@ -52,5 +52,5 @@ Secondary correlational analysis in the same 20-resident cohort; participants av
 - [Video-based learning shows a weak but statistically significant positive correlation with technical skill performance (r = 0.223, p = 0.012)](weak-significant-correlation-video-technical-skills.md) — related
 - [No statistically significant relationship was observed between video-based learning and overall procedural competency (r = 0.153, p = 0.086)](no-significant-relationship-video-overall-competency.md) — related
 - [Post-CBD residents performed worse on the bHIT and MCQ than the pre-CBD cohort, with no improvement in video interpretation](bhit-performance-worse-after-cbd.md) — related
-- [MCQ scores correlated moderately with observed bHIT ability while video interpretation did not, so neither can substitute for direct observation](indirect-assessment-does-not-substitute-bhit-observation.md) — related
+- [Among 30 senior otolaryngology residents, MCQ scores correlated moderately with observed bedside head impulse test (bHIT) skill and video-interpretation scores did not, and the authors advise assessing the skill by direct observation](indirect-assessment-does-not-substitute-bhit-observation.md) — related
 - [CHWs with the lowest pre-training MCQ scores showed the largest score improvements](low-pretest-scores-largest-gains.md) — related

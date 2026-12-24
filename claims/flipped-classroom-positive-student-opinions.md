@@ -45,5 +45,5 @@ Descriptive analysis of semi-structured face-to-face interviews with 10 randomly
 
 
 ## Related Claims
-- [Experimental-group students held positive attitudes toward the flipped classroom and agreed it enhanced communication with teacher and classmates](positive-attitudes-flipped-classroom-efl-communication.md) — related
+- [In one Saudi secondary EFL class, students taught with a flipped classroom agreed that it increased communication with their teacher and classmates, but were neutral on whether it increased their autonomy](positive-attitudes-flipped-classroom-efl-communication.md) — related
 - [Most flipped-classroom electronics students reported positive views, and peer discussion helped both lower-graded and higher-graded students](flipped-electronics-student-perceptions.md) — related

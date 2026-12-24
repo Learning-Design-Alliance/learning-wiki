@@ -67,6 +67,6 @@ Overall pre-post comparison across the study population in the quantitative part
 - [Facilitative tutoring yields significantly higher student-rated tutor effectiveness, tutor support and learning motivation than non-facilitative tutoring in PBL sessions](facilitative-tutoring-higher-effectiveness-motivation-pbl.md) — related
 - [Reading motivation improved in both groups after the intervention, with a larger (non-significant) gain in the AI-PBL group](arms-both-groups-improved-no-between-group-difference.md) — related
 - [AI multimodal feedback produces post-test learning gains equivalent to educator feedback after controlling for pre-test performance](ai-multimodal-feedback-equivalent-learning-gains.md) — related
-- [Blended PBL produces greater knowledge gain between pre-test and post-test than original PBL in Japanese medical students](bpbl-greater-knowledge-gain.md) — related
+- [Japanese medical students in blended PBL gained more from pre-test to post-test than students in original PBL](bpbl-greater-knowledge-gain.md) — related
 - [Peer tutors and non-tutor participants in PA-PBL showed no statistically significant difference in examination performance](pa-pbl-tutor-nontutor-no-difference.md) — related
 - [External observers document significantly higher tutor activity under facilitative tutoring, with no difference in group activity](observer-rated-tutor-activity-facilitative-higher.md) — related

@@ -11,16 +11,16 @@ evidence_strength: moderate
 newest_evidence: 2010
 sources:
   - id: fulton-2010
-    resource: "https://www.nctaf.org/resources/events/STEMWingspreadConference.htm"
-    title: "Fulton, K., Doerr, H., & Britton, T. (2010). STEM Teachers in Professional Learning Communities: A Knowledge Synthesis. National Commission on Teaching & America's Future / WestEd. https://www.nctaf.org/resources/events/STEMWingspreadConference.htm"
+    resource: "https://eric.ed.gov/?id=ED521325"
+    title: "Fulton, K., Doerr, H., & Britton, T. (2010). STEM Teachers in Professional Learning Communities: A Knowledge Synthesis. National Commission on Teaching & America's Future / WestEd. https://eric.ed.gov/?id=ED521325"
     author: "Fulton, K., Doerr, H., & Britton, T."
     q: 2
     i: "?"
     kind: review
     rigour: 2
   - id: fulton-2010-2
-    resource: "https://www.nctaf.org/resources/events/STEMWingspreadConference.htm"
-    title: "Fulton, K., Doerr, H., & Britton, T. (2010). STEM Teachers in Professional Learning Communities: A Knowledge Synthesis. National Commission on Teaching & America's Future / WestEd. https://www.nctaf.org/resources/events/STEMWingspreadConference.htm"
+    resource: "https://eric.ed.gov/?id=ED521325"
+    title: "Fulton, K., Doerr, H., & Britton, T. (2010). STEM Teachers in Professional Learning Communities: A Knowledge Synthesis. National Commission on Teaching & America's Future / WestEd. https://eric.ed.gov/?id=ED521325"
     author: "Fulton, K., Doerr, H., & Britton, T."
     q: 2
     i: "?"
@@ -42,7 +42,7 @@ sources:
 
 ### Fulton 2010
 
-Fulton, K., Doerr, H., & Britton, T. (2010). STEM Teachers in Professional Learning Communities: A Knowledge Synthesis. National Commission on Teaching & America's Future / WestEd. https://www.nctaf.org/resources/events/STEMWingspreadConference.htm
+Fulton, K., Doerr, H., & Britton, T. (2010). STEM Teachers in Professional Learning Communities: A Knowledge Synthesis. National Commission on Teaching & America's Future / WestEd. https://eric.ed.gov/?id=ED521325
 
 `q2 · i?` · `review · r2`
 
@@ -52,7 +52,7 @@ The synthesis's own Standards of Evidence analysis: an intensive 4-8-hour PhD-le
 
 ### Fulton 2010 (2)
 
-Fulton, K., Doerr, H., & Britton, T. (2010). STEM Teachers in Professional Learning Communities: A Knowledge Synthesis. National Commission on Teaching & America's Future / WestEd. https://www.nctaf.org/resources/events/STEMWingspreadConference.htm
+Fulton, K., Doerr, H., & Britton, T. (2010). STEM Teachers in Professional Learning Communities: A Knowledge Synthesis. National Commission on Teaching & America's Future / WestEd. https://eric.ed.gov/?id=ED521325
 
 `q2 · i?` · `review · r3`
 
@@ -67,5 +67,5 @@ The synthesis's judgment in the How Well Do We Know It section, based on its met
 - [Studies of mathematics PLC describe participating teachers as changing their collaboration norms, their understanding of mathematics and its teaching, and their ability to design and carry out teaching](plc-participation-changes-teacher-norms-understanding-practice.md) — the general claim this finding bears on, with the studies behind it
 - [A small set of mathematics-only studies gives existence proof that teacher participation in a mathematics PLC can enhance student learning, but evidence is insufficient to link formal assessment results to PLC participation](stem-plc-math-student-learning-existence-proof.md) — related
 - [Published policy statements and expert advice universally recommend STEM PLCs, with cautions against superficial definition and implementation](stem-plcs-universally-recommended.md) — related
-- [Participation in STEM PLCs positively impacts teachers' understanding of or preparedness to teach content and attitudes toward teaching methods](stem-plc-teacher-knowledge-attitude-gains.md) — related
-- [STEM PLC participation increases teachers' deliberation about students' mathematics or science thinking and shifts instruction toward attention to student reasoning and diverse problem-solving modes](stem-plc-instructional-practice-shifts.md) — related
+- [A 2010 synthesis found moderate support for the claim that STEM PLCs can contribute to changes in teachers' content and pedagogical knowledge, and studies reported gains in preparedness and attitudes](stem-plc-teacher-knowledge-attitude-gains.md) — related
+- [Studies in a 2010 synthesis reported that teachers in STEM PLCs deliberated more about students' mathematics or science thinking and gave more instructional attention to student reasoning and diverse problem-solving modes](stem-plc-instructional-practice-shifts.md) — related

@@ -48,6 +48,6 @@ Pretest analysis of 65 pre-service teachers' responses, in which correct answer 
 ## Related Claims
 - [Sequential activities that include more than one variable support transfer of the pole concept to new magnet shapes without focusing on the end variable.](multivariable-activities-support-pole-concept-transfer.md) — related
 - [Participants commonly view a magnetic pole as located at the ends, a view associated with upper-lower or internal-external surfaces for a ring magnet.](poles-viewed-as-located-at-ends.md) — related
-- [With a sphere magnet, both upper-lower and internal-external surfaces have lost their functions, and the inquiry begins with the question of how to find the poles of a magnet.](sphere-magnet-creates-cognitive-engagement.md) — related
+- [After inquiry activities on magnetic poles, more pre-service teachers correctly said a sphere magnet has two poles (58 of 65 three months later, against 28 of 65 before)](sphere-magnet-creates-cognitive-engagement.md) — related
 - [In one uncontrolled pre-post study, participant use of misconceptions associated with the magnetic pole fell from pre-test to post-test, and concepts used were oriented towards the basic concepts of magnetism after sequential inquiry-based science activities with challenging questions](sequential-inquiry-reduces-magnetic-pole-misconceptions.md) — related
 - [Students conflate magnetic poles with electric charges, failing to distinguish a bar magnet from an electric dipole](electric-magnetic-dipole-confusion.md) — related

@@ -52,4 +52,4 @@ The review reports, citing Loewenstein and colleagues (1992, cited in Loewenstei
 - [Without feedback, people are more curious about high-confidence errors than about equally high-confidence correct answers, replicated across experiments](no-feedback-high-confidence-errors-more-curiosity.md) — related
 - [Students incorrectly considered partially hinting images helpful](students-misjudge-hint-images-as-helpful.md) — related
 - [Making high-confidence errors about educational misconceptions intensifies preservice teachers' surprise, curiosity, confusion, and achievement-related anger](high-confidence-errors-intensify-epistemic-emotions-and-anger.md) — related
-- [Once students commit to and externalize an answer, they become emotionally invested and pay far more attention to subsequent discussion](ccs-answer-commitment-boosts-attention.md) — related
+- [A bulletin on classroom communication systems argues that students who commit to an answer become invested in the problem and attend more to the discussion that follows](ccs-answer-commitment-boosts-attention.md) — related

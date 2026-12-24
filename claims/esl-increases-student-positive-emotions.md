@@ -47,7 +47,7 @@ Paired-samples t-test on the STAI state scale; anxiety fell from 39.27 to 35.87 
 ## Related Claims
 - [ESL didactics significantly increase students' behavioral, emotional, and cognitive engagement](esl-increases-student-engagement-all-components.md) — related
 - [ESL didactics do not significantly change teachers' self-efficacy, emotions, or anxiety](esl-no-teacher-engagement-change.md) — related
-- [No differences between ESL and non-ESL students, or between more and less experienced writers, in grades, WSE, anxiety, or grammar/APA knowledge](no-esl-or-writing-experience-differences.md) — related
+- [In one cohort of nursing students, ESL and non-ESL students, and more and less experienced writers, did not differ significantly in grades, writing self-efficacy, anxiety, or grammar/APA knowledge](no-esl-or-writing-experience-differences.md) — related
 - [Control appraisals strongly predict student teachers' emotions, whereas value appraisals show no significant relation](control-appraisals-predict-emotions.md) — related
 - [While working on the assignment, positive learning-related emotions (enjoyment, hope, pride) were negatively correlated with perceived stress, and anger, anxiety, shame and hopelessness were positively correlated (P < 0.05), with no relationship for boredom](stress-emotion-correlations-assignment.md) — related
 - [Student self-reported anxiety is negatively correlated with perceived instructor support in large introductory biology classes](anxiety-negatively-correlated-perceived-instructor-support.md) — related

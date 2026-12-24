@@ -48,4 +48,3 @@ Blinded video review of arthroscopic task recordings by two dual board-certified
 ## Related Claims
 - [Expert surgeons completed arthroscopic tasks faster than medical students on the 3D-printed shoulder simulator](cl-3dp-construct-validity-time.md) — related
 - [Gaps between Cohen's κ and QWK indicate GradeOpt often assigned codes adjacent to human codes rather than entirely discrepant ones](kappa-qwk-gaps-adjacent-codes.md) — related
-- [The framework shows high scoring consistency, with 79% agreement and 81% inter-rater reliability on physics questions](framework-scoring-high-consistency-physics.md) — related

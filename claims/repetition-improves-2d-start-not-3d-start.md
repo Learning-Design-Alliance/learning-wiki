@@ -46,7 +46,7 @@ Table 1 comparison of first–third versus eighth–tenth attempts in the 40-par
 
 ## Related Claims
 - [3D stereoscopic vision yields better laparoscopic task performance than 2D for novices on operative time, path length, and technical errors](3d-laparoscopy-better-performance-novices.md) — related
-- [Novices trained first on 3D performed significantly worse after switching to 2D, especially on technical errors in complicated tasks](3d-start-worsens-after-switch-to-2d.md) — related
+- [Novices trained first on a 3D laparoscopic display did worse on the harder tasks after switching to 2D, most consistently in technical errors](3d-start-worsens-after-switch-to-2d.md) — related
 - [During the early phase of training, novices starting on 3D performed significantly better than 2D-start novices, especially on technical errors](early-phase-3d-start-advantage-technical-errors.md) — related
 - [The performance decline after switching from 3D to 2D depends on task difficulty: the simple task showed no significant decline, complicated tasks did](switch-decline-depends-on-task-difficulty.md) — related
 - [Novices reached expert-benchmark performance levels on the four construct-valid tasks between the eighth and tenth repetition](novices-reach-benchmark-eight-to-ten-repetitions.md) — related

@@ -50,5 +50,5 @@ One-way ANOVA comparing retention test scores across the four groups, followed b
 - [Within-group score changes across pre-test, post-test and retention test were significant in both pretested groups, with larger variance explained in the experimental group](7e-within-group-gains-anova.md) — related
 - [Technology-supported teaching produced higher learning retention four months later, while control-group retention fell below its pre-test level](technology-supported-teaching-higher-retention-four-months.md) — related
 - [Cooperative learning, systematic teaching, and constructivist teaching in control group 1 secured knowledge retention, but the constructivist approach failed in control group 2](retention-secured-except-control2-constructivist.md) — related
-- [Multisensory language teaching improves reading retention in young English learners a month after treatment, with a large effect size.](mslt-improves-reading-retention.md) — related
+- [Fourth graders taught English with multisensory language teaching scored higher on a reading test a month after the treatment than a class taught from the mainstream coursebook](mslt-improves-reading-retention.md) — related
 - [The SML+AI group showed significantly higher 5-month retention of anatomical knowledge than the control and SML groups](chatgpt-virtual-manipulatives-higher-retention.md) — related

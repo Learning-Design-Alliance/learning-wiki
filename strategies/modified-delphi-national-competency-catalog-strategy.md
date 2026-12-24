@@ -38,7 +38,7 @@ The article's method pairs preliminary catalogs developed by specialty Scientifi
 
 ## Claims
 
-- [Most catalog competencies were classified as perform independently (n=274), followed by perform under supervision (n=55) and master the technique (n=34)](../claims/competence-level-distribution-perform-independently-dominant.md) [+W]
+- [Brazilian specialists agreed that graduating medical students should be able to perform most of 363 listed surgical and anesthesiology skills independently](../claims/competence-level-distribution-perform-independently-dominant.md) [+W]
 - [Participants proposed 103 additional competencies in round one, of which 90 (87.4%) achieved consensus in round two](../claims/delphi-90-of-103-participant-suggested-competencies-achieved-consensus.md) [+W]
 - [A two-round modified Delphi process achieved consensus on 273 of 343 preliminary psychomotor competency statements (79.6%) for Brazilian medical graduates](../claims/delphi-consensus-273-of-343-preliminary-competencies.md) [+W]
 - [The final national consensus catalog comprised 363 specialty-specific psychomotor competencies, corresponding to 244 unique competencies after harmonization](../claims/final-catalog-363-specialty-specific-244-unique-competencies.md) [+W]

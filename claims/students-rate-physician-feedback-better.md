@@ -46,6 +46,6 @@ Student questionnaire ratings (12 items, Likert 1–6) in the same RCT; overall 
 
 ## Related Claims
 - [Both feedback providers mentioned only a small share of possible checklist items](low-feedback-coverage-both-providers.md) — related
-- [PI and physician feedback show no statistically significant difference in overall matching with gold-standard ratings](pi-feedback-matches-gold-standard-equally.md) — related
+- [Feedback from trained patient instructors and from physicians on a physical examination shows no statistically significant difference in how well it matches gold-standard video ratings](pi-feedback-matches-gold-standard-equally.md) — related
 - [No significant PI–physician difference on key steps, omissions, or communication items](pi-feedback-subcategory-null-results.md) — related
 - [Video assessors rate physician feedback quality significantly better than PI feedback](video-raters-rate-physician-feedback-better.md) — related

@@ -73,7 +73,7 @@ Pre/posttest of conceptual and procedural knowledge of linear systems (six items
 ## Related Claims
 - [The mindfulness interventions did not significantly change anticipatory or executive state-MA relative to cognitive support alone](no-condition-difference-state-ma.md) — related
 - [Intelligent tutoring systems improve achievement over non-individualised instruction](adaptive-learning-improves-outcomes.md) — a broader claim this one bears on
-- [Cognitive-only coaching increased deep and achieving learning approaches, academic self-concept, and reduced test anxiety and anxiety/depression, but academic performance declined relative to control; behavioural-only coaching decreased test anxiety and increased academic performance with no other effects.](cognitive-versus-behavioural-coaching-differential-effects.md) — related
+- [Cognitive-only coaching improved accounting students' self-reported study approaches, academic self-concept and anxiety but lowered their GPA relative to controls; behavioural-only coaching reduced test anxiety, with a GPA gain significant only on a one-tailed test](cognitive-versus-behavioural-coaching-differential-effects.md) — related
 - [Math learning gains did not differ between the Mindful and Cognitive conditions](no-condition-difference-math-learning.md) — related
 - [Mathematics anxiety shows mixed relations to algebraic thinking across studies](math-anxiety-mixed-algebra-relations.md) — related
 - [An intelligent affective tutoring system recognizing facial expressions reduced anxiety and improved Japanese learning](affective-tutoring-reduces-japanese-learning-anxiety.md) — related

@@ -47,6 +47,6 @@ Pretest–post-test comparison with a t-test for related samples in a quasi-expe
 ## Related Claims
 - [Ego motivational climate showed no significant change after the jigsaw and digitally supported task program](ego-motivational-climate-unchanged-jigsaw-program.md) — related
 - [Captains and non-captain group members showed no differences in any study variable after the program](no-captain-role-differences-jigsaw-groups.md) — related
-- [Self-regulated jigsaw IV produced significantly higher achievement gain scores than traditional teaching in a university EFL grammar unit](self-regulated-jigsaw-iv-achievement-gains.md) — related
+- [A university EFL class taught a grammar unit with self-regulated jigsaw IV gained more on the achievement test than a class taught traditionally](self-regulated-jigsaw-iv-achievement-gains.md) — related
 - [Sport Sciences students rated task- and ego-oriented motivational climate and their autonomy, competence and relatedness higher after a 12-week TBL course with digital tasks than before it, with no control group](tbl-digital-intervention-improves-motivational-climate-and-psychological-needs.md) — related
 - [The three self-reported intrinsic motivation dimensions and perceived audiovisual material competence did not change significantly from pre-test to post-test after the TBL intervention, in one group with no comparison group](tbl-no-change-intrinsic-motivation-audiovisual-competence.md) — related

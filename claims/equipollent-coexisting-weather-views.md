@@ -47,5 +47,5 @@ Pre-test attitudes questionnaire analysed under the CAT framework for both intac
 
 ## Related Claims
 - [Grade 9 learners held little Indigenous Knowledge Systems knowledge and saw no connection between IKS and weather-related geography](learners-little-iks-knowledge-no-weather-connection.md) — reports the opposite
-- [Most learners agreed that using indigenous knowledge to learn geography can help them understand the weather better](learners-endorse-iks-for-weather-understanding.md) — related
+- [In one South African school, 16 grade 9 learners (reported as 80%) agreed that using indigenous knowledge to learn geography can help them understand the weather better](learners-endorse-iks-for-weather-understanding.md) — related
 - [DAIM-exposed learners showed enhanced awareness of the Nature of Science and the Nature of IKS compared with control learners](daim-enhances-nos-noiks-awareness.md) — related

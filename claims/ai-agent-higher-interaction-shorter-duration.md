@@ -51,4 +51,4 @@ mean difference of 5.410 and 7.015 respectively."
 - [During revision, supported groups (AI, human expert, checklist) engage more in elaboration, organisation and orientation, while AI and human-expert groups read less than the control group](agent-support-srl-frequency-differences-revision.md) — related
 - [Behavioural engagement indicators such as platform interaction and task completion do not by themselves establish cognitive engagement with mathematical ideas](behavioural-engagement-not-cognitive-engagement.md) — related
 - [In an RCT, students taught by an AI instructional agent reported significantly higher perceived learner control than students taught by a human teacher or a MOOC with chatbot](ai-agent-higher-perceived-learner-control-rct.md) — related
-- [Students taught by the AI instructional agent achieved significantly higher post-test scores than the human teacher and MOOC groups](ai-agent-higher-posttest-scores-rct.md) — related
+- [Students randomly assigned to an AI instructional agent scored higher on an immediate post-test than students taught in person by a human teacher](ai-agent-higher-posttest-scores-rct.md) — related

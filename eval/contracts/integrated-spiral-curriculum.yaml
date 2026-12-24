@@ -296,7 +296,7 @@ actions:
       quote: Deliver the unit through integrated cases that need two or more disciplines
     evidence:
     - claim: integrated-case-study-module-design-cep
-      marker: +M
+      marker: +W
       anchor: Choosing configurations from evidence
       contrast: descriptive
       scope:
@@ -335,7 +335,7 @@ actions:
       quote: Return to core content in later units and cases, at greater depth each time, rather than treating it once.
     evidence:
     - claim: spiral-curriculum-better-long-term-sequelae-knowledge
-      marker: +M
+      marker: +W
       anchor: Choosing configurations from evidence
       contrast: descriptive
       scope:

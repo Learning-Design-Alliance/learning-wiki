@@ -64,7 +64,7 @@ Within the same ANOVA (n = 31), theoretical knowledge scores showed "no statisti
 
 
 ## Related Claims
-- [No statistically significant interaction between educational approach (gamified vs conventional) and time of testing on theoretical knowledge or practical skills scores in POCUS training](gamified-conventional-no-interaction-pocus.md) — related
+- [Gamified and conventional point-of-care ultrasound courses did not differ significantly in junior doctors' knowledge or practical skills scores](gamified-conventional-no-interaction-pocus.md) — related
 - [Theoretical knowledge and practical skills scores improved significantly across pre-test, post-test and 2 months post-training (main effect of time) in both arms](pocus-scores-improved-main-effect-time.md) — related
 - [TEE knowledge and view-acquisition skills persisted at three months, with scores decreasing only slightly from post-training levels](tee-scores-persist-three-month-follow-up.md) — related
 - [After retraining nine months after first training, theoretical knowledge and practical skills declined less over nine months than after first training among nursing professionals, in a single-group pre-post study](cpr-retraining-greater-retention-than-first-training.md) — related

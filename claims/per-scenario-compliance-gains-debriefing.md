@@ -47,6 +47,6 @@ Repeated-measures analysis (generalized estimating equations model) of complianc
 ## Related Claims
 - [Both debriefing strategies raise compliance toward 100% by the third simulated scenario](compliance-approaches-100-percent-third-scenario.md) — related
 - [Neither debriefing strategy is superior for technical/cognitive or behavioral skills separately in neonatal resuscitation training](debriefing-type-technical-behavioral-skills-no-difference.md) — related
-- [Structured instructor-guided oral debriefing and video-assisted oral debriefing both improve neonatal resuscitation skills, with neither strategy superior to the other](oral-versus-video-debriefing-no-superiority-neonatal-resuscitation.md) — a broader claim this one bears on
+- [Neonatal resuscitation scores rose across three simulated scenarios with either oral or video-assisted debriefing, and neither type was superior](oral-versus-video-debriefing-no-superiority-neonatal-resuscitation.md) — a broader claim this one bears on
 - [Respiratory therapists show the largest per-scenario compliance gains under both debriefing strategies, likely because they started with the lowest pre-test scores](therapists-largest-debriefing-gains-lowest-baseline.md) — a narrower finding that bears on this claim
 - [The outside perspective of video-assisted debriefing helped participants observe teammates and see how individual actions related to team performance, though most participants focused mainly on themselves](vad-outside-view-observational-learning.md) — related

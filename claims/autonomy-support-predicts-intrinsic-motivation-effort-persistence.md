@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Perceived individual and class-directed autonomy support positively predict students' intrinsic motivation, effort, and persistence"
-description: "Perceived individual and class-directed autonomy support positively predict students' intrinsic motivation, effort, and persistence"
+title: "Students who perceive more choice, and more acceptance of their own frustration, from their teacher report higher intrinsic motivation, effort and persistence"
+description: "Students who perceive more choice, and more acceptance of their own frustration, from their teacher report higher intrinsic motivation, effort and persistence"
 id: autonomy-support-predicts-intrinsic-motivation-effort-persistence
 status: review
 generated:
@@ -15,20 +15,20 @@ sources:
     resource: "https://doi.org/10.1016/j.learninstruc.2023.101873"
     title: "Flunger, B., Verdonschot, A., Zitzmann, S., Hornstra, L., & van Gog, T. (2024). A Bayesian approach to students' perceptions of teachers' autonomy support. Learning and Instruction, 91, 101873. https://doi.org/10.1016/j.learninstruc.2023.101873"
     author: "Flunger, B., Verdonschot, A., Zitzmann, S., Hornstra, L., & van Gog, T."
-    q: 3
+    q: 2
     i: "?"
     kind: associational
     rigour: 2
 ---
 
-# Perceived individual and class-directed autonomy support positively predict students' intrinsic motivation, effort, and persistence
+# Students who perceive more choice, and more acceptance of their own frustration, from their teacher report higher intrinsic motivation, effort and persistence
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r2` · `q3`
+> **Evidence** · 1 study · associational `r2` · `q2`
 > **Currency** · newest study 2024 · checked against its sources 2026-10-30 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q3 i?` At the student level, both individual and class-directed autonomy support positively predict intrinsic motivation, effort, and persistence. [→ Flunger 2024](#flunger-2024)
+`q2 i?` At the student level, perceived choice provision and acceptance of the individual student's frustration positively predicted self-reported intrinsic motivation, effort and persistence; class-directed rationale provision, interest stimulation and frustration acceptance did not predict effort or persistence. [→ Flunger 2024](#flunger-2024)
 
 ## Evidence
 
@@ -36,9 +36,9 @@ sources:
 
 Flunger, B., Verdonschot, A., Zitzmann, S., Hornstra, L., & van Gog, T. (2024). A Bayesian approach to students' perceptions of teachers' autonomy support. Learning and Instruction, 91, 101873. https://doi.org/10.1016/j.learninstruc.2023.101873
 
-`q3 · i?` · `associational · r2`
+`q2 · i?` · `associational · r2`
 
-Bayesian Multilevel-SEM estimated separately for each of four outcomes (intrinsic motivation, extrinsic regulation, effort, persistence) in 446 students from 22 classes, using the measurement model from the ML-CFA part. The article reports positive student-level predictions for the three named outcomes.
+Bayesian Multilevel-SEM estimated separately for each of four outcomes (intrinsic motivation, extrinsic regulation, effort, persistence) in 446 students from 22 classes, using the measurement model from the ML-CFA part. At the student level, choice provision predicted all three positive outcomes (b = .20 to .21), as did acceptance of the individual student's frustration (b = .13 to .14), while individual rationale provision predicted persistence only (b = .15). At the class level, shared perceptions of rationale provision and interest stimulation predicted all three. All measures were students' own reports, so the associations do not show cause.
 
 > "At the student level, individual and class- directed autonomy support positively predicted intrinsic motivation, effort, and persistence; perceived relative lack of autonomy support positively predicted extrinsic regulation."
 

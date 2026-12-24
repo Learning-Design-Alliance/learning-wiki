@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Passing individual microphones discouraged some students from asking questions during telelectures
-description: Passing individual microphones discouraged some students from asking questions during telelectures
+title: "In an early telelecture seminar, students felt that having to pass individual microphones around discouraged some of them from asking questions"
+description: "In an early telelecture seminar, students felt that having to pass individual microphones around discouraged some of them from asking questions"
 id: microphone-use-discourages-student-questions
 status: review
 generated:
@@ -14,21 +14,21 @@ sources:
     resource: "https://eric.ed.gov/?id=ED058905"
     title: "Heiliger, Edward M. (1972). Teaching Information Retrieval Using Telediscussion Techniques. Kent State Univ., Ohio. Center for Library Studies. https://eric.ed.gov/?id=ED058905"
     author: Heiliger, Edward M.
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 2
 ---
 
-# Passing individual microphones discouraged some students from asking questions during telelectures
+# In an early telelecture seminar, students felt that having to pass individual microphones around discouraged some of them from asking questions
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r2` · `q2`
+> **Evidence** · 1 study · design `r2` · `q1`
 > **Currency** · newest study 1972 · not yet checked against its sources · not reviewed by a person
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on an ERIC document (a report, conference paper or thesis). It is kept because 2 design pages cite it; treat it as a lead to check, not an established finding.
 
 ## Subclaims
-`q2 i?` Students felt that using passed-around microphones tended to discourage some students from asking questions. [→ Heiliger 1972](#heiliger-1972)
+`q1 i?` Students felt that using passed-around microphones tended to discourage some students from asking questions. [→ Heiliger 1972](#heiliger-1972)
 
 ## Evidence
 
@@ -36,9 +36,9 @@ sources:
 
 Heiliger, Edward M. (1972). Teaching Information Retrieval Using Telediscussion Techniques. Kent State Univ., Ohio. Center for Library Studies. https://eric.ed.gov/?id=ED058905
 
-`q2 · i?` · `design · r2`
+`q1 · i?` · `design · r2`
 
-Observational and student-reaction evidence from the last six lectures, which used a Conference Telephone Set requiring individual microphones to be passed around the table; the article reports a "definite feeling" that microphone use discouraged questions.
+The instructor's report of student reactions to the last six lectures, which used a Conference Telephone Set requiring individual microphones to be passed around the table; the article reports a "definite feeling" that microphone use discouraged questions.
 
 > "There was a definite feeling on the part of the students thatthe use of the microphone tended to discourage some students from asking questions."
 

@@ -47,7 +47,7 @@ The article's abstract describes a large-scale comparison of response-time thres
 
 
 ## Related Claims
-- [Threshold-setting methods are compared using reading scores from over 728,923 students on a computer-adaptive test of nearly 12,000 items](large-scale-cat-threshold-method-comparison.md) — possibly the same claim (merge candidate)
+- [On a large computer-adaptive reading test, response-time methods for flagging low effort disagreed: the cumulative-proportion method often set no threshold, while the 30% normative and mixture methods flagged many responses that were correct well above chance](large-scale-cat-threshold-method-comparison.md) — possibly the same claim (merge candidate)
 - [Prior threshold-method comparison studies typically used simulated or small-scale data, or non-CAT large-scale data with few items](prior-threshold-studies-limited-scale.md) — related
 - [Detecting noneffortful responses requires setting response time thresholds that separate effortful from noneffortful responses](rt-thresholds-separate-noneffortful-responses.md) — related
 - [Low examinee effort is a major threat to valid uses of many test scores](low-examinee-effort-threat-to-score-validity.md) — a broader claim this one bears on

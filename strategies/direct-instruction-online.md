@@ -12,7 +12,7 @@ generated:
 # Direct Instruction (Online)
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (4 for, 1 mixed) · 15 studies (6 causal, 6 review, 2 quant-synthesis, 1 theoretical), `q1`–`q4` · 2 of 15 report an effect size
+> **Evidence** · 5 claims (4 for, 1 mixed) · 18 studies (7 causal, 7 review, 3 quant-synthesis, 1 theoretical), `q1`–`q4` · 3 of 18 report an effect size
 
 ## Description
 Direct instruction in online learning involves pre-developed presentations, assessing student work and providing instructive feedback, diagnosing misconceptions, clarifying concepts, and referring students to additional resources or practice opportunities. It is a key component of teaching presence in the [Community of Inquiry](../principles/community-of-inquiry.md) framework, ensuring students receive guidance and support to achieve learning outcomes. Online, the instruction is typically asynchronous and must therefore be fully self-contained: the explanation, modeling, and checks for understanding that a face-to-face teacher improvises must be designed into the materials in advance.

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Workshop participants used the Cochrane Database of Systematic Reviews more frequently than controls at PGY-2, but groups did not differ on other resources or at PGY-3
-description: Workshop participants used the Cochrane Database of Systematic Reviews more frequently than controls at PGY-2, but groups did not differ on other resources or at PGY-3
+title: "Workshop participants reported using the Cochrane Database of Systematic Reviews more frequently than controls at PGY-2, but groups did not differ on other resources or at PGY-3"
+description: "Workshop participants reported using the Cochrane Database of Systematic Reviews more frequently than controls at PGY-2, but groups did not differ on other resources or at PGY-3"
 id: workshop-increased-cdsr-use-pgy2
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-11-10
 evidence_strength: weak
 newest_evidence: 2010
-source_checked: 2026-12-22
 sources:
   - id: feldstein-david-a-2010
     resource: "https://doi.org/10.1186/1472-6920-10-59"
@@ -21,11 +20,11 @@ sources:
     rigour: 2
 ---
 
-# Workshop participants used the Cochrane Database of Systematic Reviews more frequently than controls at PGY-2, but groups did not differ on other resources or at PGY-3
+# Workshop participants reported using the Cochrane Database of Systematic Reviews more frequently than controls at PGY-2, but groups did not differ on other resources or at PGY-3
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2010 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2010 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q3 i?` At PGY-2 the workshop group reported more frequent CDSR usage than controls (medians 1-2 vs 0, p = 0.025), with a non-significant trend for DARE; no other between-group differences appeared. [→ Feldstein David A 2010](#feldstein-david-a-2010)
@@ -38,7 +37,7 @@ Feldstein David A, Maenner Matthew J, Srisurichan Rachaya, Roach Mary A, Vogelma
 
 `q3 · i?` · `causal · r2`
 
-Mann-Whitney U comparisons of self-reported resource usage found the treatment group's CDSR medians of "1-2 and 0" uses monthly versus controls (p = 0.025); DARE p = 0.067; no differences at PGY-3.
+Mann-Whitney U comparisons of self-reported resource usage found median CDSR use of 1-2 times a month in the treatment group and 0 in the control group (p = 0.025); DARE p = 0.067; no differences at PGY-3.
 
 > "PGY-2 residents in the treatment group reported more frequent usage of CDSR than residents in the control group (median monthly uses of 1-2 and 0, respectively, Mann-Whitney U p = 0.025), and slightly, but not significantly, higher usage of DARE (Mann-Whitney U p = 0.067)."
 

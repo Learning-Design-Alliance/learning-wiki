@@ -65,7 +65,7 @@ Think-aloud interviews with graduate-student volunteers indicate that despite co
 
 ## Related Claims
 - [Students' common difficulty is not knowing that a Dirac-notation bracket expression such as ⟨x|p̂|p′⟩ is conceptually equivalent to the operator acting on the state in that representation, even when they know the pieces separately](bracket-expression-not-recognized-as-operator-acting-on-state.md) — related
-- [Most students who computed the network correctly did so without demonstrating deeper conceptual understanding of series and parallel combinations](computation-without-conceptual-understanding.md) — related
+- [In one class, 11 of the 16 students who computed a resistor network correctly could not justify their reasoning about series and parallel combinations in words](computation-without-conceptual-understanding.md) — related
 - [Only 27% of undergraduates correctly wrote ⟨p|p̂|p′⟩, and 8% invoked an incorrect normalization condition, often confusing the Kronecker delta with the Dirac delta function](ug-incorrect-normalization-kronecker-dirac-confusion.md) — related
 - [Only 15% of undergraduates could write ⟨x|p̂|p′⟩ without Dirac notation, and some invoked an incorrect orthogonality condition between position and momentum eigenstates](ug-incorrect-orthogonality-position-momentum.md) — related
 - [Difficulties with Dirac notation persisted in advanced students, and regression on problem 1 suggests some had memorized procedures rather than mastered the notation](dirac-notation-memorized-procedures.md) — related

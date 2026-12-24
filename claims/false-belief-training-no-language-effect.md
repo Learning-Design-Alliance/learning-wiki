@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "False-belief training improves preschoolers' theory of mind scores but the review reports it has no effect on language skills"
-description: "False-belief training improves preschoolers' theory of mind scores but the review reports it has no effect on language skills"
+title: "False-belief training improved preschoolers' theory of mind scores but not their language skills, according to one study cited in the article"
+description: "False-belief training improved preschoolers' theory of mind scores but not their language skills, according to one study cited in the article"
 id: false-belief-training-no-language-effect
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# False-belief training improves preschoolers' theory of mind scores but the review reports it has no effect on language skills
+# False-belief training improved preschoolers' theory of mind scores but not their language skills, according to one study cited in the article
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r1` · `q1`
@@ -59,7 +59,7 @@ This is a second-hand citation narrated in the article's discussion of whether T
 - [Oral Language](../learner-variables/oral-language.md) — outcome: instruction changes it
 
 ## Related Claims
-- [High-quality pretend play is an important facilitator of perspective taking and later abstract thought](pretend-play-facilitates-perspective-taking-abstract-thought.md) — related
+- [A 2002 review concludes that high-quality pretend play probably supports perspective taking and later abstract thought, without an experiment showing that play causes them](pretend-play-facilitates-perspective-taking-abstract-thought.md) — related
 - [Reading fiction gives at most a very small gain on theory-of-mind and social-cognition tasks, and the single-passage literary-fiction effect did not replicate](reading-literary-fiction-improves-theory-of-mind.md) — related
 - [Explicit mentalizing (false-belief understanding) emerges robustly between ages 4 and 6](explicit-mentalizing-emerges-ages-4-6.md) — related
 - [DCCS training in preschoolers transfers to false-belief understanding](dccs-training-transfers-false-belief.md) — related

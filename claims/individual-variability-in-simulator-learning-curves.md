@@ -51,5 +51,5 @@ Individual-progress analysis of the ten participants' session-by-session fluoros
 - [A participant with prior radiology internship experience showed a below-average fluoroscopy-time reduction](prior-radiology-internship-below-average-improvement.md) — related
 - [Video gaming experience is tentatively associated with greater fluoroscopy-time reduction in simulator training](video-gaming-experience-tentative-fluoroscopy-reduction-association.md) — related
 - [Learning curves across repeated training sessions show no constant trend among participants](learning-curves-repeated-training-no-constant-trend.md) — related
-- [Repeated simulation training with a one-month interval accelerated the learning curve and reduced inter-individual variability](repeated-simulation-sets-accelerate-learning-curve.md) — related
+- [Anesthesiology residents who repeated a simulation training set after one month started at a higher level, reached a plateau in fewer sessions and varied less than in their first set](repeated-simulation-sets-accelerate-learning-curve.md) — related
 - [Simulation training in interventional radiology produces consistent within-learner pre–post improvements, with fluoroscopy time falling 50–72% and procedure time 27–53% across paired-data studies](ir-simulation-prepost-improvements.md) — related

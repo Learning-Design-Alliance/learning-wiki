@@ -47,6 +47,6 @@ Qualitative content analysis of semistructured interviews with 12 random call us
 ## Related Claims
 - [Random call users see student anxiety as a potential cost that can be substantially reduced through specific implementation components](random-call-anxiety-mitigated-by-implementation.md) — related
 - [Instructors adopt random call to hold students accountable for engaging in cognitive work during class](random-call-accountability-rationale.md) — related
-- [EQUIP data reports surfaced participation inequities that teachers were unaware of and motivated instructional change](equip-data-surfaces-unseen-participation-inequities.md) — related
+- [Users of EQUIP reported that its data reports showed teachers participation patterns they had not noticed and prompted them to change instruction](equip-data-surfaces-unseen-participation-inequities.md) — related
 - [Explaining to students why random call is being used is a hypothesized critical component intended to reduce student anxiety](random-call-explain-rationale-component.md) — related
 - [Selecting groups rather than individuals is a hypothesized critical component of random call, used mainly to reduce student anxiety](random-call-group-selection-component.md) — related

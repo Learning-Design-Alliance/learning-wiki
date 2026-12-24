@@ -65,5 +65,5 @@ The authors' Discussion of scale differences: distance scales produced "an incre
 
 
 ## Related Claims
-- [SCT scores for acute-abdomen clinical reasoning reached acceptable reliability (Cronbach's α > 0.75) with every scoring method except single best answer](sct-acute-abdomen-reliability-acceptable-except-sba.md) — reports the opposite
+- [A script concordance test on the acute abdomen was more reliable with aggregate or distance scoring (Cronbach's α 0.75 to 0.79) than with single-best-answer scoring (0.68)](sct-acute-abdomen-reliability-acceptable-except-sba.md) — reports the opposite
 - [Medical students' SCT scores fell more than three expert standard deviations below the expert mean, clearly differentiating students from experts](sct-students-three-expert-sd-below-experts.md) — related

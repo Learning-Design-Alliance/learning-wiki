@@ -45,10 +45,10 @@ Descriptive analysis of participant responses during the 2024 SIAPeC Quiz. The a
 
 
 ## Related Claims
-- [The 2024 SIAPeC Quiz achieved its dual objectives of educational value and participant engagement](siapec-quiz-achieved-educational-and-engagement-objectives.md) — related
+- [Organisers of a live 27-question pathology quiz report that many junior pathologists said they learned at least one new concept](siapec-quiz-achieved-educational-and-engagement-objectives.md) — related
 - [The SIAPeC Quiz revealed a gap in digital resource literacy among trainees](siapec-quiz-digital-resource-literacy-gap.md) — related
 - [Phishing email difficulty varies widely (15–85% correct) while mean confidence varies little (80–90%), leaving some victims unaware they were fooled](phishing-difficulty-variance-confidence-invariance.md) — related
-- [LLM-generated retrieval practice was practical to deploy and well received, but high correctness rates (about 70% of items at p=1.0) restricted score variance](llm-generated-retrieval-practice-deployable-but-high-accuracy-limits-variance.md) — reports the opposite
+- [LLM-written quiz questions were practical to use in data science lectures but mostly too easy to tell students apart, with about 70% of items answered correctly by everyone](llm-generated-retrieval-practice-deployable-but-high-accuracy-limits-variance.md) — reports the opposite
 - [Knowledge quiz scores rose from pre-course to post-course in residents rotating through a nuclear medicine department after a flipped classroom combined with case-based learning, in one uncontrolled pre-post study](flipped-classroom-cbl-improves-nuclear-medicine-resident-quiz-scores.md) — related
 - [Incorrect response rates varied by quiz but not significantly by post-graduate year](incorrect-responses-vary-by-quiz-not-pgy.md) — related
 - [Item pass rates differ significantly between training groups for all but two items, with wide difficulty range](ace-item-difficulty-pass-rates.md) — related

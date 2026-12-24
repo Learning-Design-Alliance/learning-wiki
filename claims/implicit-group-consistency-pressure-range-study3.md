@@ -1,7 +1,7 @@
 ---
 type: claim
-title: In Study 3, implicit-group students showed greater pressure consistency across tests and more often applied bandages within the 40–60 mmHg range during multitasking transfer
-description: In Study 3, implicit-group students showed greater pressure consistency across tests and more often applied bandages within the 40–60 mmHg range during multitasking transfer
+title: "Nursing students taught bandaging with minimal instructions kept more consistent pressure, and more often stayed within 40–60 mmHg while multitasking, than an earlier cohort taught with a detailed protocol"
+description: "Nursing students taught bandaging with minimal instructions kept more consistent pressure, and more often stayed within 40–60 mmHg while multitasking, than an earlier cohort taught with a detailed protocol"
 id: implicit-group-consistency-pressure-range-study3
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# In Study 3, implicit-group students showed greater pressure consistency across tests and more often applied bandages within the 40–60 mmHg range during multitasking transfer
+# Nursing students taught bandaging with minimal instructions kept more consistent pressure, and more often stayed within 40–60 mmHg while multitasking, than an earlier cohort taught with a detailed protocol
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2` · `i2` medium
@@ -64,7 +64,7 @@ Chi-square tests in Study 3 on pressure within the 40–60 mmHg range showed no 
 
 
 ## Related Claims
-- [After three training sessions, implicit- and explicit-group students performed equally well on bandaging retention and multitasking transfer tests](equal-retention-transfer-after-three-sessions.md) — reports the opposite
+- [After three training sessions, implicit- and explicit-group nursing students did not differ significantly on bandaging retention and multitasking transfer tests](equal-retention-transfer-after-three-sessions.md) — reports the opposite
 - [Three bandaging training sessions were insufficient for most students to reach the desired pressure range, regardless of instruction type](three-sessions-insufficient-bandaging-proficiency.md) — related
 - [Explicitly instructed students memorized more movement-related rules than implicitly instructed students after three training sessions](explicit-group-recalled-more-rules.md) — related
 - [During initial bandaging practice, novice students taught with minimal implicit instructions performed comparably to students taught with a detailed explicit protocol](implicit-instruction-comparable-practice-performance-bandaging.md) — related

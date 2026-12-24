@@ -45,5 +45,5 @@ Independent-sample t-test comparing post-test scores of high- versus low-creativ
 
 
 ## Related Claims
-- [Process writing approach combined with video-based mobile learning produced higher post-test writing scores than conventional process writing instruction for Indonesian vocational EFL learners](video-based-mobile-learning-process-writing-improves-efl-writing.md) — related
+- [Indonesian vocational EFL learners taught process writing with video-based mobile learning scored higher on a writing post-test than a class taught conventional process writing](video-based-mobile-learning-process-writing-improves-efl-writing.md) — related
 - [The experimental and control groups did not differ significantly in writing scores at pre-test, supporting attribution of post-test differences to the instructional methods](groups-equivalent-at-pretest-writing.md) — related

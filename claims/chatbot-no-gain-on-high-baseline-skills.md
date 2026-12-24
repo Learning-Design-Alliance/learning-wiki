@@ -47,4 +47,4 @@ Problems in the article itself, found on checking this page against it: Table 4 
 
 ## Related Claims
 - [Student–chatbot dialogues followed distinct sequential patterns, while student–peer exchanges were more diverse and less predictable](chatbot-dialogue-sequential-patterns-distinct-vs-peer.md) — related
-- [Danmaku learners engage in parasocial greetings and compliments to the instructor and seek co-learning presence, phenomena absent on the discussion board](parasocial-greetings-and-co-learning-presence-in-danmaku.md) — related
+- [Danmaku learners greet and compliment the pre-recorded instructor without reply and seek co-learning presence, while no co-learning-presence posts appear on the discussion board](parasocial-greetings-and-co-learning-presence-in-danmaku.md) — related

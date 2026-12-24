@@ -46,4 +46,4 @@ Evaluation study comparing test groups (mobile game prototype versus traditional
 
 ## Related Claims
 - [The mobile game was more effective than traditional online learning at teaching computer users to identify fraudulent websites](mobile-game-more-effective-than-website-learning.md) — possibly the same claim (merge candidate)
-- [The mobile game is somewhat effective in enhancing the user's phishing awareness](mobile-game-somewhat-effective-phishing-awareness.md) — related
+- [Participants who played an anti-phishing mobile game raised their score at telling phishing from legitimate websites from 55% to 84%, while a group who read an anti-phishing website barely changed](mobile-game-somewhat-effective-phishing-awareness.md) — related

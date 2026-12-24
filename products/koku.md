@@ -33,7 +33,7 @@ An NHS-approved tablet-delivered falls-prevention programme co-developed with ol
 - [The 12-week KOKU programme is dominant over usual care in cost-effectiveness, with a significant QALY gain and non-significant cost savings](../claims/koku-cost-effective-dominant.md) [+M]
 - [KOKU improves lower-limb function, concerns about falling and health-related quality of life, but not mood, physical activity, fatigue or fall rate](../claims/koku-secondary-outcomes-mixed.md) [+M]
 - [Older adults rated the KOKU digital programme with excellent usability and high acceptability](../claims/koku-high-usability-acceptability.md) [+M]
-- [Qualitative findings: ease of use supports engagement and confidence, but challenge must be tailored to ability and content must be culturally relatable](../claims/koku-qualitative-acceptability-themes.md) [+M]
+- [In interviews, older adults said a digital falls-prevention programme's ease of use supported their engagement and confidence and asked for challenge matched to ability, while care staff asked for cultural adaptation](../claims/koku-qualitative-acceptability-themes.md) [+M]
 
 ## Related Products and Programmes
 -
@@ -72,7 +72,7 @@ KOKU is an NHS-approved, tablet-delivered digital programme offering "a progress
 - [The 12-week KOKU programme is dominant over usual care in cost-effectiveness, with a significant QALY gain and non-significant cost savings](../claims/koku-cost-effective-dominant.md) [+M]
 - [KOKU improves lower-limb function, concerns about falling and health-related quality of life, but not mood, physical activity, fatigue or fall rate](../claims/koku-secondary-outcomes-mixed.md) [+M]
 - [Older adults rated the KOKU digital programme with excellent usability and high acceptability](../claims/koku-high-usability-acceptability.md) [+M]
-- [Qualitative findings: ease of use supports engagement and confidence, but challenge must be tailored to ability and content must be culturally relatable](../claims/koku-qualitative-acceptability-themes.md) [+M]
+- [In interviews, older adults said a digital falls-prevention programme's ease of use supported their engagement and confidence and asked for challenge matched to ability, while care staff asked for cultural adaptation](../claims/koku-qualitative-acceptability-themes.md) [+M]
 
 ## Related Elements
 - 

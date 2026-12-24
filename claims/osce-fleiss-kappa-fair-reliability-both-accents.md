@@ -47,7 +47,7 @@ Fleiss Kappa computed on the examiners' markings showed "fair inter rater reliab
 
 ## Related Claims
 - [OSCE checklist item scores do not differ significantly between performances with and without a non-native English accent](nnea-no-effect-osce-checklist-scores.md) — related
-- [OSCE global scores show no statistically significant difference by accent, though a minor non-significant increase favouring unaccented videos was observed](nnea-no-significant-effect-osce-global-scores.md) — related
+- [OSCE global scores did not differ significantly between videos with and without a non-native (Indian) English accent, in a pilot too small to rule out a difference](nnea-no-significant-effect-osce-global-scores.md) — related
 - [The OD marking rubric achieved fair-to-good inter-rater reliability, with higher agreement in the expert CR examiner group than the typical examiner group](od-rubric-fair-to-good-inter-rater-reliability.md) — related
 - [Trained SPs achieved moderate-to-substantial inter-rater reliability across history-taking subscales, with lowest agreement for Professionalism & Communication](sp-inter-rater-reliability-kappa.md) — related
 - [Inter-rater reliability of the modified Likert set-up assessment was fair overall and higher for unprompted (score 1) performance](fair-interrater-reliability-likert-setup-tool.md) — related

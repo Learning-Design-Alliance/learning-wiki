@@ -19,7 +19,7 @@ sources:
 # Publicly released fine-tuned BERT model and code for coding self-affirmation essays
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 4 claims (3 for, 1 mixed) · 2 studies (1 causal, 1 design), `q2`–`q3` · 0 of 2 report an effect size · 4 claims rest on one study
+> **Evidence** · 4 claims (3 for, 1 mixed) · 2 studies (1 causal, 1 design), `q2` · 0 of 2 report an effect size · 4 claims rest on one study
 
 ## Description
 Ye et al.'s publicly released Keras implementation and fine-tuned BERT classifier automate coding student essays as self-affirming or general for research use.
@@ -29,7 +29,7 @@ Ye et al.'s publicly released Keras implementation and fine-tuned BERT classifie
 
 ### Claims
 
-- [The fine-tuned BERT model's classification performance is consistent across stereotype-threatened and non-threatened students and other demographic subgroups](../claims/bert-consistent-performance-across-student-subgroups.md) [+W]
+- [A fine-tuned BERT model classified self-affirmation essays about equally well for stereotype-threatened and non-threatened students, by gender, and by free or reduced-price lunch eligibility](../claims/bert-consistent-performance-across-student-subgroups.md) [+W]
 - [The fine-tuned BERT model generalizes to an external dataset collected by a different research team, maintaining almost perfect agreement with human coders](../claims/bert-generalizes-external-self-affirmation-dataset.md) [+W]
 - [A fine-tuned BERT model achieves almost perfect agreement with human coders when classifying student self-affirmation essays, matching human-human reliability](../claims/fine-tuned-bert-matches-human-coders-self-affirmation-essays.md) [+W]
 - [Mid-range degradation is conditioned on task-specific adaptation: it is most severe for few-shot LLMs with few examples, decreases with more task-specific data, and is mildest for the fine-tuned encoder](../claims/task-specific-adaptation-conditions-mid-range-degradation.md) [~W]
@@ -67,7 +67,7 @@ A fine-tuned BERT-base (uncased) binary classifier, built in Keras with a frozen
 
 ## Claims
 
-- [The fine-tuned BERT model's classification performance is consistent across stereotype-threatened and non-threatened students and other demographic subgroups](../claims/bert-consistent-performance-across-student-subgroups.md) [+W]
+- [A fine-tuned BERT model classified self-affirmation essays about equally well for stereotype-threatened and non-threatened students, by gender, and by free or reduced-price lunch eligibility](../claims/bert-consistent-performance-across-student-subgroups.md) [+W]
 - [The fine-tuned BERT model generalizes to an external dataset collected by a different research team, maintaining almost perfect agreement with human coders](../claims/bert-generalizes-external-self-affirmation-dataset.md) [+W]
 - [A fine-tuned BERT model achieves almost perfect agreement with human coders when classifying student self-affirmation essays, matching human-human reliability](../claims/fine-tuned-bert-matches-human-coders-self-affirmation-essays.md) [+W]
 

@@ -46,7 +46,7 @@ The review's synthesis of a six-week Secondary Education study in Malawi compari
 
 ## Related Claims
 - [The exploratory simulation task produced a higher average normalized gain than the traditional laboratory experiment in Study I](exploratory-task-higher-normalized-gain.md) — related
-- [Guided inquiry with wave simulations significantly improves AP physics students' wave characteristics content performance](guided-inquiry-simulation-wave-characteristics-gain.md) — related
+- [AP physics students' wave characteristics scores rose from pre-test to next-day post-test after guided inquiry with wave simulations, in one study without a comparison group](guided-inquiry-simulation-wave-characteristics-gain.md) — related
 - [PhET simulator-based laboratory practices produced a statistically significant and large pretest–posttest increase in first-year engineering students' motivation (RIMMS)](phet-simulators-increase-motivation-rimms-engineering.md) — related
 - [Form two physics students taught through intensive practical activities significantly outperformed students taught by conventional lecture-based methods on a post-test of chosen topics](intensive-practical-work-beats-conventional-physics-teaching.md) — related
 - [Learning the Solar System with PhET simulation produced significantly higher normalized-gain improvement in conceptual understanding than learning with PowerPoint slides](phet-solar-system-higher-understanding-gain.md) — related

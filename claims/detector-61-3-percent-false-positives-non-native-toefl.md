@@ -10,14 +10,13 @@ generated:
   at: 2026-10-10
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-12-10
 recheck_by: 2029
 sources:
   - id: victor-angelier-2026
     resource: "https://doi.org/10.1007/s43681-026-01376-w"
     title: "Victor Angelier. (2026). The pitfalls of AI detection in academic writing: bias, false positives, and the need for inclusive assessment. AI and Ethics. https://doi.org/10.1007/s43681-026-01376-w"
     author: Victor Angelier
-    q: 3
+    q: 2
     i: "?"
     kind: review
     rigour: 3
@@ -34,12 +33,12 @@ sources:
 # AI-text detectors misclassify authentic TOEFL essays by non-native English speakers at a mean false-positive rate of 61.3% across seven detectors, far more often than native-speaker essays
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 2 studies · 1 review `r3`, 1 associational `r1` · `q3`
-> **Currency** · newest study 2026 · checked against its sources 2026-12-10 (automated, 2 of 2 entries) · not reviewed by a person · recheck by 2029: tool and model accuracy changes quickly
+> **Evidence** · 2 studies · 1 review `r3`, 1 associational `r1` · `q2`–`q3`
+> **Currency** · newest study 2026 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person · recheck by 2029: tool and model accuracy changes quickly
 
 ## Subclaims
 
-`q3 i?` Across seven detectors, authentic TOEFL essays by non-native English speakers were misclassified as AI-generated at a mean false-positive rate of 61.3%, while native-speaker comparator essays were recognised far more reliably. [→ Victor Angelier 2026](#victor-angelier-2026)
+`q2 i?` Across seven detectors, authentic TOEFL essays by non-native English speakers were misclassified as AI-generated at a mean false-positive rate of 61.3%, while native-speaker comparator essays were recognised far more reliably. [→ Victor Angelier 2026](#victor-angelier-2026)
 
 `q3 i?` GPT detectors incorrectly labeled more than half of TOEFL essays by non-native English speakers as AI-generated, at an average false-positive rate of 61.3%, while accurately classifying US student essays. [→ Liang Weixin 2023](#liang-weixin-2023)
 
@@ -51,7 +50,7 @@ sources:
 
 Victor Angelier. (2026). The pitfalls of AI detection in academic writing: bias, false positives, and the need for inclusive assessment. AI and Ethics. https://doi.org/10.1007/s43681-026-01376-w
 
-`q3 · i?` · `review · r3`
+`q2 · i?` · `review · r3`
 
 The review reports Liang et al.'s controlled benchmark of seven detectors on authentic TOEFL essays, finding a "mean false-positive rate of 61.3%" for non-native-authored essays against far better recognition of native-speaker comparators. No effect size is printed.
 
@@ -68,9 +67,6 @@ Evaluation of GPT detectors on essays by non-native and native English writers: 
 > "While the detectors accurately classified the US student essays, they incorrectly labeled more than half of the TOEFL essays as "AI-generated" (average false-positive rate: 61.3%)."
 
 ## Discussion
-
-
-
 ## Related Claims
 
 - [A detector can achieve high aggregate accuracy while producing materially different over-detection rates across author groups](aggregate-accuracy-group-fairness-detectors.md) — a broader claim this one bears on
@@ -82,14 +78,14 @@ Evaluation of GPT detectors on essays by non-native and native English writers: 
 - [AI text detectors can return high AI-detection scores for human-written academic text, raising fairness concerns about authenticity evaluation](ai-detectors-misscore-human-written-text.md) — related
 - [AI-content detection tools achieve only marginally higher success than human reviewers, around 80% versus 78.4%](ai-detection-only-marginally-better-than-humans.md) — related
 - [Pre-deep-learning speech recognition was markedly less accurate on non-native speech, undermining automated oral feedback for learners, as the article reports citing prior studies](asr-accuracy-drop-non-native-learner-speech.md) — related
-- [AI detectors are reported as linguistically biased, unreliable, and psychologically damaging in student discourse](ai-detectors-reported-unreliable-biased.md) — related
+- [In Reddit discussions of AI detection in education, detectors are described as linguistically biased, unreliable, and psychologically damaging](ai-detectors-reported-unreliable-biased.md) — related
 - [AI detectors using perplexity disproportionately misclassify non-native English writers, and the mechanism plausibly extends to other low-perplexity writers](perplexity-bias-non-native-english-writers.md) — possibly the same claim (merge candidate)
 - [Detection-centered academic integrity regimes are unreliable and potentially biased, making sole reliance on AI detectors unsuitable for high-stakes decisions](ai-detection-unreliable-biased-high-stakes.md) — a broader claim this one bears on
 - [Detection-led responses to AI in assessment face validity, fairness and trust limits](detection-limits-validity-fairness-trust.md) — a broader claim this one bears on
 - [AI-generated-text detectors are reported as ineffective against current sophisticated language models, and students can alter text to evade detection](ai-text-detectors-ineffective.md) — related
 - [Blinded review identified 68% of ChatGPT-generated abstracts as chatbot-produced while 14% of authentic abstracts were misclassified as chatbot-generated](chatgpt-abstract-detection-68-14-percent.md) — related
 - [The review reports that AI detection tools disproportionately flag multilingual writers, which the authors frame as digital structural violence](detection-tools-disproportionately-flag-multilingual-writers.md) — a broader claim this one bears on
-- [Educators run more proctored AI-free assessments conditionally on compromised outcomes, and reject AI detectors based on classroom experience of false positives](conditional-ai-free-assessment-detector-false-positives.md) — related
+- [Computing instructors at an online workshop reported moving learning outcomes compromised by AI use to proctored AI-free assessments, and rejected AI detectors after seeing many false positives](conditional-ai-free-assessment-detector-false-positives.md) — related
 - [ChatGPT-generated essays showed high written English and PEEL-framework structure across native and non-native speakers](chatgpt-essays-high-english-structure-peel.md) — related
 - [Lower-performing groups gain relative advantage because the scorer detects incorrect responses better for them, producing more false positives](lower-performers-more-false-positives-advantage.md) — related
 - [Plagiarism detection software does not detect AI-generated essays because the text is original, not copied](plagiarism-software-fails-on-generated-text.md) — related

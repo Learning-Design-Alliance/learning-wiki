@@ -9,7 +9,6 @@ generated:
   at: 2026-11-01
 evidence_strength: moderate
 newest_evidence: 2014
-source_checked: 2026-12-23
 sources:
   - id: boet-sylvain-2014
     resource: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4028539/"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r3` · `q2`
-> **Currency** · newest study 2014 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` A statistically significant and persistent improvement of 37% (P < 0.05) in perinatal morbidity was observed between pre- and post-intervention for the hospital exposed to the simulation program, with no statistically significant differences in the didactic-only or control hospitals. [→ Boet Sylvain 2014](#boet-sylvain-2014)

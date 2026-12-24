@@ -15,7 +15,7 @@ sources:
     resource: "https://doi.org/10.61508/refl.v29i3.262658"
     title: "Wiboonwachara, L., & Charubusp, S. (2022). Implementing Genre-Based Self-Regulated Instruction (GBSRI) to Enhance the English Writing Ability of Thai Undergraduate Students. rEFLections, 29(3). https://so01.tci-thaijo.org/index.php/reflections [doi:10.61508/refl.v29i3.262658](https://doi.org/10.61508/refl.v29i3.262658)"
     author: "Wiboonwachara, L., & Charubusp, S."
-    q: 2
+    q: 1
     i: "?"
     kind: causal
     rigour: 1
@@ -24,11 +24,11 @@ sources:
 # Most interviewees attributed writing improvement to explicit instruction, scaffolding and collaborative learning, and self-regulated writing, though some felt uncomfortable in pair work
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q2`
+> **Evidence** · 1 study · causal `r1` · `q1`
 > **Currency** · newest study 2022 · checked against its sources 2026-10-20 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` The majority of the six interviewees credited explicit genre instruction, scaffolding and collaborative learning, and self-regulated writing for their improvement, but some reported discomfort or difficulty in pair and group work. [→ Wiboonwachara 2022](#wiboonwachara-2022)
+`q1 i?` The majority of the six interviewees credited explicit genre instruction, scaffolding and collaborative learning, and self-regulated writing for their improvement, but some reported discomfort or difficulty in pair and group work. [→ Wiboonwachara 2022](#wiboonwachara-2022)
 
 ## Evidence
 
@@ -36,7 +36,7 @@ sources:
 
 Wiboonwachara, L., & Charubusp, S. (2022). Implementing Genre-Based Self-Regulated Instruction (GBSRI) to Enhance the English Writing Ability of Thai Undergraduate Students. rEFLections, 29(3). https://so01.tci-thaijo.org/index.php/reflections [doi:10.61508/refl.v29i3.262658](https://doi.org/10.61508/refl.v29i3.262658)
 
-`q2 · i?` · `causal · r1`
+`q1 · i?` · `causal · r1`
 
 Semi-structured interviews with six students stratified by pre-test ability (high, medium, low); content analysis with inter-coder reliability Cohen's kappa = 0.71 (p < .001). Some interviewees "had felt uncomfortable working in pairs or in larger groups".
 

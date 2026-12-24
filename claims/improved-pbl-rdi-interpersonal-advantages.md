@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Improved PBL advantages for rubber dam isolation concentrate in interpersonal domains, with no significant operational-capability difference
-description: Improved PBL advantages for rubber dam isolation concentrate in interpersonal domains, with no significant operational-capability difference
+title: "In rubber dam isolation, improved PBL beat conventional PBL on overall performance and interpersonal skills, but not on operational capability"
+description: "In rubber dam isolation, improved PBL beat conventional PBL on overall performance and interpersonal skills, but not on operational capability"
 id: improved-pbl-rdi-interpersonal-advantages
 status: review
 generated:
@@ -15,19 +15,19 @@ sources:
     title: "Jiang Wen, Yang Jun, Yu Qi, Chen Yadong, Tu Yan. (2026). Application of an improved problem-based learning method in clinical endodontic training of standardized residents. BMC Medical Education, 26:1934. https://doi.org/10.1186/s12909-026-10199-6"
     author: Jiang Wen, Yang Jun, Yu Qi, Chen Yadong, Tu Yan
     q: 3
-    i: 1
+    i: 2
     kind: causal
     rigour: 3
 ---
 
-# Improved PBL advantages for rubber dam isolation concentrate in interpersonal domains, with no significant operational-capability difference
+# In rubber dam isolation, improved PBL beat conventional PBL on overall performance and interpersonal skills, but not on operational capability
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r3` · `q3` · `i1` small
+> **Evidence** · 1 study · causal `r3` · `q3` · `i2` medium
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i1` For rubber dam isolation, the improved PBL group scored significantly higher in communication skills (p = 0.034, d = 0.39), humanistic care (p < 0.001, d = 0.8), and overall performance (p < 0.001, d = 0.64), while operational capability showed no significant difference (p = 0.055). [→ Jiang Wen 2026](#jiang-wen-2026)
+`q3 i2` For rubber dam isolation, the improved PBL group scored significantly higher than the conventional PBL group in obtaining patient consent (p = 0.004, d = 0.54), communication skills (p = 0.034, d = 0.39), humanistic care (p < 0.001, d = 0.8), and overall performance (p < 0.001, d = 0.64), while operational capability showed no significant difference (p = 0.055). [→ Jiang Wen 2026](#jiang-wen-2026)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Jiang Wen, Yang Jun, Yu Qi, Chen Yadong, Tu Yan. (2026). Application of an improved problem-based learning method in clinical endodontic training of standardized residents. BMC Medical Education, 26:1934. https://doi.org/10.1186/s12909-026-10199-6
 
-`q3 · i1` · `causal · r3`
+`q3 · i2` · `causal · r3`
 
-Between-group ANCOVA of post-training DOPS for rubber dam isolation in the randomized trial (n = 120). Table 2 reports communication skills p = 0.034 (d = 0.39), humanistic care p < 0.001 (d = 0.8), overall performance p < 0.001 (d = 0.64), and operational capability p = 0.055 (d = 0.35, not significant).
+Between-group ANCOVA of post-training DOPS for rubber dam isolation in the randomized trial (n = 120). Table 2 reports obtaining patient consent p = 0.004 (d = 0.54), communication skills p = 0.034 (d = 0.39), humanistic care p < 0.001 (d = 0.8), overall performance p < 0.001 (d = 0.64), and operational capability p = 0.055 (d = 0.35, not significant). Overall performance was the primary outcome; the separate domains were exploratory and not corrected for multiple testing.
 
 > "Importantly, the improvement associated with the improved PBL approach appeared procedure-dependent: a significant between-group difference in operational capability was observed for RCT (p = 0.027), whereas no significant difference was detected for RDI (p = 0.055), suggesting greater educational benefits for more complex procedural tasks."
 

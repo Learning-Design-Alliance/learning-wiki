@@ -13,7 +13,7 @@ generated:
 # Discussion Forum for Online Teaching (DFOT)
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 associational), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 associational), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 DFOT is a pan-Indian online professional-development and peer-discussion initiative that runs pedagogical panel discussions and gathers teachers’ experiences about online teaching.
@@ -23,7 +23,7 @@ DFOT is a pan-Indian online professional-development and peer-discussion initiat
 
 ### Claims
 - [DFOT survey found most teachers used laptops or desktops while most students attended on smartphones, with nearly 40% of students disconnected during classes](../claims/dfot-survey-device-and-connectivity-divide.md) [+M]
-- [Girls faced disadvantaged access when household phones were shared, and women shouldered a larger household-work burden than men during online teaching](../claims/gendered-device-access-and-household-burden.md) [+M]
+- [Teachers' panel discussions in India reported that girls had less access to shared household phones and that women carried more of the household work during online teaching](../claims/gendered-device-access-and-household-burden.md) [+W]
 
 ## Related Products and Programmes
 -

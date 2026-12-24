@@ -66,4 +66,4 @@ Observational analysis of real-world graded learner-question response data from 
 
 ## Related Claims
 - [Synthetic-data experiments validate SPARFA factor estimation and benchmark against the K-SVD+ dictionary-learning baseline](sparfa-synthetic-validation-ksvd-benchmark.md) — related
-- [Adaptive G-UKT reportedly establishes competitive state-of-the-art knowledge tracing performance, particularly under sparse observation regimes](adaptive-g-ukt-competitive-performance-sparse-regimes.md) — related
+- [Adaptive G-UKT had the highest AUC of the knowledge tracing models compared on four benchmark datasets, but only its gain on the dense dataset was large](adaptive-g-ukt-competitive-performance-sparse-regimes.md) — related

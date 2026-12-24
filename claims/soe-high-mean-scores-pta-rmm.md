@@ -45,6 +45,6 @@ Curricular assessment of 10th-semester medical students: 407 SOEs were analyzed 
 
 
 ## Related Claims
-- [Examiner effects on total SOE scores were significant for pure tone audiometry (p = 0.001) but not for rhinomanometry (p = 0.078)](soe-examiner-effects-pta-significant.md) — related
+- [In a structured oral ENT examination without examiner calibration, total scores differed between examiners for pure tone audiometry (p = 0.001) but not significantly for rhinomanometry (p = 0.078)](soe-examiner-effects-pta-significant.md) — related
 - [Total SOE scores did not differ significantly between the 2023 and 2024 cohorts for either format](soe-no-cohort-difference-2023-2024.md) — related
 - [The SOE's internal consistency was low (Cronbach α = 0.54 for PTA, 0.55 for RMM), with an exploratory two-factor structure separating technical from interpretive categories](soe-psychometrics-two-factor-low-alpha.md) — related

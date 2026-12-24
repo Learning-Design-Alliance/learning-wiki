@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Good attendance is more strongly related to academic gains for students who enter preschool with lower incoming skills than for those entering with higher skills
-description: Good attendance is more strongly related to academic gains for students who enter preschool with lower incoming skills than for those entering with higher skills
+title: "Good preschool attendance is more strongly related to math and letter recognition scores for students who enter with lower incoming skills than for those entering with higher skills"
+description: "Good preschool attendance is more strongly related to math and letter recognition scores for students who enter with lower incoming skills than for those entering with higher skills"
 id: attendance-benefits-strongest-low-incoming-skills
 status: review
 generated:
@@ -14,21 +14,21 @@ sources:
     resource: "https://eric.ed.gov/?id=ED555650"
     title: "Ehrlich, S. B., Gwynne, J. A., Pareja, A. S., & Allensworth, E. M. (2014). Preschool Attendance in Chicago Public Schools: Relationships with Learning Outcomes and Reasons for Absences. UChicago CCSR Research Report. https://eric.ed.gov/?id=ED555650"
     author: "Ehrlich, S. B., Gwynne, J. A., Pareja, A. S., & Allensworth, E. M."
-    q: 3
+    q: 2
     i: "?"
     kind: associational
     rigour: 3
 ---
 
-# Good attendance is more strongly related to academic gains for students who enter preschool with lower incoming skills than for those entering with higher skills
+# Good preschool attendance is more strongly related to math and letter recognition scores for students who enter with lower incoming skills than for those entering with higher skills
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r3` · `q3`
+> **Evidence** · 1 study · associational `r3` · `q2`
 > **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on an ERIC document (a report, conference paper or thesis). It is kept because a design page cites it; treat it as a lead to check, not an established finding.
 
 ## Subclaims
-`q3 i?` Controlling for skills upon entering preschool, good attendance is more strongly related to academic gains for students who enter preschool with lower incoming skills than for students who enter with higher incoming skills. [→ Ehrlich 2014](#ehrlich-2014)
+`q2 i?` Controlling for skills upon entering preschool, good attendance is more strongly related to end-of-year math and letter recognition scores for students who enter preschool with lower incoming skills than for students who enter with higher incoming skills; for social-emotional development the relationship did not differ by incoming skill. [→ Ehrlich 2014](#ehrlich-2014)
 
 ## Evidence
 
@@ -36,9 +36,9 @@ sources:
 
 Ehrlich, S. B., Gwynne, J. A., Pareja, A. S., & Allensworth, E. M. (2014). Preschool Attendance in Chicago Public Schools: Relationships with Learning Outcomes and Reasons for Absences. UChicago CCSR Research Report. https://eric.ed.gov/?id=ED555650
 
-`q3 · i?` · `associational · r3`
+`q2 · i?` · `associational · r3`
 
-Moderation analysis within the Preschool Longitudinal Study sample examining whether the attendance-outcome relationship differs by incoming skill level. The report states "good attendance is more strongly related to academic gains for students who enter preschool with lower incoming skills."
+Moderation analysis within the Preschool Longitudinal Study sample examining whether the attendance-outcome relationship differs by incoming skill level. The sample was 1,265 four-year-olds in Chicago public preschools in 2010-11. The interaction between absence rate and incoming skill was significant for math and letter recognition (printed effect sizes 0.06 and 0.10), but not for social-emotional development. In letter recognition, students missing 3.3 percent of school differed from those missing 15 percent by 0.66 logits among low-skill entrants and 0.11 logits among high-skill entrants.
 
 > "Controlling for skills upon entering preschool, good attendance is more strongly related to academic gains for students who enter preschool with lower incoming skills than for students who enter with higher incoming skills."
 

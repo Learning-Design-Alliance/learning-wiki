@@ -42,7 +42,7 @@ Following Arlego and Otero, the article lays out a sample didactic sequence: fir
 ### Claims
 
 - [Sr Conceptual Breakpoints Visualization Targets](../claims/sr-conceptual-breakpoints-visualization-targets.md) [+W]
-- [Deriving the Lorentz transformations directly from Einstein's postulates damages students' conceptual hierarchy of space and time without replacing it](../claims/conventional-relativity-introduction-damages-conceptual-hierarchy.md) [+W]
+- [Gürel and Gürel argue that deriving the Lorentz transformations directly from Einstein's postulates damages students' conceptual hierarchy of space and time without replacing it](../claims/conventional-relativity-introduction-damages-conceptual-hierarchy.md) [+W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

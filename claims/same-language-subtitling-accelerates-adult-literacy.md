@@ -51,4 +51,4 @@ Review attributes to Kothari and Bandyopadhyay (2014) an observational assessmen
 - [Captions benefit even highly literate adults, improving brand-name memory and lecture content memory](captions-benefit-highly-literate-adults.md) — related
 - [Same-language (English) captions yield better second-language recall than native-language (Japanese) captions](same-language-captions-beat-native-language-captions-l2-recall.md) — related
 - [Providing captions of any type improved general listening comprehension of EFL students compared with no captions](captions-any-type-effective-listening.md) — a broader claim this one bears on
-- [EFL learners perceive captioned instructional videos as helpful for vocabulary acquisition but not as a distraction to comprehension.](captions-perceived-as-vocabulary-aid-not-distraction.md) — related
+- [EFL learners who watched captioned videos all felt captions increased their vocabulary, and most did not feel they missed the story, but few felt captions improved their understanding](captions-perceived-as-vocabulary-aid-not-distraction.md) — related

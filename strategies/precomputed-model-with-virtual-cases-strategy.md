@@ -17,7 +17,7 @@ sources:
 # Pair pre-computed physiological model outputs with virtual clinical cases and embedded questions to ground pathophysiology in clinical context
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (2 for, 1 mixed) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · 3 claims (2 for, 1 mixed) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 3 claims rest on one study
 
 ## Description
 The article's implementable recipe: use a simple, clinician-familiar model whose outputs (blood pressure, stroke volume, heart rate) are matched to guideline-defined disease stages, display results in tabular and graphical formats such as pressure-volume loops, and anchor them in virtual cases comprising "a brief history, examination findings and previous investigations where relevant" with questions on diagnosis, treatment, pathophysiology and severity. This lets students classify disease severity and study physiological processes interactively rather than reading about them.
@@ -42,7 +42,7 @@ The article's implementable recipe: use a simple, clinician-familiar model whose
 ## Claims
 
 - [Medical students answered more cardiovascular knowledge questions correctly after optional access to an LPM-based e-learning environment than before, in an uncontrolled pre-post test](../claims/lpm-ele-improves-cvs-knowledge-questions.md) [+W]
-- [Medical students across years received a model-based cardiovascular e-learning environment positively](../claims/lpm-ele-positive-student-feedback.md) [+W]
+- [Medical students rated a model-based cardiovascular e-learning environment favourably and asked for more clinical cases, fewer abbreviations and less information per page](../claims/lpm-ele-positive-student-feedback.md) [+W]
 - [Baseline (pre-exposure) question performance improved between iterations of the environment, attributed by the authors to more senior student cohorts](../claims/baseline-improvement-between-iterations.md) [~W]
 
 ## Related Strategies

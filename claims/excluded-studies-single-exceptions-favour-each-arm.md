@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1186/s12909-017-1047-4"
     title: "Richmond Helen, Copsey Bethan, Hall Amanda M., Davies David, Lamb Sarah E. (2017). A systematic review and meta-analysis of online versus alternative methods for training licensed health care professionals to deliver clinical interventions. BMC Medical Education. https://doi.org/10.1186/s12909-017-1047-4"
     author: Richmond Helen, Copsey Bethan, Hall Amanda M., Davies David, Lamb Sarah E.
-    q: 2
+    q: 3
     i: "?"
     kind: quant-synthesis
     rigour: 3
@@ -22,7 +22,7 @@ sources:
     resource: "https://doi.org/10.1186/s12909-017-1047-4"
     title: "Richmond Helen, Copsey Bethan, Hall Amanda M., Davies David, Lamb Sarah E. (2017). A systematic review and meta-analysis of online versus alternative methods for training licensed health care professionals to deliver clinical interventions. BMC Medical Education. https://doi.org/10.1186/s12909-017-1047-4"
     author: Richmond Helen, Copsey Bethan, Hall Amanda M., Davies David, Lamb Sarah E.
-    q: 2
+    q: 3
     i: "?"
     kind: quant-synthesis
     rigour: 3
@@ -31,12 +31,12 @@ sources:
 # Individual studies excluded from meta-analysis mostly showed no significant between-group differences, with single exceptions favouring the workshop for practical skills and online for satisfaction
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · quant-synthesis `r3` · `q2`
+> **Evidence** · 1 study (2 entries) · quant-synthesis `r3` · `q3`
 > **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` In the workshop contrast, one study precluded from meta-analysis found a statistically significant effect in favour of the workshop for practical skills. [→ Richmond Helen 2017](#richmond-helen-2017)
-`q2 i?` In the lecture contrast, one study precluded from meta-analysis found satisfaction significantly favoured the online group. [→ Richmond Helen 2017 (2)](#richmond-helen-2017-2)
+`q3 i?` In the workshop contrast, one study precluded from meta-analysis found a statistically significant effect in favour of the workshop for practical skills. [→ Richmond Helen 2017](#richmond-helen-2017)
+`q3 i?` In the lecture contrast, one study precluded from meta-analysis found satisfaction significantly favoured the online group. [→ Richmond Helen 2017 (2)](#richmond-helen-2017-2)
 
 ## Evidence
 
@@ -44,7 +44,7 @@ sources:
 
 Richmond Helen, Copsey Bethan, Hall Amanda M., Davies David, Lamb Sarah E. (2017). A systematic review and meta-analysis of online versus alternative methods for training licensed health care professionals to deliver clinical interventions. BMC Medical Education. https://doi.org/10.1186/s12909-017-1047-4
 
-`q2 · i?` · `quant-synthesis · r3`
+`q3 · i?` · `quant-synthesis · r3`
 
 Narrative report of individual workshop-contrast studies whose data could not be pooled. The review reports no significant between-group differences except one study finding a significant effect "in favour of the workshop for practical skills"; no effect size is printed.
 
@@ -54,7 +54,7 @@ Narrative report of individual workshop-contrast studies whose data could not be
 
 Richmond Helen, Copsey Bethan, Hall Amanda M., Davies David, Lamb Sarah E. (2017). A systematic review and meta-analysis of online versus alternative methods for training licensed health care professionals to deliver clinical interventions. BMC Medical Education. https://doi.org/10.1186/s12909-017-1047-4
 
-`q2 · i?` · `quant-synthesis · r3`
+`q3 · i?` · `quant-synthesis · r3`
 
 Narrative report of individual lecture-contrast studies whose data could not be pooled. The review reports no significant differences except one study where satisfaction "favoured the online group"; no effect size is printed.
 

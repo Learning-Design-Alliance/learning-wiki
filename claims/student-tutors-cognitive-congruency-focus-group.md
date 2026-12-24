@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Focus group data indicate student tutors show more cognitive congruency than staff tutors, explaining content more clearly and in student-friendly terms
-description: Focus group data indicate student tutors show more cognitive congruency than staff tutors, explaining content more clearly and in student-friendly terms
+title: "In a focus group, students said student tutors show more cognitive congruency than staff tutors and explain content more clearly, but questionnaire ratings did not support this"
+description: "In a focus group, students said student tutors show more cognitive congruency than staff tutors and explain content more clearly, but questionnaire ratings did not support this"
 id: student-tutors-cognitive-congruency-focus-group
 status: review
 generated:
@@ -21,7 +21,7 @@ sources:
     rigour: 2
 ---
 
-# Focus group data indicate student tutors show more cognitive congruency than staff tutors, explaining content more clearly and in student-friendly terms
+# In a focus group, students said student tutors show more cognitive congruency than staff tutors and explain content more clearly, but questionnaire ratings did not support this
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q1`
@@ -38,7 +38,7 @@ Catherine De Rijdt, Janine van der Rijt, Filip Dochy, Cees van der Vleuten. (201
 
 `q1 · i?` · `causal · r2`
 
-Semi-structured focus group interview with randomly selected first-year students, transcribed and coded by the four perception factors. Students said "Student tutors can explain things more clearly, because to staff tutors everything is self-evident" and that student tutors better understand prior knowledge.
+Semi-structured focus group interview with first-year students randomly selected from those who had had two student and two staff tutors, transcribed and coded by the four perception factors. Students said "Student tutors can explain things more clearly, because to staff tutors everything is self-evident" and that student tutors better understand prior knowledge. Questionnaire ratings of cognitive congruency favoured staff tutors in one course and did not differ significantly in the other three.
 
 > "Students indicate that student tutors show more cognitive congruency than do staff tutors."
 

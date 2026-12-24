@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1016/j.caeo.2026.100367"
     title: "Ó Ceallaigh, T. J. & Murphy, S. (2026). Teaching the teachers: A systematic review of genAI-specific technological pedagogical knowledge (TPK) in teacher education. Computers and Education Open, 10, 100367. https://doi.org/10.1016/j.caeo.2026.100367"
     author: "Ó Ceallaigh, T. J. & Murphy, S."
-    q: 2
+    q: 3
     i: "?"
     kind: review
     rigour: 2
@@ -23,11 +23,11 @@ sources:
 # AI-augmented instructional design creates tensions between generative affordances and student agency, identity, and academic integrity
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · review `r2` · `q2`
+> **Evidence** · 1 study · review `r2` · `q3`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Educators grapple with balancing GenAI's generative affordances against maintaining student agency, creativity, and deep engagement, while co-authorship with AI challenges traditional definitions of academic integrity and originality. [→ Ó Ceallaigh 2026](#o-ceallaigh-2026)
+`q3 i?` Educators grapple with balancing GenAI's generative affordances against maintaining student agency, creativity, and deep engagement, while co-authorship with AI challenges traditional definitions of academic integrity and originality. [→ Ó Ceallaigh 2026](#o-ceallaigh-2026)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Ó Ceallaigh, T. J. & Murphy, S. (2026). Teaching the teachers: A systematic review of genAI-specific technological pedagogical knowledge (TPK) in teacher education. Computers and Education Open, 10, 100367. https://doi.org/10.1016/j.caeo.2026.100367
 
-`q2 · i?` · `review · r2`
+`q3 · i?` · `review · r2`
 
 Thematic synthesis finding from the review's AI-augmented instructional design theme, drawing on qualitative and mixed-methods studies of pre-service teachers and educators. The review reports these instructional tensions around "student agency, creativity, and deep engagement" and the emergence of co-authorship with AI; no effect sizes are printed.
 
@@ -49,7 +49,7 @@ Thematic synthesis finding from the review's AI-augmented instructional design t
 - [Student experiences with GenAI in design thinking fall into four themes: perceived benefits, ethical concerns, hesitance and acceptance, and critical validation](genai-design-thinking-four-themes.md) — related
 - [Student reflections revealed tensions between efficiency and academic integrity, and uncertainty about institutional expectations of GenAI use](tensions-efficiency-integrity-uncertain-expectations.md) — related
 - [Engineering faculty report reluctant engagement with GenAI, concerns about cognitive offloading, and frustration with uncoordinated institutional policy](faculty-reluctant-engagement-genai.md) — related
-- [Pedagogically scaffolded generative AI in design thinking education augments rather than replaces human judgment](genai-scaffolded-augments-human-judgment-design-thinking.md) — related
+- [Students in a scaffolded design thinking course describe generative AI as supporting rather than replacing their own judgment](genai-scaffolded-augments-human-judgment-design-thinking.md) — related
 - [Teachers sought to preserve student thinking and authorship by bounding chatbot answer-giving and maintaining teacher control over scope](teachers-preserve-student-thinking-bound-answer-giving.md) — related
 - [Oral assessments are recommended as a strategy to maintain academic integrity against AI use](oral-assessments-academic-integrity-ai.md) — related
 - [The educational value of GAI is contingent on pedagogical integration, not on the technology itself](gai-value-contingent-on-pedagogical-integration.md) — a broader claim this one bears on

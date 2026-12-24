@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Agent perception followed a U-shape across variants: the mixed temporally-humanlike/visually-nonhumanlike Variant 2 was rated least positively on partnership and agent-perception measures"
-description: "Agent perception followed a U-shape across variants: the mixed temporally-humanlike/visually-nonhumanlike Variant 2 was rated least positively on partnership and agent-perception measures"
+title: "Writers rated an AI writing agent lowest as a partner when it made suggestions as they wrote but showed no cursor, though only some of the differences were significant"
+description: "Writers rated an AI writing agent lowest as a partner when it made suggestions as they wrote but showed no cursor, though only some of the differences were significant"
 id: variant2-least-positive-agent-perception
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 1
 ---
 
-# Agent perception followed a U-shape across variants: the mixed temporally-humanlike/visually-nonhumanlike Variant 2 was rated least positively on partnership and agent-perception measures
+# Writers rated an AI writing agent lowest as a partner when it made suggestions as they wrote but showed no cursor, though only some of the differences were significant
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` PMQ and ASA scores were lowest for Variant 2, with Variant 1 and Variant 3 rated more positively and minimally different from each other. [→ Michael Yin 2026](#michael-yin-2026)
+`q2 i?` Mean partner (PMQ) and agent (ASA) scores were lowest for Variant 2 (suggestions while writing, no cursor); its total partner score was significantly below Variant 1 (suggestions on request, no cursor), its gap from Variant 3 (suggestions while writing, with a cursor) only approached significance, and no ASA difference was significant. [→ Michael Yin 2026](#michael-yin-2026)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Michael Yin, Angela Chiang, Samuel Rhys Cox, and Robert Xiao. (2026). "It Felt a
 
 `q2 · i?` · `causal · r1`
 
-Exploratory analysis of PMQ and ASA questionnaire data (n=48, 16 per variant) with Mann-Whitney tests found "Variant 2 generally scored lower than the other variants on all factors"; the U-shape was strongly suggested by descriptive statistics and somewhat supported by tests.
+Exploratory analysis of PMQ and ASA questionnaire data (n=48, 16 per variant) with Mann-Whitney tests found "Variant 2 generally scored lower than the other variants on all factors"; the U-shape was strongly suggested by descriptive statistics and somewhat supported by tests. The total PMQ score was 64.7 for Variant 2 against 76.3 for Variant 1 (p = 0.01) and 77.4 for Variant 3 (p = 0.05, which the authors mark as approaching significance).
 
 > "Our analysis shows that Variant 2 generally scored lower than the other variants on all factors of communicative competence and dependability, humanlikeness in communication, and communicative flexibility, whereas Variant 1 and Variant 3 showed minimal significant differences."
 

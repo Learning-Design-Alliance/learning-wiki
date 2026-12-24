@@ -17,7 +17,7 @@ sources:
 # Integrate gamified formats into continuing medical education to support lifelong learning
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (4 for) · 2 studies (1 review, 1 design), `q2` · 0 of 2 report an effect size · 4 claims rest on one study
+> **Evidence** · 4 claims (4 for) · 2 studies (1 review, 1 design), `q2`–`q3` · 0 of 2 report an effect size · 4 claims rest on one study
 
 ## Description
 The article suggests that "gamification must not necessarily be limited to graduate medical education but might be integrated in the wider continuing medical education (CME) framework". It notes that American Board of Medical Specialties self-assessment modules, typically MCQs, "lack the interactivity and nuanced feedback of gamified systems", and suggests "that a more interactive, game-like framework could better support lifelong learning and ultimately improve patient outcomes".
@@ -39,8 +39,8 @@ The article suggests that "gamification must not necessarily be limited to gradu
 
 ## Claims
 
-- [The 2024 SIAPeC Quiz achieved its dual objectives of educational value and participant engagement](../claims/siapec-quiz-achieved-educational-and-engagement-objectives.md) [+W]
-- [Gamified virtual reality learning environments were more motivating, engaging, and interactive than traditional learning environments](../claims/gamified-vr-more-motivating-engaging-interactive-than-traditional.md) [+W]
+- [Organisers of a live 27-question pathology quiz report that many junior pathologists said they learned at least one new concept](../claims/siapec-quiz-achieved-educational-and-engagement-objectives.md) [+W]
+- [A systematic review concludes that students found gamified virtual reality more motivating, engaging, and interactive than traditional learning, mostly from subjective measures](../claims/gamified-vr-more-motivating-engaging-interactive-than-traditional.md) [+W]
 - [The SIAPeC Quiz revealed a gap in digital resource literacy among trainees](../claims/siapec-quiz-digital-resource-literacy-gap.md) [+W]
 - [Participant performance in the SIAPeC Quiz varied widely, with correct response rates ranging from 0% to 100% across questions](../claims/siapec-quiz-performance-variation.md) [+W]
 

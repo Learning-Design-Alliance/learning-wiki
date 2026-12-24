@@ -53,7 +53,7 @@ The article's implementation approach was a bank of EL activities that staff cou
 - [School gardening showed large effects on knowledge, preferences, and consumption of fruits and vegetables in primary school children](../claims/gardening-large-effects-fruits-vegetables-primary-school.md) [+W]
 - [Evidence for effective experiential learning approaches is weaker for preschool children than for primary school children](../claims/weaker-evidence-preschool-versus-primary-school.md) [~W]
 - [Successful interventions combined multiple experiential strategies, involved parents, used theory, and were shorter but more intense](../claims/successful-intervention-features-multiple-strategies-parents-intensity.md) [+W]
-- [Taste-testing showed large effects on behavioral outcomes but was usually combined with other experiential strategies](../claims/taste-testing-large-behavioral-effects-usually-combined.md) [+W]
+- [Most programmes that included taste-testing had small effects on children's eating behaviour, and the one with a large effect also involved gardening](../claims/taste-testing-large-behavioral-effects-usually-combined.md) [+W]
 - [Educational games significantly improve self-help for eating food in 8-12-year-old educable mentally retarded girls](../claims/educational-games-improve-self-help-eating.md) [+W]
 
 ## Related Strategies

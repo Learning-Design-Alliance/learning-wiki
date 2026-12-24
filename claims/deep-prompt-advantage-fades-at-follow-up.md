@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The immediate advantage of deep-processing prompts does not persist at a 5-month follow-up, with a Bayesian test confirming the null
-description: The immediate advantage of deep-processing prompts does not persist at a 5-month follow-up, with a Bayesian test confirming the null
+title: "A marginal exam advantage for deep-processing over shallow-processing prompts was gone at a 5-month follow-up"
+description: "A marginal exam advantage for deep-processing over shallow-processing prompts was gone at a 5-month follow-up"
 id: deep-prompt-advantage-fades-at-follow-up
 aliases: [deep-prompting-insufficient-long-term-retention]
 status: review
@@ -21,7 +21,7 @@ sources:
     rigour: 1
 ---
 
-# The immediate advantage of deep-processing prompts does not persist at a 5-month follow-up, with a Bayesian test confirming the null
+# A marginal exam advantage for deep-processing over shallow-processing prompts was gone at a 5-month follow-up
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2` · `i0` negligible
@@ -29,9 +29,9 @@ sources:
 
 ## Subclaims
 
-`q2 i0` At a 5-month follow-up the deep-processing group scored slightly lower than the shallow-processing group, a non-significant difference (d = -0.03), and a Bayesian factor of 0.25 confirmed the null hypothesis. [→ Dana Opre 2023](#dana-opre-2023)
+`q2 i0` At a 5-month follow-up the deep-processing group scored slightly lower than the shallow-processing group, a non-significant difference (d = -0.03), and a Bayes factor of 0.25 favoured the null hypothesis. [→ Dana Opre 2023](#dana-opre-2023)
 
-`q2 i?` The authors conclude that prompts activating deep learning strategies do not maintain a learning advantage over months, because understanding-focused principles differ from those supporting retention. [→ Dana Opre 2023](#dana-opre-2023)
+`q2 i?` The authors conclude that prompts activating deep learning strategies are not enough to keep a learning advantage over months, and suggest this is because they support understanding rather than long-term retention. [→ Dana Opre 2023](#dana-opre-2023)
 
 ## Evidence
 
@@ -41,7 +41,7 @@ Dana Opre, Andrei Costea, Răzvan Jurchiș, Romiță Iucu. (2023). Enhancing Sel
 
 `q2 · i0` · `causal · r1`
 
-Follow-up experiment: 63 of the original 125 participants took an equivalent multiple-choice test 5 months after the final exam, with no formal learning activities in between. The t test showed "Cohen’s d = -0.03", and the Bayesian test BH(0; 2.26) = 0.25 was interpreted as confirming the null.
+Follow-up experiment: 63 of the original 125 participants took an equivalent multiple-choice test 5 months after the final exam, with no formal learning activities in between. The advantage at the final exam had itself been only marginally significant (p = .06), after low-quality responders were excluded. The t test showed "Cohen’s d = -0.03", and the Bayesian test BH(0; 2.26) = 0.25 was interpreted as confirming the null.
 
 > "Paradoxically, the DP group scored lower (m = 4.46, sd = 2.02) than the SP group (m = 4.52, sd = 1.93). However, the difference is not statistically significant t(47) = -0.11, p = .92, Cohen’s d = -0.03, 95% CI = [-1.2 – 1.08]."
 
@@ -68,8 +68,8 @@ Authors' interpretation of the Experiment B follow-up data: even high-quality de
 - [Spaced Repetition Improves Retention](spaced-practice-improves-retention.md) — related
 - [Sporadic, disconnected professional learning does not change practice long term, whereas well-structured programs can build differentiation skills with positive student outcomes](structured-professional-learning-builds-differentiation-skills.md) — related
 - [Shifting away from traditional IRE recitation toward student participation in discussion improves student learning](ire-shift-toward-discussion-improves-learning.md) — related
-- [Participating in a relevant group discussion, whether explaining or listening, raises immediate recall relative to an irrelevant discussion, but this advantage does not persist one month later](relevant-discussion-immediate-recall-advantage-fades.md) — related
-- [IVR knowledge benefits appear immediately post-intervention but attenuate at later follow-up](ivr-knowledge-gains-attenuate-at-follow-up.md) — related
+- [Taking part in a relevant simulated group discussion raised immediate recall of a related text relative to an irrelevant discussion, but the difference was no longer significant one month later](relevant-discussion-immediate-recall-advantage-fades.md) — related
+- [The knowledge benefit of IVR simulation was significant immediately after the intervention but not at later follow-up, though the two did not differ significantly](ivr-knowledge-gains-attenuate-at-follow-up.md) — related
 - [Learning advantages of AI-assisted peer teaching persist at 3-month follow-up](ai-assisted-peer-teaching-retention-3-month.md) — related
 - [The AI-enhanced group showed significantly higher one-month knowledge retention than both comparison groups](ai-enhanced-higher-knowledge-retention.md) — related
 - [One month after the course, knowledge retention did not differ significantly between the AI-assisted and traditional-teaching groups](deepseek-assistant-no-retention-advantage-one-month.md) — related

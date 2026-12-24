@@ -13,7 +13,7 @@ generated:
 # Emotion Regulation
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 42 claims (19 for, 20 mixed, 3 against) · 43 studies (16 causal, 8 review, 7 quant-synthesis, 7 associational, 3 theoretical, 1 qualitative, 1 design), `q1`–`q4` · 13 of 43 report an effect size · 37 claims rest on one study
+> **Evidence** · 41 claims (18 for, 20 mixed, 3 against) · 42 studies (16 causal, 8 review, 7 quant-synthesis, 7 associational, 3 theoretical, 1 qualitative), `q1`–`q4` · 13 of 42 report an effect size · 36 claims rest on one study
 
 ## Description
 Emotion regulation in learning design refers to the deliberate integration of strategies and supports that help learners recognize and manage their emotional responses to academic demands. Drawing on Gross's process model, regulation can target the situation (choosing or modifying tasks), attention (redirecting focus), cognition (reappraising the meaning of stress), or response (calming techniques) ([Gross, 1998](https://doi.org/10.1037/1089-2680.2.3.271)). In instructional contexts, the designer's role is to build regulation opportunities into the learning environment rather than assuming learners arrive with these skills.
@@ -61,7 +61,6 @@ Emotions are not noise around learning — they shape attention, working memory 
 - [Brief teacher affirmation after a negative alert coincided with stabilization of one student's ongoing engagement structure and a momentary shift from confusion to reassurance](../claims/affective-reinforcement-stabilizes-engagement-structure.md) [~W]
 - [AI anxiety is negatively associated with emotion regulation among university students](../claims/ai-anxiety-negatively-associated-emotion-regulation.md) [~W]
 - [Micro-interventions work by targeting the cognitive appraisal sequence: altering primary appraisal of threat and bolstering secondary appraisal of coping resources](../claims/micro-intervention-targets-cognitive-appraisal-sequence.md) [+W]
-- [A regulation macro script structured collaboration to support socio-cognitive and socio-emotional monitoring among teacher-education students](../claims/regulation-macro-script-monitoring-support.md) [+W]
 - [Groups reacted to the large majority of monitoring events, but negative-valence monitoring of motivation or emotion received the lowest reaction rate](../claims/negative-motivation-emotion-monitoring-lowest-reaction-rate.md) [~W]
 - [SES moderated change in emotional/motivational regulation, with lower-SES children increasing and higher-SES children slightly decreasing](../claims/ses-moderates-emotional-motivational-regulation-change.md) [~W]
 - [Children tailor metacognitive strategy type to emotion: changing goals most for sadness, changing thoughts most for fear](../claims/children-tailor-metacognitive-strategy-type-to-emotion.md) [~W]

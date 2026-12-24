@@ -1,7 +1,7 @@
 ---
 type: claim
-title: At the end of first grade, children whose kindergarten entry was delayed demonstrated slightly higher reading knowledge and skills than those who started on time
-description: At the end of first grade, children whose kindergarten entry was delayed demonstrated slightly higher reading knowledge and skills than those who started on time
+title: "At the end of first grade, children whose kindergarten entry was delayed scored about the same in reading as children who started on time"
+description: "At the end of first grade, children whose kindergarten entry was delayed scored about the same in reading as children who started on time"
 id: delayed-entrants-slightly-higher-reading-first-grade
 status: review
 generated:
@@ -15,20 +15,20 @@ sources:
     resource: "https://www.mathematica.org/publications/the-early-reading-and-mathematics-achievement-of-children-who-repeated-kindergarten-or-who-began-school-a-year-late"
     title: "Malone, L. M.; West, J.; Denton Flanagan, K.; Park, J. (2006). The Early Reading and Mathematics Achievement of Children Who Repeated Kindergarten or Who Began School a Year Late. Washington, DC: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics. https://www.mathematica.org/publications/the-early-reading-and-mathematics-achievement-of-children-who-repeated-kindergarten-or-who-began-school-a-year-late"
     author: Malone, L. M.; West, J.; Denton Flanagan, K.; Park, J.
-    q: 3
+    q: 2
     i: "?"
     kind: associational
     rigour: "?"
 ---
 
-# At the end of first grade, children whose kindergarten entry was delayed demonstrated slightly higher reading knowledge and skills than those who started on time
+# At the end of first grade, children whose kindergarten entry was delayed scored about the same in reading as children who started on time
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r?` · `q3`
+> **Evidence** · 1 study · associational `r?` · `q2`
 > **Currency** · newest study 2006 · checked against its sources 2026-10-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Delayed entrants demonstrated slightly higher reading knowledge and skills at the end of first grade than on-time starters. [→ Malone 2006](#malone-2006)
+`q2 i?` Delayed entrants scored 0.27 points higher in reading than on-time starters at the end of first grade on a 0 to 92 scale, a difference smaller than its standard error (0.46). [→ Malone 2006](#malone-2006)
 
 ## Evidence
 
@@ -36,13 +36,14 @@ sources:
 
 Malone, L. M.; West, J.; Denton Flanagan, K.; Park, J. (2006). The Early Reading and Mathematics Achievement of Children Who Repeated Kindergarten or Who Began School a Year Late. Washington, DC: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics. https://www.mathematica.org/publications/the-early-reading-and-mathematics-achievement-of-children-who-repeated-kindergarten-or-who-began-school-a-year-late
 
-`q3 · i?` · `associational · r?`
+`q2 · i?` · `associational · r?`
 
-ECLS-K comparison of delayed-entry children with on-time starters on end-of-first-grade reading; the report states delayed entrants "demonstrated slightly higher reading knowledge and skills". The hedge slightly is retained; no effect size is printed.
+ECLS-K comparison of delayed-entry children with on-time starters on end-of-first-grade reading; the report states delayed entrants "demonstrated slightly higher reading knowledge and skills". The regression table gives that difference as 0.27 points on a 0 to 92 scale with a standard error of 0.46, after earlier achievement, age and family background are controlled, so it cannot be told apart from no difference. No standardized effect size is printed.
 
 > "At the end of first grade, children whose kindergarten entry was delayed demonstrated slightly higher reading knowledge and skills than those who started on time"
 
 ## Discussion
+Problems in the article itself, found on checking this page against it: The prose calls delayed entrants' reading 'slightly higher', but Table 3 prints B = 0.27, SE = 0.46. In the extracted tables every coefficient carries an asterisk, whatever its size, so the asterisks cannot be read as significance marks.
 
 ## Learner Variables
 - [Age and Developmental Stage](../learner-variables/age-and-developmental-stage.md) — predictor: learners who differ on it differ in outcomes

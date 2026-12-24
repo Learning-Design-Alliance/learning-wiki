@@ -43,7 +43,7 @@ Categorical moderator analysis (Table 6) testing whether each of ten analytical 
 > "while the average effect size of the TPR method, which the practitioners implemented by considering the students' learning pace, was Theme 10 (Implemented), 2.745 (1.762, 3.729), the average effect size of the studies that implemented this method without considering the students' learning speed was calculated  as Theme 10 (Non-implemented), 1.021 (0.652, 1.390)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The conclusion says class size was associated with success in the moderator analysis and meta-regression, contradicting the results section, which reports no significant relationship (p>.05).
 
 ## Related Claims
 - [Education level significantly moderates the effect of TPR on vocabulary learning, with larger effects in adult (university) samples than young learners](tpr-effect-education-level-moderator.md) — related

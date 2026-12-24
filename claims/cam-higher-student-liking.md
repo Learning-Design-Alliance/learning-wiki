@@ -42,7 +42,7 @@ Independent t-test on the 30-item students liking scale (Malhotra and Passi) wit
 > "the t-value is 18.74, which is significant at 0.01 level. It indicates that mean scores of student liking of CAM and TM groups differ significantly"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The effects are implausibly large for one month of teaching (F = 701.96 for concept understanding, t = 18.74 for liking with n = 228), and the article does not say how sections were allocated; one F is printed with df = 1/6904.07, the error sum of squares.
 
 ## Related Claims
 - [Concept attainment model instruction yields higher adjusted physics concept understanding scores than traditional method](cam-superior-physics-concept-understanding.md) — related

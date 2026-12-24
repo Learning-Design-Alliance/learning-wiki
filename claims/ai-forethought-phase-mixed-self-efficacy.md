@@ -50,5 +50,5 @@ The review's positive/negative analysis of the SRL phases across included studie
 - [Self-Efficacy](../learner-variables/self-efficacy.md) — outcome: instruction changes it
 
 ## Related Claims
-- [All AI applications and tools predominantly influence the performance phase of SRL, particularly by facilitating monitoring and control](ai-tools-predominantly-influence-performance-phase.md) — related
+- [AI tools for self-regulated learning in higher education most often support the performance phase, particularly monitoring and control, and few support all three phases](ai-tools-predominantly-influence-performance-phase.md) — related
 - [Students attributed initial passive reliance on GenAI to prompting paralysis and an authority bias compounded by low academic self-efficacy](prompting-paralysis-and-authority-bias.md) — a narrower finding that bears on this claim

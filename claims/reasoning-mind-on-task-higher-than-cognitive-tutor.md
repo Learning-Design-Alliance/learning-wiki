@@ -46,4 +46,4 @@ Comparison drawn in the results section of the QFO study, contrasting the study'
 
 ## Related Claims
 - [Students using Reasoning Mind were on-task 82% of observed time and in engaged concentration 71% of the time](reasoning-mind-high-engagement-qfo.md) — related
-- [Previously published work associates Genie 2 with high acceptance, test-score increases over business-as-usual, high time on task, and a positive affective profile](genie2-previously-published-outcomes.md) — related
+- [Genie 2 classrooms showed high time on task, with gains over usual teaching on a researcher-made test but little or none on the state test](genie2-previously-published-outcomes.md) — related

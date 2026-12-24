@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Mental practice shows no effect on movement duration, and feedback timing shows no significant effect on post-acquisition or retention performance
-description: Mental practice shows no effect on movement duration, and feedback timing shows no significant effect on post-acquisition or retention performance
+title: "Mental practice shows no effect on movement duration, and feedback timing shows no significant effect on post-acquisition or retention performance, though one small trial favoured terminal feedback on a transfer test"
+description: "Mental practice shows no effect on movement duration, and feedback timing shows no significant effect on post-acquisition or retention performance, though one small trial favoured terminal feedback on a transfer test"
 id: movement-duration-and-feedback-null-findings
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 3
 ---
 
-# Mental practice shows no effect on movement duration, and feedback timing shows no significant effect on post-acquisition or retention performance
+# Mental practice shows no effect on movement duration, and feedback timing shows no significant effect on post-acquisition or retention performance, though one small trial favoured terminal feedback on a transfer test
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r3` · `q2`
 > **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Mental practice had no effect on movement duration (pooled SMD 0.00, p: 0.98), and terminal versus concurrent feedback showed no significant difference on post-acquisition tests (SMD 0.01, p: 0.75) or delayed retention tests (SMD -0.35, p: 0.11). [→ Sattelmayer Martin 2016](#sattelmayer-martin-2016)
+`q2 i?` Mental practice had no effect on movement duration (pooled SMD 0.00, p: 0.98), and terminal versus concurrent feedback showed no significant difference on post-acquisition tests (four trials, p: 0.75) or delayed retention tests (three trials, SMD -0.35, p: 0.11). On a transfer test, one trial of 30 participants favoured terminal feedback (SMD 0.94, 95 % CI 0.18 to 1.70). [→ Sattelmayer Martin 2016](#sattelmayer-martin-2016)
 
 ## Evidence
 
@@ -37,12 +37,12 @@ Sattelmayer Martin, Elsig Simone, Hilfiker Roger, Baer Gillian. (2016). A system
 
 `q2 · i?` · `quant-synthesis · r3`
 
-Meta-analysis of four RCTs of mental practice on movement duration, 181 participants, post-acquisition tests. The pooled estimate was 0.00 SMD (95 % CI -0.29 to 0.30) and not statistically significant (p: 0.98), with low heterogeneity (I2: 0 %).
+The review pooled four RCTs of mental practice on movement duration (181 participants, post-acquisition tests) and four trials comparing terminal with concurrent feedback. For mental practice the pooled estimate was 0.00 SMD (95 % CI -0.29 to 0.30) and not statistically significant (p: 0.98), with low heterogeneity (I2: 0 %).
 
 > "In total 181 participants were analysed for this outcome. The pooled estimate was 0.00 SMD with a 95 % CI between -0.29 and 0.30. The result was statistically not significant (p: 0.98) and heterogeneity was low (I2: 0 %)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The feedback post-acquisition result is printed as SMD 0.01 with 95% CI -0.46 to 0.33; the point estimate is not at the centre of its interval (about -0.07), so it is probably a misprint.
 
 ## Related Claims
 - [Mental practice significantly improves procedural skill performance on post-acquisition tests in medical education (SMD 0.43)](mental-practice-improves-post-acquisition-procedural-performance.md) — related

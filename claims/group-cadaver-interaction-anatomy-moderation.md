@@ -47,4 +47,4 @@ In the cadaveric dissection LMM (fixed factors: group, rater, cadaver ID), the i
 ## Related Claims
 - [Novice trainees who trained on case-specific 3D-printed temporal bone models scored lower in subsequent cadaveric mastoidectomy than those who trained on generic-anatomy models](case-specific-3d-printed-training-lower-cadaver-transfer-novices.md) — related
 - [The case-specific model group outperformed the generic-anatomy group on the first 3D-printed training procedure, but scores were similar on the second procedure](first-training-procedure-advantage-case-specific-models.md) — related
-- [Correlation between training performance and cadaveric performance was non-significant and moderate in the case-specific group but very strong in the generic-anatomy group](training-cadaver-correlation-weaker-case-specific.md) — related
+- [Training scores tracked later cadaver performance very strongly for residents who trained on generic models, but not significantly for those on case-specific models](training-cadaver-correlation-weaker-case-specific.md) — related

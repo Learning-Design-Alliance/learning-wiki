@@ -39,7 +39,7 @@ The article's forward-looking recommendations for physics instructors: start by 
 
 ## Claims
 
-- [Framing EDI activities as coming from the broader physics community reduces student pushback](../claims/community-authority-framing-reduces-pushback.md) [+W]
+- [An instructor reports less student pushback after framing EDI activities as coming from the broader physics community](../claims/community-authority-framing-reduces-pushback.md) [+W]
 - [Weekly reflection essays in a sophomore physics course broaden students' conceptions of who does physics and what physicists do](../claims/reflection-essays-broaden-physics-identity.md) [+W]
 - [Adding the reflection essay assignment did not decrease the percentage of students choosing to major in physics](../claims/reflection-essays-no-decline-majors.md) [+W]
 - [A two-part unit on representation in STEM in Modern Physics for Engineers elicits largely positive student reactions](../claims/representation-unit-positive-reactions.md) [+W]

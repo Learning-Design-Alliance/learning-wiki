@@ -45,9 +45,9 @@ Log analysis of recommendation.requested events in the G4L classroom study: a re
 
 
 ## Related Claims
-- [In a classroom study of the G4L system, the Bayesian knowledge propagation algorithm demonstrated the highest knowledge gains, and log-data analysis revealed significant differences in self-regulated learning patterns between learners](bn-highest-knowledge-gains-g4l.md) — related
+- [University students using a Bayesian version of an adaptive tutor gained most on measured knowledge per unit, but groups started unequal and no test was reported](bn-highest-knowledge-gains-g4l.md) — related
 - [The integrated G4L approach combining graph-based modeling, database-driven tracking, and generative content creation successfully supported learner navigation and domain comprehension](g4l-integrated-approach-supports-navigation.md) — related
 - [Over-reliance on AI scaffolding risks learned helplessness, so focus should shift to fostering self-regulated AI interaction](ai-scaffolding-fading-learned-helplessness.md) — related
-- [In a self-selected survey, students favored delayed disclosure and agency, but 39.3% found the system too indirect and 42.9% reported repetition](staged-feedback-survey-perceptions.md) — related
+- [In a self-selected survey, most students said a staged-feedback system left design decisions to them and did not reveal too much too early, but 39.3% found it too indirect and 42.9% reported repetition](staged-feedback-survey-perceptions.md) — related
 - [Personalized learning systems and recommender algorithms support effective AI-powered collaborative learning through tailored content and peer matching](ai-personalization-recommenders-support-collaborative-learning.md) — reports the opposite
 - [In a case study of N = 3550 learners, network graph analysis of navigational sequences showed only 608 sequences were evidenced despite open-ended choice](network-analysis-3550-learners-608-sequences.md) — related

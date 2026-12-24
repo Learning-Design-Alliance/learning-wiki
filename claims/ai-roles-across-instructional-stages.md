@@ -9,13 +9,12 @@ generated:
   at: 2026-10-10
 evidence_strength: weak
 newest_evidence: 2026
-source_checked: 2026-12-23
 sources:
   - id: ciğerci-fm-and-uygun-n-2026
     resource: "https://doi.org/10.3389/fpsyg.2026.1741116"
     title: "Ciğerci FM and Uygun N (2026). Evaluation of primary school teachers' use and perceptions of artificial intelligence in primary school mathematics instruction: a mixed-methods study. Front. Psychol. 17:1741116. https://doi.org/10.3389/fpsyg.2026.1741116"
     author: Ciğerci FM and Uygun N
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 2
@@ -24,11 +23,11 @@ sources:
 # Trained teachers position AI as supportive across instructional stages: planning, lesson introduction, implementation, assessment and feedback, and out-of-class learning
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · qualitative `r2` · `q2`
-> **Currency** · newest study 2026 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
+> **Evidence** · 1 study · qualitative `r2` · `q1`
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Teachers described AI as a practical aid for structuring lessons and tailoring content to learner profiles during planning, and reported uses in attention-grabbing introductions, teaching-learning processes, reinforcement, assessment and feedback, and out-of-class support. [→ Ciğerci FM and Uygun N 2026](#cigerci-fm-and-uygun-n-2026)
+`q1 i?` Teachers described AI as a practical aid for structuring lessons and tailoring content to learner profiles during planning, and reported uses in attention-grabbing introductions, teaching-learning processes, reinforcement, assessment and feedback, and out-of-class support. [→ Ciğerci FM and Uygun N 2026](#cigerci-fm-and-uygun-n-2026)
 
 ## Evidence
 
@@ -36,7 +35,7 @@ sources:
 
 Ciğerci FM and Uygun N (2026). Evaluation of primary school teachers' use and perceptions of artificial intelligence in primary school mathematics instruction: a mixed-methods study. Front. Psychol. 17:1741116. https://doi.org/10.3389/fpsyg.2026.1741116
 
-`q2 · i?` · `qualitative · r2`
+`q1 · i?` · `qualitative · r2`
 
 Phenomenological qualitative phase: thematic analysis of semi-structured Zoom interviews with 10 purposively sampled trained teachers, organized into themes covering planning, lesson introduction, implementation, assessment and feedback, and out-of-class learning.
 

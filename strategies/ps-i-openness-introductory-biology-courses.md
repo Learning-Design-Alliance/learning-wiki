@@ -42,7 +42,7 @@ Based on Experiment 1, the article recommends that instructors of introductory b
 ## Claims
 
 - [For introductory biology students with low topic-specific prior knowledge, problem-solving-first (PS-I) outperformed instruction-first (I-PS) on a near-transfer test](../claims/ps-i-beats-i-ps-near-transfer-low-prior-knowledge.md) [+W]
-- [In Experiment 1, I-PS students solved the initial problem better but PS-I students learned more from the subsequent instructional video](../claims/exp1-process-measures-problem-solving-and-quiz.md) [+W]
+- [In Experiment 1, I-PS students solved the initial problem better, but PS-I students scored higher on the quizzes embedded in the instructional video](../claims/exp1-process-measures-problem-solving-and-quiz.md) [+W]
 - [In Experiment 2, I-PS students outperformed PS-I students on problem-solving, idea generation, and embedded video quizzes](../claims/exp2-process-measures-problem-solving-and-quiz.md) [-W]
 - [For biochemistry students with relatively higher topic-specific prior knowledge, instruction-first (I-PS) outperformed problem-solving-first (PS-I) on a near-transfer test](../claims/i-ps-beats-ps-i-near-transfer-higher-prior-knowledge.md) [-W]
 - [Neither instructional sequence produced significant far-transfer effects in either experiment](../claims/no-significant-far-transfer-effect-either-sequence.md) [~W]

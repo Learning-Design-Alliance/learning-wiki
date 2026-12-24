@@ -45,5 +45,5 @@ Secondary component-level analyses of the RCT using the PTM5 subscales (Fluency 
 
 
 ## Related Claims
-- [Repeated measures ANOVA shows significant time-of-testing effect and significant time-by-group interaction on word-problem scores](time-by-group-interaction-problem-solving-plan.md) — reports the opposite
+- [In six sixth-grade classes, how word-problem scores changed from a first to a second test depended on gender combined with whether the test with a printed problem-solving plan came first or second](time-by-group-interaction-problem-solving-plan.md) — reports the opposite
 - [SRL interventions in a four-week online mathematics preparation course did not significantly change the mathematics overall score (interaction marginal), while the mathematics focus score on self-chosen chapters showed a statistically significant group by time interaction](srl-interventions-math-overall-score-marginal-focus-score-significant-online-prep-course.md) — related

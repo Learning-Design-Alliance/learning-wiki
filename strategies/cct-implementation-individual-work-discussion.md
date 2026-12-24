@@ -17,7 +17,7 @@ sources:
 # Implement conceptual change texts with individual work, teacher-as-guide questioning, and accompanying classroom discussion
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (4 for, 1 mixed) · 6 studies (4 causal, 1 quant-synthesis, 1 review), `q2`–`q4` · 1 of 6 report an effect size · 3 claims rest on one study
+> **Evidence** · 5 claims (4 for, 1 mixed) · 6 studies (4 causal, 1 quant-synthesis, 1 review), `q1`–`q4` · 1 of 6 report an effect size · 3 claims rest on one study
 
 ## Description
 The article recommends that researchers "comply with the four conditions stated by Posner et al. [5] in order to make these conceptual change texts effective teaching tools", and that because some students may have difficulty understanding what they read, "the use of the material should definitely accompany classroom discussions". In the implemented procedure, students studied worksheets individually, a volunteer read the text aloud, the video was watched, and the researcher guided students to find right answers themselves rather than correcting mistakes directly.

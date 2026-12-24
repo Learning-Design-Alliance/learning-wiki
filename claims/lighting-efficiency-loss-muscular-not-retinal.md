@@ -46,6 +46,6 @@ Supplementary physiological tests accompanying the acuity-sustain program. The r
 
 ## Related Claims
 - [Across all conditions tested, a lighting condition's tendency to cause loss of visual efficiency correlates closely with its tendency to produce ocular discomfort](efficiency-loss-discomfort-correlate.md) — related
-- [When light is well distributed and diffuse with no extremes of surface brightness, the eye is practically independent of illumination intensity within ordinary lighting ranges](good-distribution-eye-independent-of-intensity.md) — related
+- [In laboratory tests published in 1917, when light was well distributed and diffuse with no extremes of surface brightness, the power to sustain clear seeing was practically independent of illumination intensity within ordinary lighting ranges](good-distribution-eye-independent-of-intensity.md) — related
 - [Indirect systems and semi-indirect systems with high-density reflectors produced the best results for sustaining clear seeing among the artificial lighting systems tested](indirect-and-high-density-best-results.md) — related
 - [Extremes of surface brightness in the field of vision are the most important causes of eye discomfort and loss of efficiency in contemporary lighting systems](surface-brightness-extremes-main-cause.md) — related

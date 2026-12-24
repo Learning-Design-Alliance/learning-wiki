@@ -12,7 +12,7 @@ newest_evidence: 2014
 sources:
   - id: mehregan-2014
     resource: "https://doi.org/10.22492/ijll.1.1.03"
-    title: "Masoumeh Mehregan. (2014). Game-Based Tasks for Foreign Language Instruction: Perspectives on Young Learners' Vocabulary Acquisition. The IAFOR Journal of Language Learning. https://iafor.org/journal [doi:10.22492/ijll.1.1.03](https://doi.org/10.22492/ijll.1.1.03)"
+    title: "Masoumeh Mehregan. (2014). Game-Based Tasks for Foreign Language Instruction: Perspectives on Young Learners' Vocabulary Acquisition. The IAFOR Journal of Language Learning. https://eric.ed.gov/?id=EJ1167233 [doi:10.22492/ijll.1.1.03](https://doi.org/10.22492/ijll.1.1.03)"
     author: Masoumeh Mehregan
     q: 2
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Mehregan 2014
 
-Masoumeh Mehregan. (2014). Game-Based Tasks for Foreign Language Instruction: Perspectives on Young Learners' Vocabulary Acquisition. The IAFOR Journal of Language Learning. https://iafor.org/journal [doi:10.22492/ijll.1.1.03](https://doi.org/10.22492/ijll.1.1.03)
+Masoumeh Mehregan. (2014). Game-Based Tasks for Foreign Language Instruction: Perspectives on Young Learners' Vocabulary Acquisition. The IAFOR Journal of Language Learning. https://eric.ed.gov/?id=EJ1167233 [doi:10.22492/ijll.1.1.03](https://doi.org/10.22492/ijll.1.1.03)
 
 `q2 · i?` · `causal · r1`
 
@@ -46,4 +46,4 @@ Psychometric check of the KET-based vocabulary pretest used to homogenize the 40
 
 ## Related Claims
 - [Meta-analytic average Cronbach's Alpha of domain-specific knowledge tests is 0.85 with expected item intercorrelation of 0.22](meta-analytic-alpha-knowledge-tests-085.md) — a broader claim this one bears on
-- [Alpha of knowledge tests is higher for language and mathematics than for science and social sciences/humanities](knowledge-test-alpha-domain-differences.md) — related
+- [Alpha of knowledge tests is higher for language than for science, and higher for language and mathematics than for social sciences and humanities](knowledge-test-alpha-domain-differences.md) — related

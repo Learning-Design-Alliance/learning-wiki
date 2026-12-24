@@ -47,5 +47,5 @@ Retention measures MCQR and SCQR administered an average of nine months later; T
 ## Related Claims
 - [No significant difference in deterioration-detection clinical reasoning between serious-game and traditional teaching groups persists one month after training](sg-vs-tt-no-one-month-sct-difference.md) — related
 - [The second simulation week improved acquisition of new knowledge and clinical reasoning (MCQ4 and SCQ4)](cleims-year4-knowledge-reasoning-gains.md) — reports the opposite
-- [Clinical virtual simulation improves nursing students' knowledge retention and clinical reasoning immediately after a lesson and 2 months later](cvs-improves-knowledge-retention-nursing.md) — reports the opposite
+- [Clinical virtual simulation improves nursing students' scores on a knowledge and clinical reasoning test more than low-fidelity simulation, immediately after a lesson and 2 months later](cvs-improves-knowledge-retention-nursing.md) — reports the opposite
 - [Improved prescribing performance was retained at nine months (78% vs 70%)](cleims-prescribing-retention-nine-months.md) — related

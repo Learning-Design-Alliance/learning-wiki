@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The read-note-and-discuss task type ranked highest, followed by read-and-discuss, with read-and-think and read-and-write equal
-description: The read-note-and-discuss task type ranked highest, followed by read-and-discuss, with read-and-think and read-and-write equal
+title: "Within one task-based reading class, students scored highest on read-note-and-discuss tasks and, by the printed mean differences, lowest on read-and-discuss tasks"
+description: "Within one task-based reading class, students scored highest on read-note-and-discuss tasks and, by the printed mean differences, lowest on read-and-discuss tasks"
 id: read-note-discuss-task-type-highest-reading-performance
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.5539/elt.v10n11p119"
     title: "Mozhgan Madhkhan & Seyed Mojtaba Mousavi. (2017). The Effect of Implimentation of TBLT in Reading Comprehension Classes of Iranian EFL Learners. English Language Teaching, 10(11). https://doi.org/10.5539/elt.v10n11p119"
     author: "Mozhgan Madhkhan & Seyed Mojtaba Mousavi"
-    q: 3
+    q: 1
     i: "?"
     kind: causal
     rigour: 2
 ---
 
-# The read-note-and-discuss task type ranked highest, followed by read-and-discuss, with read-and-think and read-and-write equal
+# Within one task-based reading class, students scored highest on read-note-and-discuss tasks and, by the printed mean differences, lowest on read-and-discuss tasks
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3`
+> **Evidence** · 1 study · causal `r2` · `q1`
 > **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` TUKEY comparisons ranked the task types Task 2 > Task 3 > Task 1 = Task 4, with Task 2 (read, note and discuss) showing the largest mean differences against the other types. [→ Mozhgan Madhkhan & Seyed Mojtaba Mousavi 2017](#mozhgan-madhkhan-seyed-mojtaba-mousavi-2017)
+`q1 i?` Task 2 (read, note and discuss) scored significantly higher than each other type; Task 1 (read and think) and Task 4 (read and write) did not differ, and Task 3 (read and discuss) scored significantly lower than all the others. [→ Mozhgan Madhkhan & Seyed Mojtaba Mousavi 2017](#mozhgan-madhkhan-seyed-mojtaba-mousavi-2017)
 
 ## Evidence
 
@@ -35,14 +35,14 @@ sources:
 
 Mozhgan Madhkhan & Seyed Mojtaba Mousavi. (2017). The Effect of Implimentation of TBLT in Reading Comprehension Classes of Iranian EFL Learners. English Language Teaching, 10(11). https://doi.org/10.5539/elt.v10n11p119
 
-`q3 · i?` · `causal · r2`
+`q1 · i?` · `causal · r2`
 
-Follow-up TUKEY test on the experimental group's four task-type score sets (Table 3). Mean differences include 2.49000 (Task 2 vs Task 3, Sig. .000) and 1.23000 (Task 2 vs Task 1, Sig. .000); Task 1 vs Task 4 was not significant (Sig. .570). No effect size printed.
+Follow-up TUKEY test on the experimental group's four task-type score sets (Table 3). Mean differences include 2.49000 (Task 2 vs Task 3, Sig. .000) and 1.23000 (Task 2 vs Task 1, Sig. .000); Task 1 vs Task 4 was not significant (Sig. .570). The authors' text places Task 3 second, but the table shows it 1.26 below Task 1 and 1.62 below Task 4. The scores are the instructor's marks for the tasks themselves, not a common reading test, and no effect size is printed.
 
 > "Based on the results of the TUKEY test, four task types investigated in this study can be ranked as following: Task 2  Task 3  Task 1 = Task 4  This means that task type 2 had the highest impact on reading performance of the experimental group."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The text ranks read-and-discuss second, but Table 3 shows it significantly lowest; 70 learners are reported but the t-test (df = 48) and ANOVA (df = 96) imply 50 and 25 per group.
 
 ## Related Claims
 - [Scheffe post-hoc comparisons ranked concept mapping highest, followed by cooperative learning, then conventional teaching, with all pairwise differences significant](scheffe-posthoc-concept-mapping-highest-trigonometry.md) — related

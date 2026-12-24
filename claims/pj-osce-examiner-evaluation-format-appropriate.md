@@ -48,5 +48,4 @@ Anonymous voluntary online questionnaire completed by examiners after the PJ-OSC
 - [A large-scale summative PJ-OSCE can be successfully developed and delivered within a German model curriculum context.](large-scale-summative-pj-osce-feasible-german-model-curriculum.md) — related
 - [OSCE appears to be an appropriate examination format little influenced by external factors such as examiner background or time of day](osce-appropriate-format-little-influenced-by-external-factors.md) — related
 - [Pilot OSCEs proved feasible despite high staffing demands and were favourable for student learning.](pj-osce-pilots-feasible-despite-staffing-demands.md) — related
-- [The high overall pass rate of 97.1% may limit the discriminatory power of the PJ-OSCE in its current form.](pj-osce-high-pass-rate-limits-discriminatory-power.md) — related
 - [Students rated the PJ-OSCE favourably, with 41.0% reporting substantial learning gains.](pj-osce-student-evaluation-learning-gains.md) — related

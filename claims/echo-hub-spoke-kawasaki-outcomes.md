@@ -65,8 +65,8 @@ Observational service-outcome data from the same hub-and-spoke program, where th
 
 ## Related Claims
 - [ECHO session attendance is variable, higher among prescribers than non-prescribers, with time demands and clinic leadership support as reported barriers](echo-attendance-prescribers-barriers.md) — related
-- [ECHO case-based sessions led most responding physicians to report new learning and many case presenters to change patient care plans](echo-case-learning-care-plan-changes.md) — related
+- [In post-session surveys, 85% of responses from physicians in ECHO case-based sessions on opioid use disorder reported new learning, and 77% of responses about a presented case reported a changed care plan](echo-case-learning-care-plan-changes.md) — related
 - [The evidence that ECHO improves physician preparedness for OUD rests almost entirely on self-report, so actual preparedness gains remain untested](echo-oud-evidence-self-report-limitation.md) — a broader claim this one bears on
 - [OUD-focused ECHO programs are associated with more buprenorphine-waivered and prescribing physicians](echo-oud-buprenorphine-waiver-increases.md) — related
 - [Project ECHO participation is associated with increased self-reported knowledge and self-efficacy for treating opioid use disorder](echo-oud-self-reported-knowledge-self-efficacy-gains.md) — related
-- [Peer support strategies yield participant benefits including reduced isolation, improved teaching behaviours, and unexpected learning for observers, but student learning outcomes are rarely reported](peer-support-participant-benefits-student-outcomes-rare.md) — related
+- [Papers on peer support for clinical teachers report reduced isolation, changes in teaching behaviour and unexpected learning for observers, but rarely report student learning outcomes](peer-support-participant-benefits-student-outcomes-rare.md) — related

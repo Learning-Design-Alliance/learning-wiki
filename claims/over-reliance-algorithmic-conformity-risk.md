@@ -66,7 +66,7 @@ Usage-log and reflection-journal analysis in the same qualitative corpus; the 18
 ## Related Claims
 - [GenAI-enhanced instruction is associated with substantially greater legal reasoning gains than traditional instruction in property law, though the effect size warrants cautious interpretation](genai-instruction-greater-legal-reasoning-gains.md) — related
 - [Sequencing independent task engagement before LLM consultation is associated with stronger student outputs](independent-work-before-llm-stronger-outputs.md) — related
-- [The article reports observational patterns that AI assistance can improve short-term performance while reducing cognitive engagement and independent capability](ai-assistance-performance-without-internalization.md) — a broader claim this one bears on
+- [A conceptual paper argues that AI assistance can improve short-term performance while reducing cognitive engagement, without matching gains in independent capability](ai-assistance-performance-without-internalization.md) — a broader claim this one bears on
 - [Process mining shows the ChatGPT group's revision loop centred on consulting ChatGPT, while the human-expert group strengthened connections between revising and reading, orientation and evaluation](chatgpt-process-map-loop-metacognitive-disengagement.md) — related
 - [GenAI use collapses SRL cycle transitions, with metacognitive activity restructuring around the tool](genai-collapses-srl-cycle-transitions.md) — related
 - [Merely having access to AI advice nearly eliminates people's willingness to suspend judgment under uncertainty, even when the advice is wrong](ai-access-nearly-eliminates-judgment-suspension.md) — related

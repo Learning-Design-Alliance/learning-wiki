@@ -17,7 +17,7 @@ sources:
 # Use hands-on unplugged simulations (Glo Germ and contact-network cards) to connect BFS to virus transmission and contact tracing
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 design), `q2` · 1 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · 3 claims (3 for) · 1 study (1 design), `q1` · 1 of 1 report an effect size · 3 claims rest on one study
 
 ## Description
 The curriculum extended BFS learning into science instruction through unplugged activities. In the "Glo Germ" simulation, "a small amount of fluorescent powder was placed on a student's hands to represent an infectious agent", spreading through contact and revealed under UV light. A card-based task then modeled the class as a contact network, with green and red dot markers indicating infection states and students discussing infection likelihood in terms of network distance between individuals.
@@ -39,7 +39,7 @@ The curriculum extended BFS learning into science instruction through unplugged 
 
 ## Claims
 
-- [Middle school students showed a statistically significant pre-to-post improvement on a five-item BFS knowledge assessment after the I-SAIL activities, with a moderate within-subject effect size](../claims/bfs-curriculum-significant-pre-post-gains.md) [+M]
+- [Middle school students showed a statistically significant pre-to-post improvement on a five-item BFS knowledge assessment after the I-SAIL activities, with a moderate within-subject effect size](../claims/bfs-curriculum-significant-pre-post-gains.md) [+W]
 - [The co-designing teacher reported that the BFS module fit well within the health science unit and supported both science and AI learning outcomes](../claims/teacher-interview-curriculum-fit.md) [+W]
 - [Most students could find the correct shortest path on an unplugged paper worksheet, but their written traces often omitted intermediate steps of the BFS procedure](../claims/worksheet-correct-path-incomplete-traces.md) [+W]
 

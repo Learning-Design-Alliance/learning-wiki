@@ -45,7 +45,7 @@ Follow-up competency assessments within the randomized trial, measured with the 
 
 
 ## Related Claims
-- [Blended learning remains more cost-effective to operate only up to staffing levels 20% higher than face-to-face delivery](bl-cost-effective-up-to-20-percent-higher-staffing.md) — related
+- [In a cost model of an evidence-based medicine course, blended learning stayed more cost-effective to run than face-to-face teaching with 20% more staff time but not with 50% more, and only if the trial's slightly higher blended scores hold](bl-cost-effective-up-to-20-percent-higher-staffing.md) — related
 - [Blended learning is no more effective than didactic learning at increasing medical students' EBM competency as measured by the Berlin Questionnaire](bl-vs-dl-no-competency-difference-berlin.md) — related
 - [Blended learning delivery of EBM training is 24% more cost-effective to operate than face-to-face delivery, excluding transition costs](bl-ebm-24-percent-more-cost-effective-than-f2f.md) — related
 - [The type of EBM knowledge test used substantially changes the estimated level of EBM knowledge in the same medical students](ebm-test-choice-affects-knowledge-estimation.md) — related

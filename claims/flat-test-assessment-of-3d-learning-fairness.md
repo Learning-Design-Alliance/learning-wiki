@@ -45,4 +45,4 @@ The authors' own reflective concern, stated in the section on potential concerns
 
 
 ## Related Claims
-- [Post-interviews with props and embodiment revealed understanding of macro–micro particle changes that the multiple-choice post-test did not capture.](step-interview-surfaces-micro-micro-understanding.md) — related
+- [First- and second-graders showed understanding of particle behavior in interviews with props and gestures that the two hardest multiple-choice items did not capture](step-interview-surfaces-micro-micro-understanding.md) — related

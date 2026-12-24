@@ -47,4 +47,4 @@ Post-survey ratings on a 1-5 usefulness scale from SP12 (N=35) and FA12 (N=29) s
 ## Related Claims
 - [FA12 students equally preferred occasional in-class tutorials and optional weekly sessions, and preferred both over a weekly class dedicated only to tutorials](student-preference-tutorial-implementation-formats.md) — related
 - [Utility ratings exceeded enjoyment ratings for every course element, but significantly only for textbook and homework](utility-exceeds-enjoyment-ratings.md) — related
-- [Many students wanted Lecture-Tutorial answers provided, and instructors reported less resistance after adding explicit post-tutorial debriefing](lecture-tutorial-answer-verification-resistance.md) — related
+- [About a third of students in one astronomy course wanted Lecture-Tutorial answers provided, and instructors reported less resistance after presenting the follow-up clicker questions as an explicit debrief](lecture-tutorial-answer-verification-resistance.md) — related

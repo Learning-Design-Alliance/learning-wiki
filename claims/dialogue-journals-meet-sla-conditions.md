@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Dialogue journals inherently meet conditions deemed necessary for second language acquisition
-description: Dialogue journals inherently meet conditions deemed necessary for second language acquisition
+title: "Dialogue journals are argued to meet many of the conditions considered necessary for second language acquisition"
+description: "Dialogue journals are argued to meet many of the conditions considered necessary for second language acquisition"
 id: dialogue-journals-meet-sla-conditions
 status: review
 generated:
@@ -21,7 +21,7 @@ sources:
     rigour: 2
 ---
 
-# Dialogue journals inherently meet conditions deemed necessary for second language acquisition
+# Dialogue journals are argued to meet many of the conditions considered necessary for second language acquisition
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r2` · `q1`
@@ -29,7 +29,7 @@ sources:
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on a source with no registered publication record (a web page, book or unpublished report). It is kept because 4 design pages cite it; treat it as a lead to check, not an established finding.
 
 ## Subclaims
-`q1 i?` Dialogue journals provide meaningful communication, comprehensible input, output opportunities, and interaction, conditions researchers identify as necessary for second language acquisition. [→ Kimberly Miller Linnell 2010](#kimberly-miller-linnell-2010)
+`q1 i?` The author argues that dialogue journals provide meaningful communication, comprehensible input, output opportunities, and interaction, conditions researchers identify as necessary for second language acquisition. [→ Kimberly Miller Linnell 2010](#kimberly-miller-linnell-2010)
 
 ## Evidence
 

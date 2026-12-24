@@ -46,7 +46,6 @@ Randomized controlled trial of 41 pediatric residents (21 intervention, 20 contr
 
 ## Related Claims
 - [Residents perceived preceptorship positively, reporting more structured learning and gains in knowledge, skills, and motivation](preceptorship-positive-resident-perceptions-structured-learning.md) — related
-- [The pediatric SCT instrument with aggregate scoring showed good-to-excellent inter-rater reliability and acceptable internal consistency](sct-aggregate-scoring-reliability-pediatric-topics.md) — related
-- [Preceptorship implementation was suboptimal: most sessions were short and fewer than two meetings per week](preceptorship-suboptimal-implementation-short-infrequent-sessions.md) — related
+- [In a preceptorship trial, most residents met their preceptor less than the planned twice a week, and over a third reported sessions shorter than 30 minutes](preceptorship-suboptimal-implementation-short-infrequent-sessions.md) — related
 - [The main barrier to preceptorship was limited time and irregular preceptor schedules, reported by 71.4% of participants](preceptorship-barrier-limited-time-irregular-schedules.md) — related
 - [After their rotation, 42% of RITBE interns were interested in specialising in pediatric hematology-oncology, against 8% of controls interested in general pediatrics, the field of their own rotation](ritbe-higher-subspecialty-interest.md) — related

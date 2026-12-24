@@ -46,4 +46,4 @@ Optional single-survey perception data collected at the tutor level among TOT le
 
 ## Related Claims
 - [GPT-4o-mini natural language feedback was overwhelmingly helpful and never harmful in quality annotation](nl-feedback-quality-92-percent-helpful.md) — related
-- [Students engaged deeply with LLM feedback, with coded evidence of reflection, rebuttal, and acceptance in the large majority of responses](deep-engagement-llm-feedback-reflection-rebuttal-acceptance.md) — related
+- [When an assignment required students to respond to an LLM's critique of their argument, most responses showed reflection, rebuttal and acceptance of the feedback](deep-engagement-llm-feedback-reflection-rebuttal-acceptance.md) — related

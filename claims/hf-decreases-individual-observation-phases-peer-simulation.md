@@ -47,7 +47,7 @@ Observational‐comparative study; paired t‐tests compared each phase with Con
 ## Related Claims
 - [Heart rate increases significantly during the peer‐learning simulation phases relative to baseline rest periods in both scenes](heart-rate-increases-during-peer-simulation-phases.md) — related
 - [Repeated individual patient observations progressively lower parasympathetic activity within each simulation scene](repeated-observation-lowers-hf-peer-simulation.md) — related
-- [Parasympathetic activity shows no change with repetition during peer‐discussion phases of the simulation](no-hf-change-repeated-peer-discussion.md) — related
+- [In a nursing simulation, students' parasympathetic activity fell from the first to the second individual patient observation but did not change between repeated peer discussions](no-hf-change-repeated-peer-discussion.md) — related
 - [The LF/HF heart rate variability ratio increases significantly when surgeons perform or train under stressful situations](lf-hf-ratio-increases-under-surgical-stress.md) — a broader claim this one bears on
 - [Parasympathetic stress relief marker (HF) is significantly lower in peer simulation than individual simulation during the first patient assessment](peer-simulation-hf-decreased-patient-assessment.md) — related
 - [Sympathetic stress marker (LF/HF) is significantly higher in peer simulation than individual simulation during the first patient assessment](peer-simulation-lfhf-increased-patient-assessment.md) — related

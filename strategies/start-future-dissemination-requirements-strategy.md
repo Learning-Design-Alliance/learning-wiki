@@ -45,7 +45,7 @@ Drawing on their evaluation, the authors recommend that "Future dissemination re
 - [In three areas where attendees had trained colleagues no carers received START, with set-up time, staffing shortfalls and competing service priorities cited as barriers](../claims/start-implementation-barriers-time-and-resources.md) [+W]
 - [Qualitative interviews identified team buy-in, colleagues' existing skills, policy drivers and free resources as facilitators of START implementation](../claims/start-implementation-facilitators-qualitative-themes.md) [+W]
 - [Some services delivered a modified, group-based variant of START despite no evidence for that format, and fidelity was not measured after training](../claims/start-modified-group-delivery-fidelity-unmeasured.md) [~W]
-- [Train-the-trainer workshops reached 134 clinical psychologists and 39 admiral nurses, and survey respondents cascaded START to 75 staff and 136 carers](../claims/start-train-the-trainer-cascade-reach.md) [+W]
+- [After train-the-trainer workshops in START for 173 clinicians, 40 answered the one-year follow-up survey and 16 of them had trained colleagues](../claims/start-train-the-trainer-cascade-reach.md) [+W]
 
 ## Related Strategies
 

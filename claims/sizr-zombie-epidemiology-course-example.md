@@ -12,7 +12,7 @@ newest_evidence: 2022
 sources:
   - id: joshua-g-schreibeis-2022
     resource: "https://doi.org/10.48550/arXiv.2204.12911"
-    title: "Joshua G. Schreibeis, Olivia M. Merideth, and Gavin A. Buxton. (2022). Using Glowscript to Teach Numerical Modeling in Undergraduate Biology Education. Originally published 2020. [doi:10.48550/arXiv.2204.12911](https://doi.org/10.48550/arXiv.2204.12911)"
+    title: "Joshua G. Schreibeis, Olivia M. Merideth, and Gavin A. Buxton. (2022). Using Glowscript to Teach Numerical Modeling in Undergraduate Biology Education. [doi:10.48550/arXiv.2204.12911](https://doi.org/10.48550/arXiv.2204.12911)"
     author: Joshua G. Schreibeis, Olivia M. Merideth, and Gavin A. Buxton
     q: 1
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Joshua G. Schreibeis 2022
 
-Joshua G. Schreibeis, Olivia M. Merideth, and Gavin A. Buxton. (2022). Using Glowscript to Teach Numerical Modeling in Undergraduate Biology Education. Originally published 2020. [doi:10.48550/arXiv.2204.12911](https://doi.org/10.48550/arXiv.2204.12911)
+Joshua G. Schreibeis, Olivia M. Merideth, and Gavin A. Buxton. (2022). Using Glowscript to Teach Numerical Modeling in Undergraduate Biology Education. [doi:10.48550/arXiv.2204.12911](https://doi.org/10.48550/arXiv.2204.12911)
 
 `q1 · i?` · `design · r1`
 

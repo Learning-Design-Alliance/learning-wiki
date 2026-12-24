@@ -51,6 +51,6 @@ Survey of 47 third-year medical students using a 20-item Likert questionnaire (C
 - [Student perceptions of the GPT companion do not differ significantly by gender, academic background, or GPA](no-perception-differences-gender-stream-gpa-gpt-companion.md) — related
 - [Over half of students used the GPT companion multiple times per week, mainly for understanding difficult topics, exam preparation, and formative quizzes](frequent-gpt-companion-usage-patterns-medical-students.md) — related
 - [Higher GPT usage frequency is associated with more positive student perceptions, with significant differences between high and low usage groups](usage-frequency-associated-with-positive-perceptions-gpt-companion.md) — related
-- [Summative academic performance in the AI-supported Reproduction module does not significantly differ from traditionally taught modules](no-significant-summative-performance-difference-ai-module.md) — related
+- [In one cohort of 47 medical students, final grades in a module with an AI tutor did not differ significantly from the same students' grades in two traditionally taught modules](no-significant-summative-performance-difference-ai-module.md) — related
 - [Students perceived the journal club skills as useful for future careers and reported high satisfaction and willingness to recommend the activity](journal-club-perceptions-satisfaction-future-use.md) — related
 - [University students rated GPT-generated programming hints positively, though a minority found them not useful](gpt-hints-rated-useful-programming.md) — related

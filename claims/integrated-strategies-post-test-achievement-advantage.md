@@ -47,7 +47,7 @@ Problems in the article itself, found on checking this page against it: Printed 
 
 ## Related Claims
 - [The experimental group's average achievement enhancement (28.14 points) exceeded the control group's (19.27 points) despite a lower pre-test mean](cta-module-greater-score-enhancement.md) — related
-- [Prospective teachers taught with CCCT outperformed a lecture-based control group on academic achievement (g = 0.839)](ccct-outperformed-lecture-achievement.md) — related
+- [Prospective teachers in a department taught with CCCT scored higher on a curriculum-development test than those in another department taught by lecture (g = 0.839)](ccct-outperformed-lecture-achievement.md) — related
 - [Blackboard-based instruction was more effective than traditional instruction in improving post-test achievement, with the experimental group outperforming the control group](blackboard-outperformed-traditional-instruction-posttest.md) — related
 - [SS2 students taught set theory with prior presentation of behavioural objectives scored significantly higher on the Mathematics Academic Performance Test than control students taught without them](behavioural-objectives-prior-presentation-improve-mathematics-performance.md) — related
 - [Grade 10 learners taught financial mathematics with a group approach significantly outperformed learners taught with conventional non-group instruction](group-approach-outperforms-non-group-grade10-financial-maths.md) — related

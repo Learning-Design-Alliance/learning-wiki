@@ -17,7 +17,7 @@ sources:
 # Structure group work to facilitate collaborative discussions and help-seeking behaviors among peers, particularly for low self-efficacy students
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 associational), `q3` · 1 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 associational), `q1` · 1 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 The authors recommend designing collaborative group work so that peer discussion and help-seeking occur, because their data show peer help was the experience most reported by students with lower initial self-efficacy. As they state, "structuring group work to facilitate collaborative discussions and help-seeking behaviors among peers may be particularly beneficial for building self-efficacy in low self-efficacy students." In their courses, groups of three to five students met weekly on quantitative assignments with instructors and teaching assistants circulating to answer questions.

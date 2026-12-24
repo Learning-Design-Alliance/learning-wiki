@@ -53,7 +53,7 @@ Finding from the J48 decision tree analysis of ASSISTments Skill Builder log dat
 
 - [Letting learners pace instruction helped on complex material in one experiment, while learner control in general showed almost no effect across 18 studies](learner-paced-beats-system-paced-complex-material.md) — the general claim this finding bears on, with the studies behind it
 - [A warning message about potential AI mistakes increases seventh-graders' hint requests in a math intelligent tutoring system](ai-fallibility-warning-increases-help-seeking.md) — related
-- [Undergraduate computing students report help-seeking avoidance and anxiety, with 62.5% sometimes avoiding asking for help even when needed and 75% reporting anxiety when not understanding a topic](students-avoid-help-seeking-despite-need.md) — related
+- [In a survey of 15 undergraduate computing students, most said they sometimes avoid asking for help even when they need it, and most reported anxiety when they do not understand a topic](students-avoid-help-seeking-despite-need.md) — related
 - [Most students (87.6%) prefer attempting to solve problems independently before seeking support, managing uncertainty privately before engaging formal support](students-prefer-independent-problem-solving-first.md) — related
 - [Mindful-condition students completed fewer problem-solving steps and requested fewer hints per step than Cognitive-condition students](mindful-condition-fewer-steps-hints.md) — related
 - [Children give more disempowering help (right answers) to peers portrayed as incompetent and more empowering help (hints) to competent peers](children-disempowering-help-incompetent-peers.md) — related
@@ -62,7 +62,7 @@ Finding from the J48 decision tree analysis of ASSISTments Skill Builder log dat
 - [Hints benefit local within-tutor learning only when students have a medium level of skill](hints-beneficial-at-medium-skill-level.md) — related
 - [Students rarely request on-demand hints in this tutor, with no significant differences between conditions or proficiency groups](on-demand-hint-requests-rare-and-equivalent.md) — related
 - [A two-feature combination of average time until skip and average time until first hint request statistically significantly describes students' accumulated perceived task-difficulty across a learning session.](log-feature-combination-significant-accumulated-difficulty.md) — related
-- [On-demand ITS features (worked-out examples, on-demand hints) show significant effects, suggesting student choice enhances learning](its-on-demand-features-significant-effects.md) — related
+- [In one meta-analysis of U.S. K-12 studies, tutoring systems that offer worked examples or on-demand hints outperform classroom instruction](its-on-demand-features-significant-effects.md) — related
 - [Solving more problems predicts higher outcomes while requesting more hints predicts lower outcomes](problem-count-positive-hints-negative-covariates.md) — related
 - [Sixth graders request more process-related hints and fewer answers or vague expressions of non-understanding than third graders during tutored problem solving](grade-differences-adaptive-help-seeking.md) — related
 - [Math achievement is negatively related to avoidance of help seeking, suggesting students who need help most are least likely to ask for it](math-achievement-negatively-related-avoidance-help-seeking.md) — related

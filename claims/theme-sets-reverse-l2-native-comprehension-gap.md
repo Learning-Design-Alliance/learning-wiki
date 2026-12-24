@@ -45,10 +45,10 @@ Cross-case comparison of survey results in the two sampled courses. The author r
 
 
 ## Related Claims
-- [Multimodal theme-sets improve L2 students' comprehension of core concepts in unit surveys](multimodal-theme-sets-improve-l2-comprehension.md) — related
+- [L2 students in a composition class using multimodal theme-sets answered more unit survey questions correctly than L2 students in a class using only the course texts](multimodal-theme-sets-improve-l2-comprehension.md) — related
 - [Multimodal theme-sets increase L2 student engagement with assigned readings in mainstream composition courses](multimodal-theme-sets-increase-l2-reading-engagement.md) — related
 - [Native speakers in theme-set courses tend to ignore the primary text while engaging supplemental multimodal materials](native-speakers-skip-primary-text-with-theme-sets.md) — related
 - [Multimodal theme-sets foster more balanced, multicultural small-group and whole-class discussion](theme-sets-foster-balanced-multicultural-discussion.md) — related
-- [Multimodal theme-sets increase the proportion of students earning exceptional final portfolio ratings](theme-sets-increase-exceptional-portfolio-ratings.md) — related
+- [More students earned exceptional final portfolio ratings in a composition class using multimodal theme-sets than in a class using only the course texts](theme-sets-increase-exceptional-portfolio-ratings.md) — related
 - [Native speaking fourth graders answered more open-ended text comprehension questions correctly than non-native speakers (Study 2)](native-speakers-outperform-text-comprehension.md) — related
 - [Effects of the purpose intervention and note were concentrated among nonnative English-speaking students](purpose-intervention-effects-nonnative-english-speakers.md) — related

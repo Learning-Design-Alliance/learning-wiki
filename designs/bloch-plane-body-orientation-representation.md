@@ -17,7 +17,7 @@ sources:
 # Bloch-plane body-orientation representation of qubits and measurements
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The framework represents quantum states as orientations of students' bodies on a circle painted on the floor, a reduced Bloch sphere restricted to the x−z plane so that complex coefficients are avoided. A qubit-student rotates by the angle corresponding to the state, and measurement is stochastic: the student throws a biased die constructed so that probabilities follow Born's rule, then orients to the resulting eigenstate and announces the outcome. Entangled pairs are represented by two students holding hands and spinning, so outcomes are anti-correlated in any direction until measured. The article states that "the behavior of the quantum qubits is probabilistic, and depends on the relative orientation between the measurement axis ... and the quantum state".
@@ -41,7 +41,7 @@ The framework represents quantum states as orientations of students' bodies on a
 - quantum cryptography
 
 ### Claims
-- [Kinesthetic Qubit Game First Hand Experience](../claims/kinesthetic-qubit-game-first-hand-experience.md) [+M]
+- [Kinesthetic Qubit Game First Hand Experience](../claims/kinesthetic-qubit-game-first-hand-experience.md) [+W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

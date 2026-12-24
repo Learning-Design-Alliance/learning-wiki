@@ -46,4 +46,4 @@ Observational comparison of written responses across the two parts of the same a
 
 ## Related Claims
 - [About six students objected that the word \"natural\" in the standards' definition of science was too limiting, with some suggesting it be removed](id-discussion-natural-word-objections.md) — related
-- [After the intervention, some students shifted from one-sided to two-sided reasoning: comments against their own side doubled and own-side support halved when reading the other-side text](shift-to-two-sided-reasoning-after-intervention.md) — related
+- [After an argumentation programme, some pupils moved from one-sided to two-sided comments on a contested history, but the changes in comment counts were small and not significant](shift-to-two-sided-reasoning-after-intervention.md) — related

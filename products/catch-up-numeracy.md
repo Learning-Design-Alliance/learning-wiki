@@ -13,7 +13,7 @@ generated:
 # Catch Up Numeracy
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 for) · 3 studies (3 causal), `q3` · 0 of 3 report an effect size
+> **Evidence** · 1 claim (1 for) · 4 studies (4 causal), `q3` · 1 of 4 report an effect size
 
 ## Description
 Catch Up Numeracy is a structured one-to-one numeracy catch-up intervention developed for primary pupils struggling with numeracy and delivered by trained teaching assistants under school coordination.

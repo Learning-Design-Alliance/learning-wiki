@@ -12,8 +12,8 @@ newest_evidence: 2010
 source_checked: 2026-11-05
 sources:
   - id: aldalalah-and-fong-2010
-    resource: "https://www.ccsenet.org/ies"
-    title: "Osamah (Mohammad Ameen) Ahmad Aldalalah & Soon Fook Fong. (2010). Effects of Modality and Redundancy Principles on the Learning and Attitude of a Computer-Based Music Theory Lesson among Jordanian Primary Pupils. International Education Studies, 3(3). https://www.ccsenet.org/ies"
+    resource: "https://eric.ed.gov/?id=EJ1065895"
+    title: "Osamah (Mohammad Ameen) Ahmad Aldalalah & Soon Fook Fong. (2010). Effects of Modality and Redundancy Principles on the Learning and Attitude of a Computer-Based Music Theory Lesson among Jordanian Primary Pupils. International Education Studies, 3(3). https://eric.ed.gov/?id=EJ1065895"
     author: "Osamah (Mohammad Ameen) Ahmad Aldalalah & Soon Fook Fong"
     q: 3
     i: "?"
@@ -34,7 +34,7 @@ sources:
 
 ### Aldalalah and Fong 2010
 
-Osamah (Mohammad Ameen) Ahmad Aldalalah & Soon Fook Fong. (2010). Effects of Modality and Redundancy Principles on the Learning and Attitude of a Computer-Based Music Theory Lesson among Jordanian Primary Pupils. International Education Studies, 3(3). https://www.ccsenet.org/ies
+Osamah (Mohammad Ameen) Ahmad Aldalalah & Soon Fook Fong. (2010). Effects of Modality and Redundancy Principles on the Learning and Attitude of a Computer-Based Music Theory Lesson among Jordanian Primary Pupils. International Education Studies, 3(3). https://eric.ed.gov/?id=EJ1065895
 
 `q3 · i?` · `causal · r2`
 
@@ -50,7 +50,7 @@ ANCOVA post hoc pairwise comparison with pre-test covariate among the three trea
 - [There was no significant difference in music theory post-test scores between pupils using the text-and-image (TI) mode and the audio-image-text (AIT) mode](ti-vs-ait-no-significant-difference.md) — related
 - [On-screen text that duplicates the narration of a diagram can hurt learning, but spoken–written redundancy is not harmful on average and helps over spoken-only presentation in some conditions](redundancy-hurts-learning.md) — a broader claim this one bears on
 - [Presenting words as spoken narration rather than on-screen text alongside graphics improves learning](modality-effect-narration-over-text.md) — a broader claim this one bears on
-- [Adding visuals of the instructor to online video lectures impairs comprehension relative to audio-only and audio+text formats](instructor-visuals-impair-lecture-comprehension.md) — related
+- [In one randomised experiment, adding a video of the instructor to a 24-minute audio lecture lowered comprehension relative to audio alone and to audio with captions](instructor-visuals-impair-lecture-comprehension.md) — related
 - [Third-grade pupils using the audio-and-image (AI) mode attained significantly higher music theory post-test scores than pupils using the text-and-image (TI) mode](ai-mode-outperformed-ti-mode-music-theory.md) — related
 - [There were no significant differences in pupils' attitude scores toward the courseware across the three presentation modes](no-attitude-differences-three-modes.md) — related
-- [Students using the Graphic novel and Narration (GN) mode performed significantly better on critical thinking posttest scores than those in the Graphic novel and Text (GT) mode and the Graphic novel, Text and Narration (GTN) mode.](gn-mode-significantly-outperforms-gt-and-gtn-modes.md) — related
+- [Students in the school given a graphic novel with narration scored higher on a critical thinking posttest than students in the schools given on-screen text or both text and narration](gn-mode-significantly-outperforms-gt-and-gtn-modes.md) — related

@@ -49,5 +49,5 @@ Content analysis of the 20 interviews under the Cognitive Impact theme; 6 of 20 
 - [Students reported that case-based learning increased interest in the course and awareness of the teaching profession](cbl-affective-impact-student-opinions.md) — related
 - [Students reported that case-based learning positively affected socialization, communication and cooperative working](cbl-social-impact-student-opinions.md) — related
 - [CBL1 and CBL2 implementations did not differ significantly from each other in post-test acquisition scores](cbl1-cbl2-no-significant-difference.md) — related
-- [MSLQ learning strategy scores improved significantly pre- to post-course, with practice effects ruled out for cognitive and resource management strategies but possibly contributing to metacognitive strategy gains](ssc-improved-mslq-learning-strategies.md) — related
+- [Students' self-rated learning strategies on the MSLQ rose significantly from before to after a Student Success Course, though repeated testing may explain part of the metacognitive gain](ssc-improved-mslq-learning-strategies.md) — related
 - [Students reported that ABSL activities helped them understand subjects better, learn permanently, become more active, and increased their interest and attitudes towards social studies](absl-student-views-positive-outcomes.md) — related

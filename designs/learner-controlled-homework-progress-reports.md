@@ -17,7 +17,7 @@ sources:
 # Learner-controlled homework with structured progress reports (planning, monitoring, adjusting) replacing collected problem solutions
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (1 for, 1 mixed) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (1 for, 1 mixed) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 The course replaced collected problem-set solutions with a learner-controlled homework system: students chose from 50-75 suggested problems per unit, organized by learning outcome and sorted by difficulty, and submitted weekly reports instead of solutions. Each report paired self-evaluation of problem difficulty with scaffolded reflection: prompts on goals before practice (Planning), reflection on effectiveness during or after (Monitoring), and next steps (Adjusting). Reports could be completed on a single handwritten page and credit was given for submission regardless of quality.
@@ -39,7 +39,7 @@ The course replaced collected problem-set solutions with a learner-controlled ho
 - problem-solving practice tailored to individual needs
 
 ### Claims
-- [Superficial Reflection No Correlation With Grades](../claims/superficial-reflection-no-correlation-with-grades.md) [~M]
+- [Superficial Reflection No Correlation With Grades](../claims/superficial-reflection-no-correlation-with-grades.md) [~W]
 - [Learner Controlled Homework Comparable Exam Performance](../claims/learner-controlled-homework-comparable-exam-performance.md) [+M]
 
 ## Patterns Used

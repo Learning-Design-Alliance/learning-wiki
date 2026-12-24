@@ -46,5 +46,5 @@ MANOVA on change in seven HIMATT similarity scores found no main effects of expe
 
 ## Related Claims
 - [Reflection interventions in higher education have a medium positive average effect on learning that varies with duration, peer interaction and the reflective activity used](reflective-practice-evidence-mixed-in-professional-education.md) — related
-- [Representation-alignment tension between expert externalization and novice comprehension](representation-alignment-tension-expert-novice.md) — related
+- [The visual cues instructors found most useful for explaining VR stage lighting were not the ones novice learners rated most helpful](representation-alignment-tension-expert-novice.md) — related
 - [Feedback topology matters differentially across development: novices use simpler external topologies while experts use richer connectivity](feedback-topology-differential-across-development.md) — related

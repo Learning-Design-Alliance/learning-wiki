@@ -48,7 +48,7 @@ One-sample Wilcoxon signed-rank tests comparing novice first-attempt scores to e
 - [Prior Knowledge](../learner-variables/prior-knowledge.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
-- [Expert-derived time- and score-based training benchmarks discriminate between novice learners and expert surgeons on all six FRS VR tasks](frs-vr-benchmarks-discriminate-novice-expert.md) — a broader claim this one bears on
+- [Novices' first attempts fell short of expert-derived time and score benchmarks on all six FRS VR tasks, although scores overlapped on some tasks](frs-vr-benchmarks-discriminate-novice-expert.md) — a broader claim this one bears on
 - [Knot Tying showed the lowest and most variable expert scores on FRS VR, likely due to poor interaction fidelity](frs-vr-knot-tying-poor-interaction-fidelity.md) — related
 - [Novice first-attempt completion times were significantly longer than expert times on all six FRS VR tasks](frs-vr-novice-times-longer-than-experts.md) — related
 - [The EyeSi Surgical Simulator can differentiate VRS novices from experts, providing construct validity evidence](eyesi-differentiates-novices-from-experts-vrs.md) — related

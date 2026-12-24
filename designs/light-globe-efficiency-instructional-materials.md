@@ -17,7 +17,7 @@ sources:
 # Light-globe energy efficiency problem-solving booklets and interactive explicit instruction slides
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 2 studies (1 causal, 1 review), `q2`–`q3` · 1 of 2 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 4 studies (1 causal, 1 quant-synthesis, 1 review, 1 associational), `q2`–`q4` · 2 of 4 report an effect size · 1 claim rests on one study
 
 ## Description
 The experiments used problem-solving booklets in which learners compute each globe's efficiency as a proportion of electrical energy taken in and decide which globe is the most "'energy saving'", using calculators. The design deliberately met productive failure criteria: questions avoided terms like 'power' and 'efficiency', drew on prior knowledge, and allowed multiple solution attempts. PowerPoint slides supported interactive explicit instruction addressing a common incorrect solution method (choosing the globe giving out most light energy).
@@ -39,7 +39,7 @@ The experiments used problem-solving booklets in which learners compute each glo
 ### Claims
 
 - [Experiment 2: with element interactivity increased, explicit instruction first was superior on both similar and transfer questions](../claims/exp2-explicit-first-superior-similar-and-transfer.md) [+M]
-- [Student-centred approaches (problem-based learning, guided inquiry, cooperative learning) outperformed teacher-centred methods in the reviewed studies](../claims/student-centred-methods-outperform-teacher-centred.md) [+W]
+- [Three studies in a 20-article review reported higher achievement with problem-based learning, guided inquiry or cooperative learning than with traditional teaching or control groups](../claims/student-centred-methods-outperform-teacher-centred.md) [+W]
 
 ## Patterns Used
 - [Problem-Based Learning](../patterns/problem-based-learning.md): running a problem-first booklet phase in which uninstructed Year 5 learners generate their own (partially incorrect) efficiency solutions from prior knowledge before interactive explicit instruction follows to consolidate them

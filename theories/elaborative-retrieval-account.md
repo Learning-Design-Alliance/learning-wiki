@@ -18,7 +18,7 @@ sources:
 # Elaborative Retrieval Account
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 11 claims (4 for, 4 mixed, 3 against) · 7 studies (2 quant-synthesis, 2 review, 1 causal, 1 theoretical), `q2`–`q4` · 2 of 7 report an effect size · 11 claims rest on one study
+> **Evidence** · 11 claims (4 for, 4 mixed, 3 against) · 15 studies (9 causal, 2 quant-synthesis, 2 review, 1 theoretical), `q2`–`q4` · 7 of 15 report an effect size · 8 claims rest on one study
 
 ## Description
 Proposed by Carpenter (2009), this account holds that "semantic elaboration occurs during the process of retrieval and enhances subsequent recall". When given a cue, learners generate several semantically related items that are incorporated with the target into an elaborated, more recallable trace. The chapter credits it with a plausible mechanism and testable predictions.
@@ -49,7 +49,7 @@ Proposed by Carpenter (2009), this account holds that "semantic elaboration occu
 - [Pretesting benefits for paired associates depend on semantic association between pair members, with cued-recall benefits typically not observed for unrelated pairs](../claims/semantic-association-moderates-pretesting.md) [+W]
 - [Whether initial retrieval practice enhances semantic organization in final free recall is unclear, with results that may depend on how retrieval practice is implemented](../claims/effects-of-retrieval-practice-on-semantic-organization-are-unclear.md) [~W]
 - [Theoretical mechanisms of the testing effect — semantic elaboration via spreading activation and effortful retrieval within an inverse-U difficulty relationship — may be compromised in learners with dyslexia, whose optimal difficulty levels appear to differ from typical learners](../claims/dyslexia-testing-effect-mechanisms-compromised.md) [~W]
-- [Item-level generalized linear mixed model finds no Testing Condition × Semantic Relatedness interaction, and item-level proportions correct show no pervasive ceiling effect](../claims/item-level-glimmix-no-relatedness-compression.md) [~W]
+- [Within a set of highly related word pairs, the benefit of testing over restudy did not shrink as item relatedness rose, and no pervasive item-level ceiling effect appeared](../claims/item-level-glimmix-no-relatedness-compression.md) [~W]
 - [Items retrieved with fewer retrieval cues on intervening tests are better retained on a final test (Experiment 2)](../claims/fewer-cues-better-retention-exp2.md) [+W] — attached 2026-12-13 from Carpenter et al. (2006), which proposed "Elaborative retrieval explanation of the testing effect"; tests this page's relationship.
 
 ## The evidence by question

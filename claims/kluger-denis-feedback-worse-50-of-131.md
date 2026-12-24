@@ -12,8 +12,8 @@ newest_evidence: 2018
 source_checked: 2026-11-05
 sources:
   - id: nalline-s-baliram-jeffrey-j-youde-2018
-    resource: "https://portal.issn.org/resource/ISSN/2198-5944"
-    title: "Nalline S. Baliram & Jeffrey J. Youde. (2018). A Meta-analytic Synthesis: Examining the academic impacts of feedback on student achievement. International Dialogues on Education, 5(2), 76-90. https://portal.issn.org/resource/ISSN/2198-5944"
+    resource: "https://eric.ed.gov/?id=EJ1245447"
+    title: "Nalline S. Baliram & Jeffrey J. Youde. (2018). A Meta-analytic Synthesis: Examining the academic impacts of feedback on student achievement. International Dialogues on Education, 5(2), 76-90. https://eric.ed.gov/?id=EJ1245447"
     author: "Nalline S. Baliram & Jeffrey J. Youde"
     q: 2
     i: "?"
@@ -34,7 +34,7 @@ sources:
 
 ### Nalline S. Baliram & Jeffrey J. Youde 2018
 
-Nalline S. Baliram & Jeffrey J. Youde. (2018). A Meta-analytic Synthesis: Examining the academic impacts of feedback on student achievement. International Dialogues on Education, 5(2), 76-90. https://portal.issn.org/resource/ISSN/2198-5944
+Nalline S. Baliram & Jeffrey J. Youde. (2018). A Meta-analytic Synthesis: Examining the academic impacts of feedback on student achievement. International Dialogues on Education, 5(2), 76-90. https://eric.ed.gov/?id=EJ1245447
 
 `q2 · i?` · `quant-synthesis · r1`
 

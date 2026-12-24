@@ -46,7 +46,7 @@ Regression-weight and multiple correlation analyses comparing verbal and non-ver
 
 
 ## Related Claims
-- [Adding the verbal group test to Stanford MA raises the multiple correlation with achievement from 0.54 to 0.605](group-test-adds-to-stanford-ma-prediction.md) — related
+- [Adding a verbal group test to Stanford mental age raises the multiple correlation with achievement from 0.54 to 0.605 in grades IV to VI](group-test-adds-to-stanford-ma-prediction.md) — related
 - [ANS acuity correlates with later number sets fluency but does not emerge as a unique predictor once symbolic knowledge is controlled](ans-acuity-not-unique-predictor-of-number-sets.md) — related
 - [Symbol mastery accounts for the association between non-symbolic arithmetic and school mathematics achievement in hierarchical regression](symbol-mastery-mediates-nonsymbolic-math-link.md) — related
 - [Verbalness outweighs test length as a factor determining correlations with achievement](verbalness-outweighs-test-length.md) — related

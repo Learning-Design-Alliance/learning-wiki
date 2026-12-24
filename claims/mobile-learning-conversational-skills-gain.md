@@ -46,4 +46,4 @@ Same 50-student quasi-experiment; conversational skills were rated with Spitzber
 
 ## Related Claims
 - [Mobile learning produced significantly higher academic achievement than face-to-face learning in a fourteen-week quasi-experiment with English-major students](mobile-learning-higher-achievement-quasi-experiment.md) — related
-- [Mobile learning applications improve undergraduate academic achievement compared with traditional lecture-based instruction](mobile-learning-improves-achievement-quasi-experiment.md) — related
+- [Undergraduates taught with tablets and mobile access to course materials scored higher on a course achievement test than those taught by lectures with computer access to the materials](mobile-learning-improves-achievement-quasi-experiment.md) — related

@@ -45,6 +45,6 @@ Chi-square test of digital product level distribution, rated by three independen
 
 ## Related Claims
 - [At the final stage, the TICII-informed experimental group's AI competence-level distribution differed significantly from the control group's, with a medium association (Cramér's V = 0.332)](ticii-final-stage-between-group-difference.md) — related
-- [Formative assessment with validated analytic rubrics in the Viewbrics tool produced higher oral presentation performance than conventional rating-scale rubrics in Dutch secondary education](analytic-rubrics-outperform-conventional-rubrics-oral-presentation.md) — related
+- [Dutch secondary classes using validated analytic rubrics in the Viewbrics tool scored higher on oral presentations than classes using conventional rating-scale rubrics, but only the conventional-rubric classes improved significantly between presentations](analytic-rubrics-outperform-conventional-rubrics-oral-presentation.md) — related
 - [A substantially higher proportion of experimental-group students consistently reached formative-assessment thresholds for self-regulatory and communicative behaviors](udl-differentiated-lesson-formative-thresholds.md) — related
 - [Pre-service teachers using a design thinking approach in a makerspace produced educational video games with visual identity of significantly higher product quality than peers using a traditional linear design approach](dt-makerspace-product-quality-games.md) — related

@@ -44,7 +44,7 @@ The model treats tasks as sets of mutually independent hypothetical elements who
 - [Where identical elements exist in two situations, training in one produces positive transfer to the other](../claims/identical-elements-positive-transfer.md) [+W] — attached 2026-10-24 from Poffenberger et al. (1915), which proposed "Specific stimulus-response bonds and identical elements as the mechanism of transfer of training"; tests this page's relationship.
 - [Where a test requires breaking previously formed bonds and forming new ones, training produces interference rather than transfer](../claims/bond-breaking-produces-interference.md) [+W] — attached 2026-10-24 from Poffenberger et al. (1915), which proposed "Specific stimulus-response bonds and identical elements as the mechanism of transfer of training"; tests this page's relationship.
 - [Where there are no identical bonds between stimulus and response in two processes, training in one produces neither transfer nor interference in the other](../claims/no-identical-bonds-no-transfer-or-interference.md) [+W] — attached 2026-10-24 from Poffenberger et al. (1915), which proposed "Specific stimulus-response bonds and identical elements as the mechanism of transfer of training"; tests this page's relationship.
-- [Practice effects in visual reproduction are specific: they transfer to new conditions only in proportion to identical ability-conditioning factors.](../claims/practice-effects-specific-to-conditions.md) [+W]
+- [Three trained adults who practised drawing briefly seen images improved, but the author judged the gain specific to the practised material and conditions](../claims/practice-effects-specific-to-conditions.md) [+W]
 
 ## Related Theories
 - 

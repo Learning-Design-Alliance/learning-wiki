@@ -46,7 +46,7 @@ Systematic review of 18 studies (1204 screened) validating neurosurgical simulat
 
 
 ## Related Claims
-- [VR neurosurgical simulators show favourable visual realism but low haptic fidelity, with only 12% of participants in one study agreeing haptics were realistic](vr-neurosurgical-simulators-low-haptic-fidelity.md) — a narrower finding that bears on this claim
+- [Users rate VR neurosurgical simulators favourably for visual realism but often low for haptic realism, with only 12% in one study agreeing the haptics matched real surgery](vr-neurosurgical-simulators-low-haptic-fidelity.md) — a narrower finding that bears on this claim
 - [VR tools enhance acquisition and retention of clinical and procedural skills but face barriers including cybersickness, limited tactile feedback and variable long-term skill transfer](vr-enhances-practical-skill-acquisition-with-barriers.md) — related
 - [Synthetic models ranked a high median tactile realism (4 out of 5) compared to other model types and were rated most convenient for remote training](synthetic-models-high-tactile-realism-convenient-remote.md) — related
 - [Physical examination modules in the metaverse face technical limitations in replicating procedures requiring tactile or haptic feedback](metaverse-physical-exam-haptic-limitations.md) — related
@@ -60,7 +60,7 @@ Systematic review of 18 studies (1204 screened) validating neurosurgical simulat
 - [The simulator shows face validity: overall realism rated 4.57/5 with no significant expert–novice differences](tp-simulator-face-validity-realism-ratings.md) — a narrower finding that bears on this claim
 - [Students rated HVRS visual realism favourably but found its tactile feedback unrealistic, with 79% reporting deroofing felt different between the two simulation environments](hvrs-tactile-realism-perceptions.md) — a narrower finding that bears on this claim
 - [The article reports, citing prior systematic review evidence, that haptic-enhanced VR simulation is significantly more effective than simulation without haptics for surgical skill training, particularly in novices](haptic-enhanced-vr-more-effective-skill-training.md) — related
-- [A VR hip arthroscopy simulator achieves acceptable realism ratings in all assessed domains except soft-tissue tactile feedback](vr-hip-arthroscopy-simulator-face-validity-realism.md) — a narrower finding that bears on this claim
+- [Surgeons rated a VR hip arthroscopy simulator as acceptably realistic in every respect assessed except the feel of soft tissue](vr-hip-arthroscopy-simulator-face-validity-realism.md) — a narrower finding that bears on this claim
 - [Expert assessment of simulator fluoroscopic images shows preliminary face validity (median similarity 4 of 5)](simulator-fluoroscopic-face-validity-preliminary.md) — related
 - [Free-hand VR interaction yields significantly lower haptic realism ratings than controller, tangible, and real-world training](free-hand-vr-lowest-haptic-realism.md) — a narrower finding that bears on this claim
 - [IVR implementation in health sciences education faces challenges of cybersickness, limited haptic feedback, high costs and inconsistent outcome measures](ivr-implementation-challenges-cybersickness-cost-outcome-measures.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: AI-assisted grading of a high-stakes physics exam achieves R² ≈ 0.91 agreement with human grades when handling half of the grading load and R² ≈ 0.96 at one-fifth of the load
-description: AI-assisted grading of a high-stakes physics exam achieves R² ≈ 0.91 agreement with human grades when handling half of the grading load and R² ≈ 0.96 at one-fifth of the load
+title: "On one thermodynamics exam, AI grades accepted only when the AI marked an item correct within set thresholds agreed with human grades at R² ≈ 0.91 for half of the items and R² ≈ 0.96 for one-fifth"
+description: "On one thermodynamics exam, AI grades accepted only when the AI marked an item correct within set thresholds agreed with human grades at R² ≈ 0.91 for half of the items and R² ≈ 0.96 for one-fifth"
 id: ai-grading-accuracy-workload-tradeoff
 status: review
 generated:
@@ -21,14 +21,14 @@ sources:
     rigour: 3
 ---
 
-# AI-assisted grading of a high-stakes physics exam achieves R² ≈ 0.91 agreement with human grades when handling half of the grading load and R² ≈ 0.96 at one-fifth of the load
+# On one thermodynamics exam, AI grades accepted only when the AI marked an item correct within set thresholds agreed with human grades at R² ≈ 0.91 for half of the items and R² ≈ 0.96 for one-fifth
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r3` · `q2`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person · recheck by 2028: tool and model accuracy changes quickly
 
 ## Subclaims
-`q2 i?` In this exploratory study, AI grading reached a coefficient of determination of R² ≈ 0.91 when handling half of the grading load and R² ≈ 0.96 for one-fifth of the load. [→ Gerd Kortemeyer and Julian Nöhl 2025](#gerd-kortemeyer-and-julian-nohl-2025)
+`q2 i?` When only items the AI marked correct within set correctness and uncertainty thresholds were accepted, and the rest left to human graders, AI and human points agreed at R² ≈ 0.91 for half of the grading load and R² ≈ 0.96 for one-fifth of it. [→ Gerd Kortemeyer and Julian Nöhl 2025](#gerd-kortemeyer-and-julian-nohl-2025)
 
 ## Evidence
 
@@ -38,7 +38,7 @@ Gerd Kortemeyer and Julian Nöhl. (2025). Assessing Confidence in AI-Assisted Gr
 
 `q2 · i?` · `design · r3`
 
-Exploratory study of AI-assisted grading of one high-stakes ETH Zurich thermodynamics exam; the article reports that AI "can achieve a coefficient of determination of R2 ≈ 0.91 when handling half of the grading load, and R2 ≈ 0.96 for one-fifth of the load." No effect size beyond these R² values is printed.
+Exploratory study of AI-assisted grading of one high-stakes ETH Zurich thermodynamics exam; the article reports that AI "can achieve a coefficient of determination of R2 ≈ 0.91 when handling half of the grading load, and R2 ≈ 0.96 for one-fifth of the load." The sample was 252 of 434 students, and the comparison was with grades given by teaching assistants. Accepting only items the AI marked correct raised R² from 0.72 with 80% of items graded automatically to 0.91 with 50%; a stricter setting gave 0.96 with 21%. The authors say the results are specific to this exam, rubric, model and set of prompts.
 
 > "Our findings show that AI can achieve a coefficient of determination of R2 ≈ 0.91 when handling half of the grading load, and R2 ≈ 0.96 for one-fifth of the load."
 

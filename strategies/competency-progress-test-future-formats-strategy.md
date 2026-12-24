@@ -43,8 +43,8 @@ The article's outlook recommends continuing development of the formative compete
 - [The 140-item competency-based formative progress test shows very high internal consistency (Cronbach's α = 0.954)](../claims/competency-progress-test-high-reliability.md) [+M]
 - [Correct-answer percentages rise steadily across academic years on the competency-based progress test, from 22.02% in year one to 66.67% in year six](../claims/progress-test-scores-rise-academic-years.md) [+M]
 - [Pilot-test evaluation (n=463) shows students were highly motivated, preferred formative administration and an annual frequency, but perceived limited learning effect](../claims/student-evaluation-formative-progress-test.md) [+M]
-- [Student-generated MCQs written for a competency-based progress test show high quality in post-review: of 118 student-written items in a 144-item test, 3 were corrected and 4 excluded](../claims/student-generated-mcq-high-quality-post-review.md) [+M]
-- [Trained students generated 207 reviewed MCQs covering 118 of 144 blueprint items, with shortfalls in Scientific Skills and partly Communication Skills competency areas](../claims/students-cover-118-of-144-blueprint-items.md) [+M]
+- [Student-generated MCQs written for a competency-based progress test show high quality in post-review: of 118 student-written items in a 144-item test, 3 were corrected and 4 excluded](../claims/student-generated-mcq-high-quality-post-review.md) [+W]
+- [Trained students generated 207 reviewed MCQs covering 118 of 144 blueprint items, with shortfalls in Scientific Skills and partly Communication Skills competency areas](../claims/students-cover-118-of-144-blueprint-items.md) [+W]
 
 ## Related Strategies
 

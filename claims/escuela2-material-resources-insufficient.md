@@ -12,8 +12,8 @@ newest_evidence: 2016
 source_checked: 2026-11-18
 sources:
   - id: sáez-lópez-2016
-    resource: "http://greav.ub.edu/der/"
-    title: "Sáez-López, J.-M., & Rodriguez-Torres, J. (2016). Reviews of Educational Policy regarding one laptop per child: Escuela 2.0 program in Castilla-La Mancha, Spain. Digital Education Review, 29. http://greav.ub.edu/der/"
+    resource: "https://eric.ed.gov/?id=EJ1106190"
+    title: "Sáez-López, J.-M., & Rodriguez-Torres, J. (2016). Reviews of Educational Policy regarding one laptop per child: Escuela 2.0 program in Castilla-La Mancha, Spain. Digital Education Review, 29. https://eric.ed.gov/?id=EJ1106190"
     author: "Sáez-López, J.-M., & Rodriguez-Torres, J."
     q: 1
     i: "?"
@@ -34,7 +34,7 @@ sources:
 
 ### Sáez-López 2016
 
-Sáez-López, J.-M., & Rodriguez-Torres, J. (2016). Reviews of Educational Policy regarding one laptop per child: Escuela 2.0 program in Castilla-La Mancha, Spain. Digital Education Review, 29. http://greav.ub.edu/der/
+Sáez-López, J.-M., & Rodriguez-Torres, J. (2016). Reviews of Educational Policy regarding one laptop per child: Escuela 2.0 program in Castilla-La Mancha, Spain. Digital Education Review, 29. https://eric.ed.gov/?id=EJ1106190
 
 `q1 · i?` · `associational · r2`
 
@@ -48,7 +48,7 @@ Theoretical argument from the literature review section; the quote states the ne
 ## Related Claims
 - [Pre-service mathematics teachers in a flipped instructional technologies course scored higher on the achievement posttest than a traditionally taught group, in a quasi-experiment](flipped-classroom-higher-achievement-preservice-math.md) — related
 - [Technical issues (login scanning, internet connectivity, projector setup, and glitches) frustrated students and created a significant barrier to playlist implementation](technical-issues-barrier-playlist-implementation.md) — related
-- [Most U.S. schools report teachers are not sufficiently trained to use technology, and half of teachers cite lack of training as a major obstacle](teacher-technology-training-gap.md) — related
+- [Only 18 percent of U.S. schools strongly agree that their teachers are sufficiently trained to use technology, and half of teachers name lack of training as one of their greatest obstacles](teacher-technology-training-gap.md) — related
 - [Infrastructure, connectivity or limited access is the most frequent barrier (45.2%) to digitally supported teacher education](infrastructure-access-main-barrier-digitally-supported-teacher-education.md) — related
 - [TAIA produced higher adjusted post-test scientific achievement than worksheet-supported inquiry, controlling for pre-test and ICT competency](taia-higher-posttest-achievement-rural.md) — related
 - [Physics teachers have not sufficiently realized ICT introduction, lack suitable electronic resources, and face a psychological barrier](physics-teachers-ict-barriers.md) — related

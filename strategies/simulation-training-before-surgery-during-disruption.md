@@ -39,7 +39,7 @@ The article recommends simulation training before actual surgery in circumstance
 ## Claims
 
 - [Over 96% of novice trainees agree simulator training should precede actual surgery for arthroscopy beginners, and over 94% would recommend arthroscopy simulator training to colleagues, with no disagreements in either group](../claims/novices-endorse-arthroscopy-simulator-training-before-surgery.md) [+W]
-- [The authors attribute the observed error reduction to guided deliberate practice on the simulator, in which trainees repeated each tunnel-construction step until competent](../claims/guided-deliberate-practice-explanation-error-reduction.md) [+W]
+- [The authors of a small randomized trial attribute fewer major surgical errors after simulator training to guided deliberate practice, an explanation the trial did not test](../claims/guided-deliberate-practice-explanation-error-reduction.md) [+W]
 - [Simulation-based training significantly reduced major errors during tunnel construction compared with conventional training](../claims/simulation-training-reduced-major-errors-significantly.md) [+W]
 - [Novice surgeons trained with the VR simulation-based curriculum committed fewer total errors across their first 20 tunnel-construction procedures than conventionally trained surgeons, though the group effect was not statistically significant for total errors](../claims/vr-simulation-curriculum-fewer-total-errors-msics.md) [+W]
 - [The simulation-based curriculum showed no statistically significant reduction in minor errors compared with conventional training](../claims/simulation-training-minor-errors-not-significant.md) [~W]

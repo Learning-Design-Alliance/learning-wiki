@@ -1,7 +1,7 @@
 ---
 type: claim
-title: A second cohort given a peer-teaching task appeared to understand the module better, and the authors recommend the approach
-description: A second cohort given a peer-teaching task appeared to understand the module better, and the authors recommend the approach
+title: "Teachers had the impression that a second cohort, whose tasks included teaching younger students, understood the module better than the first, and they recommend the approach"
+description: "Teachers had the impression that a second cohort, whose tasks included teaching younger students, understood the module better than the first, and they recommend the approach"
 id: second-cohort-peer-teaching-better-understanding
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# A second cohort given a peer-teaching task appeared to understand the module better, and the authors recommend the approach
+# Teachers had the impression that a second cohort, whose tasks included teaching younger students, understood the module better than the first, and they recommend the approach
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q1`
 > **Currency** · newest study 2012 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q1 i?` The 2011.2012 cohort of ten students, whose tasks included telling younger students about the module contents, appeared to understand the module better than the first cohort, and the authors recommend this approach. [→ Schultheiss 2012](#schultheiss-2012)
+`q1 i?` The 2011.2012 cohort of ten students, whose tasks included telling younger students about the module contents, appeared to its teachers to understand the module better than the first cohort of six, and the authors recommend this approach. [→ Schultheiss 2012](#schultheiss-2012)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Schultheiss, N. G. and Kool, T. W. (2012). Fluorescence for high school students
 
 `q1 · i?` · `design · r2`
 
-Author's experience report of the second cohort in school year 2011.2012, ten students, who took on the task of 'telling younger students about the contents of this and other modules'; the authors judged this 'quite a success'.
+Author's experience report of the second cohort in school year 2011.2012, ten students, who took on the task of 'telling younger students about the contents of this and other modules'; the authors judged this 'quite a success'. The comparison with the first cohort of six students is the authors' impression; no test was given, and nothing shows that the teaching task caused the difference.
 
 > "In the year 2011.2012 ten students followed the course. It looked like that this group understood this module better than the first group. One of their tasks was telling younger students about the contents of this and other modules."
 

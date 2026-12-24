@@ -46,4 +46,4 @@ Quasi-experimental pre-test–post-test study with 382 students comparing rubric
 
 ## Related Claims
 - [In iteration 3, inquiry-skill gains were significantly larger for drawing research conclusions than for formulating research questions and investigation, with no significant difference between the latter two](inquiry-skill-gains-largest-for-conclusions.md) — related
-- [Popular-vote selection of peer-customer projects produced low idea diversity and was replaced by instructor curation](popular-vote-selection-issues.md) — related
+- [An instructor observed that popular vote picked similar peer-customer projects, and in the next offering chose mainly by instructor discretion](popular-vote-selection-issues.md) — related

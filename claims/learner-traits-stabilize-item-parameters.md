@@ -65,7 +65,7 @@ Distribution of estimated discrimination parameters for the homework items (Fig.
 
 
 ## Related Claims
-- [Adding a copying trait to IRT improves the predictive power of first-attempt homework ability relative to exam-derived ability](copying-trait-improves-homework-ability-prediction.md) — related
+- [Adding a copying trait to an IRT model slightly improves how well first-attempt homework ability predicts exam ability](copying-trait-improves-homework-ability-prediction.md) — related
 - [Adding a guessing trait alone does not improve the correlation between homework-derived and exam-derived ability](guessing-trait-does-not-improve-ability-correlation.md) — related
 - [Simulated guessing and copying rapidly degrade item difficulty estimates beyond about one-third occurrence, while discrimination and ability estimates remain robust past two-thirds, with no graceful degradation](guessing-copying-robustness-difficulty-vs-discrimination.md) — related
 - [Ignoring testlet effects by fitting a unidimensional 2PL model produced mild shrinkage of item intercept and loading estimates toward zero relative to the bifactor model](ignoring-testlet-effects-shrinks-parameter-estimates.md) — related

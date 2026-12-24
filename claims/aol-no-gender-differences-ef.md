@@ -46,6 +46,6 @@ Secondary analysis of the same mixed ANOVAs testing gender as a factor in the RC
 
 ## Related Claims
 - [Children receiving the Art of Learning intervention showed significantly greater improvement in global executive composite scores than controls over the study period](aol-greater-gec-improvement.md) — related
-- [The intervention group showed significantly greater improvement in behavioral regulation (BRI) than controls, contrary to the authors' hypothesis](aol-greater-bri-improvement.md) — reports the opposite
+- [Children in schools given an arts-based programme improved more in teacher-rated behavioural regulation than children in control schools, contrary to the authors' hypothesis](aol-greater-bri-improvement.md) — reports the opposite
 - [The intervention group did not show greater improvement than controls on the metacognition index](aol-no-mi-differential-improvement.md) — related
 - [Between groups, the intervention showed a moderate inhibitory-control advantage at 4 weeks (p = .052) and a large advantage at 4 months (η2 = .135), with a significant main effect of time for both groups](inhibitory-control-between-group-advantage-4-months.md) — related

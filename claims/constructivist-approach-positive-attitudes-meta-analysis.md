@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The constructivist approach produces more positive attitudes towards lessons than traditional teaching, with an overall effect size of 0.728 across 43 Turkish studies
-description: The constructivist approach produces more positive attitudes towards lessons than traditional teaching, with an overall effect size of 0.728 across 43 Turkish studies
+title: "Students taught with a constructivist approach report more positive attitudes towards lessons than traditionally taught students, with an overall effect size of 0.728 across 43 Turkish studies"
+description: "Students taught with a constructivist approach report more positive attitudes towards lessons than traditionally taught students, with an overall effect size of 0.728 across 43 Turkish studies"
 id: constructivist-approach-positive-attitudes-meta-analysis
 status: review
 generated:
@@ -21,7 +21,7 @@ sources:
     rigour: 2
 ---
 
-# The constructivist approach produces more positive attitudes towards lessons than traditional teaching, with an overall effect size of 0.728 across 43 Turkish studies
+# Students taught with a constructivist approach report more positive attitudes towards lessons than traditionally taught students, with an overall effect size of 0.728 across 43 Turkish studies
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r2` · `q3` · `i2` medium
@@ -38,7 +38,7 @@ Toraman, C., & Demir, E. (2016). The effect of constructivism on attitudes towar
 
 `q3 · i2` · `quant-synthesis · r2`
 
-Meta-analysis of 43 studies (28 theses, 15 articles) conducted in Turkey between 2004 and 2015, with N = 1,529 experimental and N = 1,539 control participants, analyzed in CMA software under the random effect model. The printed effect size is ES = 0.728 (Z = 5.115, p < .05); the article reports "the value of the average effect size was found to be 0,728 and positive", favouring the experimental group.
+Meta-analysis of 43 studies (28 theses, 15 articles) conducted in Turkey between 2004 and 2015, with N = 1,529 experimental and N = 1,539 control participants, analyzed in CMA software under the random effect model. The printed effect size is ES = 0.728 (Z = 5.115, p < .05); the article reports "the value of the average effect size was found to be 0,728 and positive", favouring the experimental group. The studies differed widely (I² = 93%), and the estimate fell to 0.642 after an adjustment for publication bias. The article does not say how students were assigned in the pooled studies.
 
 > "When the results of our study were analyzed according the random effect model, the effect size was found to be significant with a confidence interval of 95% (Z = 5,115, p<.05). The value of the average effect size was found to be 0,728 and positive."
 

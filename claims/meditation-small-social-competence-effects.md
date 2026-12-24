@@ -69,7 +69,7 @@ The review's percentage-of-significant-effects comparison for facilitator type o
 ## Related Claims
 - [Evidence on meditation and academic achievement is scant: only three published studies, with the strongest from TM programmes on standardised test scores](meditation-academic-achievement-insufficient-evidence.md) — related
 - [School meditation programmes foster small improvements in well-being, more consistently reducing negative outcomes than promoting positive ones](meditation-small-wellbeing-gains-negative-outcomes.md) — related
-- [Interventions with high schoolers and young adults show strong consistent improvement in cognitive regulation and small but significant improvements in health, mental health, and delinquency](sr-interventions-improve-cognitive-regulation-young-adults.md) — related
+- [A practice brief reports, without printed effects, that self-regulation programmes improve cognitive regulation in high school students and young adults](sr-interventions-improve-cognitive-regulation-young-adults.md) — related
 - [SEL programs improve social emotional skills](sel-programs-improve-social-emotional-skills.md) — related
 - [Social and personal skills interventions were highly effective, with only 2 of 6 studies (33%) reporting a small and statistically insignificant change.](social-personal-skills-interventions-highly-effective-4-of-6.md) — related
 - [Students reported an overall increased awareness of their cognitive and emotional processes after the contemplative practices](contemplative-practices-awareness-cognitive-emotional-processes.md) — related

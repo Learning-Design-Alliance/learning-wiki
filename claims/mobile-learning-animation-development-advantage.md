@@ -45,5 +45,5 @@ All participants developed an animation in 90 minutes; animations were graded by
 
 
 ## Related Claims
-- [Mobile learning applications improve undergraduate academic achievement compared with traditional lecture-based instruction](mobile-learning-improves-achievement-quasi-experiment.md) — related
+- [Undergraduates taught with tablets and mobile access to course materials scored higher on a course achievement test than those taught by lectures with computer access to the materials](mobile-learning-improves-achievement-quasi-experiment.md) — related
 - [The achievement advantage of mobile learning persisted at a six-month follow-up test](mobile-learning-achievement-persistence-follow-up.md) — related

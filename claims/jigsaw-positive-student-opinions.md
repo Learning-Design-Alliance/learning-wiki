@@ -50,6 +50,5 @@ Open-ended Jigsaw Opinion Scale given only to the 32-student jigsaw group at the
 - [Participants held positive attitudes toward Web-based reading strategy instruction](positive-attitudes-toward-web-based-strategy-instruction.md) — related
 - [EFL students who used peer review report high acceptance of collaborative work, with 80% preferring group work and enjoying the process](peer-review-collaborative-work-perception-efl.md) — related
 - [Students' positive attitudes toward jigsaw learning depend on the teacher being good, with no difference in teacher skills rated between conditions.](positive-attitudes-contingent-on-good-teaching.md) — related
-- [Most undergraduate dental students in the jigsaw group reported that the method enhanced their understanding, provided adequate discussion time, and allowed effective contribution](jigsaw-student-feedback-dental.md) — related
 - [Eighth graders perceived the realistic-context material as lifelike and easier to comprehend and valued the cooperative group work](8th-graders-perceived-realistic-context-material-lifelike-easier.md) — related
 - [Interviewed students perceived mainly positive effects of the small-subset intervention with negligible negative side effects](interviews-positive-perceptions.md) — related

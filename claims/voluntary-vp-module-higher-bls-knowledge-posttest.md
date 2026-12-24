@@ -47,7 +47,7 @@ Randomised trial of 226 first-year medical students; knowledge measured with 60 
 ## Related Claims
 - [VP users outperformed experimental-group students who deliberately did not use VPs (ES = 0.68), while non-users did not differ from controls](vp-users-vs-nonusers-knowledge-difference.md) — related
 - [VP users performed better on some key BLS-AED skills: opening airways, checking circulation and knowing when to stop BLS](vp-users-better-some-bls-skills.md) — related
-- [Simulation training across medical and surgical scenarios yields significantly higher OSCE scores than didactic lectures across two year groups](simulation-higher-osce-scores-zhang.md) — a broader claim this one bears on
+- [Medical students at sites with simulation training scored higher on OSCE stations than those at sites with didactic lectures, in two year groups](simulation-higher-osce-scores-zhang.md) — a broader claim this one bears on
 - [Scenario-based simulation yields higher post-test knowledge scores than video-based training in anaesthesia undergraduates learning perioperative anaphylaxis management](sbs-higher-post-test-than-vbt-perioperative-anaphylaxis.md) — related
 - [AI-powered simulated patient practice with automated rubric-based feedback: medical students' headache history-taking OSCE scores rose from pre-test to post-test in a single-group pre-post study](aisp-cortex-improves-headache-osce-scores.md) — related
 - [CoI-based blended learning improved skill performance and management efficiency subscores of practical ability more than face-to-face teaching](coi-blended-learning-skill-performance-efficiency.md) — a broader claim this one bears on

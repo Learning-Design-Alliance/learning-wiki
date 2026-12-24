@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Short-time chapter-based mid-semester assessments are associated with significantly higher mid-exam pass rates than long-time unit-based assessments
-description: Short-time chapter-based mid-semester assessments are associated with significantly higher mid-exam pass rates than long-time unit-based assessments
+title: "A semester with short chapter exams had a higher share of students passing the mid-semester exams than semesters with long unit exams, but final-exam pass rates were similar"
+description: "A semester with short chapter exams had a higher share of students passing the mid-semester exams than semesters with long unit exams, but final-exam pass rates were similar"
 id: chapter-based-short-time-mid-exams-higher-pass-rate
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 1
 ---
 
-# Short-time chapter-based mid-semester assessments are associated with significantly higher mid-exam pass rates than long-time unit-based assessments
+# A semester with short chapter exams had a higher share of students passing the mid-semester exams than semesters with long unit exams, but final-exam pass rates were similar
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` The percentage of students scoring above 70% on mid-exams was significantly higher in SP21, which used thirteen 30-minute chapter exams, than in FA20 and FA19, which used three 2.45-hour unit-based exams. [→ Neel Haldolaarachchige and Kalani Hettiarachchilage 2022](#neel-haldolaarachchige-and-kalani-hettiarachchilage-2022)
+`q2 i?` The percentage of students scoring above 70% on mid-exams was higher in SP21, which used thirteen 30-minute chapter exams, than in FA20 and FA19, which used three 2.45-hour unit-based exams; the share above 70% on the cumulative final exam was very similar in all three semesters. [→ Neel Haldolaarachchige and Kalani Hettiarachchilage 2022](#neel-haldolaarachchige-and-kalani-hettiarachchilage-2022)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Neel Haldolaarachchige and Kalani Hettiarachchilage. (2022). Comparison of stude
 
 `q2 · i?` · `causal · r1`
 
-Cross-semester comparison of mid-exam pass rates: in SP21, thirteen 30-minute closed-book chapter exams replaced the three 2.45-hour unit-based mid-exams used in FA19 and FA20, and the percentage of students above 70% was "significantly higher in SP21 compared to that of F A20 and F A19".
+Cross-semester comparison of mid-exam pass rates: in SP21, thirteen 30-minute closed-book chapter exams replaced the three 2.45-hour unit-based mid-exams used in FA19 and FA20, and a higher percentage of students scored above 70% in SP21. No statistical test is reported, and the percentage above 70% on the final exam was very similar in all three semesters. SP21 also added optional weekly practice questions and dropped the two lowest chapter quizzes.
 
 > "However, students' percentage above 70% in mid-exams is significantly higher in SP21 compared to that of F A20 and F A19."
 

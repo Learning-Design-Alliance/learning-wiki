@@ -49,7 +49,7 @@ Time-to-intervention analysis of the trial's video-recorded 12-month scenarios (
 - [Low-dose, high-frequency ALS training yields higher overall simulation-based resuscitation performance scores at 12 months than annual full-day training](ldhf-als-higher-overall-performance-12-months.md) — a broader claim this one bears on
 - [An independent blinded supplementary rating confirms higher performance in the low-dose high-frequency group](ldhf-als-blinded-supplementary-validation.md) — related
 - [The feedback group shows longer hands-off time and total CPR time than the control group in 30:2 cycles](feedback-group-longer-hands-off-time.md) — related
-- [Real-time feedback training improves the compression target and depth control in 30:2 CPR cycles](real-time-feedback-improves-compression-30-2-cycles.md) — related
+- [In 30:2 CPR cycles, medical students who trained and were tested with real-time feedback met the compression target more often and controlled depth better than students without feedback](real-time-feedback-improves-compression-30-2-cycles.md) — related
 - [Real-time feedback systems generally improve CPR quality in simulation-based training, particularly compression rate and depth](real-time-feedback-improves-cpr-quality-simulation.md) — related
 - [Feedback-based CPR training is associated with more accurate chest compression performance than standard instruction](feedback-based-cpr-training-improves-compression-performance.md) — related
 - [Hands-off ratio of 40% in simulated rural EMS resuscitation indicates minimization of interruptions in chest compressions was not performed well](rural-ems-hands-off-ratio-40-percent.md) — related

@@ -48,6 +48,6 @@ Authors' interpretation of the final five weeks of the semester, in which self-r
 ## Related Claims
 - [Teacher agency development proceeds through temporal phases in which different subsystems dominate](agency-subsystems-dominate-temporally.md) — related
 - [Challenges of blended delivery catalyse opportunities for teacher agency growth](blended-challenges-catalyse-agency-growth.md) — related
-- [Reflexive noticing shifts teacher discourse from stabilization to possibility, while surprises alone often re-stabilize it](reflexive-noticing-shifts-stabilization-to-possibility-discourse.md) — related
-- [The better the five foundations are integrated, the greater the probability of success in the designed setting](foundation-integration-predicts-environment-success.md) — related
+- [In one school's year-long intervention, teachers' talk about students opened up through reflexive noticing, while surprises alone were often explained away as exceptions](reflexive-noticing-shifts-stabilization-to-possibility-discourse.md) — related
+- [Land and Hannafin argue that a learning environment is more likely to succeed the better its five foundations are integrated](foundation-integration-predicts-environment-success.md) — related
 - [Switching to an updated synchronous platform catalysed the teacher's ongoing teaching innovation](platform-switch-catalyses-teaching-innovation.md) — related

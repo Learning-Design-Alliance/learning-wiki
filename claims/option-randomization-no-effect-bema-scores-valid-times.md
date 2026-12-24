@@ -46,4 +46,3 @@ Retrospective analysis of BEMA responses from 3480 students at TAMU administered
 
 ## Related Claims
 - [Shuffling the order of independent BEMA questions does not affect scores, while shuffling dependent questions does](shuffling-dependent-questions-affects-bema-scores.md) — related
-- [Smaller local LLMs show a minor position bias toward option ordering and partially guessing-like error variation, but accuracy remains relatively stable across permutations and repeated sampling runs](minor-position-bias-and-partial-guessing-in-small-llms.md) — related

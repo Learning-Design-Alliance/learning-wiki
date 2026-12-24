@@ -8,12 +8,12 @@ generated:
   by: "process:wiki-ingest"
   at: 2026-11-02
 evidence_strength: weak
-newest_evidence: 2011
+newest_evidence: 2013
 sources:
-  - id: jason-paul-siko-2011
-    resource: "http://it.coe.uga.edu/wwild/pptgames"
-    title: "Jason Paul Siko. (2011). Homemade PowerPoint Games. http://it.coe.uga.edu/wwild/pptgames"
-    author: Jason Paul Siko
+  - id: siko-2013
+    resource: "https://eric.ed.gov/?id=EJ1007072"
+    title: "Siko, J. P. (2013). Are They Climbing the Pyramid? Rating Student-Generated Questions in a Game Design Project. Canadian Journal of Learning and Technology. https://eric.ed.gov/?id=EJ1007072"
+    author: Siko, J. P.
     q: 2
     i: "?"
     kind: causal
@@ -24,16 +24,16 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r?` · `q2`
-> **Currency** · newest study 2011 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2013 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` All published studies to date, including a roughly 150-student chemistry study, found no statistically significant performance difference between treatment and control groups. [→ Jason Paul Siko 2011](#jason-paul-siko-2011)
+`q2 i?` All published studies to date, including a roughly 150-student chemistry study, found no statistically significant performance difference between treatment and control groups. [→ Siko 2013](#siko-2013)
 
 ## Evidence
 
-### Jason Paul Siko 2011
+### Siko 2013
 
-Jason Paul Siko. (2011). Homemade PowerPoint Games. http://it.coe.uga.edu/wwild/pptgames
+Siko, J. P. (2013). Are They Climbing the Pyramid? Rating Student-Generated Questions in a Game Design Project. Canadian Journal of Learning and Technology. https://eric.ed.gov/?id=EJ1007072
 
 `q2 · i?` · `causal · r?`
 
@@ -48,5 +48,5 @@ The article's narrative review of prior studies (Parker 2004; Barbour, Clesson, 
 - [Students creating homemade PowerPoint games in an environmental chemistry class wrote primarily knowledge-level questions](ppt-games-primarily-knowledge-questions.md) — related
 - [Students who created games twice did not write significantly more higher-order questions than students who created games once](repeat-game-design-no-significant-question-gain.md) — related
 - [An earlier analysis found 94% of student game questions were Knowledge-level and none exceeded Application](barbour-kromrei-94-percent-knowledge-questions.md) — related
-- [Game-based instruction significantly improved students' food and drink habits relative to PowerPoint instruction](game-based-instruction-improves-food-drink-habits.md) — related
-- [Computer game-based instruction produced significantly better nutrition knowledge than multimedia PowerPoint instruction in third graders](game-based-nutrition-knowledge-better-than-powerpoint.md) — reports the opposite
+- [Third graders taught nutrition with computer games rated their food and drink habits slightly higher than a class taught with PowerPoint](game-based-instruction-improves-food-drink-habits.md) — related
+- [Third graders taught nutrition with computer games scored higher on a knowledge test than a class taught with PowerPoint](game-based-nutrition-knowledge-better-than-powerpoint.md) — reports the opposite

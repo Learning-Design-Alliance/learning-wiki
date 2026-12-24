@@ -48,7 +48,7 @@ Quasi-experimental pre- and post-test study with 43 junior-year teacher trainees
 ## Related Claims
 - [Trainees found text-to-speech websites user-friendly and useful and expressed intent to use them again](tts-reflections-user-friendly-useful.md) — related
 - [Trainee interviews indicated the phonics-oriented training improved EFL teachers' pronunciation, vocabulary and attitudes toward learning](phonics-training-improved-teacher-pronunciation-vocabulary.md) — related
-- [Cooperative Learning activities improve EFL university students' oral fluency of speaking compared with conventional instruction](cooperative-learning-activities-improve-efl-oral-fluency.md) — related
+- [EFL university students taught through cooperative learning activities for a month scored higher on oral fluency than a control group](cooperative-learning-activities-improve-efl-oral-fluency.md) — related
 - [Experimental group taught with oral communicative tasks significantly outperformed the control group on all post-task speaking components](oct-post-task-outperformed-control.md) — related
 - [The control group showed no significant change in speaking fluency from pre-test to post-test](control-group-no-fluency-change.md) — related
 - [S&I test scores reflect holistic speaking constructs including language resource, coherence, hesitation and task achievement](si-holistic-speaking-score-constructs.md) — related

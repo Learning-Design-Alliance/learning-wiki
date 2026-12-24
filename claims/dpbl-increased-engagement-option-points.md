@@ -48,4 +48,4 @@ The article states as background, citing prior work, that "Tutors report increas
 - [CHW trainees value realistic standardized patient scenarios as a key benefit of simulation-based MI training](chws-value-realistic-sp-scenarios-in-mi-simulation-training.md) — related
 - [Students perceived that video made the PBL scenario seem more real by providing visual cues and context absent from text](vp-pbl-video-makes-scenario-real.md) — related
 - [Specialty nurses and their trainers reported that the closer training content is to authentic clinical scenarios, the smoother its translation into practice](contextualized-teaching-facilitates-transfer.md) — a broader claim this one bears on
-- [Moderate stress and anxiety can facilitate health professional students' learning in simulation, improving preparedness and performance](moderate-stress-anxiety-facilitates-simulation-learning.md) — related
+- [Reviewed studies link moderate stress and anxiety in simulation with better preparation and performance among health professional students, but findings are mixed](moderate-stress-anxiety-facilitates-simulation-learning.md) — related

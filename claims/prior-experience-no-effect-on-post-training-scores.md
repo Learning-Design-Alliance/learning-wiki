@@ -47,7 +47,7 @@ Comparison of post-training scores by prior experience (Table 2) showed non-sign
 ## Related Claims
 - [Higher educational qualification and longer nursing experience predict self‐reported skills, but demographic factors do not predict perceived knowledge](qualification-experience-predict-skills-not-knowledge.md) — reports the opposite
 - [Background variables (need for cognition, test anxiety, mindset, puzzle experience) showed no consistent moderating patterns across the three experiments](background-moderators-no-consistent-patterns.md) — related
-- [Three-hour simulation-based tourniquet training significantly improves medical interns' knowledge, skills, attitudes, self-confidence and self-efficacy](simulation-tourniquet-training-improves-intern-outcomes.md) — related
+- [Medical interns' tourniquet knowledge and checklist-scored skills, and their self-rated attitudes, self-confidence and self-efficacy, rose after a three-hour simulation-based training](simulation-tourniquet-training-improves-intern-outcomes.md) — related
 - [Student perceptions of LLM influence on collaboration and creativity do not differ significantly by digital familiarity, AI comfort, or prior AI use](no-perception-differences-by-digital-familiarity-ai-comfort-prior-use.md) — related
 - [Nurses' working experience is associated with AI competence; other demographics show no significant association](working-experience-associated-with-aic-nurses.md) — related
 - [Prior experience of tourniquet-related complications showed no overall significant association with knowledge, but participants with prior complications answered the complication-reporting item better (p = 0.026)](complication-experience-reporting-knowledge-association.md) — related

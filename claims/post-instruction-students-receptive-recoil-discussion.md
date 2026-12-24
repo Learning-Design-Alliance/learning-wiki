@@ -47,4 +47,4 @@ A small informal evaluation with 18 students after instruction using the paper's
 ## Related Claims
 - [Deep understanding is characterized by coherent, interconnected mental schemas that make knowledge transferable](understanding-as-connected-coherent-schemas.md) — a broader claim this one bears on
 - [EFL students interviewed after metacognitive strategy training said they had become more self-reliant in monitoring their writing processes and progress](metacognitive-training-increases-writing-self-monitoring.md) — related
-- [ECHO case-based sessions led most responding physicians to report new learning and many case presenters to change patient care plans](echo-case-learning-care-plan-changes.md) — related
+- [In post-session surveys, 85% of responses from physicians in ECHO case-based sessions on opioid use disorder reported new learning, and 77% of responses about a presented case reported a changed care plan](echo-case-learning-care-plan-changes.md) — related

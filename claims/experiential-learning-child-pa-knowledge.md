@@ -46,5 +46,5 @@ Systematic review of knowledge outcomes: only two studies were eligible. The rev
 
 ## Related Claims
 - [Experiential learning interventions show medium effects on children's physical activity attitudes in two of three studies](experiential-learning-child-pa-attitudes.md) — related
-- [Experiential learning interventions improve physical activity behaviour in school-aged children, with six of eight studies showing medium to large effects](experiential-learning-improves-child-pa-behaviour.md) — related
-- [Experiential learning interventions among children under five show small to medium effects on behaviour, with evidence needing strengthening](experiential-learning-under-five-pa-behaviour.md) — related
+- [Six of eight trials of experiential learning interventions showed medium to large effects on school-aged children's physical activity behaviour or fitness](experiential-learning-improves-child-pa-behaviour.md) — related
+- [Two parent-facilitated experiential learning interventions showed small to medium effects on infants' tummy time](experiential-learning-under-five-pa-behaviour.md) — related

@@ -45,7 +45,7 @@ Requirements derivation combining an online survey (n = 570 students from three 
 
 
 ## Related Claims
-- [Integrating the IDSA into an existing learning management system limited usability, as the platform predefined frontend structure and navigation](idsa-lms-integration-usability-tradeoff.md) — related
+- [Integrating a digital study assistant into an existing learning management system limited its usability, its developers report, because the platform partly predefined the frontend structure and navigation](idsa-lms-integration-usability-tradeoff.md) — related
 - [Most field-test students elected introductory tutorial information, supporting the tutorial requirement for usability](idsa-tutorial-uptake-supports-usability-requirement.md) — a narrower finding that bears on this claim
 - [Field-tested IDSA prototype received moderate usability ratings: usage enjoyment highest, design and realization lowest](idsa-usability-ratings-enjoyment-high-design-low.md) — related
 - [In a three-month field test, exploration and learning-organization functionalities were the most used, while social and data-ethics functionalities were used least](idsa-field-test-functionality-usage-rankings.md) — related

@@ -13,14 +13,14 @@ generated:
 # Application of Knowledge
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 16 claims (12 for, 2 mixed, 2 against) · 32 studies (12 causal, 7 quant-synthesis, 5 review, 3 qualitative, 2 design, 2 theoretical, 1 associational), `q1`–`q4` · 7 of 32 report an effect size · 9 claims rest on one study
+> **Evidence** · 16 claims (12 for, 2 mixed, 2 against) · 34 studies (13 causal, 8 quant-synthesis, 5 review, 3 qualitative, 2 design, 2 theoretical, 1 associational), `q1`–`q4` · 8 of 34 report an effect size · 7 claims rest on one study
 
 ## Description
 Application of Knowledge asks learners to use newly acquired concepts, procedures, or principles to solve real-world problems, analyze case studies, or complete authentic tasks. Rather than ending instruction at recall or explanation, it requires learners to act on content — deciding, diagnosing, designing, or performing — which consolidates understanding and reveals gaps that passive study conceals.
 
 ## Design Implications
 
-Application is where learning consolidates: retrieving and using knowledge in varied contexts strengthens retention and supports transfer far better than restudy alone [Example-based sequences outperform problem-only practice for novices, and fading support is argued to aid transfer](../claims/worked-examples-with-practice-improve-transfer.md) [+S]. Application tasks should present the whole problem, not isolated fragments, because whole-task practice builds the integrated schemas needed for real performance [A training-design argument, not tested by any study recorded here, holds that practising whole complex tasks improves transfer of complex skills](../claims/whole-task-performance-improves-transfer.md) [+W]. Prompting learners to explain their reasoning during application further deepens conceptual understanding [Self-explanation improves conceptual understanding.](../claims/self-explanation-improves-conceptual-understanding.md) [+S].
+Application is where learning consolidates: retrieving and using knowledge in varied contexts strengthens retention and supports transfer far better than restudy alone [Example-based sequences outperform problem-only practice for novices, and fading support is argued to aid transfer](../claims/worked-examples-with-practice-improve-transfer.md) [+S]. Application tasks should present the whole problem, not isolated fragments, because whole-task practice builds the integrated schemas needed for real performance [Courses built around whole tasks with the 4C/ID model raised performance on average in one meta-analysis, but no study recorded here isolates whole-task practice as the cause of better transfer](../claims/whole-task-performance-improves-transfer.md) [+W]. Prompting learners to explain their reasoning during application further deepens conceptual understanding [Self-explanation improves conceptual understanding.](../claims/self-explanation-improves-conceptual-understanding.md) [+S].
 
 ### Context
 #### Requirements
@@ -41,7 +41,7 @@ Application is where learning consolidates: retrieving and using knowledge in va
 - Novices benefit only when application is heavily scaffolded or preceded by worked examples [Worked examples reduce unnecessary search for novices.](../claims/worked-examples-reduce-novice-search.md) [+M]
 
 ### Target Learning Goals
-- Transfer: using concepts in novel, real-world situations [A training-design argument, not tested by any study recorded here, holds that practising whole complex tasks improves transfer of complex skills](../claims/whole-task-performance-improves-transfer.md) [+W]
+- Transfer: using concepts in novel, real-world situations [Courses built around whole tasks with the 4C/ID model raised performance on average in one meta-analysis, but no study recorded here isolates whole-task practice as the cause of better transfer](../claims/whole-task-performance-improves-transfer.md) [+W]
 - Integration: connecting declarative knowledge to procedural skill
 - Diagnosis and judgment: recognizing which concept applies in a messy, ill-structured situation
 - Retention: strengthening memory through retrieval and use [Spaced repetition improves retention.](../claims/spaced-practice-improves-retention.md) [+S]

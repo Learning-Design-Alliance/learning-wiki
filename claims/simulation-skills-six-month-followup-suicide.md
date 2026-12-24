@@ -48,7 +48,7 @@ Meta-analysis of 8 RCTs (n = 1,097) assessing skills. The six-month pooled effec
 ## Related Claims
 - [Simulation training improves attitudes toward suicide risk assessment compared with active comparators immediately after training and compared with inactive comparators at 2–4 months](simulation-training-improves-attitudes-suicide-risk.md) — related
 - [Skill retention after simulation is rarely measured; at 2-month follow-up only the VR group maintained significant ISVS improvement](simulation-skill-retention-two-month-follow-up.md) — related
-- [IVR knowledge benefits appear immediately post-intervention but attenuate at later follow-up](ivr-knowledge-gains-attenuate-at-follow-up.md) — related
+- [The knowledge benefit of IVR simulation was significant immediately after the intervention but not at later follow-up, though the two did not differ significantly](ivr-knowledge-gains-attenuate-at-follow-up.md) — related
 - [Meta-analysis of RCTs finds no significant effect of simulation training on factual knowledge about suicide](simulation-no-knowledge-effect-rct-meta.md) — related
 - [Onsite training skill effects are larger at immediate post‐intervention than at follow‐up, while hybrid skill effects do not differ by assessment point](onsite-skill-effects-larger-immediate-post-intervention.md) — related
 - [Virtual patient simulations show mixed effects: improved diagnostic accuracy in one trial, no advantage over video teaching in another, and short-lived knowledge gains](virtual-patients-mixed-psychiatry.md) — related

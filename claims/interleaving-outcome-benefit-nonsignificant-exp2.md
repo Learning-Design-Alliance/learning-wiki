@@ -42,13 +42,13 @@ Experiment 2 independent t-test (Bonferroni-corrected p < 0.025) on the 10-item 
 > "the actual learning outcomes were higher for the interleaved study condition (M = 6.92, SD = 2.06) than for the blocked study condition (M = 5.83, SD = 1.60). However, in contrast to our expectations, this difference was not statistically significant, t(297) = -1.99, p = 0.048, Cohen's d = -0.23."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Experiment 2 prints the blocked test score as M = 5.83, SD = 1.60, the same figures as that group's predicted score a few lines earlier. With the interleaved mean of 6.92 (SD 2.06) they do not give the printed t = -1.99 or d = -0.23, so the blocked mean looks like a copying error in the article.
 
 ## Related Claims
 - [Interleaved practice produces higher mathematics test scores than blocked practice in a classroom experiment](interleaved-practice-higher-math-test-scores.md) — related
 - [At a 1-day test delay, interleaved practice yields a moderate benefit over blocked practice (d = 0.42)](interleaved-benefit-one-day-delay-d042.md) — related
 - [The interleaving benefit appears in three of four problem-type-by-delay comparisons; the slope-problem effect at 1 day was not statistically significant](interleaving-benefit-by-problem-type-and-delay.md) — related
-- [The test benefit of interleaved practice does not diminish over time and perhaps grows larger (d = 0.79 at 30 days)](interleaving-benefit-persists-thirty-days.md) — related
+- [Interleaved practice still gave higher mathematics test scores than blocked practice 30 days after a review (d = 0.79), with no significant change in the benefit from 1 day to 30 days](interleaving-benefit-persists-thirty-days.md) — related
 - [The interleaving benefit is not caused by spacing, and the benefit extends to delayed tests](interleaving-not-spacing-persists-over-delay.md) — a broader claim this one bears on
 - [A pilot study with 83 seventh graders found a large interleaving benefit (d = 0.97) preceding the main trial](interleaving-pilot-study-large-effect.md) — related
 - [Interleaved practice shows no statistically significant benefit for metacognitive monitoring accuracy compared with blocked practice](no-interleaving-benefit-metacognitive-accuracy.md) — related

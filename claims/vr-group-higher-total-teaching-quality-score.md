@@ -46,6 +46,6 @@ Randomized controlled teaching experiment; the omnibus total score across online
 
 ## Related Claims
 - [No statistically significant difference between VR and control groups in offline image interpretation or patient inquiry scores](no-difference-offline-image-reading-patient-inquiry.md) — related
-- [Blended MOOC-virtual simulation teaching produces higher Structured Clinical Skills Assessment scores than traditional teaching](mooc-virtual-simulation-higher-clinical-skills-assessment-scores.md) — related
+- [Students taught with a blended MOOC-virtual simulation model scored higher on a Structured Clinical Skills Assessment than students taught traditionally, in a non-randomised comparison](mooc-virtual-simulation-higher-clinical-skills-assessment-scores.md) — related
 - [Undergraduates trained on a VR cataract simulation platform scored significantly higher total scores than traditionally trained peers in both traditional and VR assessments](vr-cataract-simulation-higher-total-scores.md) — related
 - [BOPPPS-plus-scenario-simulation teaching was associated with significantly higher summative assessment and total scores than traditional lecture-based instruction](boppps-simulation-higher-summative-total-scores.md) — related

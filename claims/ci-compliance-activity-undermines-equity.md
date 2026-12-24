@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Continuous improvement can fall short when it becomes a compliance-based checklist activity detached from purpose and equity
-description: Continuous improvement can fall short when it becomes a compliance-based checklist activity detached from purpose and equity
+title: "Education leaders warn that continuous improvement falls short on equity when it becomes a compliance checklist detached from its purpose"
+description: "Education leaders warn that continuous improvement falls short on equity when it becomes a compliance checklist detached from its purpose"
 id: ci-compliance-activity-undermines-equity
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: "?"
 ---
 
-# Continuous improvement can fall short when it becomes a compliance-based checklist activity detached from purpose and equity
+# Education leaders warn that continuous improvement falls short on equity when it becomes a compliance checklist detached from its purpose
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r?` · `q2`
 > **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Engaging in continuous improvement methods only in a rote, compliance-oriented way removes the possibility of truly improving equity. [→ Valdez 2020](#valdez-2020)
+`q2 i?` Several interviewed leaders said that continuous improvement methods cannot advance equity when they are used only in a rote, compliance-oriented way. [→ Valdez 2020](#valdez-2020)
 
 ## Evidence
 
@@ -48,6 +48,6 @@ In the barriers section of the interview study, a leader described how improveme
 - [The guide argues that overfocusing on intervention selection alone risks a 'magic bullet' view because average positive outcomes do not guarantee local success](magic-bullet-risk-selection-without-needs-assessment.md) — the general claim this finding bears on, with the studies behind it
 - [SWOT in educational settings is typically applied superficially, episodically, and detached from improvement cycles](swot-applied-superficially-episodically-in-schools.md) — related
 - [Relational trust shapes whether SWOT functions as organisational learning or superficial compliance](trust-determines-swot-diagnostic-quality.md) — related
-- [Relational elements — trust, voice and agency, and equity — are preconditions for restorative practices to work](relational-elements-precede-technical-restorative-results.md) — related
+- [A practitioner guide argues that relational elements (trust, voice and agency, and equity) need to be in place for restorative practices to work well](relational-elements-precede-technical-restorative-results.md) — related
 - [Technical restorative practices implementation falls short when the adaptive components of values, mindsets, and beliefs have not shifted](adaptive-shift-precedes-technical-restorative-success.md) — related
 - [Leaders caution that disaggregating data by student demographics is only the beginning of using continuous improvement for equity, not its entirety](data-disaggregation-beginning-not-entirety.md) — related

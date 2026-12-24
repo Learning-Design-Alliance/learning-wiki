@@ -47,4 +47,4 @@ The authors' comparative assertion, drawn from their teaching experience at Geor
 ## Related Claims
 - [Concrete categories naming canonical quantum systems (hydrogen atom, harmonic oscillator) scored higher than those naming infinite square well or free particle](canonical-quantum-system-categories-scored-higher.md) — related
 - [Upper-level quantum mechanics students often categorize problems by surface features rather than solution similarity](qm-students-poor-problem-categorization.md) — related
-- [When prompted, most students reflect on derived expressions superficially and fail to connect terms to the relevant physics](superficial-reflection-on-derived-expressions.md) — related
+- [In think-aloud interviews with eight physics students, only one connected the terms of a derived expression to the relevant physics when prompted to reflect](superficial-reflection-on-derived-expressions.md) — related

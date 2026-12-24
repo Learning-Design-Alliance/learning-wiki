@@ -38,7 +38,7 @@ Kirschner recommends that teacher participation in research and design be served
 
 ## Claims
 
-- [Participatory design yields teacher ownership but carries tradeoffs and omits the learner](../claims/participatory-design-ownership-tradeoffs.md) [~W]
+- [Participatory design may give teachers more ownership, but a commentary warns that it costs time and energy, may blind teacher-designers to users' problems, and needs direct student participation](../claims/participatory-design-ownership-tradeoffs.md) [~W]
 - [Teachers designing TEL face serious constraints of time, expertise and endorsement](../claims/teacher-designers-time-expertise-constraints.md) [~W]
 
 ## Related Strategies

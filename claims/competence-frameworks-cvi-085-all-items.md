@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Expert-constructed competence frameworks for nurse airway training achieved a Content Validation Index of at least 0.85 on all items after Delphi revision
-description: Expert-constructed competence frameworks for nurse airway training achieved a Content Validation Index of at least 0.85 on all items after Delphi revision
+title: "Expert nurses agreed on competence frameworks for training nurses in emergency airway care, with every item reaching a Content Validation Index of at least 0.85 after one revision"
+description: "Expert nurses agreed on competence frameworks for training nurses in emergency airway care, with every item reaching a Content Validation Index of at least 0.85 after one revision"
 id: competence-frameworks-cvi-085-all-items
 status: review
 generated:
@@ -9,27 +9,26 @@ generated:
   at: 2026-11-08
 evidence_strength: moderate
 newest_evidence: 2021
-source_checked: 2026-12-23
 recheck_by: 2024
 sources:
   - id: miranda-fernanda-berchelli-girão-alves-gerson-pereira-junior-mazzo-alessandra-2021
     resource: "https://doi.org/10.1590/1518-8345.3380.3434"
     title: "Miranda Fernanda Berchelli Girão; Alves Gerson Pereira-Junior; Mazzo Alessandra. (2021). Competences in the training of nurses to assist the airway of adult patients in urgency and emergency situations. Revista Latino-Americana de Enfermagem. https://doi.org/10.1590/1518-8345.3380.3434"
     author: Miranda Fernanda Berchelli Girão; Alves Gerson Pereira-Junior; Mazzo Alessandra
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 2
 ---
 
-# Expert-constructed competence frameworks for nurse airway training achieved a Content Validation Index of at least 0.85 on all items after Delphi revision
+# Expert nurses agreed on competence frameworks for training nurses in emergency airway care, with every item reaching a Content Validation Index of at least 0.85 after one revision
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2021 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person · **overdue for a recheck since 2024**: tool and model accuracy changes quickly
+> **Evidence** · 1 study · design `r2` · `q1`
+> **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2024**: tool and model accuracy changes quickly
 
 ## Subclaims
-`q2 i?` After content analysis and expert revision, all items of the competence frameworks reached a CVI of at least 0.85, exceeding the 0.80 acceptability threshold the study set. [→ Miranda Fernanda Berchelli Girão; Alves Gerson Pereira-Junior; Mazzo Alessandra 2021](#miranda-fernanda-berchelli-girao-alves-gerson-pereira-junior-mazzo-alessandra-2021)
+`q1 i?` After content analysis and expert revision, all items of the competence frameworks reached a CVI of at least 0.85, exceeding the 0.80 acceptability threshold the study set. [→ Miranda Fernanda Berchelli Girão; Alves Gerson Pereira-Junior; Mazzo Alessandra 2021](#miranda-fernanda-berchelli-girao-alves-gerson-pereira-junior-mazzo-alessandra-2021)
 
 ## Evidence
 
@@ -37,9 +36,9 @@ sources:
 
 Miranda Fernanda Berchelli Girão; Alves Gerson Pereira-Junior; Mazzo Alessandra. (2021). Competences in the training of nurses to assist the airway of adult patients in urgency and emergency situations. Revista Latino-Americana de Enfermagem. https://doi.org/10.1590/1518-8345.3380.3434
 
-`q2 · i?` · `design · r2`
+`q1 · i?` · `design · r2`
 
-Delphi validation with 15 expert nurses in the first round and 13 in the second; items below the 0.80 threshold were revised with expert suggestions, and the final analysis showed "a final analysis on all items with a CVI≥0.85". No effect size is printed.
+Delphi validation with 15 expert nurses in the first round and 13 in the second; items below the 0.80 threshold were revised with expert suggestions, and the final analysis showed "a final analysis on all items with a CVI≥0.85". The index measures agreement among experts; no nurses were trained or tested with the frameworks.
 
 > "In the third phase, some items of the first analysis presented a CVI below 0.80; thus, the comments and suggestions of the experts were considered for the possibility of adjustments, with return to the participants, resulting in a final analysis on all items with a CVI≥0.85."
 

@@ -62,7 +62,7 @@ Simple main effects of time in the same ≥3-day analysis: the article reports s
 > "For the intervention group, “problem-solving” and “seeking social support” scores significantly increased from T0 to T1 (p=0.002; p<0.001, respectively) and from T0 to T2 (p=0.004; p=0.007, respectively)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 2 and Table 3 give baseline group means the opposite way round (knowledge: intervention 3.0 and control 2.8 in Table 2, 2.8 and 3.0 in Table 3), so one table has its group labels swapped. The text agrees with Table 3.
 
 ## Related Claims
 - [Computer-based stress management training significantly improves knowledge about stress management among employees in the full intervention sample](computer-smt-improves-stress-knowledge-full-sample.md) — related

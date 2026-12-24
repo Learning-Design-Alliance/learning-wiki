@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Training intensity was not equivalent between groups, confounding the comparison of VR versus mannequin-based training
-description: Training intensity was not equivalent between groups, confounding the comparison of VR versus mannequin-based training
+title: "Interns trained in VR outscored mannequin-trained interns on thoracentesis, but the VR group's unlimited individual practice may explain the difference rather than VR itself"
+description: "Interns trained in VR outscored mannequin-trained interns on thoracentesis, but the VR group's unlimited individual practice may explain the difference rather than VR itself"
 id: vr-training-intensity-confound
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Training intensity was not equivalent between groups, confounding the comparison of VR versus mannequin-based training
+# Interns trained in VR outscored mannequin-trained interns on thoracentesis, but the VR group's unlimited individual practice may explain the difference rather than VR itself
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
@@ -37,12 +37,12 @@ Han Shaoyu, Tian Zhen, Cui Bingjun, Wu Lang, Chen Zhixiang. (2026). Virtual real
 
 `q2 · i?` · `causal · r2`
 
-This is the authors' interpretation in the Discussion of their RCT design, not a tested result. They note the confound cuts both ways, since VR enables resource-efficient, self-paced learning without such constraints.
+In this randomised trial of 20 medical interns, the VR group scored higher at week 4 (278.4 vs 252.1 of 300, p < 0.001). That unequal practice may explain the difference is the authors' interpretation, not a tested result. They add that the same feature is a practical advantage of VR, which allows self-paced individual practice without sharing equipment.
 
 > "It is important to note that the VR group practiced independently with unlimited repetitions, while the control group practiced in groups of five, sharing one mannequin. This difference in training intensity—rather than VR per se—may have contributed to the observed differences."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 1 gives chi-square 0.175 (p = 0.675) for education, though both groups are 6/4, which gives 0. The abstract says VR was ahead at week 3 (p < 0.01); the results report no significant difference (p = 0.131).
 
 ## Related Claims
 - [By week 3 the VR group caught up with the control group with no significant difference in thoracentesis scores](vr-catches-up-by-week-3.md) — related

@@ -17,7 +17,7 @@ sources:
 # Prompt-based teachable ChatGPT agent structured by a five-stage help-seeking model
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (1 for, 1 mixed) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (1 for, 1 mixed) · 3 studies (3 causal), `q2` · 3 of 3 report an effect size · 1 claim rests on one study
 
 ## Description
 The teachable ChatGPT agent is a prompt-based configuration of gpt-4 that role-plays a help-seeking student learning the eight queens puzzle. The authors "employed a prompt-based design approach that could modify the role of ChatGPT", structuring its responses around Gall's five-stage help-seeking process model, and deliberately "used the original ChatGPT without other augmented techniques" so that its mistakes resemble a beginner and create opportunities for students to teach.

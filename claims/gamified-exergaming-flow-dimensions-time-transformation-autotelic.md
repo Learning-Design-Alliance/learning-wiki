@@ -1,7 +1,7 @@
 ---
 type: claim
-title: A gamified exergaming intervention improves the time transformation and autotelic experience flow dimensions, but not overall dispositional flow
-description: A gamified exergaming intervention improves the time transformation and autotelic experience flow dimensions, but not overall dispositional flow
+title: "Pupils' reported time transformation rose with gamified exergaming and fell with traditional dance teaching, and autotelic experience fell only with traditional teaching; overall flow did not differ"
+description: "Pupils' reported time transformation rose with gamified exergaming and fell with traditional dance teaching, and autotelic experience fell only with traditional teaching; overall flow did not differ"
 id: gamified-exergaming-flow-dimensions-time-transformation-autotelic
 status: review
 generated:
@@ -36,7 +36,7 @@ sources:
     rigour: 2
 ---
 
-# A gamified exergaming intervention improves the time transformation and autotelic experience flow dimensions, but not overall dispositional flow
+# Pupils' reported time transformation rose with gamified exergaming and fell with traditional dance teaching, and autotelic experience fell only with traditional teaching; overall flow did not differ
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · causal `r2` · `q2` · `i1`–`i2`
@@ -55,7 +55,7 @@ Quintas, A., Bustamante, J.-C., Pradas, F., & Castellar, C. (2020). Psychologica
 
 `q2 · i2` · `causal · r2`
 
-Simple ANOVA follow-up of the Time x Treatment interaction on the time transformation dimension of the Dispositional Flow Scale-2, showing significant reduction in the control group with η p2=.046 and significant increase in the experimental group with η p2=.053 (medium effects).
+Simple ANOVA follow-up of the Time x Treatment interaction on the time transformation dimension of the Dispositional Flow Scale-2, showing significant reduction in the control group with η p2=.046 and significant increase in the experimental group with η p2=.053. Flow was self-reported, and grade levels rather than pupils took each condition.
 
 > "Specifically, the time transformation of the control group significantly reduced with time (F(1)=8,28, p=.005, η p2=.046), while it significantly increased in  the experimental group (F(1)=12.02, p=.001, η p2=.053)."
 
@@ -80,10 +80,10 @@ Factorial ANOVA on total dispositional flow scores in the same natural experimen
 > "H4 predicted than with time, the gamified exergaming intervention would improve dispositional flow in students more than the non-gamified and non-exergaming intervention. No interaction effect or main effects on dispositional flow took place."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed statistics do not agree. Motor skill t(406)=-7.21 with partial eta squared .032 (that t gives about .11), while the means in Table 2 (3.78, SD 1.30 vs 4.28, SD 1.07) give a t of about 4.2; commitment t(407)=-4.2 while its means (3.78, SD 1.3 vs 4.54, SD 0.66) give about 7.4. The two t values look swapped, and the control group's two rows in Table 2 are identical.
 
 ## Related Claims
-- [Rhythmic motor skill academic performance is better after a gamified exergaming intervention than after traditional PE teaching](gamified-exergaming-better-rhythmic-motor-skill.md) — related
+- [Primary pupils in grade levels taught dance with gamified exergaming scored higher on a rhythmic motor skill exam than those taught it the traditional way](gamified-exergaming-better-rhythmic-motor-skill.md) — related
 - [Both groups reported overall flow above the scale midpoint and did not differ from each other; only the game group was significantly above it on action-awareness merging and time distortion](flow-subdimensions-significant-only-in-game-group.md) — related
 - [No significant between-group difference was found in overall flow status, flow antecedents, or flow experience](no-between-group-flow-difference.md) — related
 - [A gamified exergaming intervention improves basic psychological needs in primary-school PE compared with a traditional didactic intervention](gamified-exergaming-improves-basic-psychological-needs-pe.md) — related

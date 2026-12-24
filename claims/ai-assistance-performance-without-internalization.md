@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The article reports observational patterns that AI assistance can improve short-term performance while reducing cognitive engagement and independent capability
-description: The article reports observational patterns that AI assistance can improve short-term performance while reducing cognitive engagement and independent capability
+title: "A conceptual paper argues that AI assistance can improve short-term performance while reducing cognitive engagement, without matching gains in independent capability"
+description: "A conceptual paper argues that AI assistance can improve short-term performance while reducing cognitive engagement, without matching gains in independent capability"
 id: ai-assistance-performance-without-internalization
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-10-11
 evidence_strength: weak
 newest_evidence: 2026
-source_checked: 2026-12-23
 sources:
   - id: hyunwoo-kim-2026
     resource: "https://doi.org/10.48550/arxiv.2604.14807"
@@ -21,11 +20,11 @@ sources:
     rigour: 2
 ---
 
-# The article reports observational patterns that AI assistance can improve short-term performance while reducing cognitive engagement and independent capability
+# A conceptual paper argues that AI assistance can improve short-term performance while reducing cognitive engagement, without matching gains in independent capability
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r2` · `q1`
-> **Currency** · newest study 2026 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q1 i?` Across coding, hiring, and educational contexts, the article claims a recurring pattern in which the ability to produce outputs through LLM interaction is interpreted as internalized skill even when underlying understanding remains limited. [→ Hyunwoo Kim 2026](#hyunwoo-kim-2026)
@@ -55,7 +54,7 @@ Cross-contextual observational synthesis (Section 6), explicitly framed as conce
 - [GenAI undermines evidence rules by making work products ambiguous between student competence and AI capability, with substitution capacity depending on task cognitive demands](genai-disrupts-evidence-rules-asymmetrically.md) — related
 - [Aggregate interaction volume did not demonstrate reduced human input; the strongest observed pattern was capacity expansion rather than proven labor substitution](capacity-expansion-not-labor-substitution.md) — related
 - [AI support can improve task performance while weakening users' metacognitive accuracy and leaving their own reasoning unimproved](ai-performance-metacognition-dissociation.md) — a narrower finding that bears on this claim
-- [Higher education students' interactions with an AI automated feedback tool can support the development of their feedback literacy capabilities](ai-feedback-tool-supports-feedback-literacy-development.md) — related
+- [An optional AI feedback tool gives students openings to practise feedback literacy, its pilot’s authors argue, but only about 13% of students used it](ai-feedback-tool-supports-feedback-literacy-development.md) — related
 - [AI-assisted task performance can rise without corresponding gains in underlying knowledge, metacognitive processing, or independent reasoning](ai-performance-learning-gains-diverge.md) — related
 - [Engagement remains an observable and evidential proxy for learning that AI has not broken, though it is not invulnerable](engagement-surviving-proxy.md) — a narrower finding that bears on this claim
 - [Sequencing independent task engagement before LLM consultation is associated with stronger student outputs](independent-work-before-llm-stronger-outputs.md) — related

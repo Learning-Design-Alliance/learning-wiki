@@ -17,7 +17,7 @@ sources:
 # Teach an early, actively delivered learning-strategies module in medical school with spaced follow-up modules
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (1 for, 1 mixed) · 6 studies (2 causal, 2 quant-synthesis, 2 review), `q3`–`q4` · 4 of 6 report an effect size · 1 claim rests on one study
+> **Evidence** · 2 claims (1 for, 1 mixed) · 6 studies (2 causal, 2 quant-synthesis, 2 review), `q2`–`q4` · 4 of 6 report an effect size · 1 claim rests on one study
 
 ## Description
 The author proposes a curriculum program conveying the testing effect, active recall, and spaced repetition, taught "actively by posing questions and quizzing students" and itself repeated at expanding intervals. A basis module of several hours presents the concepts and scientific background, followed by short repetition and application modules restudied at expanding intervals such as 7, 15, 30, and 60 days later.

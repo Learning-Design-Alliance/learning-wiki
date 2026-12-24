@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Language and early writing interventions showed larger effects on researcher-developed than standardized outcome measures, while phonological awareness, print knowledge, and decoding effects were comparable across measure types
-description: Language and early writing interventions showed larger effects on researcher-developed than standardized outcome measures, while phonological awareness, print knowledge, and decoding effects were comparable across mea...
+title: "Language interventions showed larger effects on researcher-developed than on standardized measures, and early writing interventions a significant effect only on researcher-developed ones, while phonological awareness, print knowledge and decoding effects were comparable"
+description: "Language interventions showed larger effects on researcher-developed than on standardized measures, and early writing interventions a significant effect only on researcher-developed ones, while phonological awareness, print knowledge and decoding effects were comparable"
 id: researcher-developed-measures-larger-language-effects
 status: review
 generated:
@@ -11,24 +11,24 @@ evidence_strength: moderate
 newest_evidence: 2021
 sources:
   - id: sarah-herrera-2021
-    resource: "https://ies.ed.gov/ncee/edlabs"
-    title: "Sarah Herrera, Beth M. Phillips, Yi-Chieh Newton, Jennifer L. Dombek, and James A. Hernandez. (2021). Effectiveness of Early Literacy Instruction: Summary of 20 Years of Research. Regional Educational Laboratory Southeast, REL 2021-084. https://ies.ed.gov/ncee/edlabs"
+    resource: "https://eric.ed.gov/?id=ED613947"
+    title: "Sarah Herrera, Beth M. Phillips, Yi-Chieh Newton, Jennifer L. Dombek, and James A. Hernandez. (2021). Effectiveness of Early Literacy Instruction: Summary of 20 Years of Research. Regional Educational Laboratory Southeast, REL 2021-084. https://eric.ed.gov/?id=ED613947"
     author: Sarah Herrera, Beth M. Phillips, Yi-Chieh Newton, Jennifer L. Dombek, and James A. Hernandez
     q: 3
     i: 2
     kind: quant-synthesis
     rigour: 2
   - id: sarah-herrera-2021-2
-    resource: "https://ies.ed.gov/ncee/edlabs"
-    title: "Sarah Herrera, Beth M. Phillips, Yi-Chieh Newton, Jennifer L. Dombek, and James A. Hernandez. (2021). Effectiveness of Early Literacy Instruction: Summary of 20 Years of Research. Regional Educational Laboratory Southeast, REL 2021-084. https://ies.ed.gov/ncee/edlabs"
+    resource: "https://eric.ed.gov/?id=ED613947"
+    title: "Sarah Herrera, Beth M. Phillips, Yi-Chieh Newton, Jennifer L. Dombek, and James A. Hernandez. (2021). Effectiveness of Early Literacy Instruction: Summary of 20 Years of Research. Regional Educational Laboratory Southeast, REL 2021-084. https://eric.ed.gov/?id=ED613947"
     author: Sarah Herrera, Beth M. Phillips, Yi-Chieh Newton, Jennifer L. Dombek, and James A. Hernandez
     q: 3
     i: "?"
     kind: quant-synthesis
     rigour: 2
   - id: sarah-herrera-2021-3
-    resource: "https://ies.ed.gov/ncee/edlabs"
-    title: "Sarah Herrera, Beth M. Phillips, Yi-Chieh Newton, Jennifer L. Dombek, and James A. Hernandez. (2021). Effectiveness of Early Literacy Instruction: Summary of 20 Years of Research. Regional Educational Laboratory Southeast, REL 2021-084. https://ies.ed.gov/ncee/edlabs"
+    resource: "https://eric.ed.gov/?id=ED613947"
+    title: "Sarah Herrera, Beth M. Phillips, Yi-Chieh Newton, Jennifer L. Dombek, and James A. Hernandez. (2021). Effectiveness of Early Literacy Instruction: Summary of 20 Years of Research. Regional Educational Laboratory Southeast, REL 2021-084. https://eric.ed.gov/?id=ED613947"
     author: Sarah Herrera, Beth M. Phillips, Yi-Chieh Newton, Jennifer L. Dombek, and James A. Hernandez
     q: 3
     i: 1
@@ -36,7 +36,7 @@ sources:
     rigour: 2
 ---
 
-# Language and early writing interventions showed larger effects on researcher-developed than standardized outcome measures, while phonological awareness, print knowledge, and decoding effects were comparable across measure types
+# Language interventions showed larger effects on researcher-developed than on standardized measures, and early writing interventions a significant effect only on researcher-developed ones, while phonological awareness, print knowledge and decoding effects were comparable
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · quant-synthesis `r2` · `q3` · `i1`–`i2`
@@ -45,13 +45,13 @@ sources:
 ## Subclaims
 `q3 i2` The weighted effect size for language was significantly larger on researcher-developed measures than standardized ones (0.43 versus 0.12). [→ Sarah Herrera 2021](#sarah-herrera-2021)
 `q3 i?` Phonological awareness effects were statistically comparable across measure types (0.43 researcher-developed versus 0.28 standardized). [→ Sarah Herrera 2021 (2)](#sarah-herrera-2021-2)
-`q3 i?` Early writing improved significantly on researcher-developed measures (0.36) but the standardized effect (0.23) was not statistically significant. [→ Sarah Herrera 2021 (3)](#sarah-herrera-2021-3)
+`q3 i1` Early writing improved significantly on researcher-developed measures (0.36) but the standardized effect (0.23) was not statistically significant. [→ Sarah Herrera 2021 (3)](#sarah-herrera-2021-3)
 
 ## Evidence
 
 ### Sarah Herrera 2021
 
-Sarah Herrera, Beth M. Phillips, Yi-Chieh Newton, Jennifer L. Dombek, and James A. Hernandez. (2021). Effectiveness of Early Literacy Instruction: Summary of 20 Years of Research. Regional Educational Laboratory Southeast, REL 2021-084. https://ies.ed.gov/ncee/edlabs
+Sarah Herrera, Beth M. Phillips, Yi-Chieh Newton, Jennifer L. Dombek, and James A. Hernandez. (2021). Effectiveness of Early Literacy Instruction: Summary of 20 Years of Research. Regional Educational Laboratory Southeast, REL 2021-084. https://eric.ed.gov/?id=ED613947
 
 `q3 · i2` · `quant-synthesis · r2`
 
@@ -61,7 +61,7 @@ Figure 4 comparison across 74 language-teaching interventions (31 researcher-dev
 
 ### Sarah Herrera 2021 (2)
 
-Sarah Herrera, Beth M. Phillips, Yi-Chieh Newton, Jennifer L. Dombek, and James A. Hernandez. (2021). Effectiveness of Early Literacy Instruction: Summary of 20 Years of Research. Regional Educational Laboratory Southeast, REL 2021-084. https://ies.ed.gov/ncee/edlabs
+Sarah Herrera, Beth M. Phillips, Yi-Chieh Newton, Jennifer L. Dombek, and James A. Hernandez. (2021). Effectiveness of Early Literacy Instruction: Summary of 20 Years of Research. Regional Educational Laboratory Southeast, REL 2021-084. https://eric.ed.gov/?id=ED613947
 
 `q3 · i?` · `quant-synthesis · r2`
 
@@ -71,11 +71,11 @@ Comparison across 36 phonological awareness interventions in table B10. The revi
 
 ### Sarah Herrera 2021 (3)
 
-Sarah Herrera, Beth M. Phillips, Yi-Chieh Newton, Jennifer L. Dombek, and James A. Hernandez. (2021). Effectiveness of Early Literacy Instruction: Summary of 20 Years of Research. Regional Educational Laboratory Southeast, REL 2021-084. https://ies.ed.gov/ncee/edlabs
+Sarah Herrera, Beth M. Phillips, Yi-Chieh Newton, Jennifer L. Dombek, and James A. Hernandez. (2021). Effectiveness of Early Literacy Instruction: Summary of 20 Years of Research. Regional Educational Laboratory Southeast, REL 2021-084. https://eric.ed.gov/?id=ED613947
 
 `q3 · i1` · `quant-synthesis · r2`
 
-Comparison across 11 early writing interventions (7 researcher-developed, 4 standardized measures) in figure 9. The researcher-developed weighted effect size was 0.36, equivalent to a 14 percentile point increase; the standardized effect of 0.23 was not statistically significant.
+Comparison across 11 early writing interventions (7 researcher-developed, 4 standardized measures) in figure 9. The researcher-developed weighted effect size was 0.36, equivalent to a 14 percentile point increase; the standardized effect of 0.23 was not statistically significant. The report does not test the difference between the two measure types for early writing.
 
 > "interventions that taught early writing significantly improved early writing performance on researcher-developed outcome measures, among the 11 interventions evaluated in high-quality impact studies and included at least one effect size estimate (weighted effect size of 0.36; figure 9; see also table B18"
 
@@ -89,6 +89,6 @@ Comparison across 11 early writing interventions (7 researcher-developed, 4 stan
 - [Teaching phonological awareness and print knowledge improved early writing performance with or without early writing instruction](pa-pk-improve-early-writing.md) — related
 - [Instruction in language, phonological awareness, and decoding improved performance in the taught domain, while interventions teaching print knowledge or early writing exclusively did not](taught-domain-instruction-improves-taught-domain.md) — related
 - [Among language-only interventions, instructional practices and one-on-one or small-group delivery produced significantly larger language gains than curricula and large-group or whole-class delivery](small-group-language-instruction-larger-effects.md) — related
-- [The type of CT measure employed (standardized vs. non-standardized; item format) influences evaluation of intervention effectiveness](ct-measure-type-influences-effectiveness-evaluation.md) — related
+- [Studies of critical thinking instruction reported significant gains more often when they used researcher-made tests than when they used standardized tests](ct-measure-type-influences-effectiveness-evaluation.md) — related
 - [Integrated instruction did not significantly improve standardized vocabulary outcomes](integrated-instruction-standardized-vocabulary-null.md) — a narrower finding that bears on this claim
 - [Intervention effects on empathy were larger on objective measures than on self-report measures](objective-measures-larger-empathy-effects.md) — related

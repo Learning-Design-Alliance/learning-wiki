@@ -45,5 +45,5 @@ Finding from the qualitative analysis of students' reflective reports in the cas
 
 
 ## Related Claims
-- [Statistically significant linguistic gains after one year of EMI were detected in the semi-immersion group only, despite the immersion group's larger mean gains](emi-gains-semi-immersion-only.md) — related
+- [After one year of English-medium instruction, only the semi-immersion group showed a statistically significant gain, on the grammar task alone, although the full-immersion group's mean gains were similar or larger](emi-gains-semi-immersion-only.md) — related
 - [Students in flipped college algebra rated 'Overall, the instructor effectively facilitated my learning' significantly lower despite higher exam achievement (p = .04)](flipped-lower-facilitation-rating-despite-higher-achievement.md) — related

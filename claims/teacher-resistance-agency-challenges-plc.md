@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 2012
 sources:
   - id: riveros-2012
-    resource: "https://journals.sfu.ca/cje/index.php/cje"
-    title: "Riveros, A., Newton, P., & Burgess, D. (2012). A Situated Account of Teacher Agency and Learning: Critical Reflections on Professional Learning Communities. Canadian Journal of Education, 35(1). https://journals.sfu.ca/cje/index.php/cje"
+    resource: "https://eric.ed.gov/?id=EJ968812"
+    title: "Riveros, A., Newton, P., & Burgess, D. (2012). A Situated Account of Teacher Agency and Learning: Critical Reflections on Professional Learning Communities. Canadian Journal of Education, 35(1). https://eric.ed.gov/?id=EJ968812"
     author: "Riveros, A., Newton, P., & Burgess, D."
     q: 1
     i: "?"
@@ -34,7 +34,7 @@ sources:
 
 ### Riveros 2012
 
-Riveros, A., Newton, P., & Burgess, D. (2012). A Situated Account of Teacher Agency and Learning: Critical Reflections on Professional Learning Communities. Canadian Journal of Education, 35(1). https://journals.sfu.ca/cje/index.php/cje
+Riveros, A., Newton, P., & Burgess, D. (2012). A Situated Account of Teacher Agency and Learning: Critical Reflections on Professional Learning Communities. Canadian Journal of Education, 35(1). https://eric.ed.gov/?id=EJ968812
 
 `q1 · i?` · `theoretical · r2`
 
@@ -48,4 +48,4 @@ Theoretical argument drawing on Tarnoczi (2006), Ball (1987) and Achistein (2002
 
 - [Current PLC formulations trivialize teacher practice, which the authors argue severely limits the model's usefulness](plc-literature-trivializes-teacher-practice.md) — related
 - [Productive collaboration norms in mathematics PLC fall into three categories, with trust norms acting as prerequisites for critical inquiry, and develop over time](plc-norms-three-categories-trust-prerequisite.md) — related
-- [Participation in STEM PLCs positively impacts teachers' understanding of or preparedness to teach content and attitudes toward teaching methods](stem-plc-teacher-knowledge-attitude-gains.md) — related
+- [A 2010 synthesis found moderate support for the claim that STEM PLCs can contribute to changes in teachers' content and pedagogical knowledge, and studies reported gains in preparedness and attitudes](stem-plc-teacher-knowledge-attitude-gains.md) — related

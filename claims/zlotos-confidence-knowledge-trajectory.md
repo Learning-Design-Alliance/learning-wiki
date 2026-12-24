@@ -46,14 +46,14 @@ One-group pre-test/post-test study of 106 preregistration pharmacist trainees us
 
 ## Related Claims
 - [Online modules show significant pre-post knowledge gains in psychiatric trainees](online-modules-knowledge-gains-psychiatric-trainees.md) — related
-- [IVR knowledge benefits appear immediately post-intervention but attenuate at later follow-up](ivr-knowledge-gains-attenuate-at-follow-up.md) — a broader claim this one bears on
+- [The knowledge benefit of IVR simulation was significant immediately after the intervention but not at later follow-up, though the two did not differ significantly](ivr-knowledge-gains-attenuate-at-follow-up.md) — a broader claim this one bears on
 - [Vocabulary retention declines between immediate and first delayed recall, then rises slightly between the first and second delayed tests](vocabulary-forgetting-pattern-decline-then-rise.md) — related
 - [Social media use rose sharply during the workshop (d = .954) but significantly declined in the following three months (d = .553), though remaining above baseline at 4 months](social-media-use-gains-not-sustained-after-training.md) — related
 - [Digital interventions show sustained improvements in performance and retention, with confidence and diagnostic ability remaining elevated four months post-intervention in some studies](digital-learning-knowledge-retention-four-months.md) — related
-- [Knowledge gains from a one-day simulation curriculum persist at three months among pre-health students who completed follow-up.](simulation-knowledge-retention-three-months.md) — related
+- [Pre-health students' knowledge test scores were still higher three months after a one-day lecture and simulation course than before it, in a study with no comparison group](simulation-knowledge-retention-three-months.md) — related
 - [Knowledge retention after simulation varies by item type: cellular and genetic concepts are less retained than procedural or physiological ones.](simulation-retention-varies-by-concept-type.md) — related
 - [A 3-day Ebola training workshop significantly increased health professionals' knowledge and confidence in caring for EVD patients](ebola-training-workshop-increased-knowledge-confidence.md) — related
-- [Knowledge gains declined significantly from post-training to 3-month follow-up while remaining above baseline](pr-knowledge-decline-at-3-months-above-baseline.md) — related
+- [Clinicians' pulmonary rehabilitation knowledge scores were still above baseline three months after a short training program, with a small decline since training that was not significant after correction](pr-knowledge-decline-at-3-months-above-baseline.md) — related
 - [Extremity tourniquet skill and self-confidence decline significantly at two months while remaining above baseline](extremity-tourniquet-skill-decay-two-months.md) — related
 - [Phase 1 participants retained their knowledge gains at a 4-week follow-up, with a slight nonsignificant decline from post-test.](venomventure-4week-retention.md) — related
 - [In novice optometry students, fixation hits in the PL group decreased from post-training to three-month retention and remained higher than baseline](fixation-gains-decline-at-retention.md) — related
@@ -85,7 +85,7 @@ One-group pre-test/post-test study of 106 preregistration pharmacist trainees us
 - [Perceived value of and interest in the simulation was high immediately post-session but declined significantly at 4 and 8 months](simulation-interest-declines-months.md) — related
 - [Skills competency dropped in both arms at the three-month assessment after the immediate post-training peak](three-month-skills-drop-both-arms.md) — related
 - [Total MI utilization scores increased from pre-test to 1-month follow-up after a 1-h didactic, though only some individual skills changed](brief-mi-didactic-utilization-total-increase.md) — related
-- [Clinical virtual simulation improves nursing students' knowledge retention and clinical reasoning immediately after a lesson and 2 months later](cvs-improves-knowledge-retention-nursing.md) — related
+- [Clinical virtual simulation improves nursing students' scores on a knowledge and clinical reasoning test more than low-fidelity simulation, immediately after a lesson and 2 months later](cvs-improves-knowledge-retention-nursing.md) — related
 - [A case-based e-learning course on patient safety significantly increased medical students' technical knowledge, and the gains persisted one year later](elpas-knowledge-gains-retained-one-year.md) — related
 - [Online father engagement training improves practitioner competencies, but confidence, competence and perceived effectiveness deteriorate from post-training to 2-month follow-up](ot-competencies-deteriorate-at-follow-up.md) — related
 - [At 12-month follow-up, professional rescuers' knowledge scores rose from 69% at initial pretest to 77% at follow-up pretest (p = 0.023), while volunteers' scores remained unchanged at 69% (p = 0.106), in one uncontrolled pre-post study.](one-year-retention-professionals-partial-volunteers-none.md) — related
@@ -100,7 +100,7 @@ One-group pre-test/post-test study of 106 preregistration pharmacist trainees us
 - [Both simulation and case-based discussion improved knowledge from pre-test to post-test, and scores were maintained at 4–6-month retention](both-methods-improve-and-maintain-knowledge.md) — related
 - [Newly acquired ECG interpretation skills decline significantly between post-test and retention-test at every follow-up interval](ecg-skills-decline-after-tutorial.md) — related
 - [Knowledge gains from the IVR mLearning course persisted 10 months after training without further reinforcement](knowledge-gains-persisted-10-months-ivr-mlearning.md) — related
-- [Skills taught with hands-on simulator practice are retained better at 4 weeks, and lecture-only teaching shows the greatest learning decay](simulator-practice-better-four-week-retention.md) — related
+- [Medical students who practised catheterisation on a simulator scored higher four weeks later than those who only watched or had a lecture, and the lecture-only group's scores fell most](simulator-practice-better-four-week-retention.md) — related
 - [In one group measured before and after a single virtual patient session, knowledge scores were higher at the follow-up test several weeks later than at baseline, but the difference was not statistically significant](vp-knowledge-gain-not-sustained.md) — related
 - [Knowledge gains from the online oncogenetics module persisted and further increased at 6-month retention testing](online-genetics-cpd-sustained-knowledge-retention.md) — related
 - [Pass-rates on the neural transmission speed question declined significantly between one and six weeks after the lecture, though they remained above baseline](question2-decline-time2-to-time3.md) — related

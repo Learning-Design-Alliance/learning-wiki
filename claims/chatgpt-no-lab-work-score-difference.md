@@ -47,5 +47,5 @@ Mann–Whitney comparison of practical assignment success between the ChatGPT tr
 ## Related Claims
 - [ChatGPT usage did not statistically significantly affect overall course final achievement in the novice programming course](chatgpt-no-overall-grade-difference.md) — related
 - [ChatGPT usage did not statistically significantly affect midterm exam results in the novice programming course](chatgpt-no-midterm-score-difference.md) — related
-- [Students receiving instructor feedback showed significantly greater improvements in lab assignment scores than students receiving AI-generated feedback, after controlling for initial knowledge](instructor-feedback-greater-lab-score-improvements-than-ai-feedback.md) — related
+- [In one small programming course, instructor feedback improved lab scores more than AI feedback; trials in other subjects find a teacher advantage on some outcomes and equivalence on others](instructor-feedback-greater-lab-score-improvements-than-ai-feedback.md) — related
 - [Learners receiving ChatGPT-generated hints showed statistically significant learning gains compared to a no-hint control in an online mathematics tutoring experiment](chatgpt-hints-significant-gains-versus-control.md) — related

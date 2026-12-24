@@ -46,5 +46,5 @@ Response verbosity, measured as total word count, was compared across gender sub
 
 ## Related Claims
 - [On oral explanation tasks, males used more KCs for animal-taxa items (d = −0.40), and females had significantly more difficulty with the Opossum trait-loss item (d = 0.67)](oral-explanation-gender-dif-opossum.md) — related
-- [The vast majority of ACORNS items showed no differential item functioning by gender; only the Prosimian and Penguin items showed KC performance differences](dif-limited-to-prosimian-penguin-items.md) — related
+- [Most ACORNS items showed no differential functioning by gender; males had slightly more difficulty using key concepts on only two items (Prosimian and Penguin)](dif-limited-to-prosimian-penguin-items.md) — related
 - [Males and females show no significant difference in mean key-concept scores on constructed-response natural selection items or item strands](no-gender-difference-mean-kc-scores-cr-items.md) — related

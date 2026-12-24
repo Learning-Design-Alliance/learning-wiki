@@ -46,7 +46,7 @@ Narrative comparison in the Discussion attributing this finding to van Winkle et
 
 ## Related Claims
 - [The empathy-score gains of operating room nursing students after role-playing training persist at 1 month, with no significant change between the immediate and 1-month posttests](empathy-gains-persist-one-month-role-playing.md) — related
-- [A 12-hour role-playing empathy training program raises total empathy scores of operating room nursing students immediately after the intervention compared with a no-intervention control group](role-playing-empathy-training-raises-or-nursing-student-empathy.md) — related
+- [A 12-hour empathy training program with role-playing raises the self-reported empathy of operating room nursing students immediately afterwards compared with a no-intervention control group](role-playing-empathy-training-raises-or-nursing-student-empathy.md) — related
 - [Empathy and communication interventions show short-term gains but evidence on persistence over time is inconsistent](soft-skills-intervention-gains-not-sustained.md) — a broader claim this one bears on
 - [Confidence gains after brief RaT workshops do not automatically translate into improved teaching performance](confidence-gains-not-translate-performance.md) — related
 - [Reported benefits of physical activity programs on executive functions depend on program duration and the executive domain analyzed](pa-program-duration-dependent-ef-benefits.md) — related

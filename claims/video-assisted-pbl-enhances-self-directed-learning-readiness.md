@@ -51,3 +51,5 @@ Problems in the article itself, found on checking this page against it: Post hoc
 - [3DIPT-assisted teaching produces higher self-directed anatomy learning scores than traditional teaching after 6 months](3dipt-higher-self-directed-anatomy-learning.md) — related
 - [3DIPT-assisted teaching produces higher mobile learning willingness scores than traditional teaching after 6 months](3dipt-higher-mobile-learning-willingness.md) — related
 - [PBL teaching produced significantly higher post-intervention self-directed learning ability scores than traditional teaching among nursing interns (P = 0.005)](pbl-higher-self-directed-learning-nursing-interns.md) — related
+- [Video cases significantly improved cognitive, affective, and overall learning outcomes compared to paper cases in dental education](video-cases-outperform-paper-cases-dental-pbl.md) — video against paper cases in PBL, other outcomes
+- [In a branching virtual patient for PBL, the majority of responding undergraduate medical students preferred text-based scenarios over video-based ones](vp-pbl-majority-prefer-text-over-video.md) — most students in another PBL study preferred text to video

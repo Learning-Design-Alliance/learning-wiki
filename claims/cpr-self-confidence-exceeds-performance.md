@@ -47,7 +47,7 @@ Pre-assessment survey of perceived comfort administered to the 80 participants b
 ## Related Claims
 - [Dentists hold positive attitudes toward BLS/CPR, but positive attitudes alone did not translate into adequate knowledge, confidence, or preparedness](positive-attitudes-not-translate-bls-preparedness.md) — related
 - [Real-time feedback systems generally improve CPR quality in simulation-based training, particularly compression rate and depth](real-time-feedback-improves-cpr-quality-simulation.md) — related
-- [A brief BLS training session with real-time feedback improves future schoolteachers' CPR knowledge, raising self-declared ability to perform CPR from 58% to 100%](brief-bls-training-improves-teacher-cpr-knowledge.md) — related
+- [After a brief BLS training session with real-time feedback, more future schoolteachers knew the correct compression-to-ventilation ratio (62% before, 99% after) and all said they knew how to perform CPR (58% before)](brief-bls-training-improves-teacher-cpr-knowledge.md) — related
 - [Simulation-based handoff training with a structured communication tool enhanced nurse anesthesia students' perceived confidence in clinical decision-making and empowerment.](sim-handoff-training-increased-perceived-decision-making-confidence.md) — related
 - [Manikin audiovisual feedback reveals low overall compression accuracy (17%) despite adequate rate and recoil](cpr-manikin-feedback-quality-metrics.md) — related
 - [After standard AHA BLS training, medical and PA students maintain guideline-adherent compression rate, depth, and recoil for a majority of a two-minute CPR cycle](bls-training-compressions-majority-adherent.md) — related

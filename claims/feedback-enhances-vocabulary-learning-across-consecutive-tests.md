@@ -48,7 +48,7 @@ Repeated-measures fMRI experiment: 22 scanned participants learned 60 Swahili–
 - [Long-Term Memory](../learner-variables/long-term-memory.md) — outcome: instruction changes it
 
 ## Related Claims
-- [Feedback neutralizes the effect of prior study on final cued recall performance](feedback-neutralizes-prior-study-effects.md) — related
+- [Feedback on a multiple-choice test removes the effect of prior study on later lure intrusions, and delayed feedback also removes it for correct cued recall responses](feedback-neutralizes-prior-study-effects.md) — related
 - [A review reports that in three cued-recall studies pretesting helps paired-associate learning only when correct-answer feedback is immediate, but helps trivia-fact learning even when feedback is delayed up to 24 hours](feedback-timing-moderates-pretesting.md) — related
 - [Feedback on a multiple-choice test sharply reduces lure intrusions on a later cued recall test, with immediate and delayed schedules equally effective](feedback-reduces-lure-intrusions.md) — related
 - [In spaced practice with post-feedback memory ratings, restudied Swahili–English pairs were recalled better than covertly or overtly retrieved pairs on a delayed final cued-recall test.](restudy-beat-retrieval-with-memory-ratings-spaced-practice.md) — related

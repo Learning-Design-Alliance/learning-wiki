@@ -67,4 +67,4 @@ The same achievement analysis reports that "The total effect size was computed a
 ## Related Claims
 - [Environmental approach-based learning produced significantly higher science process skills post-test scores than conventional teaching in a quasi-experimental comparison of children](environmental-approach-improves-science-process-skills.md) — related
 - [Experimental and control groups did not differ significantly on pre-test science process skills or cognitive achievement scores](pretest-equivalence-environmental-approach-study.md) — related
-- [The context-based instructional design produced higher post-test cognitive achievement than the existing curriculum when prior readiness was controlled](context-based-ecosystem-design-higher-achievement.md) — related
+- [Seventh graders taught with a context-based instructional design scored higher on a post-test of ecosystem, biodiversity and environmental issues than those taught with the existing curriculum, after adjusting for prior readiness](context-based-ecosystem-design-higher-achievement.md) — related

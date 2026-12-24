@@ -47,4 +47,4 @@ Comparisons across a Boice Teachers Rating Card (over 100 teachers, central tend
 
 ## Related Claims
 
-- [IAR and CDR factor scores intercorrelate too weakly to confirm the two instruments measure the same locus of control construct](iar-cdr-factor-scores-low-intercorrelations.md) — related
+- [Two locus of control scales, one for academic achievement (IAR) and one for career development (CDR), correlate weakly factor by factor, so they may not measure the same construct, although they share two broader dimensions](iar-cdr-factor-scores-low-intercorrelations.md) — related

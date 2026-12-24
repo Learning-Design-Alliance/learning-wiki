@@ -13,7 +13,7 @@ generated:
 # Just-in-Time Information
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 7 claims (3 for, 4 mixed) · 8 studies (4 causal, 2 review, 2 theoretical), `q2`–`q3` · 0 of 8 report an effect size · 6 claims rest on one study
+> **Evidence** · 7 claims (3 for, 4 mixed) · 10 studies (5 causal, 2 review, 2 theoretical, 1 quant-synthesis), `q2`–`q3` · 1 of 10 report an effect size · 4 claims rest on one study
 
 ## Description
 Just-in-time information presents explanatory content — procedures, concepts, feedback — at the moment the learner needs it to perform the current task step, rather than as a block of upfront instruction. The task comes first; information is delivered on demand or automatically triggered when the learner reaches a point where it is required.

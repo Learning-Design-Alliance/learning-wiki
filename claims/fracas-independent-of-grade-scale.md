@@ -46,5 +46,5 @@ Descriptive comparison across the 73-class database finds instructors gave A-gra
 
 ## Related Claims
 - [The extra percent-scale grade penalty for underrepresented students is independent of the students' understanding of physics as proxied by fraction of A-grades.](extra-penalty-independent-of-understanding.md) — related
-- [The percent grade scale amplifies the racial/ethnic grade gap by over 30% beyond the 4-point-scale base level.](percent-scale-amplifies-grade-gap.md) — related
-- [Low F-grades on exam problems are the primary source of the percent-scale-dependent extra grade penalty for underrepresented students.](low-f-grades-source-of-extra-penalty.md) — related
+- [The racial/ethnic grade gap in introductory physics was over 30% larger in percent-graded classes than in classes graded on a 4-point scale](percent-scale-amplifies-grade-gap.md) — related
+- [Low F-grades on exam problems statistically account for most of the extra grade penalty underrepresented students receive under percent grading](low-f-grades-source-of-extra-penalty.md) — related

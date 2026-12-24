@@ -63,6 +63,6 @@ The 2023 count from the same Results passage: "In 2023, there were 10 such patie
 
 
 ## Related Claims
-- [After SP training, residents completed POCT cTnI, diagnosis, and catheterization room activation significantly faster](sp-training-reduces-key-treatment-time-nodes.md) — related
+- [Emergency residents trained with standardized patients completed cTnI testing and activated the catheterization room faster than the previous year's lecture-trained residents](sp-training-reduces-key-treatment-time-nodes.md) — related
 - [Time nodes for beginning treatment, bedside ECG, interventional-surgery conversation, and first balloon dilation showed no significant change after SP training](sp-training-no-change-other-time-nodes.md) — reports the opposite
-- [SP training significantly improved emergency residents' physical examination, management and treatment, and total checklist scores for acute chest pain](sp-training-improves-physical-exam-management-scores.md) — related
+- [Emergency residents trained with standardized patients scored higher on physical examination, management and treatment, and total checklist score for acute chest pain than the previous year's lecture-trained residents](sp-training-improves-physical-exam-management-scores.md) — related

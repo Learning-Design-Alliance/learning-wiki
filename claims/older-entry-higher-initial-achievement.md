@@ -49,10 +49,10 @@ Multi-state regression discontinuity analysis of assessment data from three stat
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
-| [Angela Johnson 2020](https://doi.org/10.1080/19345747.2021.1894519) | q3 · causal · r? | i? | this claim; [Older entrants show higher kindergarten growth rates but lower growth rates in 1st and 2nd](entry-age-growth-rate-tradeoff.md) (qualifies) |
+| [Angela Johnson 2020](https://doi.org/10.1080/19345747.2021.1894519) | q3 · causal · r? | i? | this claim; [Children who enter kindergarten a year older start ahead and grow faster in kindergarten, but grow more slowly in 1st and 2nd grades, so their lead narrows](entry-age-growth-rate-tradeoff.md) (qualifies) |
 | [Todd E. Elder and Darren H. Lubotsky 2009](https://doi.org/10.3368/jhr.44.3.641) | q3 · associational · r? | i? | [The positive relationship between kindergarten entrance age and achievement primarily refl](entrance-age-advantage-reflects-prior-skill-accumulation.md) (qualifies); [Having older classmates boosts a child’s test scores but increases the probability of grad](older-classmates-boost-scores-increase-repetition-and-disability-diagnoses.md) (qualifies) |
 | Kindergarten redshirting: What families should know 2026 | q2 · review · r? | i? | [Redshirted students' early-grade academic advantage over on-time peers fades as students m](redshirting-academic-advantage-short-lived.md) (qualifies) |
-| Malone 2006 | q3 · associational · r? | i? | [At the end of first grade, children whose kindergarten entry was delayed demonstrated slig](delayed-entrants-slightly-higher-reading-first-grade.md) (supports); [At the end of first grade, children whose kindergarten entry was delayed were behind their](delayed-entrants-behind-in-math-first-grade.md) (counts against) |
+| Malone 2006 | q3 · associational · r? | i? | [At the end of first grade, children whose kindergarten entry was delayed scored about the same in reading as children who started on time](delayed-entrants-slightly-higher-reading-first-grade.md) (supports); [At the end of first grade, children whose kindergarten entry was delayed were behind their](delayed-entrants-behind-in-math-first-grade.md) (counts against) |
 | [Elizabeth Dhuey 2010](https://doi.org/10.1016/j.econedurev.2010.03.006) | q2 · associational · r2 | i? | [A relationship exists between students' relative age among their peers and their probabili](relative-age-relates-disability-classification.md) (qualifies) |
 <!-- synthesis:end -->
 
@@ -63,10 +63,10 @@ Multi-state regression discontinuity analysis of assessment data from three stat
 - [Age and Developmental Stage](../learner-variables/age-and-developmental-stage.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
-- [Older entrants show higher kindergarten growth rates but lower growth rates in 1st and 2nd grades](entry-age-growth-rate-tradeoff.md) — related
+- [Children who enter kindergarten a year older start ahead and grow faster in kindergarten, but grow more slowly in 1st and 2nd grades, so their lead narrows](entry-age-growth-rate-tradeoff.md) — related
 - [The school-entry-age findings were produced with a multi-state regression discontinuity analysis covering academic growth through second grade](school-entry-age-multistate-regression-discontinuity-analysis.md) — related
 - [Kindergarten entry-age effects do not differ by gender or race](entry-age-effects-no-gender-race-differences.md) — related
-- [At the end of first grade, children whose kindergarten entry was delayed demonstrated slightly higher reading knowledge and skills than those who started on time](delayed-entrants-slightly-higher-reading-first-grade.md) — related
+- [At the end of first grade, children whose kindergarten entry was delayed scored about the same in reading as children who started on time](delayed-entrants-slightly-higher-reading-first-grade.md) — related
 - [At the end of first grade, children whose kindergarten entry was delayed were behind their classmates who began kindergarten on time in math](delayed-entrants-behind-in-math-first-grade.md) — related
 - [Prior evidence on school entry age lacked causal estimates of growth through early grades](prior-entry-age-evidence-gap.md) — related
 - [The entrance-age achievement association appears in the first months of kindergarten and declines sharply in subsequent years](entrance-age-gap-declines-after-kindergarten-entry.md) — related

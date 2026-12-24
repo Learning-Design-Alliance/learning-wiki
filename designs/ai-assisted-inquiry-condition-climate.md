@@ -42,7 +42,7 @@ The experimental condition embedded a conversational generative AI partner withi
 ### Claims
 
 - [Within the AI-assisted group, the frequency of checking the AI's claims against sources predicted decision-making gains, with no students flagged for over-reliance](../claims/checking-ai-claims-predicts-gains.md) [+W]
-- [AI-assisted inquiry produced larger decision-making gains than inquiry-only and traditional instruction in secondary climate-change education](../claims/ai-assisted-inquiry-largest-decision-making-gains-climate.md) [+W]
+- [Secondary classes taught climate change with AI-assisted inquiry gained more in decision-making scores than classes taught by inquiry without AI or by traditional instruction](../claims/ai-assisted-inquiry-largest-decision-making-gains-climate.md) [+W]
 - [The clearest AI-assisted advantages appeared on the stakeholder engagement, alternatives, implementation, and monitoring decision-making steps](../claims/ai-advantages-stakeholder-alternatives-implementation-monitoring.md) [+W]
 - [Between-group effect sizes on decision-making gains were large for AI-assisted versus traditional instruction and moderate-to-large for AI-assisted versus inquiry-only](../claims/ai-assisted-effect-sizes-large-vs-traditional.md) [+W]
 

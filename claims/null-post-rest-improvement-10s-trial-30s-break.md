@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1038/s41539-022-00140-z"
     title: "Mohan W. Gupta and Timothy C. Rickard. (2022). Dissipation of reactive inhibition is sufficient to explain post-rest improvements in motor sequence learning. npj Science of Learning. https://doi.org/10.1038/s41539-022-00140-z"
     author: Mohan W. Gupta and Timothy C. Rickard
-    q: 3
+    q: 2
     i: "?"
     kind: causal
     rigour: 2
@@ -23,11 +23,11 @@ sources:
 # Post-rest RT improvement was negligible and non-significant only in the 10 s trial, 30 s break group
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3`
+> **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` The 10 s on-task, 30 s break group showed no evidence of post-rest RT decrease (t(38) = −0.7, p = 0.49), while the other three groups showed significant decreases. [→ Mohan W. Gupta and Timothy C. Rickard 2022](#mohan-w-gupta-and-timothy-c-rickard-2022)
+`q2 i?` The 10 s on-task, 30 s break group showed no evidence of post-rest RT decrease (t(38) = −0.7, p = 0.49), while the other three groups showed significant decreases. [→ Mohan W. Gupta and Timothy C. Rickard 2022](#mohan-w-gupta-and-timothy-c-rickard-2022)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Mohan W. Gupta and Timothy C. Rickard. (2022). Dissipation of reactive inhibition is sufficient to explain post-rest improvements in motor sequence learning. npj Science of Learning. https://doi.org/10.1038/s41539-022-00140-z
 
-`q3 · i?` · `causal · r2`
+`q2 · i?` · `causal · r2`
 
-Four paired-samples t-tests compared RTs of the last two training trials with post-rest trials within each group. The 10 s trial, 30 s break group showed "no evidence of RT decrease"; significant decreases occurred in the other three groups (e.g., d = −1.22 in the 10 s/10 s group).
+Four paired-samples t-tests compared RTs of the last two training trials with post-rest trials within each group (159 participants in four groups; the article does not say how they were assigned). The 10 s trial, 30 s break group showed "no evidence of RT decrease"; significant decreases occurred in the other three groups (e.g., d = −1.22 in the 10 s/10 s group).
 
 > "In contrast, the 10 s on-task trial, 30 s break group showed no evidence of RT decrease, t(38) = −0.7, p-value = 0.49, d = −0.11 whereas the 10 s on-task trial, 10 s break group did, t(41) = −7.9, p < 0.0001, d = −1.22."
 

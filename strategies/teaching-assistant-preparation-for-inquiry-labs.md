@@ -39,7 +39,7 @@ Because inquiry laboratories differ sharply from what most teaching assistants e
 
 ## Claims
 
-- [In the first run of the transformed inquiry lab, students engaged with the work and identified known experimental nuances during initial data collection](../claims/inquiry-lab-first-run-students-found-nuances.md) [+W]
+- [In the first run of a physics lab redesigned from cookbook to inquiry, the developers report that students engaged with the work and identified at least one known experimental nuance during initial data collection](../claims/inquiry-lab-first-run-students-found-nuances.md) [+W]
 - [Testing the transformed laboratory with two second-year students confirmed the materials were appropriate and revealed documentation weaknesses before the live run](../claims/pilot-testing-with-students-refined-inquiry-lab.md) [+W]
 
 ## Related Strategies

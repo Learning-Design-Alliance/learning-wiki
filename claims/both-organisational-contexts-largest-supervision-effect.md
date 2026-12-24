@@ -46,7 +46,7 @@ Subgroup multilevel regression comparing facilities implementing both organisati
 
 ## Related Claims
 - [Supervision alone is positively associated with clinical quality in facilities with data collection systems](data-collection-systems-moderate-supervision-effect.md) — related
-- [Supervision alone is positively associated with clinical quality only in facilities with quality assurance activities](quality-assurance-moderates-supervision-effect.md) — related
+- [Supervision alone is associated with better clinical quality in facilities with quality assurance activities, but not in facilities without them](quality-assurance-moderates-supervision-effect.md) — related
 - [Supervision alone is not significantly associated with clinical quality in sick child healthcare](supervision-alone-not-associated-with-clinical-quality.md) — related
 - [Supervision combined with training shows the strongest association with clinical quality among the modalities tested](supervision-with-training-associated-with-quality.md) — related
 - [A perceived supportive work environment is positively associated with higher-quality care](supportive-environment-associated-with-quality.md) — related

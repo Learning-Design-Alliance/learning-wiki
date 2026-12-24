@@ -65,4 +65,4 @@ ANCOVA on inquiry process skills across achievement levels found no interaction 
 
 ## Related Claims
 - [Normalized conceptual-understanding gains favoured the ISIA group at every achievement level](isia-normalized-gain-advantage.md) — related
-- [ISIA students developed significantly greater inquiry process skills than conventional-instruction peers](isia-greater-inquiry-process-skills.md) — related
+- [Students taught physics with the ISIA rated their own inquiry process skills higher than conventionally taught students did](isia-greater-inquiry-process-skills.md) — related

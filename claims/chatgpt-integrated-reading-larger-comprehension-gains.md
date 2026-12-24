@@ -45,4 +45,4 @@ Descriptive pretest–posttest results from the quasi-experiment in four intact 
 
 ## Related Claims
 - [ChatGPT-integrated reading instruction was associated with larger gains in perceived reading autonomy than traditional instruction](chatgpt-integrated-reading-larger-autonomy-gains.md) — related
-- [Post-test mean learning outcomes were 81.81 in the ChatGPT class versus 70.45 in the conventional class](chatgpt-experimental-mean-81-81-vs-control-70-45.md) — related
+- [In one non-randomised comparison, a university class using ChatGPT averaged 81.81 on the final test and a conventionally taught class averaged 70.45](chatgpt-experimental-mean-81-81-vs-control-70-45.md) — related

@@ -11,16 +11,16 @@ evidence_strength: moderate
 newest_evidence: 2023
 sources:
   - id: elias-walsh-2023
-    resource: "https://ies.ed.gov/ncee/wwc/Publication/WWC-2023008"
-    title: "Elias Walsh, John Deke, Silvia Robles, Andrei Streke, and Dan Thal. (2023). Using Bayesian Meta-Analysis to Explore the Components of Early Literacy Interventions. What Works Clearinghouse, NCEE, U.S. Department of Education. https://ies.ed.gov/ncee/wwc/Publication/WWC-2023008"
+    resource: "https://eric.ed.gov/?id=ED630495"
+    title: "Elias Walsh, John Deke, Silvia Robles, Andrei Streke, and Dan Thal. (2023). Using Bayesian Meta-Analysis to Explore the Components of Early Literacy Interventions. What Works Clearinghouse, NCEE, U.S. Department of Education. https://eric.ed.gov/?id=ED630495"
     author: Elias Walsh, John Deke, Silvia Robles, Andrei Streke, and Dan Thal
     q: 2
     i: "?"
     kind: quant-synthesis
     rigour: 2
   - id: elias-walsh-2023-2
-    resource: "https://ies.ed.gov/ncee/wwc/Publication/WWC-2023008"
-    title: "Elias Walsh, John Deke, Silvia Robles, Andrei Streke, and Dan Thal. (2023). Using Bayesian Meta-Analysis to Explore the Components of Early Literacy Interventions. What Works Clearinghouse, NCEE, U.S. Department of Education. https://ies.ed.gov/ncee/wwc/Publication/WWC-2023008"
+    resource: "https://eric.ed.gov/?id=ED630495"
+    title: "Elias Walsh, John Deke, Silvia Robles, Andrei Streke, and Dan Thal. (2023). Using Bayesian Meta-Analysis to Explore the Components of Early Literacy Interventions. What Works Clearinghouse, NCEE, U.S. Department of Education. https://eric.ed.gov/?id=ED630495"
     author: Elias Walsh, John Deke, Silvia Robles, Andrei Streke, and Dan Thal
     q: 2
     i: "?"
@@ -42,7 +42,7 @@ sources:
 
 ### Elias Walsh 2023
 
-Elias Walsh, John Deke, Silvia Robles, Andrei Streke, and Dan Thal. (2023). Using Bayesian Meta-Analysis to Explore the Components of Early Literacy Interventions. What Works Clearinghouse, NCEE, U.S. Department of Education. https://ies.ed.gov/ncee/wwc/Publication/WWC-2023008
+Elias Walsh, John Deke, Silvia Robles, Andrei Streke, and Dan Thal. (2023). Using Bayesian Meta-Analysis to Explore the Components of Early Literacy Interventions. What Works Clearinghouse, NCEE, U.S. Department of Education. https://eric.ed.gov/?id=ED630495
 
 `q2 · i?` · `quant-synthesis · r2`
 
@@ -52,11 +52,11 @@ Descriptive finding from coding components across the 29 studies using the new t
 
 ### Elias Walsh 2023 (2)
 
-Elias Walsh, John Deke, Silvia Robles, Andrei Streke, and Dan Thal. (2023). Using Bayesian Meta-Analysis to Explore the Components of Early Literacy Interventions. What Works Clearinghouse, NCEE, U.S. Department of Education. https://ies.ed.gov/ncee/wwc/Publication/WWC-2023008
+Elias Walsh, John Deke, Silvia Robles, Andrei Streke, and Dan Thal. (2023). Using Bayesian Meta-Analysis to Explore the Components of Early Literacy Interventions. What Works Clearinghouse, NCEE, U.S. Department of Education. https://eric.ed.gov/?id=ED630495
 
 `q2 · i?` · `quant-synthesis · r?`
 
-Descriptive analysis of delivery configurations across the 29 studies (Figure 3 and accompanying text). The report also states teachers delivered alone in 38 percent of studies, with tutors alone or with support in 24 percent; percentages sum above 100 percent because interventions could include multiple configurations.
+Descriptive analysis of delivery configurations across the 29 studies (Figure 3 and accompanying text). The report also states teachers delivered alone in 38 percent of studies, with tutors alone or with support in 24 percent; the percentages for how students were grouped sum to more than 100 percent because an intervention could use more than one grouping.
 
 > "Across the studies, 72 percent of students participated in at least part of the intervention in small groups, 34 percent of students participated one on one with a teacher or other instructor, and 21 percent of students participated with their whole classrooms."
 

@@ -43,10 +43,10 @@ Multilevel regression of instructional practices (Table 5b, 5c). Teacher-directe
 > "the frequency of teacher-directed instructions was negatively related to children's ability to strategically select the items for restudy for which their responses were incorrect."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 4c prints the cognitive-strategy coefficient for self-monitoring accuracy as -.25, while the text and abstract describe the relation as positive; the article does not explain the sign.
 
 ## Related Claims
 - [More frequent cognitive strategy instruction is negatively related to the effectiveness of children's restudy selections](cognitive-strategy-instruction-negative-restudy-effectiveness.md) — related
-- [Teaching cognitive strategies is associated with more accurate self-monitoring, while metacognitive strategy instruction shows no relation](cognitive-strategy-instruction-better-self-monitoring.md) — related
+- [Whether teaching cognitive strategies goes with more accurate self-monitoring is unclear in a study of 21 classrooms, while metacognitive strategy instruction showed no relation](cognitive-strategy-instruction-better-self-monitoring.md) — related
 - [Child-centered instruction positively predicts children's self-monitoring accuracy and, for second graders, restudy effectiveness](child-centered-instruction-predicts-metacognition.md) — related
-- [Effective restudy selection is the metacognitive skill that most distinguishes children's profiles](effective-restudy-distinguishes-metacognition-profiles.md) — related
+- [How effectively children choose what to restudy appears to be the most pronounced difference between their metacognition profiles](effective-restudy-distinguishes-metacognition-profiles.md) — related

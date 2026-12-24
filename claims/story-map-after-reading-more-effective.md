@@ -12,8 +12,8 @@ newest_evidence: 2017
 source_checked: 2026-11-05
 sources:
   - id: alturki-2017
-    resource: "https://www.academicjournals.org/ERR"
-    title: "Nada Alturki. (2017). The effectiveness of using group story-mapping strategy to improve reading comprehension of students with learning disabilities. Educational Research and Reviews. https://www.academicjournals.org/ERR"
+    resource: "https://eric.ed.gov/?id=EJ1156276"
+    title: "Nada Alturki. (2017). The effectiveness of using group story-mapping strategy to improve reading comprehension of students with learning disabilities. Educational Research and Reviews. https://eric.ed.gov/?id=EJ1156276"
     author: Nada Alturki
     q: 1
     i: "?"
@@ -34,7 +34,7 @@ sources:
 
 ### Alturki 2017
 
-Nada Alturki. (2017). The effectiveness of using group story-mapping strategy to improve reading comprehension of students with learning disabilities. Educational Research and Reviews. https://www.academicjournals.org/ERR
+Nada Alturki. (2017). The effectiveness of using group story-mapping strategy to improve reading comprehension of students with learning disabilities. Educational Research and Reviews. https://eric.ed.gov/?id=EJ1156276
 
 `q1 · i?` · `causal · r1`
 
@@ -47,5 +47,5 @@ Narrative-review attribution: the article reports, citing Özmen (2011), a compa
 
 ## Related Claims
 - [Story Mapping Improves Comprehension](story-mapping-improves-comprehension.md) — related
-- [Experimental-group students with learning disabilities scored higher on a reading comprehension test after the group story-mapping intervention than control-group students](group-story-mapping-higher-comprehension-scores.md) — related
+- [In a four-student study, the two students with learning disabilities taught with group story-mapping scored higher on a reading comprehension test than the two who were not](group-story-mapping-higher-comprehension-scores.md) — related
 - [Concept mapping improves learning over most comparison conditions by a moderate average amount, but not over time-matched retrieval practice](concept-mapping-improves-learning.md) — related

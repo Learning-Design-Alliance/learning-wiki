@@ -66,4 +66,4 @@ Descriptive statistics reported in Table 2 for the same 30 students. The article
 
 ## Related Claims
 - [Most low-scoring students were placed in level 103 (high elementary) of the CIEP following the placement test](ciep-placement-distribution-level-103-majority.md) — related
-- [All 30 students passed their assigned CIEP levels and 17 students moved out of the elementary level by passing level 103](ciep-level-progression-outcomes-thirty-students.md) — related
+- [Thirty low-scoring Malaysian secondary students all passed their level and scored higher on an English placement test after a four-week intensive programme, in one group with no comparison](ciep-level-progression-outcomes-thirty-students.md) — related

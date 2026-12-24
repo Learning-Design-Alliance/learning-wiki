@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Populations most exposed to agentic AI risks are least served by AI literacy research: no scale has been tested for cross-cultural validity"
-description: "Populations most exposed to agentic AI risks are least served by AI literacy research: no scale has been tested for cross-cultural validity"
+title: "No AI literacy scale had been tested for cross-cultural validity by a 2024 systematic review, and one author argues that the people most exposed to agentic AI risks are therefore the least served"
+description: "No AI literacy scale had been tested for cross-cultural validity by a 2024 systematic review, and one author argues that the people most exposed to agentic AI risks are therefore the least served"
 id: equity-gap-ai-literacy-scales-cross-cultural-validity
 status: review
 generated:
@@ -22,14 +22,14 @@ sources:
     rigour: 3
 ---
 
-# Populations most exposed to agentic AI risks are least served by AI literacy research: no scale has been tested for cross-cultural validity
+# No AI literacy scale had been tested for cross-cultural validity by a 2024 systematic review, and one author argues that the people most exposed to agentic AI risks are therefore the least served
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r3` · `q1`
 > **Currency** · newest study 2026 · checked against its sources 2026-10-26 (automated, 1 of 1 entry) · not reviewed by a person · recheck by 2029: tool and model accuracy changes quickly
 
 ## Subclaims
-`q1 i?` A 2024 systematic review found no AI literacy measurement scale tested for cross-cultural validity, while agentic AI deploys in resource-constrained settings with large digital skills gaps. [→ Nama 2026](#nama-2026)
+`q1 i?` A 2024 systematic review found no AI literacy measurement scale tested for cross-cultural validity, and the author argues that this leaves out resource-constrained settings with large digital skills gaps, where agentic AI is already being deployed. [→ Nama 2026](#nama-2026)
 
 ## Evidence
 
@@ -39,7 +39,7 @@ Nama, R. (2026). Agentic Literacy Debt: A Structural Problem the AI Literacy Fie
 
 `q1 · i?` · `theoretical · r3`
 
-The review reports, citing Lintner's 2024 systematic review, that no AI literacy scale has been tested for cross-cultural validity. Context given: in Asia-Pacific, only 49% of rural residents use the internet compared to 83% of urban residents, a widening gap. Second-hand, not independently verified here.
+This conceptual paper reports, citing Lintner's 2024 systematic review, that no AI literacy scale has been tested for cross-cultural validity. Context given: in Asia-Pacific, only 49% of rural residents use the internet compared to 83% of urban residents, a widening gap. Second-hand, not independently verified here.
 
 > "A 2024 systematic review found that no AI literacy measurement scale has been tested for cross-cultural validity [14]."
 

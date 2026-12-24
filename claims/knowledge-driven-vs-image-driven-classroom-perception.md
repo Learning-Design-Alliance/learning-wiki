@@ -94,7 +94,6 @@ The article reports eye-tracking research (Wolff et al. 2016) showing novices' s
 - [Expert teachers show expertise-related eye movement patterns in some classroom tasks but not others, indicating task and context specificity](expert-teacher-gaze-context-specific.md) — related
 - [Eye tracking can be used to study student engagement, teacher expertise, and teacher-student interaction in naturalistic classroom contexts](eye-tracking-classroom-naturalistic-contexts.md) — related
 - [Comparing novice and expert activation signatures can guide optimisation of an intervention](novice-expert-signature-optimisation.md) — related
-- [Expert evaluation supported the VR classroom's vividness and the expert validity of the classroom events' likely interpretations](ivr-pvas-expert-evaluation-vividness-validity.md) — related
 - [Video-based evaluation changed teacher self-reports and retention but did not improve student achievement](video-evaluation-no-student-achievement-gain.md) — related
 - [Experts show fewer and longer fixations than residents during ECG interpretation, indicating more targeted visual search](experts-fewer-longer-fixations-ecg.md) — related
 - [The more experienced radiologist showed a more uniformly distributed visual search pattern across the chest x-ray, while the less-experienced radiologist focused on regions suspected of abnormality](faculty-uniform-versus-trainee-focused-search-pattern.md) — a narrower finding that bears on this claim

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Students in the group-work class reported that group work deepened their understanding of integration and developed their critical and analytical thinking skills
-description: Students in the group-work class reported that group work deepened their understanding of integration and developed their critical and analytical thinking skills
+title: "Most students in a group-work mathematics class believed that working in groups helped the way they learn mathematics and developed their critical thinking and analytical skills"
+description: "Most students in a group-work mathematics class believed that working in groups helped the way they learn mathematics and developed their critical thinking and analytical skills"
 id: group-work-positive-student-perceptions-mathematics
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.3390/educsci6030030"
     title: "Anastasia Sofroniou and Konstantinos Poutos. (2016). Investigating the Effectiveness of Group Work in Mathematics. Educ. Sci. 2016, 6, 30. https://doi.org/10.3390/educsci6030030"
     author: Anastasia Sofroniou and Konstantinos Poutos
-    q: 2
+    q: 1
     i: "?"
     kind: causal
     rigour: 1
 ---
 
-# Students in the group-work class reported that group work deepened their understanding of integration and developed their critical and analytical thinking skills
+# Most students in a group-work mathematics class believed that working in groups helped the way they learn mathematics and developed their critical thinking and analytical skills
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q2`
+> **Evidence** · 1 study · causal `r1` · `q1`
 > **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` All surveyed students agreed their group work experience in the difficult module was helpful and enjoyable, and the majority believed it positively affected their learning of mathematics. [→ Anastasia Sofroniou and Konstantinos Poutos 2016](#anastasia-sofroniou-and-konstantinos-poutos-2016)
+`q1 i?` All surveyed students agreed their group work experience in the difficult module was helpful and enjoyable, and the majority believed it positively affected their learning of mathematics. [→ Anastasia Sofroniou and Konstantinos Poutos 2016](#anastasia-sofroniou-and-konstantinos-poutos-2016)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Anastasia Sofroniou and Konstantinos Poutos. (2016). Investigating the Effectiveness of Group Work in Mathematics. Educ. Sci. 2016, 6, 30. https://doi.org/10.3390/educsci6030030
 
-`q2 · i?` · `causal · r1`
+`q1 · i?` · `causal · r1`
 
 Questionnaire survey administered to all 23 students of the Experimental class, combining opinionated handwritten replies and 3-point Likert scales; responses were thematically grouped by response frequency (Figure 1).
 
@@ -51,5 +51,4 @@ Questionnaire survey administered to all 23 students of the Experimental class, 
 - [Interdisciplinary studio collaboration deepened students' disciplinary skills while exposing them to cross-disciplinary skills](interdisciplinary-collab-deepens-disciplinary-and-cross-disciplinary-skills.md) — related
 - [In a piloted virtual reality WIL, most students reported improved crisis-problem-solving understanding and high enjoyment](vr-wil-crisis-pilot-outcomes.md) — related
 - [Most surveyed participants reported they had not enjoyed mathematics classes in the past](past-math-class-enjoyment-negative.md) — related
-- [In an A-level mechanics revision lesson using multiple representations, the majority of the 25 surveyed students agreed the lesson deepened their understanding and recommended the strategy](mr-mechanics-revision-lesson-positive-feedback.md) — related
 - [Students agreeing that virtual experiments make practical work more enjoyable tend to obtain higher module grades, and students replying that remote experiments are not effective for teaching collaboration tend to obtain lower grades](enjoyment-grade-correlation.md) — related

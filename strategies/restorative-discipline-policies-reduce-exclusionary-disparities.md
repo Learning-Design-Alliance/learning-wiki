@@ -39,7 +39,7 @@ The brief recommends states reduce disparities and overuse of exclusionary disci
 ## Claims
 
 - [Many district and school data systems do not track restorative justice efforts or outcomes for students exposed to RJ processes](../claims/school-data-systems-do-not-track-rj.md) [+W]
-- [Exclusionary discipline harms students and disproportionately affects students of color, so tracking suspension data can promote positive interventions](../claims/exclusionary-discipline-harms-and-disproportionality.md) [+W]
+- [Students removed from school for discipline are more likely to drop out, and students of color are suspended more often for the same offenses; tracking discipline data by student group can highlight such disparities](../claims/exclusionary-discipline-harms-and-disproportionality.md) [+W]
 
 ## Related Strategies
 

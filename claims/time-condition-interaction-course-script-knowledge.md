@@ -49,4 +49,4 @@ Repeated-measures ANOVA on course-script knowledge at t1, t2 and t3 with conditi
 
 ## Related Claims
 - [Students who complete a topic-relevant open-book online formative assessment before a practical course score higher on course-script knowledge at the beginning and end of the course](relevant-fa-improves-course-script-knowledge.md) — related
-- [Repeated measures ANOVA shows significant time-of-testing effect and significant time-by-group interaction on word-problem scores](time-by-group-interaction-problem-solving-plan.md) — related
+- [In six sixth-grade classes, how word-problem scores changed from a first to a second test depended on gender combined with whether the test with a printed problem-solving plan came first or second](time-by-group-interaction-problem-solving-plan.md) — related

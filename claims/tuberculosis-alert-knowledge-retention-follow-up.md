@@ -63,7 +63,7 @@ Comparison of post-intervention versus 3–5-month follow-up scores in the four 
 - [Playing 'Tuberculosis Alert' is associated with significantly higher odds of being in a higher TB knowledge score category (OR = 19.76)](tuberculosis-alert-higher-score-category-odds.md) — related
 - [Extremity tourniquet skill and self-confidence decline significantly at two months while remaining above baseline](extremity-tourniquet-skill-decay-two-months.md) — related
 - [Knowledge gains from the blended program partially decay at two-month follow-up, though scores remain above baseline](pivc-knowledge-decay-follow-up.md) — related
-- [Knowledge gains declined significantly from post-training to 3-month follow-up while remaining above baseline](pr-knowledge-decline-at-3-months-above-baseline.md) — related
+- [Clinicians' pulmonary rehabilitation knowledge scores were still above baseline three months after a short training program, with a small decline since training that was not significant after correction](pr-knowledge-decline-at-3-months-above-baseline.md) — related
 - [Knowledge gains persisted one month post-intervention despite a slight decline, remaining above pre-intervention levels](knowledge-gains-persisted-one-month-post-intervention.md) — related
 - [Self-efficacy at the 8-week follow-up remained higher than pre-test but declined significantly from post-test](cop-ls-se-followup-sustained-decline.md) — related
 - [Undergraduate medical students scored substantially higher on a mass casualty knowledge test six months after a two-hour MassCas tabletop session than before it (d = 1.19), with no comparison group](masscas-tabletop-6month-knowledge-gain.md) — related

@@ -51,3 +51,4 @@ SEM analysis of the RCT (N=394 children, 34 schools) with latent language factor
 ## Related Claims
 - [Both programmes improved directly taught vocabulary relative to waiting control, with effects tending to be larger at post-test than at delayed follow-up](neli-taught-vocabulary-effects-larger-posttest.md) — related
 - [The 30-week programme starting in nursery did not produce significantly larger oral language gains than the 20-week programme starting in Reception](no-difference-30-vs-20-week-neli.md) — related
+- [The 30-week Nuffield Early Language Intervention improved the spoken language of young children with weak language skills](neli-30-week-language-effect.md) — a narrower finding that bears on this claim

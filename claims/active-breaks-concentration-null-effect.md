@@ -46,5 +46,5 @@ Meta-analysis of six studies (nine experimental and six control groups, pooled n
 
 ## Related Claims
 - [Active breaks produce a statistically significant moderate improvement in selective attention versus control conditions (pooled ES = 0.61)](active-breaks-selective-attention-significant.md) — related
-- [In-classroom physical activity breaks show no significant effects on children's executive function and attention outcomes](icpab-no-effect-cognition.md) — related
+- [In-classroom physical activity breaks show no significant pooled gains in children's executive function or attention](icpab-no-effect-cognition.md) — related
 - [Active breaks show no significant effect on inhibition versus controls (pooled ES = 0.08, trivial)](active-breaks-inhibition-null-effect.md) — related

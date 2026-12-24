@@ -48,7 +48,7 @@ The article reports, citing Walton & Cohen 2007, Walton & Spencer 2009, and Yeag
 - [Belonging Interventions Improve Outcomes](belonging-interventions-improve-outcomes.md) — the general claim this finding bears on, with the studies behind it
 - [Students with belonging, purpose, collaboration, goal-setting, and perseverance skills alongside academic knowledge are more likely to reach their full potential](sel-skills-plus-academics-full-potential.md) — related
 - [An adult-education market report, citing a 2014 Department of Labor synthesis, states that cohort membership contributes to adult learners' skill development and persistence](cohort-support-improves-adult-persistence.md) — related
-- [A sense of belonging can help promote and consolidate online learning](sob-promotes-consolidates-online-learning.md) — related
+- [Peacock and Cowan argue that a sense of belonging can help promote and consolidate online learning](sob-promotes-consolidates-online-learning.md) — related
 - [A sense of belonging is firmly linked with improved student attainment, increased learners' satisfaction and reduced attrition rates in campus-based learning](sob-linked-attainment-satisfaction-attrition.md) — related
 - [Social-emotional learning benefits persist at follow-up](sel-benefits-persist-follow-up.md) — related
 - [Brief social-belonging interventions can produce long-lasting benefits for minority students](brief-social-belonging-interventions-long-lasting.md) — a narrower finding that bears on this claim

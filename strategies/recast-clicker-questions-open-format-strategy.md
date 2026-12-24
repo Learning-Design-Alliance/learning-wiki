@@ -41,7 +41,7 @@ In a freshman calculus-based Physics I course, the instructor recast traditional
 ## Claims
 
 - [Students perceive show-your-work and short-answer formats as giving instructors the most information about their understanding (95%), though they find them harder than MC](../claims/students-perceive-written-formats-most-informative.md) [+W]
-- [In FR and MC/FR formats, a large share of introductory physics students choose the correct answer but cannot correctly explain their reasoning or show calculations (CI answers)](../claims/correct-choice-incorrect-explanation-common-in-fr-formats.md) [+W]
+- [On an energy-conservation problem that asked for reasoning, a large share of introductory physics students chose the correct answer but could not correctly explain it or show their calculations; far fewer did so on part (a) of a second problem that asked for an explicit ranking or a calculation](../claims/correct-choice-incorrect-explanation-common-in-fr-formats.md) [+W]
 
 ## Related Strategies
 

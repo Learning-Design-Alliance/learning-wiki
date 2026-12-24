@@ -47,7 +47,7 @@ Cluster analysis (variable, relationship, and focus paradigms) of log data from 
 
 
 ## Related Claims
-- [Activity order influences strategy adoption: starting with the easier Beer's Law Lab doubles the rate of moving to a systematic strategy on the second simulation](activity-order-influences-strategy-adoption.md) — related
+- [Among learners who began with free exploration, 51% moved to a systematic strategy when the easier Beer's Law Lab came first, against 26% when the harder Capacitor Lab came first](activity-order-influences-strategy-adoption.md) — related
 - [Most learners (68%) maintain the same inquiry-strategy cluster across two different simulations, indicating stable rather than task-specific approaches](inquiry-cluster-stability-across-simulations.md) — related
 - [The three feature-abstraction paradigms yield largely overlapping inquiry clusters but capture systematic behavior from different angles, as shown by Rand indices](paradigms-overlapping-but-distinct-perspectives.md) — related
 - [Prior knowledge influences which inquiry strategy learners adopt, with learners holding some knowledge more likely to behave systematically](prior-knowledge-influences-inquiry-strategy.md) — related

@@ -41,7 +41,7 @@ Because students see DA as unhelpful for getting numerical answers and resist le
 
 ## Claims
 
-- [Students' epistemologies about math-physics-biology connections can shift through biologically authentic instruction, though many introductory biology students initially see no connection](../claims/student-epistemology-shifts-interdisciplinary-biology.md) [+W]
+- [One student reported that biologically authentic instruction changed how she saw physics and math in biology, while another still saw equations as separate from biology](../claims/student-epistemology-shifts-interdisciplinary-biology.md) [+W]
 - [Some students hold robust expectations about learning biology that impede the implementation of even well-orchestrated reforms](../claims/sticky-expectations-impede-reform.md) [+W]
 - [One interviewed student responded negatively to equations in biology, viewing biology as tangible and perceivable and treating equations as material to memorize for exams](../claims/student-negative-epistemology-biology-tangible.md) [+W]
 - [Biology students' resistance to using mathematics in biology is context-dependent, improving when they perceive the activity as doing work for them](../claims/biology-students-math-attitudes-context-dependent.md) [~W]

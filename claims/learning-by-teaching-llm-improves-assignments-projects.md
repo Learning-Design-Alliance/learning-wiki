@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Learning-by-teaching an LLM improved assignment and project performance versus historical cohorts, but not exam performance, in an undergraduate CS course
-description: Learning-by-teaching an LLM improved assignment and project performance versus historical cohorts, but not exam performance, in an undergraduate CS course
+title: "An undergraduate CS cohort that taught an LLM in four added assignments scored higher on assignments and projects, but not significantly higher on exams, than historical cohorts"
+description: "An undergraduate CS cohort that taught an LLM in four added assignments scored higher on assignments and projects, but not significantly higher on exams, than historical cohorts"
 id: learning-by-teaching-llm-improves-assignments-projects
 status: review
 generated:
@@ -29,7 +29,7 @@ sources:
     rigour: 1
 ---
 
-# Learning-by-teaching an LLM improved assignment and project performance versus historical cohorts, but not exam performance, in an undergraduate CS course
+# An undergraduate CS cohort that taught an LLM in four added assignments scored higher on assignments and projects, but not significantly higher on exams, than historical cohorts
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
@@ -37,7 +37,7 @@ sources:
 
 ## Subclaims
 `q2 i?` Students taught with the Socrates learning-by-teaching assignments scored significantly higher on assignments (p = 0.028) and projects (p = 0.018) than historical cohorts. [→ Xinming Yang 2025](#xinming-yang-2025)
-`q2 i?` Exam score increases were not statistically significant (p = 0.693), which the authors attribute to the intervention's localized dosage across four assignments. [→ Xinming Yang 2025 (2)](#xinming-yang-2025-2)
+`q2 i?` The cohort's higher exam scores were not significantly different from those of historical cohorts (p = 0.693), which the authors attribute to the intervention's localized dosage across four assignments. [→ Xinming Yang 2025 (2)](#xinming-yang-2025-2)
 
 ## Evidence
 

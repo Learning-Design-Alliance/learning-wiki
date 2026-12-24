@@ -49,4 +49,4 @@ Descriptive analysis of the student questionnaire (n = 20): 16 of 20 students "a
 - [Metacognitive monitoring bias during competitive Kahoots did not differ by competitive preference, though bias shifted across time](no-competitiveness-difference-monitoring-bias.md) — related
 - [Kahoot performance over a semester did not differ between high- and low-competitive undergraduates, though scores varied across time points](no-competitiveness-difference-kahoot-performance.md) — related
 - [Competition was a constant source of enjoyment for math circle participants, with evaluation focused on the task rather than the individual](competition-enjoyment-task-focused-evaluation.md) — reports the opposite
-- [Cooperative team-based competition in a gamified course was associated with high reported enjoyment of group work, in contrast to studies using solely competitive elements](cooperative-team-competition-group-work-enjoyment.md) — related
+- [Most students in two gamified courses built on cooperative team competition said they enjoyed group work, though no comparison course was surveyed](cooperative-team-competition-group-work-enjoyment.md) — related

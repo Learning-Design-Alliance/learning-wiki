@@ -44,7 +44,7 @@ Each 30-minute station presented one ICA pattern case with textual information, 
 - [Scenario-based 3D simulator training produced statistically significant pre-to-post improvements across all evaluated perception domains in first-year medical students](../claims/scenario-3d-ica-significant-gains-all-domains.md) [+W]
 - [Thematic analysis identified hands-on practice, contextualization, educator variety, and clinical application as key student-perceived themes](../claims/thematic-themes-scenario-feedback.md) [+W]
 - [The traditional instruction group showed only slight, statistically non-significant gains across all questionnaire domains](../claims/traditional-group-non-significant-gains.md) [~W]
-- [High-fidelity simulation methods (simulators, 3D models, cadaver-based practice) are associated with superior Acquisition retention, though some studies report contradictory findings](../claims/high-fidelity-simulation-associated-with-superior-acquisition-retention.md) [+W]
+- [In a review of ultrasound training, practice with simulators, 3D models or cadavers was associated with better retention of scanning (image acquisition) skill, though some studies found the opposite](../claims/high-fidelity-simulation-associated-with-superior-acquisition-retention.md) [+W]
 
 ## Related Strategies
 

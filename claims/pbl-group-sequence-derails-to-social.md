@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Online PBL group interaction follows the scripted sequence initially, but co-regulation derails over time into social bonding with fewer high-cognitive interactions
-description: Online PBL group interaction follows the scripted sequence initially, but co-regulation derails over time into social bonding with fewer high-cognitive interactions
+title: "Online PBL groups follow the scripted sequence at first, but the longest discussions drift into social bonding with fewer high-cognitive interactions"
+description: "Online PBL groups follow the scripted sequence at first, but the longest discussions drift into social bonding with fewer high-cognitive interactions"
 id: pbl-group-sequence-derails-to-social
 status: review
 generated:
@@ -21,14 +21,14 @@ sources:
     rigour: 2
 ---
 
-# Online PBL group interaction follows the scripted sequence initially, but co-regulation derails over time into social bonding with fewer high-cognitive interactions
+# Online PBL groups follow the scripted sequence at first, but the longest discussions drift into social bonding with fewer high-cognitive interactions
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q2`
 > **Currency** · newest study 2023 · checked against its sources 2026-10-20 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Groups start with Organize (76.5% at t=1), move to Discuss, Share, and Argue, and later interactions become dominated by Socialize, Agree, and Discuss with decreasing Argue. [→ Mohammed Saqr 2023](#mohammed-saqr-2023)
+`q2 i?` Groups start with Organize (76.5% at t=1), move to Discuss, Share, and Argue, and in the groups whose discussions ran past about 120 interactions the later part is dominated by Socialize, Agree, and Discuss with decreasing Argue. [→ Mohammed Saqr 2023](#mohammed-saqr-2023)
 
 ## Evidence
 
@@ -38,7 +38,7 @@ Mohammed Saqr, Sonsoles López-Pernas. (2023). The temporal dynamics of online p
 
 `q2 · i?` · `associational · r2`
 
-Sequence mining and distribution plots of group-level interactions (RQ1) showed Organize taking "most of the first two time points (76.5% for t = 1, and 75.3% f or t = 2)"; beyond roughly the 120th time point the pattern is Socialize, Agree, and Discuss with decreasing Argue.
+Sequence mining and distribution plots of group-level interactions (RQ1) showed Organize taking "most of the first two time points (76.5% for t = 1, and 75.3% f or t = 2)"; beyond roughly the 120th time point, which only some groups reached, the pattern is Socialize, Agree, and Discuss with decreasing Argue.
 
 > "As such, co-regulation derails, and the groups are less into higher cognitive interactions, but more about social bonding and sharing."
 

@@ -64,7 +64,7 @@ Regression analysis among primiparous women found the phase-3 rise in second-deg
 
 
 ## Related Claims
-- [Blended learning (animated e-learning video plus structured face-to-face training) reduced OASIS incidence by 74% versus baseline and by 52% versus e-learning alone](blended-learning-reduced-oasis-74-percent.md) — related
+- [Obstetric anal sphincter injuries were 74% less frequent after birth attendants had blended training (animated video plus face-to-face) than at baseline, and 52% less frequent than after the video alone](blended-learning-reduced-oasis-74-percent.md) — related
 - [Hands-on training of birth attendants in bimanual perineal support significantly reduced episiotomy rates among primiparous women in intervention hospitals](hands-on-bpst-training-reduced-episiotomy-rates.md) — related
 - [Education programmes including perineal tear prevention training are associated with reduced severe perineal tear rates.](prevention-inclusive-training-reduces-tear-rates.md) — related
 - [Hands-on training was significantly more effective than animated instruction videos alone in reducing episiotomy rates](hands-on-more-effective-than-animated-video-bpst.md) — related

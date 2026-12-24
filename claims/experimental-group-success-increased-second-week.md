@@ -45,6 +45,6 @@ Descriptive analysis of the experimental group's (n=33) week-one versus week-two
 
 
 ## Related Claims
-- [Control-group success rates mostly declined from week one to week two](control-group-success-declined-second-week.md) — related
-- [Vocabulary learned by phonetic association was retained better in the second week than vocabulary learned conventionally](phonetic-association-better-retention-week-two.md) — related
-- [Turkish 6th graders taught English vocabulary by phonetic association learned words faster than a control group taught conventionally in the first week](phonetic-association-faster-initial-vocabulary-learning.md) — possibly the same claim (merge candidate)
+- [English word knowledge fell from the first to the second week for most Turkish 6th graders taught conventionally, while it rose for most of those taught by phonetic association](control-group-success-declined-second-week.md) — related
+- [Turkish 6th graders taught English vocabulary by phonetic association scored higher on a second-week test than a group taught conventionally](phonetic-association-better-retention-week-two.md) — related
+- [Turkish 6th graders taught English vocabulary by phonetic association scored higher on a test right after the lesson than a group taught conventionally](phonetic-association-faster-initial-vocabulary-learning.md) — possibly the same claim (merge candidate)

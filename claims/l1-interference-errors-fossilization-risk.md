@@ -1,7 +1,7 @@
 ---
 type: claim
-title: L1-induced errors persist in advanced learners and risk fossilization if learners rely on compensatory communication strategies
-description: L1-induced errors persist in advanced learners and risk fossilization if learners rely on compensatory communication strategies
+title: "In a diary self-study, an advanced Chinese-speaking learner of English traced most errors to first-language interference and argued that relying on compensatory strategies risks fossilization"
+description: "In a diary self-study, an advanced Chinese-speaking learner of English traced most errors to first-language interference and argued that relying on compensatory strategies risks fossilization"
 id: l1-interference-errors-fossilization-risk
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# L1-induced errors persist in advanced learners and risk fossilization if learners rely on compensatory communication strategies
+# In a diary self-study, an advanced Chinese-speaking learner of English traced most errors to first-language interference and argued that relying on compensatory strategies risks fossilization
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · qualitative `r2` · `q1`
@@ -36,7 +36,7 @@ sources:
 
 ## Subclaims
 `q1 i?` Most of the author's errors came from L1 interference, such as "from your behind" produced by subconscious translation from Chinese. [→ Yu Liming 1990](#yu-liming-1990)
-`q1 i?` Advanced learners are likely to fossilize at a proficiency level if content with compensatory strategies such as paraphrase or circumlocution. [→ Yu Liming 1990 (2)](#yu-liming-1990-2)
+`q1 i?` The author argues that advanced learners are likely to fossilize at a proficiency level if they are content with compensatory strategies such as paraphrase or circumlocution; this was not tested. [→ Yu Liming 1990 (2)](#yu-liming-1990-2)
 
 ## Evidence
 
@@ -65,9 +65,9 @@ Diary-based argument about advanced learners who already have working grammar an
 
 ## Related Claims
 - [Errors serve as valuable feedback for teachers and learners, but unhandled errors risk fossilization](errors-as-feedback-fossilization-risk.md) — a broader claim this one bears on
-- [Learners show no first-language transfer for manner adverbs, judging sentence-final placement acceptable and pre-verbal placement unacceptable despite Chinese word order](no-l1-transfer-manner-adverb-positions.md) — reports the opposite
+- [In four test sentences, ten Chinese college learners of English all accepted manner adverbs at the end and rejected them before the verb or at the start, which the author reads as no first-language transfer](no-l1-transfer-manner-adverb-positions.md) — reports the opposite
 - [Learner errors arise from interlingual transfer, intralingual overgeneralization, cultural interference, and communicative strategies](error-sources-interlingual-intralingual-cultural.md) — a broader claim this one bears on
-- [Preselection of grammar points in proactive FOF reduced learners' repetition and fossilization of erroneous forms](proactive-fof-reduces-error-fossilization.md) — related
+- [Teaching preselected grammar points may keep learners from picking up each other's errors: in one study the teacher saw fewer repeated peer errors than in classes corrected reactively](proactive-fof-reduces-error-fossilization.md) — related
 - [The learner's first language influences target-language pronunciation and is a significant factor in foreign accents, causing errors in aspiration, intonation, and rhythm](native-language-interference-shapes-pronunciation-errors.md) — a broader claim this one bears on
 - [L1 serves academic functions such as explaining target-language aspects, facilitating comprehension, and scaffolding](l1-academic-functions-facilitate-comprehension.md) — related
 - [In one EFL class, students who practised fillers, circumlocution and paraphrasing were observed managing communication breakdowns and speaking more smoothly in spontaneous situations](tbl-strategic-filler-paraphrase-gains.md) — related

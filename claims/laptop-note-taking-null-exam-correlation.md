@@ -45,7 +45,7 @@ Observational correlation of tracked note-taking duration with exam average; the
 
 
 ## Related Claims
-- [The effect sizes of off-task use and slide viewing on exam scores are similarly small, so the cost-benefit ratio depends on how each student uses the laptop](laptop-cost-benefit-ratio-depends-on-student.md) — related
+- [Off-task laptop time and slide-viewing time are related to exam scores to a similarly small degree, in opposite directions, so whether a laptop goes with better or worse scores depends on how the student uses it](laptop-cost-benefit-ratio-depends-on-student.md) — related
 - [Off-task laptop use during lecture is negatively correlated with university exam scores, accounting for 4.8% of variance beyond standardized test scores](off-task-laptop-use-negative-exam-correlation.md) — related
 - [Laptop note-takers transcribed more verbatim and did worse on conceptual questions than longhand note-takers in one set of experiments, but a direct replication found no consistent difference in test performance](laptop-notes-verbatim-shallower.md) — related
 - [Viewing lecture slides during class is positively correlated with exam scores, predicting 6.0% of variance beyond standardized test scores](slide-viewing-positive-exam-correlation.md) — related

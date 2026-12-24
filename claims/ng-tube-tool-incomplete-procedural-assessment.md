@@ -12,8 +12,8 @@ newest_evidence: 2012
 recheck_by: 2015
 sources:
   - id: morris-marie-c-2012
-    resource: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3427596/"
-    title: "Morris Marie C., Gallagher Tom K., Ridgway Paul F. (2012). Tools used to assess medical students competence in procedural skills at the end of a primary medical degree: a systematic review. Medical Education Online. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3427596/"
+    resource: "https://doi.org/10.3402/meo.v17i0.18398"
+    title: "Morris Marie C., Gallagher Tom K., Ridgway Paul F. (2012). Tools used to assess medical students competence in procedural skills at the end of a primary medical degree: a systematic review. Medical Education Online. https://doi.org/10.3402/meo.v17i0.18398"
     author: Morris Marie C., Gallagher Tom K., Ridgway Paul F.
     q: 2
     i: "?"
@@ -34,7 +34,7 @@ sources:
 
 ### Morris Marie C. 2012
 
-Morris Marie C., Gallagher Tom K., Ridgway Paul F. (2012). Tools used to assess medical students competence in procedural skills at the end of a primary medical degree: a systematic review. Medical Education Online. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3427596/
+Morris Marie C., Gallagher Tom K., Ridgway Paul F. (2012). Tools used to assess medical students competence in procedural skills at the end of a primary medical degree: a systematic review. Medical Education Online. https://doi.org/10.3402/meo.v17i0.18398
 
 `q2 · i?` · `review · r3`
 
@@ -43,7 +43,7 @@ Review synthesis of Morse's descriptive study, in which of the total sample of 3
 > "Morse's (17) study on NG tube insertion focused specifically on interpersonal skills. The tool includes four items on tube preparation and does not comprehensively assess procedural skills in nasogastric tube insertion. No data is provided on the reliability or validity of this tool or the competence of the participants."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The review counts its material inconsistently: 11 studies and 12 tools in the abstract, seven studies in its summary table and eight tools in the practice points.
 
 ## Related Claims
 - [Educational utility was not explicitly assessed for most tools, and no studies reported data on educational impact](educational-utility-not-assessed-no-impact-data.md) — related

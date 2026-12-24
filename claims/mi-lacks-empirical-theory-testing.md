@@ -1,7 +1,7 @@
 ---
 type: claim
-title: MI theory lacks empirical theory-testing research supporting its intelligences as autonomous faculties
-description: MI theory lacks empirical theory-testing research supporting its intelligences as autonomous faculties
+title: "Critics of multiple intelligences theory argue that little empirical research has tested whether its intelligences are autonomous faculties"
+description: "Critics of multiple intelligences theory argue that little empirical research has tested whether its intelligences are autonomous faculties"
 id: mi-lacks-empirical-theory-testing
 status: review
 generated:
@@ -22,7 +22,7 @@ sources:
     rigour: 1
 ---
 
-# MI theory lacks empirical theory-testing research supporting its intelligences as autonomous faculties
+# Critics of multiple intelligences theory argue that little empirical research has tested whether its intelligences are autonomous faculties
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r1` · `q2`
@@ -40,7 +40,7 @@ Peariso, J. F. (2008). Multiple Intelligences or Multiply Misleading: The Critic
 
 `q2 · i?` · `review · r1`
 
-The review attributes this to Carson (2003), who gives five points explaining MI's little impact on psychology, including that Gardner ignored vocational psychologists' research and rarely collaborates with other psychologists. Reported second-hand.
+The review reports, citing Traub (1999), that psychometricians fault Gardner for not testing empirically that his intelligences are autonomous. It attributes the shortage of theory-testing publications to Carson (2003), who gives five points explaining MI's little impact on psychology, including that Gardner ignored vocational psychologists' research and rarely collaborates with other psychologists. Reported second-hand.
 
 > "despite all the books, there has yet been relatively few serious, empirical, theory-testing publications of MI theory"
 

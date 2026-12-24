@@ -81,6 +81,6 @@ For difference scores on 'relevance of the situation', the group comparison was 
 - [Students' grades improved after peer assessment overall and for the diagram and relevance criteria, but not for the instructions and success criteria](grades-improve-after-peer-assessment-acrobatic-didactics.md) — related
 - [Medical laboratory science students recorded performing histology techniques and reviewing the video with expert feedback achieved significantly higher summative practical examination scores and final grades than control students receiving peer feedback](video-feedback-higher-practical-scores-final-grades.md) — reports the opposite
 - [Multiple peer reviews produced greater improvement between draft and final paper than a single expert reviewer in a SWoRD evaluation](multiple-peer-reviews-beat-single-expert-reviewer-sword.md) — related
-- [Peer Feedback Improves Writing](peer-feedback-improves-writing.md) — related
+- [Peer feedback improves university students' writing compared with no feedback; adding it to teacher feedback has given mixed results](peer-feedback-improves-writing.md) — related
 - [A one-hour training targeting psychological safety did not significantly change students' perceptions of psychological safety before peer assessment](training-no-effect-psychological-safety-peer-assessment.md) — related
 - [Students' trust in the other as an assessor was positively correlated with their performance gain on the 'relevance of the situation' criterion](trust-other-correlated-relevance-grade-gain.md) — related

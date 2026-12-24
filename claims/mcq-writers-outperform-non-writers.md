@@ -46,7 +46,7 @@ Baseline comparison in the Results participation section of the randomized study
 
 ## Related Claims
 - [Assigning third-year students to write MCQ on Blood versus Respiratory pathophysiology did not significantly change exam performance on the four topics](mcq-topic-assignment-pathophysiology-null.md) — related
-- [Students who wrote good-quality MCQ on Respiratory pathophysiology scored significantly better on that section than students who wrote good MCQ on Blood](good-mcq-quality-respiratory-exam-gain.md) — related
+- [Among the few students who wrote good multiple-choice questions, those writing on Respiratory pathophysiology scored higher on that section than those writing on Blood, but the full randomised groups did not differ](good-mcq-quality-respiratory-exam-gain.md) — related
 - [Second-year medical students who wrote MCQ on Immunopathology scored significantly better on that exam section than students who wrote MCQ on the other section](mcq-writing-immunopathology-exam-gain.md) — related
 - [Students who passed the pathophysiology exam had both higher previous academic performance and higher formative assessment participation in univariate analysis](univariate-passing-factors-cases-and-gp.md) — related
 - [Students who chose a topic for in-depth jigsaw study did not score significantly higher on it than classmates; a difference appeared only in a model with academic performance as covariate](chosen-topic-grade-advantage-only-with-performance-covariate.md) — related

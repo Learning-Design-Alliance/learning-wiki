@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 2010
 sources:
   - id: tuan-2010
-    resource: "https://www.ccsenet.org/elt"
-    title: "Luu Trong Tuan. (2010). Infusing Cooperative Learning into An EFL Classroom. English Language Teaching. https://www.ccsenet.org/elt"
+    resource: "https://eric.ed.gov/?id=EJ1081598"
+    title: "Luu Trong Tuan. (2010). Infusing Cooperative Learning into An EFL Classroom. English Language Teaching. https://eric.ed.gov/?id=EJ1081598"
     author: Luu Trong Tuan
     q: 2
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Tuan 2010
 
-Luu Trong Tuan. (2010). Infusing Cooperative Learning into An EFL Classroom. English Language Teaching. https://www.ccsenet.org/elt
+Luu Trong Tuan. (2010). Infusing Cooperative Learning into An EFL Classroom. English Language Teaching. https://eric.ed.gov/?id=EJ1081598
 
 `q2 · i?` · `causal · r1`
 

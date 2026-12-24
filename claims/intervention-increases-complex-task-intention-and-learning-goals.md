@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "The intervention increases students' intention to choose complex tasks and shifts goal orientation toward learning goals"
-description: "The intervention increases students' intention to choose complex tasks and shifts goal orientation toward learning goals"
+title: "A short presentation on how learning changes the brain increased first-year psychology students' stated intention to choose complex tasks and shifted their goals toward learning, measured immediately afterwards"
+description: "A short presentation on how learning changes the brain increased first-year psychology students' stated intention to choose complex tasks and shifted their goals toward learning, measured immediately afterwards"
 id: intervention-increases-complex-task-intention-and-learning-goals
 status: review
 generated:
@@ -36,7 +36,7 @@ sources:
     rigour: 2
 ---
 
-# The intervention increases students' intention to choose complex tasks and shifts goal orientation toward learning goals
+# A short presentation on how learning changes the brain increased first-year psychology students' stated intention to choose complex tasks and shifted their goals toward learning, measured immediately afterwards
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · causal `r2` · `q3`
@@ -55,7 +55,7 @@ Skipper, Y. (2015). An evaluation of an intervention to change first-year psycho
 
 `q3 · i?` · `causal · r2`
 
-ANOVA on pre-post difference scores in the randomised study of 80 first-year students, using a scenario measure of behavioural intentions. The intervention group "became significantly more likely to choose a complex task F(1,69)=4.27, p=.043".
+ANOVA on pre-post difference scores in a study of 80 first-year students whose six seminar groups were randomly assigned, using a scenario measure of behavioural intentions. The intervention group "became significantly more likely to choose a complex task F(1,69)=4.27, p=.043".
 
 > "Other ANOVAs showed that students in the intervention group became significantly more likely to choose a complex task F(1,69)=4.27, p=.043."
 

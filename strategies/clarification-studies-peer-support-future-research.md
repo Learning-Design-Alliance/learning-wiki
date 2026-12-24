@@ -44,7 +44,7 @@ The review's future-research recommendation is that clarification studies asking
 - [Peer support strategies in health care workplaces most commonly use a collaborative model, voluntary participation and direct observation by a clinician peer](../claims/collaborative-voluntary-clinician-observation-trends.md) [+W]
 - [Lack of time and logistics are the common workplace barriers to peer support, and embedding the strategy into organisational routines proved effective](../claims/embedding-peer-support-organisational-routines.md) [+W]
 - [Workplace-based peer support for clinical teachers is an acceptable and effective faculty development strategy, based on a review of 34 papers](../claims/peer-support-acceptable-effective-faculty-development-review.md) [+W]
-- [Peer support strategies yield participant benefits including reduced isolation, improved teaching behaviours, and unexpected learning for observers, but student learning outcomes are rarely reported](../claims/peer-support-participant-benefits-student-outcomes-rare.md) [+W]
+- [Papers on peer support for clinical teachers report reduced isolation, changes in teaching behaviour and unexpected learning for observers, but rarely report student learning outcomes](../claims/peer-support-participant-benefits-student-outcomes-rare.md) [+W]
 
 ## Related Strategies
 - 

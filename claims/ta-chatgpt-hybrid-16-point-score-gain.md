@@ -48,5 +48,5 @@ Controlled experiment with 40 undergraduates randomly assigned to two groups in 
 - [ChatGPT-assisted students excelled in advanced topics such as recursion and dynamic programming, scoring 15-20% higher than the TA-only group](chatgpt-assisted-advanced-topics-15-20-percent-higher.md) — a narrower finding that bears on this claim
 - [ChatGPT produced incomplete or incorrect solutions for complex DSA topics such as dynamic programming, recursion, and visual representations](chatgpt-dsa-limitations-complex-topics.md) — related
 - [ChatGPT-4o and ChatGPT o1 complemented each other in TA-led sessions, with 4o supporting routine tasks and o1 excelling at complex reasoning](chatgpt-4o-o1-complementary-roles.md) — related
-- [Post-test mean learning outcomes were 81.81 in the ChatGPT class versus 70.45 in the conventional class](chatgpt-experimental-mean-81-81-vs-control-70-45.md) — related
+- [In one non-randomised comparison, a university class using ChatGPT averaged 81.81 on the final test and a conventionally taught class averaged 70.45](chatgpt-experimental-mean-81-81-vs-control-70-45.md) — related
 - [Experimental-group students scored significantly higher than controls on the first (midterm) exam](srl-lms-higher-midterm-exam-score.md) — related

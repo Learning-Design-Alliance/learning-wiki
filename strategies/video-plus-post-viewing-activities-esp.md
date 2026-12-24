@@ -39,7 +39,7 @@ Following Tarnopolsky's constructivist blended learning approach, the article pr
 
 ## Claims
 
-- [A single exposure to video materials produced a marginal advantage in comprehension and vocabulary test scores over text-based materials in an ESP setting](../claims/single-video-exposure-marginal-advantage-esp-comprehension.md) [+W]
+- [After a single ten-minute exposure, an ESP class taught with a video did not score significantly higher on a comprehension and vocabulary test than a class taught with texts](../claims/single-video-exposure-marginal-advantage-esp-comprehension.md) [+W]
 
 ## Related Strategies
 

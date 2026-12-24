@@ -47,4 +47,4 @@ One-way ANOVA across lecture types on fNIRS-hyperscanning class-related IBS at C
 ## Related Claims
 - [Flipped classroom teaching alone shows enhanced class-related interbrain synchrony in left DLPFC, STG, and S1](ft-enhanced-ibs-dlpfc-stg-s1.md) — related
 - [Perceived quantity of teacher-student interaction does not predict learning improvements](interaction-quantity-does-not-predict-learning.md) — related
-- [Flipped classroom teaching with structured interaction improves learning outcomes more than lecture-based teaching and a video-lecture control](structured-interaction-flipped-classroom-improves-learning.md) — related
+- [In one-to-one laboratory sessions, flipped teaching with structured interaction led to higher post-test scores than lecture-based teaching or a video lecture with spontaneous interaction](structured-interaction-flipped-classroom-improves-learning.md) — related

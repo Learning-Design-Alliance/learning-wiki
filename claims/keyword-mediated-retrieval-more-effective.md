@@ -65,5 +65,5 @@ Descriptive accuracy of coded retrieval routes in Experiment 2: keyword-mediated
 
 
 ## Related Claims
-- [A review chapter (Karpicke 2017) reports, second-hand, experiments in which retrieval practice produced more learning than concept mapping (Karpicke & Blunt 2011) and than imagery strategies such as the keyword mnemonic (Karpicke & Smith 2012)](retrieval-practice-produces-more-learning-than-concept-mapping-and-imagery-elaboration.md) — related
+- [Retrieval practice beat concept mapping and imagery strategies in experiments one review reports, but a pre-registered repeat found no difference from concept mapping once concept mappers had equal time to memorise](retrieval-practice-produces-more-learning-than-concept-mapping-and-imagery-elaboration.md) — related
 - [With a 1-week delay, retrieval practice enhanced recall only when combined with keyword encoding, and the catalytic interaction contrast was significant (Experiment 2)](exp2-catalytic-keyword-testing-interaction.md) — related

@@ -46,7 +46,7 @@ Qualitative content analysis of semi-structured interviews with undergraduate nu
 
 ## Related Claims
 - [Within the tutored group, grades rose significantly from baseline to both the first partial and final exams, then held steady between the two intervention measurements](tutee-within-group-grade-gains.md) — a narrower finding that bears on this claim
-- [The tutored group also obtained significantly higher final (indicative exam) grades than the non-tutored group after the 11-week intervention](peer-tutoring-final-grade-advantage.md) — a narrower finding that bears on this claim
+- [Low-scoring high school English students who accepted in-class peer tutoring had higher final exam grades after 11 weeks than low-scoring students who declined it](peer-tutoring-final-grade-advantage.md) — a narrower finding that bears on this claim
 - [Peer Tutoring Improves Achievement](peer-tutoring-improves-achievement.md) — a broader claim this one bears on
 - [The language barrier in peer tutoring concerned academic English rather than spoken language or core content, especially for Arabic-medium-background tutees](academic-english-language-barrier-peer-tutoring.md) — related
 - [Peer tutoring challenges included passive tutee study habits, lack of punctuality and commitment, and limited time for relationship building in online sessions](peer-tutoring-barriers-commitment-passive-learning.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Transfer across response formats is incomplete: practicing terms benefited definition recall, but practicing definitions showed no overt-over-covert advantage on a term test"
-description: "Transfer across response formats is incomplete: practicing terms benefited definition recall, but practicing definitions showed no overt-over-covert advantage on a term test"
+title: "Retrieval practice transfers weakly across formats: practicing definitions gave no overt-over-covert advantage on a term test, and practicing terms did not raise definition recall above restudy"
+description: "Retrieval practice transfers weakly across formats: practicing definitions gave no overt-over-covert advantage on a term test, and practicing terms did not raise definition recall above restudy"
 id: transfer-across-term-definition-formats-mixed
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-10-21
 evidence_strength: mixed
 newest_evidence: 2025
-source_checked: 2026-12-05
 sources:
   - id: michelle-l-rivers-2025
     resource: "https://doi.org/10.1007/s10648-025-10040-4"
@@ -21,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Transfer across response formats is incomplete: practicing terms benefited definition recall, but practicing definitions showed no overt-over-covert advantage on a term test
+# Retrieval practice transfers weakly across formats: practicing definitions gave no overt-over-covert advantage on a term test, and practicing terms did not raise definition recall above restudy
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2025 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` In Experiment 2, for participants who practiced definitions and were tested on terms, overt and covert retrieval did not significantly differ. [→ Michelle L. Rivers 2025](#michelle-l-rivers-2025)
+`q3 i?` In Experiment 2, for participants who practiced definitions and were tested on terms, overt and covert retrieval did not significantly differ; for those who practiced terms and were tested on definitions, neither form of retrieval beat restudy. [→ Michelle L. Rivers 2025](#michelle-l-rivers-2025)
 
 ## Evidence
 
@@ -38,7 +37,7 @@ Michelle L. Rivers, Paige E. Northern, Sarah K. Tauber. (2025). Does Retrieval D
 
 `q3 · i?` · `causal · r2`
 
-In Experiment 2's test-on-terms group, participants who practiced definitions showed no significant difference between overt (M = 0.44) and covert retrieval (M = 0.39); equivalence was not tested. Overt still beat restudy (gav = 0.25).
+In Experiment 2's test-on-terms group, participants who practiced definitions showed no significant difference between overt (M = 0.44) and covert retrieval (M = 0.39); equivalence was not tested. Overt still beat restudy (gav = 0.25). In the test-on-definitions group, participants who practiced terms recalled no more after overt retrieval (M = 0.31) than after restudy (M = 0.29, p = 0.26), and slightly more than after covert retrieval (M = 0.28, gav = 0.19).
 
 > "However, recall did not significantly differ between overt retrieval and covert retrieval (M = 0.39, SE = 0.03), t(88) = 1.50, p = 0.138, 95% CI [− 0.01, 0.10], g av = 0.16."
 

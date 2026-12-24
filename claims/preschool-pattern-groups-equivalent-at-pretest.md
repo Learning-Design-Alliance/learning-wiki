@@ -45,7 +45,7 @@ Pre-test analysis of the 14-item pattern test across the two experimental groups
 
 
 ## Related Claims
-- [Cooperative group work activities improve pre-school children's pattern recognition skills more than individual instruction](cooperative-group-work-improves-preschool-pattern-recognition.md) — related
+- [Pre-school children taught patterns through cooperative group work scored higher on a pattern recognition test than children taught individually at another school](cooperative-group-work-improves-preschool-pattern-recognition.md) — related
 - [Before implementation, the experimental and control groups showed no statistically significant difference in academic achievement pre-test scores](absl-social-studies-pretest-equivalence.md) — related
 - [Baseline EMQ scores did not differ between GGR and SNAPPS groups, ensuring equivalent starting clinical reasoning skills](ggr-snapps-equivalent-baseline.md) — related
 - [At pre-test the control group scored higher than the experimental group on object control, with no other baseline differences between groups](pretest-object-control-favored-control.md) — related

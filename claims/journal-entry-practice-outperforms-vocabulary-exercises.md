@@ -49,5 +49,5 @@ Quasi-experiment with 200 accounting juniors randomly assigned to two groups of 
 
 ## Related Claims
 - [Task-based teaching of technical vocabulary produces significantly better post-test performance than traditional translation-based teaching in Iranian ESP courses](tblt-beats-traditional-esp-vocabulary.md) — related
-- [A single exposure to video materials produced a marginal advantage in comprehension and vocabulary test scores over text-based materials in an ESP setting](single-video-exposure-marginal-advantage-esp-comprehension.md) — related
+- [After a single ten-minute exposure, an ESP class taught with a video did not score significantly higher on a comprehension and vocabulary test than a class taught with texts](single-video-exposure-marginal-advantage-esp-comprehension.md) — related
 - [Both groups improved significantly from pre-test to post-test with no pre-existing difference between them](significant-pre-post-gains-both-esp-groups.md) — related

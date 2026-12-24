@@ -54,4 +54,4 @@ Post-session survey study using Edmondson's psychological safety questionnaire a
 - [The near-peer structure of the track was perceived to create a psychologically safe learning environment that facilitated peer teaching.](pedagogical-internship-track-near-peer-safety.md) — related
 - [Participants identify skilled facilitation, curriculum integration, institutional support, and simulation's safe learning environment as enablers of sim-IPE](sim-ipe-implementation-enablers.md) — related
 - [Students perceive virtual simulation as creating equitable, low-pressure, psychologically safe environments that enable autonomy and confidence](virtual-simulation-low-pressure-psychological-safety.md) — related
-- [Rapid cycle deliberate practice improves neonatal resuscitation performance and confidence compared with standard training](rcdp-improves-neonatal-resuscitation-performance.md) — related
+- [In studies cited by a review of neonatal intubation training, residents taught with rapid cycle deliberate practice performed better in neonatal resuscitation than a control group and reported greater confidence](rcdp-improves-neonatal-resuscitation-performance.md) — related

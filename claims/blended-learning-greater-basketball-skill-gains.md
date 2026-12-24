@@ -46,7 +46,7 @@ Same cluster randomized controlled trial; skills assessed by set-shot and half-c
 
 ## Related Claims
 - [Blended learning produced significantly greater effect sizes than traditional learning on seven exercise-attitude dimensions over 16 weeks](blended-learning-greater-exercise-attitude-gains.md) — related
-- [University students in a blended learning German course showed significantly greater achievement gains than students in a traditional face-to-face course over 10 weeks](blended-learning-greater-german-achievement-gains.md) — related
+- [University students in a blended German course with 14 extra online hours a week gained more on an achievement test than students with only the 6 face-to-face hours](blended-learning-greater-german-achievement-gains.md) — related
 - [Slalom dribbling improves equally with basketball mathematics and basketball-only PE, and not in regular PE](slalom-dribbling-improves-bm-and-bcon-equally.md) — related
 - [Free (self-chosen) cooperative grouping signiﬁcantly improves overall basketball skills, passing and dribbling, but not shooting](free-grouping-improves-basketball-skills-not-shooting.md) — related
 - [Overall basketball skills, passing and dribbling rose significantly from pre-test to post-test in the control group using S-type heterogeneous skills-based grouping, while shooting did not](skills-grouping-improves-basketball-skills-not-shooting.md) — related

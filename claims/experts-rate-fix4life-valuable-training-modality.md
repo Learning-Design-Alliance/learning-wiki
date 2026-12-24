@@ -64,7 +64,7 @@ Friedman comparison of expert ratings across the three procedures found one nomi
 
 
 ## Related Claims
-- [Surgical residents rate laparoscopic procedures on Fix4Life cadavers as Good or Very Good for face validity](residents-rate-fix4life-good-face-validity.md) — related
+- [Junior residents rated Fix4Life embalmed cadavers good or very good for realism in laparoscopic training; surgeons mostly agreed but rated lifelike organ handling only sufficient in two of three procedures](residents-rate-fix4life-good-face-validity.md) — related
 - [Expert surgeons rated the model highly on face validity, with all items scoring 5.0 except texture (3.70 ± 0.82)](face-validity-expert-ratings-ldsrs-model.md) — related
 - [Novices rate Fix4Life procedures more favorably than experts, particularly for lifelike tissue manipulation and tissue color](novices-rate-fix4life-more-favorably-than-experts.md) — related
 - [Residents rate the TEP hernia repair on Fix4Life cadavers better than the laparoscopic cholecystectomy on several face validity points](tep-rated-better-than-cholecystectomy-fix4life.md) — related

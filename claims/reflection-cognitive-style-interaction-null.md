@@ -45,7 +45,7 @@ The two-way ANOVA in the completely randomized factorial 2x2 design tested the i
 
 
 ## Related Claims
-- [Students' cognitive style (adaptive vs. innovative) did not significantly affect content knowledge scores](cognitive-style-no-effect-content-knowledge.md) — related
+- [Students' biofuels knowledge scores did not differ significantly between more adaptive and more innovative cognitive styles](cognitive-style-no-effect-content-knowledge.md) — related
 - [Type of reflection-in-action (verbal vs. written) did not significantly affect preservice teachers' content knowledge scores](reflection-type-no-effect-content-knowledge.md) — related
 - [No pre-treatment differences in biofuels content knowledge existed between adaptive and innovative students before the treatment](pretest-equivalence-adaptive-innovative-groups.md) — related
 - [Teaching model and cognitive style interacted in their effect on science learning achievement](teaching-model-cognitive-style-interaction-science-achievement.md) — related

@@ -47,4 +47,4 @@ Stated use of the hybrid ACT-R model reported in the abstract: as an instrument 
 ## Related Claims
 - [A hybrid ACT-R model reproduces U-shaped past-tense learning without feedback or vocabulary change](actr-model-ushaped-past-tense-without-feedback.md) — related
 - [Existing past-tense models rely on assumptions the authors report are at odds with empirical data](prior-past-tense-model-assumptions-at-odds-with-data.md) — related
-- [Monitoring significantly improves a second language learner's accuracy on learnable rules (subject-verb agreement, regular past tense) in the most monitored style](monitoring-improves-learnable-rule-accuracy.md) — related
+- [One Korean ESL student was significantly more accurate on subject-verb agreement and regular past tense when editing his writing, the most monitored style](monitoring-improves-learnable-rule-accuracy.md) — related

@@ -46,7 +46,7 @@ Conclusion of a case report of technology support delivery within a pragmatic cl
 
 ## Related Claims
 - [Internet access quality was a common material-access challenge, especially for rural mentees relying on cellular data](internet-quality-barrier-rural-mentees.md) — a narrower finding that bears on this claim
-- [Proactive engagement support (pre-session walkthrough calls and login monitoring) produced successful session logins](proactive-engagement-support-logins.md) — a narrower finding that bears on this claim
+- [In a video mentoring program for dialysis patients, sessions preceded by a staff walkthrough call ended in successful logins, with no comparison group](proactive-engagement-support-logins.md) — a narrower finding that bears on this claim
 - [Offering technology support enhanced motivational access: 9 patients joined after learning support was available](offering-support-enhanced-motivational-access.md) — a narrower finding that bears on this claim
 - [Password-related challenges dominated technology training, driven by required password length and complexity](password-challenges-dominated-training.md) — a narrower finding that bears on this claim
 - [Patients experience healthcare professionals as competent in digital counselling when they establish a reciprocal relationship built on trust, listening, and a comfortable atmosphere](patients-experience-hcp-competence-reciprocal-relationship.md) — related

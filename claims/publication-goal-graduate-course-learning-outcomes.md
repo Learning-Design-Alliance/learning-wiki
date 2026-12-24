@@ -1,7 +1,7 @@
 ---
 type: claim
-title: A graduate course structured around producing a publishable review article led students to advance their mastery of a modern research topic and improve writing, discussion and presentation skills
-description: A graduate course structured around producing a publishable review article led students to advance their mastery of a modern research topic and improve writing, discussion and presentation skills
+title: "An instructor reports that a graduate course built around producing a publishable review article deepened students' mastery of a research topic and improved their writing, discussion and presentation skills"
+description: "An instructor reports that a graduate course built around producing a publishable review article deepened students' mastery of a research topic and improved their writing, discussion and presentation skills"
 id: publication-goal-graduate-course-learning-outcomes
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-11-17
 evidence_strength: weak
 newest_evidence: 2012
-source_checked: 2026-12-06
 sources:
   - id: michael-hilke-2012
     resource: "https://doi.org/10.22329/celt.v6i0.3732"
@@ -21,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# A graduate course structured around producing a publishable review article led students to advance their mastery of a modern research topic and improve writing, discussion and presentation skills
+# An instructor reports that a graduate course built around producing a publishable review article deepened students' mastery of a research topic and improved their writing, discussion and presentation skills
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q1`
-> **Currency** · newest study 2012 · checked against its sources 2026-12-06 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2012 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q1 i?` A course with a publishable article as its end goal produced a published article and significantly improved students' writing, discussion and presentation skills. [→ Michael Hilke 2012](#michael-hilke-2012)
+`q1 i?` A course with a publishable article as its end goal produced a published article and, in the instructor's judgment, improved students' writing, discussion and presentation skills. [→ Michael Hilke 2012](#michael-hilke-2012)
 
 ## Evidence
 
@@ -38,7 +37,7 @@ Michael Hilke. (2012). Publishing an Article: A Main Goal for a Graduate Course.
 
 `q1 · i?` · `design · r2`
 
-Instructor's reflective analysis of a one-semester 2011 graduate physics course (Phys 634 at McGill) with an enrolment of 10 students, mostly first-year master's students. The author reports the course "led students to not only advance their mastery of a modern research topic" while also producing a published article. No effect sizes or evaluation statistics are printed.
+Instructor's reflective analysis of a one-semester 2011 graduate physics course (Phys 634 at McGill) with an enrolment of 10 students, mostly first-year master's students. The author reports the course "led students to not only advance their mastery of a modern research topic" while also producing a published article. The improvement is the instructor's own judgment: there was no comparison group, and no measure of the skills is reported.
 
 > "In addition to producing a published article, this course led students to not only advance their mastery of a modern research topic but also to significantly improve their writing, discussion and presentation skills."
 

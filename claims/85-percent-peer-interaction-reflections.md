@@ -49,5 +49,5 @@ Qualitative coding of the Peer Interactions category (84% agreement, kappa 0.67)
 - [80% of students described positive self-efficacy at least twice during the project](80-percent-self-efficacy-reflections.md) — related
 - [70% of students described at least one instance of intentionality in weekly project reflections](70-percent-intentionality-reflections.md) — related
 - [Nearly all peer critique disagreements were resolved, mostly through concession, with co-construction appearing only in soft and mixed disagreements](disagreement-resolution-consensus-concession.md) — related
-- [Students in an upper-division physics lab course with self-chosen group final projects show high levels of project ownership on POS items 1-10](pos-items-1-10-high-ownership-lasers-course.md) — related
-- [Coupling division of labor with collective brainstorming can help balance student agency, instructor mentorship, and peer collaboration on multiweek lab projects](division-of-labor-collective-brainstorming-balance-ownership.md) — related
+- [Twenty students in an upper-division lasers lab course with group final projects reported high project ownership on survey items 1-10, while their ratings on the emotive items were neutral](pos-items-1-10-high-ownership-lasers-course.md) — related
+- [In three successful optics lab projects, students balanced their own agency with instructor mentorship and peer collaboration by dividing labor and brainstorming solutions together](division-of-labor-collective-brainstorming-balance-ownership.md) — related

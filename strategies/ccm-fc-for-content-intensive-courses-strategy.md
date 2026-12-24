@@ -17,7 +17,7 @@ sources:
 # Use collaborative concept mapping within flipped classrooms in content-intensive courses requiring structured knowledge organization and self-regulation support
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (5 for) · 4 studies (2 causal, 2 quant-synthesis), `q2`–`q4` · 3 of 4 report an effect size · 4 claims rest on one study
+> **Evidence** · 5 claims (5 for) · 4 studies (2 causal, 2 quant-synthesis), `q2`–`q4` · 4 of 4 report an effect size · 4 claims rest on one study
 
 ## Description
 The article draws a design recommendation from its findings for courses with heavy content demands: its conclusion states the findings "offer practical implications for instructional design in similar content-intensive courses requiring structured knowledge organization and self-regulation support." The strategy is to integrate collaborative concept mapping into the flipped classroom so that pre-class preparation and in-class work are scaffolded by shared mapping, addressing the reported problem that students with underdeveloped self-regulated learning skills struggle with pre-class demands.

@@ -12,7 +12,7 @@ generated:
 # Three-method framework for causal analysis of EdTech log data from RCTs: matching, mediation, and principal stratification
 
 > **Research Method** · [All research methods](index.md)
-> **Evidence** · 4 claims (4 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · 4 claims (4 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 4 claims rest on one study
 
 ## Description
 The article develops, demonstrates, and contrasts three approaches to the challenges of log-data analysis in EdTech RCTs: confounding of non-randomized implementation, log data existing only in the treatment arm, and complex multi-type data structures. It provides "a detailed demonstration and comparison of matching, mediation analysis, and principal stratiﬁcation on the same dataset," focusing on applicability to implementation data from randomized educational technology experiments. Each method makes different identification assumptions: matching relies on no unmeasured confounding, mediation additionally requires a coherently defined control-arm mediator value, and principal stratification in an RCT relies on randomization rather than confounding assumptions.

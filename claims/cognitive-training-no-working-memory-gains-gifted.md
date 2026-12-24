@@ -47,7 +47,7 @@ Univariate RM MANOVA results for the 92-child sample show no significant conditi
 
 ## Related Claims
 - [All children improved significantly in working memory and metacognition from pre-test to post-test regardless of condition](all-children-improved-wm-metacognition-over-time.md) — related
-- [No significant differences in attention or working memory were found between intervention and control groups at either follow-up](no-attention-working-memory-effects-social-media-training.md) — related
+- [A 4-week social media workshop produced no significant differences in older adults' attention or working memory compared with a wait-list group at 4 weeks or 4 months](no-attention-working-memory-effects-social-media-training.md) — related
 - [Process-based EF and WM training produces large improvements on trained tasks in older adults, exceeding both active and passive control treatments](process-based-training-large-target-gains-older-adults.md) — reports the opposite
 - [Placebo effects on far transfer occur in working memory training (about 0.15–0.20 SMD) but not in video-game training](placebo-effects-wm-training.md) — related
 - [Game-based digital interventions significantly improve visuospatial working memory in children and adolescents with ADHD](game-based-interventions-improve-visuospatial-working-memory-adhd.md) — related

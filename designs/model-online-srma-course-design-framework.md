@@ -17,7 +17,7 @@ sources:
 # Model online SR/MA course design framework
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 The article proposes a model online SR/MA course that integrates self-paced and self-directed learning, high interactivity, expert-guided feedback, and PRISMA alignment. It is designed for busy medical and health students and clinicians, delivered via Moodle LMS, and structured so that learners progressively build skills across modules, culminating in a real learner-performed SR/MA project within virtual research teams. The framework emphasizes the 'human' factor through synchronous and asynchronous trainer-learner and learner-learner interactions.
@@ -43,8 +43,7 @@ The article proposes a model online SR/MA course that integrates self-paced and 
 ### Claims
 
 - [Proposed model course surpasses existing courses in duration and unique real-project feature](../claims/proposed-course-surpasses-existing-in-duration-and-real-project.md) [+W]
-- [Proposed course provides highest human interaction among compared courses](../claims/proposed-course-highest-human-interaction.md) [+W]
-- [Proposed course is the only compared course with individualized expert feedback on assignments](../claims/proposed-course-only-individualized-expert-feedback.md) [+W]
+- [None of three existing online systematic-review courses compared by one author team gave individualized expert feedback on assignments](../claims/proposed-course-only-individualized-expert-feedback.md) [+W]
 
 ## Patterns Used
 - [Evidence-Informed Inquiry Cycle (Ask–Acquire–Appraise–Apply)](../patterns/evidence-informed-inquiry-cycle.md): structures the whole course as an ask–acquire–appraise–apply cycle in which learners formulate an answerable review question, run structured literature searches, critically appraise and quality-assess sources under PRISMA, and apply the findings in a real learner-performed systematic review/meta-analysis project

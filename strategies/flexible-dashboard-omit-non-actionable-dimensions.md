@@ -17,7 +17,7 @@ sources:
 # Allow flexible dashboard design that adjusts to the target teacher population, omitting non-actionable dimensions
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (4 for) · 4 studies (2 theoretical, 1 causal, 1 qualitative), `q2` · 0 of 4 report an effect size · 4 claims rest on one study
+> **Evidence** · 4 claims (4 for) · 4 studies (2 theoretical, 1 causal, 1 qualitative), `q1`–`q2` · 0 of 4 report an effect size · 4 claims rest on one study
 
 ## Description
 The article's second design guideline is to "Allow a flexible dashboard design that adjusts to the specific needs of the target teacher population. For example, omit dimensions that do not provide actionable items." This implements the finding that teachers judged some dimensions, such as Proactivity, far more useful and actionable than others, such as Control, so dashboards should be tailored rather than uniform.
@@ -39,7 +39,7 @@ The article's second design guideline is to "Allow a flexible dashboard design t
 ## Claims
 
 - [Teachers perceive some SRL dimensions as more actionable than others](../claims/dimension-usefulness-varies-proactivity-vs-control.md) [+W]
-- [Correctness overviews alone seldom lead to real insights into how to improve learning; dashboards must present teacher-actionable information supporting goal-setting, monitoring, and planning](../claims/dashboards-need-actionable-information-beyond-correctness.md) [+W]
+- [Developers of a digital formative assessment argue that dashboards showing only correctness seldom help teachers improve learning, and should support setting learning goals and monitoring understanding](../claims/dashboards-need-actionable-information-beyond-correctness.md) [+W]
 - [Guiding dashboard support enabled teachers to perform more orchestration actions, more targeted interactions, and more class announcements than mirroring support](../claims/guiding-support-more-orchestration-actions-than-mirroring.md) [+W]
 - [Mirroring dashboards improved teacher situational awareness while alerting-and-guiding dashboards reduced teacher workload and frustration](../claims/mirroring-alerting-dashboards-teacher-withitness.md) [+W]
 

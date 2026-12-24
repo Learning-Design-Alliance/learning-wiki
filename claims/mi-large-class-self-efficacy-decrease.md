@@ -67,7 +67,7 @@ The article reports the 3.79% average drop masks wide individual variation: "stu
 - [Self-efficacy decreased significantly on all four sources of self-efficacy in the MI courses](self-efficacy-source-subscale-decreases-mi.md) — a narrower finding that bears on this claim
 - [No gender, ethnicity, or major differences emerged in pre-post self-efficacy scores in the MI courses](no-gender-ethnicity-major-self-efficacy-differences.md) — related
 - [PageRank centrality in the classroom social network predicted post self-efficacy scores controlling for pre scores](pagerank-predicts-post-self-efficacy.md) — related
-- [Team-Based Learning in an IPLS course produces a small positive overall self-efficacy shift for she-identifying students](tbl-ipls-overall-self-efficacy-gain-she-students.md) — reports the opposite
+- [She-identifying students in a Team-Based Learning IPLS course report slightly higher physics self-efficacy at the end of the semester than at the start](tbl-ipls-overall-self-efficacy-gain-she-students.md) — reports the opposite
 - [Average E-CLASS self-efficacy score decreased from 0.86 to 0.77 over the course](self-efficacy-e-class-decrease-086-077.md) — related
 - [Vicarious learning shows no significant self-efficacy shift for she-identifying students at the item level](vicarious-learning-no-significant-shift-she-students.md) — related
 - [Students' physics self-efficacy decreases significantly over a semester of Modeling Instruction introductory physics](mi-course-physics-self-efficacy-decrease.md) — possibly the same claim (merge candidate)

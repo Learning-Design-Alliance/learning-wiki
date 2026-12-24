@@ -46,6 +46,6 @@ Within-group Mann Whitney U-test or Kruskal-Wallis comparisons of questionnaire 
 
 ## Related Claims
 - [Oral health behavior and attitude rose from baseline to 6 months and fell by 18 months in both groups; within-group changes were not statistically significant](behavior-attitude-gains-not-sustained.md) — related
-- [Experiential learning oral health education produced statistically significant better oral hygiene than traditional lecturing at 6 months, but not at 18 months](el-better-hygiene-than-tl-at-6-months.md) — related
+- [Children whose teachers ran a three-month experiential oral health program after a dentist's lecture had better oral hygiene at 6 months than children given only the lecture, but not at 18 months](el-better-hygiene-than-tl-at-6-months.md) — related
 - [Gingival health and caries did not differ between the EL and TL groups; caries increased significantly in both groups at 18 months](gingivitis-caries-no-group-differences.md) — related
 - [Knowledge gains from RR-OHE in dentist-led and peer-led groups declined significantly at 12-month evaluation while teacher-led group knowledge was sustained](knowledge-decline-differential-by-strategy.md) — related

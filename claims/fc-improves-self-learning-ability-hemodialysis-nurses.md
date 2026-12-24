@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Flipped classroom training significantly improved self-learning ability across self-management, learning motivation, learning-plan formulation and execution, and active learning relative to lecture-based learning
-description: Flipped classroom training significantly improved self-learning ability across self-management, learning motivation, learning-plan formulation and execution, and active learning relative to lecture-based learning
+title: "Hemodialysis nurses trained with a flipped classroom rated their self-directed learning higher than nurses taught by lecture, on self-management, motivation, learning plans and active learning"
+description: "Hemodialysis nurses trained with a flipped classroom rated their self-directed learning higher than nurses taught by lecture, on self-management, motivation, learning plans and active learning"
 id: fc-improves-self-learning-ability-hemodialysis-nurses
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Flipped classroom training significantly improved self-learning ability across self-management, learning motivation, learning-plan formulation and execution, and active learning relative to lecture-based learning
+# Hemodialysis nurses trained with a flipped classroom rated their self-directed learning higher than nurses taught by lecture, on self-management, motivation, learning plans and active learning
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` FC group demonstrated significantly superior performance on all four self-directed learning scale items compared with the LBL group. [→ Lu Zihua 2024](#lu-zihua-2024)
+`q3 i?` The FC group rated itself significantly higher than the LBL group on all four items of a self-directed learning scale. [→ Lu Zihua 2024](#lu-zihua-2024)
 
 ## Evidence
 

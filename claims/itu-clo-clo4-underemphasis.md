@@ -46,7 +46,7 @@ Quantitative comparison of intended versus delivered teaching-unit emphasis in S
 
 
 ## Related Claims
-- [ISAC-to-ITU ratios indicate delivered assessments align with delivered teaching across all CLOs and PLOs](isac-itu-ratios-confirm-tu-sac-alignment.md) — reports the opposite
+- [In a worked example from one course, dividing each learning outcome's share of assessment by its share of teaching showed all outcomes within a 0.85-1.15 alignment band](isac-itu-ratios-confirm-tu-sac-alignment.md) — reports the opposite
 - [Student-performance analysis shows five of six CLOs meet the 80% achievement threshold, with CLO4 at 78% flagged for adjustment](isp-clo-clo4-below-80-percent-threshold.md) — related
 - [Applying the weighted CLO–PLO mapping to a worked course example reveals unmapped program outcomes and uncovered course outcomes](weighted-mapping-reveals-unmapped-plos-worked-example.md) — related
 - [ITU-PLO indicators show adequate alignment between intended and delivered emphasis across all six PLOs](itu-plo-adequate-alignment-all-plos.md) — related

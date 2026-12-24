@@ -48,4 +48,4 @@ Descriptive analysis of Table 4 data from the 16 children in Study 1, each train
 - [A second training session two days later further increases reasoning accuracy beyond the first session, though less strongly](second-training-session-further-boosts-accuracy.md) — related
 - [After up-front instruction, students start practice at about 65% correct and need about seven opportunities per knowledge component to reach 80%](practice-opportunities-needed-after-verbal-instruction.md) — related
 - [Graduated prompts training also increased the number of transformations children applied correctly, indicating progression in task-solving strategies](graduated-prompts-training-transformations.md) — related
-- [The student model rapidly adapts to a child's knowledge level, reaching the first key skill after about 148 tasks](rapid-adaptation-to-learner-knowledge-level.md) — related
+- [Children using an adaptive maths trainer that started everyone at the easiest skill solved about 148 tasks on average before reaching their first difficult skill](rapid-adaptation-to-learner-knowledge-level.md) — related

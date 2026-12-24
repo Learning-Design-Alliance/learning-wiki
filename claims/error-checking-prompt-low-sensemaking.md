@@ -45,7 +45,7 @@ Discourse analysis of the six coded episodes found the low Error-Checking rate "
 
 
 ## Related Claims
-- [The explicit assumptions prompt prompted Conceptual Discussion from every group studied and had the highest overall Conceptual Discussion percentage](assumptions-prompt-most-conceptual-discussion.md) — related
+- [In group problem solving, the prompt to state assumptions was the only one followed by conceptual discussion in all six groups, though it filled just 13% of the time](assumptions-prompt-most-conceptual-discussion.md) — related
 - [Sensemaking-intended prompts 1, 2, and 6 yielded only about 6% Conceptual Discussion time versus a 38% benchmark](sensemaking-prompts-low-conceptual-discussion.md) — related
 - [Prescribed problem-solving prompts are not, in general, effective at promoting sensemaking during group problem solving](prescribed-prompts-not-sufficient-for-sensemaking.md) — a broader claim this one bears on
 - [A well-functioning group spent an estimated 38% of its time in Conceptual Discussion while working on a quantitative context-rich problem](conceptual-discussion-benchmark-38-percent.md) — related

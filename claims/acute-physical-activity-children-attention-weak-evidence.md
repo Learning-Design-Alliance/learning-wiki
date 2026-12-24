@@ -49,7 +49,7 @@ Systematic review per PRISMA of English studies from PubMed, Sportdiscus and Psy
 - [Attention](../learner-variables/attention.md) — outcome: instruction changes it
 
 ## Related Claims
-- [School-setting studies show no overall significant difference between active and classroom lessons, but subgroup effects emerge](school-setting-acute-pa-attention-subgroups.md) — related
+- [School studies show no overall difference in attention between active and classroom lessons, though single studies found gains for ages 9–10 and for coordinative exercise](school-setting-acute-pa-attention-subgroups.md) — related
 - [Duration and intensity of PA bouts may moderate attention effects, consistent with an inverted-U hypothesis](pa-duration-intensity-inverted-u-attention.md) — related
 - [Age may moderate acute PA effects on attention: effects appeared for 9–10 year olds but not 7–8 year olds](age-moderates-pa-attention-effect.md) — related
 - [Acute physical activity has a positive effect on attention in preadolescent children (g = 0.43)](acute-physical-activity-improves-attention-preadolescents.md) — reports the opposite

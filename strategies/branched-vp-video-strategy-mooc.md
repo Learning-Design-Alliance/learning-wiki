@@ -46,9 +46,9 @@ The article demonstrates integrating branched-narrative virtual patients into a 
 - [90% of MOOC exit survey respondents agreed or strongly agreed that the virtual patient exercise was helpful to their learning](../claims/vp-mooc-90-percent-helpful.md) [+W]
 - [Two out of three participants felt confident applying the behavioral methods taught, compared to fewer than one in five who did not feel confident](../claims/vp-mooc-confidence-applying-interventions.md) [+W]
 - [Participants experienced the virtual patient as supporting learner-centered education, with emotional engagement (eustress) and divided reactions to game-like elements](../claims/vp-mooc-learner-centered-eustress-game.md) [+W]
-- [Participants reported learning from deliberately exploring wrong paths in the virtual patient, taking advantage of corrective and consequential feedback embedded in the scenarios](../claims/vp-mooc-learning-from-errors.md) [+W]
+- [Some participants reported deliberately exploring wrong paths in the virtual patient to learn from the feedback built into the scenarios](../claims/vp-mooc-learning-from-errors.md) [+W]
 - [Of 19,236 MOOC enrollees, 2317 completed the stress virtual patient and 1640 the sleep virtual patient, with 740 earning certificates](../claims/vp-mooc-participation-rates.md) [+W]
-- [Qualitative analysis of 1375 participant comments generated seven themes, with the largest theme (46.0% of comments) reflecting positive experiences of working with the virtual patient](../claims/vp-mooc-seven-themes-positive-experience.md) [+W]
+- [Learners in a behavioural medicine MOOC valued trying different responses with a virtual patient, seeing the results, and being told why some choices were poor](../claims/vp-mooc-seven-themes-positive-experience.md) [+W]
 
 ## Related Patterns
 - [Case-to-Authentic-Practice Progression](../patterns/case-to-authentic-practice-progression.md): carries out Simulated rehearsal

@@ -46,7 +46,7 @@ ANCOVA on oral imitation new-item scores (verbs not receiving feedback) at delay
 
 
 ## Related Claims
-- [Explicit correction improves adult L2 learners' responses on corrected suffixation items during the feedback session](explicit-correction-improves-feedback-session-responses.md) — related
+- [Adult learners of French whose errors were explicitly corrected did better on the corrected suffixation items than uncorrected learners, but showed no evidence of generalizing the rules to new items](explicit-correction-improves-feedback-session-responses.md) — related
 - [Explicit metalinguistic feedback outperforms recasts on the delayed grammaticality judgment posttest](metalinguistic-feedback-beats-recasts-delayed-gjt.md) — related
 - [Explicit metalinguistic feedback outperforms recasts on the delayed oral imitation posttest measuring implicit knowledge](metalinguistic-feedback-beats-recasts-delayed-oral-imitation.md) — related
 - [Corrective feedback on second-language errors has a significant effect on L2 development that is maintained on delayed tests](corrective-feedback-effect-on-l2-development-is-significant-and-durable.md) — a broader claim this one bears on

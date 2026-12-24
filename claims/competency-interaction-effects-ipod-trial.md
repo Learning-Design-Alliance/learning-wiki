@@ -65,5 +65,5 @@ Omnibus three-way ANOVA interaction on competency scores (N = 21), reported in T
 
 ## Related Claims
 - [Confidence in female catheterization increased over time in both groups while confidence in male catheterization decreased, showing a significant procedure-by-time interaction (P < .001)](confidence-procedure-by-time-female-up-male-down.md) — related
-- [The three-way group × time × practice interaction was significant for explicitness but not duration: MCS explicitness rose more in the SRL-AIDE group while KC explicitness rose more in the comparison group](three-way-interaction-explicitness-not-duration.md) — related
+- [Teachers in SRL-AIDE training gained more in how explicitly they taught metacognitive strategies than knowledge construction, while a comparison programme showed the reverse with smaller gains](three-way-interaction-explicitness-not-duration.md) — related
 - [Medical trainee interns given continued video iPod access to catheterization videos maintain skill competency over 3 months, while control-group competency declines](video-ipod-access-maintains-catheterization-competency.md) — a broader claim this one bears on

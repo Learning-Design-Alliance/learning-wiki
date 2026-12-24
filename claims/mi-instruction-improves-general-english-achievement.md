@@ -45,7 +45,6 @@ Quasi-experimental two-group pretest-posttest study of 61 university students (3
 
 
 ## Related Claims
-- [Students taught with the animation model significantly outperformed traditionally taught control students on the ATP generation post-test](animation-outperformed-traditional-instruction-atp-achievement.md) — a narrower finding that bears on this claim
 - [MI-based instruction significantly improved students' attitudes toward learning English relative to traditional instruction](mi-instruction-improves-attitude-toward-english.md) — related
 - [MI-based instruction significantly improved the structure sub-skill of General English relative to traditional instruction](mi-instruction-improves-structure-subskill.md) — a narrower finding that bears on this claim
 - [MI-based instruction significantly improved the vocabulary sub-skill of General English relative to traditional instruction](mi-instruction-improves-vocabulary-subskill.md) — a narrower finding that bears on this claim

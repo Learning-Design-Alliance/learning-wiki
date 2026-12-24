@@ -52,7 +52,7 @@ The study compared a rule-oriented group (Animated Grammar explicit rule stateme
 ## Related Claims
 - [Explicit L2 grammar instruction leads to larger learning effects than implicit instruction, as reported in the reviewed synthesis literature](explicit-l2-grammar-instruction-superior-to-implicit.md) — a broader claim this one bears on
 - [Comprehensible input alone is insufficient for acquisition of high levels of grammatical proficiency](comprehensible-input-insufficient-grammar-acquisition.md) — related
-- [Successes of form-focused manipulation of input in adult L2 are illusory with respect to linguistic competence, affecting only performance](form-focused-input-manipulation-illusory-for-competence.md) — reports the opposite
+- [A 1999 conference paper argues that gains from form-focused manipulation of input in adult L2 learning change performance but not underlying linguistic competence](form-focused-input-manipulation-illusory-for-competence.md) — reports the opposite
 - [Explicit grammar teaching outperforms implicit teaching; one review found the advantage only for complex rules, but a meta-analysis found it for simple rules too](explicit-teaching-complex-rules-only-advantage.md) — a broader claim this one bears on
 - [Markedness theory, as realized in the Noun Phrase Accessibility Hierarchy, plays an important role in instructed interlanguage development](markedness-role-instructed-il-development.md) — related
 - [Second language instruction increases the rate of acquisition of English relativization by ESL learners](sl-instruction-effective-relativization-rate.md) — a narrower finding that bears on this claim

@@ -41,7 +41,7 @@ Students "were provided with an empty sheet of Roundhouse Diagram, the Roundhous
 ### Claims
 
 - Roundhouse Diagram Visual Tool [+M]
-- [Computer-assisted Roundhouse Diagrams produced higher posttest scores than the Context-Based Learning curriculum alone on a 9th-grade Force and Motion multiple-choice achievement test](../claims/roundhouse-diagrams-higher-achievement-test-posttest.md) [+M]
+- [A 9th-grade class that also made computer-assisted Roundhouse Diagrams scored higher on a Force and Motion multiple-choice test than a class taught with Context-Based Learning alone](../claims/roundhouse-diagrams-higher-achievement-test-posttest.md) [+M]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

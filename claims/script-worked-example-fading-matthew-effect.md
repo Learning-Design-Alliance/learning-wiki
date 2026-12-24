@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Effects of collaboration scripts combined with heuristic worked examples on mathematical argumentation skills depend on prior knowledge and working-memory capacity, consistent with a Matthew Effect
-description: Effects of collaboration scripts combined with heuristic worked examples on mathematical argumentation skills depend on prior knowledge and working-memory capacity, consistent with a Matthew Effect
+title: "Collaboration scripts combined with worked examples may help students with high prior knowledge more than the low-prior-knowledge students they are meant for, an editorial suggests"
+description: "Collaboration scripts combined with worked examples may help students with high prior knowledge more than the low-prior-knowledge students they are meant for, an editorial suggests"
 id: script-worked-example-fading-matthew-effect
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 1
 ---
 
-# Effects of collaboration scripts combined with heuristic worked examples on mathematical argumentation skills depend on prior knowledge and working-memory capacity, consistent with a Matthew Effect
+# Collaboration scripts combined with worked examples may help students with high prior knowledge more than the low-prior-knowledge students they are meant for, an editorial suggests
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r1` · `q2`
 > **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` In a factorial study of 108 students in a two-week preparatory course for prospective mathematics university students, fading or not and ordering of types of scaffolding were manipulated, with sensitivity to prior knowledge and working-memory capacity. [→ Carolyn P. Rosé 2017](#carolyn-p-rose-2017)
+`q2 i?` In a factorial study of 108 students in a two-week preparatory course for prospective mathematics university students, fading or not and ordering of types of scaffolding were manipulated. The editorial uses the Matthew Effect to make sense of the results: using the scaffolds may add cognitive load for students with low prior knowledge, so students with high prior knowledge may gain more. [→ Carolyn P. Rosé 2017](#carolyn-p-rose-2017)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Carolyn P. Rosé, Sten Ludvigsen, Nancy Law, Ulrike Cress & Gerry Stahl. (2017).
 
 `q2 · i?` · `review · r1`
 
-The editorial summarizes the third paper on post-secondary mathematics argumentation skills (MAS): a large empirical investigation involving 108 students with a rigorous statistical analysis sensitive to prior knowledge and working-memory capacity. Both dialogic and dialectic notions of MAS inform the work.
+The editorial summarizes the third paper on post-secondary mathematics argumentation skills (MAS): a large empirical investigation involving 108 students with a rigorous statistical analysis sensitive to prior knowledge and working-memory capacity. Both dialogic and dialectic notions of MAS inform the work. The editorial prints no results, so the direction and size of the effects cannot be read from it.
 
 > "The paper follows a hypothesis-testing paradigm where a factorial design is employed to tease apart the separate and joint effects of the two manipulations of interest, namely fading or not and ordering of types of scaffolding."
 

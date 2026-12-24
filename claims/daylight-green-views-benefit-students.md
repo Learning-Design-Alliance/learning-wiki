@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Natural lighting and green window views benefit mood, sleep, cognition, and test performance
-description: Natural lighting and green window views benefit mood, sleep, cognition, and test performance
+title: "Research reviewed in a WestEd brief links natural light to better mood, concentration and sleep, and window views of green space to better test performance and faster recovery from stress"
+description: "Research reviewed in a WestEd brief links natural light to better mood, concentration and sleep, and window views of green space to better test performance and faster recovery from stress"
 id: daylight-green-views-benefit-students
 status: review
 generated:
@@ -21,7 +21,7 @@ sources:
     rigour: 1
 ---
 
-# Natural lighting and green window views benefit mood, sleep, cognition, and test performance
+# Research reviewed in a WestEd brief links natural light to better mood, concentration and sleep, and window views of green space to better test performance and faster recovery from stress
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r1` · `q2`
@@ -38,7 +38,7 @@ Perez, Alyssa. (2024). How school facilities impact student health and performan
 
 `q2 · i?` · `review · r1`
 
-The brief reports this from Li & Sullivan (2016), citing it alongside research on natural lighting's benefits for mood, concentration, and alertness, and noting sleep-quality benefits linked to reduced depressive symptoms.
+The brief reports this from Li & Sullivan (2016), citing it alongside research on natural lighting's benefits for mood, concentration, and alertness, and noting sleep-quality benefits linked to reduced depressive symptoms. It says that research on daylight in schools is limited and that the stronger evidence comes from office workers.
 
 > "students in facilities with window views of green space have exhibited better test performance and faster recuperation from stress and mental exertion relative to their peers without such visual access"
 

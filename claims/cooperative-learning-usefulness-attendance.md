@@ -69,9 +69,8 @@ Attendance counts reported for Contemporary Biology after implementing graded co
 - [Test questions reinforced by Warm Up questions or Cooperative Learning activities showed higher average normalized gains (~52%, ~60%) than questions discussed in class only (~15%)](jitt-higher-normalized-gains-reinforced-questions.md)
 - [Optional 'What is Biology Good For?' essays achieved >75% weekly participation and >90% of students reported they made science relevance clear](good-for-essays-relevance-motivation.md) — related
 - [Students rated class discussions of Warm Up responses as very useful (87%, n = 485)](students-rate-warmup-discussions-useful.md) — related
-- [Applications to the summer school increased up to double the available positions, which the authors attribute to its active and cooperative learning](pigelleto-applications-doubled-positions.md) — related
 - [JiTT implementation was associated with a decreased DFW rate in Contemporary Biology, from 27% to 20%](jitt-decreased-dfw-rate-n100.md) — related
 - [In a semester-long crossover experiment with a real teacher, learning scores under jigsaw were not higher than under teaching-as-usual in physics and chemistry](jigsaw-vs-tau-null-semester-e3a.md) — related
 - [Cooperative learning has large effects on vocational students' mathematics outcomes in both smaller (1-30) and larger (more than 30) samples, with no tested difference between them](cooperative-learning-small-class-size-more-effective.md) — related
-- [Just-in-time teaching improves cognitive gains and decreases failure and attrition rates compared with traditional teaching](jitt-improves-gains-decreases-failure-attrition.md) — related
-- [Graded pre-class flip-JiTT warm-up assignments achieved an 83.1% participation rate among 69 E&M students](flip-jitt-83-percent-participation.md) — related
+- [Studies cited in a medical physics teaching report link just-in-time teaching to larger cognitive gains than traditional teaching, and to lower failure and attrition rates](jitt-improves-gains-decreases-failure-attrition.md) — related
+- [Students in a college electricity and magnetism course completed 83% of graded online warm-up assignments set before class](flip-jitt-83-percent-participation.md) — related

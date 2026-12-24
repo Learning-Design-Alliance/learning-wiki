@@ -46,7 +46,7 @@ The authors' discussion of baseline questionnaire scores in both training groups
 
 
 ## Related Claims
-- [Video training produces greater post-training total questionnaire score improvements than PDF training in physicians' invasive fungal disease knowledge](video-training-superior-ifd-knowledge-gains.md) — related
+- [Video training with PDF links raises physicians' invasive fungal disease knowledge scores more than the same content as PDFs alone](video-training-superior-ifd-knowledge-gains.md) — related
 - [Video training yields greater score improvements than PDF training for invasive candidiasis and invasive aspergillosis knowledge](video-training-ic-ia-score-gains.md) — related
 - [A larger proportion of video-trained physicians improved their total scores post-training compared with PDF-trained physicians](video-training-higher-proportion-improved.md) — related
 - [Attending physicians in the video group showed greater invasive candidiasis score improvements than those in the PDF group](attending-physician-ic-video-advantage.md) — related

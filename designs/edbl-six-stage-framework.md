@@ -17,7 +17,7 @@ sources:
 # Engineering Design-Based Learning (EDBL) as a six-stage iterative pedagogical framework
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 qualitative), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 qualitative), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 EDBL is a pedagogical approach grounded in problem-based learning and constructivist theories in which students engage in authentic, iterative design challenges to develop scientific understanding and practical skills. The article describes it as typically involving six core stages: "(1) identifying the problem, (2) researching the problem, (3) proposing possible solutions, (4) selecting and developing the best solution, (5) prototyping and testing, and (6) evaluating and redesigning." In science education it fosters systems thinking, collaboration, and creative problem-solving deemed essential for STEM literacy. The study uses EDBL stages as the primary evaluation framework for rating AI-generated lesson plans.
@@ -39,7 +39,7 @@ EDBL is a pedagogical approach grounded in problem-based learning and constructi
 - Systems thinking, collaboration, and creative problem-solving for STEM literacy
 
 ### Claims
-- [Ai Platforms Diverge Early Versus Iterative Edbl Stages](../claims/ai-platforms-diverge-early-versus-iterative-edbl-stages.md) [+M]
+- [Ai Platforms Diverge Early Versus Iterative Edbl Stages](../claims/ai-platforms-diverge-early-versus-iterative-edbl-stages.md) [+W]
 - [Ai Lesson Plans Weakest In Engineering Skills](../claims/ai-lesson-plans-weakest-in-engineering-skills.md) [+M]
 
 ## Patterns Used

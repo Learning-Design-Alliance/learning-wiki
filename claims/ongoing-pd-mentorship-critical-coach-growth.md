@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Ongoing professional development and mentorship are critical to coaches' growth and confidence in their coaching skills"
-description: "Ongoing professional development and mentorship are critical to coaches' growth and confidence in their coaching skills"
+title: "Ongoing professional development is described as critical to coaches' growth and confidence in their coaching skills, and coaches also benefit from mentorship"
+description: "Ongoing professional development is described as critical to coaches' growth and confidence in their coaching skills, and coaches also benefit from mentorship"
 id: ongoing-pd-mentorship-critical-coach-growth
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# Ongoing professional development and mentorship are critical to coaches' growth and confidence in their coaching skills
+# Ongoing professional development is described as critical to coaches' growth and confidence in their coaching skills, and coaches also benefit from mentorship
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r1` · `q2`
@@ -38,7 +38,7 @@ Hardy, A., & Bakhshaei, M. (2021). Funding coaching is not enough: The role of t
 
 `q2 · i?` · `qualitative · r1`
 
-Qualitative finding from the authors' three-year coaching study: ongoing professional development is described as critical to coaches' growth and confidence, with mentorship as an additional support. No effect sizes or test statistics are printed.
+Finding stated in a practice brief that draws on the authors' three-year coaching study and gives no methods or data: ongoing professional development is described as critical to coaches' growth and confidence, with mentorship as an additional support. No effect sizes or test statistics are printed.
 
 > "Our research shows that ongoing PD is critical to coaches' growth and confidence in their coaching skills. In addition to coaching resources and training, coaches benefit from access to ongoing mentorship."
 

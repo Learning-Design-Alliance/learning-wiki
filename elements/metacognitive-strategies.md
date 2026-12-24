@@ -13,7 +13,7 @@ generated:
 # Metacognitive Strategies
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 18 claims (11 for, 5 mixed, 2 against) · 18 studies (7 causal, 3 theoretical, 2 quant-synthesis, 2 review, 2 associational, 1 qualitative, 1 design), `q1`–`q4` · 2 of 18 report an effect size · 17 claims rest on one study
+> **Evidence** · 18 claims (11 for, 5 mixed, 2 against) · 18 studies (7 causal, 3 theoretical, 2 quant-synthesis, 2 review, 2 associational, 1 qualitative, 1 design), `q1`–`q4` · 3 of 18 report an effect size · 17 claims rest on one study
 
 ## Description
 Metacognitive strategies are deliberate learner moves for planning, monitoring, checking, and revising thinking during learning. This element captures concrete supports for self-regulation such as confidence checks, self-questioning, and strategy review.
@@ -43,7 +43,7 @@ Metacognitive strategies are deliberate learner moves for planning, monitoring, 
 <!-- Claims bearing on this element, each a link to a claim page followed by its evidence tag, e.g. [+M] -->
 - [Metacognitive prompts improve learning](../claims/metacognitive-prompts-improve-learning.md) [+W]
 - [In interviews with 25 engineering students at one Swedish university, students described GenAI as acceptable when it stimulates reflection and directly copying its outputs as cheating, and one used its fallibility as a prompt to double-check](../claims/genai-ethics-reflection-versus-copying-boundaries.md) [+W]
-- [A 50-minute metacognitive strategy instruction produced positive effects on secondary students' fluency, flexibility and originality of ideas in both cohorts](../claims/strategy-instruction-improves-divergent-thinking.md) [+W] — attached 2026-10-17 from van de Kamp et al. (2016), which proposed "A 50-minute metacognitive strategy instruction lesson on divergent thinking for visual arts"; tests this page's relationship.
+- [A 50-minute metacognitive strategy lesson raised secondary students' fluency, flexibility and originality of ideas more than a regular brainstorm lesson in both cohorts](../claims/strategy-instruction-improves-divergent-thinking.md) [+W] — attached 2026-10-17 from van de Kamp et al. (2016), which proposed "A 50-minute metacognitive strategy instruction lesson on divergent thinking for visual arts"; tests this page's relationship.
 - [Elementary teachers more often instruct cognitive strategies than metacognitive strategies during a standardized lesson](../claims/teachers-instruct-cognitive-more-than-metacognitive-strategies.md) [-W]
 - [Metacognitive monitoring bias during competitive Kahoots did not differ by competitive preference, though bias shifted across time](../claims/no-competitiveness-difference-monitoring-bias.md) [~W]
 - [Combining cognitive and metacognitive prompts optimizes germane processing; metacognitive prompts alone help only when remedial planning is prompted and remediation is possible](../claims/combine-cognitive-metacognitive-prompts.md) [~W]

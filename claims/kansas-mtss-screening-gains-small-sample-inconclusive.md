@@ -9,6 +9,7 @@ generated:
   at: 2026-10-09
 evidence_strength: mixed
 newest_evidence: 2015
+source_checked: 2026-12-23
 sources:
   - id: kristin-reedy-2015
     resource: "https://eric.ed.gov/?id=ED559729"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · design `r2` · `q2`
-> **Currency** · newest study 2015 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2015 · checked against its sources 2026-12-23 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Average fall-to-spring gains in the percentage of students at benchmark were positive for reading (largest in kindergarten, then first grade) and for math except third grade, with the largest math gain in kindergarten. [→ Kristin Reedy 2015](#kristin-reedy-2015)
@@ -71,8 +72,8 @@ Behavior data tracked as office discipline referrals for grades 6–8 from five 
 - [Data-based decision making is the least-met full-implementation criterion while universal screening is the most-met](kansas-mtss-data-decision-making-least-met-criterion.md) — related
 - [Kansas schools are progressing from exploration to more advanced MTSS implementation stages over time](kansas-mtss-implementation-stages-advancing.md) — related
 - [Most implementing schools report MTSS positively affecting benchmark scores, state assessment proficiency, discipline referrals, and special education referrals](kansas-mtss-schools-report-student-outcome-gains.md) — related
-- [Universal screening data from full-implementation schools show average fall-to-spring gains in reading and math, largest in kindergarten](kansas-mtss-screening-gains-full-implementation.md) — possibly the same claim (merge candidate)
+- [In a sample of Kansas schools fully implementing MTSS, the share of students at benchmark on reading and math screening rose from fall to spring in 2013/2014, most in kindergarten, with no comparison schools](kansas-mtss-screening-gains-full-implementation.md) — possibly the same claim (merge candidate)
 - [Mean foundational-skills scores rise from fall to spring with the largest gains in kindergarten and grade 1, and growth flattens by grades 2-3](spanish-foundational-skills-fall-to-spring-gain-pattern.md) — related
 - [Reading and math achievement gains in 2021-22 paralleled pre-pandemic trends in many grades, with stronger rebounding in math and among younger students](pandemic-rebound-2021-22-gains-paralleled-prepandemic.md) — related
-- [Kindergarten test scores show patterns that can predict academic success or identify students at risk of falling further behind by third grade](kindergarten-scores-predict-third-grade-trajectories.md) — related
+- [Few students who enter kindergarten in the bottom fifth in reading or math reach proficiency by third grade (about 14% in reading and 10% in math), and the odds fall further by the end of first grade](kindergarten-scores-predict-third-grade-trajectories.md) — related
 - [Kindergarten test scores from more than 400,000 U.S. students contain patterns that can predict academic success or identify students at risk of falling further behind by third grade](kindergarten-scores-predict-third-grade-trajectories-400000-students.md) — related

@@ -437,7 +437,7 @@ actions:
       quote: Restrict the AI to asking questions, not drafting text.
     evidence:
     - claim: generative-refusal-reduces-cognitive-burden-journaling
-      marker: +M
+      marker: +W
       anchor: Fitting the design to a situation
       contrast: causal
       scope:

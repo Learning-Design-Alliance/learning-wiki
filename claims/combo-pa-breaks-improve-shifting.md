@@ -50,7 +50,7 @@ ANCOVAs on pre-post data from a 20-week three-group cluster-randomized classroom
 - [Children's updating and inhibition did not differ after 20 weeks of three types of classroom PA breaks varying in cognitive engagement and exertion](pa-breaks-no-updating-inhibition-gains.md) — related
 - [The three PA break conditions were successfully differentiated on physical exertion and perceived cognitive engagement, with equal pleasure across groups](pa-break-manipulation-check-validated.md) — related
 - [Executive functions in childhood benefit from moderate-to-vigorous intensity and aerobic physical activity interventions](mvpa-aerobic-pa-benefits-executive-functions.md) — a broader claim this one bears on
-- [Classroom physical activity increases children's on-task behaviour, with no consistent gain on attention or other cognitive tests](classroom-physical-activity-improves-attention.md) — related
+- [Classroom physical activity increases children's on-task behaviour, with mixed results on attention and other cognitive tests](classroom-physical-activity-improves-attention.md) — related
 - [Physical activity, including brief aerobic exercise sessions, improves children's selective attention](physical-activity-improves-children-selective-attention.md) — related
 - [Twenty weeks of classroom PA breaks did not improve children's spelling or reading performance in any condition](pa-breaks-no-spelling-reading-gains.md) — related
 - [Aerobic plus cognitively engaging PA interventions show a significant medium-to-large pooled effect (0.69) versus academic instruction and a large single-study effect (g=1.44) versus no treatment, with high heterogeneity](aerobic-cognitively-engaging-pa-vs-academic-es-069.md) — related

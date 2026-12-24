@@ -46,4 +46,4 @@ Review of subject integration across the 207 selected articles (Table 5: Mathema
 
 ## Related Claims
 - [Experimental evidence consistent with inhibitory control involvement spans primary school learning topics primarily in mathematics, but also science and language](inhibitory-control-evidence-spans-primary-topics-math-science-language.md) — related
-- [LLM teaching effectiveness varies substantially across subject domains, strongest where knowledge points apply directly and weakest in physics and chemistry](llm-teaching-effectiveness-varies-by-domain.md) — related
+- [When LLMs taught a simulated student (another LLM), its exam accuracy rose in mathematics, history and politics but fell in physics, chemistry, biology and geography](llm-teaching-effectiveness-varies-by-domain.md) — related

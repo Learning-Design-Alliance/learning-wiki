@@ -37,7 +37,7 @@ Tim M. Steininger, Jörg Wittwer, Thamar Voss. (2022). Classifying Examples is M
 
 `q2 · i2` · `causal · r2`
 
-Exploratory bivariate correlations (Table 2) computed separately for the generating and classifying conditions. The printed correlations ranged from r = .22 to r = .46 among the significant ones; the article reports the pattern without effect sizes for each contrast.
+Exploratory bivariate correlations (Table 2) computed separately for the generating and classifying conditions. Correctly generating examples correlated with the classification task (r = .46) and the generation task (r = .45); correctly classifying examples correlated with the inference task (r = .40).
 
 > "correctly generating examples was significantly correlated with performance in the classification task and in the generation task but not in the inference task and in the definition recall task. Conversely, correctly classifying examples significantly correlated with performance only in the inference task."
 

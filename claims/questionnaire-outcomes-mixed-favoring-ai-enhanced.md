@@ -67,7 +67,7 @@ Self-reported learning behavior analysis in the same RCT; the between-group diff
 ## Related Claims
 - [In a three-arm RCT, nursing students using an AI-enhanced blended teaching model achieved significantly higher module scores than blended and traditional teaching groups](ai-enhanced-group-higher-module-scores-rct.md) — related
 - [Knowledge graph comprehension showed a very large effect favoring the AI-enhanced group, with all three groups differing significantly](knowledge-graph-comprehension-large-effect.md) — related
-- [Blended BOPPPS teaching is associated with favorable subjective outcomes including autonomous learning, teamwork, and problem-solving ability](blended-boppps-favorable-subjective-outcomes.md) — related
+- [Chinese medical students taught with blended BOPPPS rate their autonomous learning, teamwork and problem-solving higher than students in lecture-based classes](blended-boppps-favorable-subjective-outcomes.md) — related
 - [The AI-enhanced teaching model produced significantly higher final comprehensive scores than blended and traditional teaching in the RCT](ai-enhanced-higher-final-comprehensive-scores.md) — related
 - [Self-reported disaster nursing competency rose more in a BOPPPS-based blended disaster-nursing elective than with no disaster-nursing instruction, but not significantly more than in the same elective taught by lecture](boppps-blended-teaching-disaster-nursing-competency-gains.md) — related
 - [Blended BOPPPS teaching is associated with higher classroom satisfaction than LBL](blended-boppps-higher-satisfaction.md) — related

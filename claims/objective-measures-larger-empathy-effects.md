@@ -47,5 +47,5 @@ Meta-regression of measurement type in the pairwise meta-analysis (Table 2: obje
 
 ## Related Claims
 - [Including didactic teaching is associated with greater intervention effectiveness for teaching empathy to physicians](didactic-teaching-method-empathy-effectiveness.md) — related
-- [Language and early writing interventions showed larger effects on researcher-developed than standardized outcome measures, while phonological awareness, print knowledge, and decoding effects were comparable across measure types](researcher-developed-measures-larger-language-effects.md) — related
+- [Language interventions showed larger effects on researcher-developed than on standardized measures, and early writing interventions a significant effect only on researcher-developed ones, while phonological awareness, print knowledge and decoding effects were comparable](researcher-developed-measures-larger-language-effects.md) — related
 - [Type of achievement measure moderates the correlation only when laboratory measures are excluded; course-exam correlation drops to r = .04](achievement-measure-moderator-lab-exclusion.md) — related

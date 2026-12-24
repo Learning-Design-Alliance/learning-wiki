@@ -47,5 +47,5 @@ Quasi-experimental comparison of four teaching methods in a musculoskeletal reha
 ## Related Claims
 - [The Combined Group reported significantly higher overall course satisfaction than the FCM-only and traditional groups](combined-fcm-mfcs-higher-satisfaction.md) — related
 - [The flipped classroom alone showed no significant advantage over traditional teaching on class performance, practical assessment, or theoretical examination in this course](fcm-alone-no-advantage-over-traditional.md) — related
-- [Objective (O) section SOAP skill scores were significantly higher in the Combined and MFCS groups than in the FCM and traditional groups](mfcs-groups-higher-o-soap-scores.md) — related
+- [Students taught with a multi-camera system, with or without a flipped classroom, rated their mastery of objective-examination (O) skills higher than students in flipped-only or traditional classes](mfcs-groups-higher-o-soap-scores.md) — related
 - [Course satisfaction correlated strongly with SOAP skills and MFCS scores only in the groups that used the camera system, not in the FCM-only or traditional groups](satisfaction-soap-correlation-camera-groups-only.md) — related

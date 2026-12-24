@@ -47,6 +47,6 @@ Numerical IRT prediction using the three-parameter item functions of Wang and Ba
 
 ## Related Claims
 - [Measured on the IRT proficiency scale, learning decreases as pre-test score increases in the Lasry et al. FCI data](proficiency-learning-decreases-with-pretest-score.md) — related
-- [Even when no learning occurs, FCI gains rise with pre-test score up to one and losses fall from one to zero](no-learning-gains-losses-fci.md) — a narrower finding that bears on this claim
+- [Item response theory predicts that, even when no learning occurs, gains on the Force Concept Inventory rise with pre-test score and losses fall](no-learning-gains-losses-fci.md) — a narrower finding that bears on this claim
 - [In a test-retest situation with no learning, nearly 18% of FCI answers change at a true score of 50% because item characteristic curves overlap](fci-answer-change-test-retest.md) — a narrower finding that bears on this claim
 - [High-ability students' learning behaves as a dominant α-process even at low pretest scores, while average-ability students show more γ-process behavior](high-ability-alpha-dominant-low-pretest.md) — related

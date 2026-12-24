@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Socio‐emotional differentiation aligns more closely with academic achievement than with socioeconomic position across the full distribution of profiles
-description: Socio‐emotional differentiation aligns more closely with academic achievement than with socioeconomic position across the full distribution of profiles
+title: "Among French early adolescents, academic self-efficacy differed more by later academic achievement than by socioeconomic status, with weaker and less consistent differences in intrinsic motivation"
+description: "Among French early adolescents, academic self-efficacy differed more by later academic achievement than by socioeconomic status, with weaker and less consistent differences in intrinsic motivation"
 id: socio-emotional-differentiation-aligns-with-achievement-not-ses
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.1002/jad.70190"
     title: "Rémeau Margot, Raffy Gaël, Borst Grégoire. (2026). Academic Resilience in Contexts of Inequality: Motivational and Self‐Efficacy Profiles of Disadvantaged High Achievers. Journal of Adolescence. https://doi.org/10.1002/jad.70190"
     author: Rémeau Margot, Raffy Gaël, Borst Grégoire
-    q: 3
+    q: 2
     i: "?"
     kind: associational
     rigour: 3
 ---
 
-# Socio‐emotional differentiation aligns more closely with academic achievement than with socioeconomic position across the full distribution of profiles
+# Among French early adolescents, academic self-efficacy differed more by later academic achievement than by socioeconomic status, with weaker and less consistent differences in intrinsic motivation
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r3` · `q3`
+> **Evidence** · 1 study · associational `r3` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Within each SES tertile, high‐achieving students regardless of socioeconomic background exhibited higher levels of self‐efficacy and intrinsic motivation than their lower‐achieving peers, while SES‐related differences within achievement levels were comparatively small. [→ Rémeau Margot 2026](#remeau-margot-2026)
+`q2 i?` Within each SES tertile, high achievers reported higher self‐efficacy than low achievers, while high achievers from low‐, middle‐ and high‐SES families did not differ; evidence for the same pattern in intrinsic motivation was strong only in the high‐SES tertile. [→ Rémeau Margot 2026](#remeau-margot-2026)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Rémeau Margot, Raffy Gaël, Borst Grégoire. (2026). Academic Resilience in Contexts of Inequality: Motivational and Self‐Efficacy Profiles of Disadvantaged High Achievers. Journal of Adolescence. https://doi.org/10.1002/jad.70190
 
-`q3 · i?` · `associational · r3`
+`q2 · i?` · `associational · r3`
 
-The fine‐grained SES × achievement classification across nine profiles in the French panel showed that "within each SES tertile, high‐achieving students, regardless of their socioeconomic background, exhibited higher levels of self‐efficacy and intrinsic motivation than their lower‐achieving peers," indicating socio‐emotional differentiation tracks achievement more than SES.
+The fine‐grained SES × achievement classification across nine profiles in the French panel showed that "within each SES tertile, high‐achieving students, regardless of their socioeconomic background, exhibited higher levels of self‐efficacy and intrinsic motivation than their lower‐achieving peers," which the authors read as socio‐emotional differentiation tracking achievement more than SES. The Bayes factors for high against low achievers were decisive for self‐efficacy in every tertile, but for intrinsic motivation they were 283 in the high‐SES tertile, 1.9 in the low and 0.45 in the middle. Profiles explained 6.4% of the variance in self‐efficacy and 0.5% in intrinsic motivation, and extrinsic motivation showed little difference. All three were self‐reported in Grade 6 and achievement was tested in Grade 7 (8,934 students).
 
 > "Within each SES tertile, high‐achieving students, regardless of their socioeconomic background, exhibited higher levels of self‐efficacy and intrinsic motivation than their lower‐achieving peers. Resilient learners clustered with high achievers rather than socioeconomically similar lower‐achieving peers, supporting the view of resilience as the alignment of strong performance and adaptive motivation."
 

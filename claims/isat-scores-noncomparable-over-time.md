@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "ISAT scores are not comparable over time: students with identical earlier and later test scores earned different seventh-grade ISAT scores depending on the year tested"
-description: "ISAT scores are not comparable over time: students with identical earlier and later test scores earned different seventh-grade ISAT scores depending on the year tested"
+title: "ISAT scores are not completely comparable over time: groups of students with nearly identical average fourth-grade scores and the same ninth-grade score had different average seventh-grade ISAT scores depending on the year tested"
+description: "ISAT scores are not completely comparable over time: groups of students with nearly identical average fourth-grade scores and the same ninth-grade score had different average seventh-grade ISAT scores depending on the year tested"
 id: isat-scores-noncomparable-over-time
 status: review
 generated:
@@ -29,7 +29,7 @@ sources:
     rigour: 3
 ---
 
-# ISAT scores are not comparable over time: students with identical earlier and later test scores earned different seventh-grade ISAT scores depending on the year tested
+# ISAT scores are not completely comparable over time: groups of students with nearly identical average fourth-grade scores and the same ninth-grade score had different average seventh-grade ISAT scores depending on the year tested
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · associational `r2`–`r3` · `q2`
@@ -47,7 +47,7 @@ Luppescu, S., Allensworth, E. M., Moore, P., de la Torre, M., Murphy, J., with J
 
 `q2 · i?` · `associational · r2`
 
-Cohort-comparison analysis matching students on ninth-grade EXPLORE scores (15) and comparing their seventh-grade ISAT and fourth-grade ITBS scores, shown in Figure 2. Average seventh-grade ISAT scores differed by year (247.5, 251, 254) despite nearly identical ITBS scores, suggesting ISAT scores are not comparable over time. No effect size is printed.
+Cohort-comparison analysis matching students on ninth-grade EXPLORE scores (15) and comparing their seventh-grade ISAT and fourth-grade ITBS scores, shown in Figure 2. Average seventh-grade ISAT scores differed by year (247.5, 251, 254) despite nearly identical ITBS scores, suggesting ISAT scores are not completely comparable over time. No effect size is printed.
 
 > "The average for these students in 2006 was 247.5; in 2007 it was 251; and in 2008 it was 254."
 

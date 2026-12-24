@@ -46,7 +46,6 @@ An anonymous survey of the 31 SDTS participants assessed agreement with feedback
 
 ## Related Claims
 - [SDTS produces post-training OSCE scores in incision and suturing that do not differ significantly from traditional teaching](sdts-equivalent-incision-suturing-osce.md) — related
-- [Residents reported high satisfaction with simulation-based learning, with 100% finding it useful and 70% perceiving psychomotor improvement](resident-satisfaction-vascular-simulation.md) — related
 - [Majorities of orthodontic postgraduates reported improvement in core clinical competencies after an SCL session](scl-perceived-gains-core-competencies-orthodontics.md) — related
 - [Traditional teaching outperforms SDTS on the more complex suture removal and dressing change OSCE](traditional-teaching-superior-suture-removal-osce.md) — related
 - [Residents reported high satisfaction with supervision and perceived improvements in feedback quality and procedural guidance after refresher training, though not statistically significant](resident-satisfaction-and-perceived-improvements-after-refresher-training.md) — related

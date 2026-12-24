@@ -49,7 +49,7 @@ User study with postgraduate volunteers using the full AVW-Space version; nobody
 - [Constructive learning beats active and passive learning](constructive-learning-beats-active-passive.md) — a broader claim this one bears on
 - [Identical overt behaviors can reflect different engagement modes: a video-watching example](identical-overt-behavior-different-modes.md) — related
 - [Engagement mode is orthogonal to instructional task: any task can be engaged at any of the four modes](engagement-mode-orthogonal-to-instructional-task.md) — a broader claim this one bears on
-- [Specified aspects acted as micro-scaffolds: comments on example videos were almost equally distributed over the aspects, indicating participants watched with those aspects in mind](aspects-scaffold-video-commenting-thinking.md) — related
+- [Learners' comments on example videos were spread almost equally over the four specified aspects, which the authors take as a sign that aspects guide what learners attend to](aspects-scaffold-video-commenting-thinking.md) — related
 - [Self-reported preparation behaviors, especially watching tutorial videos, predict performance in the e-learning sessions](preparation-behaviors-predict-session-performance.md) — related
 - [LMS tracking confirmed that blended-section students selected discipline-specific writing materials according to their own interests and future plans](lms-tracking-disciplinary-materials-by-interest.md) — related
 - [Students' understandings of research range from passive exposure to active, reflective engagement in research-informed learning](passive-to-active-research-engagement-continuum.md) — related

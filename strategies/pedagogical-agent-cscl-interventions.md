@@ -17,7 +17,7 @@ sources:
 # Pedagogical agent interventions to improve collaborative learning: keep conversation coherent, encourage deliberative discussion, and monitor peer needs
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (5 for) · 2 studies (1 review, 1 qualitative), `q2` · 0 of 2 report an effect size · 5 claims rest on one study
+> **Evidence** · 5 claims (5 for) · 2 studies (1 review, 1 qualitative), `q1`–`q2` · 0 of 2 report an effect size · 5 claims rest on one study
 
 ## Description
 The article lists example interventions a pedagogical agent can make during collaborative learning: "Attempt to keep the conversation coherent, focusing one topic at a time," help learners "reach a complete correct solution by encouraging further discussion of incomplete or incorrect solutions," and "Encourage deliberative discussion." Agents should also coach learners to interact with peers to increase knowledge and keep learners aware of other learners' needs. These are concrete agent behaviors for facilitating productive group dialogue.
@@ -39,9 +39,9 @@ The article lists example interventions a pedagogical agent can make during coll
 
 ## Claims
 
-- [Deliberative discussion, detectable through dialogue acts, is characterized by social cooperation and openness to persuasion and should lead to better learning outcomes](../claims/deliberative-discussion-dialogue-acts.md) [+W]
+- [Deliberative discussion, marked by social cooperation and openness to persuasion, is expected to lead to better learning outcomes, and dialogue acts are proposed as indicators of it](../claims/deliberative-discussion-dialogue-acts.md) [+W]
 - [Machine learning, including neural nets, can detect localized instances of good or poor collaboration during collaborative learning](../claims/neural-nets-detect-collaboration-quality.md) [+W]
-- [LLM participant agents clarify stage goals, keep discussions on topic, and prompt deeper ethical reflection](../claims/llm-participants-stage-goal-clarification.md) [+W]
+- [Students in AI-supported group ethics discussions reported that LLM participant agents clarified stage goals, kept discussion on topic and prompted deeper ethical reflection](../claims/llm-participants-stage-goal-clarification.md) [+W]
 - [Dialogue acts can distinguish balanced, supportive collaborative learning groups from unbalanced, unsupportive ones](../claims/dialogue-acts-distinguish-group-types.md) [+W]
 - [Instructional roles of group members can be deduced from machine-inferable factors, and presence or absence of roles indicates learning effectiveness](../claims/instructional-roles-deduced-from-collaboration-factors.md) [+W]
 

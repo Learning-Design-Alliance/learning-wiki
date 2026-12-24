@@ -84,5 +84,5 @@ Between-group comparison of retention change across the three groups was not sta
 
 ## Related Claims
 - [Interspersed short answer questions or logic puzzles during video viewing produced no significant difference in immediate knowledge gain compared with uninterrupted viewing among pediatric residents](no-between-group-difference-immediate-knowledge-gain-video-elearning.md) — related
-- [All three learning groups' knowledge scores rose significantly from pre-test to post-test after watching the online video, with change measured within each group](significant-within-group-knowledge-gain-all-three-video-groups.md) — related
+- [Residents' knowledge scores rose from pre-test to post-test after an online video, and the gain was similar whether the video was uninterrupted or broken up by logic puzzles or short answer questions](significant-within-group-knowledge-gain-all-three-video-groups.md) — related
 - [Medical students and residents show no significant difference in long-term knowledge retention (Test 2, after at least two months) between Virtual Patient training and a video-recorded lecture](vp-vs-lecture-similar-long-term-retention.md) — related

@@ -15,7 +15,7 @@ sources:
     resource: "https://doi.org/10.1371/journal.pone.0248629"
     title: "Coenen Johan, Golsteyn Bart H. H., Stolp Tom, Tempelaar Dirk. (2021). Personality traits and academic performance: Correcting self-assessed traits with vignettes. PLoS ONE 16(3): e0248629. https://doi.org/10.1371/journal.pone.0248629"
     author: Coenen Johan, Golsteyn Bart H. H., Stolp Tom, Tempelaar Dirk
-    q: 3
+    q: 2
     i: "?"
     kind: associational
     rigour: 2
@@ -24,11 +24,11 @@ sources:
 # Self-reported Risk Preference is negatively related to student grades, but this relationship is fully explained by heterogeneous scale use and is no longer significant after vignette correction
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r2` · `q3`
+> **Evidence** · 1 study · associational `r2` · `q2`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2024**: tool and model accuracy changes quickly
 
 ## Subclaims
-`q3 i?` One standard deviation higher uncorrected willingness to take risks relates to a grade about 0.26 points lower, but the relationship is not significant with the corrected measure. [→ Coenen Johan 2021](#coenen-johan-2021)
+`q2 i?` One standard deviation higher uncorrected willingness to take risks relates to a grade about 0.26 points lower on a scale of 1 to 10, but the relationship is not significant with the corrected measure. [→ Coenen Johan 2021](#coenen-johan-2021)
 
 ## Evidence
 
@@ -36,7 +36,7 @@ sources:
 
 Coenen Johan, Golsteyn Bart H. H., Stolp Tom, Tempelaar Dirk. (2021). Personality traits and academic performance: Correcting self-assessed traits with vignettes. PLoS ONE 16(3): e0248629. https://doi.org/10.1371/journal.pone.0248629
 
-`q3 · i?` · `associational · r2`
+`q2 · i?` · `associational · r2`
 
 OLS regressions with study-program fixed effects on grades (Table 7: uncorrected Risk Preference -0.257** in baseline sample; vignette-corrected -0.034, not significant). The article calls this "a large overestimation (i.e., in absolute sense)" of the relationship when the vignette is not used.
 

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Android-based learning media with local cultural content produced a statistically significant difference in the increase of learners' diagrammatic and argumentative representation competence between experimental and control classes"
-description: "Android-based learning media with local cultural content produced a statistically significant difference in the increase of learners' diagrammatic and argumentative representation competence between experimental and c..."
+title: "Students using an Android physics app with local cultural content gained more in diagrammatic and argumentative representation, taken together, than a control class"
+description: "Students using an Android physics app with local cultural content gained more in diagrammatic and argumentative representation, taken together, than a control class"
 id: android-local-culture-media-improves-representation-competence
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# Android-based learning media with local cultural content produced a statistically significant difference in the increase of learners' diagrammatic and argumentative representation competence between experimental and control classes
+# Students using an Android physics app with local cultural content gained more in diagrammatic and argumentative representation, taken together, than a control class
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
@@ -37,7 +37,7 @@ Liliarti, N., & Kuswanto, H. (2018). Improving the Competence of Diagrammatic an
 
 `q2 · i?` · `causal · r1`
 
-Pretest-posttest control group study with 60 SMA students at SMA N 3 Yogyakarta (January-May 2017); MANOVA with Hotelling's Trace gave a significance of 0.000, so "Ho was rejected" and a difference in competence increase between classes was concluded. No effect size is printed.
+Pretest-posttest control group study with 60 SMA students at SMA N 3 Yogyakarta (January-May 2017); MANOVA with Hotelling's Trace gave a significance of 0.000, so "Ho was rejected" and a difference in competence increase between classes was concluded. Mean gain scores were 0.82 vs 0.74 for diagrams and 0.72 vs 0.61 for argumentation, and the article calls the argumentation difference not significant. The classes started far apart on diagrams (56.39 vs 35.67), and random assignment is not described. No effect size is printed.
 
 > "According to Table 4,the significance score obtained was 0.000, which is smaller than 0.05,and then, Ho was rejected."
 

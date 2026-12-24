@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Trusting teacher-evaluator relationships lessened evaluation anxiety and encouraged teachers to welcome and use REACH feedback
-description: Trusting teacher-evaluator relationships lessened evaluation anxiety and encouraged teachers to welcome and use REACH feedback
+title: "Teachers who trusted their evaluators reported less anxiety about evaluation and were more open to using the feedback from it"
+description: "Teachers who trusted their evaluators reported less anxiety about evaluation and were more open to using the feedback from it"
 id: trusting-teacher-evaluator-relationships-reduce-anxiety
 status: review
 generated:
@@ -12,33 +12,33 @@ newest_evidence: 2022
 source_checked: 2026-10-18
 sources:
   - id: shyjka-2022
-    resource: "https://www.cps.edu/about/departments/talent/"
-    title: "Shyjka, A. (2022). Reaching for improvement: Teacher evaluation and its role in instructional improvement. Chicago, IL: University of Chicago Consortium on School Research. https://www.cps.edu/about/departments/talent/"
+    resource: "https://eric.ed.gov/?id=ED623750"
+    title: "Shyjka, A. (2022). Reaching for improvement: Teacher evaluation and its role in instructional improvement. Chicago, IL: University of Chicago Consortium on School Research. https://eric.ed.gov/?id=ED623750"
     author: Shyjka, A.
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 2
 ---
 
-# Trusting teacher-evaluator relationships lessened evaluation anxiety and encouraged teachers to welcome and use REACH feedback
+# Teachers who trusted their evaluators reported less anxiety about evaluation and were more open to using the feedback from it
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · qualitative `r2` · `q2`
+> **Evidence** · 1 study · qualitative `r2` · `q1`
 > **Currency** · newest study 2022 · checked against its sources 2026-10-18 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Positive, trusting relationships between teachers and evaluators lessened anxiety around teacher evaluation, encouraged engagement, and made teachers more open to feedback and less defensive. [→ Shyjka 2022](#shyjka-2022)
+`q1 i?` In interviews, teachers who described their relationship with their evaluator as trusting or supportive reported far less anxiety about evaluation, and were more open to feedback and less defensive, than other teachers. [→ Shyjka 2022](#shyjka-2022)
 
 ## Evidence
 
 ### Shyjka 2022
 
-Shyjka, A. (2022). Reaching for improvement: Teacher evaluation and its role in instructional improvement. Chicago, IL: University of Chicago Consortium on School Research. https://www.cps.edu/about/departments/talent/
+Shyjka, A. (2022). Reaching for improvement: Teacher evaluation and its role in instructional improvement. Chicago, IL: University of Chicago Consortium on School Research. https://eric.ed.gov/?id=ED623750
 
-`q2 · i?` · `qualitative · r2`
+`q1 · i?` · `qualitative · r2`
 
-Qualitative interviews with 44 teachers across 7 CPS schools found that "Positive, trusting relationships between teachers and evaluators lessened anxiety around teacher evaluation and encouraged engagement in the process." Teachers with trusting relationships took a "benefit of the doubt" view of REACH.
+Interviews with 44 teachers and 7 principals in seven Chicago public schools, chosen for strong and stable instructional leadership, about REACH, the district's teacher evaluation system. The report concludes that "Positive, trusting relationships between teachers and evaluators lessened anxiety around teacher evaluation and encouraged engagement in the process." Teachers with trusting relationships took a "benefit of the doubt" view of REACH. The finding rests on what teachers said; anxiety was not measured.
 
 > "Positive, trusting relationships between teachers and evaluators lessened anxiety around teacher evaluation and encouraged engagement in the process."
 

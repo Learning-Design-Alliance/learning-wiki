@@ -73,8 +73,8 @@ Qualitative comparison of AI-agent and human discursive moves. The authors find 
 - [ChatGPT served as an emotional support agent during practicum, offering a nonjudgmental, constantly available interlocutor](chatgpt-emotional-support-agent-practicum.md) — related
 - [In blind verification, model selection matters more than source type: Bradley-Terry ranking interleaves human coders and LLMs, with per-model win rates spanning significant human advantage to numerical LLM advantage](bradley-terry-model-selection-matters-more-than-source-type.md) — related
 - [LLMs are more intrusive and more consistent than humans, eager to view neutral discussions as opportunities for positive reinforcement](llms-over-intervene-positive-reinforcement.md) — related
-- [LLM participant agents clarify stage goals, keep discussions on topic, and prompt deeper ethical reflection](llm-participants-stage-goal-clarification.md) — related
-- [Students engaged deeply with LLM feedback, with coded evidence of reflection, rebuttal, and acceptance in the large majority of responses](deep-engagement-llm-feedback-reflection-rebuttal-acceptance.md) — related
+- [Students in AI-supported group ethics discussions reported that LLM participant agents clarified stage goals, kept discussion on topic and prompted deeper ethical reflection](llm-participants-stage-goal-clarification.md) — related
+- [When an assignment required students to respond to an LLM's critique of their argument, most responses showed reflection, rebuttal and acceptance of the feedback](deep-engagement-llm-feedback-reflection-rebuttal-acceptance.md) — related
 - [LLM-based virtual patients predominantly lack emotional depth or expressions of concern, lowering Personal dimension ratings](lack-emotional-depth-lowers-personal-ratings.md) — related
 - [LLM-based virtual patients never ask for clarification of ambiguous questions, tending to provide overly detailed responses](never-ask-clarification-overly-detailed-responses.md) — related
 - [Ontic and discursive relations progressively weaken from first year to Honours and postgraduate assessment](progressive-weakening-ontic-discursive-relations.md) — related

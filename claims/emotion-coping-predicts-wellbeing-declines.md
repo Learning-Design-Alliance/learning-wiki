@@ -52,7 +52,7 @@ Cross-lagged panel model results (Table 3; Figure 1) in the same 489-teacher two
 - [Negative affect does not predict subsequent use of emotion-oriented coping, contrary to prior findings](negative-affect-null-emotion-coping.md) — related
 - [Negative affect predicts increased reliance on social diversion, but not distraction, over time](negative-affect-predicts-social-diversion.md) — related
 - [Task-oriented coping and positive affect show positive reciprocal cross-lagged relations over one semester, implying positive feedback loops](task-coping-positive-affect-feedback-loop.md) — related
-- [Students report peer support and distraction as effective coping, rarely self-regulation or professional help-seeking](students-prefer-peer-support-diversion-over-professional-help.md) — related
+- [Asked what helps in distress, vocational students most often named emotional support and distraction; 12.7% of answers named professional help and 5.3% self-regulation](students-prefer-peer-support-diversion-over-professional-help.md) — related
 - [Self-blame coping is positively associated with e-learning satisfaction](self-blame-coping-positive-e-learning-satisfaction.md) — related
 - [Emotion-focused coping strategies positively predict negative achievement emotions, while problem-focused coping strategies predict no type of emotion](emotion-focused-coping-predicts-negative-emotions.md) — related
 - [Pre-service teachers who ruminated more during an internship reported more emotional exhaustion and more insecurity about their professional behavior](rumination-higher-exhaustion-insecurity-teaching-internship.md) — related

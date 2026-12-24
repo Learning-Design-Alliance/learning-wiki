@@ -67,4 +67,4 @@ Dataset reported in the Results section of the content analysis: "Our dataset ha
 - [Negative narrative comments were nearly absent in knowledge, cognitive processes, and general comments, with similar percentages for attitude and clinical reasoning](negative-narrative-comments-nearly-absent-knowledge-general.md) — related
 - [The authors report that preclerkship narrative comments resemble those written by clinical teachers at later training stages](preclerkship-comments-resemble-later-stage-narrative-assessments.md) — related
 - [Preclerkship narrative comments on clinical skills were overwhelmingly positive, with 90.6% of analysis units positive](preclerkship-narrative-comments-overwhelmingly-positive.md) — related
-- [Only 6.4% of preclerkship narrative comments offered guidance on how to improve](preclerkship-narrative-comments-rarely-suggest-improvement.md) — related
+- [Only about 6% of the coded units in preclerkship narrative comments offered guidance on how to improve](preclerkship-narrative-comments-rarely-suggest-improvement.md) — related

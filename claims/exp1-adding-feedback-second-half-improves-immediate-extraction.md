@@ -45,7 +45,7 @@ GLMM on day-1 learning performance in the laboratory experiment (N = 60) with fe
 
 
 ## Related Claims
-- [In an online replication, adding feedback in the second half improved immediate extraction of concrete word meanings for congruent trials only, replicating the laboratory effect](exp2-adding-feedback-improves-congruent-extraction.md) — related
+- [In an online replication, adding feedback in the second half improved immediate extraction of word meanings on congruent trials only, whereas the laboratory experiment had found the gain on both congruent and incongruent trials](exp2-adding-feedback-improves-congruent-extraction.md) — related
 - [In the laboratory experiment, withdrawing feedback in the second half of learning significantly lowered next-day recognition of congruent word meanings, while adding feedback later did not impair recognition](exp1-feedback-removal-lowers-congruent-recognition.md) — related
 - [In the laboratory experiment, next-day recognition was higher for congruent new-word meanings than for incongruent items, while day-1 performance showed the opposite pattern](exp1-recognition-congruent-over-incongruent.md) — related
 - [Immediate task success does not establish learning that persists without AI support](immediate-performance-not-evidence-of-independent-learning.md) — a broader claim this one bears on

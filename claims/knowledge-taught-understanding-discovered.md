@@ -46,6 +46,6 @@ Theoretical argument in the science-learning section, citing Mestre & Cocking (2
 
 ## Related Claims
 - [The thesis reports, citing Klahr and Nigam (2004), that discovered and explicitly taught science knowledge did not differ in quality](klahr-nigam-discovery-knowledge-quality-no-difference-cited.md) — reports the opposite
-- [A kinesthetic game in which students play qubits and scientists lets high-school students experience quantum features and discover underlying rules from experimental data first-hand](kinesthetic-qubit-game-first-hand-experience.md) — related
+- [A kinesthetic game in which students play qubits and scientists is designed to let undergraduates meet quantum features first-hand and explain simulated measurement results](kinesthetic-qubit-game-first-hand-experience.md) — related
 - [Through the pig transport role play, students discover that bare factual information has little impact on the discussion and decisions made](role-play-shows-facts-have-little-impact.md) — related
 - [Through graphical comparison, students discover that the accuracy and stability of the finite difference method depend on timestep size](fd-timestep-accuracy-stability.md) — related

@@ -8,12 +8,12 @@ generated:
   by: "process:wiki-ingest"
   at: 2026-11-02
 evidence_strength: weak
-newest_evidence: 2011
+newest_evidence: 2013
 sources:
-  - id: jason-paul-siko-2011
-    resource: "https://doi.org/10.1080/07380569.2012.734430"
-    title: "Jason Paul Siko. (2011). Homemade PowerPoint Games. http://it.coe.uga.edu/wwild/pptgames [doi:10.1080/07380569.2012.734430](https://doi.org/10.1080/07380569.2012.734430)"
-    author: Jason Paul Siko
+  - id: siko-2013
+    resource: "https://eric.ed.gov/?id=EJ1007072"
+    title: "Siko, J. P. (2013). Are They Climbing the Pyramid? Rating Student-Generated Questions in a Game Design Project. Canadian Journal of Learning and Technology. https://eric.ed.gov/?id=EJ1007072"
+    author: Siko, J. P.
     q: 1
     i: "?"
     kind: design
@@ -24,16 +24,16 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r?` · `q1`
-> **Currency** · newest study 2011 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2013 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q1 i?` In an analysis of over 1,900 questions, the overwhelming majority were Knowledge-level questions per Bloom's taxonomy. [→ Jason Paul Siko 2011](#jason-paul-siko-2011)
+`q1 i?` In an analysis of over 1,900 questions, the overwhelming majority were Knowledge-level questions per Bloom's taxonomy. [→ Siko 2013](#siko-2013)
 
 ## Evidence
 
-### Jason Paul Siko 2011
+### Siko 2013
 
-Jason Paul Siko. (2011). Homemade PowerPoint Games. http://it.coe.uga.edu/wwild/pptgames [doi:10.1080/07380569.2012.734430](https://doi.org/10.1080/07380569.2012.734430)
+Siko, J. P. (2013). Are They Climbing the Pyramid? Rating Student-Generated Questions in a Game Design Project. Canadian Journal of Learning and Technology. https://eric.ed.gov/?id=EJ1007072
 
 `q1 · i?` · `design · r?`
 
@@ -48,7 +48,7 @@ The article reports, citing Barbour, Kromrei et al. (2009), an analysis of quest
 - [Students creating homemade PowerPoint games in an environmental chemistry class wrote primarily knowledge-level questions](ppt-games-primarily-knowledge-questions.md) — possibly the same claim (merge candidate)
 - [Student-authored physics questions mostly require application or analysis, with under 5% at the lowest recall level](student-questions-majority-above-recall-bloom.md) — reports the opposite
 - [Examination questions at one Pakistani agricultural university concentrated at the lower cognitive levels of Bloom's Taxonomy, dominated by comprehension and knowledge](exam-questions-concentrate-lower-bloom-levels.md) — related
-- [Collected exam questions required no cognitive processes above apply and no originality in analysis or high-level interdependence](exam-questions-capped-at-apply-and-standardized-analysis.md) — related
+- [Introductory physics exam questions collected from engineering and technology programs required no cognitive process above apply and no original analysis or high-level interdependence](exam-questions-capped-at-apply-and-standardized-analysis.md) — related
 - [75% of student-authored physics questions met combined high-quality criteria (clear, correct, plausible distractors, above recall, adequate explanation)](peerwise-student-questions-75-percent-high-quality.md) — related
 - [Published studies of homemade PowerPoint games show no significant performance difference between game-creating and control groups](ppt-games-no-performance-difference-studies.md) — related
 - [Student-authored PeerWise questions spanned all six revised-Bloom cognitive levels, with Clinical Pharmacology questions skewed toward lower levels](peerwise-question-cognitive-level-distribution.md) — related

@@ -42,7 +42,7 @@ Class work completion rates were collected for both Geometry groups during the s
 > "According to Figure 4, the completion rates were consistently slightly highe r in the contrast group."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The article says students were "randomly assigned into two classes", but the contrast class was all 10th graders taking Geometry for the first time and the clicker class mostly 11th graders who had failed Algebra I twice; treat the groups as not randomised.
 
 ## Related Claims
 - [Clicker-group students scored consistently higher on all three chapter objective tests in Geometry](clickers-higher-objective-test-scores.md) — related

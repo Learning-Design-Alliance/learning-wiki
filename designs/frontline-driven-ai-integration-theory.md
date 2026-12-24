@@ -39,8 +39,8 @@ This theory holds that successful AI integration in higher education proceeds bo
 - improved performance on AI-proof, proctored assessments across applied STEM subjects
 
 ### Claims
-- [Instructor Designed Ai Improves Learning Rct](../claims/instructor-designed-ai-improves-learning-rct.md) [+S]
-- [Instructor Ai Use Case Diversity](../claims/instructor-ai-use-case-diversity.md) [+S]
+- [Instructor Designed Ai Improves Learning Rct](../claims/instructor-designed-ai-improves-learning-rct.md) [+M]
+- [Instructor Ai Use Case Diversity](../claims/instructor-ai-use-case-diversity.md) [+M]
 
 ## Related Designs
 - 

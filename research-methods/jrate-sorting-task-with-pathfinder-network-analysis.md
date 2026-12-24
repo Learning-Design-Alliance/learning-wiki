@@ -12,7 +12,7 @@ generated:
 # jRate sorting task with Pathfinder network analysis
 
 > **Research Method** · [All research methods](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 associational), `q3` · 1 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 associational), `q2` · 1 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 jRate (Schuelke, 2012) is the computer sorting task software used in both studies: participants drag topic-level key terms around a screen to form clusters according to their understanding, and the software converts the sorting into a proximity file of term-term distances in screen pixels. These files are analyzed by Pathfinder software (Schvaneveldt, 2020) with Minkowski r = infinity and q = n−1 to produce networks compared to an expert referent network by percent overlap and Freeman's graph centrality.
@@ -23,7 +23,7 @@ jRate (Schuelke, 2012) is the computer sorting task software used in both studie
 
 ### Claims
 
-- [In classroom-learned history content, sorting-task network overlap with an expert network correlates significantly with both lesson test and unit test scores one month later](../claims/sorting-overlap-correlates-classroom-test-scores.md) [+M]
+- [Grade 7 students' sorting of history terms, done one month after the unit exam, overlapped more with an expert's network when their earlier lesson and unit test scores were higher](../claims/sorting-overlap-correlates-classroom-test-scores.md) [+M]
 - [Graph centrality of students' sorting-task networks showed no relationship to expert-network overlap or to posttest scores in either study](../claims/gcent-unrelated-to-overlap-and-scores.md) [+M]
 
 ## Related Research Methods

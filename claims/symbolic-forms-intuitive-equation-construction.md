@@ -45,7 +45,6 @@ The essay reports, citing Sherin (2001), that "upper-division physics undergradu
 
 
 ## Related Claims
-- [An inquiry-based dialogue lecture helps undergraduate students understand the rationale behind the use of differential equations in physics.](inquiry-dialogue-lecture-differential-equations-rationale.md) — related
 - [Pat's explanation of the velocity equation evidenced the Base + Change symbolic form, connecting the whole equation to an intuitive conceptual schema](pat-base-change-symbolic-form.md) — related
 - [Novice students often treat physics equations as mathematical grammar rather than integrating them with physical meaning, leading to predictable errors](novices-reason-from-mathematical-grammar.md) — related
 - [Introductory physics students can engage in genuine theoretical inquiry by deriving empirical gas laws from a simple particle model of gases](intro-physics-theoretical-inquiry-gas-laws.md) — related

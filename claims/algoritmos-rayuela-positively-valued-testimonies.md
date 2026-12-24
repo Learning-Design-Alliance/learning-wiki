@@ -9,13 +9,12 @@ generated:
   at: 2026-11-21
 evidence_strength: moderate
 newest_evidence: 2025
-source_checked: 2026-12-05
 sources:
   - id: menchón-2025
     resource: "https://doi.org/10.48550/arXiv.2502.13774"
     title: "Menchón, R. E., Luna, S. H., Fourty, A. & Navone, H. D. (2025). Algoritmos de Resolución de Problemas como disparadores de procesos de carácter compensatorio y de reconstrucción de saberes previos. Propuestas de enseñanza – EJE 5 (Presentación: 10/06/2024). No DOI or URL printed in the article text. Originally published 2024. [doi:10.48550/arXiv.2502.13774](https://doi.org/10.48550/arXiv.2502.13774)"
     author: "Menchón, R. E., Luna, S. H., Fourty, A. & Navone, H. D."
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 2
@@ -23,7 +22,7 @@ sources:
     resource: "https://doi.org/10.48550/arXiv.2502.13774"
     title: "Menchón, R. E., Luna, S. H., Fourty, A. & Navone, H. D. (2025). Algoritmos de Resolución de Problemas como disparadores de procesos de carácter compensatorio y de reconstrucción de saberes previos. Propuestas de enseñanza – EJE 5 (Presentación: 10/06/2024). No DOI or URL printed in the article text. Originally published 2024. [doi:10.48550/arXiv.2502.13774](https://doi.org/10.48550/arXiv.2502.13774)"
     author: "Menchón, R. E., Luna, S. H., Fourty, A. & Navone, H. D."
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 2
@@ -32,12 +31,12 @@ sources:
 # In one first-year physics teacher-training course, students positively valued the Algoritmos-Rayuela strategy for ordering information, orienting the solution steps and making their work comprehensible to a third party.
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · design `r2` · `q2`
-> **Currency** · newest study 2025 · checked against its sources 2026-12-05 (automated, 2 of 2 entries) · not reviewed by a person
+> **Evidence** · 1 study (2 entries) · design `r2` · `q1`
+> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Post-exam student testimonies indicate the problem-solving algorithm strategy was valued positively, especially for ordering information and guiding stepwise resolution. [→ Menchón 2025](#menchon-2025)
-`q2 i?` Students also reported the algorithm supported self-regulation and eventual internalization, with one student noting that after repeated use the printed algorithm was no longer as necessary. [→ Menchón 2025](#menchon-2025)
+`q1 i?` Post-exam student testimonies indicate the problem-solving algorithm strategy was valued positively, especially for ordering information and guiding stepwise resolution. [→ Menchón 2025](#menchon-2025)
+`q1 i?` One student reported going back to the algorithm when lost, and needing it less after repeated use because the steps had been remembered. [→ Menchón 2025](#menchon-2025)
 
 ## Evidence
 
@@ -45,7 +44,7 @@ sources:
 
 Menchón, R. E., Luna, S. H., Fourty, A. & Navone, H. D. (2025). Algoritmos de Resolución de Problemas como disparadores de procesos de carácter compensatorio y de reconstrucción de saberes previos. Propuestas de enseñanza – EJE 5 (Presentación: 10/06/2024). No DOI or URL printed in the article text. Originally published 2024. [doi:10.48550/arXiv.2502.13774](https://doi.org/10.48550/arXiv.2502.13774)
 
-`q2 · i?` · `design · r2`
+`q1 · i?` · `design · r2`
 
 Written open-response questionnaires collected from students after the first parcial, where the question asked, in the authors' words, what the Algoritmo-Rayuela is for. Student testimony F reported using it to regain orientation, quoting: "Después de tanto usarlo ya no me hacía tanta falta porque me lo iba acordando."
 
@@ -55,7 +54,7 @@ Written open-response questionnaires collected from students after the first par
 
 Menchón, R. E., Luna, S. H., Fourty, A. & Navone, H. D. (2025). Algoritmos de Resolución de Problemas como disparadores de procesos de carácter compensatorio y de reconstrucción de saberes previos. Propuestas de enseñanza – EJE 5 (Presentación: 10/06/2024). No DOI or URL printed in the article text. Originally published 2024. [doi:10.48550/arXiv.2502.13774](https://doi.org/10.48550/arXiv.2502.13774)
 
-`q2 · i?` · `design · r2`
+`q1 · i?` · `design · r2`
 
 The article's conclusions section summarizes the post-exam questionnaire results from the first-year Introducción a la Física course: the authors state that "la estrategia fue valorada positivamente por los estudiantes". No effect size or statistical test is printed.
 

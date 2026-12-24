@@ -152,6 +152,11 @@ def place(text: str, old: str, new: str, repeated: bool):
     at = text.index("\n# ")
     if k > 1 and text[at:].count(old) == 1:      # once in the body, again in the frontmatter mirror
         return text[:at] + text[at:].replace(old, new, 1)
+    # an entry merged into another keeps its old wording in a comment: only the copy a reader sees counts
+    seen = re.sub(r"<!--.*?-->", lambda m: "\0" * len(m.group(0)), text, flags=re.S)
+    if seen[at:].count(old) == 1:
+        at = seen.index(old, at)
+        return text[:at] + new + text[at + len(old):]
     return None
 
 
@@ -176,6 +181,25 @@ def relabel(retitled: dict) -> int:
                 if o != t:
                     write(p, o)
     return n
+
+
+# A note about our copy of the text, the citation or the wording of our page is kept in NOTES and never printed on a page,
+# and neither is a misprint the reader says no claim rests on.
+OURS = re.compile(r"abstract only|not retracted|\bwiki\b|\baddress\b|\bDOI\b|\bcit(ation|es the|ed)\b|editor and reviewers|appl(y|ying) (the |this |each )?edit"
+                  r"|src_|\b(text|source|copy|file|packet)\b.{0,40}\b(is|are|holds|contains|stops|has) (only|just|the|a|an|cut|before|not)\b|landing page|abstract page"
+                  r"|could not be (checked|read|confirmed|judged)|not checked|\b(claims?|entry|entries|page) (here|above|quotes?|follows?|prints?|rests?|uses?|depends?)\b"
+                  r"|\bquotations?\b|\bquoted\b|\b(the|this|these|other|two|both|surviving) (claims?|entry|entries)\b|verdict|\bsupplied\b|preprint|published version|\bby hand\b", re.I)
+UNUSED = re.compile(r"\bno (retained |surviving )?(claim|entry)\b|\b(not|neither|none)( is| are)? used (by|in|here)|claims? (do|does|here do|here does) not (use|rest|depend)"
+                    r"|(do|does)(n't| not) (affect|change|touch|rest on|use)\b.{0,30}\b(claims?|entry)|\bclaims? uses? (neither|the other)|author list|\bcitation\b", re.I)
+
+
+def page_note(note: str) -> str:
+    """The part of a reader's note that is about the article and bears on its claims, or ''."""
+    if UNUSED.search(note):
+        return ""
+    keep = [x for x in re.split(r"(?<=[.;]) +(?=[A-Z])", note) if not OURS.search(x)]
+    text = " ".join(keep).strip()
+    return text if len(text) >= 60 else ""
 
 
 def verdicts(d: Path, index: list):
@@ -237,12 +261,10 @@ def cmd_apply(args):
                     continue
                 f.write(json.dumps({"source": study["id"], "note": note, "by": BY,
                                     "at": datetime.date.today().isoformat()}, ensure_ascii=False) + "\n")
-                # what is said about our copy or our page, not about the article, stays in the record only
-                about = " ".join(x for x in re.split(r"(?<=[.;]) +(?=[A-Z])", note) if not re.search(
-                    r"abstract only|not retracted|wiki|citation|editor and reviewers|appl(y|ying) (the |this |each )?edit", x, re.I))
-                if not about.strip():
+                about = page_note(note)
+                if not about:
                     continue
-                line = "Problems in the article itself, found on checking this page against it: " + about.strip()
+                line = "Problems in the article itself, found on checking this page against it: " + about
                 for slug in study["claims"]:
                     p = ROOT / "claims" / f"{slug}.md"
                     if slug in remove or not p.exists():

@@ -45,6 +45,6 @@ Authors' interpretation of the field study and interview data, reported in the r
 
 
 ## Related Claims
-- [Learners in immersive media environments tend to treat pedagogical agents as real people, relying primarily on biologically primary communication patterns](casa-primary-communication-immersive-agents.md) — a broader claim this one bears on
+- [Learners in immersive media environments are expected to treat pedagogical agents much like real people, relying mainly on biologically primary communication such as speech and gesture](casa-primary-communication-immersive-agents.md) — a broader claim this one bears on
 - [Students perceived AIvaluate assessments as reducing social pressure and offering flexible pacing and ease of use, but noted technical challenges and lack of dynamic human interaction](aivaluate-thematic-advantages-and-limitations.md) — related
 - [A guided posthumanist writing experiment showed a student internalizing a posthumanist ontology, yet her evaluative criteria remained human-centric](asuka-posthumanist-experiment-human-centric-evaluation.md) — related

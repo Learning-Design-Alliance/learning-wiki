@@ -1,7 +1,7 @@
 ---
 type: claim
-title: AI tools positively affected student engagement and enabled real-time lesson adjustments based on student feedback
-description: AI tools positively affected student engagement and enabled real-time lesson adjustments based on student feedback
+title: "Teachers trying AI tools reported that students were more engaged and that student feedback let them adjust lessons in real time"
+description: "Teachers trying AI tools reported that students were more engaged and that student feedback let them adjust lessons in real time"
 id: ai-tools-boost-engagement-real-time-adjustment
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.1007/s11423-026-10602-5"
     title: "Gretchen Geng · Junyu Chen. (2026). An empirical longitudinal study of AI integration in transforming teachers' pedagogical content knowledge: insights from language educators in rural China. Education Tech Research Dev. https://doi.org/10.1007/s11423-026-10602-5"
     author: Gretchen Geng · Junyu Chen
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: "?"
 ---
 
-# AI tools positively affected student engagement and enabled real-time lesson adjustments based on student feedback
+# Teachers trying AI tools reported that students were more engaged and that student feedback let them adjust lessons in real time
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · qualitative `r?` · `q2`
+> **Evidence** · 1 study · qualitative `r?` · `q1`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Teachers reported students were more engaged and better able to connect new knowledge with existing knowledge, especially when using video content, with student feedback incorporated into real-time lesson adjustments. [→ Gretchen Geng · Junyu Chen 2026](#gretchen-geng-junyu-chen-2026)
+`q1 i?` Teachers reported students were more engaged and better able to connect new knowledge with existing knowledge, especially when using video content, with student feedback incorporated into real-time lesson adjustments. [→ Gretchen Geng · Junyu Chen 2026](#gretchen-geng-junyu-chen-2026)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Gretchen Geng · Junyu Chen. (2026). An empirical longitudinal study of AI integration in transforming teachers' pedagogical content knowledge: insights from language educators in rural China. Education Tech Research Dev. https://doi.org/10.1007/s11423-026-10602-5
 
-`q2 · i?` · `qualitative · r?`
+`q1 · i?` · `qualitative · r?`
 
-Teacher-reported observations from the 18-week study, drawn from reflections and meeting discussions. The article states "students were more engaged and better able to connect new knowledge with existing knowledge, especially when using video content".
+Observations reported by nine language teachers in one rural Chinese school during an 18-week study without a comparison group; student engagement was not measured. The article states "students were more engaged and better able to connect new knowledge with existing knowledge, especially when using video content".
 
 > "Teachers noted that students were more engaged and better able to connect new knowledge with existing knowledge, especially when using video content."
 

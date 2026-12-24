@@ -47,4 +47,3 @@ SUS questionnaire completed after set tasks by 162 computer systems students at 
 
 ## Related Claims
 - [SUS scores from familiar users were only slightly higher than those from unfamiliar users](familiar-users-rated-codesaya-slightly-higher.md) — possibly the same claim (merge candidate)
-- [The system receives a good average usability rating (SUS 69.7, grade B) but with wide individual variation, which the authors take to suggest UI consistency issues](photon-fusion-sus-good-but-variable-usability.md) — related

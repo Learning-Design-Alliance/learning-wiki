@@ -48,5 +48,5 @@ Test-set evaluation of fine-tuned models on the 69-sample held-out portion of th
 ## Related Claims
 - [SVM and random forest classifiers showed consistent performance in classifying ethnic bias, with F1-scores of 0.71 and 0.70 on the test set](svm-rf-consistent-bias-classification.md) — related
 - [A stacking ensemble of LG, SVM, NB, KNN and XGB achieved the best fine-tuning F1-score (0.88), outperforming individual models such as SVM (0.86)](stacking-ensemble-best-finetuning-f1.md) — related
-- [The fine-tuned BERT model's classification performance is consistent across stereotype-threatened and non-threatened students and other demographic subgroups](bert-consistent-performance-across-student-subgroups.md) — related
+- [A fine-tuned BERT model classified self-affirmation essays about equally well for stereotype-threatened and non-threatened students, by gender, and by free or reduced-price lunch eligibility](bert-consistent-performance-across-student-subgroups.md) — related
 - [On one educational reading dataset, a Text CNN classified texts more accurately than BERT, LSTM, GRU, SVM and Naive Bayes models](text-cnn-vs-bert-lstm-reading-text-classification-accuracy.md) — related

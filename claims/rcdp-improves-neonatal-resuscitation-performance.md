@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Rapid cycle deliberate practice improves neonatal resuscitation performance and confidence compared with standard training
-description: Rapid cycle deliberate practice improves neonatal resuscitation performance and confidence compared with standard training
+title: "In studies cited by a review of neonatal intubation training, residents taught with rapid cycle deliberate practice performed better in neonatal resuscitation than a control group and reported greater confidence"
+description: "In studies cited by a review of neonatal intubation training, residents taught with rapid cycle deliberate practice performed better in neonatal resuscitation than a control group and reported greater confidence"
 id: rcdp-improves-neonatal-resuscitation-performance
 status: review
 generated:
@@ -28,15 +28,15 @@ sources:
     rigour: 2
 ---
 
-# Rapid cycle deliberate practice improves neonatal resuscitation performance and confidence compared with standard training
+# In studies cited by a review of neonatal intubation training, residents taught with rapid cycle deliberate practice performed better in neonatal resuscitation than a control group and reported greater confidence
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · design `r1`–`r2` · `q2`–`q3`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Residents in the RCDP group outperformed controls on overall neonatal resuscitation performance (65% vs 87%, p = 0.004) and positive-pressure ventilation (63% vs 88%, p = 0.006). [→ Agrawal 2026](#agrawal-2026)
-`q3 i?` An ILCOR-commissioned systematic review found RCDP shortened time to defibrillation and epinephrine administration versus controls. [→ Agrawal 2026 (2)](#agrawal-2026-2)
+`q2 i?` Residents in the RCDP group outperformed controls on overall neonatal resuscitation performance (87% vs 65%, p = 0.004) and positive-pressure ventilation (88% vs 63%, p = 0.006). [→ Agrawal 2026](#agrawal-2026)
+`q3 i?` An ILCOR-commissioned systematic review of resuscitation training found shorter times to defibrillation and epinephrine administration with RCDP than in controls; this finding was not reported as specific to neonatal care. [→ Agrawal 2026 (2)](#agrawal-2026-2)
 
 ## Evidence
 
@@ -46,7 +46,7 @@ Agrawal, S., Rakshasbhuvankar, A., Rath, C., Brown, J. A., McEvoy, P. M., Rao, S
 
 `q2 · i?` · `design · r1`
 
-Study reported by the review comparing resident medical officers trained with RCDP — rapid cycling between deliberate practice and real-time feedback until mastery — against controls on neonatal resuscitation performance. The RCDP group "performed better than the control group for overall neonatal resuscitation performance (65% vs 87%, p = 0.004)"; no effect size is printed.
+Study reported by the review comparing resident medical officers trained with RCDP — rapid cycling between deliberate practice and real-time feedback until mastery — against controls on neonatal resuscitation performance. The RCDP group "performed better than the control group for overall neonatal resuscitation performance (65% vs 87%, p = 0.004)"; the review prints the control figure first, and gives no effect size and no account of how residents were assigned.
 
 > "A recent study found that resident medical officers in the RCDP group performed better than the control group for overall neonatal resuscitation performance (65% vs 87%, p = 0.004), administering positive-pressure ventilation (63% vs 88%, p = 0.006)"
 

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Integrating the IDSA into an existing learning management system limited usability, as the platform predefined frontend structure and navigation
-description: Integrating the IDSA into an existing learning management system limited usability, as the platform predefined frontend structure and navigation
+title: "Integrating a digital study assistant into an existing learning management system limited its usability, its developers report, because the platform partly predefined the frontend structure and navigation"
+description: "Integrating a digital study assistant into an existing learning management system limited its usability, its developers report, because the platform partly predefined the frontend structure and navigation"
 id: idsa-lms-integration-usability-tradeoff
 status: review
 generated:
@@ -9,26 +9,25 @@ generated:
   at: 2026-10-29
 evidence_strength: moderate
 newest_evidence: 2023
-source_checked: 2026-12-04
 sources:
   - id: karrenbauer-2023
     resource: "https://doi.org/10.1007/s11423-023-10255-8"
     title: "Karrenbauer, C., Brauner, T., König, C. M., & Breitner, M. H. (2023). Design, development, and evaluation of an individual digital study assistant for higher education students. Education Tech Research Dev. https://doi.org/10.1007/s11423-023-10255-8"
     author: "Karrenbauer, C., Brauner, T., König, C. M., & Breitner, M. H."
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 3
 ---
 
-# Integrating the IDSA into an existing learning management system limited usability, as the platform predefined frontend structure and navigation
+# Integrating a digital study assistant into an existing learning management system limited its usability, its developers report, because the platform partly predefined the frontend structure and navigation
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r3` · `q2`
-> **Currency** · newest study 2023 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person
+> **Evidence** · 1 study · design `r3` · `q1`
+> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Although LMS integration offered advantages (free access, awareness, no extra registration), the LMS partly predefined the frontend structure and navigation, limiting IDSA usability and user-friendliness. [→ Karrenbauer 2023](#karrenbauer-2023)
+`q1 i?` In the developers' account, although LMS integration offered advantages (free access, awareness, no extra registration), the LMS partly predefined the frontend structure and navigation, limiting the usability and user-friendliness of the individual digital study assistant (IDSA). [→ Karrenbauer 2023](#karrenbauer-2023)
 
 ## Evidence
 
@@ -36,9 +35,9 @@ sources:
 
 Karrenbauer, C., Brauner, T., König, C. M., & Breitner, M. H. (2023). Design, development, and evaluation of an individual digital study assistant for higher education students. Education Tech Research Dev. https://doi.org/10.1007/s11423-023-10255-8
 
-`q2 · i?` · `design · r3`
+`q1 · i?` · `design · r3`
 
-Authors' reflection on shortcomings observed during the ADR-guided development and field evaluation. The article reports that "the learning management system partly predefined the frontend structure and navigation, precluding frequent change", and that users found the visual design of the LMS interface unappealing and tedious (M = 3.08, SD 1.58).
+Authors' reflection on shortcomings observed during the ADR-guided development and field evaluation. The article reports that "the learning management system partly predefined the frontend structure and navigation, precluding frequent change", and links this to students' low rating of the prototype's design (M = 3.08, SD 1.58 on a 5-point scale). No version outside the LMS was compared.
 
 > "Therefore, IDSA usability and user-friendliness are limited by the learning management system, or in the case of a campus management system integration, by the campus management system."
 

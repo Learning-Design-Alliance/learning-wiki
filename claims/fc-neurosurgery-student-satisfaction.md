@@ -66,7 +66,7 @@ Free-response survey items coded by the authors: 37% identified video lessons as
 ## Related Claims
 - [Preclinical medical students responded positively to case-based flipped learning with illness script worksheets, rating it effective for clinical reasoning development](preclinical-students-positive-response-flipped-clinical-reasoning.md) — related
 - [Flipped-group students perceived the approach positively for class preparation and confidence, though some remained unsure about preferring pre-recorded over live lectures](flipped-learning-positive-perceptions-haematology.md) — related
-- [About two thirds of surveyed students preferred the flipped classroom approach over conventional teaching](flipped-classroom-two-thirds-preference-physiotherapy.md) — related
+- [About two thirds of surveyed physiotherapy students preferred a flipped classroom course over conventional teaching](flipped-classroom-two-thirds-preference-physiotherapy.md) — related
 - [Students most often explained learning from seminars by comparing and discussing answers with peers, applying knowledge to pathophysiology cases, and being stimulated to prepare](student-explanations-learning-from-seminars.md) — related
 - [Participants report high satisfaction with video-based peer review, valuing learning from other surgeons' techniques and identifying areas for improvement](video-review-participant-satisfaction.md) — related
 - [Students valued the teacher's lecture on key points and question-and-answer sessions above peer discussion in the flipped classroom](teacher-lecture-qa-rated-above-peer-discussion.md) — related

@@ -43,7 +43,7 @@ The authors recommend specific refinements to improve HBOPPPS efficiency while r
 - [Students taught with the fully developed HBOPPPS hybrid model earned significantly higher final examination total scores than students taught with offline BOPPPS or the immature hybrid model](../claims/hboppps-higher-final-exam-total-scores.md) [+W]
 - [The HBOPPPS cohort had a significantly higher rate of excellence and a significantly lower rate of poor or failure scores than the other two cohorts](../claims/hboppps-score-distribution-excellence-failure.md) [+W]
 - [Most students in the HBOPPPS cohort were satisfied, perceived improved learning ability, and preferred HBOPPPS over offline or online-only teaching](../claims/hboppps-student-satisfaction-and-preference.md) [+W]
-- [HBOPPPS raised subjective-question scores significantly, but objective-question scores did not improve over offline BOPPPS](../claims/hboppps-subjective-not-objective-score-gains.md) [~W]
+- [Medical students taught physiology with hybrid online and offline BOPPPS scored higher on essay questions than an earlier cohort taught offline BOPPPS, but not on objective questions](../claims/hboppps-subjective-not-objective-score-gains.md) [~W]
 - [Students' online activity score on the mobile app showed a weak but significantly positive correlation with their final examination score](../claims/online-score-weak-positive-correlation-final-exam.md) [+W]
 - [In one nonrandomised study, students in a BOPPPS-based blended class had significantly higher overall course scores than students in a traditional lecture-based class](../claims/boppps-higher-overall-course-scores.md) [+M]
 

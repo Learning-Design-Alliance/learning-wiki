@@ -46,6 +46,6 @@ Analysis of the recall question subset (7 pre-test and 7 post-test questions) fo
 
 ## Related Claims
 - [VR, desktop simulation, and hands-on activities produced no significant differences in immediate post-test learning about Moon phases](no-learning-difference-vr-desktop-hands-on-moon-phases.md) — related
-- [Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (d = -0.10 across 9 tests)](immersion-principle-no-vr-benefit.md) — a broader claim this one bears on
+- [Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (effect size -0.10 across 9 tests)](immersion-principle-no-vr-benefit.md) — a broader claim this one bears on
 - [VR serious game students achieve significantly better visual recognition of computer components than the webcam lecture group, on questions using images different from the game's computer cage](vr-better-visual-recognition-components.md) — related
 - [VR serious game students show significantly better delayed post-test academic performance than the webcam lecture group; the desktop group does not differ significantly from the lecture group](vr-game-better-posttest-than-lecture.md) — related

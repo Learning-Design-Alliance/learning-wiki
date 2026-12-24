@@ -51,7 +51,7 @@ Descriptive quartile comparison from the Joint Problem Solving scale summary, wh
 - [Instructional leadership ratings are high even in bottom-quartile Chicago high schools: 85 percent of top-quartile teachers give strong or very strong ratings, and half of bottom-quartile teachers do so as well](instructional-leadership-high-ratings-both-quartiles-1997.md) — related
 - [Teacher-reported trust and influence vary sharply between top- and bottom-quartile schools on leadership measures](teacher-trust-influence-quartile-differences.md) — related
 - [Teacher-principal trust is far more prevalent in top-quartile schools than bottom-quartile schools](teacher-principal-trust-top-vs-bottom-quartile.md) — related
-- [Teacher-parent interaction and trust are lower in bottom-quartile schools, and even top-rated schools show limited very strong trust](teacher-parent-interaction-trust-differences.md) — related
+- [In Chicago's lowest-rated schools for teacher-parent trust, two-thirds of teachers report minimal or no trust, and even in the highest-rated schools only 27 percent report very strong trust](teacher-parent-interaction-trust-differences.md) — related
 - [Teachers rate principal instructional leadership highly even in many bottom-quartile schools](principal-instructional-leadership-ratings-distribution.md) — related
 - [More than half of teachers in bottom-quartile schools describe little or no program coherence](program-coherence-bottom-quartile-little-or-none.md) — related
 - [Two-thirds of teachers in bottom-quartile schools describe no or minimal teacher-parent trust](teacher-parent-trust-bottom-quartile-low.md) — related

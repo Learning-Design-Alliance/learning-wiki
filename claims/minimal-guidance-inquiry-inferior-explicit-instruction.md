@@ -32,7 +32,7 @@ sources:
     title: "Singaravelu, G. (2012). Discovery Learning Strategies in English. i-manager's Journal of English Language Teaching, Vol. 2 No. 1, January - March 2012. https://eric.ed.gov/?id=EJ1070208"
     author: Singaravelu, G.
     q: 2
-    i: "?"
+    i: 1
     kind: causal
     rigour: 1
 ---
@@ -47,7 +47,7 @@ sources:
 
 `q2 i1` The review reports, citing Alfieri et al. (2011), that inquiry with minimal or no guidance is less effective than explicit instruction (d = -0.38), whereas guided inquiry outperforms expository teaching of the same content (d = 0.30). [→ Lazonder 2016](#lazonder-2016)
 
-`q2 i1` The article reports, citing Alfieri, Brooks, Aldrich and Tenenbaum, that random effects analyses of 580 comparisons favored explicit instruction over unassisted discovery, while 360 comparisons favored enhanced discovery learning over other forms of instruction (d = 0.30). [→ Singaravelu 2012](#singaravelu-2012)
+`q2 i1` The article reports, citing Alfieri, Brooks, Aldrich and Tenenbaum, that random effects analyses of 580 comparisons favored explicit instruction over unassisted discovery under most conditions (d = -0.38), while 360 comparisons favored enhanced discovery learning over other forms of instruction (d = 0.30). [→ Singaravelu 2012](#singaravelu-2012)
 
 ## Evidence
 
@@ -75,15 +75,14 @@ The article reports this second-hand from Alfieri et al.'s meta-analysis, citing
 
 Singaravelu, G. (2012). Discovery Learning Strategies in English. i-manager's Journal of English Language Teaching, Vol. 2 No. 1, January - March 2012. https://eric.ed.gov/?id=EJ1070208
 
-`q2 · i?` · `causal · r1`
+`q2 · i1` · `causal · r1`
 
 The article attributes to the same meta-analysis the finding that explicit instruction was favorable compared with unassisted discovery under most conditions, and concludes that 'unassisted discovery does not benefit learners, whereas feedback, worked examples support the Discovery learning'.
 
 > "Random effects analyses of 580 comparisons revealed that outcomes were favorable for explicit instruction when compared with unassisted discovery under most conditions"
 
 ## Discussion
-
-
+Problems in the article itself, found on checking this page against it: The article only repeats another paper's abstract for this finding (Alfieri et al., 2011, Journal of Educational Psychology 103(1), 1-18); its own experiment does not test it.
 
 ## Related Claims
 

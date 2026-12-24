@@ -50,4 +50,4 @@ Linear regression analysis in the quasi-experiment found a high correlation for 
 
 ## Related Claims
 - [The writing domain influenced the level of increased conceptual understanding](writing-domain-influences-conceptual-gains.md) — related
-- [Writing teaching materials for secondary students produced larger conceptual-mastery gains than writing a paper for the lecturer in modern physics](teaching-material-writing-larger-conceptual-gains.md) — related
+- [Pre-service physics teachers who wrote teaching materials for secondary students gained more in modern physics concept mastery than physics students who wrote a paper for the lecturer](teaching-material-writing-larger-conceptual-gains.md) — related

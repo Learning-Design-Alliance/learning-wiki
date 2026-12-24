@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Students exposed to the social and emotional learning curriculum had higher grades than other students across the four semesters following the completion of the seminar
-description: Students exposed to the social and emotional learning curriculum had higher grades than other students across the four semesters following the completion of the seminar
+title: "Students who chose freshman seminars with a social and emotional learning curriculum had higher grades than students in other freshman seminars across the four semesters after the seminar"
+description: "Students who chose freshman seminars with a social and emotional learning curriculum had higher grades than students in other freshman seminars across the four semesters after the seminar"
 id: sel-seminar-higher-gpa-four-semesters
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Students exposed to the social and emotional learning curriculum had higher grades than other students across the four semesters following the completion of the seminar
+# Students who chose freshman seminars with a social and emotional learning curriculum had higher grades than students in other freshman seminars across the four semesters after the seminar
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
@@ -37,12 +37,12 @@ Ning Wang, Stephen C. Wilhite, Jeannette Wyatt, Thomas Young, Geraldine Bloemker
 
 `q2 · i?` · `causal · r2`
 
-Quasi-experimental GPA comparison of students from the social and emotional seminars with students from the other freshman seminars, 'while controlling for other predictors of academic success.' Students exposed to the curriculum 'had higher grades than other students across the four semesters following the completion of the seminar.'
+Students chose their own seminars. The study compares the cumulative GPAs of the 2008 cohort (27 students from the social and emotional seminars and 23 from comparison seminars at first, 20 and 15 by the last semester), 'while controlling for other predictors of academic success.' Students exposed to the curriculum 'had higher grades than other students across the four semesters following the completion of the seminar.'
 
 > "The results indicate that students exposed to the social and emotional learning curriculum had higher grades than other students across the four semesters following the completion of the seminar."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The ANCOVA F tests are printed with 4 numerator degrees of freedom (e.g. F(4, 39) = 9.742), which is the whole model (three covariates plus group) and not the two-group contrast, so the group difference's own significance is not shown.
 
 ## Related Claims
 - [Exposure to a social and emotional learning curriculum during the first semester at college may contribute to the development of social and emotional competence in students](sel-seminar-competence-growth-freshmen.md) — related

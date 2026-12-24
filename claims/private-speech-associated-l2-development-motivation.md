@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Second language learners' private speech is associated with L2 development and motivation to learn the language"
-description: "Second language learners' private speech is associated with L2 development and motivation to learn the language"
+title: "University language students who were interested in learning the language reported frequent private speech in it, while those meeting a requirement reported little"
+description: "University language students who were interested in learning the language reported frequent private speech in it, while those meeting a requirement reported little"
 id: private-speech-associated-l2-development-motivation
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# Second language learners' private speech is associated with L2 development and motivation to learn the language
+# University language students who were interested in learning the language reported frequent private speech in it, while those meeting a requirement reported little
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r1` · `q2`
@@ -38,7 +38,7 @@ Karimi-Aghdam, S., & Lantolf, J. P. (2020). Dialectical Emergence of Language an
 
 `q2 · i?` · `associational · r1`
 
-Lantolf describes a small-scale self-report study of language students at an American university, contrasting requirement-enrolled students with interested students. The former "did not produce much in the way of PS" while the latter frequently produced L2 private speech, even outside class. No effect size is printed.
+Lantolf describes a small-scale self-report study of language students at an American university, contrasting requirement-enrolled students with interested students. The former "did not produce much in the way of PS" while the latter frequently produced L2 private speech, even outside class. Lantolf says there seems to be a relationship between private speech and language development, but gives no development result. No sample size or effect size is printed.
 
 > "When we investigated language students at an American university, we found that those who were enrolled in class in order to fulfill a language requirement reported that they did not produce much in the way of PS, while those students who said that they were interested in learning the language reported that they frequently produced L2 PS"
 

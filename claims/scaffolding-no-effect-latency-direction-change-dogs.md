@@ -45,4 +45,3 @@ Exploratory Bayesian independent t-tests in the same experiment, controlling for
 
 
 ## Related Claims
-- [Scaffolding behaviour (pointing or demonstration) did not reduce dogs' perseveration errors in an A-not-B detour task](dogs-insensitive-scaffolding-a-not-b.md) — related

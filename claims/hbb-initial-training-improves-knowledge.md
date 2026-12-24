@@ -15,7 +15,7 @@ sources:
     resource: "https://doi.org/10.1186/s12884-016-1141-3"
     title: "Bang Akash; Patel Archana; Bellad Roopa; Gisore Peter; Goudar Shivaprasad S.; Esamai Fabian; Liechty Edward A.; Meleth Sreelatha; Goco Norman; Niermeyer Susan; Keenan William; Kamath-Rayne Beena D.; Little George A.; Clarke Susan B.; Flanagan Victoria A.; Bucher Sherri; Jain Manish; Mujawar Nilofer; Jain Vinita; Rukunga Janet; Mahantshetti Niranjana; Dhaded Sangappa; Bhandankar Manisha; McClure Elizabeth M.; Carlo Waldemar A.; Wright Linda L.; Hibberd Patricia L. (2016). Helping Babies Breathe (HBB) training: What happens to knowledge and skills over time?. BMC Pregnancy and Childbirth. https://doi.org/10.1186/s12884-016-1141-3"
     author: Bang Akash; Patel Archana; Bellad Roopa; Gisore Peter; Goudar Shivaprasad S.; Esamai Fabian; Liechty Edward A.; Meleth Sreelatha; Goco Norman; Niermeyer Susan; Keenan William; Kamath-Rayne Beena D.; Little George A.; Clarke Susan B.; Flanagan Victoria A.; Bucher Sherri; Jain Manish; Mujawar Nilofer; Jain Vinita; Rukunga Janet; Mahantshetti Niranjana; Dhaded Sangappa; Bhandankar Manisha; McClure Elizabeth M.; Carlo Waldemar A.; Wright Linda L.; Hibberd Patricia L.
-    q: 3
+    q: 1
     i: "?"
     kind: causal
     rigour: 1
@@ -24,11 +24,11 @@ sources:
 # Birth attendants' resuscitation knowledge test pass rates rose from 74% before to 99% after initial HBB training in a single-group pre-post study
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q3`
+> **Evidence** · 1 study · causal `r1` · `q1`
 > **Currency** · newest study 2016 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q3 i?` After initial HBB training, 99% of trainees passed the knowledge test compared to 74% before training (p < 0.0001). [→ Bang Akash; Patel Archana; Bellad Roopa; Gisore Peter; Goudar Shivaprasad S.; Esamai Fabian; Liechty Edward A.; Meleth Sreelatha; Goco Norman; Niermeyer Susan; Keenan William; Kamath-Rayne Beena D.; Little George A.; Clarke Susan B.; Flanagan Victoria A.; Bucher Sherri; Jain Manish; Mujawar Nilofer; Jain Vinita; Rukunga Janet; Mahantshetti Niranjana; Dhaded Sangappa; Bhandankar Manisha; McClure Elizabeth M.; Carlo Waldemar A.; Wright Linda L.; Hibberd Patricia L 2016](#bang-akash-patel-archana-bellad-roopa-gisore-peter-goudar-shivaprasad-s-esamai-fabian-liechty-edward-a-meleth-sreelatha-goco-norman-niermeyer-susan-keenan-william-kamath-rayne-beena-d-little-george-a-clarke-susan-b-flanagan-victoria-a-bucher-sherri-jain-manish-mujawar-nilofer-jain-vinita-rukunga-janet-mahantshetti-niranjana-dhaded-sangappa-bhandankar-manisha-mcclure-elizabeth-m-carlo-waldemar-a-wright-linda-l-hibberd-patricia-l-2016)
+`q1 i?` After initial HBB training, 99% of trainees passed the knowledge test compared to 74% before training (p < 0.0001). [→ Bang Akash; Patel Archana; Bellad Roopa; Gisore Peter; Goudar Shivaprasad S.; Esamai Fabian; Liechty Edward A.; Meleth Sreelatha; Goco Norman; Niermeyer Susan; Keenan William; Kamath-Rayne Beena D.; Little George A.; Clarke Susan B.; Flanagan Victoria A.; Bucher Sherri; Jain Manish; Mujawar Nilofer; Jain Vinita; Rukunga Janet; Mahantshetti Niranjana; Dhaded Sangappa; Bhandankar Manisha; McClure Elizabeth M.; Carlo Waldemar A.; Wright Linda L.; Hibberd Patricia L 2016](#bang-akash-patel-archana-bellad-roopa-gisore-peter-goudar-shivaprasad-s-esamai-fabian-liechty-edward-a-meleth-sreelatha-goco-norman-niermeyer-susan-keenan-william-kamath-rayne-beena-d-little-george-a-clarke-susan-b-flanagan-victoria-a-bucher-sherri-jain-manish-mujawar-nilofer-jain-vinita-rukunga-janet-mahantshetti-niranjana-dhaded-sangappa-bhandankar-manisha-mcclure-elizabeth-m-carlo-waldemar-a-wright-linda-l-hibberd-patricia-l-2016)
 
 ## Evidence
 
@@ -36,7 +36,7 @@ sources:
 
 Bang Akash; Patel Archana; Bellad Roopa; Gisore Peter; Goudar Shivaprasad S.; Esamai Fabian; Liechty Edward A.; Meleth Sreelatha; Goco Norman; Niermeyer Susan; Keenan William; Kamath-Rayne Beena D.; Little George A.; Clarke Susan B.; Flanagan Victoria A.; Bucher Sherri; Jain Manish; Mujawar Nilofer; Jain Vinita; Rukunga Janet; Mahantshetti Niranjana; Dhaded Sangappa; Bhandankar Manisha; McClure Elizabeth M.; Carlo Waldemar A.; Wright Linda L.; Hibberd Patricia L. (2016). Helping Babies Breathe (HBB) training: What happens to knowledge and skills over time?. BMC Pregnancy and Childbirth. https://doi.org/10.1186/s12884-016-1141-3
 
-`q3 · i?` · `causal · r1`
+`q1 · i?` · `causal · r1`
 
 Pre-post assessment of 835 active birth attendants using the standard 17-item HBB Knowledge Check (pass = 14/17 correct) before and after three-day facility training. The article reports the pass rate rose from "74% who passed it pre-training" to 99% post-training, p < 0.0001; no effect size is printed.
 

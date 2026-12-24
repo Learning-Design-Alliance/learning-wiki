@@ -19,7 +19,7 @@ sources:
 # Training a Multicultural Workforce
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 2 claims (2 for) · 2 studies (1 qualitative, 1 design), `q1`–`q2` · 0 of 2 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 2 studies (1 qualitative, 1 design), `q1` · 0 of 2 report an effect size · 2 claims rest on one study
 
 ## Description
 A 30-hour, six-module supervisor-training curriculum developed by Dyer for ESL-qualified instructors to help Australian workplace supervisors manage and train a multicultural workforce, including refugees and immigrants from non-English-speaking backgrounds.

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Frequent simulation repetition lowers 24-hour sympathetic activity on simulation days: group × time interaction in LF/HF ratio favoring the 9-session group"
-description: "Frequent simulation repetition lowers 24-hour sympathetic activity on simulation days: group × time interaction in LF/HF ratio favoring the 9-session group"
+title: "Emergency staff randomised to nine simulations in a year had a lower 24-hour LF/HF ratio, a heart-rate-variability marker of stress, at the later sessions than staff given three, while heart rate did not differ"
+description: "Emergency staff randomised to nine simulations in a year had a lower 24-hour LF/HF ratio, a heart-rate-variability marker of stress, at the later sessions than staff given three, while heart rate did not differ"
 id: repeated-simulation-lowers-24h-sympathetic-activity
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Frequent simulation repetition lowers 24-hour sympathetic activity on simulation days: group × time interaction in LF/HF ratio favoring the 9-session group
+# Emergency staff randomised to nine simulations in a year had a lower 24-hour LF/HF ratio, a heart-rate-variability marker of stress, at the later sessions than staff given three, while heart rate did not differ
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium
@@ -38,12 +38,12 @@ Ghazali Daniel Aiham, Breque Cyril, Sosner Philippe, Lesbordes Mathieu, Chavagna
 
 `q3 · i2` · `causal · r2`
 
-24-hour Holter RM-ANOVA comparing the 9-session experimental group (n = 24) and 3-session control group (n = 24) across the three common sessions. The article reports the interaction "in diurnal period (p = 0.04, g = 0.61) and in nocturnal period (p = 0.01, g = 0.82)" and states "LF/HF ratio was higher in the control group for the intermediate and final sessions."
+24-hour Holter RM-ANOVA comparing the 9-session experimental group (n = 24) and 3-session control group (n = 24) across the three common sessions. The article reports the interaction "in diurnal period (p = 0.04, g = 0.61) and in nocturnal period (p = 0.01, g = 0.82)" and states "LF/HF ratio was higher in the control group for the intermediate and final sessions." There was no significant difference between the groups in 24-hour heart rate, or in heart rate or LF/HF ratio during the simulation sessions themselves, and the authors caution that the LF/HF ratio does not always reflect sympathetic activity.
 
 > "There existed an interaction between group and time in LF/HF ratio evolution between initial and intermediate sessions, and also between intermediate and final sessions in diurnal period (p = 0.04, g = 0.61) and in nocturnal period (p = 0.01, g = 0.82)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The printed Hedges g values (0.61 diurnal, 0.82 nocturnal) are larger than the final-session means and SDs in Table 2 give (about 0.37 and 0.31); the article says g is for the "mean difference evolution" without showing the calculation. They are left as printed.
 
 ## Related Claims
 - [No between-group difference in heart rate or heart rate variability during the simulation sessions themselves across the year](no-group-difference-stress-during-simulation.md) — related

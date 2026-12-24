@@ -47,5 +47,5 @@ Problems in the article itself, found on checking this page against it: Dispersi
 
 ## Related Claims
 - [Step-level OSCE checklist performance is similar between video and simulation groups after Bonferroni correction](bls-osce-step-level-no-group-differences.md) — related
-- [LEEP scores improved over five attempts on both simulators, but only the in-house simulator retained statistically significant pairwise gains after correction](leep-learning-progression-in-house-only-significant-pairwise.md) — related
+- [Novices' excision scores improved steadily over five attempts on an in-house 3D-printed simulator, while early gains on a commercial simulator were not sustained](leep-learning-progression-in-house-only-significant-pairwise.md) — related
 - [Checklist scores for faculty participants' MCQs were higher at each successive step of a six-month development program, in a one-group comparison](mcq-quality-increased-across-fdp-steps.md) — a broader claim this one bears on

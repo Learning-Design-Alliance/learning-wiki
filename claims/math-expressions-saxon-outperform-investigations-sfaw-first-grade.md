@@ -28,7 +28,7 @@ sources:
 > **Currency** · newest study 2009 · checked against its sources 2026-10-15 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q3 i?` In a multischool experimental study of first graders (the summary read does not say how schools were assigned), schools assigned to Math Expressions and Saxon Math achieved significantly higher math achievement than schools assigned to Investigations in Number, Data, and Space and Scott Foresman-Addison Wesley Mathematics. [→ Agodini 2009](#agodini-2009)
+`q3 i?` In a study of first graders in 39 schools, randomly assigned within districts to one of four curricula, schools assigned to Math Expressions and Saxon Math achieved significantly higher math achievement than schools assigned to Investigations in Number, Data, and Space and Scott Foresman-Addison Wesley Mathematics. [→ Agodini 2009](#agodini-2009)
 
 ## Evidence
 
@@ -38,7 +38,7 @@ Agodini, R., Harris, B., Atkins-Burnett, S., Heaviside, S., Novak, T., & Murphy,
 
 `q3 · i?` · `causal · r?`
 
-Findings from the first cohort of a large-scale federal experimental study of four early math programs, based on 39 schools that began participation in the 2006-2007 school year. The report states "achievement was significantly higher in schools assigned to Math Expressions and Saxon Math" than in the two comparison curricula; no effect size is printed on this page.
+Findings from the first cohort of a large-scale federal experimental study of four early math programs, based on 39 schools in four districts that began participation in the 2006-2007 school year. Schools were randomly assigned within each district to one of the four curricula, and 1,309 students were tested at the start and end of the year. The report states "achievement was significantly higher in schools assigned to Math Expressions and Saxon Math" than in the two comparison curricula; no effect size is printed on this page.
 
 > "Researchers found that achievement was significantly higher in schools assigned to Math Expressions and Saxon Math than in schools assigned to Investigations in Number, Data, and Space and Scott Foresman-Addison Wesley Mathematics."
 

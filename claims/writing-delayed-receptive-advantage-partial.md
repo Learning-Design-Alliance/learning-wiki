@@ -48,7 +48,7 @@ Tukey post hoc results on the delayed receptive post-test in the five-group expe
 - [Vocabulary](../learner-variables/vocabulary.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [All output vocabulary tasks are more effective than a no-focus control task for EFL learners' receptive and productive vocabulary knowledge](output-tasks-beat-control-vocabulary-efl.md) — a broader claim this one bears on
+- [EFL learners given any of four output vocabulary tasks scored higher on receptive vocabulary than a control class; for productive vocabulary the printed comparisons show this only for sentence writing](output-tasks-beat-control-vocabulary-efl.md) — a broader claim this one bears on
 - [Task type has a statistically significant main effect on both receptive and productive vocabulary test scores](task-type-main-effect-receptive-productive.md) — related
 - [Vocabulary knowledge declined significantly over one week for all tasks except meaning, and the blank-filling task's advantage proved subject to diminution](time-effect-vocabulary-decline-task-b-diminution.md) — related
 - [The writing task, with the highest involvement load, yields the best immediate and delayed productive vocabulary learning among the compared tasks](writing-task-highest-involvement-best-productive.md) — related

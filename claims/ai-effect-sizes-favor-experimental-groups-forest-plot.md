@@ -64,7 +64,7 @@ Same forest plot inspection of individual studies; effect sizes ranged from a mi
 
 
 ## Related Claims
-- [An adaptive AI-based STEM instructional program produced statistically significant differences favoring the experimental group across all deep learning dimensions in sixth-grade science](adaptive-ai-stem-deep-learning-gains-sixth-grade.md) — a narrower finding that bears on this claim
+- [Sixth-grade girls in one class using an adaptive AI-based STEM program scored higher on a deep learning test than a class taught traditionally, though with one class per condition the program cannot be separated from class differences](adaptive-ai-stem-deep-learning-gains-sixth-grade.md) — a narrower finding that bears on this claim
 - [Posttest creativity scores differed between the experimental and control groups in favor of the experimental group, though the text and Table 6 print conflicting statistics](ayturk-posttest-group-difference.md) — a narrower finding that bears on this claim
 - [Posttest scores favored the experimental group on fine motor, gross motor, social development, language development, cognitive development and self-care skills](muecip-posttest-favors-experimental.md) — a narrower finding that bears on this claim
 - [Posttest self-ratings favored a gamified virtual dance group on information literacy, digital content creation and problem resolution, but not communication or digital security](gamified-dance-digital-competence-dimensions-mixed-effects.md) — a narrower finding that bears on this claim

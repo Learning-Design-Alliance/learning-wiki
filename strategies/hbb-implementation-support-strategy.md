@@ -48,7 +48,7 @@ The article proposes a bundle of implementation supports for HBB in low-resource
 - [Knowledge gaps in perinatal care persist despite HBB training, and midwives report a need for recurrent and more comprehensive training](../claims/knowledge-gaps-persist-despite-hbb-training.md) [+W]
 - [A climate of mistrust, blame and lack of management understanding undermines midwives' motivation despite their commitment to patient survival](../claims/mistrust-blame-undermine-midwife-motivation.md) [+W]
 - [High patient volume and inadequate supplies adversely affect midwives' neonatal resuscitation performance and neonatal survival in a low-resource referral hospital](../claims/patient-volume-supplies-hamper-neonatal-resuscitation.md) [+W]
-- [Helping Babies Breathe simulation training was associated with reduced neonatal mortality in LMIC facilities, but skills decayed within 4–6 months without maintenance](../claims/hbb-simulation-reduced-mortality-skill-decay.md) [+M]
+- [Helping Babies Breathe simulation training was associated with reduced neonatal mortality in LMIC facilities, but skill decay was found 4–6 months after training](../claims/hbb-simulation-reduced-mortality-skill-decay.md) [+M]
 - [Frequent brief on-site Helping Babies Breathe simulation training was associated with a significant decrease in 24-hour neonatal mortality in a Tanzanian before–after study](../claims/hbb-simulation-training-reduced-24h-neonatal-mortality.md) [+W]
 
 ## Related Strategies

@@ -48,4 +48,4 @@ Ablation study on SPBench (Table 3) examining the Auxiliary Agent, which decoupl
 ## Related Claims
 - [EasyMED closely matches human standardized patient behavior on SPBench (96.98 vs 97.33), while frontier LLMs show unstable case grounding and disclosure](easymed-matches-human-sp-spubench.md) — related
 - [Chain-of-thought prompting modestly improves case consistency and completeness but reduces controlled disclosure](cot-prompting-reduces-controlled-disclosure.md) — related
-- [Ablating expert-informed structural components lowered LLM-judge scores on all dimensions, with largest drops in challenge quality, intent alignment, and domain grounding](ablation-structural-components-lower-judge-scores.md) — related
+- [Transcripts from a tutoring-agent system without its competency map and ontology constraints scored lower with an LLM judge than transcripts from the full system, most of all on challenge quality, intent alignment and domain grounding](ablation-structural-components-lower-judge-scores.md) — related

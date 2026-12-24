@@ -65,6 +65,6 @@ Correlation of the arm A re-outsourcing ratio with transfer among the same logge
 
 ## Related Claims
 - [Dependent offloading tendency moderates the stage effect: the transfer benefit of having AI draft shrinks with rising tendency and is no longer distinguishable from zero above a tendency score of 3.45](offloading-tendency-moderates-stage-effect.md) — related
-- [Delegating intellectual work to generative AI risks eroding epistemic agency through reduced critical effort and cognitive offloading](genai-delegation-erodes-epistemic-agency.md) — a broader claim this one bears on
+- [Greater trust in generative AI goes with less reported critical-thinking effort, and the authors argue that routine delegation puts epistemic agency at risk](genai-delegation-erodes-epistemic-agency.md) — a broader claim this one bears on
 - [Falsifiable hypothesis: unrestricted AI use on deep-processing tasks will produce a product–process dissociation—higher-rated assignments but lower unaided delayed transfer](h3-product-process-dissociation-hypothesis.md) — related
 - [High dependence on AI correlates with lower critical-thinking performance, mediated by cognitive offloading, and AI tools that minimize cognitive struggle risk weakening critical thinking](ai-cognitive-offloading-lower-critical-thinking.md) — related

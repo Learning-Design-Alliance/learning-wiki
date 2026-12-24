@@ -56,5 +56,5 @@ Qualitative teacher case study and survey responses. One teacher reported "Lower
 - [Peer-assisted learning interventions improve achievement for elementary students](peer-assisted-learning-improves-achievement.md) — a broader claim this one bears on
 - [Variable reciprocity assigns tutor roles for problems a student solved and tutee roles for problems not solved (as proposed by Evans and Moore)](variable-reciprocity-solved-problems-tutor.md) — related
 - [Teachers perceived improved communication between tutoring pairs, with Year 7 students showing more confidence in communication](peer-tutoring-improved-pair-communication.md) — related
-- [Teachers in a 16-week cross-age peer tutoring RCT reported high implementation fidelity and support, with 94% reporting pairs worked well together](teacher-reported-high-fidelity-peer-tutoring-implementation.md) — related
+- [Teachers in a 16-week cross-age peer tutoring RCT reported high implementation fidelity and support, with 94% reporting that pairs worked well together always or most of the time](teacher-reported-high-fidelity-peer-tutoring-implementation.md) — related
 - [Educators provide more individual attention to lower-achieving students than their higher-achieving peers in paired tutoring](tutors-attend-more-to-lower-achieving-students.md) — related

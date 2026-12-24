@@ -51,7 +51,7 @@ Field experiment by McDaniel et al. in a Web-based college course: across 3 week
 
 ## Related Claims
 - [Short-answer quizzing produced significantly higher unit-exam performance than multiple-choice quizzing or focused reading, even though the summative tests were multiple-choice](short-answer-quizzing-beats-multiple-choice-in-course.md) — related
-- [The number of quiz questions (five vs. ten) does not moderate the improvement in exam performance](quiz-question-number-does-not-moderate-testing-effect.md) — related
+- [Exam scores after five-question and ten-question quizzes did not differ significantly in one small college course](quiz-question-number-does-not-moderate-testing-effect.md) — related
 - [Evidence on whether initial short-answer questions produce more learning than initial multiple-choice questions is mixed, with recent studies finding little or no difference](short-answer-versus-multiple-choice-retrieval-practice-evidence-is-mixed.md) — related
 - [Classroom quizzing delivered by clickers, computer software, or paper improves student performance on classroom exams in middle school and college courses](classroom-quizzing-improves-exam-performance-across-grades-and-content.md) — a broader claim this one bears on
 - [The benefits of short-answer quizzing extended to a cumulative final about 40 days later, whereas the benefits of multiple-choice quizzes did not continue to the final examination](short-answer-benefits-persist-to-cumulative-final.md) — related

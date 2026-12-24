@@ -49,4 +49,4 @@ Simulator Sickness Questionnaire after each session on a semi-immersive screen: 
 - [Usability ratings of a virtual wheelchair simulator do not differ significantly between experienced wheelchair users and first-time users](wheelchair-experience-no-detected-difference-simulator-usability-ratings.md) — related
 - [MetaRoundWorm users reported moderate simulator sickness, with disorientation most prominent](vr-condition-moderate-simulator-sickness.md) — related
 - [Cybersickness remains a persistent practical challenge, affecting approximately 42% of VR users, and can occur in AR where symptoms may exceed those in VR](cybersickness-prevalence-vr-ar-immersive-learning.md) — related
-- [Immersion in the virtual classroom did not induce unwanted negative side effects (cybersickness)](vr-immersion-no-cybersickness.md) — related
+- [Trainee teachers' simulator sickness scores did not change significantly after a first session in a virtual classroom](vr-immersion-no-cybersickness.md) — related

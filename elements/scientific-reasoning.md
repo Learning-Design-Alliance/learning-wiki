@@ -42,7 +42,7 @@ Scientific reasoning is the element in which learners generate explanations, eva
 
 ### Claims
 <!-- Claims bearing on this element, each a link to a claim page followed by its evidence tag, e.g. [+M] -->
-- [Critical science education requires explicit attention to philosophy of science and rival theories](../claims/critical-science-education-philosophy-of-science.md) [+W]
+- [Siegel argues that critical science education should teach philosophy of science and have students compare rival theories](../claims/critical-science-education-philosophy-of-science.md) [+W]
 - [Argumentation Improves Reasoning](../claims/argumentation-improves-reasoning.md) [+M]
 - [Preliminary explicit instruction in scientific reasoning patterns (e.g., IAT statement construction) produced much larger LCTSR gains (g = 0.68) than courses without such intervention (g = 0.11)](../claims/explicit-reasoning-instruction-preliminary-large-gains.md) [+W]
 - [Argumentation quality is associated with denser co-occurrence of scientific reasoning and self-regulation processes](../claims/argumentation-quality-associated-with-reasoning-self-regulation-co-occurrence.md) [+W]

@@ -45,7 +45,7 @@ Descriptive percentages from the comparison section of the 229-student questionn
 
 
 ## Related Claims
-- [Virtual reality was particularly effective for procedural skill development and knowledge retention in paediatric undergraduate training](vr-effective-procedural-skills-retention.md) — related
+- [A scoping review reports virtual reality as effective for procedural skill development and knowledge in paediatric undergraduate training, without pooling results](vr-effective-procedural-skills-retention.md) — related
 - [Students trained with the DVRS scored significantly higher in the dental surgery course than students trained with traditional manikins](dvrs-higher-dental-surgery-scores-than-manikin.md) — related
 - [Several included studies found no significant difference between haptic VR and conventional dental training, rather than an advantage for VR](ir-dental-equivalence-mixed-findings.md) — related
 - [VR simulation is rated highly effective for distinguishing tooth textures and more engaging than manikin training](vr-engagement-tactile-tooth-texture.md) — related

@@ -50,4 +50,4 @@ Terminology frequency analysis of the journal's full text (Table III): disab{ili
 - [Distance estimation is preserved in adults with developmental dyscalculia](dd-adults-distance-estimation-preserved.md) — related
 - [Adults with dyslexia without dyscalculia show no deficit in nonsymbolic numerical magnitude processing](dyslexia-without-dyscalculia-intact-magnitude-processing.md) — related
 - [Children with DD show slower reaction times than TD children during arithmetic problem solving, with no operation-specific RT effect](dd-slower-reaction-times-arithmetic.md) — related
-- [Individual records revealed contrasting specific disabilities within the same pupil across arithmetic operations](individual-records-specific-disabilities.md) — related
+- [One seventh-grade boy's arithmetic test record showed consistent strength in subtraction but no high score in multiplication](individual-records-specific-disabilities.md) — related

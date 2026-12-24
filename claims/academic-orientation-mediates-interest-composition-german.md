@@ -50,4 +50,4 @@ The abstract reports this mediation result from multilevel models in which acade
 - [Motivation](../learner-variables/motivation.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
-- [Within-class heterogeneity in achievement or interest did not directly predict outcomes, but differentiated instruction was particularly advantageous in more heterogeneous German classes](heterogeneity-null-differentiated-instruction-german-interaction.md) — related
+- [Within-class heterogeneity in achievement or interest did not predict later outcomes, but differentiated instruction was more strongly associated with achievement and interest in more heterogeneous German classes, not in mathematics](heterogeneity-null-differentiated-instruction-german-interaction.md) — related

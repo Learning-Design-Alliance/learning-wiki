@@ -46,9 +46,9 @@ Paired-samples t-test on the 14 experimental-group learners' pretest and post-te
 
 ## Related Claims
 - [Iranian intermediate EFL learners taught through dynamic assessment outperformed a non-dynamically taught control group on a reading comprehension post-test](da-outperformed-nda-reading-comprehension-posttest.md) — related
-- [Dynamic assessment procedures produce significant effects on mathematics achievement among elementary school students](dynamic-assessment-improves-elementary-math-achievement.md) — related
+- [A preparatory-grade class taught with dynamic assessment for eight weeks scored higher on a mathematics posttest than a comparison class that had started at the same level](dynamic-assessment-improves-elementary-math-achievement.md) — related
 - [Scores in all three experimental groups rose significantly from pretest to posttest, with gains between 25% and 35%](proof-blocks-within-group-induction-gains.md) — related
 - [Kozulin and Grab's dynamic assessment study found a negative high pretest-posttest correlation, reported as evidence that a static pretest cannot predict learners' potential](da-pretest-poor-predictor-of-potential-kozulin-grab.md) — related
 - [Dynamic assessment had a statistically significant immediate effect on EFL reading comprehension, with a large eta squared of 0.215](dynamic-assessment-immediate-effect-large-eta-squared.md) — related
-- [Dynamic assessment produced significantly higher EFL reading comprehension scores than non-dynamic assessment on an immediate non-dynamic post-test](dynamic-assessment-outperforms-non-dynamic-reading-posttest.md) — related
+- [University EFL students given five dynamic assessment sessions scored higher in reading comprehension than students in their usual classes on an immediate post-test, in a study without random assignment](dynamic-assessment-outperforms-non-dynamic-reading-posttest.md) — related
 - [Reading test scores rose from pre-test to post-test in a class using four-stage annotated reading (r = .54), but the class did not differ significantly from a control class at post-test](ec-significant-reading-improvement-wilcoxon.md) — related

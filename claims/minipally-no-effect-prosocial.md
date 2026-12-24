@@ -47,7 +47,7 @@ Post-intervention hierarchical linear mixed models in the cluster-randomized tri
 ## Related Claims
 - [Hispanic children scored significantly lower than non-Hispanic children on post-intervention 12-skills, while boys and girls were not differentially impacted](all4kids-ethnicity-gap-no-sex-difference.md) — related
 - [Prosocial behavior, aggression, and peer relationships are stratified along gender, ethnoracial, and socioeconomic lines](citizenship-behavior-sociodemographic-stratification.md) — related
-- [When delivered with the intended intensity, the intervention improved cooperation skills, significantly among girls](together-at-school-dosage-cooperation-girls.md) — reports the opposite
+- [In classes where teachers delivered Together at School at the intended intensity, teacher-rated cooperation rose more than in control classes, significantly among girls but not boys](together-at-school-dosage-cooperation-girls.md) — reports the opposite
 - [In the early intervention sample, boys increased more in aggression than girls, but intervention effects did not differ by gender](gender-aggression-increase-no-treatment-difference.md) — related
 - [The intervention had no main effect on children's post-intervention disruptive behaviors](minipally-no-main-effect-disruptive.md) — related
 - [A social skills training program reduced post-intervention disruptive behaviors for girls but not boys in child care centers](minipally-reduced-disruptive-behaviors-girls-only.md) — related

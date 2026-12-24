@@ -46,7 +46,7 @@ Congdon Eliza L., Novack Miriam A., Brooks Neon, Hemani-Lopez Naureen, O'Keefe L
 
 `q3 · i?` · `causal · r2`
 
-Next-day follow-up of the randomized three-condition experiment (24 children per condition) testing basic problems after a binomial mixed-effects regression; the simultaneous condition beat both sequential conditions, with no difference between the sequential conditions (β = 0.50, p = .80).
+Next-day follow-up of the randomized three-condition experiment (24 children per condition) on basic problems, analysed with binomial mixed-effects regression; the groups had not differed on the test right after instruction, but a day later the simultaneous condition beat both sequential conditions, with no difference between the sequential conditions (β = 0.50, p = .80).
 
 > "Here, unlike performance at the immediate test, there was a significant effect of condition (χ2 (2) = 42.29, p < .001), with children in the S G condition performing better than children in both the S S condition (β = 17.76, z = 6.17, p < .001) and the S G condition (β = 17.26, z = 5.98, p < .001)."
 

@@ -40,7 +40,7 @@ The report recommends that states and districts eliminate zero-tolerance policie
 
 - [School culture changes during turnaround coincided with suspension rates falling from roughly one in four students suspended per year to zero suspensions](../claims/perry-street-suspension-reduction-culture-turnaround.md) [+W]
 - [Denver Public Schools' restorative justice reforms coincided with falling suspension rates and a narrowed Black-White suspension gap](../claims/denver-restorative-justice-suspension-gap-narrowed.md) [+W]
-- [Exclusionary discipline harms students and disproportionately affects students of color, so tracking suspension data can promote positive interventions](../claims/exclusionary-discipline-harms-and-disproportionality.md) [+W]
+- [Students removed from school for discipline are more likely to drop out, and students of color are suspended more often for the same offenses; tracking discipline data by student group can highlight such disparities](../claims/exclusionary-discipline-harms-and-disproportionality.md) [+W]
 - [Black secondary students lost 103 days of instruction per 100 enrolled, 82 more days than their White peers](../claims/black-secondary-students-82-more-days-lost.md) [+W]
 - [Black and poor students are suspended from US schools at higher rates than White and nonpoor students](../claims/black-poor-students-suspended-higher-rates.md) [+W]
 - [Secondary students lose instruction due to out-of-school suspensions at more than five times the rate of elementary students (37 vs. 7 days per 100 enrolled)](../claims/secondary-suspension-lost-instruction-five-times-elementary.md) [+W]

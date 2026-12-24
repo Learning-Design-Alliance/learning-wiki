@@ -67,7 +67,7 @@ Same linguistic cohort analysis, contrasting error-rate gaps at low versus high 
 ## Related Claims
 - [Supervised fine-tuning on real score–essay pairs substantially outperforms prompting for proficiency-conditioned writing simulation](sft-improves-proficiency-alignment-over-prompting.md) — related
 - [Rubric-grounded prompting alone provides limited proficiency control, aligning far better on content-oriented traits than on form-oriented traits](prompting-limited-uneven-proficiency-control-writing-simulation.md) — related
-- [Data scarcity and long-form generation remain bottlenecks: on Prompt 8 prompting outperforms SFT and GRPO](data-scarcity-and-length-bottleneck-prompt-8.md) — related
+- [On the essay prompt with the least training data and longest essays, the best prompted model outperformed fine-tuned and GRPO-trained models at matching target proficiency](data-scarcity-and-length-bottleneck-prompt-8.md) — related
 - [Zero-shot prompting collapses proficiency variation toward an idealized high-scoring student population, while SFT and GRPO match the human score and length distributions](prompting-collapses-proficiency-variation-toward-idealized-students.md) — related
 - [SFT and GRPO alignment gains reflect learned proficiency-conditioned generation rather than memorization or output collapse](no-memorization-or-generation-collapse-in-trained-simulators.md) — related
 - [Automated scores that mainly reflect grammatical accuracy should not be read as a full measure of writing proficiency, a review argues](automated-grammar-scores-not-full-measure-of-writing-proficiency.md) — related

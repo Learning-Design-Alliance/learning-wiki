@@ -71,5 +71,5 @@ Group-specific time effects from the same mixed ANOVA on utility value. Group II
 - [Utility value showed significant time and group main effects across the Moonshot intervention](utility-value-time-and-group-main-effects-moonshot.md) — related
 - [Financial interest increased only temporarily and group-independently: no significant interaction or group effect, a significant time effect, and a return to initial levels at follow-up](financial-interest-group-independent-temporary-increase.md) — related
 - [GenAI-supported utility value reflection produced more favorable development of perceived utility value than GenAI-supported cognitive learning strategy prompting in secondary students](genai-utility-value-prompts-preserve-utility-value.md) — related
-- [A personal utility prompt in journal writing improves learning motivation and comprehension](personal-utility-prompt-motivation-comprehension.md) — related
+- [A personal utility prompt in journal writing raises motivation for the content, but its effect on comprehension is mixed](personal-utility-prompt-motivation-comprehension.md) — related
 - [Individually processed reflection prompts alone were insufficient to foster knowledge acquisition in secondary vocational students](individual-reflection-prompts-insufficient-vocational-students.md) — related

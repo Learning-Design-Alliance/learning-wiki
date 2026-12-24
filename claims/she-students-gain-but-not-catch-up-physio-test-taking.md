@@ -48,6 +48,6 @@ Table IV reports end-of-semester comparisons for she- vs he-identifying students
 - [A gender gap in individual exam performance narrows but persists from Exam I to Exam III](pronoun-gap-individual-exams-narrows-persists.md) — related
 - [She-identifying students show significant self-efficacy gains in all measured course attributes except attention, with test-taking largest](tbl-ipls-attributes-gains-except-attention.md) — related
 - [She-identifying students show significant self-efficacy gains in three of four Bandura sources but not vicarious learning](tbl-ipls-three-of-four-sources-gain-she-students.md) — related
-- [Team-Based Learning in an IPLS course produces a small positive overall self-efficacy shift for she-identifying students](tbl-ipls-overall-self-efficacy-gain-she-students.md) — a broader claim this one bears on
+- [She-identifying students in a Team-Based Learning IPLS course report slightly higher physics self-efficacy at the end of the semester than at the start](tbl-ipls-overall-self-efficacy-gain-she-students.md) — a broader claim this one bears on
 - [Large, diverse, long-lasting TBL teams are posited as drivers of verbal-persuasion self-efficacy gains in she-identifying students](tbl-team-structure-verbal-persuasion-source.md) — related
 - [Vicarious learning shows no significant self-efficacy shift for she-identifying students at the item level](vicarious-learning-no-significant-shift-she-students.md) — related

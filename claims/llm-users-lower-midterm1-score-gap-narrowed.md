@@ -66,7 +66,7 @@ Follow-up comparison across the three midterms in the same course dataset. The g
 
 - [Students received significantly higher homework scores during GenAI-evaluation periods, but this advantage did not transfer to downstream exams](genai-homework-advantage-no-transfer.md) — the general claim this finding bears on, with the studies behind it
 - [Midterm self-efficacy (comfort and confidence) did not differ between conditions after three assignments, though both varied significantly across algorithmic topics](genai-condition-no-self-efficacy-difference.md) — related
-- [Learning-by-teaching an LLM improved assignment and project performance versus historical cohorts, but not exam performance, in an undergraduate CS course](learning-by-teaching-llm-improves-assignments-projects.md) — related
+- [An undergraduate CS cohort that taught an LLM in four added assignments scored higher on assignments and projects, but not significantly higher on exams, than historical cohorts](learning-by-teaching-llm-improves-assignments-projects.md) — related
 - [Students whose LLM use was mostly student-driven support scored higher on Midterm 1 than LLM-driven users (about 10%), but the two groups converged on later midterms](student-driven-support-better-early-midterms.md) — related
 - [Among LLM users, Low-Reliance students (use in under half of submissions) consistently outperformed High-Reliance students by roughly 7-8% across all three midterms](low-reliance-outperformed-high-reliance-midterms.md) — related
 - [LLM usage varied across assignments and tasks, increasing for later assignments (especially discussion points), while Low-Reliance students concentrated use early and reduced it after Midterm 2](llm-usage-trends-across-assignments.md) — related
@@ -77,6 +77,6 @@ Follow-up comparison across the three midterms in the same course dataset. The g
 - [LLM use as an educational resource showed mixed effects on student learning outcomes compared with conventional methods](llm-educational-resource-mixed-learning-effects.md) — related
 - [Students who engaged with RiPPLE scored significantly higher on the midterm exam than non-users, with a medium effect size after propensity score matching](ripple-midterm-learning-gains-psm.md) — related
 - [LLM-guided self-reflection after an assignment did not significantly improve exam scores two weeks later compared to no reflection (Study 1)](llm-reflection-exam-no-significant-gain-study1.md) — related
-- [Chatbot usage constituted a negative associative pathway to subsequent exam performance, while proof-review usage showed no detectable independent association](chatbot-usage-negative-pathway-exam.md) — related
+- [Students who used an AI chatbot more scored lower on the next exam, while use of a structured proof-review tool showed no significant association](chatbot-usage-negative-pathway-exam.md) — related
 - [Midterm performance showed no statistically significant difference between GAI-assisted-learning topics and non-GAI topics, with weak statistical power](midterm-no-significant-difference-gai-vs-non-gai-topics.md) — related
 - [ChatGPT usage did not statistically significantly affect midterm exam results in the novice programming course](chatgpt-no-midterm-score-difference.md) — related

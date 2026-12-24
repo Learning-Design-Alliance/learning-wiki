@@ -49,7 +49,7 @@ The article reports (Introduction) Hake's large multi-course survey as backgroun
 
 ## Related Claims
 
-- [Prior Knowledge Determines New Learning](prior-knowledge-determines-new-learning.md) — the general claim this finding bears on, with the studies behind it
+- [Learners who know more beforehand tend to know more afterwards, but on average prior knowledge barely predicts how much they gain, and this varies widely](prior-knowledge-determines-new-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Active Learning Improves Exam Performance](active-learning-improves-exam-performance.md) — a broader claim this one bears on
 - [CLASP students achieved an average normalized FCI gain of 0.39, above the traditional-course range and in the middle of the interactive-engagement range, despite only about a third of one quarter on mechanics](clasp-fci-normalized-gain.md) — a narrower finding that bears on this claim
 - [When the γ-process (associative interaction of correct and incorrect knowledge) is considered, the normalized gain correlates positively with pretest score](gamma-process-positive-gain-pretest-correlation.md) — related
@@ -67,8 +67,8 @@ The article reports (Introduction) Hake's large multi-course survey as backgroun
 - [Large randomized evaluations of project-based learning programs show advantages over traditional science teaching of about 0.2 standard deviations](project-based-learning-rct-advantage-traditional-instruction.md) — related
 - [Students using the Genetics Tutor gained about 18 percentage points on average from pretest to posttest across 45 single-unit evaluations](genetics-tutor-18-percentage-point-gains.md) — related
 - [Normalized conceptual-understanding gains favoured the ISIA group at every achievement level](isia-normalized-gain-advantage.md) — related
-- [Traditional teaching produced normalized gains of only 7–14% while the P&E method with new study materials reached 45%](traditional-low-gain-versus-pe-45-percent.md) — a narrower finding that bears on this claim
-- [The non-MLM group using TIP and JiTT pedagogies had an average normalized gain below the national average for courses not utilizing active engagement pedagogies](non-mlm-group-below-national-average-gain.md) — related
+- [Traditionally taught physics groups had normalized gains of 7–14% each year, against 45% for the 2012 group taught with the interactive P&E method and new study materials](traditional-low-gain-versus-pe-45-percent.md) — a narrower finding that bears on this claim
+- [Physics classes that prepared for in-class tutorials with textbook reading and lecture gained less than the national average for traditional courses, while classes that prepared with multimedia modules gained about twice as much](non-mlm-group-below-national-average-gain.md) — related
 - [Active student engagement during class significantly improves conceptual understanding and problem solving over traditional passive lectures](active-engagement-beats-passive-lecture-hake.md) — possibly the same claim (merge candidate)
 - [Active learning improved mean course performance by 9% (g = 0.48) across five physics and astronomy courses in a MENA university](active-learning-mena-mean-gain-g048.md) — a narrower finding that bears on this claim
 - [Lawson scores correlate weakly with FCI and BEMA scores, while FCI and BEMA scores correlate strongly (r = 0.70 in the Chinese class)](lawson-content-score-correlations-small-fci-bema-large.md) — related
@@ -91,12 +91,12 @@ The article reports (Introduction) Hake's large multi-course survey as backgroun
 - [The FMCE discriminates more sharply than the FCI between interactive engagement and traditional instruction in this dataset](fmce-more-discriminating-ie-vs-trad.md) — related
 - [Interactive engagement instruction yields significantly higher normalized learning gains than traditional lecture on both the FCI and FMCE](ie-higher-gains-than-lecture-physics-50k.md) — possibly the same claim (merge candidate)
 - [Class-average pre-test score and institutional SAT score do not correlate with normalized gain after correcting for test and teaching method](pretest-and-sat-no-gain-correlation.md) — related
-- [Student-designed tutorials produced high normalized learning gains (Hake gain 0.8) in tutored introductory physics students](student-tutorials-hake-gain-0-8.md) — related
+- [Introductory physics students typically scored 40% before and 90% after tutorials designed by undergraduate student teachers (Hake gain 0.8)](student-tutorials-hake-gain-0-8.md) — related
 - [Normalized gain g is positively biased in favor of populations with higher pretest scores](normalized-gain-biased-favoring-high-pretest-populations.md) — related
 - [P3 students earn FMCE normalized gains of 0.60, above the 0.10-0.35 range of traditional lecture-based instruction at MSU and comparable to other transformed interactive engagement classrooms.](p3-fmce-normalized-gain-060.md) — a narrower finding that bears on this claim
 - [The three methods for calculating normalized gain are highly correlated (r ≥ 0.93)](three-normalized-gain-methods-highly-correlated.md) — related
 - [One case-study student who engaged in self-regulated learning improved from 18-24% below the class average on early tests to 6% below by the fourth test, with an FCI normalized gain of 0.70 versus 0.34 for students with similar scientific reasoning scores.](case-study-self-regulated-learner-exceeded-expectations.md) — related
-- [Students in the reformed Lecture/Studio IPLS course perform at least at the same level on the FCI as interactive-engagement classes teaching traditional content, so the biological focus did not reduce fundamental physics understanding](ipls-biological-focus-no-fci-decrease.md) — related
+- [FCI gains in a reformed Lecture/Studio physics course with a biological focus were at least as high as in an earlier interactive-engagement semester teaching traditional content](ipls-biological-focus-no-fci-decrease.md) — related
 - [The largest single-item gain appeared on HTCE Item 16, where the treatment group rose from 0.5 to 0.75 (Hake's normalized gain 0.5)](item16-largest-gain-realtime-feedback.md) — related
 - [Initial performance affected post-test scores, but low and high initial performers gained equally in normalized learning gain](klm-fa-learning-gain-initial-performance.md) — related
 - [No meaningful correlation was found between FCI prescore and CLASS shift, or between FCI gain and FCI pretest score](no-correlation-fci-pretest-class-shift.md) — a narrower finding that bears on this claim

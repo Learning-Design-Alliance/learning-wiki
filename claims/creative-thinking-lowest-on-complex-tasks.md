@@ -51,5 +51,5 @@ Item-level analysis of student work on a 10-item descriptive test found Question
 - [The Aptitude Treatment Interaction model has a significant effect on students' mathematical creative thinking abilities compared to the Problem Based Learning model](ati-outperforms-pbl-math-creative-thinking.md) — related
 - [The article reports that PBL raised average creative thinking ability above a class taught with the ATI model, which it calls the control class](pbl-above-control-creative-thinking.md) — related
 - [Descriptive scores for mathematical creative thinking ability were higher in the ATI class (mean 87.07) than in the PBL class (mean 77.18)](ati-pbl-descriptive-creative-thinking-scores.md) — related
-- [Students taught with the Numbered Heads Together model show greater improvement in mathematical creative thinking ability than students taught with conventional learning](nht-improves-mathematical-creative-thinking.md) — related
+- [Classes taught with Numbered Heads Together had somewhat larger gains in mathematical creative thinking than conventionally taught classes, though they also started higher](nht-improves-mathematical-creative-thinking.md) — related
 - [In the basic tools stage of a Treffinger-RME unit, most students gave more than one relevant idea per problem, which the authors read as fluency](basic-tools-stage-fluency-finding.md) — related

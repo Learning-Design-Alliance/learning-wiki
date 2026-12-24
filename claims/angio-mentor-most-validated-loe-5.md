@@ -15,7 +15,7 @@ sources:
     resource: "https://doi.org/10.1016/j.jss.2022.05.009"
     title: "Haiser Alexander, Aydin Abdullatif, Kunduzi Basir, Ahmed Kamran, Dasgupta Prokar. (2022). A Systematic Review of Simulation-Based Training in Vascular Surgery. The Journal of Surgical Research. https://doi.org/10.1016/j.jss.2022.05.009"
     author: Haiser Alexander, Aydin Abdullatif, Kunduzi Basir, Ahmed Kamran, Dasgupta Prokar
-    q: 2
+    q: 3
     i: "?"
     kind: review
     rigour: 3
@@ -24,11 +24,11 @@ sources:
 # ANGIO Mentor was the most highly validated and effective vascular simulator and the only simulator to achieve an LoE of 5/5
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · review `r3` · `q2`
+> **Evidence** · 1 study · review `r3` · `q3`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2025**: tool and model accuracy changes quickly
 
 ## Subclaims
-`q2 i?` ANGIO Mentor, a high-fidelity VR endovascular simulator, was validated by twelve studies for angioplasty and stenting and five for EVAR, and achieved LoE 5/5 because proficiency was retained up to 3 months alongside improved patient outcomes and operative performance. [→ Haiser Alexander 2022](#haiser-alexander-2022)
+`q3 i?` ANGIO Mentor, a high-fidelity VR endovascular simulator, was validated by twelve studies for angioplasty and stenting and five for EVAR, and achieved LoE 5/5 because proficiency was retained up to 3 months alongside improved patient outcomes and operative performance. [→ Haiser Alexander 2022](#haiser-alexander-2022)
 
 ## Evidence
 
@@ -36,7 +36,7 @@ sources:
 
 Haiser Alexander, Aydin Abdullatif, Kunduzi Basir, Ahmed Kamran, Dasgupta Prokar. (2022). A Systematic Review of Simulation-Based Training in Vascular Surgery. The Journal of Surgical Research. https://doi.org/10.1016/j.jss.2022.05.009
 
-`q2 · i?` · `review · r3`
+`q3 · i?` · `review · r3`
 
 Review synthesis of validation studies for ANGIO Mentor in angioplasty and stenting. The review reports the simulator differentiated performance between 32 surgical trainees, 20 vascular surgeons and 29 medical students, and that "proficiency levels were retained up to 3 mo" in the Maertens randomized controlled trial.
 

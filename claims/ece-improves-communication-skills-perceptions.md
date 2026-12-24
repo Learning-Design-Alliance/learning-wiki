@@ -50,8 +50,8 @@ Systematic review with narrative synthesis of 15 studies of early clinical expos
 
 ## Related Claims
 - [Early clinical exposure is associated with higher empathy scores regardless of gender and academic year](ece-higher-empathy-scores.md) — related
-- [Early clinical exposure improves the clinical skills of medical students compared with traditional teaching](ece-improves-clinical-skills.md) — related
+- [Medical students given early clinical exposure scored higher on clinical skills tests than traditionally taught students in two studies in India](ece-improves-clinical-skills.md) — related
 - [Students perceive that early clinical exposure improves problem-solving and confidence, and many redefine their understanding of professionalism](ece-perceived-problem-solving-professionalism-confidence.md) — related
 - [All three ECE modalities show significant positive effects, with real clinical interactions showing the largest pooled effect](ece-types-subgroup-effects.md) — related
-- [Early clinical exposure increases medical knowledge test scores and motivates learning](ece-improves-knowledge-motivation.md) — related
+- [Medical students' knowledge test scores were higher after early clinical exposure than before it in one study, and students in several studies said it motivated their learning](ece-improves-knowledge-motivation.md) — related
 - [Undergraduate medical students reported that the early clinical exposure program familiarized them with the clinical role of basic sciences and motivated them toward learning more](ece-familiarized-basic-sciences-role-and-motivated-learning.md) — related

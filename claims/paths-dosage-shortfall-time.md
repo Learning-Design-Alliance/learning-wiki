@@ -49,3 +49,4 @@ Structured lesson observations in intervention schools assessed dosage relative 
 - [PATHS was implemented with high fidelity, quality, responsiveness and reach but roughly half the recommended lesson dosage](paths-implementation-high-fidelity-low-dosage.md) — possibly the same claim (merge candidate)
 - [Most reviewed SEM interventions fell short of recommended large-unit teaching hours and used low weekly frequency](sem-interventions-insufficient-frequency.md) — related
 - [Monitoring frequency in reviewed RtI studies deviates from the theoretical model's recommendations](rti-monitoring-frequency-deviates.md) — related
+- [In PATHS schools, moderate rather than low teaching quality went with higher Year 6 English and maths scores, while fidelity to the script and number of lessons did not](paths-implementation-quality-outcomes.md) — related

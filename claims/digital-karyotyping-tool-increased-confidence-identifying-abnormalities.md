@@ -51,7 +51,6 @@ Pre–post survey of the same 252 students. Before the session only 17.62% in Za
 
 ## Related Claims
 - [Students' self-rated knowledge of karyogram construction rose significantly from before to after using an interactive digital karyotyping tool in both cohorts, in an uncontrolled pre–post study](digital-karyotyping-tool-increased-self-perceived-knowledge.md) — related
-- [Including normal and abnormal karyotypes together, with explanations after incorrect answers, was rated highly helpful for learning](contrasting-normal-abnormal-karyotypes-rated-helpful.md) — related
 - [Most students perceived the tool as useful and would recommend it to other students or universities](high-perceived-utility-and-recommendation-of-karyotyping-tool.md) — related
 - [The tool functioned comparably across small and large class sizes, with similar gains in both cohorts](digital-tool-comparable-across-class-sizes.md) — related
 - [Mini-CEX intervention students perceive their ability to identify normal and abnormal findings higher than control students](mini-cex-higher-perceived-identification-findings.md) — related

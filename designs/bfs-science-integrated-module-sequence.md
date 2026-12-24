@@ -17,7 +17,7 @@ sources:
 # Seven-day BFS module sequencing simulation activities, unplugged practice, and science applications in a Use-Modify-Create progression with phased scaffolding
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 design), `q2` · 1 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 design), `q1` · 1 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 The curriculum was a seven-day instructional sequence of approximately five hours embedded in science instruction. It combined four I-SAIL simulation activities with unplugged tasks; the article states the sequence "reflected elements of a Use-Modify-Create progression": students "first applied BFS in structured tracing tasks, then adapted it to contact-network scenarios, and later used it more independently in subject-area problem-solving activities". Guidance was gradually reduced as students gained familiarity, to manage cognitive load.
@@ -38,8 +38,8 @@ The curriculum was a seven-day instructional sequence of approximately five hour
 - connecting AI problem-solving to science content on virus transmission
 
 ### Claims
-- [Bfs Curriculum Significant Pre Post Gains](../claims/bfs-curriculum-significant-pre-post-gains.md) [+M]
-- [Worksheet Correct Path Incomplete Traces](../claims/worksheet-correct-path-incomplete-traces.md) [+M]
+- [Bfs Curriculum Significant Pre Post Gains](../claims/bfs-curriculum-significant-pre-post-gains.md) [+W]
+- [Worksheet Correct Path Incomplete Traces](../claims/worksheet-correct-path-incomplete-traces.md) [+W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

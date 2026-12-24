@@ -49,7 +49,7 @@ Same quasi-experiment; ANCOVA on EPQ posttest scores adjusted for baseline showe
 - [Screen-based 360° contextual simulation videos yield higher posttest Simulation Design Scale scores than dose-matched 2D instructional videos in undergraduate nursing students](360-video-higher-sds-nursing.md) — related
 - [Screen-based 360° contextual simulation videos yield higher posttest Student Satisfaction and Self-Confidence in Learning scores than dose-matched 2D videos](360-video-higher-scls-nursing.md) — related
 - [μ-Suppression scores are greater in the 360° video group at Cz and C4 but not at C3](360-video-mu-suppression-cz-c4.md) — related
-- [Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (d = -0.10 across 9 tests)](immersion-principle-no-vr-benefit.md) — a broader claim this one bears on
+- [Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (effect size -0.10 across 9 tests)](immersion-principle-no-vr-benefit.md) — a broader claim this one bears on
 - [Older students report statistically higher simulation design and educational practice scores than younger students](older-students-higher-sds-epq-scores.md) — related
 - [The benefit of preliminary VR training was limited to questions posed in VR, with no improvement on 2D computer-based posttest questions](vr-training-benefit-limited-to-vr-posed-questions.md) — related
 - [Immersive 180° video-based VR instruction yields higher learning satisfaction than conventional 2D video instruction in undergraduate physical therapy students](vr-180-video-higher-learning-satisfaction-vs-2d-video.md) — related

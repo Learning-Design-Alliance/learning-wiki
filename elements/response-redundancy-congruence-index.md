@@ -42,7 +42,7 @@ A quantitative index operationalizing relational congruence as patterning in ver
 
 ## Claims
 
-- [Congruence of communication varies with situational importance and relationship closeness](../claims/congruence-varies-with-situation-importance-and-relationship.md) [+W]
+- [Female college students said they would voice their true feelings more often when the situation and the relationship were important](../claims/congruence-varies-with-situation-importance-and-relationship.md) [+W]
 
 ## Related Elements
 - 

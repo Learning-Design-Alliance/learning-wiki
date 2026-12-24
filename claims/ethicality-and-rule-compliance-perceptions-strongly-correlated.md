@@ -38,7 +38,7 @@ Brian Harrington, Irina Zlotnikova, Gayathri Nadarajan, and Samuel Ekundayo. (20
 
 `q2 · i3` · `associational · r1`
 
-Pearson correlation across the pooled survey sample (r = 0.8524, p<0.0001) between ethicality and rule-compliance perceptions; a paired t-test (C(295) = 7.9879, p<0.0001) showed mean "Acted unethically" ratings were consistently lower than "Against the rules" ratings.
+Pearson correlation across the pooled survey sample (r = 0.8524, p<0.0001) between ethicality and rule-compliance perceptions; a paired t-test (t(295) = −7.9879, p<0.0001) showed mean "Acted unethically" ratings were consistently lower than "Against the rules" ratings.
 
 > "showing a strong and statistically significant correlation between a student's perception of whether Alice acted unethically, and whether her actions would be against the rules at their institution (A(294) = 0.8524, p<0.0001)."
 

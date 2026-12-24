@@ -45,7 +45,7 @@ Wilcoxon signed-ranks analysis of pre/post scores for the semi-immersion group (
 
 
 ## Related Claims
-- [Statistically significant linguistic gains after one year of EMI were detected in the semi-immersion group only, despite the immersion group's larger mean gains](emi-gains-semi-immersion-only.md) — a broader claim this one bears on
+- [After one year of English-medium instruction, only the semi-immersion group showed a statistically significant gain, on the grammar task alone, although the full-immersion group's mean gains were similar or larger](emi-gains-semi-immersion-only.md) — a broader claim this one bears on
 - [Listening comprehension does not improve after one year of EMI in either group, with slightly lower scores at post-test](emi-listening-no-improvement.md) — related
 - [Full-immersion EMI students show no statistically significant gains in any measured language domain over one year, despite descriptive improvement trends](full-immersion-emi-no-significant-gains.md) — related
 - [Control group showed no significant pre-to-post gain, ruling out cloze practice effects](control-group-no-cloze-practice-effect.md) — related

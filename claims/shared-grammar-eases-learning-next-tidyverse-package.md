@@ -45,4 +45,3 @@ The article's summary states this as the authors' design rationale for the tidyv
 
 
 ## Related Claims
-- [A Singapore teacher community has remixed 75 EJS models and lesson packages toward a national digital library](osp-community-remixed-75-ejs-models.md) — related

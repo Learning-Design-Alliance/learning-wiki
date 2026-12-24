@@ -13,7 +13,7 @@ generated:
 # CAVA360VR
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 theoretical), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 theoretical), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 CAVA360VR is a virtual-reality software platform developed for collaborative analysis, annotation, discussion, and debate around 360-degree video recordings.
@@ -23,7 +23,7 @@ CAVA360VR is a virtual-reality software platform developed for collaborative ana
 
 ### Claims
 
-- [Findings suggest VR-mediated mentoring with 360VR supports newly qualified teachers' noticing, classroom management competencies and self-efficacy](../claims/abc-vr-mentoring-supports-teacher-noticing-self-efficacy.md) [+W]
+- [The authors of a VR mentoring case report that reviewing 360-degree video of their own teaching supports newly qualified teachers' noticing, classroom management and self-efficacy](../claims/abc-vr-mentoring-supports-teacher-noticing-self-efficacy.md) [+W]
 - [In a medical ABC-VR case, 12 of 14 students met the required learning goals of a post-VR mock knee exam](../claims/abc-vr-medical-case-12-of-14-met-goals.md) [+W]
 
 ## Related Products and Programmes

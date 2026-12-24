@@ -315,7 +315,7 @@ actions:
       quote: Slow the fade; keep the planning sheet or card available longer; check unaided work step by step
     evidence:
     - claim: poor-working-memory-hinders-srsd-planning-implementation
-      marker: -M
+      marker: ~M
       anchor: Fitting the design to a situation
       contrast: causal
       scope:

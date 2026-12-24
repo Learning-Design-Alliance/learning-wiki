@@ -67,7 +67,7 @@ CUSUM analysis of operative time showed a visual peak at Case 40 (maximum 576.7 
 - [Surgical experience is an independent predictor of shorter operative time in laparoscopic radical prostatectomy, though it explains only part of the variance](surgical-experience-independent-predictor-operative-time.md) — related
 - [Surgeons achieved proficiency in Versius-assisted radical prostatectomy within 40 cases, with experienced surgeons reaching proficiency after 23 cases and novice surgeons after 37](versius-rp-proficiency-under-40-cases.md) — related
 - [Learning curves showed proficiency gains with inflection points at session 6 (juniors) and session 4 (intermediates)](learning-curve-cusum-inflection-points.md) — related
-- [Prior laparoscopic and robotic experience transferred to the Versius platform, enabling proficiency in fewer than 40 cases under structured proctoring](skill-transfer-prior-experience-versius.md) — related
+- [Learning the Versius robot, one surgeon with prior robotic experience reached proficiency after 23 prostatectomies and one with only laparoscopic experience after 37, while another had not after 36](skill-transfer-prior-experience-versius.md) — related
 - [Erectile function preservation improved with surgical experience while continence outcomes stayed similar](erectile-function-improves-continence-stable-lrp-learning-curve.md) — related
 - [Console time decreased substantially with increasing surgical experience, with an estimated reduction of 33.2 min over the first 14 procedures](console-time-decreases-with-experience-versius.md) — related
 - [OPI-derived learning curves stabilize within the first 10 months of a surgeon's experience despite increasing case complexity](opi-learning-curve-stabilizes-ten-months.md) — related

@@ -64,7 +64,7 @@ The review reports, citing Newton et al.'s study of 13 GP supervisors, 13 medica
 
 
 ## Related Claims
-- [Frailty education is most effective when it combines practical strategies with online and face-to-face demonstrations or mentoring](blended-practical-frailty-education-effective.md) — related
+- [Frailty education can improve health professionals' knowledge and recognition of frailty, especially when it includes practical strategies and mixes online with face-to-face demonstrations or mentoring](blended-practical-frailty-education-effective.md) — related
 - [Students recommended blended learning with supervised skills-lab practice, peer pairing for videoing, and earlier curricular inclusion of surgical skills](student-recommendations-blended-peer-pairing.md) — related
 - [Coaching can be effective in all delivery modes: face-to-face, distance, and a combination](coaching-effective-all-delivery-modes.md) — related
 - [Effective skill training combines theory presentation, demonstration, practice with feedback, and coaching for transfer (review attribution)](skill-training-effective-techniques.md) — a broader claim this one bears on

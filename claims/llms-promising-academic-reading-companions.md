@@ -45,5 +45,5 @@ A theoretical position stated in the methodology section. The article offers thi
 
 
 ## Related Claims
-- [The article reports observational patterns that AI assistance can improve short-term performance while reducing cognitive engagement and independent capability](ai-assistance-performance-without-internalization.md) — reports the opposite
+- [A conceptual paper argues that AI assistance can improve short-term performance while reducing cognitive engagement, without matching gains in independent capability](ai-assistance-performance-without-internalization.md) — reports the opposite
 - [Baseline capability moderates AI productivity benefits non-monotonically across AI's capability frontier](baseline-capability-nonmonotonic-ai-benefit.md) — related

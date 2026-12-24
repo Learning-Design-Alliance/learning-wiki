@@ -37,7 +37,7 @@ Within a [Problem-Solving Followed by Instruction](../theories/problem-solving-f
 
 ### Target Learning Goals
 - Non-isomorphic conceptual understanding and transfer, more than isomorphic (surface-similar) procedural performance
-- [Emotion dynamics during problem-solving predict learning outcomes in a manner that depends on scaffolding design](../claims/emotion-dynamics-during-problem-solving-predict-learning-outcomes-context-dependently.md) [~W]
+- [How students' displayed emotions during problem-solving correlate with posttest scores depends on the scaffolding design](../claims/emotion-dynamics-during-problem-solving-predict-learning-outcomes-context-dependently.md) [~W]
 
 ### Instructions
 1. Design a task with multiple plausible representations, where at least one increasingly suboptimal path is available for scaffolds to steer toward.

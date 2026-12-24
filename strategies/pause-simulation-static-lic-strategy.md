@@ -40,7 +40,7 @@ As part of the recommended representation combination, the authors propose letti
 ## Claims
 
 - [Animated-texture (DLIC) visualization of electromagnetic fields has three stated pedagogical advantages over static representations](../claims/dlic-three-pedagogical-advantages.md) [~W]
-- [Physics education research consensus: learning with more representations makes students less affected by the representational format of problem statements](../claims/multiple-representations-reduce-format-dependence.md) [+M]
+- [Physics education research consensus: learning with more representations makes students less affected by the representational format of problem statements](../claims/multiple-representations-reduce-format-dependence.md) [+W]
 
 ## Related Patterns
 - [Linked Multiple Representations](../patterns/linked-multiple-representations.md): carries out Linked representations

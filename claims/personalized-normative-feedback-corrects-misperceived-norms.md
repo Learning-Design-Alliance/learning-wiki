@@ -85,7 +85,7 @@ An open question for learning designers is durability: most evaluations measure 
 - [Self-determination theory](../theories/self-determination-theory.md) — normative feedback interacts with autonomy and competence needs; controlling framings can undermine motivation.
 - [Assessment for learning improves achievement.](assessment-for-learning-improves-achievement.md) — feedback that positions learners relative to meaningful standards, including social ones, is most actionable.
 - [A 1970 teacher self-analysis programme argues, without data, that seeing a gap between their teaching and their goals on videotape motivates teachers to change](performance-goal-discrepancy-motivates-teacher-change.md) — related
-- [Peer Feedback Improves Writing](peer-feedback-improves-writing.md) — related
+- [Peer feedback improves university students' writing compared with no feedback; adding it to teacher feedback has given mixed results](peer-feedback-improves-writing.md) — related
 - [Personalized normative feedback is the dominant technique among CBIs lacking a broad theory](personalized-normative-feedback-dominant-technique.md) — related
 - [Web-based self-help intervention reduced problem drinking more than control among adult problem drinkers](web-based-self-help-reduced-problem-drinking.md) — related
 - [The intervention produced a mean incremental effect of 0.73 glasses per week reduction in alcohol use and 0.49 fewer binge drinking occasions per 30 days relative to control.](alcoholic-alert-incremental-effects.md) — related

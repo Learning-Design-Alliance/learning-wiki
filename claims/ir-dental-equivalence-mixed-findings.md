@@ -9,13 +9,12 @@ generated:
   at: 2026-10-31
 evidence_strength: mixed
 newest_evidence: 2026
-source_checked: 2026-12-04
 sources:
   - id: ruslin-muhammad-2026
     resource: "https://doi.org/10.1186/s12909-026-09739-x"
     title: "Ruslin Muhammad, Sjamsudin Endang, Hanafiah Olivia Avriyanti, Stevanie Carolina, Kurniawan Sri Hastuti, Anshar Muh, Boffano Paolo, Forouzanfar Tymour, Sukotjo Cortino. (2026). Exploring the impact of immersive reality for enhancing clinical training in dental education: a systematic review. BMC Medical Education. https://doi.org/10.1186/s12909-026-09739-x"
     author: Ruslin Muhammad, Sjamsudin Endang, Hanafiah Olivia Avriyanti, Stevanie Carolina, Kurniawan Sri Hastuti, Anshar Muh, Boffano Paolo, Forouzanfar Tymour, Sukotjo Cortino
-    q: 2
+    q: 3
     i: "?"
     kind: review
     rigour: 2
@@ -23,7 +22,7 @@ sources:
     resource: "https://doi.org/10.1186/s12909-026-09739-x"
     title: "Ruslin Muhammad, Sjamsudin Endang, Hanafiah Olivia Avriyanti, Stevanie Carolina, Kurniawan Sri Hastuti, Anshar Muh, Boffano Paolo, Forouzanfar Tymour, Sukotjo Cortino. (2026). Exploring the impact of immersive reality for enhancing clinical training in dental education: a systematic review. BMC Medical Education. https://doi.org/10.1186/s12909-026-09739-x"
     author: Ruslin Muhammad, Sjamsudin Endang, Hanafiah Olivia Avriyanti, Stevanie Carolina, Kurniawan Sri Hastuti, Anshar Muh, Boffano Paolo, Forouzanfar Tymour, Sukotjo Cortino
-    q: 2
+    q: 3
     i: "?"
     kind: review
     rigour: 2
@@ -32,12 +31,12 @@ sources:
 # Several included studies found no significant difference between haptic VR and conventional dental training, rather than an advantage for VR
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · review `r2` · `q2`
-> **Currency** · newest study 2026 · checked against its sources 2026-12-04 (automated, 2 of 2 entries) · not reviewed by a person
+> **Evidence** · 1 study (2 entries) · review `r2` · `q3`
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Vincent et al. found no significant differences between haptic simulator (VirtEasy) and conventional practice on plastic teeth in restorative dentistry training. [→ Ruslin Muhammad 2026](#ruslin-muhammad-2026)
-`q2 i?` Dwisaptarini et al. concluded VR simulator training had equivalent effects in improving visuo-tactile performance. [→ Ruslin Muhammad 2026 (2)](#ruslin-muhammad-2026-2)
+`q3 i?` Vincent et al. found no significant differences between haptic simulator (VirtEasy) and conventional practice on plastic teeth in restorative dentistry training. [→ Ruslin Muhammad 2026](#ruslin-muhammad-2026)
+`q3 i?` Dwisaptarini et al. concluded VR simulator training had equivalent effects in improving visuo-tactile performance. [→ Ruslin Muhammad 2026 (2)](#ruslin-muhammad-2026-2)
 
 ## Evidence
 
@@ -45,7 +44,7 @@ sources:
 
 Ruslin Muhammad, Sjamsudin Endang, Hanafiah Olivia Avriyanti, Stevanie Carolina, Kurniawan Sri Hastuti, Anshar Muh, Boffano Paolo, Forouzanfar Tymour, Sukotjo Cortino. (2026). Exploring the impact of immersive reality for enhancing clinical training in dental education: a systematic review. BMC Medical Education. https://doi.org/10.1186/s12909-026-09739-x
 
-`q2 · i?` · `review · r2`
+`q3 · i?` · `review · r2`
 
 In the review's procedural-time and errors synthesis, the Vincent et al. study is reported as "finding no significant differences compared to conventional practice on plastic teeth (Kavo)". Equivalence was not tested beyond this non-significant result; no effect size is printed.
 
@@ -55,7 +54,7 @@ In the review's procedural-time and errors synthesis, the Vincent et al. study i
 
 Ruslin Muhammad, Sjamsudin Endang, Hanafiah Olivia Avriyanti, Stevanie Carolina, Kurniawan Sri Hastuti, Anshar Muh, Boffano Paolo, Forouzanfar Tymour, Sukotjo Cortino. (2026). Exploring the impact of immersive reality for enhancing clinical training in dental education: a systematic review. BMC Medical Education. https://doi.org/10.1186/s12909-026-09739-x
 
-`q2 · i?` · `review · r2`
+`q3 · i?` · `review · r2`
 
 The review reports Dwisaptarini et al.'s RCT of minimal invasive caries removal training among sixth-year students as "concluding VR simulator training equivalently improved visuo-tactile performance" relative to conventional extracted teeth. No effect size is printed.
 
@@ -66,11 +65,11 @@ The review reports Dwisaptarini et al.'s RCT of minimal invasive caries removal 
 
 ## Related Claims
 
-- [Virtual haptic drilling training achieved outcomes similar to conventional practice in less time in restorative dentistry](ir-shortens-dental-training-duration.md) — related
+- [In one restorative dentistry trial, practice on a haptic virtual simulator took less drilling time than practice on plastic teeth, with similar outcomes reported](ir-shortens-dental-training-duration.md) — related
 - [Students' self-ratings of operational understanding, technical skills and system usability did not differ significantly between VR-based and conventional training](no-difference-operational-skills-usability.md) — a broader claim this one bears on
-- [Review syntheses: VR/AR most often improved academic achievement and motivation, but sometimes performed no better than conventional technologies](vr-ar-advantages-achievement-motivation-with-null-contrast.md) — a broader claim this one bears on
+- [A review of 117 K-12 STEM articles found VR/AR benefits reported most often for academic achievement, then motivation, though AR did not always beat conventional technologies such as digital video](vr-ar-advantages-achievement-motivation-with-null-contrast.md) — a broader claim this one bears on
 - [Immersive technologies such as virtual reality should reinforce, not substitute, the original educational action](vr-reinforcement-not-substitute.md) — related
-- [Immersive reality training produced higher knowledge and skill scores than conventional training in dental studies](ir-improves-dental-knowledge-skill-scores.md) — reports the opposite
+- [In two dental education trials, students trained with virtual simulation scored higher on pulpotomy or periodontal scaling than students trained without it](ir-improves-dental-knowledge-skill-scores.md) — reports the opposite
 - [Haptic virtual reality simulation reduces procedural time for pulpotomy training compared with conventional simulators](ir-reduces-procedural-time-dental.md) — related
 - [Improvements in objective knowledge outcomes (Kirkpatrick Level 2) from technology-enhanced learning were inconsistent across neuroanatomy interventions](tl-neuroanatomy-l2-knowledge-inconsistent.md) — a broader claim this one bears on
 - [In open-ended responses, all 20 students said radiation became perceptible in VR, and all 20 described operability differences between VR and conventional training](qualitative-themes-visualization-versus-operability.md) — related
@@ -89,7 +88,7 @@ The review reports Dwisaptarini et al.'s RCT of minimal invasive caries removal 
 - [Skills trained in a haptic simulator were not transferable to a non-haptic simulator in one randomized trial](haptic-trained-skills-not-transferable-non-haptic-simulator.md) — related
 - [Across 51 included studies, most results favored haptic over non-haptic conditions in surgical virtual simulations](haptics-favored-in-majority-of-surgical-vs-studies.md) — a broader claim this one bears on
 - [Technology-enhanced simulation may result in superior retention of clinical knowledge and skills compared to traditional teaching methods alone, with durable retention for months to years](simulation-improves-knowledge-retention.md) — related
-- [Prior studies cited in the article report mixed results, with Scerbo et al. finding simulated limbs outperformed a VRS for phlebotomy training while later simulator studies found advantages for simulation](mixed-prior-evidence-vrs-versus-traditional-training.md) — related
+- [Prior studies cited in the article report mixed results on virtual reality simulators for phlebotomy and IV training, with some favouring simulated limbs or traditional training and others a simulator or both combined](mixed-prior-evidence-vrs-versus-traditional-training.md) — related
 - [Overall technical quality of treatments was similar between natural and artificial teeth groups](similar-technical-quality-both-groups.md)
 - [In CRT training, proficiency-based progression demonstrated superiority over traditional simulation in which proficiency benchmarks were optional](pbp-superiority-crt-training.md) — related
 - [Adding peer role-play and peer assessment does not change technical procedural proficiency: no significant difference between cohorts in procedural steps and key points](peer-roleplay-technical-proficiency-comparable.md) — related

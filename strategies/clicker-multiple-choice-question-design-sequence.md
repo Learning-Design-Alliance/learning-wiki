@@ -17,7 +17,7 @@ sources:
 # Design clicker questions as multiple choice, starting with simple factual review questions and ending with application problems
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 2 studies (1 causal, 1 review), `q2` · 0 of 2 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 5 studies (4 causal, 1 review), `q2`–`q3` · 1 of 5 report an effect size · 1 claim rests on one study
 
 ## Description
 The article's integration strategy recasts warm-up, homework, and review questions into multiple-choice or simple-answer formats because clickers cannot accept fractions, rational numbers, or symbols. Teachers "started with some simple and primarily factual questions" to review and activate prior knowledge, then asked more challenging conceptual questions during the lesson, ending with application problems. The teacher's journal recorded that trial-group students made connections to prior knowledge under this design.

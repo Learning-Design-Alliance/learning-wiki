@@ -46,7 +46,7 @@ First LP assessment in the randomized trial (88 students, blinded dual scoring).
 
 ## Related Claims
 - [LP skill retention at 3 months is comparable between VR-supplemented and conventional training groups, with skills declining in both groups](lp-skill-retention-comparable-three-months.md) — related
-- [Adding 10 minutes of VR training to conventional training yields overall LP proficiency comparable to 30 minutes of purely conventional training in preclinical medical students](vr-supplemented-lp-training-comparable-overall-proficiency.md) — related
+- [Replacing 10 of 30 minutes of conventional lumbar puncture training with VR made no significant difference to overall proficiency in preclinical medical students](vr-supplemented-lp-training-comparable-overall-proficiency.md) — related
 - [No statistically significant difference in procedural performance between VR and slideshow lecture groups](vr-slideshow-similar-procedural-performance-usg-lp.md) — related
 - [The two training modalities show complementary step-level strengths: CT outperforms VRT in preparation, anesthesia administration and procedure completion, while VRT outperforms CT in measuring CSF pressure](step-level-complementary-strengths-vr-vs-ct.md) — related
 - [Students who received VR-supplemented LP training report higher interest in LP and higher training satisfaction than conventionally trained students](vr-training-higher-interest-and-satisfaction.md) — related

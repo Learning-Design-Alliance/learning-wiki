@@ -14,7 +14,7 @@ generated:
 # Problem Solving
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 20 claims (10 for, 8 mixed, 2 against) · 31 studies (13 causal, 6 review, 5 theoretical, 2 quant-synthesis, 2 qualitative, 2 design, 1 associational), `q1`–`q4` · 7 of 31 report an effect size · 15 claims rest on one study
+> **Evidence** · 20 claims (10 for, 8 mixed, 2 against) · 36 studies (15 causal, 7 review, 5 theoretical, 4 quant-synthesis, 2 qualitative, 2 design, 1 associational), `q1`–`q4` · 9 of 36 report an effect size · 13 claims rest on one study
 
 ## Description
 Problem solving is the element in which learners identify, analyze, and respond to a challenge by generating and evaluating possible solutions. It is useful when the instructional goal is not only recall, but reasoned action in the face of constraints.
@@ -56,7 +56,7 @@ Problem solving is the element in which learners identify, analyze, and respond 
 - [Productive Failure Improves Conceptual Learning](../claims/productive-failure-improves-conceptual-learning.md) [+W]
 - [Example–problem sequences reduce cognitive load and improve learning outcomes](../claims/worked-example-problem-sequences.md) [+W]
 - [Usability testing with educators and developers identified chatbot strengths for independent challenge-solving but limited feedback for low-participation learners](../claims/usability-test-strengths-and-limits.md) [+W]
-- [Problem-based learning connecting coursework and practice is associated with stronger candidate skill development and self-efficacy](../claims/problem-based-principal-preparation-self-efficacy.md) [+W]
+- [A review of principal training describes problem-based learning that links coursework and practice as building candidates' skills and sense of self-efficacy](../claims/problem-based-principal-preparation-self-efficacy.md) [+W]
 - [Evaluating GenAI-generated solutions produced no significant differences on midterm scores, final exam scores, course percentages, or normalized exam change relative to solving problems directly](../claims/genai-evaluation-null-summative-algorithms.md) [~W]
 - [QR faculty on several CSU campuses are incorporating active-learning and problem-solving pedagogies into redesigned entry-level math courses](../claims/active-learning-pedagogies-qr-redesign.md) [+W]
 - [VSDR helped students reflect on alternative problem-solving approaches to tasks and suggest improvements to their own](../claims/vsdr-alternative-problem-solving-reflection.md) [+W]
@@ -144,7 +144,7 @@ Well-designed problem-solving tasks sit at the right point on the guidance spect
 
 ### Claims
 <!- - Claims bearing on this element, each a link to a claim page followed by its evidence tag, e.g. [+M] - ->
-- [Problem-based learning connecting coursework and practice is associated with stronger candidate skill development and self-efficacy](../claims/problem-based-principal-preparation-self-efficacy.md) [+W]
+- [A review of principal training describes problem-based learning that links coursework and practice as building candidates' skills and sense of self-efficacy](../claims/problem-based-principal-preparation-self-efficacy.md) [+W]
 - [Evaluating GenAI-generated solutions produced no significant differences on midterm scores, final exam scores, course percentages, or normalized exam change relative to solving problems directly](../claims/genai-evaluation-null-summative-algorithms.md) [~W]
 - [QR faculty on several CSU campuses are incorporating active-learning and problem-solving pedagogies into redesigned entry-level math courses](../claims/active-learning-pedagogies-qr-redesign.md) [+W]
 

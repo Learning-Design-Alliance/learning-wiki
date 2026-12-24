@@ -43,7 +43,7 @@ Based on the significant experimental-group gains and the null control-group res
 
 ## Claims
 
-- [Explicit reading strategy instruction produced a statistically significant pre-to-post gain in reading comprehension for Ethiopian EFL university students](../claims/strategy-instruction-significant-prepost-gain-efl.md) [+W]
+- [Ethiopian EFL university students taught reading strategies gained significantly from pre-test to post-test but did not significantly outscore a class taught conventionally](../claims/strategy-instruction-significant-prepost-gain-efl.md) [+W]
 - [EFL preparatory students explicitly taught four reading comprehension strategies with short stories scored higher on a reading comprehension post-test than a non-randomised group following the regular syllabus, in a study with no pre-test](../claims/explicit-strategy-instruction-short-stories-improve-efl-reading-comprehension.md) [+W]
 
 ## Related Strategies

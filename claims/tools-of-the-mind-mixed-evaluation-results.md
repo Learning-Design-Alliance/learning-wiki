@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Tools of the Mind curriculum effects are mixed across evaluations: null in prekindergarten, substantial in high-poverty kindergarten schools"
-description: "Tools of the Mind curriculum effects are mixed across evaluations: null in prekindergarten, substantial in high-poverty kindergarten schools"
+title: "Tools of the Mind effects are mixed across randomised evaluations: none in a larger prekindergarten trial, substantial in high-poverty kindergarten schools"
+description: "Tools of the Mind effects are mixed across randomised evaluations: none in a larger prekindergarten trial, substantial in high-poverty kindergarten schools"
 id: tools-of-the-mind-mixed-evaluation-results
 status: review
 generated:
@@ -28,14 +28,14 @@ sources:
     rigour: 3
 ---
 
-# Tools of the Mind curriculum effects are mixed across evaluations: null in prekindergarten, substantial in high-poverty kindergarten schools
+# Tools of the Mind effects are mixed across randomised evaluations: none in a larger prekindergarten trial, substantial in high-poverty kindergarten schools
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · review `r3` · `q2`–`q3` · `i2` medium
 > **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i2` A large cluster randomized trial of the kindergarten Tools of the Mind curriculum found substantial effects (ES = 0.30–0.80) on vocabulary, reasoning, and attention in high-poverty schools, but a prekindergarten evaluation found no effects. [→ Blair 2015](#blair-2015)
+`q3 i2` A large cluster randomized trial of the kindergarten Tools of the Mind curriculum found substantial effects (ES = 0.30–0.80) on vocabulary, reasoning, and attention in high-poverty schools, but a larger prekindergarten evaluation found no effects. [→ Blair 2015](#blair-2015)
 `q2 i?` A randomized evaluation of the prekindergarten version with a larger, more diverse sample found no effects on academic ability or self-regulation. [→ Blair 2015 (2)](#blair-2015-2)
 
 ## Evidence
@@ -56,7 +56,7 @@ Blair, Clancy & Raver, C. Cybele. (2015). School Readiness and Self-Regulation: 
 
 `q2 · i?` · `review · r3`
 
-The review reports that a randomized evaluation of the prekindergarten version "found no effects of Tools on any aspect of academic ability or any aspect of self-regulation." A small-scale randomized evaluation with Spanish-speaking English-language learners had found effects on executive function measures. No effect size is printed for the null result.
+The review reports that a randomized evaluation of the prekindergarten version "found no effects of Tools on any aspect of academic ability or any aspect of self-regulation." An earlier small-scale randomized evaluation of the preschool version, with English-language learners from Spanish-speaking low-income homes, had found effects on executive function measures. No effect size is printed for the null result.
 
 > "However, a randomized evaluation of the prekindergarten version of the curriculum with a larger, more diverse sample found no effects of Tools on any aspect of academic ability or any aspect of self-regulation, including direct assessments of executive functions and teacher ratings of emotion regulation (Wilson & Farran 2012)."
 

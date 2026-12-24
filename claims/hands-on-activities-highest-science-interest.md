@@ -46,6 +46,6 @@ The article reports, citing a large-sample study of about 8000 learners aged 11-
 
 ## Related Claims
 - [High school students report they learn best through interactive, hands-on projects, real-world applications, and discussions rather than lectures, note-taking, and worksheets](students-report-hands-on-learning-most-effective.md) — related
-- [Among pedagogical interventions, procedural and conceptual learning programs have the highest pooled effect sizes while inquiry-based learning is least effective](pedagogical-subtypes-procedural-conceptual-highest.md) — related
+- [In a meta-analysis of Sub-Saharan African studies, teaching interventions focused on procedural or conceptual learning had the largest pooled effects and inquiry-based learning the smallest, though the conceptual estimate is very imprecise](pedagogical-subtypes-procedural-conceptual-highest.md) — related
 - [Girls show less confidence and interest in math and science from early adolescence, and a strong math/science self-concept predicts course choice and performance for both genders](girls-confidence-interest-gap-self-concept-predicts-choices.md) — related
 - [Hands-on learning shows a large impact on science achievement](hands-on-learning-science-achievement-effect.md) — related

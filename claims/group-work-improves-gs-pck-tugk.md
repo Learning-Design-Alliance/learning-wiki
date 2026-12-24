@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Graduate students' PCK performance on the TUG-K task was significantly better in groups than individually, and discussions tended to shift answers toward more common introductory difficulties"
-description: "Graduate students' PCK performance on the TUG-K task was significantly better in groups than individually, and discussions tended to shift answers toward more common introductory difficulties"
+title: "Physics graduate students identified common introductory difficulties with kinematics graphs better in groups than when working alone just before, and groups that had disagreed more often settled on the more common difficulty"
+description: "Physics graduate students identified common introductory difficulties with kinematics graphs better in groups than when working alone just before, and groups that had disagreed more often settled on the more common difficulty"
 id: group-work-improves-gs-pck-tugk
 status: review
 generated:
@@ -28,16 +28,16 @@ sources:
     rigour: 1
 ---
 
-# Graduate students' PCK performance on the TUG-K task was significantly better in groups than individually, and discussions tended to shift answers toward more common introductory difficulties
+# Physics graduate students identified common introductory difficulties with kinematics graphs better in groups than when working alone just before, and groups that had disagreed more often settled on the more common difficulty
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2` · `i2` medium
-> **Currency** · newest study 2013 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2013 · not yet checked against its sources · not reviewed by a person
 > **Design limits** · Alexandru Maries and Chandralekha Singh 2013 (2): the intervention came bundled with another change (read from the study by two models, 2026-11-17)
 
 ## Subclaims
-`q2 i2` Graduate students identified introductory difficulties significantly better working in groups (mean 4.67) than individually (mean 4.21), with p=0.033 and Cohen's d of 0.78. [→ Alexandru Maries and Chandralekha Singh 2013](#alexandru-maries-and-chandralekha-singh-2013)
-`q2 i?` In 45 of 74 instances where group members had individually disagreed (61%), discussion converged on the incorrect answer more common among introductory students. [→ Alexandru Maries and Chandralekha Singh 2013 (2)](#alexandru-maries-and-chandralekha-singh-2013-2)
+`q2 i2` Graduate students identified introductory difficulties significantly better working in groups (mean 4.67) than they had individually just before (mean 4.21), with p=0.033 and Cohen's d of 0.78. [→ Alexandru Maries and Chandralekha Singh 2013](#alexandru-maries-and-chandralekha-singh-2013)
+`q2 i?` In 45 of 74 instances where group members had individually disagreed (61%), discussion converged on the wrong answer that is more common among introductory students, which was the better response on this task. [→ Alexandru Maries and Chandralekha Singh 2013 (2)](#alexandru-maries-and-chandralekha-singh-2013-2)
 
 ## Evidence
 
@@ -47,7 +47,7 @@ Alexandru Maries and Chandralekha Singh. (2013). Exploring Pedagogical Content K
 
 `q2 · i2` · `causal · r1`
 
-Comparison of individual (N=25, avg 4.21, sd 0.57) and group (N=12 groups, avg 4.67, sd 0.59) PCK scores out of a maximum of 6.70; the t-test shows the difference "statistically significant (p=0.033)" with Cohen's d of 0.78.
+The same students did the task alone and then repeated it in groups of two or three in one class session, so practice is not separated from discussion. Comparison of individual (N=25, avg 4.21, sd 0.57) and group (N=12 groups, avg 4.67, sd 0.59) PCK scores out of a maximum of 6.70; the t-test shows the difference "statistically significant (p=0.033)" with Cohen's d of 0.78.
 
 > "A t-test indicates that the difference in performance is statistically significant (p=0.033). In addition, calculation of Cohen‟s d gives a reasonable effect size of 0.78."
 

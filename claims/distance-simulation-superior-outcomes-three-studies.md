@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Three comparative studies reported superior outcomes for distance simulation over traditional training, involving augmented reality telementoring, remote robotic teaching, and a virtual classroom
-description: Three comparative studies reported superior outcomes for distance simulation over traditional training, involving augmented reality telementoring, remote robotic teaching, and a virtual classroom
+title: "Distance simulation matched on-site training in 29 of 32 studies of technical skills, and three studies using augmented reality telementoring, remote robotic teaching, or a virtual classroom reported superior outcomes"
+description: "Distance simulation matched on-site training in 29 of 32 studies of technical skills, and three studies using augmented reality telementoring, remote robotic teaching, or a virtual classroom reported superior outcomes"
 id: distance-simulation-superior-outcomes-three-studies
 status: review
 generated:
@@ -36,7 +36,7 @@ sources:
     rigour: 3
 ---
 
-# Three comparative studies reported superior outcomes for distance simulation over traditional training, involving augmented reality telementoring, remote robotic teaching, and a virtual classroom
+# Distance simulation matched on-site training in 29 of 32 studies of technical skills, and three studies using augmented reality telementoring, remote robotic teaching, or a virtual classroom reported superior outcomes
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · review `r3` · `q2`
@@ -55,7 +55,7 @@ Wei W, Nielsen MS, Nielsen AB, Han Y, Russell L, Konge L, Cold KM. (2026). Hands
 
 `q2 · i?` · `review · r3`
 
-Randomized study of 19 novice medical and premedical students comparing augmented reality telementoring with traditional laparoscopic mentoring; the review reports faster completion times (167 vs. 242 seconds, P = 0.014) favoring ART.
+Of 32 studies comparing distance simulation with traditional on-site training on assessed skills, 29 (91%) found comparable effectiveness and three found distance simulation superior. This is one of the three: a randomized study of 19 novice medical and premedical students comparing augmented reality telementoring with traditional laparoscopic mentoring; the review reports faster completion times (167 vs. 242 seconds, P = 0.014) favoring ART.
 
 > "Participants in the ART group demonstrated a steeper learning curve, faster task completion times (167 vs. 242 seconds, P = 0.014), and fewer failed attempts (8 vs. 13) than those receiving traditional guidance."
 
@@ -75,7 +75,7 @@ Wei W, Nielsen MS, Nielsen AB, Han Y, Russell L, Konge L, Cold KM. (2026). Hands
 
 `q2 · i?` · `review · r3`
 
-Study of 11 novice surgical trainees evaluating a virtual classroom training platform with the Fundamentals of Robotic Surgery curriculum; the review reports significantly higher R-OSAT scores (44.8 vs. 35.3, P = 0.006) with VCT added.
+Study of 11 novice surgical trainees evaluating a virtual classroom training platform with the Fundamentals of Robotic Surgery curriculum; the review reports significantly higher R-OSAT scores (44.8 vs. 35.3, P = 0.006) with VCT added. The comparison was self-directed learning, not in-person teaching.
 
 > "Compared to self-directed FRS learning alone, the addition of VCT led to significantly higher R-OSAT scores (44.8 vs. 35.3, P = 0.006), with further improvement observed when the control group later received VCT."
 
@@ -86,8 +86,8 @@ Study of 11 novice surgical trainees evaluating a virtual classroom training pla
 - [Distance simulation of technical skills achieves skill outcomes comparable to traditional on-site training in most comparative studies](distance-simulation-comparable-to-onsite-technical-skills.md) — related
 - [For lower-stakes basic skills, AR shows noninferiority rather than superiority over traditional instruction](ar-noninferiority-basic-skills.md) — reports the opposite
 - [Telesimulation and remote-facilitated paediatric simulation achieved outcomes comparable to in-person training](telesimulation-comparable-in-person-outcomes.md) — related
-- [Real-time augmented reality speed overlays nearly doubled novice instrument velocity in bimanual carrying, with gains retained at two weeks](ar-speed-overlay-instrument-velocity-retention.md) — related
-- [Review syntheses: VR/AR most often improved academic achievement and motivation, but sometimes performed no better than conventional technologies](vr-ar-advantages-achievement-motivation-with-null-contrast.md) — a broader claim this one bears on
+- [Novices' instrument velocity in bimanual carrying nearly doubled after training with real-time augmented reality speed overlays, and the gain was still present at two weeks](ar-speed-overlay-instrument-velocity-retention.md) — related
+- [A review of 117 K-12 STEM articles found VR/AR benefits reported most often for academic achievement, then motivation, though AR did not always beat conventional technologies such as digital video](vr-ar-advantages-achievement-motivation-with-null-contrast.md) — a broader claim this one bears on
 - [Immersive technologies such as virtual reality should reinforce, not substitute, the original educational action](vr-reinforcement-not-substitute.md) — related
 - [Sensor-based force measurement discriminates skill levels, with experts suturing faster and with lower applied force than novices](force-sensing-discriminates-surgical-skill.md) — related
 - [Single-group studies uniformly reported improvement after distance simulation training in self-assessment, knowledge, or skills](single-group-prepost-all-improved.md) — related
@@ -95,10 +95,10 @@ Study of 11 novice surgical trainees evaluating a virtual classroom training pla
 - [Adjunctive VR classroom training produces higher validated robotic skills scores than self-directed simulator learning alone in novice trainees](vr-classroom-training-higher-rosats-novices.md) — related
 - [Remote teaching achieves competency outcomes equivalent to traditional learning for basic surgical skills in most studies](rt-equivalent-to-tl-basic-surgical-skills.md) — related
 - [Robotic novices trained with extended reality simulators complete tasks significantly faster than novices with no additional training](xr-training-faster-time-to-complete-than-no-training.md) — related
-- [In thyroid surgery training, simulation and virtual-reality training improved technical performance and task completion time, and simulators were rated as realistic](simulation-vr-improves-thyroid-surgery-technical-performance.md) — related
+- [In thyroid surgery training, virtual-reality simulation gave faster task completion and higher technical-skill scores than textbook learning in one small randomised trial, and simulators were rated as realistic](simulation-vr-improves-thyroid-surgery-technical-performance.md) — related
 - [AR-assisted training improves OSATS Global scores in novice laparoscopic learners](ar-training-improves-osats-global-laparoscopic.md) — related
 - [Across separate studies, complication rates were lower after virtual reality simulation training than in supervised cataract surgery training on patients](vrs-safer-than-supervised-cataract-training.md) — related
-- [Simulation-based training significantly improves surgical trainees' time to completion, technical errors, skills scores and theoretical knowledge in heart valve surgery](sbt-improves-valve-surgery-trainee-outcomes.md) — related
+- [The few studies that measured performance report better times, fewer errors and higher skill and knowledge scores among trainees after heart valve surgery simulation training](sbt-improves-valve-surgery-trainee-outcomes.md) — related
 - [Simulation-based training should be incorporated into surgical curricula targeting novice learners](simulation-training-should-be-incorporated-into-curricula.md) — related
 - [Simulation-based training significantly improves technical performance and accelerates skill acquisition in robotic surgery](simulation-training-improves-technical-performance.md) — related
 - [PainScan training produces superior pain assessment skill development compared to on-site training](painscan-superior-skill-development-vs-onsite.md) — related

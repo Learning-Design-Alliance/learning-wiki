@@ -13,7 +13,7 @@ generated:
 # Elaboration
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 35 claims (18 for, 11 mixed, 6 against) · 38 studies (23 causal, 6 quant-synthesis, 5 review, 4 associational), `q1`–`q4` · 14 of 38 report an effect size · 29 claims rest on one study
+> **Evidence** · 35 claims (18 for, 11 mixed, 6 against) · 41 studies (26 causal, 6 quant-synthesis, 5 review, 4 associational), `q1`–`q4` · 16 of 41 report an effect size · 28 claims rest on one study
 
 ## Description
 Elaboration is the process of expanding on new information by relating it to what one already knows — generating explanations, examples, analogies, or "why" and "how" questions. As an instructional element, it means designing prompts and activities that require learners to produce these connections rather than passively rereading material. Elaboration deepens encoding by integrating new content into existing knowledge structures, making it more retrievable and more transferable.
@@ -61,13 +61,13 @@ Elaboration improves retention and comprehension because deeper processing at en
 - [Elaborative-interrogation students are less confident in their incorrect recognition selections than reading controls, who express great confidence in erroneous answers](../claims/elaborative-interrogation-reduces-confidence-in-errors.md) [+W]
 - [Elaborating with relevant prior knowledge yielded significantly higher immediate recall than elaborating without relevant prior knowledge](../claims/elaboration-with-prior-knowledge-beats-elaboration-without.md) [+W]
 - [Elaboration during the problem-based discussion had no significant main effect on immediate or delayed recall](../claims/no-main-effect-of-elaboration-on-recall.md) [-W]
-- [Quality of self-generated examples correlated with knowledge transfer and perceived learning control but not with knowledge retention](../claims/example-quality-correlates-transfer-control.md) [~W]
+- [The quality of student teachers' self-generated examples correlated with knowledge transfer and perceived learning control, but not significantly with knowledge retention](../claims/example-quality-correlates-transfer-control.md) [~W]
 - [Inserted questions elicit more correct and fewer incorrect elaborations than post-reading questions, with no condition differences in paraphrases](../claims/inserted-questions-more-correct-elaborations.md) [~W]
 - [Reading provided examples is not more effective than generating examples for learning relational categories](../claims/reading-not-superior-to-generating-examples.md) [+W]
 - [Anticipatory self-explanation prompts led to larger gains in diagnostic strategy description scores than retrospective prompts for apprentices with higher prior knowledge](../claims/prior-knowledge-moderates-prompt-direction-strategy-description.md) [~W]
 - [Self-explanation quality correlated with prior knowledge and post-test knowledge but not with learning gains](../claims/self-explanation-quality-correlations-null-gain.md) [~W]
 - [Generating own examples after instruction produced better retention and transfer than studying provided examples](../claims/self-generated-beat-provided-examples-retention-transfer.md) [+W]
-- [Accumulation and cross-text elaboration are uncorrelated and show opposite-sign correlations with intertextual comprehension](../claims/strategy-dimensions-uncorrelated-opposite-correlations.md) [~W]
+- [Self-reported accumulation and cross-text elaboration are uncorrelated and show opposite-sign correlations with intertextual comprehension](../claims/strategy-dimensions-uncorrelated-opposite-correlations.md) [~W]
 - [Prompted and control groups show no significant differences in separative elaborations within domains or in additions](../claims/no-prompt-effect-within-domain-elaborations-additions.md) [-W]
 - [Older adults produce fewer internal details than younger adults during elaboration across both experiments](../claims/aging-fewer-internal-details-elaboration.md) [~W]
 - [Self-explanation-based and inquiry learning elicit more elaborative processes than hypermedia and observational learning, fully for hypothesis testing and integrating and partly for giving explanations](../claims/generation-approaches-elicit-more-elaborative-processes.md) [+W]

@@ -45,7 +45,7 @@ This is the authors' Discussion interpretation, not a separately tested result: 
 
 
 ## Related Claims
-- [The games' knowledge gains are attributed to the single game element of rules and goals, with competition intentionally omitted over anxiety concerns](rules-and-goals-element-attributed-gains-competition-omitted.md) — related
+- [The authors of a pharmacology games study attribute its knowledge gains to rules and goals alone, having left out competition over anxiety concerns, but tested no other game element](rules-and-goals-element-attributed-gains-competition-omitted.md) — related
 - [Collaborative Learning Improves Outcomes](collaborative-learning-improves-outcomes.md) — related
 - [Competition was a constant source of enjoyment for math circle participants, with evaluation focused on the task rather than the individual](competition-enjoyment-task-focused-evaluation.md) — related
 - [The article argues, on theoretical grounds, that PBL + CBL stimulates motivation, judgment, collaboration, and interdisciplinary integration in lymphoma training](pbl-cbl-theoretical-advantages-lymphoma.md) — related

@@ -46,5 +46,5 @@ Differential item functioning analyses using t-tests and linear regression on th
 
 ## Related Claims
 - [Cultivate survey items function without systematic bias across student groups by race/ethnicity, gender, economic disadvantage, learning differences, or EL status](cultivate-items-no-bias-across-student-groups.md) — related
-- [Differential item functioning appeared for home language (item 16) and teaching subject (items 2 and 3), but differential test functioning showed no overall group benefit](ctck-dif-dtf-results.md) — related
+- [A test of teachers' computational thinking knowledge gave no significant overall advantage by home language or teaching subject, although three items favoured one group](ctck-dif-dtf-results.md) — related
 - [The overall CT–PCK Survey functioned similarly across teacher characteristic groups, though some items showed raw differential item functioning above 0.64 logits](ct-pck-dif-dtf-findings.md) — related

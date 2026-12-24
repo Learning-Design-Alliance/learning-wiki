@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Adaptive G-UKT reportedly establishes competitive state-of-the-art knowledge tracing performance, particularly under sparse observation regimes
-description: Adaptive G-UKT reportedly establishes competitive state-of-the-art knowledge tracing performance, particularly under sparse observation regimes
+title: "Adaptive G-UKT had the highest AUC of the knowledge tracing models compared on four benchmark datasets, but only its gain on the dense dataset was large"
+description: "Adaptive G-UKT had the highest AUC of the knowledge tracing models compared on four benchmark datasets, but only its gain on the dense dataset was large"
 id: adaptive-g-ukt-competitive-performance-sparse-regimes
 status: review
 generated:
@@ -21,14 +21,14 @@ sources:
     rigour: 2
 ---
 
-# Adaptive G-UKT reportedly establishes competitive state-of-the-art knowledge tracing performance, particularly under sparse observation regimes
+# Adaptive G-UKT had the highest AUC of the knowledge tracing models compared on four benchmark datasets, but only its gain on the dense dataset was large
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person · recheck by 2029: tool and model accuracy changes quickly
 
 ## Subclaims
-`q2 i?` The authors report that Adaptive G-UKT achieves competitive state-of-the-art predictive performance on four benchmark datasets, with its strongest advantage under sparse observation regimes. [→ Jia Nan 2026](#jia-nan-2026)
+`q2 i?` Adaptive G-UKT had the highest AUC on all four benchmark datasets; its lead over UKT, the closest earlier model, was 4.99 points on the dense AS2009 dataset and 0.04 to 0.20 points on the other three, including the sparse NIPS34 dataset. [→ Jia Nan 2026](#jia-nan-2026)
 
 ## Evidence
 
@@ -38,7 +38,7 @@ Jia Nan, Su Weitao, Xian Junrui, Zou Shijia, Xia Yixue. (2026). Adaptive G-UKT: 
 
 `q2 · i?` · `design · r2`
 
-The article's summary of its benchmark experiments on four real-world sequential datasets, stating that "Adaptive G-UKT establishes competitive state-of-the-art performance, particularly under sparse observation regimes". No effect sizes or test statistics are printed in the available text.
+Benchmark comparison with eight earlier knowledge tracing models on four datasets (Table 3). AUC for Adaptive G-UKT against UKT was 90.62 and 85.63 on AS2009 (long, dense sequences), 93.37 and 93.20 on AL2005, 81.82 and 81.78 on BD2006, and 80.55 and 80.35 on NIPS34 (short, sparse sequences). The authors' summary says the advantage is greatest in sparse data, but their table shows the large gain on the dense dataset. No significance test is reported.
 
 > "The results demonstrate that Adaptive G-UKT establishes competitive state-of-the-art performance, particularly under sparse observation regimes."
 
@@ -47,6 +47,6 @@ The article's summary of its benchmark experiments on four real-world sequential
 
 ## Related Claims
 - [Visualization analysis indicates the learned graph topology recovers interpretable relational structures such as modular node clusters and directed dependency hierarchies](adaptive-g-ukt-learned-topology-interpretable.md) — related
-- [Existing deep sequential knowledge tracing encoders treat concept nodes as isolated deterministic vectors, limiting handling of structural sparsity and epistemic uncertainty](kt-encoders-entity-isolated-deterministic-limits.md) — related
+- [The authors of one knowledge tracing model argue that most deep sequential models treat concepts as isolated and give point estimates, which limits them when data are sparse or noisy](kt-encoders-entity-isolated-deterministic-limits.md) — related
 - [Maintenance and generalization evidence is sparse: five of nine studies had no maintenance data, and only one study reported generalization results](tcsm-sparse-maintenance-generalization.md) — related
 - [SPARFA-B recovered interpretable concept factors from real-world Grade 8 Earth science responses with only 13.5% of graded learner-question responses observed](sparfa-b-earth-science-real-data-demonstration.md) — related

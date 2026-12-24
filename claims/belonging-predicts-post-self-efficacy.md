@@ -49,7 +49,7 @@ SEM path analysis (RQ4) in the same 501-student course; the article prints the f
 - [Self-Efficacy](../learner-variables/self-efficacy.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [End-of-physics-2 self-efficacy is directly predicted by prior self-efficacy (b = 0.41), belonging (b = 0.35), peer interaction (b = 0.21) and perceived recognition (b = 0.16)](self-efficacy-predicted-belonging-peer-interaction-recognition.md) — related
+- [Students' self-efficacy at the end of physics 2 was associated with their earlier self-efficacy (b = 0.41), sense of belonging (b = 0.35), peer interaction (b = 0.21) and perceived recognition (b = 0.16)](self-efficacy-predicted-belonging-peer-interaction-recognition.md) — related
 - [Perceived recognition, peer interaction, and belonging each predict end-of-course physics self-efficacy and interest after controlling for pre-course self-efficacy and interest](learning-environment-predicts-post-motivational-beliefs.md) — a broader claim this one bears on
 - [Sense of belonging is the largest predictor of post-course physics self-efficacy, and belonging uniquely explains substantial variance in self-efficacy](belonging-largest-predictor-post-self-efficacy.md) — related
 - [Peer interaction covaries with belonging and perceived recognition and uniquely explains very little additional variance in student outcomes](peer-interaction-covaries-small-unique-variance.md) — related

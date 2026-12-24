@@ -28,7 +28,7 @@ sources:
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person · recheck by 2029: tool and model accuracy changes quickly
 
 ## Subclaims
-`q2 i?` In a large-scale national exam, AI model accuracy per rubric item ranges between 60% and 80%, falling slightly below average human inter-rater agreement (gap ~5% for most items, never exceeding 15%). [→ Curi 2026](#curi-2026)
+`q2 i?` On 50 calibration texts from a large-scale national exam, AI model accuracy per rubric item ranges between 60% and 80%, falling slightly below average human inter-rater agreement (gap of about 5% for more than half of the items, never exceeding 15%). [→ Curi 2026](#curi-2026)
 
 ## Evidence
 
@@ -38,7 +38,7 @@ Curi, M. E., Capdehourat, G., Amigo, I., Romano, M., Serra, R., Silveira, A., Pe
 
 `q2 · i?` · `design · r2`
 
-Analysis of the 2024 calibration phase (50 texts, each scored 10 times by the AI model) comparing mean AI accuracy to average human inter-rater agreement per rubric item (Fig. 3). The article reports "AI model accuracy ranges between 60% and 80%" with gaps of about 5% for most items.
+Analysis of the 2024 calibration phase (50 texts, each scored 10 times by the AI model) comparing mean AI accuracy to average human inter-rater agreement per rubric item (Fig. 3). The article reports "AI model accuracy ranges between 60% and 80%" with gaps of about 5% for more than half of the items. The prompts had been adjusted on these same texts. In random samples of 1,000 texts each from the 2024 and 2025 exams, accuracy against a single human score stayed between 60% and 80% for most items.
 
 > "As expected, the model's results fall slightly below the agreement observed between human raters. However, for more than half of the rubric items, this difference is approximately 5%, and for the remaining items, it never exceeds 15%. In absolute terms, AI model accuracy ranges between 60% and 80%."
 
@@ -55,7 +55,6 @@ Analysis of the 2024 calibration phase (50 texts, each scored 10 times by the AI
 - [Spellcheck and autocorrect are not foolproof: efficacy is bounded near 80% and the most common student writing error is now correctly spelled but inappropriate words](spellcheck-not-foolproof-wrong-word-errors.md) — related
 - [ASR-based item-level accuracy scores show moderate agreement with human raters in a Dutch word decoding and passage reading task](asr-accuracy-moderate-agreement-human-raters.md) — related
 - [ChatGPT LLM scores showed only moderate agreement with human transcript scores.](llm-moderate-agreement-human-scores.md) — related
-- [Raters using the rubric agree on at least 80% of grading decisions, with consistent reliability across about 200 students](rubric-inter-rater-reliability-above-80-percent.md) — related
 - [AI-generated short-form physics essays marked by five independent markers averaged 71 ± 2%, in strong agreement with the module average of 71 ± 5%](ai-essays-first-class-physics-essay-marks.md) — related
 - [LLM marking agrees with human markers on only about half of graded Physics answers, and assigns higher, less variable normalized scores than humans](llm-marking-concordance-with-humans-about-half.md) — related
 - [The LLM was less likely than the human grader to mark a student as completely correct](llm-less-likely-to-mark-completely-correct.md) — related

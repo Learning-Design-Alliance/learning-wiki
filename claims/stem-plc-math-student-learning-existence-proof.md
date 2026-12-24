@@ -11,16 +11,16 @@ evidence_strength: weak
 newest_evidence: 2010
 sources:
   - id: fulton-2010
-    resource: "https://www.nctaf.org/resources/events/STEMWingspreadConference.htm"
-    title: "Fulton, K., Doerr, H., & Britton, T. (2010). STEM Teachers in Professional Learning Communities: A Knowledge Synthesis. National Commission on Teaching & America's Future / WestEd. https://www.nctaf.org/resources/events/STEMWingspreadConference.htm"
+    resource: "https://eric.ed.gov/?id=ED521325"
+    title: "Fulton, K., Doerr, H., & Britton, T. (2010). STEM Teachers in Professional Learning Communities: A Knowledge Synthesis. National Commission on Teaching & America's Future / WestEd. https://eric.ed.gov/?id=ED521325"
     author: "Fulton, K., Doerr, H., & Britton, T."
     q: 2
     i: "?"
     kind: review
     rigour: 3
   - id: fulton-2010-2
-    resource: "https://www.nctaf.org/resources/events/STEMWingspreadConference.htm"
-    title: "Fulton, K., Doerr, H., & Britton, T. (2010). STEM Teachers in Professional Learning Communities: A Knowledge Synthesis. National Commission on Teaching & America's Future / WestEd. https://www.nctaf.org/resources/events/STEMWingspreadConference.htm"
+    resource: "https://eric.ed.gov/?id=ED521325"
+    title: "Fulton, K., Doerr, H., & Britton, T. (2010). STEM Teachers in Professional Learning Communities: A Knowledge Synthesis. National Commission on Teaching & America's Future / WestEd. https://eric.ed.gov/?id=ED521325"
     author: "Fulton, K., Doerr, H., & Britton, T."
     q: 2
     i: "?"
@@ -42,7 +42,7 @@ sources:
 
 ### Fulton 2010
 
-Fulton, K., Doerr, H., & Britton, T. (2010). STEM Teachers in Professional Learning Communities: A Knowledge Synthesis. National Commission on Teaching & America's Future / WestEd. https://www.nctaf.org/resources/events/STEMWingspreadConference.htm
+Fulton, K., Doerr, H., & Britton, T. (2010). STEM Teachers in Professional Learning Communities: A Knowledge Synthesis. National Commission on Teaching & America's Future / WestEd. https://eric.ed.gov/?id=ED521325
 
 `q2 · i?` · `review · r3`
 
@@ -52,7 +52,7 @@ Knowledge synthesis finding on student learning impacts, from the Overview of Ke
 
 ### Fulton 2010 (2)
 
-Fulton, K., Doerr, H., & Britton, T. (2010). STEM Teachers in Professional Learning Communities: A Knowledge Synthesis. National Commission on Teaching & America's Future / WestEd. https://www.nctaf.org/resources/events/STEMWingspreadConference.htm
+Fulton, K., Doerr, H., & Britton, T. (2010). STEM Teachers in Professional Learning Communities: A Knowledge Synthesis. National Commission on Teaching & America's Future / WestEd. https://eric.ed.gov/?id=ED521325
 
 `q2 · i?` · `review · r3`
 
@@ -77,7 +77,7 @@ The synthesis's overall judgment on the few mathematics studies: they give "some
 
 ## Related Claims
 - [Existing STEM PLC research is methodologically weak by Standards of Evidence review, with no studies rated adequate, but collectively builds a supportive case for valued PLC effects](stem-plc-research-methodological-rigor-weak.md) — related
-- [Participation in STEM PLCs positively impacts teachers' understanding of or preparedness to teach content and attitudes toward teaching methods](stem-plc-teacher-knowledge-attitude-gains.md) — related
+- [A 2010 synthesis found moderate support for the claim that STEM PLCs can contribute to changes in teachers' content and pedagogical knowledge, and studies reported gains in preparedness and attitudes](stem-plc-teacher-knowledge-attitude-gains.md) — related
 - [PLC at Work has a statistically significant positive effect on state-administered ACT Aspire math achievement scores (effect size = +0.08) after less than two years of implementation](plc-at-work-significant-math-effect.md) — a narrower finding that bears on this claim
 - [vPLC-augmented ASSISTments did not significantly improve overall middle school math achievement relative to a virtual comparison group](vplc-assistments-no-significant-overall-effect.md) — related
 - [Studies of mathematics PLC describe participating teachers as changing their collaboration norms, their understanding of mathematics and its teaching, and their ability to design and carry out teaching](plc-participation-changes-teacher-norms-understanding-practice.md) — related

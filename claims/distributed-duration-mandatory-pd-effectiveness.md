@@ -66,5 +66,5 @@ The review reports that El-Hamamsy et al. (2021) found two-year mandatory PD 'wa
 ## Related Claims
 - [Desimone's five PD elements are common features of effective mandatory PD, cited by 19 of 23 reviewed studies](desimone-five-elements-common-mandatory-pd.md) — related
 - [Choice-based problem-solving attendance shows no considerable effect on overall student performance compared to mandatory attendance](choice-based-attendance-no-performance-effect.md) — related
-- [Positive learner attitudes were measured after only one supervised application and may decline with repeated or mandatory use](attitudes-after-one-supervised-use.md) — related
+- [Chinese college freshmen rated a multimedia vocabulary program favourably, but 80% did not agree to integrating it into their curriculum](attitudes-after-one-supervised-use.md) — related
 - [Reviewed studies report mandatory PD participation improved teacher knowledge, practices, and affective skills](mandatory-pd-participation-reported-knowledge-affective-gains.md) — related

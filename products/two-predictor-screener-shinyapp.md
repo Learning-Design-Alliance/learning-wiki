@@ -26,7 +26,7 @@ A Shiny web application released by Shero et al. that lets educators and researc
 
 - [Current progress monitoring screeners have low positive predictive value for learning disability risk even at high effectiveness (PPV 34.5%, NPV 96.1% at r = 0.70)](../claims/progress-monitoring-low-ppv-baseline-screening.md) [+W]
 - [Incremental variance predicted by PGS over progress monitoring grows with PGS effectiveness, reaching up to 4% and 8.9% at 10% and 20% predictive power and up to 35.9% at the 50% theoretical limit](../claims/pgs-incremental-variance-grows-with-predictive-power.md) [+W]
-- [Adding PGS as an either-cutoff screener alongside progress monitoring raises negative predictive value (fewer false negatives) at all effectiveness levels, while generally lowering PPV](../claims/either-cutoff-pgs-reduces-false-negatives.md) [+W]
+- [In a simulation, adding a polygenic score as an either-cutoff screener alongside progress monitoring raised negative predictive value (fewer missed students) by 0.3 to 3.4 percentage points, while generally lowering positive predictive value](../claims/either-cutoff-pgs-reduces-false-negatives.md) [+W]
 
 ## Related Products and Programmes
 -

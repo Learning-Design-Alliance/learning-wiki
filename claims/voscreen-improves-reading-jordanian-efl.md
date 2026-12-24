@@ -47,7 +47,7 @@ Problems in the article itself, found on checking this page against it: Printed 
 
 ## Related Claims
 - [Jordanian EFL university students in a section taught with Voscreen scored higher on a writing post-test than a section taught traditionally](voscreen-improves-writing-jordanian-efl.md) — related
-- [Explicit instruction of metacognitive reading strategies produced significantly higher post-test reading comprehension scores than traditional instruction among low-proficiency Jordanian EFL university students](metacognitive-strategy-instruction-raises-efl-reading-posttest.md) — related
+- [Low-proficiency Jordanian EFL university students in a class taught metacognitive reading strategies explicitly scored higher on a reading post-test than a class taught traditionally](metacognitive-strategy-instruction-raises-efl-reading-posttest.md) — related
 - [A Voscreen-taught EFL section outscored a traditionally taught section on literal, inferential and critical reading, with the largest differences at the inferential and critical levels](voscreen-reading-subskills-effects.md) — a narrower finding that bears on this claim
 - [A Voscreen-taught EFL section outscored a traditionally taught section on all three writing dimensions reported, with large differences](voscreen-writing-subskills-effects.md) — related
 - [A computer program based on the ADDIE model produced significantly higher reading comprehension post-test scores than traditional teaching among Jordanian ninth graders](addie-computer-program-improves-reading-comprehension-ninth-graders.md) — related

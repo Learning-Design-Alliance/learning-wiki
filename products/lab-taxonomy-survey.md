@@ -13,7 +13,7 @@ generated:
 # Lab Taxonomy Survey
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 An online Qualtrics survey developed by Gayle Geschwind and colleagues to collect instructor-reported information about the structure, goals, activities, grouping, staffing, and evaluation of undergraduate physics lab courses.
@@ -22,7 +22,6 @@ An online Qualtrics survey developed by Gayle Geschwind and colleagues to collec
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [Interviews with 23 lab instructors from 22 countries provided evidence of face, construct, and content validity of the survey](../claims/lab-taxonomy-survey-interview-validation-22-countries.md) [+M]
 
 ## Related Products and Programmes
 -

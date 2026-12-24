@@ -48,5 +48,4 @@ Problems in the article itself, found on checking this page against it: The t va
 - [Tps Higher Speaking Skill Than Conventional](tps-higher-speaking-skill-than-conventional.md)
 - [Think-Pair-Share instruction produces significantly higher eleventh-grade EFL speaking performance than conventional teacher-centered instruction in this study context](tps-improves-efl-speaking-performance-sman5-palu.md) — related
 - [Experimental-group gain in speaking performance was markedly higher than the control-group gain, with fluency showing the most substantial improvement](tps-gain-score-fluency-most-improved.md) — related
-- [Think–Pair–Share instruction produces a large statistically significant achievement advantage over traditional teaching in third-grade science](tps-large-achievement-advantage-third-grade-science.md) — related
 - [Paired training is hypothesized to aid laparoscopic skill learning through knowledge exchange, active reflection during pauses, error analysis, and model learning](paired-training-hypothesized-advantages-laparoscopy.md) — related

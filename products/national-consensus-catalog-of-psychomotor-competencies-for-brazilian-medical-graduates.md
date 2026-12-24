@@ -13,7 +13,7 @@ generated:
 # National Consensus Catalog of Psychomotor Competencies for Brazilian Medical Graduates
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 design), `q3` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 A national consensus-based reference framework developed through a modified Delphi process by Brazilian anesthesiology and surgical specialty societies to specify essential psychomotor competencies and expected performance levels for graduating medical students.
@@ -23,7 +23,7 @@ A national consensus-based reference framework developed through a modified Delp
 
 ### Claims
 - [The final national consensus catalog comprised 363 specialty-specific psychomotor competencies, corresponding to 244 unique competencies after harmonization](../claims/final-catalog-363-specialty-specific-244-unique-competencies.md) [+M]
-- [Most catalog competencies were classified as perform independently (n=274), followed by perform under supervision (n=55) and master the technique (n=34)](../claims/competence-level-distribution-perform-independently-dominant.md) [+M]
+- [Brazilian specialists agreed that graduating medical students should be able to perform most of 363 listed surgical and anesthesiology skills independently](../claims/competence-level-distribution-perform-independently-dominant.md) [+W]
 
 ## Related Products and Programmes
 -

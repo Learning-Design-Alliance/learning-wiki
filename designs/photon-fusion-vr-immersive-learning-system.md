@@ -17,7 +17,7 @@ sources:
 # Photon Fusion-based multi-site VR immersive learning system with real-time voice and shared 3D materials
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 A VR learning environment in which teachers and students connect via Wi-Fi using VR headsets and communicate through Photon Cloud, which acts as a central server to synchronize object states and audio among all clients in real time. Voice communication integrates Photon Fusion with Photon Voice 2, initiated when a client enters the VR classroom. Learning materials include 3D chemistry apparatus, e.g. a flask containing Calcium hypochlorite and a pipette containing hydrochloric acid, with chlorine gas rendered as yellow-green smoke that bleaches blue litmus paper.
@@ -39,7 +39,6 @@ A VR learning environment in which teachers and students connect via Wi-Fi using
 ### Claims
 
 - [VR sickness in the system is minimal overall (SSQ total 12.88), with nausea lowest and oculomotor symptoms most significant](../claims/photon-fusion-minimal-vr-sickness-ssq.md) [+W]
-- [The system receives a good average usability rating (SUS 69.7, grade B) but with wide individual variation, which the authors take to suggest UI consistency issues](../claims/photon-fusion-sus-good-but-variable-usability.md) [+W]
 
 ## Related Designs
 

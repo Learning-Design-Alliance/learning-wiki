@@ -50,7 +50,7 @@ Two paired-samples t-tests, one per group of 25, on the general listening compre
 
 ## Related Claims
 - [Explicit reduced-forms instruction improves Iranian EFL learners' overall listening comprehension more than regular listening instruction alone](reduced-forms-instruction-improves-listening-comprehension.md) — related
-- [Explicit reduced-forms instruction increases EFL learners' ability to produce reduced forms in their own speech, while regular instruction alone does not](reduced-forms-instruction-improves-production.md) — related
+- [Explicit reduced-forms instruction increases the number of reduced forms EFL learners produce in a short recorded speaking task, while regular instruction alone does not](reduced-forms-instruction-improves-production.md) — related
 - [Explicit reduced-forms instruction increases EFL learners' ability to recognize reduced forms in spoken language, while regular instruction alone does not](reduced-forms-instruction-improves-recognition.md) — related
 - [Both the experimental and control classes improved significantly from pre-test to post-test in listening](otil-both-classes-significant-pre-post-gains.md) — possibly the same claim (merge candidate)
 - [Iranian intermediate EFL learners' listening comprehension scores rose significantly from pre-test to post-test after twelve weeks of vodcasting tasks, in one uncontrolled pre-post study](vodcasting-tasks-improve-efl-listening-comprehension.md) — a narrower finding that bears on this claim

@@ -65,6 +65,6 @@ Within-group comparison in the randomized trial for the five expert surgeons ass
 
 ## Related Claims
 - [Expert surgeons completed arthroscopic tasks faster than medical students on the 3D-printed shoulder simulator](cl-3dp-construct-validity-time.md) — related
-- [Medical students improved shoulder anatomy test scores after simulator tasks, with question-level improvement on the 3D-printed simulator only](cl-anatomy-test-gains-simulator-tasks.md) — related
+- [Medical students' shoulder anatomy scores rose after simulator tasks, but the overall gains were not significant, and correct answers rose significantly only in the 3D-printed simulator group](cl-anatomy-test-gains-simulator-tasks.md) — related
 - [The 3D-printed simulator differentiated skill level by ASSET score while the commercially available simulator did not](cl-asset-differentiation-3dp-not-control.md) — related
 - [Expert surgeons completed arthroscopic tasks faster than medical students on the commercially available control simulator](cl-control-construct-validity-time.md) — related

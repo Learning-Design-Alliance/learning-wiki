@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Multigroup CFA supports configural and loading invariance across gender groups, but scalar and strict invariance could not be evaluated conclusively
-description: Multigroup CFA supports configural and loading invariance across gender groups, but scalar and strict invariance could not be evaluated conclusively
+title: "The Teachers' Generative AI Professional Competence Scale has the same factor structure and loadings for men and women, but whether their mean scores can be compared was not established"
+description: "The Teachers' Generative AI Professional Competence Scale has the same factor structure and loadings for men and women, but whether their mean scores can be compared was not established"
 id: multigroup-cfa-gender-invariance-partial
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.1038/s41598-026-65021-6"
     title: "Aldighrir Wafa Mohammed. (2026). Development and validation of the teachers generative AI professional competence scale. Scientific Reports. https://doi.org/10.1038/s41598-026-65021-6"
     author: Aldighrir Wafa Mohammed
-    q: 3
+    q: 2
     i: "?"
     kind: design
     rigour: 3
 ---
 
-# Multigroup CFA supports configural and loading invariance across gender groups, but scalar and strict invariance could not be evaluated conclusively
+# The Teachers' Generative AI Professional Competence Scale has the same factor structure and loadings for men and women, but whether their mean scores can be compared was not established
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r3` · `q3`
+> **Evidence** · 1 study · design `r3` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Configural and loading invariance across gender groups was supported, while scalar and strict invariance could not be evaluated conclusively from the retained output. [→ Aldighrir Wafa Mohammed 2026](#aldighrir-wafa-mohammed-2026)
+`q2 i?` Configural and loading invariance across gender groups was supported, while scalar and strict invariance could not be evaluated conclusively from the retained output. [→ Aldighrir Wafa Mohammed 2026](#aldighrir-wafa-mohammed-2026)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Aldighrir Wafa Mohammed. (2026). Development and validation of the teachers generative AI professional competence scale. Scientific Reports. https://doi.org/10.1038/s41598-026-65021-6
 
-`q3 · i?` · `design · r3`
+`q2 · i?` · `design · r3`
 
-Multigroup confirmatory factor analysis examining measurement invariance across gender groups in the validation sample. The article reports that "scalar and strict invariance could not be evaluated conclusively from the retained output", limiting conclusions about full measurement equivalence.
+Multigroup confirmatory factor analysis examining measurement invariance across gender groups in the full dataset (N = 648). The article reports that "scalar and strict invariance could not be evaluated conclusively from the retained output", limiting conclusions about full measurement equivalence.
 
 > "Multigroup CFA supported configural and loading invariance across the gender groups examined; scalar and strict invariance could not be evaluated conclusively from the retained output"
 

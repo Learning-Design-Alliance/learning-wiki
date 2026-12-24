@@ -13,7 +13,7 @@ generated:
 # Working Memory
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 227 claims (130 show a difference, 60 mixed, 37 no difference) · 189 studies (85 causal, 40 associational, 30 review, 18 quant-synthesis, 9 theoretical, 4 qualitative, 2 design), `q1`–`q4` · 43 of 189 report an effect size · 216 claims rest on one study
+> **Evidence** · 227 claims (130 show a difference, 60 mixed, 37 no difference) · 194 studies (90 causal, 40 associational, 30 review, 18 quant-synthesis, 9 theoretical, 4 qualitative, 2 design), `q1`–`q4` · 44 of 194 report an effect size · 214 claims rest on one study
 
 ## Description
 How much a learner can hold and manipulate at once. It is the best-evidenced dimension here and the most directly actionable: it converts into element counts per screen, whether two sources must be read together, and whether a problem is given whole or as a worked example. Capacity is near-fixed, but *effective* capacity is not — prior knowledge supplies the schemas that let several items be held as one, which is why the same screen overloads a novice and not an expert [~S].
@@ -95,17 +95,17 @@ How much a learner can hold and manipulate at once. It is the best-evidenced dim
 - [Vocabulary fully mediates the effect of working memory on both local and global coherence inference making in 6- to 10-year-olds](../claims/vocabulary-mediation-working-memory-inference.md) [+M] — learners who differ on it differ in outcomes
 - [Children's understanding of whole number advances by one developmental level per additional unit of working memory capacity](../claims/whole-number-ccs-one-level-per-wm-unit.md) [+W] — learners who differ on it differ in outcomes
 - [Rational-number CCS test performance is predicted by working memory capacity and, to a lesser extent, by intrusion errors in the listening span](../claims/rational-number-ccs-predicted-by-wm-and-intrusions.md) [+W] — learners who differ on it differ in outcomes
-- [Adding equations to tree diagrams reduced cognitive load but did not improve learning outcomes](../claims/adding-equations-to-diagrams-reduced-load-not-outcomes.md) [~M] — instruction changes it
+- [Learners given tree diagrams with equations rated their cognitive load lower than learners given tree diagrams alone, but did not learn more](../claims/adding-equations-to-diagrams-reduced-load-not-outcomes.md) [~M] — instruction changes it
 - [Extraneous cognitive load arising from limited scope and high distance in the rule-based game pushed the facilitator toward first- and second-order interventions instead of the third-order interventions the learning goal required](../claims/extraneous-load-shifts-facilitator-to-fol-interventions.md) [+M] — instruction changes it
 - [Higher working memory capacity was associated with better final test performance on advanced materials](../claims/working-memory-predicts-advanced-material-test-performance.md) [+M] — learners who differ on it differ in outcomes
-- [Learning with tree diagrams increased experienced cognitive load across intrinsic, extraneous, germane, and overall measures](../claims/tree-diagrams-increase-cognitive-load.md) [+M] — instruction changes it
+- [Learners given tree diagrams rated their intrinsic, extraneous, germane, and overall cognitive load higher than learners given text with equations](../claims/tree-diagrams-increase-cognitive-load.md) [+M] — instruction changes it
 - [Participants in the rule-based simulation game perceived it as demanding, and learning and applying its procedures and rules hindered investment in their learning goals](../claims/rule-based-sg-procedures-hindered-learning-goals.md) [+M] — instruction changes it
 - [Retrieval practice conditions produced significantly higher cognitive load than rereading](../claims/retrieval-practice-increases-cognitive-load.md) [+M] — instruction changes it
 - [No difference in extraneous cognitive load between modality conditions in VR, contrary to the modality principle](../claims/vr-modality-no-extraneous-load-difference.md) [-M] — instruction changes it
 - [No difference in intrinsic cognitive load between visual-only and audio-visual text conditions in VR](../claims/vr-modality-no-intrinsic-load-difference.md) [-M] — instruction changes it
 - [Visual-only text produces higher germane cognitive load than audio-visual text in VR](../claims/vr-visual-only-higher-germane-load.md) [+M] — instruction changes it
 - [Working memory capacity moderated disfluency effects in one study but not another](../claims/wmc-moderates-disfluency-mixed.md) [~M] — an instructional effect differs with it
-- [Some SRSD students, particularly those with poor working memory, struggled to implement the planning strategies they were taught](../claims/poor-working-memory-hinders-srsd-planning-implementation.md) [+M] — learners who differ on it differ in outcomes
+- [SRSD raised planning time less for students with poor working memory, whom the authors judged less likely to master the planning strategies](../claims/poor-working-memory-hinders-srsd-planning-implementation.md) [+M] — learners who differ on it differ in outcomes
 - [Betweenness centrality decreases as working memory capacity increases](../claims/wmc-decreases-betweenness-centrality.md) [+M] — learners who differ on it differ in outcomes
 - [Harmonic centrality and local clustering coefficient show no relation with working memory capacity](../claims/no-wmc-relation-harmonic-clustering.md) [-M] — learners who differ on it differ in outcomes
 - [Moderate-to-vigorous intensity active breaks are associated with slightly greater working-memory improvements than moderate intensity, in exploratory meta-regression](../claims/mvpa-intensity-moderates-working-memory-effect.md) [~M] — instruction changes it

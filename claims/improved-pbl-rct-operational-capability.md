@@ -47,6 +47,6 @@ Randomized trial of 120 residents (n = 60 per group) with computer-generated blo
 ## Related Claims
 - [Conventional PBL residents score higher in humanistic care during root canal treatment (p < 0.001, d = -0.82)](control-group-humanistic-care-rct-advantage.md) — related
 - [Improved PBL residents obtain patient consent better than conventional PBL residents for both root canal treatment and rubber dam isolation](improved-pbl-patient-consent-advantage.md) — related
-- [Improved PBL advantages for rubber dam isolation concentrate in interpersonal domains, with no significant operational-capability difference](improved-pbl-rdi-interpersonal-advantages.md) — related
+- [In rubber dam isolation, improved PBL beat conventional PBL on overall performance and interpersonal skills, but not on operational capability](improved-pbl-rdi-interpersonal-advantages.md) — related
 - [Adding an endodontic e-learning application to the traditional curriculum significantly improved dental students' performance scores on their first real-patient root canal treatment](e-learning-app-improves-first-rct-performance.md) — related
 - [Both PBL groups show significant within-group DOPS improvement across all assessed dimensions for both procedures](within-group-dops-gains-both-groups.md) — related

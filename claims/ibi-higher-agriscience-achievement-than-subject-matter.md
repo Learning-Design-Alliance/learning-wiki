@@ -37,7 +37,7 @@ sources:
 
 ## Subclaims
 `q2 i?` After adjusting for pretest scores, students taught through inquiry-based instruction scored significantly higher on content knowledge posttests than students taught through the subject matter approach on six of seven instructional units. [→ Thoron 2011](#thoron-2011)
-`q2 i?` The largest adjusted difference appeared on the sixth instructional unit, where the inquiry group's posttest advantage was statistically significant. [→ Thoron 2011 (2)](#thoron-2011-2)
+`q2 i?` The largest difference in posttest means appeared on the sixth instructional unit (81.64 versus 60.00 out of 100) and was statistically significant after adjusting for pretest scores. [→ Thoron 2011 (2)](#thoron-2011-2)
 
 ## Evidence
 
@@ -47,7 +47,7 @@ Thoron, A. C., & Myers, B. E. (2011). Effects of Inquiry–based Agriscience Ins
 
 `q2 · i?` · `causal · r2`
 
-Quasi-experimental ANCOVA with student pretest as covariate, comparing intact inquiry-based (n = 170) and subject matter (n = 135) classes across seven units; the article reports this second-unit contrast as "statistically significant" with F(19,550) = 17.30, p ≤ .001, r2 = .20.
+Quasi-experimental ANCOVA with student pretest as covariate, comparing intact inquiry-based (n = 170) and subject matter (n = 135) classes across seven units, with teaching methods assigned at random to classes. The first unit showed no significant difference (p = .09). The article reports this second-unit contrast as "statistically significant" with F = 17.30, p ≤ .001, r2 = .20.
 
 > "This difference in posttest scores was found to be statistically significant , F(19,550) = 17.30, p ≤ .001, r2 = .20."
 
@@ -57,12 +57,12 @@ Thoron, A. C., & Myers, B. E. (2011). Effects of Inquiry–based Agriscience Ins
 
 `q2 · i?` · `causal · r2`
 
-Same ANCOVA analysis for the sixth instructional unit: the inquiry-based group mean was 81.64 (SD = 10.32) versus the subject matter group mean of 60.00 (SD = 16.35), reported as "statistically significant" with F(41,219) = 230.72, p ≤ .001, r2 = .62.
+Same ANCOVA analysis for the sixth instructional unit: the inquiry-based group mean was 81.64 (SD = 10.32) versus the subject matter group mean of 60.00 (SD = 16.35), reported as "statistically significant" with F = 230.72, p ≤ .001, r2 = .62.
 
 > "This difference in posttest scores was found to be statistically significant, F(41,219) = 230.72, p ≤ .001, r2 = .62."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The F tests print impossible degrees of freedom for n = 305, e.g. F(19,550) and F(41,219); Table 6 gives df = 2. Unit 3 subject matter mean is 60.39 in the tables and 63.39 in the text.
 
 ## Related Claims
 - [Inquiry-based instruction produces higher argumentation skills than the subject matter approach in secondary agriscience students](inquiry-based-instruction-higher-argumentation-skills-agriscience.md) — related

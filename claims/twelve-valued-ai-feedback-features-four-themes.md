@@ -64,6 +64,6 @@ Feature-level coding of the same 1160 justifications; the article adds that "no 
 
 
 ## Related Claims
-- [Students overwhelmingly prefer AI feedback generated from structured prompts, ranking feedback from the prompt combining prompt engineering with effective-feedback principles first and self-crafted-prompt feedback last](students-prefer-structured-prompt-feedback.md) — related
+- [Physics students ranked AI feedback from a prompt combining prompt engineering with effective-feedback principles as most useful, and feedback from their own prompts as least useful](students-prefer-structured-prompt-feedback.md) — related
 - [Valued feedback features differ by preferred feedback type: self-crafted-prompt preferers emphasized conceptual content most, while structured-prompt preferers emphasized critique, guidance, and structured presentation](valued-features-differ-by-feedback-type.md) — related
 - [Post-interaction reflections reveal four preference themes: AI as formative learning aid, preference for human authority, conditional acceptance, and skepticism about educational impact](four-themes-post-evaluation-ai-reflections.md) — related

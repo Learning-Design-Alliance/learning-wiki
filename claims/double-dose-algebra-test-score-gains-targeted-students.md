@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1080/19345740802676739"
     title: "Nomi, T., & Allensworth, E. (2009). “Double-dose” algebra as an alternative strategy to remediation: Effects on students’ academic outcomes. *Journal of Research on Educational Effectiveness, 2*(2), 111–148. [doi:10.1080/19345740802676739](https://doi.org/10.1080/19345740802676739)"
     author: "Nomi, T., & Allensworth, E."
-    q: 3
+    q: 2
     i: 1
     kind: causal
     rigour: 2
@@ -23,12 +23,12 @@ sources:
 # Double-dose algebra improved algebra test scores for targeted students just below the cutoff, with a larger post-policy gain than for students just above the cutoff
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3` · `i1` small
+> **Evidence** · 1 study · causal `r2` · `q2` · `i1` small
 > **Currency** · newest study 2009 · not yet checked against its sources · not reviewed by a person
 > **Design limits** · Nomi & Allensworth 2009: the intervention came bundled with another change (read from the study by two models, 2026-10-25)
 
 ## Subclaims
-`q3 i1` Students just below the national median cutoff scored .69 points higher in 2003 than their 2002 counterparts (effect size=.26), a larger improvement than the .47-point (effect size=.15) gain among students just above the cutoff. [→ Nomi & Allensworth 2009](#nomi-allensworth-2009)
+`q2 i1` Students just below the national median cutoff scored .69 points higher in 2003 than their 2002 counterparts (effect size=.26), a larger improvement than the .47-point (effect size=.15) gain among students just above the cutoff. [→ Nomi & Allensworth 2009](#nomi-allensworth-2009)
 
 ## Evidence
 
@@ -36,7 +36,7 @@ sources:
 
 Nomi, T., & Allensworth, E. (2009). “Double-dose” algebra as an alternative strategy to remediation: Effects on students’ academic outcomes. *Journal of Research on Educational Effectiveness, 2*(2), 111–148. [doi:10.1080/19345740802676739](https://doi.org/10.1080/19345740802676739)
 
-`q3 · i1` · `causal · r2`
+`q2 · i1` · `causal · r2`
 
 Regression discontinuity combined with interrupted time series on CPS cohorts. For algebra test scores, the article reports separate post-policy (2003) versus 2002 gains for each side of the cutoff: .69 points for students just below it (effect size=.26) and .47 points for students just above it (effect size=.15); "the post-policy improvements were greater among students just below the cutoff, suggesting a double-dose benefit for those targeted by the policy". These are pre-post differences within each group, not the below-versus-above discontinuity estimate itself.
 

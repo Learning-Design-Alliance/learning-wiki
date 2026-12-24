@@ -42,7 +42,7 @@ To address cost, infrastructure, and accessibility barriers, the authors recomme
 ## Claims
 
 - [Augmented reality training improves surgical skill metrics, and 3D-printing models offer realistic, low-cost simulation, for resident training](../claims/ar-3d-printing-simulation-urology-resident-training.md) [+W]
-- [Three comparative studies reported superior outcomes for distance simulation over traditional training, involving augmented reality telementoring, remote robotic teaching, and a virtual classroom](../claims/distance-simulation-superior-outcomes-three-studies.md) [+W]
+- [Distance simulation matched on-site training in 29 of 32 studies of technical skills, and three studies using augmented reality telementoring, remote robotic teaching, or a virtual classroom reported superior outcomes](../claims/distance-simulation-superior-outcomes-three-studies.md) [+W]
 - [Simulation-based training should be incorporated into surgical curricula targeting novice learners](../claims/simulation-training-should-be-incorporated-into-curricula.md) [+W]
 
 ## Related Strategies

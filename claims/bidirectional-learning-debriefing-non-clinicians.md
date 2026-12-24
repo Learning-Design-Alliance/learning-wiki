@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1371/journal.pone.0270829"
     title: "Whittall Jonathan P., Orkin Aaron M., Handford Curtis, Klaiman Michelle, Leece Pamela, Charles Mercy, Wright Amy, Turner Suzanne, Morrison Laurie J., Strike Carol, Campbell Douglas M. (2022). Resuscitation simulation among people who are likely to witness opioid overdose: Experiences from the SOONER Trial. PLoS ONE. https://doi.org/10.1371/journal.pone.0270829"
     author: Whittall Jonathan P., Orkin Aaron M., Handford Curtis, Klaiman Michelle, Leece Pamela, Charles Mercy, Wright Amy, Turner Suzanne, Morrison Laurie J., Strike Carol, Campbell Douglas M.
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 2
@@ -23,11 +23,11 @@ sources:
 # The debriefing session enabled bidirectional learning in which participants shared lived experience that identified barriers to resuscitation
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · qualitative `r2` · `q2`
+> **Evidence** · 1 study · qualitative `r2` · `q1`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Participants used the debriefing to share lived-experience insight, including barriers such as fear of police attendance at 911 calls, which researchers valued for improving the protocol. [→ Whittall Jonathan P. 2022](#whittall-jonathan-p-2022)
+`q1 i?` Participants used the debriefing to share lived-experience insight, including barriers such as fear of police attendance at 911 calls, which researchers valued for improving the protocol. [→ Whittall Jonathan P. 2022](#whittall-jonathan-p-2022)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Whittall Jonathan P., Orkin Aaron M., Handford Curtis, Klaiman Michelle, Leece Pamela, Charles Mercy, Wright Amy, Turner Suzanne, Morrison Laurie J., Strike Carol, Campbell Douglas M. (2022). Resuscitation simulation among people who are likely to witness opioid overdose: Experiences from the SOONER Trial. PLoS ONE. https://doi.org/10.1371/journal.pone.0270829
 
-`q2 · i?` · `qualitative · r2`
+`q1 · i?` · `qualitative · r2`
 
 Qualitative content analysis theme from SOONER debriefing sessions; the article reports the debriefing "became a forum for bidirectional learning", with participants identifying barriers to implementing the resuscitation plan and suggesting simulation improvements.
 

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Montessori method supported by a Social Skills Training Program improves kindergarten children's skills of understanding feelings"
-description: "Montessori method supported by a Social Skills Training Program improves kindergarten children's skills of understanding feelings"
+title: "Preschool children in a Montessori class with a Social Skills Training Program scored higher on understanding feelings than children in a Montessori-only class or a standard-program class"
+description: "Preschool children in a Montessori class with a Social Skills Training Program scored higher on understanding feelings than children in a Montessori-only class or a standard-program class"
 id: montessori-social-skills-training-improves-understanding-feelings
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: "?"
 ---
 
-# Montessori method supported by a Social Skills Training Program improves kindergarten children's skills of understanding feelings
+# Preschool children in a Montessori class with a Social Skills Training Program scored higher on understanding feelings than children in a Montessori-only class or a standard-program class
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r?` · `q2`
 > **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Kindergarten children receiving the Montessori method supported by Social Skills Training Program scored significantly higher than control groups on the Wally Feelings Test at post-test. [→ Gökhan Kayılı 2016](#gokhan-kayl-2016)
+`q2 i?` Children in the Montessori class with the Social Skills Training Program scored significantly higher on the Wally Feelings Test at post-test (mean 7.88) than children in the Montessori-only class (5.57) and the national-program class (5.50). [→ Gökhan Kayılı 2016](#gokhan-kayl-2016)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Gökhan Kayılı, Ramazan Arı. (2016). The Effect of Montessori Method Supporte
 
 `q2 · i?` · `causal · r?`
 
-Quasi-experimental study of 53 children at İhsan Doğramacı Applied Nursery School in Konya; pre- and post-test design with Kruskal Wallis H and Wilcoxon Signed Rank tests. The article reports "a significant difference in favour of the experimental group" on the Wally Feelings Test, with no effect size printed.
+Quasi-experimental study of 53 children at İhsan Doğramacı Applied Nursery School in Konya; pre- and post-test design with Kruskal Wallis H and Wilcoxon Signed Rank tests. The article reports "a significant difference in favour of the experimental group" on the Wally Feelings Test, with no effect size printed. There was one class per condition (18, 19 and 16 children): a random draw decided which of two Montessori classes got the program, and the national-program class was taken as it was, so the program's effect cannot be separated from differences between classes. Pre-test scores did not differ significantly.
 
 > "When findings were analyzed comparing post-test scores of Wally Feelings Test and Wally Social Problem Solving Test of experimental and control groups 1 and 2, it was found that there was a significant difference in favour of the experimental group."
 

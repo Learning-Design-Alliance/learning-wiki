@@ -47,6 +47,6 @@ Cluster randomized controlled trial of a 16-week basketball course at Luoyang No
 ## Related Claims
 - [Blended learning produced greater effect sizes than traditional learning in set shots and half-court dribbling and shooting over 16 weeks](blended-learning-greater-basketball-skill-gains.md) — related
 - [Exercise attitudes did not differ significantly between the two models for behavior habit (p = 0.809, d = 0.06)](blended-learning-no-behavior-habit-difference.md) — related
-- [University students in a blended learning German course showed significantly greater achievement gains than students in a traditional face-to-face course over 10 weeks](blended-learning-greater-german-achievement-gains.md) — related
+- [University students in a blended German course with 14 extra online hours a week gained more on an achievement test than students with only the 6 face-to-face hours](blended-learning-greater-german-achievement-gains.md) — related
 - [Saudi EFL preparatory students taught through a blended e-learning approach for 8 weeks outperformed a traditionally taught control group on an achievement test](blended-elearning-outperforms-traditional-efl-preparatory.md) — related
 - [Middle school students in the class using the activity-enhanced scaffolding reported more positive learning attitudes (behavioral, cognitive, and emotional) than the comparison class](activity-enhanced-scaffold-positive-learning-attitudes.md) — related

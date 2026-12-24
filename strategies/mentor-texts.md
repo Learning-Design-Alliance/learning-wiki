@@ -13,7 +13,7 @@ generated:
 # Mentor Texts
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (4 for, 1 mixed) · 18 studies (10 causal, 3 quant-synthesis, 3 review, 1 associational, 1 theoretical), `q1`–`q4` · 4 of 18 report an effect size
+> **Evidence** · 5 claims (4 for, 1 mixed) · 21 studies (11 causal, 4 quant-synthesis, 4 review, 1 associational, 1 theoretical), `q1`–`q4` · 5 of 21 report an effect size
 
 ## Description
 A mentor text is a short, high-quality exemplar — a published essay, poem, lab report, code snippet, or student-written piece — that learners study closely to understand how a particular craft move works before attempting it in their own work. The strategy treats the text as a coach rather than a content source: learners read like writers, identifying techniques, structures, and stylistic choices they can borrow. Instruction typically follows a cycle of reading, noticing, imitation, and independent application.

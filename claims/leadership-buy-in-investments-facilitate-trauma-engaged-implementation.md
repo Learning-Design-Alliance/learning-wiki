@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 2025
 sources:
   - id: boal-2025
-    resource: "https://ies.ed.gov/ncee/rel/Products/RWR/Publication/108318"
-    title: "Boal, A., McCullough, S., & Chin, A. (2025). Exploring implementation of trauma-engaged practices in Alaska schools (REL 2025–011). U.S. Department of Education, Institute of Education Sciences, National Center for Education Evaluation and Regional Assistance, Regional Educational Laboratory Northwest. https://ies.ed.gov/ncee/rel/Products/RWR/Publication/108318"
+    resource: "https://eric.ed.gov/?id=ED665871"
+    title: "Boal, A., McCullough, S., & Chin, A. (2025). Exploring implementation of trauma-engaged practices in Alaska schools (REL 2025–011). U.S. Department of Education, Institute of Education Sciences, National Center for Education Evaluation and Regional Assistance, Regional Educational Laboratory Northwest. https://eric.ed.gov/?id=ED665871"
     author: "Boal, A., McCullough, S., & Chin, A."
     q: 1
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Boal 2025
 
-Boal, A., McCullough, S., & Chin, A. (2025). Exploring implementation of trauma-engaged practices in Alaska schools (REL 2025–011). U.S. Department of Education, Institute of Education Sciences, National Center for Education Evaluation and Regional Assistance, Regional Educational Laboratory Northwest. https://ies.ed.gov/ncee/rel/Products/RWR/Publication/108318
+Boal, A., McCullough, S., & Chin, A. (2025). Exploring implementation of trauma-engaged practices in Alaska schools (REL 2025–011). U.S. Department of Education, Institute of Education Sciences, National Center for Education Evaluation and Regional Assistance, Regional Educational Laboratory Northwest. https://eric.ed.gov/?id=ED665871
 
 `q1 · i?` · `qualitative · r?`
 
@@ -75,12 +75,12 @@ Qualitative analysis of fall 2023 interviews with 36 district leaders, school le
 - [Educators face challenges at the student level, teacher level, and institutional level](makerspace-three-level-challenges.md) — related
 - [Organisational readiness for adaptive learning is a multi-faceted construct operationalised through technological, individual, and leadership readiness](organisational-readiness-three-facets.md) — related
 - [Barriers to mentoring as a KT intervention included staff resistance and shortage, lack of time, lack of knowledge and skills, and inadequate guidance from mentors; enablers included leadership support, staff involvement, and available mentors](mentoring-kt-barriers-and-enablers.md) — related
-- [Ongoing technical and pedagogical support plus ample mathematics resources were the two elements teachers identified as key to successful implementation](mathsflip-implementation-support-resources.md) — related
+- [The MathsFlip process evaluation identified ongoing technical and professional support for teachers and ample mathematics resources as the two elements that signalled likely successful implementation](mathsflip-implementation-support-resources.md) — related
 - [Teachers experienced a responsibility-capacity paradox: they view emotional support as core to their role yet feel structurally limited by workload, low mental health literacy and lack of training](responsibility-capacity-paradox-teachers.md) — related
 - [Involving parents emerged as a novel instructional leadership factor not recognized in Hallinger and Murphy's model](parental-involvement-novel-il-factor-nepal.md) — related
 - [Staff reported a lack of trained or credentialed simulation staff, with credentialed simulationists who mentor others scoring low (mean 2.16)](lack-of-credentialed-simulationists-barrier.md) — related
 - [The effectiveness of active learning in nursing education is shaped by multilevel conditions including learner readiness, psychological safety, instructional facilitation, classroom dynamics, and institutional support](multilevel-conditions-shape-active-learning-effectiveness.md) — related
-- [Providers identified learning materials, mentorship, practice, staff rotation, ongoing training, and equipment availability as factors influencing retention](qualitative-factors-influencing-retention.md) — related
+- [Health providers in Tanzania named learning materials, mentorship, regular practice, repeated training, equipment and staying in the same unit as what helped them retain emergency birth-care skills](qualitative-factors-influencing-retention.md) — related
 - [Institutional support and opportunities to teach were identified as key facilitators, while time constraints were the primary barrier to sustained skill application](facilitators-and-barriers-to-sustained-teaching-skills.md) — related
 - [Nurses identify staffing levels, leadership support, teamwork, and the adverse event management system as factors influencing patient safety competency](influencing-factors-psychiatric-safety-competency.md) — related
 - [Panelists identified distributed leadership, role clarity, and structured team functioning as a core collaboration domain](smh-collab-leadership-team-functioning-domain.md) — related

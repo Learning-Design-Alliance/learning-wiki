@@ -49,7 +49,7 @@ Quasi-experimental pre/post comparison of 74 experimental (Digital Marketing) an
 - [Saudi EFL undergraduates in a section taught with a structured AI-supported writing workflow scored much higher on posttest writing than those in a traditionally taught section](structured-ai-workflow-writing-gains-efl.md) — related
 - [AI-mediated active learning advantages in EFL writing emerge after roughly 6-8 weeks of partnership development](cognitive-partnership-6-8-week-maturation.md) — a narrower finding that bears on this claim
 - [In AI-mediated active learning, female EFL students show higher engagement and greater improvement than male students](ai-active-learning-gender-engagement-females.md) — related
-- [Flipped classroom instruction produced significantly better post-test writing scores than traditional instruction among Iraqi EFL sophomores](fci-improves-iraqi-efl-writing-posttest.md) — related
+- [Iraqi EFL sophomores in a flipped writing class scored higher on the post-test than those in a traditionally taught class](fci-improves-iraqi-efl-writing-posttest.md) — related
 - [ChatGPT feedback produced greater English academic writing gains than traditional teacher feedback over 16 weeks](chatgpt-feedback-greater-writing-gains-than-teacher-feedback.md) — related
 - [ChatGPT access produced a large main effect on engineering students' writing gains (η2p = .609)](chatgpt-main-effect-writing-gains.md) — a narrower finding that bears on this claim
 - [Students in groups using structured ChatGPT tasks rated their linguistic creativity higher after a semester than students in traditionally taught groups (d = 1.10), with intact groups compared](chatgpt-mediated-tasks-stronger-linguistic-creativity-gains.md) — related

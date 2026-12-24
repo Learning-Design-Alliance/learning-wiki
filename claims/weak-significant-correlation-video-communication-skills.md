@@ -50,5 +50,5 @@ Correlation analysis of communication components and video use (Table 11). "a sm
 ## Related Claims
 - [No statistically significant relationship was observed between video-based learning and overall procedural competency (r = 0.153, p = 0.086)](no-significant-relationship-video-overall-competency.md) — related
 - [Video-based learning shows a weak but statistically significant positive correlation with technical skill performance (r = 0.223, p = 0.012)](weak-significant-correlation-video-technical-skills.md) — related
-- [Interpersonal audio discussions with feedback and self-assessment elicit a statistically significant increase in introductory L2 learners' perceived pronunciation ability](audio-discussions-increase-perceived-pronunciation-ability.md) — related
+- [Introductory French students rated their pronunciation higher relative to peers after a semester of interpersonal audio discussions with feedback and self-assessment](audio-discussions-increase-perceived-pronunciation-ability.md) — related
 - [Students learning venipuncture with a segmented-interactive video scored significantly higher on the communication component than students using a continuous video](segmented-interactive-video-communication-component-significant.md) — related

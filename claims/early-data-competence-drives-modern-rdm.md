@@ -46,4 +46,4 @@ Authors' experience report on curriculum changes at FAU Erlangen-Nürnberg, stat
 
 ## Related Claims
 - [Computational practices (planning, modeling, programming, debugging, analysis, and visualization) are valued for modern science work but often lacking from the undergraduate experience](computational-practices-lacking-undergraduate-physics.md) — related
-- [A graduate course structured around producing a publishable review article led students to advance their mastery of a modern research topic and improve writing, discussion and presentation skills](publication-goal-graduate-course-learning-outcomes.md) — related
+- [An instructor reports that a graduate course built around producing a publishable review article deepened students' mastery of a research topic and improved their writing, discussion and presentation skills](publication-goal-graduate-course-learning-outcomes.md) — related

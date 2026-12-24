@@ -267,7 +267,7 @@ actions:
         in:
         - conceptual-understanding
     - claim: multiple-representations-reduce-format-dependence
-      marker: +M
+      marker: +W
       anchor: Choosing configurations from evidence
       contrast: descriptive
       scope:
@@ -358,15 +358,7 @@ actions:
         it accounts for all views, and to apply the revised explanation to a new case answered alone
     evidence:
     - claim: student-checks-math-against-physical-intuition
-      marker: +W
-      anchor: Choosing configurations from evidence
-      contrast: descriptive
-      scope:
-        slot: outcome_type
-        in:
-        - conceptual-understanding
-    - claim: mr-mechanics-revision-lesson-positive-feedback
-      marker: +M
+      marker: ~W
       anchor: Choosing configurations from evidence
       contrast: descriptive
       scope:

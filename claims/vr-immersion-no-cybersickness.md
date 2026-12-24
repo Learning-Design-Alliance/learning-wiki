@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Immersion in the virtual classroom did not induce unwanted negative side effects (cybersickness)
-description: Immersion in the virtual classroom did not induce unwanted negative side effects (cybersickness)
+title: "Trainee teachers' simulator sickness scores did not change significantly after a first session in a virtual classroom"
+description: "Trainee teachers' simulator sickness scores did not change significantly after a first session in a virtual classroom"
 id: vr-immersion-no-cybersickness
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.1016/j.compedu.2023.104808"
     title: "Angélique Remacle, Stéphane Bouchard, Dominique Morsomme. (2023). Can teaching simulations in a virtual classroom help trainee teachers to develop oral communication skills and self-efficacy? A randomized controlled trial. Computers and Education. https://doi.org/10.1016/j.compedu.2023.104808"
     author: Angélique Remacle, Stéphane Bouchard, Dominique Morsomme
-    q: 3
+    q: 1
     i: "?"
     kind: causal
     rigour: 2
 ---
 
-# Immersion in the virtual classroom did not induce unwanted negative side effects (cybersickness)
+# Trainee teachers' simulator sickness scores did not change significantly after a first session in a virtual classroom
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3`
+> **Evidence** · 1 study · causal `r2` · `q1`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Paired t-tests showed no significant differences for the SSQ Total score, the Nausea subscale, and the Oculu-motor subscale before and after the immersion in session 1, indicating that unwanted negative side effects were not induced. [→ Angélique Remacle 2023](#angelique-remacle-2023)
+`q1 i?` Among the 21 trainee teachers who used the virtual classroom, self-rated sickness scores (total, nausea and oculo-motor) did not differ significantly before and after the first session; the total averaged 7.3 before and 5.5 after. [→ Angélique Remacle 2023](#angelique-remacle-2023)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Angélique Remacle, Stéphane Bouchard, Dominique Morsomme. (2023). Can teaching simulations in a virtual classroom help trainee teachers to develop oral communication skills and self-efficacy? A randomized controlled trial. Computers and Education. https://doi.org/10.1016/j.compedu.2023.104808
 
-`q3 · i?` · `causal · r2`
+`q1 · i?` · `causal · r2`
 
-In the experimental group, the Simulator Sickness Questionnaire was completed before and after the first VR immersion. Paired t-tests found no significant differences for the Total score, Nausea, or Oculo-motor subscales, indicating that "unwanted negative side effects were not induced".
+In the experimental group (n=21), the Simulator Sickness Questionnaire, a self-rating of symptoms, was completed before and after the first VR immersion. Paired t-tests found no significant differences for the Total score, Nausea, or Oculo-motor subscales, and the authors conclude that "unwanted negative side effects were not induced". The control group did not use the virtual classroom, so this is a before-after comparison in one group.
 
 > "Paired t-tests showed no significant differences for the SSQ Total score (t =1.33, p = .199), the Nausea subscale (t = .417, p = .681), and the Oculu-motor subscale (t = -1.4, p = .177) before and after the immersion in session 1, indicating that unwanted negative side effects were not induced."
 

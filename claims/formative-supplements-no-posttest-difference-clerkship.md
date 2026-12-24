@@ -42,7 +42,7 @@ Randomised controlled trial: fourth-year students in a nine-week surgical clerks
 > "There was no significant difference in the post-test ability estimates between the different groups after controlling for pre-test ability estimates prior to the interventions. In this case the significance value of 0.232 was greater than 0.05 and it can be concluded that the result is not significant."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The article contradicts itself on group C: the text says less than 30% used the online material, Table 5 shows 11 of 28 (39%).
 
 ## Related Claims
 - [Automated formative evaluations via QMP produced no statistically significant reading comprehension improvement compared to printed materials](qmp-automated-formative-evaluations-no-significant-reading-gains.md) — related

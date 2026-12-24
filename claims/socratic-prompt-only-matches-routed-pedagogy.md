@@ -47,4 +47,4 @@ Descriptive Opus-only ablation of five registered variants against their baselin
 ## Related Claims
 - [On the primary base under the frozen Opus judge, ConvTutor and PedTutor do not differ significantly in judged helpfulness but are perfectly rank-separated in judged pedagogy](helpfulness-pedagogy-dissociation-primary-base.md) — related
 - [The ConvTutor–PedTutor helpfulness ordering is judge-contingent, reversing between the Opus and Sol judges on two of three tutor bases](helpfulness-ordering-judge-contingent.md) — related
-- [On the primary base, a turn that leaks the answer predicts a higher Opus helpfulness rating and less next-turn independent student work](per-turn-leakage-coupling-primary-base.md) — related
+- [With a simulated student, tutor turns that leaked the answer were rated more helpful by an LLM judge and were followed by less independent student work, on the primary tutor model](per-turn-leakage-coupling-primary-base.md) — related

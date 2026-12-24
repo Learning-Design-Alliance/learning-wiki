@@ -61,7 +61,7 @@ Same ESS survey. The authors note the low percentage choosing fully automated ad
 > "There was a very small group of students, 7 of 44 (15%) for CS and 27 of 165 (16%) for PSY , that said they would use our system instead of talking to an advisor."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The article prints 27 of 165 (16%) psychology respondents for use instead of an advisor, but says 130 psychology students were surveyed; the denominator is inconsistent in the source.
 
 ## Related Claims
 - [Most surveyed students consider past students' performance and how a course prepares them for future courses important when making course decisions](students-value-past-performance-and-future-preparation-explanations.md) — related

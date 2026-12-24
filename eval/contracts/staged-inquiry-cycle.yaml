@@ -286,7 +286,7 @@ actions:
       quote: Observe each subskill separately (question, plan, conclusion) and add formative checks inside the cycle
     evidence:
     - claim: facts-improve-inquiry-skills-teacher-centred
-      marker: +M
+      marker: +W
       anchor: Choosing configurations from evidence
       contrast: causal
       scope:

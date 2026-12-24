@@ -49,6 +49,6 @@ Conceptual, theory-building argument in which the author contends the seven para
 - [Dispositions such as openness and shared responsibility are shaped by conditions, not fixed individual traits](dispositions-shaped-by-conditions.md) — related
 - [AI's role in shaping interaction, epistemic agency, and shared regulation in collaborative learning remains under-theorized](ai-role-collaborative-learning-undertheorized.md) — related
 - [Evaluator staff capacities centered on creating conditions for participation rather than technical control](staff-capacities-creating-conditions.md) — a narrower finding that bears on this claim
-- [Creating a community context with mediational tools toward a genuine purpose for writing is more effective than fixing individual writing attitudes](community-context-writing-attitudes.md) — related
+- [One teacher concluded from action research that writing attitudes are best changed by building a community with a genuine purpose for writing, not by fixing individuals](community-context-writing-attitudes.md) — related
 - [Interaction quality emerged from dynamic patterns rather than individual traits: pre-session personality measures showed no significant correlations with outcomes, and identical AI behavior produced divergent outcomes](interaction-quality-emergent-not-individual.md) — a narrower finding that bears on this claim
 - [EMT members understand disaster response readiness as an enacted, context-dependent capacity rather than a fixed inventory of competencies](readiness-enacted-context-dependent-capacity.md) — related

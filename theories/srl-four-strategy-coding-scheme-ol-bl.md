@@ -17,7 +17,7 @@ sources:
 # Four-dimension coding scheme for SRL strategies in online and blended learning (metacognitive, motivational, cognitive, mixed)
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 6 claims (5 for, 1 against) · 2 studies (1 causal, 1 quant-synthesis), `q3` · 1 of 2 report an effect size · 6 claims rest on one study
+> **Evidence** · 6 claims (5 for, 1 against) · 6 studies (4 causal, 2 quant-synthesis), `q2`–`q4` · 4 of 6 report an effect size · 4 claims rest on one study
 
 ## Description
 The article organizes SRL interventions using a coding scheme with four primary strategy dimensions applied to online learning (OL) and blended learning (BL) contexts. As the authors state, "we employed a coding scheme including four primary strategies (metacognitive, motivational, cognitive, and mixed)". The metacognitive dimension covers self-monitoring, planning, reflection, and goal setting; the motivational dimension covers intrinsic and extrinsic motivation, interests, and values; the cognitive dimension covers information processing, concept acquisition, and problem-solving; and the mixed dimension examines the interplay among the three. The scheme was used to code the 15 included studies for moderator analysis.

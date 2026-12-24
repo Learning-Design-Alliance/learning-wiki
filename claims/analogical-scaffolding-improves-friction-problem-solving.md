@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Scaffolding supports for analogical problem solving help calculus-based introductory physics students solve a static friction problem correctly
-description: Scaffolding supports for analogical problem solving help calculus-based introductory physics students solve a static friction problem correctly
+title: "Introductory physics students given a solved analogous problem with guiding questions used Newton's second law correctly on a static friction problem more often than classmates who worked without support"
+description: "Introductory physics students given a solved analogous problem with guiding questions used Newton's second law correctly on a static friction problem more often than classmates who worked without support"
 id: analogical-scaffolding-improves-friction-problem-solving
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-11-17
 evidence_strength: moderate
 newest_evidence: 2016
-source_checked: 2026-12-22
 sources:
   - id: shih-yin-lin-and-chandralekha-singh-2016
     resource: "https://doi.org/10.48550/arXiv.1602.06390"
@@ -21,15 +20,15 @@ sources:
     rigour: 1
 ---
 
-# Scaffolding supports for analogical problem solving help calculus-based introductory physics students solve a static friction problem correctly
+# Introductory physics students given a solved analogous problem with guiding questions used Newton's second law correctly on a static friction problem more often than classmates who worked without support
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2016 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 > **Design limits** · Shih-Yin Lin and Chandralekha Singh 2008: the intervention came bundled with another change; groups were assigned but students were analysed as independent (read from the study by two models, 2026-11-17)
 
 ## Subclaims
-`q2 i?` Calculus-based students who received the solved isomorphic problem with scaffolding supports used Newton's second law correctly far more often than comparison students, and the differences were statistically significant. [→ Shih-Yin Lin and Chandralekha Singh 2016](#shih-yin-lin-and-chandralekha-singh-2016)
+`q2 i?` Calculus-based students who received the solved isomorphic problem with scaffolding supports used Newton's second law correctly more often (56.9% and 56.4% in the two intervention groups) than comparison students (21.1%), and the differences were statistically significant. In the algebra-based course only the group that tried the problem before seeing the solved one did significantly better (60.8% against 14.9%). [→ Shih-Yin Lin and Chandralekha Singh 2016](#shih-yin-lin-and-chandralekha-singh-2016)
 
 ## Evidence
 
@@ -39,7 +38,7 @@ Shih-Yin Lin and Chandralekha Singh. (2016). Using Analogical Problem Solving wi
 
 `q2 · i?` · `causal · r1`
 
-Recitation-quiz study in which calculus-based and algebra-based introductory physics students were divided into a comparison group and two intervention groups receiving different scaffolding supports around a solved isomorphic tension problem. The article reports that interventions 1 and 2 provided good scaffolding for calculus-based students and that Chi-square tests indicated the differences between intervention and comparison groups were significant.
+Recitation-quiz study in which calculus-based and algebra-based introductory physics students (313 in all) were divided by recitation class, with no random assignment reported, into a comparison group and two intervention groups receiving different scaffolding supports around a solved isomorphic tension problem. The comparison group had 15 minutes and no solved problem; the intervention groups had more time, 30 and 25 minutes. The article reports that interventions 1 and 2 provided good scaffolding for calculus-based students and that Chi-square tests indicated these differences from the comparison groups were significant; intervention 2 in the algebra-based course (28.8%) was not significantly better.
 
 > "Tables 1 and 2 show that interventions 1 and 2 provided good scaffolding in helping calculus-based students solve the friction problem correctly, while intervention 1 was best in the algebra-based course."
 

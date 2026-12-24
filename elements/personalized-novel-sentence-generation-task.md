@@ -39,7 +39,7 @@ An instructional task component in which learners write two to three personalize
 ## Claims
 
 - [Treatment-by-test-type interactions in Knowledge scores significantly favor the generation condition's improvement from pre-test to post-tests](../claims/generation-knowledge-interaction-advantage.md) [+W]
-- [Generation as the sole desirable difficulty produced no detrimental effect on L2 vocabulary recall, in contrast to prior short-term findings](../claims/generation-no-detriment-l2-recall.md) [+W]
+- [Writing original sentences with new L2 words neither harmed nor significantly helped recall compared with ordinary exercises, three and 15 weeks later](../claims/generation-no-detriment-l2-recall.md) [+W]
 - [Generation tasks show no significant overall treatment effect on L2 vocabulary Knowledge scores compared with baseline non-generative tasks](../claims/generation-no-overall-knowledge-effect-l2-vocabulary.md) [-W]
 - [Bonferroni-corrected pairwise comparisons show no significant generation-versus-baseline differences at any test point for Knowledge scores](../claims/generation-no-pairwise-differences-knowledge.md) [-W]
 

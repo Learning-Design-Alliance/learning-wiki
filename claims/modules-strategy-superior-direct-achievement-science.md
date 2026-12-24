@@ -47,7 +47,7 @@ Semi-experimental two-group study (experimental n=87, control n=87 as printed in
 
 ## Related Claims
 - [The modules strategy group also significantly outperforms the conventional group on the postponed (three-week-delayed) achievement test](modules-strategy-superior-postponed-achievement-science.md) — related
-- [Seventh-graders taught the 'Systems of the Human Body' unit with the simulation method scored significantly higher on the post-test than peers taught by traditional lecture](simulation-method-higher-posttest-human-body-unit.md) — related
+- [Seventh-graders taught the 'Systems of the Human Body' unit with the simulation method scored higher on the post-test than peers taught by traditional lecture, but the reported significance does not match the printed scores](simulation-method-higher-posttest-human-body-unit.md) — related
 - [Science learning integrated with Islamic values has a significant effect on seventh-grade MTs students' learning results, with a corrected mean score 15.196% higher than conventional learning](islamic-values-integration-improves-science-learning-results.md) — related
 - [Both the ChatGPT-assisted and the conventionally taught groups improved significantly from pre-test to post-test](significant-prepost-writing-gains-both-groups.md) — related
 - [Grade 10 students taught with a structured BIO-VR intervention scored significantly higher on an immediate post-test of eukaryotic cell structure and function than students receiving conventional instruction](bio-vr-posttest-advantage-cell-biology.md) — related

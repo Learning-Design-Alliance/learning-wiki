@@ -48,5 +48,5 @@ Meta-analysis of reaction-time results from flanker and ANT tasks across four st
 - [Active breaks show no significant effect on concentration versus controls (pooled ES = 0.19, trivial), though removing one study reveals a small significant effect](active-breaks-concentration-null-effect.md) — related
 - [Active breaks show no significant effect on shifting versus controls (pooled ES = −0.18, trivial, trend favoring controls)](active-breaks-shifting-null-effect.md) — related
 - [Active breaks produce a statistically significant moderate improvement in selective attention versus control conditions (pooled ES = 0.61)](active-breaks-selective-attention-significant.md) — related
-- [In-classroom physical activity breaks show no significant effects on children's executive function and attention outcomes](icpab-no-effect-cognition.md) — possibly the same claim (merge candidate)
+- [In-classroom physical activity breaks show no significant pooled gains in children's executive function or attention](icpab-no-effect-cognition.md) — possibly the same claim (merge candidate)
 - [The prospect of reward for successful inhibition significantly improves inhibitory control (SMD = 0.429) compared with no-reward conditions](reward-prospect-improves-inhibitory-control-meta-analysis.md) — related

@@ -46,7 +46,7 @@ Paired-samples T-test on each class (N=46 per class). Experimental class paired 
 
 ## Related Claims
 - [Both instructed and regular listening classes produce significant within-group gains in general listening comprehension over a 10-week course](both-groups-gain-listening-over-course.md) — possibly the same claim (merge candidate)
-- [Video-based listening instruction produced a larger score improvement than audio-based instruction in an Indonesian EFL high-school experiment](video-beats-audio-listening-gain.md) — related
+- [An Indonesian high-school class taught EFL listening with video gained more on a listening test (21 points) than a class taught with audio (8 points)](video-beats-audio-listening-gain.md) — related
 - [The experimental class taught with OTIL lessons in Moodle scored significantly higher on the listening post-test than the control class](otil-moodle-significant-posttest-advantage.md) — related
 - [Experimental-group students showed significant pre-to-post gains in learning achievement with the CoBl model](cobl-achievement-pre-post-gains.md) — related
 - [The formative-assessment group improved significantly from pre-test to post-test while the control group did not](formative-group-pre-post-gain-significant-control-not.md) — reports the opposite

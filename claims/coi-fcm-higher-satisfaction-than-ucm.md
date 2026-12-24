@@ -45,6 +45,6 @@ CoI questionnaire (Cronbach's alpha .93) administered to the 60 experimental-gro
 
 
 ## Related Claims
-- [Student sense of community of inquiry in flipped classrooms increases significantly in teaching, social, and cognitive presence](flipped-classroom-coi-all-three-presences-increase.md) — a broader claim this one bears on
+- [Medical students' ratings of teaching, social and cognitive presence rose from the first to the last week of one flipped course with no comparison group](flipped-classroom-coi-all-three-presences-increase.md) — a broader claim this one bears on
 - [Sense of teaching presence increases significantly among lower-performing students but not among higher-performing students in flipped classrooms](teaching-presence-gain-lower-performers-only.md) — related
 - [On the paper-based oral comprehension exam, FCM instruction was most successful, and unplugged instruction was more effective than control instruction](fcm-paper-based-exam-outperformed.md) — related

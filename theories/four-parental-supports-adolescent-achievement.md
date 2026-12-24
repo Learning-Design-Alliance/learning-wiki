@@ -17,7 +17,7 @@ sources:
 # Four critical parental supports for adolescents' educational success
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 5 claims (4 for, 1 mixed) · 1 study (1 associational), `q3` · 0 of 1 report an effect size · 5 claims rest on one study
+> **Evidence** · 5 claims (4 for, 1 mixed) · 1 study (1 associational), `q2` · 0 of 1 report an effect size · 5 claims rest on one study
 
 ## Description
 The brief presents a framework of four supports present when adolescents do better and stay in school longer: parents talking with their child about education and providing day-to-day monitoring of schoolwork; parents setting and holding high expectations; parents helping the child develop problem-solving and decision-making skills; and parents having knowledge of what their child is doing in school so that teachers and parents share a common understanding of the school's goals. Adolescents do best when parents play multiple roles as "teachers, supporters, advocates, and decision makers."

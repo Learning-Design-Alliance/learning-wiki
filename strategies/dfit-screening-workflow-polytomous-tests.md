@@ -41,8 +41,8 @@ The article outlines a practical workflow for test developers: estimate item par
 
 ## Claims
 
-- [An iterative two-stage linking procedure improves identification of DIF items](../claims/iterative-linking-improves-dif-identification.md) [+W]
-- [The chi-square significance test for NC-DIF is overly sensitive at large sample sizes, requiring an empirical cutoff value](../claims/nc-dif-chi-square-overly-sensitive-large-samples.md) [+W]
+- [Earlier studies report that iterative linking improves identification of DIF items; this simulation used a two-stage version without testing it](../claims/iterative-linking-improves-dif-identification.md) [+W]
+- [Earlier work found the chi-square test for NC-DIF overly sensitive at large sample sizes, so an empirically set cutoff is suggested instead](../claims/nc-dif-chi-square-overly-sensitive-large-samples.md) [+W]
 - [Item discrimination moderates detection differently by index: NCDIF benefits from high a-parameters only at large DIF magnitude](../claims/a-parameter-moderates-dif-detection-by-index.md) [+W]
 
 ## Related Strategies

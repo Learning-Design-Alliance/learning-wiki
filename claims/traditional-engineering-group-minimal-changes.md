@@ -45,4 +45,4 @@ Qualitative pre/post drawing comparison for eight consenting students in the Tra
 
 
 ## Related Claims
-- [First-year students in the integrative 'Water Module' course showed changes in all four Draw-an-Engineer-Test themes, unlike both control groups](water-module-changes-all-four-daet-themes.md) — related
+- [Some of the eight students in an integrative engineering course changed their drawings of engineers on all four coded themes, which did not happen in two other self-selected courses](water-module-changes-all-four-daet-themes.md) — related

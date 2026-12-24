@@ -23,7 +23,7 @@ A chatbot mobile app developed by Zaky and colleagues to help postgraduate stude
 - **Smart Assistant for Research Referencing chatbot mobile app**: A chatbot mobile app developed for a mobile learning environment to support APA7 reference preparation by postgraduate students. The article states: "We developed a chatbot mobile app called Smart Assistant for Research Referencing according to the proposed model and assessed its effect on skill development and digital well-being." It was evaluated with 150 postgraduate students using an achievement pretest and posttest and a digital well-being scale. (Zaky (2023))
 
 ### Claims
-- [Postgraduates' scores on an APA7 knowledge test rose from 6.3 to 19.4 out of 20 over three weeks with a referencing chatbot, with no comparison group](../claims/positive-design-chatbot-increased-referencing-knowledge.md) [+M]
+- [Postgraduates' scores on an APA7 knowledge test rose from 6.3 to 19.4 out of 20 over three weeks with a referencing chatbot, with no comparison group](../claims/positive-design-chatbot-increased-referencing-knowledge.md) [+W]
 
 ## Related Products and Programmes
 -

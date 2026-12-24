@@ -17,7 +17,7 @@ sources:
 # Use short end-of-section exercises and computer plotting activities to build conceptual understanding of entangled wave functions
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 2 studies (1 qualitative, 1 design), `q2` · 0 of 2 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 2 studies (1 qualitative, 1 design), `q1`–`q2` · 0 of 2 report an effect size · 2 claims rest on one study
 
 ## Description
 Each instructional section of the article ends with short exercises in which students plot, interpret in words, and calculate with entangled wave functions, including reproducing figures with a computer, writing Gaussian formulas for cat states, and predicting measurement outcomes. The article states these exercises help "students develop a conceptual understanding of entangle- ment." It also recommends teaching numerical calculations for their dual benefit of augmenting computational skills and building intuition for entangled two-particle systems.

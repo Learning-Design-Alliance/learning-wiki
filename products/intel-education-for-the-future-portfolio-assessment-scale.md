@@ -22,7 +22,7 @@ A portfolio-assessment scale developed by Intel Education for the Future for eva
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [Computer assisted project-based instruction produced significantly higher portfolio assessment scores than traditional project-based instruction](../claims/ca-pbi-higher-portfolio-scores.md) [~M]
+- [Seventh graders in computer assisted project-based instruction received higher portfolio scores than those in traditional project-based instruction, but each group was scored on a different form](../claims/ca-pbi-higher-portfolio-scores.md) [~M]
 
 ## Related Products and Programmes
 -

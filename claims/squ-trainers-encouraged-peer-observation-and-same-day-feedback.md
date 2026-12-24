@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "SQU ELT trainers encouraged peer observation and same-day feedback sessions, with 78.9% of trainees agreeing trainers encouraged class visits and 81.9% agreeing feedback came the same day as observation"
-description: "SQU ELT trainers encouraged peer observation and same-day feedback sessions, with 78.9% of trainees agreeing trainers encouraged class visits and 81.9% agreeing feedback came the same day as observation"
+title: "In a survey of 90 student English teachers at Sultan Qaboos University, 78.9% agreed their trainers encouraged them to visit each other's classes and 81.9% agreed feedback came the same day as observation"
+description: "In a survey of 90 student English teachers at Sultan Qaboos University, 78.9% agreed their trainers encouraged them to visit each other's classes and 81.9% agreed feedback came the same day as observation"
 id: squ-trainers-encouraged-peer-observation-and-same-day-feedback
 status: review
 generated:
@@ -11,50 +11,50 @@ evidence_strength: moderate
 newest_evidence: 2010
 sources:
   - id: ali-al-issa-ali-al-bulushi-2010
-    resource: "https://ro.ecu.edu.au/ajtec/vol35/iss4/4/"
-    title: "Ali Al-Issa & Ali Al-Bulushi. (2010). Training English Language Student Teachers to Become Reflective Teachers. Australian Journal of Teacher Education, Vol 35, 4. https://ro.ecu.edu.au/ajtec/vol35/iss4/4/"
+    resource: "https://eric.ed.gov/?id=EJ910392"
+    title: "Ali Al-Issa & Ali Al-Bulushi. (2010). Training English Language Student Teachers to Become Reflective Teachers. Australian Journal of Teacher Education, Vol 35, 4. https://eric.ed.gov/?id=EJ910392"
     author: "Ali Al-Issa & Ali Al-Bulushi"
-    q: 2
+    q: 1
     i: "?"
     kind: associational
     rigour: 1
   - id: ali-al-issa-ali-al-bulushi-2010-2
-    resource: "https://ro.ecu.edu.au/ajtec/vol35/iss4/4/"
-    title: "Ali Al-Issa & Ali Al-Bulushi. (2010). Training English Language Student Teachers to Become Reflective Teachers. Australian Journal of Teacher Education, Vol 35, 4. https://ro.ecu.edu.au/ajtec/vol35/iss4/4/"
+    resource: "https://eric.ed.gov/?id=EJ910392"
+    title: "Ali Al-Issa & Ali Al-Bulushi. (2010). Training English Language Student Teachers to Become Reflective Teachers. Australian Journal of Teacher Education, Vol 35, 4. https://eric.ed.gov/?id=EJ910392"
     author: "Ali Al-Issa & Ali Al-Bulushi"
-    q: 2
+    q: 1
     i: "?"
     kind: associational
     rigour: 1
 ---
 
-# SQU ELT trainers encouraged peer observation and same-day feedback sessions, with 78.9% of trainees agreeing trainers encouraged class visits and 81.9% agreeing feedback came the same day as observation
+# In a survey of 90 student English teachers at Sultan Qaboos University, 78.9% agreed their trainers encouraged them to visit each other's classes and 81.9% agreed feedback came the same day as observation
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · associational `r1` · `q2`
+> **Evidence** · 1 study (2 entries) · associational `r1` · `q1`
 > **Currency** · newest study 2010 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` 78.9 per cent of trainees agreed their trainers encouraged them to visit each other's classes during teaching practice, and all trainers agreed they encouraged such visits. [→ Ali Al-Issa & Ali Al-Bulushi 2010](#ali-al-issa-ali-al-bulushi-2010)
-`q2 i?` 81.9 per cent of trainees agreed their trainers held feedback sessions on the same day they had observed their trainees, and all seven trainers agreed. [→ Ali Al-Issa & Ali Al-Bulushi 2010 (2)](#ali-al-issa-ali-al-bulushi-2010-2)
+`q1 i?` 78.9 per cent of trainees agreed their trainers encouraged them to visit each other's classes during teaching practice, and all trainers agreed they encouraged such visits. [→ Ali Al-Issa & Ali Al-Bulushi 2010](#ali-al-issa-ali-al-bulushi-2010)
+`q1 i?` 81.9 per cent of trainees agreed their trainers held feedback sessions on the same day they had observed their trainees, and all seven trainers agreed. [→ Ali Al-Issa & Ali Al-Bulushi 2010 (2)](#ali-al-issa-ali-al-bulushi-2010-2)
 
 ## Evidence
 
 ### Ali Al-Issa & Ali Al-Bulushi 2010
 
-Ali Al-Issa & Ali Al-Bulushi. (2010). Training English Language Student Teachers to Become Reflective Teachers. Australian Journal of Teacher Education, Vol 35, 4. https://ro.ecu.edu.au/ajtec/vol35/iss4/4/
+Ali Al-Issa & Ali Al-Bulushi. (2010). Training English Language Student Teachers to Become Reflective Teachers. Australian Journal of Teacher Education, Vol 35, 4. https://eric.ed.gov/?id=EJ910392
 
-`q2 · i?` · `associational · r1`
+`q1 · i?` · `associational · r1`
 
-Survey of 90 final-year ELT student teachers at Sultan Qaboos University; Item 7 of the reflection-through-observation theme. "78.9 per cent of the trainees agreed that their trainers encouraged them to visit each other’s classes"; the article adds that all the trainers agreed they encouraged such visits.
+Online survey answered by 90 final-year ELT student teachers at Sultan Qaboos University (39 per cent response rate) and seven of their eight trainers; Item 7 of the reflection-through-observation theme. "78.9 per cent of the trainees agreed that their trainers encouraged them to visit each other’s classes"; the article adds that all the trainers agreed they encouraged such visits.
 
 > "In Item 7, 78.9 per cent of the trainees agreed that their trainers encouraged them to visit each other’s classes during teaching practice."
 
 ### Ali Al-Issa & Ali Al-Bulushi 2010 (2)
 
-Ali Al-Issa & Ali Al-Bulushi. (2010). Training English Language Student Teachers to Become Reflective Teachers. Australian Journal of Teacher Education, Vol 35, 4. https://ro.ecu.edu.au/ajtec/vol35/iss4/4/
+Ali Al-Issa & Ali Al-Bulushi. (2010). Training English Language Student Teachers to Become Reflective Teachers. Australian Journal of Teacher Education, Vol 35, 4. https://eric.ed.gov/?id=EJ910392
 
-`q2 · i?` · `associational · r1`
+`q1 · i?` · `associational · r1`
 
 Same survey, reflection-through-talking theme, Item 13. "81.9 per cent agreed that their trainers held feedback sessions on the same day" as observation; all seven trainers agreed they held group feedback sessions.
 

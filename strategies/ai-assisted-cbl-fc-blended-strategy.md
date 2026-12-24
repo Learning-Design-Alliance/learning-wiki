@@ -43,7 +43,7 @@ The article implements a blended instructional model in which foundational conte
 
 ## Claims
 
-- [Total cumulative study time is comparable between AI-assisted CBL+FC and lecture-based groups despite more intensive pre-class preparation](../claims/ai-assisted-cbl-fc-comparable-total-study-time.md) [+W]
+- [Residents in AI-assisted CBL+FC and lecture-based groups reported comparable total study time, with more pre-class preparation offset by less post-class review](../claims/ai-assisted-cbl-fc-comparable-total-study-time.md) [+W]
 - [AI-assisted CBL+FC residents report greater improvements in learning motivation, clinical reasoning, self-directed learning, and perceived course effectiveness](../claims/ai-assisted-cbl-fc-higher-satisfaction-motivation.md) [+M]
 - [AI-assisted CBL+FC residents significantly outperform lecture-based controls on post-course theoretical knowledge tests](../claims/ai-assisted-cbl-fc-higher-theoretical-scores.md) [+M]
 - [AI-assisted CBL+FC residents show superior overall clinical competence on Mini-CEX compared with lecture controls](../claims/ai-assisted-cbl-fc-minicex-overall-competence.md) [+M]

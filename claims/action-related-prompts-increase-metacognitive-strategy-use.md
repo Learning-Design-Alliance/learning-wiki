@@ -72,5 +72,5 @@ Same Study 2 experiment: "Metacognitive strategy use tended to be higher in EG 3
 - [Post-error prompts increase effort investment, most strongly in the combined and action-related prompt conditions (Study 2)](error-prompts-increase-effort-investment.md) — related
 - [Error-belief manipulation shifted beliefs immediately, but the positive-belief effect faded within 50 minutes and brought no adaptive-response benefits](error-belief-manipulation-positive-effect-faded.md) — related
 - [Metacognitive prompts increase metacognitive learning events during a computer-based learning task](metacognitive-prompts-increase-metacognitive-learning-events.md) — related
-- [Regulatory activities correspond positively with learning outcomes](regulatory-activities-correspond-positively-learning-outcomes.md) — related
+- [Learners who show more metacognitive activity, especially monitoring, during computer-based learning score higher on transfer](regulatory-activities-correspond-positively-learning-outcomes.md) — related
 - [Affective-motivational and combined prompts increase persistence after error feedback (Study 2)](affective-motivational-prompts-increase-persistence.md) — related

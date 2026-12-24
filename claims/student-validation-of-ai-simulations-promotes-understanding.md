@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Student participation in validating and iteratively refining AI-generated simulations promotes physics understanding and problem-solving skills
-description: Student participation in validating and iteratively refining AI-generated simulations promotes physics understanding and problem-solving skills
+title: "The authors argue that having students validate and iteratively refine AI-generated simulations strengthens physics understanding and problem-solving skills"
+description: "The authors argue that having students validate and iteratively refine AI-generated simulations strengthens physics understanding and problem-solving skills"
 id: student-validation-of-ai-simulations-promotes-understanding
 status: review
 generated:
@@ -21,7 +21,7 @@ sources:
     rigour: 2
 ---
 
-# Student participation in validating and iteratively refining AI-generated simulations promotes physics understanding and problem-solving skills
+# The authors argue that having students validate and iteratively refine AI-generated simulations strengthens physics understanding and problem-solving skills
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q1`
@@ -53,12 +53,12 @@ This is the authors' interpretation section on validation benefits, not a tested
 - [The review reports, citing Karamustafaoğlu and Pektaş (2023), that inquiry-based STEM activities significantly enhance students' problem-solving skills and STEM awareness](inquiry-based-stem-activities-enhance-problem-solving-reported.md) — a broader claim this one bears on
 - [Iterative prompt refinement shifted a generative-AI tutor from tutorial-style explanation delivery toward dialogic Socratic support for K-12 beginners](prompt-refinement-shifts-genai-toward-socratic-support.md) — related
 - [Sysadmins shift from producing solutions to evaluating, correcting, and refining GenAI output, which still requires human expertise](sysadmin-expertise-shifts-to-validating-genai-output.md) — related
-- [Iterative generate-then-refine with multi-axis critiques raises the share of usable generated simulations from 3.5% after first generation to 69.3% after 10 improvement rounds](generate-then-refine-raises-usable-simulations-3-5-to-69-3.md) — related
+- [Iterative generate-then-refine with multi-axis critiques raises the share of generated simulations that pass all of the system's own critiques from 3.5% after first generation to 69.3% after 10 improvement rounds](generate-then-refine-raises-usable-simulations-3-5-to-69-3.md) — related
 - [Many current GenAI applications in STEM education conflate learning with performance and feedback, neglecting active, reflective, and embodied learning processes](genai-conflates-learning-with-performance-feedback.md) — reports the opposite
 - [LLMs help bridge the gap between theoretical curricula and real-world skills by creating simulated scenarios, cases and problem contexts that are hard to reproduce in traditional classrooms](llm-simulations-bridge-theory-practice-gap.md) — related
 - [Teachers report AI tools enhance students' higher-order scientific skills including experimental design, inquiry, hypothesis testing, and argumentation](ai-enhances-higher-order-scientific-skills.md) — related
-- [AI-generated and prebuilt simulations produced higher immediate conceptual-assessment scores than physical laboratory work, but the advantage did not persist in later examinations](simulation-advantage-immediate-not-sustained.md) — related
+- [Students in AI-generated and prebuilt simulation labs scored higher on immediate conceptual questions than students in a physical lab, but the difference did not persist in later examinations](simulation-advantage-immediate-not-sustained.md) — related
 - [Iterative prompt refinement and expert pilot-testing may partly explain favorable LLM virtual patient output quality](iterative-prompt-refinement-expert-testing-improves-output.md) — related
 - [Iterative validation of ViMAP models against a real-world ramp scenario teaches students initial conditions and model refinement](vimap-phase2-model-validation-initial-conditions.md) — a narrower finding that bears on this claim
-- [Professors initially employed systematic problem-solving heuristics (visualizing, considering conservation laws, examining limiting cases) that students rarely used](expert-systematic-heuristics-under-intuition-failure.md) — related
+- [Faced with a physics problem that defeated their intuition, professors still began with systematic heuristics (visualizing, looking for conservation laws, examining limiting cases) that introductory students rarely used](expert-systematic-heuristics-under-intuition-failure.md) — related
 - [In the particle repulsion exercise, students' energy-conservation calculation of closest approach agrees well with the iterative program](repulsion-closest-approach-agrees-iterative.md) — related

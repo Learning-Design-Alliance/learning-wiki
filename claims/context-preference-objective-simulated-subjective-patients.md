@@ -46,9 +46,9 @@ Context analysis (Table 4) of the 28 included studies across simulator, cadaver,
 
 ## Related Claims
 - [ASSET is the most commonly used global rating scale for arthroscopic skills assessment, used in 10 of the reviewed studies](asset-most-common-grs-arthroscopic-training.md) — related
-- [Most studies (60.7%) of arthroscopic skills training combined objective metrics with subjective assessment scales](combined-objective-subjective-assessment-majority-studies.md) — related
+- [In a review of 28 studies of arthroscopic training, about half combined objective metrics with subjective rating scales, and none compared the two](combined-objective-subjective-assessment-majority-studies.md) — related
 - [Completion time is the most common objective metric in arthroscopic skills training assessment, reported in 21 of 28 reviewed studies](completion-time-most-common-arthroscopic-objective-metric.md) — related
 - [VR-trained and bench-top-trained subjects showed no objective performance difference but a significant GRS difference on a final VR simulator assessment](vr-benchtop-no-objective-difference-significant-grs-difference.md) — reports the opposite
 - [The majority of automated performance metrics in gynecological surgery have limited validity evidence, hindering transferability outside research settings](apms-limited-validity-evidence.md) — related
 - [Almost no trauma simulation studies used automated evaluation; checklists and questionnaires dominated assessment](trauma-simulation-automated-evaluation-gap.md) — related
-- [Evaluating patient learning is the weakest patient-education competency and the one most responsive to simulation training](evaluating-patient-learning-weakest-simulation-responsive.md) — related
+- [Checking what the patient has learned was the weakest patient-education skill among medical students, and simulation-trained students scored far higher on it than the other groups](evaluating-patient-learning-weakest-simulation-responsive.md) — related

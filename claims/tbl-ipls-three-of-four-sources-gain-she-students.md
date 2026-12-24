@@ -48,7 +48,7 @@ Paired t-tests on SOSESC-P source-level subscales for she-identifying students (
 - [Self-efficacy decreased significantly on all four sources of self-efficacy in the MI courses](self-efficacy-source-subscale-decreases-mi.md) — reports the opposite
 - [She-identifying students gain in physiological state and test-taking self-efficacy but do not close the gap to he-identifying peers in these dimensions](she-students-gain-but-not-catch-up-physio-test-taking.md) — related
 - [She-identifying students show significant self-efficacy gains in all measured course attributes except attention, with test-taking largest](tbl-ipls-attributes-gains-except-attention.md) — related
-- [Team-Based Learning in an IPLS course produces a small positive overall self-efficacy shift for she-identifying students](tbl-ipls-overall-self-efficacy-gain-she-students.md) — a broader claim this one bears on
+- [She-identifying students in a Team-Based Learning IPLS course report slightly higher physics self-efficacy at the end of the semester than at the start](tbl-ipls-overall-self-efficacy-gain-she-students.md) — a broader claim this one bears on
 - [Large, diverse, long-lasting TBL teams are posited as drivers of verbal-persuasion self-efficacy gains in she-identifying students](tbl-team-structure-verbal-persuasion-source.md) — related
 - [Vicarious learning shows no significant self-efficacy shift for she-identifying students at the item level](vicarious-learning-no-significant-shift-she-students.md) — a narrower finding that bears on this claim
 - [The TBL readiness assessment process provides immediate feedback that may drive mastery-experience and verbal-persuasion self-efficacy gains](tbl-readiness-assessment-immediate-feedback-mastery-source.md) — related

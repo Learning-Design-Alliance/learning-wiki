@@ -1,7 +1,7 @@
 ---
 type: claim
-title: A 12-hour role-playing empathy training program raises total empathy scores of operating room nursing students immediately after the intervention compared with a no-intervention control group
-description: A 12-hour role-playing empathy training program raises total empathy scores of operating room nursing students immediately after the intervention compared with a no-intervention control group
+title: "A 12-hour empathy training program with role-playing raises the self-reported empathy of operating room nursing students immediately afterwards compared with a no-intervention control group"
+description: "A 12-hour empathy training program with role-playing raises the self-reported empathy of operating room nursing students immediately afterwards compared with a no-intervention control group"
 id: role-playing-empathy-training-raises-or-nursing-student-empathy
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-11-09
 evidence_strength: moderate
 newest_evidence: 2018
-source_checked: 2026-12-10
 sources:
   - id: larti-n-2018
     resource: "https://doi.org/10.3352/jeehp.2018.15.29"
@@ -21,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# A 12-hour role-playing empathy training program raises total empathy scores of operating room nursing students immediately after the intervention compared with a no-intervention control group
+# A 12-hour empathy training program with role-playing raises the self-reported empathy of operating room nursing students immediately afterwards compared with a no-intervention control group
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2018 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Operating room nursing students who completed the role-playing empathy program scored significantly higher on total empathy immediately after the intervention than control students (P< 0.001). [→ Larti N 2018](#larti-n-2018)
+`q3 i?` Operating room nursing students who completed the role-playing empathy program reported significantly higher total empathy on a self-report scale immediately after the intervention than control students (P< 0.001). [→ Larti N 2018](#larti-n-2018)
 
 ## Evidence
 
@@ -38,7 +37,7 @@ Larti N, Ashouri E, Aarabi A. (2018). The effects of an empathy role-playing pro
 
 `q3 · i?` · `causal · r2`
 
-Comparative pretest-posttest study with 1-month follow-up among 77 operating room nursing students (36 experimental, 41 control) at Isfahan University of Medical Sciences; the "total mean empathy scores in the experimental group immediately after" were higher, P< 0.001 (Table 3: 120.58 vs 103.98). No effect size printed.
+Comparative pretest-posttest study with 1-month follow-up among 77 operating room nursing students (36 experimental, 41 control) at Isfahan University of Medical Sciences, allocated by drawing lots and measured with the self-report Jefferson Scale of Empathy. Two sessions covered theory and discussion and the third was role-play. The "total mean empathy scores in the experimental group immediately after" were higher, P< 0.001 (Table 3: 120.58 vs 103.98). No effect size printed.
 
 > "However, the total mean empathy scores in the experimental group immediately after and 1 month after the intervention were higher than those in the control group (P< 0.001)."
 

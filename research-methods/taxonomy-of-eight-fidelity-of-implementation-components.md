@@ -25,7 +25,7 @@ The article assembles a taxonomy of FOI components drawn from Dane and Schneider
 
 - [Fidelity of implementation of early language curricula varies widely across teachers and studies](../claims/wide-variability-foi-early-language-curricula.md) [+W]
 - [Teachers adhered less to scaffolding than to fully scripted curriculum components in two of three studies](../claims/scaffolding-lower-adherence-than-scripted-components.md) [+W]
-- [DP adherence varied widely across studies, with the most structured programs yielding the greatest benefits](../claims/dp-adherence-variability-influences-outcomes.md) [+W]
+- [Laparoscopic simulation programs varied widely in how fully they used deliberate practice, and skill gains did not track the number of its elements used](../claims/dp-adherence-variability-influences-outcomes.md) [+W]
 
 ## Related Research Methods
 -

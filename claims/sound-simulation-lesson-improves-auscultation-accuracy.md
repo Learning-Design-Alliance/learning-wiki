@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.5116/ijme.5eb6.70c6"
     title: "Tokuda Yasuharu, Matayoshi Tetsutaro, Nakama Yasunori, Kurihara Masaru, Suzuki Tomoharu, Kitahara Yusuke, Kitai Yuya, Nakamura Takashi, Itokazu David, Miyazato Tatsuya. (2020). Cardiac auscultation skills among junior doctors: effects of sound simulation lesson. International Journal of Medical Education 11:107-110. https://doi.org/10.5116/ijme.5eb6.70c6"
     author: Tokuda Yasuharu, Matayoshi Tetsutaro, Nakama Yasunori, Kurihara Masaru, Suzuki Tomoharu, Kitahara Yusuke, Kitai Yuya, Nakamura Takashi, Itokazu David, Miyazato Tatsuya
-    q: 2
+    q: 1
     i: "?"
     kind: causal
     rigour: 1
@@ -23,11 +23,11 @@ sources:
 # Cardiac auscultation diagnostic accuracy rose from 28% before to 61% after a simple sound simulation lesson among junior doctors, in a single-group pre-post study with no comparison group
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q2`
+> **Evidence** · 1 study · causal `r1` · `q1`
 > **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Post-lesson total diagnostic accuracy (61%) was significantly higher than pre-lesson accuracy (28%) among 50 junior doctors. [→ Tokuda Yasuharu 2020](#tokuda-yasuharu-2020)
+`q1 i?` Post-lesson total diagnostic accuracy (61%) was significantly higher than pre-lesson accuracy (28%) among 50 junior doctors. [→ Tokuda Yasuharu 2020](#tokuda-yasuharu-2020)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Tokuda Yasuharu, Matayoshi Tetsutaro, Nakama Yasunori, Kurihara Masaru, Suzuki Tomoharu, Kitahara Yusuke, Kitai Yuya, Nakamura Takashi, Itokazu David, Miyazato Tatsuya. (2020). Cardiac auscultation skills among junior doctors: effects of sound simulation lesson. International Journal of Medical Education 11:107-110. https://doi.org/10.5116/ijme.5eb6.70c6
 
-`q2 · i?` · `causal · r1`
+`q1 · i?` · `causal · r1`
 
-Before-and-after comparison of a sound simulation lesson for 50 junior doctors in Japan, using a convenient sample from an existing training event. Total accuracy rose from "97/350 [28%] vs 170/350 [61%]" with McNemar Test p<0.0001; no effect size was printed.
+Before-and-after comparison of a sound simulation lesson for 50 junior doctors in Japan, using a convenient sample from an existing training event. Total accuracy rose from "97/350 [28%] vs 170/350 [61%]" with McNemar Test p<0.0001; no effect size was printed. The two tests used the same seven recordings, and the gain was significant for only three of them, with more than half of it coming from pericardial friction rub (1/50 to 40/50 in Table 3).
 
 > "Compared to pre-lesson, post-lesson total diagnostic accuracy significantly improved with about two-folds (97/350 [28%] vs 170/350 [61%]; McNemar Test, p<0.0001)."
 

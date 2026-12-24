@@ -8,11 +8,11 @@ generated:
   by: "process:wiki-ingest"
   at: 2026-10-11
 evidence_strength: weak
-newest_evidence: 2025
+newest_evidence: 2026
 sources:
-  - id: gibson-2025
+  - id: gibson-2026
     resource: "https://doi.org/10.48550/arxiv.2605.24142"
-    title: "Gibson, D. C., Azukas, M. E., & Yilmaz Soylu, M. (2025). A Taxonomy of Metacognitive Learning Scenarios in Professional Contexts: Integrating Systems Theory with Empirical Constraints. https://arxiv.org/abs/2605.24142 [doi:10.48550/arxiv.2605.24142](https://doi.org/10.48550/arxiv.2605.24142)"
+    title: "Gibson, D. C., Azukas, M. E., & Yilmaz Soylu, M. (2026). A Taxonomy of Metacognitive Learning Scenarios in Professional Contexts: Integrating Systems Theory with Empirical Constraints. https://arxiv.org/abs/2605.24142 [doi:10.48550/arxiv.2605.24142](https://doi.org/10.48550/arxiv.2605.24142)"
     author: "Gibson, D. C., Azukas, M. E., & Yilmaz Soylu, M."
     q: 2
     i: "?"
@@ -24,16 +24,16 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r2` · `q2`
-> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Across the 24 priority scenarios, novice scenarios tolerate simpler external topologies (1-2 shortcuts) while expert scenarios consistently employ richer connectivity (2-4 shortcuts), suggesting external engagement develops alongside internal integration. [→ Gibson 2025](#gibson-2025)
+`q2 i?` Across the 24 priority scenarios, novice scenarios tolerate simpler external topologies (1-2 shortcuts) while expert scenarios consistently employ richer connectivity (2-4 shortcuts), suggesting external engagement develops alongside internal integration. [→ Gibson 2026](#gibson-2026)
 
 ## Evidence
 
-### Gibson 2025
+### Gibson 2026
 
-Gibson, D. C., Azukas, M. E., & Yilmaz Soylu, M. (2025). A Taxonomy of Metacognitive Learning Scenarios in Professional Contexts: Integrating Systems Theory with Empirical Constraints. https://arxiv.org/abs/2605.24142 [doi:10.48550/arxiv.2605.24142](https://doi.org/10.48550/arxiv.2605.24142)
+Gibson, D. C., Azukas, M. E., & Yilmaz Soylu, M. (2026). A Taxonomy of Metacognitive Learning Scenarios in Professional Contexts: Integrating Systems Theory with Empirical Constraints. https://arxiv.org/abs/2605.24142 [doi:10.48550/arxiv.2605.24142](https://doi.org/10.48550/arxiv.2605.24142)
 
 `q2 · i?` · `theoretical · r2`
 

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Nonimmersive 2D virtual simulation shows greater skills effects than immersive 3D environments
-description: Nonimmersive 2D virtual simulation shows greater skills effects than immersive 3D environments
+title: "Trials of nonimmersive 2D virtual simulation showed larger skills effects than trials of immersive 3D environments, but the nonimmersive trials were also the ones with longer sessions"
+description: "Trials of nonimmersive 2D virtual simulation showed larger skills effects than trials of immersive 3D environments, but the nonimmersive trials were also the ones with longer sessions"
 id: nonimmersive-virtual-simulation-more-effective-than-immersive
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Nonimmersive 2D virtual simulation shows greater skills effects than immersive 3D environments
+# Trials of nonimmersive 2D virtual simulation showed larger skills effects than trials of immersive 3D environments, but the nonimmersive trials were also the ones with longer sessions
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r2` · `q3` · `i3` large
@@ -37,7 +37,7 @@ Sim Jia Jia Marcia, Rusli Khairul Dzakirin Bin, Seah Betsy, Levett-Jones Tracy, 
 
 `q3 · i3` · `quant-synthesis · r2`
 
-Subgroup analysis of skills demonstration outcomes by immersive experience: nonimmersive environments (four studies, n = 255, d = 2.82) versus immersive environments (two studies, n = 189, d = 0.28), with significant subgroup difference (p = .005, I² = 87.0%). For knowledge scores, the immersion subgroup difference was not significant (p = .59).
+Subgroup analysis of skills demonstration outcomes by immersive experience: nonimmersive environments (four studies, n = 255, d = 2.82) versus immersive environments (two studies, n = 189, d = 0.28), with significant subgroup difference (p = .005, I² = 87.0%). The same four and two trials also form the over-30-minute and 30-minutes-or-less groups, so immersion cannot be separated from session length. For knowledge scores, the immersion subgroup difference was not significant (p = .59).
 
 > "Interestingly, our findings revealed that nonimmersive 2D (e.g., screen-based simulation) is more effective than immersive 3D virtual environments (e.g., virtual reality simulation)."
 
@@ -45,11 +45,11 @@ Subgroup analysis of skills demonstration outcomes by immersive experience: noni
 
 
 ## Related Claims
-- [Virtual simulation sessions longer than 30 minutes show greater skills demonstration effects than shorter sessions](virtual-simulation-duration-over-30-minutes-skills.md) — related
+- [Trials of virtual simulation longer than 30 minutes showed larger skills effects than trials of shorter simulation, but the longer trials were also the nonimmersive ones](virtual-simulation-duration-over-30-minutes-skills.md) — related
 - [A mixed-methods study of orthodontic residents found no significant difference in overall performance across 2D, 3D, and VR surgical simulations, with residents ready to adopt VR](residents-performance-2d-3d-vr-no-difference.md) — related
-- [Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (d = -0.10 across 9 tests)](immersion-principle-no-vr-benefit.md) — related
+- [Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (effect size -0.10 across 9 tests)](immersion-principle-no-vr-benefit.md) — related
 - [Immersive and non-immersive VR video formats showed no significant difference in learning success for clinical procedures, though immersive VR was rated more positively](immersive-vs-non-immersive-vr-no-learning-difference.md) — related
-- [Virtual simulation is more effective for patient management content than for clinical procedural skills content](virtual-simulation-patient-management-content-more-effective.md) — related
+- [Virtual simulation raised knowledge scores for both patient management and clinical procedural skills content, and the larger effect for patient management was not significantly different](virtual-simulation-patient-management-content-more-effective.md) — related
 - [Immersion in virtual reality adds extraneous load yet can boost transfer, enjoyment, and motivation, with no significant effect on retention](immersion-cost-benefit-transfer-motivation.md) — related
-- [Less-immersive VR is more effective than fully immersive VR for knowledge outcomes (g = 0.87 vs −0.13)](less-immersive-vr-better-for-knowledge.md) — related
+- [In subgroups of randomised trials with health personnel, less-immersive VR raised knowledge scores (g = 0.87) while fully immersive VR did not (g = −0.13)](less-immersive-vr-better-for-knowledge.md) — related
 - [Immersive environments such as virtual and augmented reality enhance knowledge retention in practical disciplines, particularly through surgical simulations and 3D prototyping](immersive-vr-ar-enhance-retention-practical-disciplines.md) — related

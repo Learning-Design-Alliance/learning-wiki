@@ -70,7 +70,7 @@ Comparison courses reported in the same section: the pre-reform engineering cour
 ## Related Claims
 - [Modern textbooks covering all four periods of quantum mechanics improved students' ability to develop quantum mechanics skills in an overall context](modern-texts-improve-overall-skills.md) — related
 - [Graduate quantum mechanics students score substantially higher on the QMCS than students after a traditional modern physics course](qmcs-graduate-vs-modern-physics-scores.md) — related
-- [Ordinary physics courses produce negative or zero shifts in students' expert-like beliefs, while model-building and explicit belief-development courses produce positive shifts](physics-instruction-belief-shifts-meta-analysis.md) — a broader claim this one bears on
+- [Students' expert-like beliefs about physics fell on average in ordinary physics courses and rose in courses focused on model-building or on developing beliefs](physics-instruction-belief-shifts-meta-analysis.md) — a broader claim this one bears on
 - [A physics course focused on epistemological learning can attain strong conceptual gains comparable to active-engagement reforms](epistemological-focus-preserves-conceptual-gains.md) — related
 - [In physics-based courses for non-science majors taught with active-engagement pedagogy, normalized gains were 0.38–0.42 on content tests but 0.06 on a scientific-reasoning test](reformed-pedagogy-content-gains-but-no-reasoning-gains.md) — related
 - [Courses for elementary education and non-science majors show greater belief shifts than calculus-based courses](student-population-belief-shifts.md) — related

@@ -69,5 +69,5 @@ Thematic analysis of evaluative comments following Braun and Clarke (2006) found
 
 ## Related Claims
 - [Reading the own-side account elicited more valid elaborative inferences, relevant associations, consequences-for-present statements and evaluative comments, while the other-side account elicited more invalid inferences](own-side-text-deeper-processing-other-side-invalid-inferences.md) — related
-- [After the intervention, some students shifted from one-sided to two-sided reasoning: comments against their own side doubled and own-side support halved when reading the other-side text](shift-to-two-sided-reasoning-after-intervention.md) — related
+- [After an argumentation programme, some pupils moved from one-sided to two-sided comments on a contested history, but the changes in comment counts were small and not significant](shift-to-two-sided-reasoning-after-intervention.md) — related
 - [Participants' engagement (think-aloud word counts) did not differ significantly between texts or assessment points](engagement-word-counts-no-difference.md) — related

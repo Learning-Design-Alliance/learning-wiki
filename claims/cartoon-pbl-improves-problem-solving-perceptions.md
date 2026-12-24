@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Cartoon-supported problem-based learning improves fourth-grade students' perceptions of their problem-solving skills"
-description: "Cartoon-supported problem-based learning improves fourth-grade students' perceptions of their problem-solving skills"
+title: "After seven weeks of cartoon-supported problem-based learning, a fourth-grade class rated its own problem-solving skills higher than a comparison class did"
+description: "After seven weeks of cartoon-supported problem-based learning, a fourth-grade class rated its own problem-solving skills higher than a comparison class did"
 id: cartoon-pbl-improves-problem-solving-perceptions
 status: review
 generated:
@@ -12,16 +12,16 @@ newest_evidence: 2022
 source_checked: 2026-11-05
 sources:
   - id: tanrıkulu-and-baysal-2022
-    resource: "https://orcid.org/0000-0001-6713-1396"
-    title: "Derya Duygu Tanrıkulu, Z. Nurdan Baysal. (2022). The effect of cartoon-supported problem-based learning method in primary school, fourth-grade social studies course on students' perceptions of their problem-solving skills and their level of achievement. International Journal of Curriculum and Instruction 15(1). https://orcid.org/0000-0001-6713-1396"
+    resource: "https://eric.ed.gov/?id=EJ1383112"
+    title: "Derya Duygu Tanrıkulu, Z. Nurdan Baysal. (2022). The effect of cartoon-supported problem-based learning method in primary school, fourth-grade social studies course on students' perceptions of their problem-solving skills and their level of achievement. International Journal of Curriculum and Instruction 15(1). https://eric.ed.gov/?id=EJ1383112"
     author: Derya Duygu Tanrıkulu, Z. Nurdan Baysal
     q: 2
     i: "?"
     kind: causal
     rigour: 1
   - id: tanrıkulu-and-baysal-2022-2
-    resource: "https://orcid.org/0000-0001-6713-1396"
-    title: "Derya Duygu Tanrıkulu, Z. Nurdan Baysal. (2022). The effect of cartoon-supported problem-based learning method in primary school, fourth-grade social studies course on students' perceptions of their problem-solving skills and their level of achievement. International Journal of Curriculum and Instruction 15(1). https://orcid.org/0000-0001-6713-1396"
+    resource: "https://eric.ed.gov/?id=EJ1383112"
+    title: "Derya Duygu Tanrıkulu, Z. Nurdan Baysal. (2022). The effect of cartoon-supported problem-based learning method in primary school, fourth-grade social studies course on students' perceptions of their problem-solving skills and their level of achievement. International Journal of Curriculum and Instruction 15(1). https://eric.ed.gov/?id=EJ1383112"
     author: Derya Duygu Tanrıkulu, Z. Nurdan Baysal
     q: 2
     i: "?"
@@ -29,21 +29,21 @@ sources:
     rigour: 1
 ---
 
-# Cartoon-supported problem-based learning improves fourth-grade students' perceptions of their problem-solving skills
+# After seven weeks of cartoon-supported problem-based learning, a fourth-grade class rated its own problem-solving skills higher than a comparison class did
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
 > **Currency** · newest study 2022 · checked against its sources 2026-11-05 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` The experimental group's total problem-solving inventory scores increased significantly from pre-test to post-test, while the control group showed no change. [→ Tanrıkulu and Baysal 2022](#tanrkulu-and-baysal-2022)
-`q2 i?` The experimental group's post-test problem-solving scores were significantly higher than the control group's. [→ Tanrıkulu and Baysal 2022 (2)](#tanrkulu-and-baysal-2022-2)
+`q2 i?` The experimental group's total problem-solving inventory self-report scores increased significantly from pre-test to post-test, while the control group showed no change. [→ Tanrıkulu and Baysal 2022](#tanrkulu-and-baysal-2022)
+`q2 i?` The experimental group's post-test self-ratings of problem-solving were significantly higher than the control group's. [→ Tanrıkulu and Baysal 2022 (2)](#tanrkulu-and-baysal-2022-2)
 
 ## Evidence
 
 ### Tanrıkulu and Baysal 2022
 
-Derya Duygu Tanrıkulu, Z. Nurdan Baysal. (2022). The effect of cartoon-supported problem-based learning method in primary school, fourth-grade social studies course on students' perceptions of their problem-solving skills and their level of achievement. International Journal of Curriculum and Instruction 15(1). https://orcid.org/0000-0001-6713-1396
+Derya Duygu Tanrıkulu, Z. Nurdan Baysal. (2022). The effect of cartoon-supported problem-based learning method in primary school, fourth-grade social studies course on students' perceptions of their problem-solving skills and their level of achievement. International Journal of Curriculum and Instruction 15(1). https://eric.ed.gov/?id=EJ1383112
 
 `q2 · i?` · `causal · r1`
 
@@ -53,7 +53,7 @@ Wilcoxon signed-rank test for the experimental group (n=28) comparing pre-test a
 
 ### Tanrıkulu and Baysal 2022 (2)
 
-Derya Duygu Tanrıkulu, Z. Nurdan Baysal. (2022). The effect of cartoon-supported problem-based learning method in primary school, fourth-grade social studies course on students' perceptions of their problem-solving skills and their level of achievement. International Journal of Curriculum and Instruction 15(1). https://orcid.org/0000-0001-6713-1396
+Derya Duygu Tanrıkulu, Z. Nurdan Baysal. (2022). The effect of cartoon-supported problem-based learning method in primary school, fourth-grade social studies course on students' perceptions of their problem-solving skills and their level of achievement. International Journal of Curriculum and Instruction 15(1). https://eric.ed.gov/?id=EJ1383112
 
 `q2 · i?` · `causal · r1`
 
@@ -68,7 +68,7 @@ Mann–Whitney U test comparing post-test PSIC total scores between the experime
 - [Problem Solving](../learner-variables/problem-solving.md) — outcome: instruction changes it
 
 ## Related Claims
-- [Cartoon-supported problem-based learning improves fourth-grade students' achievement on two Science, Technology and Society outcomes in Social Studies](cartoon-pbl-improves-social-studies-achievement.md) — related
+- [A fourth-grade class taught with cartoon-supported problem-based learning scored higher than a comparison class on a test of two Science, Technology and Society outcomes in Social Studies](cartoon-pbl-improves-social-studies-achievement.md) — related
 - [Group main effect: concept cartoon teaching explained 18% of variance in critical thinking scores between groups](group-main-effect-18-percent-variance.md) — related
 - [Concept-cartoon-based teaching significantly increased seventh graders' critical thinking scores within the experimental group](concept-cartoons-increase-cct-x-experimental-group.md) — related
 - [The group-by-measurement interaction in CCT-X scores significantly favoured the concept cartoon group](group-measurement-interaction-favours-cartoons.md) — related

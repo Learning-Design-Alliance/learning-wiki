@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "The teachable agent reduced mental effort but not mental load: the groups did not differ significantly on mental load"
-description: "The teachable agent reduced mental effort but not mental load: the groups did not differ significantly on mental load"
+title: "Students who worked with the teachable agent reported lower mental effort than students who worked alone, while the difference in reported mental load was not significant"
+description: "Students who worked with the teachable agent reported lower mental effort than students who worked alone, while the difference in reported mental load was not significant"
 id: chat-melody-mental-effort-not-mental-load
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 1
 ---
 
-# The teachable agent reduced mental effort but not mental load: the groups did not differ significantly on mental load
+# Students who worked with the teachable agent reported lower mental effort than students who worked alone, while the difference in reported mental load was not significant
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
@@ -69,7 +69,7 @@ Mental load dimension (five items, Cronbach's alpha .88) of the same post-task q
 - [Students using ChatGPT 3.5 experience lower extraneous cognitive load than students using Google during a web research task](llm-search-lower-extraneous-cognitive-load.md) — related
 - [ChatGPT-assisted skill learning produces lower cognitive load than video-only learning, measured by change in pupil diameter](chatgpt-assisted-learning-lowers-cognitive-load-pupil-diameter.md) — related
 - [Teaching a teachable agent via paraphrased natural language produces no significantly different learning gains compared to teaching via sentence-selection over a fixed interaction](nl-teaching-no-gain-advantage-over-sentence-selection.md) — related
-- [Students who teach a ChatGPT teachable agent in natural language achieve greater knowledge gains than students who learn the same material from online videos](chatgpt-teachable-agent-knowledge-gains.md) — related
+- [In one small programming study, students who taught a ChatGPT teachable agent achieved greater knowledge gains than students who learned the same material from online videos](chatgpt-teachable-agent-knowledge-gains.md) — related
 - [IVR-based 3D modeling reduced students' cognitive load, including both mental load and mental effort, compared with CVR-based 3D modeling](ivr-3d-modeling-reduces-cognitive-load.md) — related
 - [IVR-based social studies lessons lowered both Mental Load and Mental Effort dimensions of cognitive load relative to conventional teaching](ivr-lower-mental-load-and-effort.md) — related
 - [Whether reviewing lessons with ChatGPT lowers cognitive load is unclear in one small study, whose text reports lower load but whose table shows higher scores](chatgpt-mobile-review-cognitive-load-reduction.md) — related

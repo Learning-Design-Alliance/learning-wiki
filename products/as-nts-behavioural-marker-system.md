@@ -27,7 +27,7 @@ A validated German behavioural-marker rating system used by instructors to asses
 
 ### Claims
 
-- [Flipped learning integrated into simulation-based training improved medical students' non-technical skill performance on all three AS-NTS dimensions, but beat lecture-based training on only two of them](../claims/flipped-learning-enhances-nts-performance-sbme.md) [+M]
+- [Flipped learning added to simulation training improved medical students' teamwork, leadership and team orientation more than an added lecture did, but not their planning and problem-solving](../claims/flipped-learning-enhances-nts-performance-sbme.md) [+M]
 - [The Time-by-Group interaction on AS-NTS performance is significant for teamwork/leadership and team orientation but not for planning/problem-solving](../claims/time-group-interaction-nts-dimensions.md) [+W]
 - [Post-test non-technical skill performance of the flipped learning group is significantly better than the lecture-based group on teamwork/leadership and team orientation, but not on planning/problem-solving](../claims/post-test-between-group-nts-differences.md) [+W]
 

@@ -48,7 +48,7 @@ Quasi-experimental study with recast, prompt, and control groups tested before, 
 - [Corrective feedback on second-language errors has a significant effect on L2 development that is maintained on delayed tests](corrective-feedback-effect-on-l2-development-is-significant-and-durable.md) — a broader claim this one bears on
 - [The literature is supportive of recasts, but recast effectiveness varies with the language area and learner knowledge, focus, and aptitudes](recasts-supported-but-effectiveness-varies.md) — related
 - [High-proficiency L2 learners benefited equally from prompts and recasts](high-proficiency-learners-benefit-equally-from-both.md) — related
-- [Low-proficiency L2 learners benefited significantly more from prompts than from recasts](low-proficiency-learners-benefit-more-from-prompts.md) — related
+- [Low-proficiency L2 learners in a class given prompts gained significantly more than those in a class given recasts](low-proficiency-learners-benefit-more-from-prompts.md) — related
 - [All four written CF types, including metalinguistic code CF, outperformed the control group on the delayed posttest of implicit L2 knowledge.](cf-type-implicit-long-term-benefits.md) — related
 - [Iranian EFL classes given metalinguistic feedback or recasts scored higher than a control class on an immediate wh-question grammaticality test, while a class given clarification requests did not](metalinguistic-recasts-effective-immediate-wh-questions.md) — related
 - [Prompts were overall more effective than recasts as corrective feedback for L2 grammar learning](prompts-more-effective-than-recasts-overall.md) — related

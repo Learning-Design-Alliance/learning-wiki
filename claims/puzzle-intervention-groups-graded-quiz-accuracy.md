@@ -45,8 +45,8 @@ Bonferroni-corrected post hoc pairwise comparisons among the three intervention 
 
 
 ## Related Claims
-- [Puzzle intervention groups achieve significantly higher final exam accuracy than control groups](puzzle-higher-final-exam-accuracy-than-controls.md) — related
-- [Puzzle intervention groups achieve significantly higher quiz accuracy than control groups in antibiotic pharmacology](puzzle-higher-quiz-accuracy-than-controls.md) — related
+- [Nursing cohorts offered a voluntary jigsaw-style activity on antibiotics scored higher on antibiotic exam questions than cohorts not offered it, though most of their students did not take part](puzzle-higher-final-exam-accuracy-than-controls.md) — related
+- [Nursing students who volunteered for a jigsaw-style peer-teaching activity on antibiotics scored higher on a quiz soon after than students in cohorts not offered it](puzzle-higher-quiz-accuracy-than-controls.md) — related
 - [Embedded design quiz performance exceeded the 80% mastery threshold on all three quizzes while applied experience quiz scores ranged from 34-80%](embedded-design-mastery-quiz-threshold.md) — related
 - [Voiceover-plus-review-game pedagogy produces quiz performance statistically equivalent to traditional didactic lecture and significantly better than no prior exposure](voiceover-review-game-quiz-equivalence.md) — related
 - [Written quiz scores did not differ significantly among the three point-of-view groups, though the reportorial group had the highest mean](quiz-scores-no-significant-pov-difference.md) — related

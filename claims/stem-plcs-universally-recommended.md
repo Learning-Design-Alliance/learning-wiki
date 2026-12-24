@@ -11,16 +11,16 @@ evidence_strength: moderate
 newest_evidence: 2010
 sources:
   - id: fulton-2010
-    resource: "https://www.nctaf.org/resources/events/STEMWingspreadConference.htm"
-    title: "Fulton, K., Doerr, H., & Britton, T. (2010). STEM Teachers in Professional Learning Communities: A Knowledge Synthesis. National Commission on Teaching & America's Future / WestEd. https://www.nctaf.org/resources/events/STEMWingspreadConference.htm"
+    resource: "https://eric.ed.gov/?id=ED521325"
+    title: "Fulton, K., Doerr, H., & Britton, T. (2010). STEM Teachers in Professional Learning Communities: A Knowledge Synthesis. National Commission on Teaching & America's Future / WestEd. https://eric.ed.gov/?id=ED521325"
     author: "Fulton, K., Doerr, H., & Britton, T."
     q: 2
     i: "?"
     kind: review
     rigour: 2
   - id: fulton-2010-2
-    resource: "https://www.nctaf.org/resources/events/STEMWingspreadConference.htm"
-    title: "Fulton, K., Doerr, H., & Britton, T. (2010). STEM Teachers in Professional Learning Communities: A Knowledge Synthesis. National Commission on Teaching & America's Future / WestEd. https://www.nctaf.org/resources/events/STEMWingspreadConference.htm"
+    resource: "https://eric.ed.gov/?id=ED521325"
+    title: "Fulton, K., Doerr, H., & Britton, T. (2010). STEM Teachers in Professional Learning Communities: A Knowledge Synthesis. National Commission on Teaching & America's Future / WestEd. https://eric.ed.gov/?id=ED521325"
     author: "Fulton, K., Doerr, H., & Britton, T."
     q: 2
     i: "?"
@@ -42,7 +42,7 @@ sources:
 
 ### Fulton 2010
 
-Fulton, K., Doerr, H., & Britton, T. (2010). STEM Teachers in Professional Learning Communities: A Knowledge Synthesis. National Commission on Teaching & America's Future / WestEd. https://www.nctaf.org/resources/events/STEMWingspreadConference.htm
+Fulton, K., Doerr, H., & Britton, T. (2010). STEM Teachers in Professional Learning Communities: A Knowledge Synthesis. National Commission on Teaching & America's Future / WestEd. https://eric.ed.gov/?id=ED521325
 
 `q2 · i?` · `review · r2`
 
@@ -52,7 +52,7 @@ Knowledge synthesis finding on the Type 3 expert-knowledge landscape, reported i
 
 ### Fulton 2010 (2)
 
-Fulton, K., Doerr, H., & Britton, T. (2010). STEM Teachers in Professional Learning Communities: A Knowledge Synthesis. National Commission on Teaching & America's Future / WestEd. https://www.nctaf.org/resources/events/STEMWingspreadConference.htm
+Fulton, K., Doerr, H., & Britton, T. (2010). STEM Teachers in Professional Learning Communities: A Knowledge Synthesis. National Commission on Teaching & America's Future / WestEd. https://eric.ed.gov/?id=ED521325
 
 `q2 · i?` · `review · r2`
 
@@ -64,7 +64,7 @@ Characteristics of the Type 3 knowledge source as printed in the knowledge-sourc
 
 
 ## Related Claims
-- [Participation in STEM PLCs positively impacts teachers' understanding of or preparedness to teach content and attitudes toward teaching methods](stem-plc-teacher-knowledge-attitude-gains.md) — related
+- [A 2010 synthesis found moderate support for the claim that STEM PLCs can contribute to changes in teachers' content and pedagogical knowledge, and studies reported gains in preparedness and attitudes](stem-plc-teacher-knowledge-attitude-gains.md) — related
 - [STEM teachers participating in learning teams deepen their mathematics and science content knowledge and feel more prepared to teach it](stem-plcs-deepen-teacher-content-knowledge.md) — related
 - [Existing STEM PLC research is methodologically weak by Standards of Evidence review, with no studies rated adequate, but collectively builds a supportive case for valued PLC effects](stem-plc-research-methodological-rigor-weak.md) — related
 - [Conceptual ambiguity of personalized learning is a main gap that can lead to superficial implementation and leaves educators uncertain about roles and the extent of student freedom](pl-ambiguity-gap-superficial-implementation.md) — related

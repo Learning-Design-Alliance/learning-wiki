@@ -50,6 +50,6 @@ Task-distribution analysis in the 24-pair evaluation counted tasks per student p
 - [Pupils in all three conditions gained significantly from pre-test to post-test and retention test, with no prior-knowledge differences between conditions](all-conditions-significant-gains-history-tasks.md) — related
 - [Both conditions improved Java knowledge from pre- to post-test, with no difference in learning outcomes between structured and free collaboration](dpp-pre-post-knowledge-gains.md) — related
 - [System-initiated role switching produced more role switches than free collaboration in DPP](structured-dpp-more-role-switches.md) — related
-- [Structured collaboration did not influence assignment completion time compared to free collaboration](structured-dpp-no-completion-time-effect.md) — related
+- [Pairs with system-assigned role switches took no longer on programming assignments than freely collaborating pairs, and were significantly faster in only one of five projects](structured-dpp-no-completion-time-effect.md) — related
 - [More unequal distribution of participation in online collaboration groups is associated with lower satisfaction with the collaboration](unequal-participation-lower-satisfaction.md) — related
-- [Tentative evidence that groups receiving the collaboration support more often achieved near-equal participation, since most groups failing the gini criterion were controls](tentative-support-equal-participation.md) — related
+- [A group awareness tool, with or without adaptive prompts, did not significantly change how evenly online groups participated](tentative-support-equal-participation.md) — related

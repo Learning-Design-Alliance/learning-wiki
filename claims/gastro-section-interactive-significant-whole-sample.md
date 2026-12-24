@@ -47,4 +47,4 @@ Sub-analysis applying the univariate trifactorial variance analysis only to post
 ## Related Claims
 - [Both intervention groups (interactive and reproductive) outperform a no-intervention control group on the anatomy post-test](intervention-groups-outperform-control-anatomy.md) — related
 - [Level of education and prior knowledge significantly influence anatomy post-test results, with training-completed participants outperforming those still in training](prior-knowledge-and-training-level-influence-post-test.md) — related
-- [Interactive learning yields a higher post-test knowledge gain than reproductive learning for participants with weak prior knowledge, but not for those with strong prior knowledge](interactive-beats-reproductive-low-prior-knowledge-anatomy.md) — related
+- [Among learners with weak prior knowledge, those who worked out anatomy tasks themselves scored higher on a post-test than those who read the solutions; learners with strong prior knowledge showed no significant difference](interactive-beats-reproductive-low-prior-knowledge-anatomy.md) — related

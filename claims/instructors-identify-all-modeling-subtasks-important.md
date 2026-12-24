@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Instructors of optics and electronics labs, mostly upper-division, identify every Modeling Framework subtask as an important learning outcome
-description: Instructors of optics and electronics labs, mostly upper-division, identify every Modeling Framework subtask as an important learning outcome
+title: "Each Modeling Framework subtask is named as an important learning outcome by several optics and electronics lab instructors, most often making measurements (80%) and least often enacting revisions (34%)"
+description: "Each Modeling Framework subtask is named as an important learning outcome by several optics and electronics lab instructors, most often making measurements (80%) and least often enacting revisions (34%)"
 id: instructors-identify-all-modeling-subtasks-important
 status: review
 generated:
@@ -9,26 +9,25 @@ generated:
   at: 2026-11-18
 evidence_strength: moderate
 newest_evidence: 2018
-source_checked: 2026-12-22
 sources:
   - id: dimitri-r-dounas-frazer-2018
     resource: "https://doi.org/10.1103/physrevphyseducres.14.020118"
     title: "Dimitri R. Dounas-Frazer, Laura Ríos, Benjamin Pollard, Jacob T. Stanley, and H. J. Lewandowski. (2018). Characterizing lab instructors' self-reported learning goals to inform development of an experimental modeling skills assessment. Originally published 2017. [doi:10.1103/physrevphyseducres.14.020118](https://doi.org/10.1103/physrevphyseducres.14.020118)"
     author: Dimitri R. Dounas-Frazer, Laura Ríos, Benjamin Pollard, Jacob T. Stanley, and H. J. Lewandowski
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: "?"
 ---
 
-# Instructors of optics and electronics labs, mostly upper-division, identify every Modeling Framework subtask as an important learning outcome
+# Each Modeling Framework subtask is named as an important learning outcome by several optics and electronics lab instructors, most often making measurements (80%) and least often enacting revisions (34%)
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · qualitative `r?` · `q2`
-> **Currency** · newest study 2018 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
+> **Evidence** · 1 study · qualitative `r?` · `q1`
+> **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Each of the five modeling subtasks (making measurements, constructing models, making comparisons, proposing causes, enacting revisions) was identified as important by multiple optics and electronics instructors. [→ Dimitri R. Dounas-Frazer 2018](#dimitri-r-dounas-frazer-2018)
+`q1 i?` Each of the five modeling subtasks (making measurements, constructing models, making comparisons, proposing causes, enacting revisions) was identified as important by multiple optics and electronics instructors. [→ Dimitri R. Dounas-Frazer 2018](#dimitri-r-dounas-frazer-2018)
 
 ## Evidence
 
@@ -36,9 +35,9 @@ sources:
 
 Dimitri R. Dounas-Frazer, Laura Ríos, Benjamin Pollard, Jacob T. Stanley, and H. J. Lewandowski. (2018). Characterizing lab instructors' self-reported learning goals to inform development of an experimental modeling skills assessment. Originally published 2017. [doi:10.1103/physrevphyseducres.14.020118](https://doi.org/10.1103/physrevphyseducres.14.020118)
 
-`q2 · i?` · `qualitative · r?`
+`q1 · i?` · `qualitative · r?`
 
-Interview study of 35 lab instructors (19 optics, 16 electronics), whose courses were mostly upper-division (79% of optics, 63% of electronics) but also lower-division, mixed-division and one graduate-level course; semistructured interviews coded with an a priori scheme derived from the Modeling Framework. Results show "every subtask was identified as important by multiple optics and electronics instructors" and no instructor named zero subtasks.
+Interview study of 35 lab instructors (19 optics, 16 electronics), whose courses were mostly upper-division (79% of optics, 63% of electronics) but also lower-division, mixed-division and one graduate-level course; semistructured interviews coded with an a priori scheme derived from the Modeling Framework. Results show "every subtask was identified as important by multiple optics and electronics instructors" and no instructor named zero subtasks; 63% named three or more. Making measurements was named by 80% of instructors, constructing models by 60%, making comparisons by 70%, proposing causes by 49% and enacting revisions by 34%.
 
 > "As shown in Fig. 2, every subtask was identified as important by multiple optics and electronics instructors. Every instructor said at least one subtask was important"
 

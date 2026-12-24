@@ -46,4 +46,4 @@ The author's field testing of the activity in a high school Astronomy 101 course
 
 ## Related Claims
 - [The one-hour cluster activity often took two class sessions with frequent data science scaffolding](one-hour-activity-often-took-two-sessions.md) — related
-- [Small-group research projects with high staff-to-student ratios were among the most successful aspects of the COSMOS astronomy cluster](small-group-research-projects-successful-cosmos-cluster.md) — related
+- [Instructors of the COSMOS astronomy cluster judged small-group research projects, with one advisor to two or three students, among its most successful aspects](small-group-research-projects-successful-cosmos-cluster.md) — related

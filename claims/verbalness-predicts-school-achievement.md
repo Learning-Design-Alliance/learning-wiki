@@ -49,7 +49,7 @@ Correlational analysis across grades IV to VIII in one school, arranging group t
 - [With verbalness equal, longer tests correlate more highly with achievement, with a partial correlation of 0.21 for time](test-length-predicts-achievement.md) — related
 - [Verbalness outweighs test length as a factor determining correlations with achievement](verbalness-outweighs-test-length.md) — related
 - [Non-verbal test materials add little to predicting achievement beyond verbal tests and mental age](non-verbal-tests-add-little.md) — related
-- [Adding the verbal group test to Stanford MA raises the multiple correlation with achievement from 0.54 to 0.605](group-test-adds-to-stanford-ma-prediction.md) — related
+- [Adding a verbal group test to Stanford mental age raises the multiple correlation with achievement from 0.54 to 0.605 in grades IV to VI](group-test-adds-to-stanford-ma-prediction.md) — related
 - [The Binet scale is heavily verbal — 43 of its 54 tests use words rather than acts — a criticism Ayres raises and the reviewer partially rebuts](binet-scale-43-of-54-tests-verbal.md) — related
 - [Correlations between intelligence tests and arithmetic peak at the somewhat-verbal step of the verbalness scale in both grade groups](arithmetic-correlation-peaks-somewhat-verbal.md) — related
 - [Reading shows the greatest increase in correlation with intelligence tests as test material becomes more verbal](reading-correlation-increases-most-with-verbalness.md) — related

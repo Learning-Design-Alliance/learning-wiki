@@ -51,15 +51,15 @@ This is a well-documented single-site qualitative case study (q2) with real meth
 ## Related Claims
 - (none yet linked)
 - [Learner-centered teacher–student relationships are associated with better student outcomes](teacher-student-relationships-improve-engagement.md) — a broader claim this one bears on
-- [Emotion dynamics during problem-solving predict learning outcomes in a manner that depends on scaffolding design](emotion-dynamics-during-problem-solving-predict-learning-outcomes-context-dependently.md) — related
-- [Emotion Labeling Improves Regulation](emotion-labeling-improves-regulation.md) — related
+- [How students' displayed emotions during problem-solving correlate with posttest scores depends on the scaffolding design](emotion-dynamics-during-problem-solving-predict-learning-outcomes-context-dependently.md) — related
+- [Putting fear into words during exposure reduces later physiological fear more than reappraisal, distraction or exposure alone, but not reported fear](emotion-labeling-improves-regulation.md) — related
 - [Co-regulation strategies were reported to create a safe, positive classroom climate and to help youth manage emotions](co-regulation-supports-climate-and-youth-emotion-regulation.md) — related
 - [Elaborated discussion of narrated emotions supports teacher professional learning](elaborated-discussion-of-narrated-emotions-supports-teacher-learning.md) — related
 - [Honours community members report isolation and negative bias from regular students and lecturers](honours-community-isolation-from-regular-students.md) — related
 - [Reflections from research-practice partnerships credit relational trust and rapid-response adaptation with sustaining them through acute disruption](rpp-adaptive-practices-sustain-partnerships-during-disruption.md) — related
-- [Consistent participation in a cross-grade, cross-school professional learning community supported PKTP implementation and teacher learning](pktp-plc-supported-implementation.md) — related
-- [A facilitated Community of Practice helped isolated state American Indian Education Directors build relationships that broke down silos and combated professional isolation](cop-relationships-combat-aie-director-isolation.md) — related
-- [Collectively mourning extinct or near-extinct more-than-human entities facilitates recognition of the more-than-human as co-participants in shared reality](species-eulogy-fosters-more-than-human-recognition.md) — related
+- [Teachers in one community's pre-K-to-kindergarten transition project reported that monthly cross-grade, cross-school meetings built a support network and gave them classroom strategies](pktp-plc-supported-implementation.md) — related
+- [State American Indian Education Directors described a facilitated Community of Practice as a space to build relationships, break down silos and combat the isolation of their roles](cop-relationships-combat-aie-director-isolation.md) — related
+- [One instructor reports that having students eulogize extinct or near-extinct species, places or ways of life helps them recognize the more-than-human as co-participants in shared reality](species-eulogy-fosters-more-than-human-recognition.md) — related
 - [Sustaining large-scale online teacher communities of practice is generally more difficult than creating them](sustaining-online-teacher-cops-harder-than-creating.md) — related
 - [The COVID-19 pandemic disrupted relational and tacit knowledge transfer in the cross-continental project, though explicit knowledge transfer continued via communication technologies](covid-disruption-tacit-knowledge-transfer.md) — related
 - [Children's adaptation to ECEC is a long process co-created with peers, parents, and professional caregivers rather than an event at drop-off](transition-long-co-created-process.md) — related

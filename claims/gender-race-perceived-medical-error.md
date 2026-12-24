@@ -45,7 +45,7 @@ Regression of error-perception ratings from the 124-student questionnaire study;
 
 
 ## Related Claims
-- [Case/Caucasian race was associated with students' ratings, negatively for appropriateness of actions and professionalism but positively for competence](case-race-associated-with-physician-ratings.md) — related
+- [Medical students' ratings of pictured physicians differed between the white physician's case and the others, but race could not be separated from the clinical case](case-race-associated-with-physician-ratings.md) — related
 - [Male sex of the depicted physician was positively associated with medical students' ratings of trustworthiness, competence, professionalism and appropriateness of actions](male-sex-positively-correlated-physician-ratings.md) — related
 - [White coats did not alter medical students' ratings of physicians in simulated clinical-error scenarios](white-coat-no-effect-student-ratings.md) — related
 - [Physical characteristics may alter medical students' ratings of physicians, consistent with impression-formation theory](physical-characteristics-alter-student-ratings.md) — related

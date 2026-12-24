@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Practical training with observation of practice and problem solving enables CHWs to perform and correctly read rapid diagnostic tests
-description: Practical training with observation of practice and problem solving enables CHWs to perform and correctly read rapid diagnostic tests
+title: "Community health workers used malaria rapid diagnostic tests and treated according to the result in studies that gave practical training with observed practice and problem solving"
+description: "Community health workers used malaria rapid diagnostic tests and treated according to the result in studies that gave practical training with observed practice and problem solving"
 id: practical-training-improves-chw-rdt-performance
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 3
 ---
 
-# Practical training with observation of practice and problem solving enables CHWs to perform and correctly read rapid diagnostic tests
+# Community health workers used malaria rapid diagnostic tests and treated according to the result in studies that gave practical training with observed practice and problem solving
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r3` · `q2`
 > **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Studies of RDT-confirmed diagnosis reported CHWs used RDTs and treated according to results when training was practical and included observation of practice and problem solving; three studies reported substantial and statistically significant improvements in performance steps. [→ Paintain Lucy Smith 2014](#paintain-lucy-smith-2014)
+`q2 i?` Studies of RDT-confirmed diagnosis reported CHWs used RDTs and treated according to results when training was practical and included observation of practice and problem solving; three studies that measured performance reported substantial and statistically significant improvements in the steps carried out correctly and the results read correctly. [→ Paintain Lucy Smith 2014](#paintain-lucy-smith-2014)
 
 ## Evidence
 

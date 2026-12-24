@@ -17,7 +17,7 @@ sources:
 # Maieutic Partner / Generative Refusal framework for Tools for Thought
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q1` · 1 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 The paper proposes shifting GenAI from a "Co-author" role to a "Maieutic Partner" that facilitates inquiry by strategically withholding text generation. Generative Refusal treats refusal "not as a lack of functionality, but as a core mechanic for Tools for Thought": the AI creates "a structured gap that demands user input, rather than filling that gap with synthetic text", shifting interaction from delegation to activation. The framework draws on desirable difficulties and scaffolding within the Zone of Proximal Development, and is operationalized in Actor's Note, which refuses to generate text and instead asks context-aware questions.
@@ -39,7 +39,7 @@ The paper proposes shifting GenAI from a "Co-author" role to a "Maieutic Partner
 
 ### Claims
 - [Generative Refusal Reduces Cognitive Burden Journaling](../claims/generative-refusal-reduces-cognitive-burden-journaling.md) [+M]
-- [Questioning Habits Internalized After Ai Removal](../claims/questioning-habits-internalized-after-ai-removal.md) [+M]
+- [Questioning Habits Internalized After Ai Removal](../claims/questioning-habits-internalized-after-ai-removal.md) [+W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

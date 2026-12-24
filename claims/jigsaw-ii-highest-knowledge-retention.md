@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Jigsaw II produced significantly higher retention of knowledge than both reading-writing-presentation and animations
-description: Jigsaw II produced significantly higher retention of knowledge than both reading-writing-presentation and animations
+title: "Seventh graders taught the Light unit with Jigsaw II scored higher on a knowledge test two months later than those taught with reading-writing-presentation or animations"
+description: "Seventh graders taught the Light unit with Jigsaw II scored higher on a knowledge test two months later than those taught with reading-writing-presentation or animations"
 id: jigsaw-ii-highest-knowledge-retention
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# Jigsaw II produced significantly higher retention of knowledge than both reading-writing-presentation and animations
+# Seventh graders taught the Light unit with Jigsaw II scored higher on a knowledge test two months later than those taught with reading-writing-presentation or animations
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
@@ -37,7 +37,7 @@ Koç, Y., Yildiz, E., Çaliklar, Ş., & Şimşek, Ü. (2016). Effect of Jigsaw I
 
 `q2 · i?` · `causal · r1`
 
-Delayed posttest (AAT-permanence) administered two months after instruction to all three groups. ANOVA showed significant differences [F(2,68)=19.093; p<0.05], with LSD tests favoring Jigsaw II over both other groups.
+Delayed posttest (AAT-permanence) administered two months after instruction to all three groups, each from a different school (means 76.2 for Jigsaw II, 65.5 for reading-writing-presentation and 61.7 for animations). ANOVA showed significant differences [F(2,68)=19.093; p<0.05], with LSD tests favoring Jigsaw II over both other groups.
 
 > "The results obtained from this test indicate that the JIIG students were statistically significantly more successful than both the AG students and the RWPG students."
 

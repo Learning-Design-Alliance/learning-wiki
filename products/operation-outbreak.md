@@ -19,7 +19,7 @@ sources:
 # Operation Outbreak
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 6 claims (6 for) · 1 study (1 review), `q2` · 0 of 1 report an effect size · 6 claims rest on one study
+> **Evidence** · 6 claims (6 for) · 4 studies (2 causal, 1 quant-synthesis, 1 review), `q1`–`q3` · 2 of 4 report an effect size · 5 claims rest on one study
 
 ## Description
 Operation Outbreak is a hybrid educational disease-transmission simulation programme that uses a Bluetooth-enabled mobile application and live social interaction to help students investigate contagion and public-health concepts.

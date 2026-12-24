@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1016/j.learninstruc.2023.101823"
     title: "Van Hooijdonk, M., Mainhard, T., Kroesbergen, E. H., & Van Tartwijk, J. (2023). Creative problem solving in primary school students. Learning and Instruction, 88, 101823. https://doi.org/10.1016/j.learninstruc.2023.101823"
     author: "Van Hooijdonk, M., Mainhard, T., Kroesbergen, E. H., & Van Tartwijk, J."
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: "?"
@@ -23,11 +23,11 @@ sources:
 # The sequence of creative problem solving processes varied across students, with most students showing non-linear, iterative ordering
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · qualitative `r?` · `q2`
+> **Evidence** · 1 study · qualitative `r?` · `q1`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Only two of the 13 think-aloud students showed a completely linear process; most students alternated between elements, e.g. exploring additional data while generating ideas. [→ Van Hooijdonk 2023](#van-hooijdonk-2023)
+`q1 i?` Only two of the 13 think-aloud students showed a completely linear process; most students alternated between elements, e.g. exploring additional data while generating ideas. [→ Van Hooijdonk 2023](#van-hooijdonk-2023)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Van Hooijdonk, M., Mainhard, T., Kroesbergen, E. H., & Van Tartwijk, J. (2023). Creative problem solving in primary school students. Learning and Instruction, 88, 101823. https://doi.org/10.1016/j.learninstruc.2023.101823
 
-`q2 · i?` · `qualitative · r?`
+`q1 · i?` · `qualitative · r?`
 
 Descriptive analysis of the 13 coded think-aloud protocols from Study 1. The data indicated that "processes occurred in different sequences", with only two students showing a completely linear process and five students alternating idea generation with data exploration and selection. No effect size is printed.
 
@@ -49,4 +49,4 @@ Descriptive analysis of the 13 coded think-aloud protocols from Study 1. The dat
 - [Object formation in the meeting was iterative and non-linear: the proposed germ cell of 'making a choice' was encapsulated, not elaborated and expanded](object-formation-iterative-germ-cell-encapsulated.md) — related
 - [No think-aloud student showed 'appraising tasks' utterances, though all showed 'designing process' utterances within planning your approach](appraising-tasks-absent-designing-process-present.md) — related
 - [Expert problem-solving follows no consistent order of decisions: sequences vary, with flexible connections and repeated iterations between decisions](no-consistent-order-expert-decisions.md) — related
-- [Student teams need increased guidance for iterative problem framing in student-generated engineering design tasks](increased-guidance-iterative-problem-framing.md) — related
+- [After analysing 14 teams' self-written engineering design problems, researchers recommend more guidance for students in iterative problem framing](increased-guidance-iterative-problem-framing.md) — related

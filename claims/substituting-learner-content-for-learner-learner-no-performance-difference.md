@@ -47,7 +47,7 @@ Randomized controlled trial (n = 66; 33 per group, no attrition) measuring perfo
 
 ## Related Claims
 - [Interaction type significantly moderated the perception-of-learning–performance relationship: positive in the learner–content group, absent in the learner–learner group](interaction-type-moderates-perception-learning-performance.md) — related
-- [Learner–content interaction was perceived as significantly more helpful for learning than learner–learner interaction despite equivalent measured performance](learner-content-interaction-perceived-more-helpful-for-learning.md) — related
+- [Learner–content interaction was perceived as significantly more helpful for learning than learner–learner interaction, although measured performance did not differ significantly](learner-content-interaction-perceived-more-helpful-for-learning.md) — related
 - [Interaction type did not significantly moderate the relationship between perception of workload and measured performance](interaction-type-no-moderator-workload-performance.md) — related
 - [Learner–learner interaction was perceived as significantly more work than learner–content interaction in an online asynchronous undergraduate course](learner-learner-interaction-perceived-more-work-than-learner-content.md) — related
 - [Immersive technologies such as virtual reality should reinforce, not substitute, the original educational action](vr-reinforcement-not-substitute.md) — related

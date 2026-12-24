@@ -48,5 +48,5 @@ Narrative review subsection on case studies and effectiveness of differentiated 
 - [General Cognitive Ability](../learner-variables/general-cognitive-ability.md) — moderator: an instructional effect differs with it
 
 ## Related Claims
-- [Within-class heterogeneity in achievement or interest did not directly predict outcomes, but differentiated instruction was particularly advantageous in more heterogeneous German classes](heterogeneity-null-differentiated-instruction-german-interaction.md) — related
+- [Within-class heterogeneity in achievement or interest did not predict later outcomes, but differentiated instruction was more strongly associated with achievement and interest in more heterogeneous German classes, not in mathematics](heterogeneity-null-differentiated-instruction-german-interaction.md) — related
 - [Effectiveness of differentiation-based gifted provision is highly contingent on local conditions, producing significant variability in outcomes](differentiation-model-local-contingency.md) — related

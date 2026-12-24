@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Contract grading yields more total work from students, especially skilled writers who previously skipped learning tasks
-description: Contract grading yields more total work from students, especially skilled writers who previously skipped learning tasks
+title: "Two writing teachers report that contract grading yields more total work from students, especially skilled writers who used to skip learning tasks"
+description: "Two writing teachers report that contract grading yields more total work from students, especially skilled writers who used to skip learning tasks"
 id: contract-yields-more-student-work
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# Contract grading yields more total work from students, especially skilled writers who previously skipped learning tasks
+# Two writing teachers report that contract grading yields more total work from students, especially skilled writers who used to skip learning tasks
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r1` · `q1`
@@ -28,7 +28,7 @@ sources:
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on a source with no registered publication record (a web page, book or unpublished report). It is kept because a design page cites it; treat it as a lead to check, not an established finding.
 
 ## Subclaims
-`q1 i?` The contract creates a frank link between grades and work, yielding more tasks done thoroughly by more students, with the effect most striking among skilled writers. [→ Danielewicz 2009](#danielewicz-2009)
+`q1 i?` The authors find that the contract's frank link between grades and work yields more tasks done thoroughly by more students, most strikingly among skilled writers. [→ Danielewicz 2009](#danielewicz-2009)
 
 ## Evidence
 

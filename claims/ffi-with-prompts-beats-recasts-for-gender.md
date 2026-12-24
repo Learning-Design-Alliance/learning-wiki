@@ -57,5 +57,5 @@ Classroom comparison in which each of the three FFI teachers implemented a diffe
 - [Corrective feedback facilitates L2 grammatical development, with explicit feedback stronger immediately and implicit feedback better maintained over time](cf-facilitates-l2-grammar-explicit-implicit-durability.md) — a broader claim this one bears on
 - [High-proficiency L2 learners benefited equally from prompts and recasts](high-proficiency-learners-benefit-equally-from-both.md) — related
 - [Students overwhelmingly prefer focused written corrective feedback targeting specific errors at a time](students-prefer-focused-wcf.md) — related
-- [Negative feedback combined with opportunities to modify output improved Thai learners' English question development](feedback-plus-modified-output-question-development.md) — related
+- [A review reports that Thai learners of English got better at forming questions when they could modify their output after negative feedback](feedback-plus-modified-output-question-development.md) — related
 - [Understanding-focused prompts predict higher learning gains, and clarity amplifies the benefits of development and understanding prompts](understanding-clarity-prompts-predict-learning-gains.md) — related

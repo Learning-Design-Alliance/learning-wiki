@@ -17,7 +17,7 @@ sources:
 # Two-session preparation-for-future-learning introduction to an active-learning course
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (3 for, 2 mixed) · 2 studies (1 causal, 1 design), `q2`–`q3` · 0 of 2 report an effect size · 5 claims rest on one study
+> **Evidence** · 5 claims (3 for, 2 mixed) · 5 studies (4 causal, 1 design), `q2`–`q3` · 3 of 5 report an effect size · 4 claims rest on one study
 
 ## Description
 This strategy redesigns the first two class sessions so students experience productive struggle before being told why. Session one covers the syllabus and grading without explaining the teaching method, then runs an invention activity; students submit one thing they liked and one they would change. Session two reviews their comments, has students predict which learning mode is most effective, then creates "a time for telling" by showing comparative data and discussing memory and the brain.

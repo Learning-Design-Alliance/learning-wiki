@@ -65,6 +65,6 @@ Because between-element scoring differences were slight and not statistically si
 ## Related Claims
 - [PRiSE participation moderately increases physics aspirations and confirms or maintains already-high STEM aspirations, with 80 ± 8% of students reporting positive influence](prise-aspirations-physics-stem.md) — related
 - [Students and teachers overwhelmingly rate their overall PRiSE experience as positive](prise-students-teachers-positive-experience.md) — related
-- [Students rate teacher support highly, above outreach benchmarks, but teachers alone could not have sustained the projects](prise-teacher-support-and-external-mentoring.md) — related
+- [Students in a university-supported physics research programme rated teacher support above a published outreach benchmark, but comments suggest teachers alone would likely not have been able to support the projects](prise-teacher-support-and-external-mentoring.md) — related
 - [Teachers and schools are positively affected by PRiSE participation across eight areas, including knowledge, confidence, pedagogy, and university relationships](prise-teacher-school-impacts.md) — related
 - [Teachers value the diversity and equity of PRiSE and attribute it to the high level of support the programme provides](teachers-value-prise-diversity-via-support.md) — related

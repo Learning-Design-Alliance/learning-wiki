@@ -17,7 +17,7 @@ sources:
 # Incorporate immediate interactive feedback and retrieval-based quizzing into educational software design
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 3 studies (2 causal, 1 quant-synthesis), `q3`–`q4` · 1 of 3 report an effect size · 1 claim rests on one study
+> **Evidence** · 2 claims (2 for) · 5 studies (4 causal, 1 quant-synthesis), `q3`–`q4` · 2 of 5 report an effect size
 
 ## Description
 The authors attribute the learning gains to the immediate feedback and active retrieval features built into the maths software: feedback is given by way of a 'negative' sound when an error is made and a 'positive' sound when a correct action is performed, and children complete a quiz at the end of a set of nine blocks of items. This engenders retrieval-based learning, which is known to enhance encoding of new information and application of knowledge.

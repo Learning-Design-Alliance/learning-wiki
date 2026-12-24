@@ -16,7 +16,7 @@ sources:
     title: "Mahir Akgun and Sacip Toker. (2026). Do Gains from Generative AI–Enabled Adaptive Pretesting Persist? Evidence from a Retention Study. https://arxiv.org/abs/2606.22328 [doi:10.48550/arxiv.2606.22328](https://doi.org/10.48550/arxiv.2606.22328)"
     author: Mahir Akgun and Sacip Toker
     q: 3
-    i: 2
+    i: 3
     kind: causal
     rigour: 2
 ---
@@ -24,11 +24,11 @@ sources:
 # Adaptive spaced retrieval practice produced higher end-of-semester posttest performance than learner-directed AI study, but fixed spaced retrieval did not significantly outperform learner-directed study
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium
+> **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
 > **Currency** · newest study 2026 · checked against its sources 2026-10-20 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q3 i2` ANCOVA revealed a significant effect of condition on posttest performance; G1 significantly outperformed G3, while G1–G2 and G2–G3 differences did not reach the adjusted significance threshold. [→ Mahir Akgun and Sacip Toker 2026](#mahir-akgun-and-sacip-toker-2026)
+`q3 i3` ANCOVA revealed a significant effect of condition on posttest performance; adaptive spaced retrieval (G1) significantly outperformed learner-directed study (G3) (d = 0.92, p = .003), while differences between G1 and fixed spaced retrieval (G2) (p = .830) and between G2 and G3 (d = 0.57, p = .071) did not reach the adjusted significance threshold. [→ Mahir Akgun and Sacip Toker 2026](#mahir-akgun-and-sacip-toker-2026)
 
 ## Evidence
 
@@ -36,7 +36,7 @@ sources:
 
 Mahir Akgun and Sacip Toker. (2026). Do Gains from Generative AI–Enabled Adaptive Pretesting Persist? Evidence from a Retention Study. https://arxiv.org/abs/2606.22328 [doi:10.48550/arxiv.2606.22328](https://doi.org/10.48550/arxiv.2606.22328)
 
-`q3 · i2` · `causal · r2`
+`q3 · i3` · `causal · r2`
 
 Univariate ANCOVA on the seven-week posttest (parallel 14-item multiple-choice forms, 0–100 scale) in the same experiment. The article reports "partialη 2 =.128" and adjusted means of 78.19 (G1), 74.55 (G2), 67.28 (G3).
 
@@ -47,8 +47,8 @@ Univariate ANCOVA on the seven-week posttest (parallel 14-item multiple-choice f
 ## Related Claims
 
 - [Spaced Retrieval Improves Retention](spaced-retrieval-improves-retention.md) — the general claim this finding bears on, with the studies behind it
-- [Post-baseline practice condition has a significant multivariate effect on combined posttest performance and observed practice effort after adaptive AI-assisted pretesting](condition-multivariate-effect-posttest-effort.md) — related
-- [Structured CAI with spaced practice and spaced review produced better recall and retention than unstructured CAI](structured-cai-spacing-improves-recall-and-retention.md) — related
+- [After adaptive AI-assisted pretesting, adaptive and fixed spaced retrieval both drew more observed practice effort than learner-directed AI study, but only adaptive retrieval gave significantly higher posttest scores](condition-multivariate-effect-posttest-effort.md) — related
+- [Undergraduates given a computer lesson with spaced practice and spaced review scored higher at once and a week later than those given the same content without them](structured-cai-spacing-improves-recall-and-retention.md) — related
 - [Spaced retrieval practice outperformed both massed retrieval practice and no-practice control on delayed financial knowledge, while massed and control did not differ](spaced-beats-massed-and-control-financial-knowledge.md) — related
 - [Generative AI-assisted feedback is associated with a statistically significant pretest–posttest improvement in violin students' intonation performance over a four-week period](genai-feedback-improves-violin-intonation-posttest.md) — related
 - [How genAI is used, not who uses it, predicts whether independent performance declines or improves](persistence-costs-concentrated-among-direct-solution-users.md) — related

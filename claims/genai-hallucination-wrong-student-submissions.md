@@ -47,5 +47,5 @@ An author-report of observed classroom experience, cited in the section on the h
 ## Related Claims
 - [ChatGPT cannot correctly solve the ID-integrated physics problems due to difficulty handling personalized variables and non-standard angle conventions](chatgpt-fails-id-integrated-problems.md) — related
 - [In interviews with 25 engineering students at one Swedish university, students described GenAI as acceptable when it stimulates reflection and directly copying its outputs as cheating, and one used its fallibility as a prompt to double-check](genai-ethics-reflection-versus-copying-boundaries.md) — related
-- [Strict AI prohibitions can intensify students' moral conflict without preventing AI use](strict-ai-prohibition-intensifies-moral-conflict.md) — related
+- [A strict AI ban can leave a student who wants to comply in moral conflict without stopping their AI use, as one interviewee described](strict-ai-prohibition-intensifies-moral-conflict.md) — related
 - [Conflicting student and teacher rules for GenAI produce adaptive counter-norms and student calls for teachers to refine assignments rather than impose unenforceable restrictions](genai-rule-conflicts-counter-norms-assessment.md) — related

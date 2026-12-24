@@ -62,7 +62,7 @@ Same correlational intent-enactment analysis, reporting null associations for le
 > "Common learning-oriented intentions – concept explanations, verification, step- by-step support – did not significantly predict their enacted codes (all|r|< .18, p > .10)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The behaviour codes are provisional: they were assigned by an AI model and human validation was still under way.
 
 ## Learner Variables
 - [Achievement Goal Orientation](../learner-variables/achievement-goal-orientation.md) — predictor: learners who differ on it differ in outcomes
@@ -73,7 +73,7 @@ Same correlational intent-enactment analysis, reporting null associations for le
 - [Students' stated pre-interaction intentions only weakly correspond to their enacted help-seeking with an LLM](stated-intentions-weakly-match-enacted-help-seeking.md) — a broader claim this one bears on
 - [Grade-9 students' LLM-supported mathematical interactions are strongly request-dominated, with little explicit planning, monitoring, or evaluation](llm-math-interactions-request-dominated-grade9.md) — related
 - [Behavioral intention translates only weakly into self-reported use behavior, and the extended UTAUT model explains intention formation better than enactment](intention-use-gap-t2i-creative-education.md) — related
-- [Direct student requests for answers significantly increased the AI's provision of direct answers (26.1% vs. 12.5% baseline; r = 0.14), though the AI maintained scaffolding in most cases](student-pressure-shifts-ai-toward-answers.md) — related
+- [When K-12 students directly asked for answers, the AI gave a direct answer more often (26.1% vs. 12.5% baseline; r = 0.14), though it kept scaffolding in most cases](student-pressure-shifts-ai-toward-answers.md) — related
 - [Adaptive help seeking is a self-regulatory behavioral strategy, distinct from dependent help seeking](adaptive-versus-dependent-help-seeking.md) — related
 - [ChatGPT biased information access toward solution-oriented artifacts over principle-oriented information](chatgpt-artifact-over-principle-bias.md) — related
 - [Within a single LLM session, students' help-seeking shifts toward answer- and verification-seeking while explicit self-regulation modestly increases](within-session-hs-shifts-toward-closure-srl-increases.md) — related
@@ -81,7 +81,7 @@ Same correlational intent-enactment analysis, reporting null associations for le
 - [Adolescent digital self-regulation is enacted through a typology of four strategy types differing in executive effort versus external scaffolding](adolescent-digital-self-regulation-strategy-typology.md) — related
 - [Goal orientation affects children's help-seeking behaviour in Ecolab II](goal-orientation-affects-help-seeking-ecolab-ii.md) — related
 - [After-school moderated chat sessions enable scaffolded problem-solving discussion beyond classroom hours](after-school-chat-sessions-scaffold-problem-solving.md) — related
-- [The intervention increases students' intention to choose complex tasks and shifts goal orientation toward learning goals](intervention-increases-complex-task-intention-and-learning-goals.md) — related
+- [A short presentation on how learning changes the brain increased first-year psychology students' stated intention to choose complex tasks and shifted their goals toward learning, measured immediately afterwards](intervention-increases-complex-task-intention-and-learning-goals.md) — related
 - [Executive help use is not significantly correlated with any achievement goal in an ILE](executive-help-no-goal-correlation.md) — related
 - [Achievement goal scores did not predict use of the Little Help or Step By Step strategies.](achievement-goals-not-predict-little-help-or-step-by-step.md) — related
 - [Task goals increased requests for instrumental hints but did not affect requests for executive solutions](task-goal-increases-hint-requests-not-solutions.md) — related

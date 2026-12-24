@@ -38,7 +38,7 @@ Given the briefness of simulation courses for medical students and their restric
 
 ## Claims
 
-- [Affiliation declined from pre-test to post-test in the medical debriefing group but did not change from pre-test to post-test in the TeamGAINS group](../claims/affiliation-declines-medical-debriefing-unchanged-teamgains.md) [+W]
+- [Self-rated affiliation declined from pre-test to post-test in the medical debriefing group but did not change significantly in the TeamGAINS group](../claims/affiliation-declines-medical-debriefing-unchanged-teamgains.md) [+W]
 - [Self-rated affiliation scores decreased from before to after a four-hour anaesthesia simulation course, in one uncontrolled pre-post study](../claims/affiliation-decreases-overall-after-simulation-course.md) [+W]
 - [Self-reported dominance scores rose significantly from pre-test to post-test within both debriefing groups, with almost the same effect sizes](../claims/dominance-increases-both-debriefing-groups.md) [+W]
 - [Dominance (reverse-coded cooperative working style) increases overall after the simulation course regardless of debriefing type](../claims/dominance-increases-overall-regardless-of-debriefing.md) [+W]

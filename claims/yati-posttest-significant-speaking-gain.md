@@ -46,4 +46,4 @@ Quasi-experiment with two intact sections of 24 level-3 female English majors ea
 
 ## Related Claims
 - [The authors observed that YATI imitation of video clips and audio tracks helped students develop their speaking performance during the trial](yati-observed-confidence-intonation-fluency-gains.md) — related
-- [Posttest speaking and writing achievement was significantly higher for students taught through short stories than for control-group students](short-stories-posttest-mean-difference.md) — related
+- [Students taught through short stories scored higher on speaking and writing posttests than an untreated class that had also started lower](short-stories-posttest-mean-difference.md) — related

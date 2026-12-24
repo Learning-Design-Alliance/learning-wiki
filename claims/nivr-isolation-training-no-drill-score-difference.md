@@ -47,4 +47,4 @@ OSCE assessment with six stations totaling 100 points, scored after a 4-hour tra
 ## Related Claims
 - [NIVR training sped up patient reception and ward-exit tasks only, with no significant difference in the other four tasks](nivr-faster-task3-task6-only.md) — related
 - [Nonimmersive VR simulation training produced no significant difference in theoretical test scores compared with conventional training](nivr-isolation-training-no-theoretical-score-difference.md) — related
-- [Nurses trained with NIVR simulation completed the six OSCE tasks significantly faster than conventionally trained nurses](nivr-training-faster-total-task-completion.md) — related
+- [Nurses trained with NIVR simulation completed six OSCE tasks in less total time than conventionally trained nurses, with significant gains on two of the six tasks and no difference in scores](nivr-training-faster-total-task-completion.md) — related

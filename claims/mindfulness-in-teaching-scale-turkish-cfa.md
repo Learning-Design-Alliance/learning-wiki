@@ -45,7 +45,6 @@ Confirmatory factor analysis of the Mindfulness in Teaching scale in this study'
 
 
 ## Related Claims
-- [The Turkish SATS-36 showed a six-factor structure with adequate fit, Rasch item parameters and acceptable-to-good reliability in this sample](sats36-turkish-six-factor-validation-sample.md) — related
 - [Confirmatory factor analysis supports retaining the ANTSdk four-category, 16-element structure in the Turkish version](antstr-cfa-four-category-structure-confirmed.md) — related
 - [The Turkish-adapted PESD-FT scale shows excellent confirmatory factor analysis fit and high internal consistency in a sample of 852 PE teachers](pesd-ft-scale-cfa-fit-turkish-pe-teachers.md) — related
 - [Confirmatory factor analysis supports a three-factor structure for the Turkish-adapted Simulation Self-Report Cognitive Load Measurement Tool 2.0 with acceptable-to-good fit](turkish-clt-tool-cfa-three-factor-fit.md) — related

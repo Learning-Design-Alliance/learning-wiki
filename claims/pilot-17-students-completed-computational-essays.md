@@ -47,7 +47,7 @@ Pilot implementation in a fall 2018 introductory electricity and magnetism cours
 
 ## Related Claims
 - [In a large introductory mechanics course, the majority of students (60.4%) successfully completed a proctored computational modeling evaluation on a novel central force problem after a semester of computational homework.](computational-evaluation-majority-success-intro-mechanics.md) — related
-- [After computational homework, many introductory mechanics students could model a new physical situation they had no prior experience with](computational-homework-novel-situation-modeling.md) — related
+- [After computational homework, about 60% of introductory mechanics students correctly modeled a new physical situation in a proctored programming assignment](computational-homework-novel-situation-modeling.md) — related
 - [Students found the openness of the computational-essay project challenging, particularly choosing a topic, but appreciated the provided guidelines and scaffolds, such as starter simulations](computational-essay-openness-challenging-scaffolds-appreciated.md) — related
 - [First course delivery at UNSW Sydney: 9 students in groups of 2-3 successfully performed all experiments and demonstrated the learning outcomes](nv-lab-course-first-semester-9-students.md) — related
 - [Social computational literacy had not been explicitly emphasized in any course in the studied program](social-computational-literacy-not-explicitly-emphasized.md) — related

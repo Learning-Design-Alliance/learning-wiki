@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Students receiving Enhanced Anchored Instruction outscored business-as-usual counterparts on the curriculum-based Fractions Computation test
-description: Students receiving Enhanced Anchored Instruction outscored business-as-usual counterparts on the curriculum-based Fractions Computation test
+title: "Middle school students with maths disabilities in schools assigned to Enhanced Anchored Instruction outscored business-as-usual students on a researcher-made fractions computation test"
+description: "Middle school students with maths disabilities in schools assigned to Enhanced Anchored Instruction outscored business-as-usual students on a researcher-made fractions computation test"
 id: eai-fractions-computation-posttest-advantage
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.1007/S11336-012-9314-0"
     title: "Sun-Joo Cho, Allan S. Cohen, and Brian Bottge. (2013). Detecting Intervention Effects Using a Multilevel Latent Transition Analysis with a Mixture IRT Model. Psychometrika. https://doi.org/10.1007/S11336-012-9314-0"
     author: Sun-Joo Cho, Allan S. Cohen, and Brian Bottge
-    q: 2
+    q: 3
     i: "?"
     kind: causal
     rigour: 2
 ---
 
-# Students receiving Enhanced Anchored Instruction outscored business-as-usual counterparts on the curriculum-based Fractions Computation test
+# Middle school students with maths disabilities in schools assigned to Enhanced Anchored Instruction outscored business-as-usual students on a researcher-made fractions computation test
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q2`
+> **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2013 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` EAI students scored higher than BAU students on the post-test Fractions Computation total score. [→ Cho et al. 2013](#cho-et-al-2013)
+`q3 i?` After the unit, EAI students averaged 8.9 of 20 on the fractions computation test and BAU students 2.4, from pre-test averages of 1.2 and 1.6. [→ Cho et al. 2013](#cho-et-al-2013)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Sun-Joo Cho, Allan S. Cohen, and Brian Bottge. (2013). Detecting Intervention Effects Using a Multilevel Latent Transition Analysis with a Mixture IRT Model. Psychometrika. https://doi.org/10.1007/S11336-012-9314-0
 
-`q2 · i?` · `causal · r2`
+`q3 · i?` · `causal · r2`
 
-Descriptive comparison in the host study's cluster-randomized pre-test–post-test trial of EAI vs. BAU: "8.918 and 6.954 for the EAI group" versus 2.378 and 3.201 for BAU; the article states the mean differs significantly among program types but prints no effect size.
+Pre-test–post-test trial in which 31 middle schools were randomly assigned to Enhanced Anchored Instruction (EAI) or business as usual (BAU), with 310 students with disabilities in maths analysed of 407 who took part. The post-test mean was 8.918 (SD 6.954) for EAI and 2.378 (SD 3.201) for BAU on a 20-item test written by the researchers; the article states that the mean differs significantly among program types but prints no effect size.
 
 > "On the post-test, there was more variation in total scores in the EAI group than in the BAU group: 37 % of students received scores of 0 in the BAU group and 12 % received scores of 0 in the EAI group. Means and standard deviations of the total scores were 2.378 and 3.201 for the BAU group and 8.918 and 6.954 for the EAI group, respectively."
 

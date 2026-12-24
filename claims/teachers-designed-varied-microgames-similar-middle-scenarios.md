@@ -45,7 +45,7 @@ Descriptive analysis of lesson plans from four elementary school teachers in an 
 
 
 ## Related Claims
-- [Total joining times in microgame-based learning overshot the number of students, reaching 448 times for 129 students](joining-times-overshoot-student-numbers.md) — related
+- [In four elementary classes using microgames, students rejoined the online classroom many times, but only 28% of joins ended in a completed debriefing](joining-times-overshoot-student-numbers.md) — related
 - [Students enjoyed learning by playing user-generated microgames despite disadvantages such as missing learning instructions and inadequate interfaces](students-enjoyed-microgames-despite-disadvantages.md) — related
 - [The completion rate for the debriefing activity was minimum, with no more than 30% of total join times completing the debriefing](debriefing-completion-rate-minimum.md) — related
 - [Teachers found user-generated microgames acceptable for short serious gaming sessions despite limitations to one player with basic interfaces](teachers-found-microgames-acceptable-despite-limits.md) — related

@@ -47,7 +47,7 @@ Hierarchical Drift Diffusion Model regression fitted to choices and reaction tim
 ## Related Claims
 - [Task difficulty sensitivity mediates the relationship between math anxiety and math avoidance tendency](difficulty-sensitivity-mediation-math-avoidance.md) — related
 - [Functional connectivity among six task-difficulty-sensitive ROIs classifies HMA versus LMA individuals at 70.49% accuracy, with PI–MCC, HPC–precuneus and TPJ–NAc edges most diagnostic](functional-connectivity-classifies-math-anxiety.md) — related
-- [Under high task difficulty, HMA individuals accept significantly fewer math problem challenges than LMA individuals, with no group difference under low difficulty](hma-avoid-high-difficulty-math-acceptance.md) — related
+- [When math problems were hard, people with high math anxiety accepted significantly fewer of them than people with low math anxiety; when problems were easy, the groups did not differ significantly](hma-avoid-high-difficulty-math-acceptance.md) — related
 - [HMA individuals show weaker brain activation discrepancy between high and low task difficulty than LMA peers in valuation and cognitive control regions](hma-weaker-activation-discrepancy-difficulty.md) — related
 - [Hippocampal, posterior insula and mid-cingulate activation mediate the math anxiety–avoidance relationship via reduced activation discrepancy between difficulties](hpc-pi-mcc-activation-mediation-avoidance.md) — related
 - [Exploratory analyses suggest heightened state math anxiety in production paradigms stems from fear of making mistakes rather than response times](production-anxiety-fear-of-mistakes-exploratory.md) — related

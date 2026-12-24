@@ -47,6 +47,6 @@ Qualitative feedback from six of the seven game-families on the motivational eff
 ## Related Claims
 - [All 12 completing families reported increased willingness to taste in the qualitative questionnaire, independent of treatment](qualitative-increase-willingness-taste-all-families.md) — a broader claim this one bears on
 - [No significant change in willingness to taste was found in any group, and liking showed only minor and scattered changes](no-willingness-to-taste-change-any-group.md) — reports the opposite
-- [Taste-testing showed large effects on behavioral outcomes but was usually combined with other experiential strategies](taste-testing-large-behavioral-effects-usually-combined.md) — related
+- [Most programmes that included taste-testing had small effects on children's eating behaviour, and the one with a large effect also involved gardening](taste-testing-large-behavioral-effects-usually-combined.md) — related
 - [Assessment attributes were the most common game attributes used, most often combined with conflict/challenge](assessment-conflict-challenge-most-common-attributes.md) — related
 - [The serious game showed no additional effect on family food behavior compared with performing similar non-game tasks](serious-game-no-additional-effect-over-non-game-tasks.md) — related

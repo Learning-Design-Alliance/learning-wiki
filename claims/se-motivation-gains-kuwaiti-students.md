@@ -102,7 +102,7 @@ Follow-up paired t-tests showed a significant change in pressure/tension for Kuw
 - [No significant difference between the models in perceived option or pressure/tension dimensions](sem-no-difference-perceived-option-pressure-tension.md) — related
 - [No significant group differences emerged on IMI effort/importance or pressure/tension after a single 20-minute play session](tpr-mmf-no-difference-effort-tension.md) — related
 - [The sports education model raises students' perceived competence in physical education more than the direct teaching model](sem-raises-perceived-competence-over-direct-teaching.md) — related
-- [The sports education model raises students' value/benefit and effort/importance attitudes more than the direct teaching model](sem-raises-value-benefit-and-effort-importance.md) — related
+- [Sixth graders taught with the sports education model rated value/benefit and effort/importance higher than seventh graders taught with the direct teaching model](sem-raises-value-benefit-and-effort-importance.md) — related
 - [The direct teaching group shows higher (more negative) work perception scores than the sports education group](sem-lower-work-perception-scores-than-direct-teaching.md) — related
 - [Kuwaiti and American students perceived SE positively, preferring it to traditional PE across five themes including social aspects and peer tutoring](se-student-perceptions-five-themes.md) — related
 - [The Sport Education Model group scored significantly higher than the control group on all three intrinsic motivation dimensions after the intervention](sem-intrinsic-motivation-posttest-advantage.md) — related

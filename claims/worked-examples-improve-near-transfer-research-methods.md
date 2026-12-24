@@ -43,7 +43,7 @@ Experimental field study with 70 educational science students randomly assigned 
 > "we found a significant and large effect of the learning environment ( F(2,67) = 4.06, p = .022, ηp² =.89, power = .70). As expected, the a-priori contrasts showed that both the experiment al group with and without elaboration intervention outperformed the control group ( t(67) = 2.77, p = .007, d = 0.99 and t (67) = 2.22, p = .03, d = 0.76)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The printed partial eta squared values cannot be right: .89 for F(2,67) = 4.06 (about .11 by calculation) and .78 for F(2,67) = 9.02 (about .21). The contrast d values agree with the table of means. The near-transfer maximum is given as 14 points in the text and 12 in Table 2.
 
 ## Related Claims
 - [Order of worked examples and problem solving had no significant effect on application and transfer scores in experimental design or graphing](we-ps-sequence-no-effect-inquiry-competencies.md) — related

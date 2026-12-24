@@ -65,7 +65,7 @@ Authors' interpretation (type e) offered in the conclusions to explain low parti
 
 ## Related Claims
 - [Research project supervision styles can be differentiated by degree of supervisory control and degree of support, yielding five distinct styles](supervision-styles-control-support-axes.md) — related
-- [Tutors and trainee researchers most value supportive attitude, mastery of the research field, and accessibility in a research project supervisor](supervisor-desirable-characteristics-survey.md) — related
-- [The student-tutor relationship alone is judged insufficient: peer mixing and virtual communities are needed to counter isolation in online research supervision](virtual-communities-counter-supervision-isolation.md) — related
+- [Tutors and trainee researchers most often name a supportive attitude, mastery of the research field, being directive, and accessibility as desirable in a research project supervisor](supervisor-desirable-characteristics-survey.md) — related
+- [Relying on the student-tutor relationship alone is judged sufficient but not advisable in online research supervision: students need contact with peers, which virtual communities make easier, to counter loneliness](virtual-communities-counter-supervision-isolation.md) — related
 - [Small additions of research-specific procedures can shift a study out of exempt review](small-procedure-additions-change-review-path.md) — related
 - [External feedback from supervisors, tutors, and peers supports students' completion and accuracy of self-assessment, with high achievers more likely to use tutor feedback](external-feedback-supports-self-assessment-implementation.md) — related

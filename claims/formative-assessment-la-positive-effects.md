@@ -56,7 +56,7 @@ Rebecka Rundquist, Kristina Holmberg, John Rack, Zeynab Mohseni and Italo Masiel
 
 `q2 · i?` · `quant-synthesis · r2`
 
-The review reports, from Faber et al. (2017), positive effects of a DLS with a formative assessment tool on mathematics achievement and motivation, and that its feedback functions led to better learning performance, satisfaction, and confidence.
+The review reports, from Faber et al. (2017), positive effects of a DLS with a formative assessment tool on mathematics achievement and motivation in a randomized experiment with 79 primary schools. It reports separately, from Chen and Chen (2009), that systems giving students feedback based on formative assessment can lead to better learning performance, satisfaction, and confidence.
 
 > "Using a DLS with a formative assessment tool can have a positive effect on student mathematics achievement and motivation (Faber et al., 2017)."
 
@@ -86,7 +86,7 @@ The review reports Yang and Lu's (2021) finding that reading time predicted lear
 
 - [Assessment for learning improves achievement](assessment-for-learning-improves-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [LA usage in K–12 mathematics has a generally positive effect on student learning, with high-performing students benefiting most](la-positive-effect-high-performers-benefit-most-k12-math.md) — a broader claim this one bears on
-- [A DLS with multiple scaffolds improved achievement and SRL attitudes, with high-achieving students beating traditional teaching but not flipped classroom](multiple-scaffolds-dls-achievement-srl.md) — related
+- [In one three-class study, the class using a digital learning system with multiple scaffolds scored higher on achievement and self-regulated learning, and its high achievers outscored those taught traditionally but not those in a flipped classroom](multiple-scaffolds-dls-achievement-srl.md) — related
 - [Guiding analytics for learners can improve mathematics achievement, retention, learning strategies, and reduce math anxiety](guiding-analytics-improves-achievement-and-strategies.md) — related
 - [Self Assessment Improves Self Regulated Learning](self-assessment-improves-self-regulated-learning.md) — related
 - [Teacher use of LA for DBDM makes DLS use more effective for learning, and teacher support increases student usage](teacher-dbdm-use-increases-dls-effectiveness.md) — related

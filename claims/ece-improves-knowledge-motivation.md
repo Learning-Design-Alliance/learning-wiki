@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Early clinical exposure increases medical knowledge test scores and motivates learning
-description: Early clinical exposure increases medical knowledge test scores and motivates learning
+title: "Medical students' knowledge test scores were higher after early clinical exposure than before it in one study, and students in several studies said it motivated their learning"
+description: "Medical students' knowledge test scores were higher after early clinical exposure than before it in one study, and students in several studies said it motivated their learning"
 id: ece-improves-knowledge-motivation
 status: review
 generated:
@@ -21,7 +21,7 @@ sources:
     rigour: 2
 ---
 
-# Early clinical exposure increases medical knowledge test scores and motivates learning
+# Medical students' knowledge test scores were higher after early clinical exposure than before it in one study, and students in several studies said it motivated their learning
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r2` · `q2`
@@ -47,7 +47,7 @@ Systematic review with narrative synthesis (15 studies, 2,579 medical students i
 
 ## Related Claims
 - [Early clinical exposure is associated with higher empathy scores regardless of gender and academic year](ece-higher-empathy-scores.md) — related
-- [Early clinical exposure improves the clinical skills of medical students compared with traditional teaching](ece-improves-clinical-skills.md) — related
+- [Medical students given early clinical exposure scored higher on clinical skills tests than traditionally taught students in two studies in India](ece-improves-clinical-skills.md) — related
 - [Students perceive that early clinical exposure improves problem-solving and confidence, and many redefine their understanding of professionalism](ece-perceived-problem-solving-professionalism-confidence.md) — related
 - [Early clinical exposure significantly improves dental students' overall competency compared with traditional teaching (SMD = 1.25), though evidence certainty is low](ece-improves-dental-student-competency-meta.md) — related
 - [In three studies from Indian medical schools, most medical students reported that early clinical exposure improved their communication skills](ece-improves-communication-skills-perceptions.md) — related

@@ -48,6 +48,6 @@ Indicator-level analyses of the instructions meta-analysis restricted to diverge
 - [Creativity](../learner-variables/creativity.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [Brainstorming instruction improved each creative-thinking skill — fluency, flexibility and originality — on the posttest](brainstorming-improves-fluency-flexibility-originality.md) — related
+- [Tenth graders taught English with brainstorming scored higher than conventionally taught students on fluency, flexibility and originality after instruction](brainstorming-improves-fluency-flexibility-originality.md) — related
 - [Competition raises idea originality for all participants but does not affect fluency or flexibility](competition-main-effect-originality-not-fluency.md) — related
 - [Effects of explicit instructions on originality are larger for non-college subjects and under untimed conditions](instructions-moderators-originality.md) — a narrower finding that bears on this claim

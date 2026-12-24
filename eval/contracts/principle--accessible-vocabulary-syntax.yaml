@@ -232,7 +232,7 @@ actions:
         of rewriting it
     evidence:
     - claim: embedded-aids-improve-reading-comprehension
-      marker: +W
+      marker: ~W
       anchor: Fitting the design to a situation
       contrast: causal
       scope:

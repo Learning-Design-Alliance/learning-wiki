@@ -17,7 +17,7 @@ sources:
 # Use short, narrowly focused instructional videos tailored for online learning
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 review), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 3 studies (1 causal, 1 review, 1 associational), `q2`–`q3` · 0 of 3 report an effect size
 
 ## Description
 The review recommends that instructional videos for programming courses be brief and focused: "these videos should be short (i.e., under 10 minutes) and narrowly focused in content." It further recommends creating videos tailored for online learning rather than video captures of in-class lectures, citing evidence that engagement drops as video duration increases.

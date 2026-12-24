@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Digital learning resources increase prescribing-related knowledge test scores compared with preintervention testing or no education
-description: Digital learning resources increase prescribing-related knowledge test scores compared with preintervention testing or no education
+title: "Learners scored higher on prescribing knowledge tests after digital learning than before it or with no education, but not consistently higher than with traditional teaching"
+description: "Learners scored higher on prescribing knowledge tests after digital learning than before it or with no education, but not consistently higher than with traditional teaching"
 id: dlrs-increase-prescribing-knowledge-test-scores
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-11-01
 evidence_strength: moderate
 newest_evidence: 2019
-source_checked: 2026-12-05
 sources:
   - id: bakkum-2019
     resource: "https://doi.org/10.1002/cpt.1549"
@@ -21,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Digital learning resources increase prescribing-related knowledge test scores compared with preintervention testing or no education
+# Learners scored higher on prescribing knowledge tests after digital learning than before it or with no education, but not consistently higher than with traditional teaching
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r2` · `q3`
-> **Currency** · newest study 2019 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` All 19 reviewed articles measuring knowledge acquisition reported that the digital learning intervention increased test scores relative to preintervention testing or no education. [→ Bakkum 2019](#bakkum-2019)
+`q3 i?` All 19 reviewed articles measuring knowledge acquisition reported higher test scores with the digital learning intervention than at preintervention testing or with no education; of five studies comparing it with traditional teaching, two favored digital learning, two were equivocal and one favored traditional teaching. [→ Bakkum 2019](#bakkum-2019)
 
 ## Evidence
 
@@ -38,7 +37,7 @@ Bakkum, M.J., Tichelaar, J., Wellink, A., Richir, M.C. & van Agtmael, M.A. (2019
 
 `q3 · i?` · `quant-synthesis · r2`
 
-Systematic review synthesis of 19 articles using knowledge acquisition as outcome; all reported increased test scores versus preintervention testing or no education. The review notes "All 19 articles that used knowledge acquisition as outcome reported the intervention to increase test scores."
+Systematic review synthesis of 19 articles using knowledge acquisition as outcome; all reported increased test scores versus preintervention testing or no education. The authors call these positive findings unsurprising, because most of the studies had no control or only compared scores before and after. The review notes "All 19 articles that used knowledge acquisition as outcome reported the intervention to increase test scores."
 
 > "All 19 articles that used knowledge acquisition as outcome reported the intervention to increase test scores as compared with preintervention testing or no education."
 

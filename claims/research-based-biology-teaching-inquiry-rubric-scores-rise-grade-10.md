@@ -65,4 +65,4 @@ Problems in the article itself, found on checking this page against it: Table 5,
 
 ## Related Claims
 - [Students who start with high biology achievement score higher on every inquiry criterion than average performers during research-based teaching](high-performing-students-keep-higher-inquiry-rubric-scores-research-based-biology.md) — related
-- [Grade 10 biology students taught with the GIBLEI guided-inquiry laboratory approach scored significantly higher on science process skills post-tests than students taught with traditional laboratory instruction](giblei-higher-sps-posttest-than-traditional-labs.md) — related
+- [A Grade 10 biology class taught with guided-inquiry laboratory activities scored higher on a science process skills post-test than a class at another school taught with traditional laboratory instruction](giblei-higher-sps-posttest-than-traditional-labs.md) — related

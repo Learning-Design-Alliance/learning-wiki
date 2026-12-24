@@ -15,7 +15,7 @@ sources:
     resource: "https://doi.org/10.1007/s00345-026-06441-x"
     title: "Sener Tarik Emre, de Oliveira Tiago Ribeiro, Demirkiran Engin Denizhan, Perri Davide, Pereira Sergio, Caballero Juan Pablo, Osorio Luis, Kartalas Ioannis Goumas, Ramos Rodrigo, Castro Afonso Sousa, Reis Daniel Oliveira, Paciotti Marco, Mariappan Paramananthan, Diana Pietro, Dragos Laurian, Veneziano Domenico, Biyani Chandra Shekhar, Somani Bhaskar, Liatsikos Evangelos. (2026). Face and content validation of TURP and TURB simulation models: an EAU European School of Urology (ESU) Lower Urinary Tract Endoscopy Working Group Study. World Journal of Urology. https://doi.org/10.1007/s00345-026-06441-x"
     author: Sener Tarik Emre, de Oliveira Tiago Ribeiro, Demirkiran Engin Denizhan, Perri Davide, Pereira Sergio, Caballero Juan Pablo, Osorio Luis, Kartalas Ioannis Goumas, Ramos Rodrigo, Castro Afonso Sousa, Reis Daniel Oliveira, Paciotti Marco, Mariappan Paramananthan, Diana Pietro, Dragos Laurian, Veneziano Domenico, Biyani Chandra Shekhar, Somani Bhaskar, Liatsikos Evangelos
-    q: 3
+    q: 1
     i: "?"
     kind: design
     rigour: 2
@@ -24,11 +24,11 @@ sources:
 # Expert endourologists rate the TURP simulator highly for resectoscope handling, ergonomics, and procedural-step practice, but rate simulated bleeding and obturator reflex lowest
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r2` · `q3`
+> **Evidence** · 1 study · design `r2` · `q1`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person · recheck by 2029: tool and model accuracy changes quickly
 
 ## Subclaims
-`q3 i?` Fourteen experts gave the TURP simulator its highest face validity ratings (mean 3.86 ± 0.36) for teaching resectoscope handling and ergonomics and for practicing median and lateral lobe resection, while bleeding and obturator reflex items received the lowest ratings (mean 1.07 ± 0.27). [→ Sener Tarik Emre 2026](#sener-tarik-emre-2026)
+`q1 i?` Fourteen experts gave the TURP simulator its highest face validity ratings (mean 3.86 ± 0.36) for teaching resectoscope handling and ergonomics and for practicing median and lateral lobe resection, while the item on simulating bleeding and obturator reflex received the lowest rating (mean 1.07 ± 0.27). [→ Sener Tarik Emre 2026](#sener-tarik-emre-2026)
 
 ## Evidence
 
@@ -36,7 +36,7 @@ sources:
 
 Sener Tarik Emre, de Oliveira Tiago Ribeiro, Demirkiran Engin Denizhan, Perri Davide, Pereira Sergio, Caballero Juan Pablo, Osorio Luis, Kartalas Ioannis Goumas, Ramos Rodrigo, Castro Afonso Sousa, Reis Daniel Oliveira, Paciotti Marco, Mariappan Paramananthan, Diana Pietro, Dragos Laurian, Veneziano Domenico, Biyani Chandra Shekhar, Somani Bhaskar, Liatsikos Evangelos. (2026). Face and content validation of TURP and TURB simulation models: an EAU European School of Urology (ESU) Lower Urinary Tract Endoscopy Working Group Study. World Journal of Urology. https://doi.org/10.1007/s00345-026-06441-x
 
-`q3 · i?` · `design · r2`
+`q1 · i?` · `design · r2`
 
 Face validity questionnaire study at EUREP 2025 in which fourteen expert consultant urologists rated the TURP simulator on 4-point Likert items. Highest mean scores were "3.86 ± 0.36" for resectoscope handling/ergonomics and procedural steps; the study reports the lowest ratings were for intraoperative bleeding and obturator reflex (mean 1.07 ± 0.27), with visibility and access at 3.29 ± 0.73.
 

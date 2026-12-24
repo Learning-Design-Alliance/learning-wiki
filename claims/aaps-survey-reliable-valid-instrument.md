@@ -46,4 +46,3 @@ Psychometric analysis of the AAPS survey administered to all surveyed groups (N=
 
 
 ## Related Claims
-- [The Turkish AAPS translation showed robust internal consistency across all student groups, with Cronbach alpha ranging from 0.82 to 0.90](turkish-aaps-survey-reliability-validation.md) — related

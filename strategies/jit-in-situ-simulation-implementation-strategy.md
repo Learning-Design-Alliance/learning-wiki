@@ -17,7 +17,7 @@ sources:
 # Deliver brief, interprofessional, in situ simulation drills in vacant clinical spaces within days of real cases to implement urgent workflow changes
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 7 claims (7 for) · 2 studies (1 qualitative, 1 design), `q2`–`q3` · 0 of 2 report an effect size · 7 claims rest on one study
+> **Evidence** · 7 claims (7 for) · 2 studies (1 qualitative, 1 design), `q1`–`q3` · 0 of 2 report an effect size · 7 claims rest on one study
 
 ## Description
 The article describes a JIT in situ simulation implementation strategy: new SOPs were "converted into single-page checklists to be used in clinical practice as cognitive aids," and brief (<30 minute) drills were run in the actual ORs with mixed-discipline groups of up to 10, facilitated by 2 trainers. A train-the-trainer model (10 anesthesiologists and 2 nursing educators trained in 1 day) enabled scale-up to 12 sessions per day within 72 hours.

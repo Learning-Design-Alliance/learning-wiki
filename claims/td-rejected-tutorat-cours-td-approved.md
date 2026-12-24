@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Academics reject the TD format in its current practice and favour replacing it with tutoring, while approving an exclusive cours-TD modality
-description: Academics reject the TD format in its current practice and favour replacing it with tutoring, while approving an exclusive cours-TD modality
+title: "Physics academics surveyed at one French university mostly favoured replacing problem-solving classes (TD) with tutoring, and 65% approved of combined lecture and problem-solving classes (cours-TD) as the only format"
+description: "Physics academics surveyed at one French university mostly favoured replacing problem-solving classes (TD) with tutoring, and 65% approved of combined lecture and problem-solving classes (cours-TD) as the only format"
 id: td-rejected-tutorat-cours-td-approved
 status: review
 generated:
@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.48550/arXiv.1409.3513"
     title: "Cécile de Hosson, Nicolas Décamp, Émilie Morand, Aline Robert. (2015). Approcher l'identité professionnelle d'enseignants universitaires de physique : un levier pour initier des changements de pratiques pédagogiques. RDST, N° 11-2015, pages 161-196. [doi:10.48550/arXiv.1409.3513](https://doi.org/10.48550/arXiv.1409.3513)"
     author: Cécile de Hosson, Nicolas Décamp, Émilie Morand, Aline Robert
-    q: 2
+    q: 1
     i: "?"
     kind: associational
     rigour: 1
@@ -22,21 +22,21 @@ sources:
     resource: "https://doi.org/10.48550/arXiv.1409.3513"
     title: "Cécile de Hosson, Nicolas Décamp, Émilie Morand, Aline Robert. (2015). Approcher l'identité professionnelle d'enseignants universitaires de physique : un levier pour initier des changements de pratiques pédagogiques. RDST, N° 11-2015, pages 161-196. [doi:10.48550/arXiv.1409.3513](https://doi.org/10.48550/arXiv.1409.3513)"
     author: Cécile de Hosson, Nicolas Décamp, Émilie Morand, Aline Robert
-    q: 2
+    q: 1
     i: "?"
     kind: associational
     rigour: 1
 ---
 
-# Academics reject the TD format in its current practice and favour replacing it with tutoring, while approving an exclusive cours-TD modality
+# Physics academics surveyed at one French university mostly favoured replacing problem-solving classes (TD) with tutoring, and 65% approved of combined lecture and problem-solving classes (cours-TD) as the only format
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · associational `r1` · `q2`
+> **Evidence** · 1 study (2 entries) · associational `r1` · `q1`
 > **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Fewer than a third of respondents say the TD is replaceable by nothing else and nearly 60% favour replacing TDs with tutoring. [→ Cécile de Hosson 2015](#cecile-de-hosson-2015)
-`q2 i?` 65% of surveyed academics approve an organisation based on cours-TD as the exclusive teaching modality; 35% are opposed for technical and pedagogical reasons. [→ Cécile de Hosson 2015 (2)](#cecile-de-hosson-2015-2)
+`q1 i?` Fewer than a third of respondents say the TD is replaceable by nothing else and nearly 60% favour replacing TDs with tutoring. [→ Cécile de Hosson 2015](#cecile-de-hosson-2015)
+`q1 i?` 65% of surveyed academics approve an organisation based on cours-TD as the exclusive teaching modality; 35% are opposed for technical and pedagogical reasons. [→ Cécile de Hosson 2015 (2)](#cecile-de-hosson-2015-2)
 
 ## Evidence
 
@@ -44,7 +44,7 @@ sources:
 
 Cécile de Hosson, Nicolas Décamp, Émilie Morand, Aline Robert. (2015). Approcher l'identité professionnelle d'enseignants universitaires de physique : un levier pour initier des changements de pratiques pédagogiques. RDST, N° 11-2015, pages 161-196. [doi:10.48550/arXiv.1409.3513](https://doi.org/10.48550/arXiv.1409.3513)
 
-`q2 · i?` · `associational · r1`
+`q1 · i?` · `associational · r1`
 
 Questionnaire results on the TD modality among the 81 respondents. "Moins d'un tiers" say it is irreplaceable and "près de 60 %" favour replacement by tutoring; interviews associate an effective TD with student preparation and interaction.
 
@@ -54,7 +54,7 @@ Questionnaire results on the TD modality among the 81 respondents. "Moins d'un t
 
 Cécile de Hosson, Nicolas Décamp, Émilie Morand, Aline Robert. (2015). Approcher l'identité professionnelle d'enseignants universitaires de physique : un levier pour initier des changements de pratiques pédagogiques. RDST, N° 11-2015, pages 161-196. [doi:10.48550/arXiv.1409.3513](https://doi.org/10.48550/arXiv.1409.3513)
 
-`q2 · i?` · `associational · r1`
+`q1 · i?` · `associational · r1`
 
 Questionnaire result on the cours-TD alternative: "65 % des EC interrogés approuvent" it as exclusive modality. Reserves (35%) are technical (hours, rooms) and pedagogical (risk of resembling secondary school).
 

@@ -64,6 +64,6 @@ Comparison of two thermodynamics cohorts (n = 128) with and without the distribu
 
 
 ## Related Claims
-- [Students who see the class-response bar graph before peer discussion are 30% more likely to switch from a less common to the most common answer than students who do not see it](bar-graph-display-biases-switch-to-most-common-answer.md) — possibly the same claim (merge candidate)
+- [Students who see the class-response bar graph before peer discussion switch to the most common answer more often than students who do not see it](bar-graph-display-biases-switch-to-most-common-answer.md) — possibly the same claim (merge candidate)
 - [In a post hoc analysis, the bar-graph bias was stronger on harder questions than on easier questions](bar-graph-bias-stronger-on-harder-questions.md) — a narrower finding that bears on this claim
-- [The biasing effect of seeing the bar graph is stronger for two-choice (true/false) questions (38%) than for four-choice multiple-choice questions (28%)](bar-graph-bias-stronger-true-false-than-multiple-choice.md) — related
+- [Seeing the class bar graph before discussion raised switching to the most common answer for both true/false questions (38%) and four-choice questions (28%)](bar-graph-bias-stronger-true-false-than-multiple-choice.md) — related

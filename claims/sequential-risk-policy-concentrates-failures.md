@@ -1,7 +1,7 @@
 ---
 type: claim
-title: A fixed-threshold sequential risk policy concentrated persistent-failure alerts within restricted alert budgets
-description: A fixed-threshold sequential risk policy concentrated persistent-failure alerts within restricted alert budgets
+title: "Risk-ranked alerts picked out persistent programming failures more precisely than alerting on every failure, but at a 20% alert budget a simple count of consecutive failures caught more"
+description: "Risk-ranked alerts picked out persistent programming failures more precisely than alerting on every failure, but at a 20% alert budget a simple count of consecutive failures caught more"
 id: sequential-risk-policy-concentrates-failures
 status: review
 generated:
@@ -29,14 +29,14 @@ sources:
     rigour: 2
 ---
 
-# A fixed-threshold sequential risk policy concentrated persistent-failure alerts within restricted alert budgets
+# Risk-ranked alerts picked out persistent programming failures more precisely than alerting on every failure, but at a 20% alert budget a simple count of consecutive failures caught more
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · associational `r2` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person · recheck by 2029: tool and model accuracy changes quickly
 
 ## Subclaims
-`q2 i?` The sequential student-history policy triggered on 17.8% of test states with precision 0.566 and captured 25.2% of observed persistent failures. [→ Shihao Wang 2026](#shihao-wang-2026)
+`q2 i?` The sequential student-history policy triggered on 17.8% of test states with precision 0.566, against 0.400 when alerting after every failure, and captured 25.2% of observed persistent failures. [→ Shihao Wang 2026](#shihao-wang-2026)
 `q2 i?` At the planned 20% budget, the consecutive-failures rule captured 75 persistent failures (precision 0.676) versus 62 for the student-history policy (precision 0.559) and 66 for logistic regression (precision 0.595). [→ Shihao Wang 2026 (2)](#shihao-wang-2026-2)
 
 ## Evidence
@@ -66,5 +66,5 @@ Fixed-capacity policy comparison at the planned 20% budget (111 alerts) on the l
 
 ## Related Claims
 - [Recorded natural-language feedback was associated with lower odds of subsequent persistent failure than no feedback in the randomized course subset](natural-language-feedback-lower-persistent-failure-odds.md) — related
-- [Threshold changes in early alert systems can drastically reshape flagged-student volume and advisor workload and should not occur informally](threshold-change-governance-impact.md) — related
+- [A governance framework for learning analytics argues that alert thresholds should not be changed informally, because a change could sharply alter how many students are flagged and advisors' workload](threshold-change-governance-impact.md) — related
 - [Georgia State's GPS Advising paired prediction with advising capacity and retention grants, and its strongest reported outcome was narrowed equity gaps rather than prediction accuracy](gps-advising-equity-gap-narrowing.md) — related

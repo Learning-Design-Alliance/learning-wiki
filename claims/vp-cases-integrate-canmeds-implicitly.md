@@ -10,18 +10,18 @@ generated:
 evidence_strength: weak
 newest_evidence: 2018
 sources:
-  - id: samira-j-2018
+  - id: jeimy-2018
     resource: "https://doi.org/10.1186/s13104-018-3463-x"
-    title: "Samira J, Wang JY, Richardson L. (2018). Evaluation of virtual patient cases for teaching diagnostic and management skills in internal medicine: a mixed methods study. BMC Research Notes. https://doi.org/10.1186/s13104-018-3463-x"
-    author: Samira J, Wang JY, Richardson L.
+    title: "Jeimy, S., Wang, J. Y., & Richardson, L. (2018). Evaluation of virtual patient cases for teaching diagnostic and management skills in internal medicine: a mixed methods study. BMC Research Notes, 11, 357. https://doi.org/10.1186/s13104-018-3463-x"
+    author: "Jeimy, S., Wang, J. Y., & Richardson, L."
     q: 2
     i: "?"
     kind: qualitative
     rigour: 3
-  - id: samira-j-2018-2
+  - id: jeimy-2018-2
     resource: "https://doi.org/10.1186/s13104-018-3463-x"
-    title: "Samira J, Wang JY, Richardson L. (2018). Evaluation of virtual patient cases for teaching diagnostic and management skills in internal medicine: a mixed methods study. BMC Research Notes. https://doi.org/10.1186/s13104-018-3463-x"
-    author: Samira J, Wang JY, Richardson L.
+    title: "Jeimy, S., Wang, J. Y., & Richardson, L. (2018). Evaluation of virtual patient cases for teaching diagnostic and management skills in internal medicine: a mixed methods study. BMC Research Notes, 11, 357. https://doi.org/10.1186/s13104-018-3463-x"
+    author: "Jeimy, S., Wang, J. Y., & Richardson, L."
     q: 2
     i: "?"
     kind: causal
@@ -35,14 +35,14 @@ sources:
 > **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Focus group consensus was that VP cases may be a useful resource to integrate CanMEDS roles, with competencies introduced without disrupting the flow of the case. [→ Samira J 2018](#samira-j-2018)
-`q2 i?` Trainees expressed dissatisfaction with existing CanMEDS curricula, finding the framework's breakdown of the physician reductionist and not realistic. [→ Samira J 2018 (2)](#samira-j-2018-2)
+`q2 i?` Focus group consensus was that VP cases may be a useful resource to integrate CanMEDS roles, with competencies introduced without disrupting the flow of the case. [→ Jeimy 2018](#jeimy-2018)
+`q2 i?` Trainees expressed dissatisfaction with existing CanMEDS curricula, finding the framework's breakdown of the physician reductionist and not realistic. [→ Jeimy 2018 (2)](#jeimy-2018-2)
 
 ## Evidence
 
-### Samira J 2018
+### Jeimy 2018
 
-Samira J, Wang JY, Richardson L. (2018). Evaluation of virtual patient cases for teaching diagnostic and management skills in internal medicine: a mixed methods study. BMC Research Notes. https://doi.org/10.1186/s13104-018-3463-x
+Jeimy, S., Wang, J. Y., & Richardson, L. (2018). Evaluation of virtual patient cases for teaching diagnostic and management skills in internal medicine: a mixed methods study. BMC Research Notes, 11, 357. https://doi.org/10.1186/s13104-018-3463-x
 
 `q2 · i?` · `qualitative · r3`
 
@@ -50,9 +50,9 @@ Qualitative framework-technique analysis of two focus groups (Categories 5 and 6
 
 > "The consensus was that VP cases may be a useful resource to integrate CanMEDS roles in medical education."
 
-### Samira J 2018 (2)
+### Jeimy 2018 (2)
 
-Samira J, Wang JY, Richardson L. (2018). Evaluation of virtual patient cases for teaching diagnostic and management skills in internal medicine: a mixed methods study. BMC Research Notes. https://doi.org/10.1186/s13104-018-3463-x
+Jeimy, S., Wang, J. Y., & Richardson, L. (2018). Evaluation of virtual patient cases for teaching diagnostic and management skills in internal medicine: a mixed methods study. BMC Research Notes, 11, 357. https://doi.org/10.1186/s13104-018-3463-x
 
 `q2 · i?` · `causal · r2`
 
@@ -65,4 +65,4 @@ Focus group Category 5: participants felt isolating roles like communicator out 
 
 ## Related Claims
 - [A virtual patient case did not significantly affect knowledge acquisition compared with a PowerPoint presentation in junior medical trainees](vp-case-no-knowledge-acquisition-gain-vs-powerpoint.md) — related
-- [Trainees valued VP cases for safe practice without consequences, cognitive interactivity, repetitive practice, and learning customized to their actions](vp-case-valued-safe-practice-interactivity-customization.md) — a narrower finding that bears on this claim
+- [Trainees valued virtual patient cases as a safe place to practice without consequences for patients, and liked their interactivity](vp-case-valued-safe-practice-interactivity-customization.md) — a narrower finding that bears on this claim

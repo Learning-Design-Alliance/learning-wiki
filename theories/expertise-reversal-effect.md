@@ -13,7 +13,7 @@ generated:
 # Expertise Reversal Effect
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 24 claims (19 for, 4 mixed, 1 against) · 24 studies (12 causal, 7 review, 4 theoretical, 1 quant-synthesis), `q1`–`q3` · 3 of 24 report an effect size · 20 claims rest on one study
+> **Evidence** · 24 claims (19 for, 4 mixed, 1 against) · 27 studies (13 causal, 8 review, 4 theoretical, 2 quant-synthesis), `q1`–`q4` · 4 of 27 report an effect size · 20 claims rest on one study
 
 ## Description
 The expertise reversal effect is the idea that instructional guidance that helps novices can become redundant or counterproductive as learner expertise increases.

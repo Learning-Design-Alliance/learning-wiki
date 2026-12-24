@@ -13,7 +13,7 @@ generated:
 # Peer Collaboration
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 68 claims (27 for, 38 mixed, 3 against) · 61 studies (18 causal, 13 qualitative, 9 review, 9 associational, 7 theoretical, 5 quant-synthesis), `q1`–`q4` · 7 of 61 report an effect size · 66 claims rest on one study
+> **Evidence** · 67 claims (27 for, 37 mixed, 3 against) · 61 studies (18 causal, 12 qualitative, 9 review, 9 associational, 7 theoretical, 6 quant-synthesis), `q1`–`q4` · 8 of 61 report an effect size · 64 claims rest on one study
 
 ## Description
 Peer collaboration places two or more learners in joint work on a shared task, requiring them to explain, question, negotiate, and build on each other's thinking. It functions as a social engine for learning: the value comes not from proximity but from the elaboration, conflict, and mutual regulation that genuine joint work provokes.
@@ -67,7 +67,7 @@ Collaboration supports learning when it forces learners to articulate reasoning 
 - [Dyad composition by gender and achievement level is not a confounding variable for knowledge acquisition after Web-based collaborative inquiry](../claims/dyad-composition-not-confounding-knowledge.md) [~W]
 - [Contributions to socially shared metacognitive regulation were significantly higher in higher performing groups than in lower performing groups (reported finding)](../claims/ssmr-contributions-higher-vs-lower-performing-groups.md) [+W]
 - [A collaboration kit with joint and private multi-touch table spaces outperformed comparison groups, showing less biased communication and more collaborative processes.](../claims/multi-touch-collaboration-kit-reduced-discussion-bias.md) [+W]
-- [The editorial reports that successful collaborative making teams resolved coordination challenges through intertwined social-discursive and materially mediated processes](../claims/making-team-success-coordination-entanglement.md) [+W]
+- [In seventh-grade teams' collaborative making, talk and work with materials were intertwined, an editorial reports of a qualitative study](../claims/making-team-success-coordination-entanglement.md) [+W]
 - [Collaborative dynamic-geometry problem solving relies on coordinating math-content and social/collaborative resources](../claims/oner-coordinated-math-social-resources.md) [~W]
 - [Students in homogeneous prior-knowledge groups made greater learning gains and showed more distributed collaboration than heterogeneous groups](../claims/homogeneous-groups-greater-learning-gains-than-heterogeneous.md) [~W]
 - [Triads with access to each other's concept maps were more efficient in collaborative problem solving](../claims/shared-concept-maps-improve-triad-efficiency.md) [~W]
@@ -78,11 +78,10 @@ Collaboration supports learning when it forces learners to articulate reasoning 
 - [In CSCL history inquiry, regulation of social activities predicts group performance while social activities are negatively related to group performance](../claims/regulation-of-social-activities-predicts-group-performance.md) [~W]
 - [In the learning phase, group experience and information distribution each produce significant multivariate effects on performance, mental effort, and efficiency, without interacting](../claims/zambrano-2019-learning-phase-manova-main-effects.md) [+W]
 - [High challenge dyads show an isolated bi-directional cycle between social challenge and off-task activities, while low challenge dyads' challenges feed into metacognitive activities](../claims/challenge-off-task-vicious-cycle-high-challenge.md) [~W]
-- [Specific teamwork challenges hinder development of mutual trust and shared mental models in a hackathon CSCL setting](../claims/challenges-hinder-mutual-trust-shared-mental-models.md) [~W]
 - [Much bodily-material coordination in touchscreen collaboration occurs in the space off the screen](../claims/bodily-material-interaction-off-screen.md) [~W]
 - [Collaborative inquiry learners had significantly higher overall post-test scores than individual learners from a separate experiment](../claims/collaborative-inquiry-outperforms-individual-overall.md) [+W]
 - [In CLL, teachers perceive a trust erosion cycle, AI dominance in groups, collaborative hollowing, and a counselor's dilemma](../claims/cll-four-ethical-tensions.md) [-W]
-- [Homogeneous CS-major groups reported higher CPSE in collaborative programming than homogeneous non-CS and heterogeneous groups, with no significant difference between the latter two](../claims/cpse-cs-major-groups-higher-collaborative.md) [~W]
+- [In a study of 13 adults, computer science majors grouped together rated their programming self-efficacy higher after collaborative programming than non-CS or mixed groups did](../claims/cpse-cs-major-groups-higher-collaborative.md) [~W]
 - [All student groups benefited equally in inquiry skills improvement after Web-based collaborative inquiry, with no significant effects of gender, achievement level, or academic track](../claims/equal-inquiry-skills-gains-all-groups.md) [+W]
 - [In a 2x2 experiment on jigsaw dyads, the implicit gaze awareness tool affected dialogue processes much more than the explicit pedagogical conversational agent, which compensated when gaze awareness was absent](../claims/gaze-awareness-tool-more-effective-than-explicit-agent-jigsaw-dyads.md) [~W]
 - [Low social challenge dyads produce higher-quality written assignments than high social challenge dyads, controlling for prior knowledge](../claims/low-social-challenge-dyads-higher-assignment-quality.md) [~W]
@@ -111,11 +110,11 @@ Collaboration supports learning when it forces learners to articulate reasoning 
 - [Knowledge gains occur in all conditions; collaboration shows no significant advantage, and the no-tool control group outperforms both tool conditions on interrelations and the annotation condition on transfer](../claims/enhanced-tools-no-conceptual-understanding-advantage.md) [-W]
 - [Meta-analysis finds collaboration, computer use, and learning environments/tools/scaffolds each have significantly positive effects on knowledge acquisition in CSCL](../claims/chen-2018-meta-analysis-cscl-positive-effects.md) [+W]
 - [Higher SDL ability is reported when students work in small groups with peers and an educator rather than one-on-one](../claims/small-groups-peers-educator-higher-sdl.md) [+W]
-- [Partners in the model condition collaborated at a marginally higher rate than partners in the draw condition](../claims/model-condition-higher-collaboration-rate.md) [+W]
-- [Paired and grouped collaborative activities in blended learning promoted authorial production and reflective meta-analysis in the studied dyad](../claims/blended-collaborative-activities-promote-authorial-production.md) [+W]
+- [Collaboration rates did not differ significantly between partners given a model-focused prompt and partners given a drawing-focused prompt (79.7% versus 71.6%, p = .081)](../claims/model-condition-higher-collaboration-rate.md) [+W]
+- [In a case study, a pair of secondary students working on blended collaborative tasks produced their own positions and reflected on them by comparing their views with those of classmates](../claims/blended-collaborative-activities-promote-authorial-production.md) [+W]
 - [Students perceive cooperative learning as less effective for English competency and learning efficiency than for practice and interest](../claims/cooperative-learning-perceived-competency-efficiency-lower.md) [~W]
 - [The meaning-making process was characterised by shared management, joint attention, mutual influence and reciprocal positioning](../claims/meaning-making-shared-management-joint-attention.md) [+W]
-- [Partner work was most successful grouping format for primary students](../claims/partner-work-most-successful-primary.md) [+W]
+- [Two teacher candidates observed that partner work kept grades 1–3 students more engaged than groups of three or more](../claims/partner-work-most-successful-primary.md) [+W]
 - [Dutch pupils continuously took the floor to discuss task issues while Finnish pupils adopted a more receptive role, in contrast to more symmetrical discussions in the Dutch control group](../claims/tila-unequal-floor-patterns-dutch-finnish.md) [~W]
 - [No effect of conjunctive or additive group work on task performance among high trait-procrastinators](../claims/group-work-no-performance-effect.md) [~W]
 

@@ -39,7 +39,7 @@ The article's Citespace cluster analysis of keyword co-occurrence (627 nodes, on
 
 ### Claims
 
-- [Language proficiency, beliefs, feedback literacy and learning objectives moderate students' engagement with and uptake of WCF](../claims/student-factors-moderate-wcf-engagement.md) [+W]
+- [Language proficiency, beliefs, feedback literacy and learning objectives are reported to explain differences in how students engage with written corrective feedback](../claims/student-factors-moderate-wcf-engagement.md) [+W]
 - [Publication output on WCF in L2 writing grew over 2014–2024, with a small early phase (2014–2018) and a surge after 2019 peaking in 2023](../claims/wcf-l2-writing-publications-grew-2014-2024.md) [+W]
 
 ## Related Theories

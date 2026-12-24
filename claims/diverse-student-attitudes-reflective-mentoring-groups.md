@@ -47,4 +47,4 @@ Qualitative focus group interviews with 14 first-year mentees (5 focus groups) p
 ## Related Claims
 - [Students' aversive attitudes toward reflective mentoring groups stem from three sources: unclear goals and benefits, hindering interpersonal behaviors, and negative intrapersonal attitudes](three-sources-aversive-attitudes-reflective-groups.md) — a narrower finding that bears on this claim
 - [A mentoring group begins meaningful reflective discourse when a member dares to address a personally challenging topic, and an atmosphere of security and interest is a precondition for this pivotal point](pivotal-point-courage-security-reflective-groups.md) — related
-- [Mentorship was important to apprentices, but mentor quality and time with mentors varied across programs](rtap-mentorship-value-and-variability.md) — related
+- [Mentorship was important to teacher apprentices of color, but mentor quality and time with mentors varied between apprentices](rtap-mentorship-value-and-variability.md) — related

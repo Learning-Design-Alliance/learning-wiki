@@ -67,11 +67,11 @@ Paired-samples t-test within the control class (N=53): pretest mean 58.68, postt
 - [Collaboration](../learner-variables/collaboration.md) — outcome: instruction changes it
 
 ## Related Claims
-- [Cooperative learning produced significantly higher posttest listening scores than traditional teaching in this study](cl-posttest-higher-than-traditional-listening.md) — possibly the same claim (merge candidate)
+- [A class taught listening through cooperative learning scored higher on the posttest than a traditionally taught class](cl-posttest-higher-than-traditional-listening.md) — possibly the same claim (merge candidate)
 - [Interviewed students reported reduced anxiety, more active participation, and improved listening and oral skills under CL](cl-interviews-anxiety-participation.md) — related
 - [Experimental-group students improved significantly in listening proficiency under the zero class hour model over two months](zero-class-hour-improved-listening-proficiency.md) — related
 - [Traditional vocabulary teaching produced no statistically significant pretest-to-posttest gain in the control group](traditional-teaching-no-significant-vocabulary-gain.md) — possibly the same claim (merge candidate)
 - [Paired t-tests show a statistically significant pretest-to-posttest increase in analytical thinking skills in all four classes at α = 0.05](cbl-analytical-thinking-significant-paired-t-test.md) — a narrower finding that bears on this claim
-- [Only the experimental group showed a significant pretest-to-posttest change in difference scores](gda-difference-scores-only-experimental-changed.md) — related
+- [L2 students taught writing with group dynamic assessment gained more from pretest to posttest than a control group, whose mean score did not rise](gda-difference-scores-only-experimental-changed.md) — related
 - [Conventional media produced no significant pretest-post-test learning outcome gain in the control class](control-class-no-significant-outcome-gain-conventional-media.md) — related
 - [Control-group students taught by traditional methods showed no statistically significant gain in research skills](traditional-instruction-no-significant-gain.md) — related

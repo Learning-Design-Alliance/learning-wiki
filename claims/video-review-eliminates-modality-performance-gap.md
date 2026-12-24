@@ -65,8 +65,8 @@ Follow-up pairwise analysis of the same ANCOVA: the modality difference was sign
 
 ## Related Claims
 - [Without video review, hands-on activities enhance vocational students' practical skill performance more effectively than virtual simulations](hands-on-beats-virtual-simulation-without-video-review.md) — reports the opposite
-- [Video review raises learning interest under virtual simulation but not under hands-on activity](video-review-raises-interest-only-in-virtual-simulation.md) — related
-- [Video review produces more structured reflective behavior patterns, with modality-specific video interaction sequences](video-review-structured-reflective-behavior-patterns.md) — related
+- [Video review raised students' self-reported interest overall; the gain was significant within virtual simulation but not within hands-on activity, and the interaction was not significant](video-review-raises-interest-only-in-virtual-simulation.md) — related
+- [Students who could review a video while practising circuit fault detection showed more recurring action sequences than students who could not, and the sequences differed between virtual and hands-on practice](video-review-structured-reflective-behavior-patterns.md) — related
 - [Video review scaffolds self-regulated learning, and hands-on activity groups show greater self-regulation than virtual simulation groups](video-review-scaffolds-self-regulated-learning.md) — related
 - [In the few trials comparing them, virtual patients showed no significant knowledge differences versus other digital education, and skills differences in only one of three studies](vp-vs-other-digital-no-difference.md) — related
 - [Hands-on activity groups show fewer erroneous operations than correct ones, and hands-on with video review students use video more than virtual simulation peers](hands-on-lower-error-frequency-higher-video-use.md) — related

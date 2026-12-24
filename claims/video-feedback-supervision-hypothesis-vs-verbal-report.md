@@ -66,4 +66,4 @@ Durability hypothesis for the supervision comparison, stated in the protocol's O
 ## Related Claims
 - [The trial hypothesizes modeling-based training outperforms reading written instructions on therapist competencies, persisting to 3-month follow-up](modeling-training-hypothesis-vs-reading-instructions.md) — related
 - [Video-based supervision contributes more to competence development than supervision based on verbal reports, per prior RCT evidence](video-based-supervision-beats-verbal-report-supervision.md) — related
-- [The teaching-skill advantage of hands-on supervision was maintained at two-month follow-up](hands-on-supervision-gains-maintained-follow-up.md) — related
+- [Two months after training, students given hands-on supervision still showed more correct teaching skills than students given a self-instructional manual (87% vs 50%), though they had also scored higher before the two trainings began](hands-on-supervision-gains-maintained-follow-up.md) — related

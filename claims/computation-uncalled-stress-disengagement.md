@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Computational activities added stress that students perceived as uncalled for, prompting some to disengage by copying others' solutions"
-description: "Computational activities added stress that students perceived as uncalled for, prompting some to disengage by copying others' solutions"
+title: "In one high school physics class, students described computational activities as uncalled-for stress, and one coped by copying others' solutions"
+description: "In one high school physics class, students described computational activities as uncalled-for stress, and one coped by copying others' solutions"
 id: computation-uncalled-stress-disengagement
 status: review
 generated:
@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1103/PhysRevPhysEducRes.18.020109"
     title: "Hamerski, P. C., McPadden, D., Caballero, M. D., & Irving, P. W. (2022). Students' perspectives on computational challenges in physics class. Physical Review Physics Education Research 18, 020109. https://doi.org/10.1103/PhysRevPhysEducRes.18.020109"
     author: "Hamerski, P. C., McPadden, D., Caballero, M. D., & Irving, P. W."
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: "?"
@@ -22,21 +22,21 @@ sources:
     resource: "https://doi.org/10.1103/PhysRevPhysEducRes.18.020109"
     title: "Hamerski, P. C., McPadden, D., Caballero, M. D., & Irving, P. W. (2022). Students' perspectives on computational challenges in physics class. Physical Review Physics Education Research 18, 020109. https://doi.org/10.1103/PhysRevPhysEducRes.18.020109"
     author: "Hamerski, P. C., McPadden, D., Caballero, M. D., & Irving, P. W."
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: "?"
 ---
 
-# Computational activities added stress that students perceived as uncalled for, prompting some to disengage by copying others' solutions
+# In one high school physics class, students described computational activities as uncalled-for stress, and one coped by copying others' solutions
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · qualitative `r?` · `q2`
+> **Evidence** · 1 study (2 entries) · qualitative `r?` · `q1`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Students experienced computational activities as unnecessary stress because they already knew the relevant physics and computation felt like a hoop; one student's coping response was to disengage and copy along a "copy train." [→ Hamerski 2022](#hamerski-2022)
-`q2 i?` A second student experienced "undue stress" from a tension between computation and her perceived physics knowledge, and coped by mentally separating physics from computation. [→ Hamerski 2022 (2)](#hamerski-2022-2)
+`q1 i?` Students in one class experienced computational activities as unnecessary stress because they already knew the relevant physics and computation felt like a hoop; one student's coping response was to disengage and copy along a "copy train." [→ Hamerski 2022](#hamerski-2022)
+`q1 i?` A second student experienced "undue stress" from a tension between computation and her perceived physics knowledge, and coped by mentally separating physics from computation. [→ Hamerski 2022 (2)](#hamerski-2022-2)
 
 ## Evidence
 
@@ -44,7 +44,7 @@ sources:
 
 Hamerski, P. C., McPadden, D., Caballero, M. D., & Irving, P. W. (2022). Students' perspectives on computational challenges in physics class. Physical Review Physics Education Research 18, 020109. https://doi.org/10.1103/PhysRevPhysEducRes.18.020109
 
-`q2 · i?` · `qualitative · r?`
+`q1 · i?` · `qualitative · r?`
 
 Student interview excerpt from the case study's stress-or-frustration findings section. Circe describes computational activities as "unnecessary stress" and reports disengaging by copying within her group rather than confronting the difficulty.
 
@@ -54,7 +54,7 @@ Student interview excerpt from the case study's stress-or-frustration findings s
 
 Hamerski, P. C., McPadden, D., Caballero, M. D., & Irving, P. W. (2022). Students' perspectives on computational challenges in physics class. Physical Review Physics Education Research 18, 020109. https://doi.org/10.1103/PhysRevPhysEducRes.18.020109
 
-`q2 · i?` · `qualitative · r?`
+`q1 · i?` · `qualitative · r?`
 
 Interview excerpt from the same findings section. Ed reports "undue stress" arising when computation challenged her sense of knowing physics, and the authors note she coped by separating physics and computation mentally to preserve her self-view as competent.
 

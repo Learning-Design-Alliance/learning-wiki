@@ -44,7 +44,7 @@ sources:
 
 ## Subclaims
 `q2 i2` Anatomage was rated the significantly superior tool for a first contact to anatomy (η 2 = 0.13). [→ Bork F 2019](#bork-f-2019)
-`q2 i1` Both systems were considered not suitable for replacing dissection courses completely (η 2 = 0.02). [→ Bork F 2019 (2)](#bork-f-2019-2)
+`q2 i1` Students disagreed that either system could fully replace dissection courses (mean agreement 3.85 of 20 for Magic Mirror and 5.32 for Anatomage); the difference between the two was small (η 2 = 0.02). [→ Bork F 2019 (2)](#bork-f-2019-2)
 `q2 i1` The Magic Mirror was considered significantly more intuitive to work with than Anatomage (η 2 = 0.02). [→ Bork F 2019 (3)](#bork-f-2019-3)
 
 ## Evidence
@@ -65,7 +65,7 @@ Bork F, Stratmann L, Enssle S, Eck U, Navab N, Waschke J, Kugelmann D. (2019). T
 
 `q2 · i1` · `causal · r2`
 
-Survey statements S1–S2 in the gross anatomy course (N = 749): "both systems were considered not suitable for replacing dissection courses completely", significant with η 2 = 0.02.
+Survey statements S1–S2 in the gross anatomy course (N = 749): "both systems were considered not suitable for replacing dissection courses completely", with mean agreement of 3.85 (Magic Mirror) and 5.32 (Anatomage) on a 0 to 20 scale. The η 2 = 0.02 is for the difference between the two systems.
 
 > "However, both systems were considered not suitable for replacing dissection courses completely (S1 – S2, F(1,1496) = 35.31, P < 0.001, η 2 = 0.02)."
 

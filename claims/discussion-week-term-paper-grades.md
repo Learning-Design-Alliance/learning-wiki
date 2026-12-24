@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Experimental-class students earned significantly higher term paper grades than control students
-description: Experimental-class students earned significantly higher term paper grades than control students
+title: "Students in a class that spent a week learning about discussions earned higher term paper grades than students in the previous semester's class"
+description: "Students in a class that spent a week learning about discussions earned higher term paper grades than students in the previous semester's class"
 id: discussion-week-term-paper-grades
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# Experimental-class students earned significantly higher term paper grades than control students
+# Students in a class that spent a week learning about discussions earned higher term paper grades than students in the previous semester's class
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2` · `i2` medium
@@ -37,7 +37,7 @@ Brank, E. and Wylie, L. (2013). Let's discuss: Teaching students about discussio
 
 `q2 · i2` · `causal · r1`
 
-Comparison of term paper grades across the two semesters, graded by the same teaching assistant with the same rubric, after removing an extreme outlier score (grade = 5/50); t(73) = -2.27, p = .03, η2 = .06 as printed.
+Comparison of term paper grades across two semesters of one course (fall control class, 34 students; spring class with an added week on discussions, 42 students). Students enrolled themselves and were not randomly assigned. Papers were graded by the same teaching assistant with the same rubric, after removing an extreme outlier score (grade = 5/50); t(73) = -2.27, p = .03, η2 = .06 as printed.
 
 > "the students in the experimental class had significantly higher average term paper grades ( M = 36.78, SD =4.64) than did those students in the control class (M = 34.19, SD =5.24), t (73) = -2.27, p = .03, η2 = .06"
 

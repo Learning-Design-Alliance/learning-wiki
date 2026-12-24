@@ -65,8 +65,8 @@ The same instructors' counterbalancing observation about remote support limits, 
 
 ## Related Claims
 - [A fully open-inquiry, Arduino-based, flipped lab course continued through the COVID-19 campus closure with only minor instructional changes](maker-lab-pandemic-resilient-open-inquiry.md) — a broader claim this one bears on
-- [Students in the Maker Lab completed two successive open-inquiry projects under pandemic restrictions, with the second round observed to run more smoothly than the first](maker-lab-two-round-projects-second-round-smoother.md) — related
-- [Leveraging appropriate types of guidance during the relevant phases of inquiry benefits student inquiry in virtual and remote labs](phase-appropriate-guidance-benefits-inquiry-labs.md) — a broader claim this one bears on
+- [In a lab course built on two successive open-inquiry projects done at home, instructors saw the second round run more smoothly than the first](maker-lab-two-round-projects-second-round-smoother.md) — related
+- [A commentary on a review of virtual and remote science labs holds that guidance benefits student inquiry when its type is matched to the phase of inquiry](phase-appropriate-guidance-benefits-inquiry-labs.md) — a broader claim this one bears on
 - [The authors identify three course-design factors as vital to pandemic resilience: fully open inquiry, Arduinos as measurement tools, and flipped instruction](three-factors-pandemic-resilience-lab-course.md) — related
 - [COVID-19 school closures highlighted the need to understand promising remote learning strategies when no classroom alternatives exist](covid-closures-highlight-remote-learning-strategy-need.md) — related
 - [During the COVID-19 emergency Lab2Go created Lab2Go@home, promoting experiments with poor materials or low-cost tools such as smartphone apps and Arduino, and, because of school interest, its coordinators decided to continue these activities after the emergency](lab2go-home-covid-low-cost-experiments.md) — related

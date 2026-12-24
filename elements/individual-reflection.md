@@ -13,7 +13,7 @@ generated:
 # Individual Reflection
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 13 claims (8 for, 5 mixed) · 18 studies (5 quant-synthesis, 5 review, 4 causal, 2 theoretical, 1 associational, 1 design), `q1`–`q4` · 3 of 18 report an effect size · 9 claims rest on one study
+> **Evidence** · 13 claims (8 for, 5 mixed) · 21 studies (7 causal, 5 quant-synthesis, 5 review, 2 theoretical, 1 associational, 1 design), `q1`–`q4` · 4 of 21 report an effect size · 8 claims rest on one study
 
 ## Description
 Individual reflection asks learners to step back from a task or experience and deliberately analyze their own thinking, decisions, and learning progress. It converts experience into articulated insight — learners examine *what* they did, *why* it worked or failed, and *what* to change next time — rather than simply moving on to the next activity.
@@ -56,7 +56,7 @@ Reflection works because it forces self-explanation: articulating one's reasonin
 - [Repeated reflective prompts may habituate, so scaffolding can replace rather than strengthen the user's own metacognitive habits](../claims/reflective-scaffolding-habituation-deskilling.md) [~W]
 - [Graduate seminars with hands-on generative AI use and reflection increased students' comfort with AI and ability to critically assess AI outputs](../claims/hands-on-genai-seminars-raise-critical-assessment.md) [+W]
 - [Minority of undergraduate health science students reported using GenAI for reflective writing, mostly to support rather than replace reflection](../claims/minority-health-students-genai-reflective-writing.md) [~W]
-- [Guided reflection was the most frequently applied individual support activity in the included interventions](../claims/guided-reflection-most-frequent-support-activity.md) [~W]
+- [Guided reflection was the most common support activity in interventions for early-career teachers, but it was not linked to larger self-efficacy gains](../claims/guided-reflection-most-frequent-support-activity.md) [~W]
 - [Thematic analysis of reflection chats identified four LLM support behaviors: positive affirmations, expanding on answers, offering guidance, and encouraging reflection](../claims/llm-reflection-interaction-themes.md) [+W] — attached 2026-11-20 from Harsh Kumar et al. (2024), which proposed "LLM-guided self-reflection chatbot (GPT-3 / GPT-3.5-Turbo)".
 - [Students' self-reported self-confidence in the subject rose from before to after the assignment within the LLM-guided reflection group (Study 1)](../claims/llm-reflection-confidence-increase-study1.md) [+W] — attached 2026-11-20 from Harsh Kumar et al. (2024), which proposed "LLM-guided self-reflection chatbot (GPT-3 / GPT-3.5-Turbo)".
 - [Explicit CPT-oriented scaffolding during tool use significantly improves reflective writing depth in both AI-supported and static-scaffold conditions](../claims/cpt-scaffolding-improves-reflection-depth-during-tool-use.md) [+W] — attached 2026-11-21 from Seyed Parsa Neshaei et al. (2026), which proposed "Pensée: a CPT-aligned reflective writing environment with LLM planning, translation, and review support".

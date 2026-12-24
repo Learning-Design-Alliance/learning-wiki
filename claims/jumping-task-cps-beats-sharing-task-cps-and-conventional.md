@@ -67,9 +67,8 @@ ANOVA (F-test) on post-test problem-solving scores of the three classes (N = 102
 - [Problem Solving](../learner-variables/problem-solving.md) — outcome: instruction changes it
 
 ## Related Claims
-- [Sharing task based on CPS produced better problem-solving ability than conventional lecture-based instruction](sharing-task-cps-better-than-conventional.md) — a narrower finding that bears on this claim
+- [A class taught with sharing tasks based on creative problem solving scored higher on problem solving than a class taught conventionally](sharing-task-cps-better-than-conventional.md) — a narrower finding that bears on this claim
 - [Post-test problem-solving mean scores were 78.35 for the jumping-task CPS class, 67.12 for the sharing-task CPS class, and 58.76 for the conventional class](post-test-means-three-classes-jumping-sharing-conventional.md) — possibly the same claim (merge candidate)
 - [Students interviewed after jumping task based on CPS lessons reported enthusiasm and found the problems challenging](interview-positive-response-jumping-task-cps.md) — related
-- [During jumping task based on CPS lessons, 44% of experimental-class students were rated strongly active and 29% active by observers](observation-student-activity-jumping-task-cps.md) — related
 - [Experiential learning produces higher problem-solving ability than direct instruction in accounting vocational college students](experiential-learning-beats-direct-instruction-problem-solving.md) — related
 - [The integrated group outperformed the conventional group on case-based problem-solving and transfer tasks but not on multiple-choice questions](integrated-better-transfer-not-mcq.md) — related

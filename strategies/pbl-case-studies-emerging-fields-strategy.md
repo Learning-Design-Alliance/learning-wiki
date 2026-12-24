@@ -17,7 +17,7 @@ sources:
 # Use PBL-structured case studies to teach emerging, rapidly changing fields like nanotechnology
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 2 studies (1 review, 1 associational), `q2` · 0 of 2 report an effect size · 3 claims rest on one study
+> **Evidence** · 3 claims (3 for) · 4 studies (2 associational, 1 quant-synthesis, 1 review), `q2`–`q4` · 1 of 4 report an effect size · 2 claims rest on one study
 
 ## Description
 The courses used case studies and problem-based learning as teaching methods, chosen because they focus on "cooperative sharing of ideas as well as healthy discussion and resolution of problematic issues". During case-study modules, students were presented with a selected case to resolve the core issue by critically evaluating researched information, connecting latest developments to current social issues. The authors argue this approach overcomes the weakness of lecture-based modules that quickly become out of date in rapidly changing areas, promoting learning at the cutting edge of the discipline.
@@ -42,7 +42,7 @@ The courses used case studies and problem-based learning as teaching methods, ch
 
 - [By the end of the Engineering Applications of Nanoscience and Nanotechnology course, students reported increased motivation to investigate implications of nanotechnology and to teach others](../claims/nsnt-applications-course-motivation-increase.md) [+W]
 - [Students in the introductory NSNT courses showed no significant decrease from beginning to end of course in plans to engage in nanotechnology-related activities](../claims/nsnt-intro-course-no-motivation-decrease.md) [+W]
-- [Student-centred approaches (problem-based learning, guided inquiry, cooperative learning) outperformed teacher-centred methods in the reviewed studies](../claims/student-centred-methods-outperform-teacher-centred.md) [+W]
+- [Three studies in a 20-article review reported higher achievement with problem-based learning, guided inquiry or cooperative learning than with traditional teaching or control groups](../claims/student-centred-methods-outperform-teacher-centred.md) [+W]
 
 ## Related Patterns
 - [Problem-Based Learning](../patterns/problem-based-learning.md): carries out the whole pattern

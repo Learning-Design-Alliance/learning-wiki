@@ -46,7 +46,6 @@ Review-level tabulation across the 52 included studies comparing curriculum succ
 
 ## Related Claims
 - [Empathy and compassion training curricula for physicians and physicians-in-training improved empathy or compassion on at least one outcome measure in 75% of included studies](empathy-compassion-training-curricula-effective-75-percent.md) — related
-- [SP ratings and blinded third-party rater consensus show moderate-to-strong agreement](sp-tp-rater-agreement-moderate-strong.md) — related
 - [SP assessors detect communication details that examiners neglect, such as interruptions and lack of empathy](sps-detect-communication-details-examiners-neglect.md) — related
 - [Blinded raters scored higher in Communication and Examination skills at post-test than pre-test in standardized patient encounters, in one uncontrolled pre-post study](sp-encounter-skills-significant-improvement.md) — related
 - [Training methods involving actual patient interactions and video recording of interviews with feedback had the highest curriculum success rate (100%)](real-patient-and-video-feedback-methods-highest-success.md) — related

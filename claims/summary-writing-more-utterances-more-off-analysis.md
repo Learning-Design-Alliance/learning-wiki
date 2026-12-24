@@ -45,9 +45,9 @@ Utterance counts from all 10 dyads across two tasks; the discussion attributes m
 
 
 ## Related Claims
-- [Students collaborating on a semiempty concept map engage more in causal explanation and argumentation, while summary-writing dyads engage more in contextualization](semiempty-concept-mapping-more-causal-explanation-argumentation.md) — related
+- [Dyads completing a semiempty concept map talk more in causal explanations, while summary-writing dyads talk more to set context; argumentation is rare in both](semiempty-concept-mapping-more-causal-explanation-argumentation.md) — related
 - [Concept-mapping dyads produce significantly more re-elaborations (corrections and precisions) of partners' ideas, an indicator of collaborative historical reasoning](concept-mapping-more-re-elaboration-causal-relationships.md) — related
-- [Semiempty concept mapping dyads use substantive historical and metahistorical concepts more often than summary-writing dyads](concept-mapping-more-historical-metahistorical-concepts.md) — related
+- [Dyads completing a semiempty concept map use more historical concepts in their talk, and a larger share of metahistorical ones, than dyads writing a summary](concept-mapping-more-historical-metahistorical-concepts.md) — related
 - [Interaction during semiempty concept mapping shows higher transactivity: less elicitation and more externalization and integration than summary writing](concept-mapping-higher-transactivity-integration.md) — related
 - [Teacher-guided whole-class discussions show more contextualization, explanatory questions, and abstract concepts than student dyad discussions](whole-class-more-contextualization-than-dyads.md) — related
 - [Vocational students describe more interaction in a blended English course but also off-task browsing and copied answers on phones](vocational-students-blended-english-more-interaction-off-task-phone-use.md) — related

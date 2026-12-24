@@ -45,7 +45,7 @@ ANOVA and post hoc Bonferroni comparison of mean ventilation rate across the 3 s
 
 
 ## Related Claims
-- [Among health professionals, a high-fidelity active simulator configuration supported improved performance during hands-on training](high-fidelity-active-best-for-experienced-professionals.md) — related
-- [Among students, a medium-fidelity passive simulator configuration was associated with improved ventilation frequency and pressure during hands-on training](medium-fidelity-best-for-novice-students.md) — related
+- [Health professionals on a high-fidelity simulator with real-time feedback came closest to ventilation targets in practice, but not in the final test](high-fidelity-active-best-for-experienced-professionals.md) — related
+- [Students on a medium-fidelity simulator improved their ventilation rate and held target pressure in practice, but the three set-ups did not differ at the final test](medium-fidelity-best-for-novice-students.md) — related
 - [Simulation-based neonatal ventilation training improved theoretical knowledge in both medical students and health professionals in Tanzania](simulation-training-improves-neonatal-ventilation-knowledge.md) — related
 - [Ratings of skill importance, availability and increase did not differ significantly by project role or professional background](no-role-background-differences-skill-ratings.md) — related

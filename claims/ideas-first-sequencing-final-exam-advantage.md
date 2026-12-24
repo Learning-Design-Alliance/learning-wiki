@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Ideas-first course organization raised final exam scores relative to an identical section that interleaved ideas and calculations
-description: Ideas-first course organization raised final exam scores relative to an identical section that interleaved ideas and calculations
+title: "Students in an ideas-first physics section scored higher on the final exam than students in a section by the same instructor that interleaved ideas and calculations"
+description: "Students in an ideas-first physics section scored higher on the final exam than students in a section by the same instructor that interleaved ideas and calculations"
 id: ideas-first-sequencing-final-exam-advantage
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Ideas-first course organization raised final exam scores relative to an identical section that interleaved ideas and calculations
+# Students in an ideas-first physics section scored higher on the final exam than students in a section by the same instructor that interleaved ideas and calculations
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
@@ -28,7 +28,7 @@ sources:
 > **Design limits** · D. J. Webb 2012: groups were assigned but students were analysed as independent (read from the study by two models, 2026-11-17)
 
 ## Subclaims
-`q2 i?` After controlling for FCI pretest, GPA, and prior physics semesters, the treatment section outperformed the matched control section on the final exam with higher than 99% confidence. [→ D. J. Webb 2012](#d-j-webb-2012)
+`q2 i?` After controlling for FCI pretest, GPA, and prior physics semesters, the treatment section outperformed the same instructor's control section on the final exam with higher than 99% confidence. [→ D. J. Webb 2012](#d-j-webb-2012)
 
 ## Evidence
 
@@ -38,7 +38,7 @@ D. J. Webb. (2012). Improving student's problem-solving ability as well as conce
 
 `q2 · i?` · `causal · r2`
 
-Regression comparison of sections I and II, taught by the same instructor with identical homework, discussion, lab, and lecture-question materials, differing only in topic ordering. The treatment coefficient was "β4 = 6 .2 ± 2.3 (p = 0.007)", indicating higher than 99% confidence that treatment students earned higher scores.
+Regression comparison of sections I and II, taught by the same instructor with identical homework, discussion, lab, and lecture-question materials, differing only in topic ordering. The treatment coefficient was "β4 = 6 .2 ± 2.3 (p = 0.007)", on an exam scored out of 160, indicating higher than 99% confidence that treatment students earned higher scores. Students enrolled without knowing how the sections would be taught, but they were not randomly assigned.
 
 > "the coeﬃcient measuring the eﬀect of treatment vs control is β4 = 6 .2 ± 2.3 (p = 0.007)10 so with higher than 99% conﬁdence we would say that students in the treatment group earned higher scores on the complicated problems"
 
@@ -46,6 +46,6 @@ Regression comparison of sections I and II, taught by the same instructor with i
 
 
 ## Related Claims
-- [Introducing physics ideas largely qualitatively for the first six weeks before four weeks of computationally complicated practice raised final-exam scores over a control section organized topic-by-topic](qualitative-first-organization-higher-final-exam-scores.md) — possibly the same claim (merge candidate)
+- [A physics section that met ideas largely qualitatively for six weeks before four weeks of computationally complicated practice scored higher on the final exam than a section taught topic by topic](qualitative-first-organization-higher-final-exam-scores.md) — possibly the same claim (merge candidate)
 - [Ideas-first section outperformed combined control sections on final-exam problems 5-8 with higher than 99.9% confidence](treatment-beats-combined-controls-problems-5-8.md) — a narrower finding that bears on this claim
-- [Final-exam benefit of ideas-first sequencing was concentrated above the lowest FCI pretest tertile](treatment-effect-absent-lowest-fci-tertile.md) — a narrower finding that bears on this claim
+- [The final-exam advantage of an ideas-first physics section was concentrated among students above the lowest concept-pretest tertile](treatment-effect-absent-lowest-fci-tertile.md) — a narrower finding that bears on this claim

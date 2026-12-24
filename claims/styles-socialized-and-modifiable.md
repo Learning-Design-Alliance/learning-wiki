@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Intellectual styles are partly socialized and therefore modifiable to some degree
-description: Intellectual styles are partly socialized and therefore modifiable to some degree
+title: "Sternberg argues that intellectual styles are probably partly socialized and, if so, modifiable to some degree"
+description: "Sternberg argues that intellectual styles are probably partly socialized and, if so, modifiable to some degree"
 id: styles-socialized-and-modifiable
 status: review
 generated:
@@ -21,7 +21,7 @@ sources:
     rigour: "?"
 ---
 
-# Intellectual styles are partly socialized and therefore modifiable to some degree
+# Sternberg argues that intellectual styles are probably partly socialized and, if so, modifiable to some degree
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r?` · `q1`
@@ -29,7 +29,7 @@ sources:
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on an ERIC document (a report, conference paper or thesis). It is kept because 2 design pages cite it; treat it as a lead to check, not an established finding.
 
 ## Subclaims
-`q1 i?` Because styles are partly socialized constructs shaped by culture, gender, age, parenting, and schooling, they are modifiable to at least some degree. [→ Presseisen 1990](#presseisen-1990)
+`q1 i?` Sternberg argues that culture, gender, age, parenting, and schooling are likely to shape styles and that, if styles are even partly socialized, they are modifiable to at least some degree. [→ Presseisen 1990](#presseisen-1990)
 
 ## Evidence
 
@@ -39,7 +39,7 @@ Presseisen, Barbara Z.; Sternberg, Robert J.; Fischer, Kurt W.; Knight, Catharin
 
 `q1 · i? · no source text available to check; the entry prints no effect size` · `theoretical · r?`
 
-Theoretical argument in the development section of Sternberg's chapter, which lists culture, gender, age, parenting style, and kind of schooling as variables affecting style development. The article states styles are "almost certainly modifiable toatleast some degree."
+Theoretical argument in the development section of Sternberg's chapter, which lists culture, gender, age, parenting style, and kind of schooling as variables affecting style development. The chapter reasons that styles, if socialized even in part, are "almost certainly modifiable toatleast some degree," and adds that little is known about how to modify them.
 
 > "If styles are indeed socialized, even in part, then they are almost certainly modifiable toatleast some degree."
 
@@ -50,6 +50,6 @@ Theoretical argument in the development section of Sternberg's chapter, which li
 - [Learning-Style Preferences](../learner-variables/learning-style-preferences.md) — outcome: instruction changes reported style
 
 ## Related Claims
-- [Schools overwhelmingly reward executive styles and confuse style with level of intellect](schools-reward-executive-styles.md) — related
+- [Sternberg argues that schools mostly reward executive styles and confuse style with level of intellect](schools-reward-executive-styles.md) — related
 - [Intellectual style is a way of directing intelligence, not a level of it](style-distinct-from-intelligence-level.md) — related
 - [Feuerstein argues learning through direct, unmediated experience cannot yield meaningful learning or full modifiability](direct-experience-insufficient-for-meaningful-learning.md) — related

@@ -11,16 +11,16 @@ evidence_strength: weak
 newest_evidence: 2018
 sources:
   - id: allensworth-2018
-    resource: "https://consortium.uchicago.edu/page/presentations"
-    title: "Allensworth, E.M., Farrington, C.A., Gordon, M.F., Johnson, D.W., Klein, K., McDaniel, B., & Nagaoka, J. (2018). Supporting social, emotional, & academic development: Research implications for educators. Chicago, IL: University of Chicago Consortium on School Research. https://consortium.uchicago.edu/page/presentations"
+    resource: "https://eric.ed.gov/?id=ED593604"
+    title: "Allensworth, E.M., Farrington, C.A., Gordon, M.F., Johnson, D.W., Klein, K., McDaniel, B., & Nagaoka, J. (2018). Supporting social, emotional, & academic development: Research implications for educators. Chicago, IL: University of Chicago Consortium on School Research. https://eric.ed.gov/?id=ED593604"
     author: "Allensworth, E.M., Farrington, C.A., Gordon, M.F., Johnson, D.W., Klein, K., McDaniel, B., & Nagaoka, J."
     q: 2
     i: "?"
     kind: review
     rigour: "?"
   - id: allensworth-2018-2
-    resource: "https://consortium.uchicago.edu/page/presentations"
-    title: "Allensworth, E.M., Farrington, C.A., Gordon, M.F., Johnson, D.W., Klein, K., McDaniel, B., & Nagaoka, J. (2018). Supporting social, emotional, & academic development: Research implications for educators. Chicago, IL: University of Chicago Consortium on School Research. https://consortium.uchicago.edu/page/presentations"
+    resource: "https://eric.ed.gov/?id=ED593604"
+    title: "Allensworth, E.M., Farrington, C.A., Gordon, M.F., Johnson, D.W., Klein, K., McDaniel, B., & Nagaoka, J. (2018). Supporting social, emotional, & academic development: Research implications for educators. Chicago, IL: University of Chicago Consortium on School Research. https://eric.ed.gov/?id=ED593604"
     author: "Allensworth, E.M., Farrington, C.A., Gordon, M.F., Johnson, D.W., Klein, K., McDaniel, B., & Nagaoka, J."
     q: 2
     i: "?"
@@ -42,7 +42,7 @@ sources:
 
 ### Allensworth 2018
 
-Allensworth, E.M., Farrington, C.A., Gordon, M.F., Johnson, D.W., Klein, K., McDaniel, B., & Nagaoka, J. (2018). Supporting social, emotional, & academic development: Research implications for educators. Chicago, IL: University of Chicago Consortium on School Research. https://consortium.uchicago.edu/page/presentations
+Allensworth, E.M., Farrington, C.A., Gordon, M.F., Johnson, D.W., Klein, K., McDaniel, B., & Nagaoka, J. (2018). Supporting social, emotional, & academic development: Research implications for educators. Chicago, IL: University of Chicago Consortium on School Research. https://eric.ed.gov/?id=ED593604
 
 `q2 · i?` · `review · r?`
 
@@ -52,7 +52,7 @@ The review reports, citing Allensworth & Luppescu (2018) and BERC (2011), that a
 
 ### Allensworth 2018 (2)
 
-Allensworth, E.M., Farrington, C.A., Gordon, M.F., Johnson, D.W., Klein, K., McDaniel, B., & Nagaoka, J. (2018). Supporting social, emotional, & academic development: Research implications for educators. Chicago, IL: University of Chicago Consortium on School Research. https://consortium.uchicago.edu/page/presentations
+Allensworth, E.M., Farrington, C.A., Gordon, M.F., Johnson, D.W., Klein, K., McDaniel, B., & Nagaoka, J. (2018). Supporting social, emotional, & academic development: Research implications for educators. Chicago, IL: University of Chicago Consortium on School Research. https://eric.ed.gov/?id=ED593604
 
 `q2 · i?` · `review · r?`
 
@@ -74,7 +74,7 @@ The review reports national chronic absenteeism prevalence, citing U.S. Departme
 - [Attendance Support students maintained a 3.0 GPA despite low attendance but graduated high school at 71 percent, below the district average, and fewer than half attended college](condensed-eot-attendance-support-below-average-graduation.md) — a narrower finding that bears on this claim
 - [High school GPA is a better predictor of college graduation than standardized test scores, yet districts continue to rely on test-based readiness benchmarks](gpa-better-predictor-than-test-scores.md) — related
 - [Course grades are more predictive than standardized test scores of high school and college success](grades-more-predictive-than-test-scores.md) — related
-- [Ninth grade GPAs are the single most predictive indicator of high school graduation, college enrollment, and degree completion for all English Learner groups](gpa-most-predictive-attainment-english-learners.md) — related
+- [Ninth grade GPA is the best single predictor of high school graduation, college enrollment and degree completion for English Learners, except long-term English Learners with an IEP](gpa-most-predictive-attainment-english-learners.md) — related
 - [Combining GPA or course failure rates with attendance provides the best prediction of high school graduation for most EL groups, while GPA plus test scores best predicts college degree attainment](indicator-combinations-best-prediction-el.md) — related
 - [Selective tutorial class attendance does not appear to be a main factor driving the observed teacher rank changes](selective-attendance-not-driving-teacher-rank-changes.md) — related
 - [Class attendance is a stronger predictor of college grades than any other known factor, per the meta-analysis the article cites](attendance-strongest-predictor-college-grades.md) — related

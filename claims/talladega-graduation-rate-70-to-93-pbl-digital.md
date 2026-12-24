@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.51388/20.500.12265/176"
     title: "Brizard, J.-C. (2023). Breaking with the past: Embracing digital transformation in education. Digital Promise. https://doi.org/10.51388/20.500.12265/176"
     author: Brizard, J.-C.
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 1
@@ -23,11 +23,11 @@ sources:
 # Talladega County Schools' graduation rate rose from just above 70 percent in 2008 to 93 percent after its transition to project-based learning supported by digital technologies
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r1` · `q2`
+> **Evidence** · 1 study · design `r1` · `q1`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` After Talladega County Schools transitioned to PBL pedagogies with integrated digital technologies, its district graduation rate rose from a shade above 70 percent in 2008 to 93 percent, and Winterboro High School reached 100 percent by the end of 2018-19. [→ Brizard 2023](#brizard-2023)
+`q1 i?` After Talladega County Schools transitioned to PBL pedagogies with integrated digital technologies, its district graduation rate rose from a shade above 70 percent in 2008 to 93 percent, and Winterboro High School reached 100 percent by the end of 2018-19. [→ Brizard 2023](#brizard-2023)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Brizard, J.-C. (2023). Breaking with the past: Embracing digital transformation in education. Digital Promise. https://doi.org/10.51388/20.500.12265/176
 
-`q2 · i?` · `design · r1`
+`q1 · i?` · `design · r1`
 
-Case-study profile of Talladega County Schools (about 7,000 learners, 71 percent receiving free and reduced-priced meals) reported in the publication's opening section. The article reports descriptively that "a shade above 70 percent in 2008 now stands at 93 percent"; no test or effect size is printed.
+Case-study profile of Talladega County Schools (about 7,000 learners, 71 percent receiving free and reduced-priced meals) reported in the publication's opening section. The article reports descriptively that "a shade above 70 percent in 2008 now stands at 93 percent"; there is no comparison district, and no test or effect size is printed, so the rise cannot be put down to the change in teaching.
 
 > "Achievement is up since the district transitioned to PBL . The graduation rate that was a shade above 70 percent in 2008 now stands at 93 percent . At Winterboro, that rate was 100 percent by the end of the 2018–19 school year ."
 

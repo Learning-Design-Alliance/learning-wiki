@@ -19,7 +19,7 @@ sources:
 # Catapult Learning's Wraparound Supplemental Educational Services
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 2 claims (2 for) · 2 studies (1 causal, 1 quant-synthesis), `q2`–`q4` · 1 of 2 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 2 studies (1 causal, 1 quant-synthesis), `q2`–`q4` · 2 of 2 report an effect size · 2 claims rest on one study
 
 ## Description
 A Catapult Learning supplemental-education programme that delivers AchieveLiteracy and AchieveMath curricula through structured, low-ratio small-group instruction in literacy and mathematics.

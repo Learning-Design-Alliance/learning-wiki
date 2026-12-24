@@ -50,7 +50,7 @@ Descriptive analysis of posttest essay-test data (five items, 0-4 rubric) from 5
 
 ## Related Claims
 - [Fifth graders taught mathematics through the Treffinger learning model with RME principles showed simultaneously better creative thinking skill and mathematics learning outcome than peers taught through the conventional learning model](treffinger-rme-better-creative-thinking-and-math-outcome-simultaneously.md) — a broader claim this one bears on
-- [Brainstorming instruction improved each creative-thinking skill — fluency, flexibility and originality — on the posttest](brainstorming-improves-fluency-flexibility-originality.md) — related
+- [Tenth graders taught English with brainstorming scored higher than conventionally taught students on fluency, flexibility and originality after instruction](brainstorming-improves-fluency-flexibility-originality.md) — related
 - [Brainstorming instruction raised 10th-grade students' total creative-thinking posttest scores in English relative to conventional teaching](brainstorming-improves-creative-thinking-posttest-english.md) — related
 - [Experimental-group students scored higher on mathematics learning outcome posttest than control-group students (mean 57.94 vs 51.2)](treffinger-rme-higher-math-outcome-posttest.md) — related
 - [Immersive VR instruction produces significantly higher creative thinking disposition than non-VR instruction in 11th-grade chemistry students](vr-raises-creative-thinking-disposition-chemistry.md) — related

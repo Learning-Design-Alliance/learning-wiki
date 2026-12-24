@@ -17,7 +17,7 @@ sources:
 # Craft educational LLM prompts using iterative refinement, role-playing, and constraints with suitable context
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 2 studies (2 design), `q1`–`q2` · 0 of 2 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 2 studies (2 design), `q1` · 0 of 2 report an effect size · 2 claims rest on one study
 
 ## Description
 The article's implementable recipe for educational prompting: "a prompt was crafted based on three pillars: Iterative refinement, role-playing and constraints and suitable context." Iteratively refining prompts, assigning the model a role, and constraining it with suitable context tailors LLM responses to the specific learning needs of each class and student, cultivating critical thinking and personalized learning.

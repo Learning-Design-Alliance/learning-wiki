@@ -48,4 +48,4 @@ Inductive thematic analysis of chatbot prompts and open-ended responses, coded b
 - [AI guilt among secondary students arises from three dimensions: perceived laziness/inauthenticity, fear of judgment, and identity/self-efficacy concerns](three-dimensions-ai-guilt-secondary-students.md) — related
 - [Qualitative themes: efficiency and peer influence drive AI use, while confidence and rule ambiguity shape students' perceptions of dependence](qualitative-themes-ai-writing-motivation-dependence.md) — related
 - [RL-timed GenAI access improves metacognitive accuracy of self-assessment compared with unrestricted access](rl-timed-access-metacognitive-accuracy-vs-always.md) — related
-- [RL-timed GenAI access yields higher objective post-test scores than unrestricted access in higher education students](rl-timed-genai-access-beats-always-allow-posttest.md) — related
+- [University students given RL-timed GenAI access scored higher on an unassisted post-test than students with unrestricted access, but no higher than students with no access](rl-timed-genai-access-beats-always-allow-posttest.md) — related

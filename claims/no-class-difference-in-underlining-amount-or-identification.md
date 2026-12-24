@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The two classes did not differ in the amount of underlining/highlighting or in appropriate identification of the argument while underlining
-description: The two classes did not differ in the amount of underlining/highlighting or in appropriate identification of the argument while underlining
+title: "Students who built a knowledge map and students who did not showed no significant difference in how much they underlined or in identifying the author's argument while underlining"
+description: "Students who built a knowledge map and students who did not showed no significant difference in how much they underlined or in identifying the author's argument while underlining"
 id: no-class-difference-in-underlining-amount-or-identification
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# The two classes did not differ in the amount of underlining/highlighting or in appropriate identification of the argument while underlining
+# Students who built a knowledge map and students who did not showed no significant difference in how much they underlined or in identifying the author's argument while underlining
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
@@ -28,7 +28,7 @@ sources:
 > **Design limits** · Mochizuki 2019: groups were assigned but students were analysed as independent (read from the study by two models, 2026-10-28)
 
 ## Subclaims
-`q2 i?` Mann–Whitney U-tests on underlined/highlighted portions yielded no significant differences between classes. [→ Mochizuki 2019](#mochizuki-2019)
+`q2 i?` Mann–Whitney U-tests on the number of underlined or highlighted portions found no significant differences between the knowledge-mapping class and the class that did not make maps. [→ Mochizuki 2019](#mochizuki-2019)
 `q2 i?` No significant association between classes in appropriately identifying the main statement and grounds while underlining (χ2(1) = 0.009, n.s.). [→ Mochizuki 2019](#mochizuki-2019)
 
 ## Evidence

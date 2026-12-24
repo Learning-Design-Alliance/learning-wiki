@@ -13,7 +13,7 @@ newest_evidence: 2021
 sources:
   - id: haldolaarachchige-2021
     resource: "https://doi.org/10.48550/arXiv.2101.00993"
-    title: "Haldolaarachchige, N., & Hettiarachchilage, K. (2021). A Set of Virtual Experiments of Fluids, Waves, Thermodynamics, Optics, and Modern Physics for Virtual Teaching of Introductory Physics. Preprint. Originally published 2020. [doi:10.48550/arXiv.2101.00993](https://doi.org/10.48550/arXiv.2101.00993)"
+    title: "Haldolaarachchige, N., & Hettiarachchilage, K. (2021). A Set of Virtual Experiments of Fluids, Waves, Thermodynamics, Optics, and Modern Physics for Virtual Teaching of Introductory Physics. Preprint. [doi:10.48550/arXiv.2101.00993](https://doi.org/10.48550/arXiv.2101.00993)"
     author: "Haldolaarachchige, N., & Hettiarachchilage, K."
     q: 1
     i: "?"
@@ -45,7 +45,7 @@ sources:
 
 ### Haldolaarachchige 2021
 
-Haldolaarachchige, N., & Hettiarachchilage, K. (2021). A Set of Virtual Experiments of Fluids, Waves, Thermodynamics, Optics, and Modern Physics for Virtual Teaching of Introductory Physics. Preprint. Originally published 2020. [doi:10.48550/arXiv.2101.00993](https://doi.org/10.48550/arXiv.2101.00993)
+Haldolaarachchige, N., & Hettiarachchilage, K. (2021). A Set of Virtual Experiments of Fluids, Waves, Thermodynamics, Optics, and Modern Physics for Virtual Teaching of Introductory Physics. Preprint. [doi:10.48550/arXiv.2101.00993](https://doi.org/10.48550/arXiv.2101.00993)
 
 `q1 · i?` · `design · r1`
 
@@ -69,4 +69,4 @@ Design statement from the abstract of a virtual lab manual for introductory phys
 
 ## Related Claims
 
-- [Virtual lab delivery produced learning outcomes the authors report as comparable to in-person physical labs](virtual-labs-effective-as-in-person-physics-labs.md) — related
+- [The authors of a virtual electricity and magnetism lab manual say virtual labs worked as well as in-person labs, but print no comparison data](virtual-labs-effective-as-in-person-physics-labs.md) — related

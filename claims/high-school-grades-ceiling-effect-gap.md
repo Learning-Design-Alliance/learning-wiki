@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "High-school grades do not capture the preparation gap: controlling for high-school scores did not eliminate the gap, possibly due to a ceiling effect"
-description: "High-school grades do not capture the preparation gap: controlling for high-school scores did not eliminate the gap, possibly due to a ceiling effect"
+title: "High-school grades did not account for the gender gap in advanced STEM courses, which the authors suggest may reflect a ceiling effect in those grades"
+description: "High-school grades did not account for the gender gap in advanced STEM courses, which the authors suggest may reflect a ceiling effect in those grades"
 id: high-school-grades-ceiling-effect-gap
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# High-school grades do not capture the preparation gap: controlling for high-school scores did not eliminate the gap, possibly due to a ceiling effect
+# High-school grades did not account for the gender gap in advanced STEM courses, which the authors suggest may reflect a ceiling effect in those grades
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q2`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` The authors interpret the null high-school coefficients as a ceiling effect: domain knowledge gaps may exist between gender groups without being reflected in high-school examination grades. [→ Ilana Ram 2025](#ilana-ram-2025)
+`q2 i?` The authors suggest that the null high-school coefficients may reflect a ceiling effect: domain knowledge gaps may exist between gender groups without being reflected in high-school examination grades. [→ Ilana Ram 2025](#ilana-ram-2025)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Ilana Ram, Adam Shwartz, Ido Roll. (2025). Minding the gender gap in advanced ST
 
 `q2 · i?` · `associational · r2`
 
-Authors' interpretation (type e) of the mixed-model covariate results, where high-school math and physics coefficients were not significant once undergraduate performance was included. The article offers no direct measure of the ceiling effect; it is a proposed explanation, noting high-school matriculation grades clustered near the maximum (means 92.66 and 93.49).
+Authors' interpretation (type e) of the mixed-model covariate results, where high-school math and physics coefficients were not significant once undergraduate performance was included. The article offers no direct measure of the ceiling effect; it is a proposed explanation, noting high-school matriculation grades clustered near the maximum (means 92.66 and 93.49). In separate regressions by course, high-school level preparation did predict grades in two of the four courses.
 
 > "Since controlling for high-school scores in the mixed models analysis did not eliminate the gap, it may be that high school grades show a ceiling effect."
 

@@ -19,7 +19,7 @@ sources:
 # CNMCC Breaking Through Construction Apprenticeship Program
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q2` · 1 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 A construction-apprenticeship program that integrates accelerated basic-skills instruction with streamlined curriculum, flexible delivery, industry links, alignment, and intensive support services, run by CNMCC.

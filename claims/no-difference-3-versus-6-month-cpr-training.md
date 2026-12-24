@@ -1,7 +1,7 @@
 ---
 type: claim
-title: No significant performance differences between students trained every 3 months and every 6 months
-description: No significant performance differences between students trained every 3 months and every 6 months
+title: "CPR performance did not differ significantly between students trained every 3 months and every 6 months"
+description: "CPR performance did not differ significantly between students trained every 3 months and every 6 months"
 id: no-difference-3-versus-6-month-cpr-training
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# No significant performance differences between students trained every 3 months and every 6 months
+# CPR performance did not differ significantly between students trained every 3 months and every 6 months
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
@@ -37,7 +37,7 @@ Joyce Kelly Barreto Silva, Thomaz Bittencourt Couto, Andreia Melo Coriolano, Ale
 
 `q3 · i?` · `causal · r2`
 
-Comparison of the randomized groups (23 in the 3-month group, 20 in the 6-month group) in the trial; both groups reached similar medians, e.g. overall performance 98.0 in both, and "no significant difference was found (p=0.257)".
+Comparison of the randomized groups (23 in the 3-month group, 20 in the 6-month group) in the trial; both groups reached similar medians, e.g. overall performance 98.0 in both (p=0.810). Within the 3-month group, overall performance at 3 and 6 months also did not differ significantly (p=0.257).
 
 > "No significant differences were observed in the performance metrics between the groups (p>0.05). Additionally, the overall performance of Group 1 was compared between the 3- and 6-month assessments, and no significant difference was found (p=0.257)."
 

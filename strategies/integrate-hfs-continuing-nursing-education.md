@@ -17,7 +17,7 @@ sources:
 # Integrate high-fidelity simulation into continuing nursing education and professional development programs
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 6 claims (4 for, 2 mixed) · 3 studies (2 quant-synthesis, 1 review), `q3`–`q4` · 2 of 3 report an effect size · 6 claims rest on one study
+> **Evidence** · 6 claims (4 for, 2 mixed) · 5 studies (4 quant-synthesis, 1 review), `q3`–`q4` · 4 of 5 report an effect size · 5 claims rest on one study
 
 ## Description
 The review concludes that HFS training can be used in ongoing training for practising registered nurses, noting it "adds to the literature by showing that HFS training can be utilised in continuing education and professional development for practising registered nurses". HFS uses computer-controlled full-size manikins mimicking realistic clinical scenarios in a safe setting, suited to refreshing skills in high-stakes, infrequent situations. The evidence base is small, so adoption should be accompanied by evaluation.

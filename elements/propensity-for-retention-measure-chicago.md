@@ -39,7 +39,7 @@ A student-level covariate produced by logistic regression on 1987-1988 data with
 ## Claims
 
 - [The propensity-for-retention measure discriminates retained from not-retained students, with first-grade log-odds of retention more than three times greater for actually retained students](../claims/propensity-measure-discriminates-retained-students.md) [+W]
-- [Students who were promoted made larger achievement gains than students with the same propensity for retention who were retained, in almost all grades](../claims/retention-associated-smaller-gains-than-promotion-chicago.md) [+W]
+- [Chicago students who were promoted made larger achievement gains than retained students with a similar propensity for retention, in almost all grades, with third grade the notable exception](../claims/retention-associated-smaller-gains-than-promotion-chicago.md) [+W]
 - [Predictors of retention vary across grades: reading achievement is strongest in lower grades while math increases in importance later, and young-for-grade is the only predictor associated with greater retention probability](../claims/retention-predictors-vary-by-grade.md) [+W]
 - [Students in the top propensity-for-retention category showed higher gains than students not in the top category](../claims/top-retention-propensity-higher-gains.md) [+W]
 

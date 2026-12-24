@@ -51,7 +51,7 @@ Observational comparison in the 2007-08 class: only ~10% of the class attended t
 |---|---|---|---|
 | [MM Casey and S McVitie 2009](https://doi.org/10.48550/arxiv.0911.2733) | q2 · design · r2 | i? | this claim |
 | [Cooper 2010](https://doi.org/10.1080/10790195.2010.10850328) | q2 · associational · r2 | i?; i1 | [Freshmen who visited the tutoring center more than 10 times per quarter had statistically ](high-use-tutoring-center-visits-higher-persistence.md) (supports); [High-use tutoring center visitors had significantly higher cumulative GPA than non-visitor](tutoring-center-visits-higher-cumulative-gpa.md) (supports); [Tutoring center visits showed a delayed significant correlation with cumulative GPA in sub](delayed-correlation-visits-cumulative-gpa.md) (supports); [In one university's records, minority students visit a drop-in tutoring center more often ](minority-students-more-tutoring-visits-lower-gpas.md) (qualifies) |
-| [Andy Gray 2026](https://doi.org/10.48550/arxiv.2609.21600) | q2 · associational · r1 | i? | [Undergraduate computing students report help-seeking avoidance and anxiety, with 62.5% som](students-avoid-help-seeking-despite-need.md) (qualifies) |
+| [Andy Gray 2026](https://doi.org/10.48550/arxiv.2609.21600) | q2 · associational · r1 | i? | [In a survey of 15 undergraduate computing students, most said they sometimes avoid asking for help even when they need it, and most reported anxiety when they do not understand a topic](students-avoid-help-seeking-despite-need.md) (qualifies) |
 <!-- synthesis:end -->
 
 ## Discussion
@@ -60,9 +60,9 @@ Observational comparison in the 2007-08 class: only ~10% of the class attended t
 ## Related Claims
 
 - [Support measures introduced in 2007-08 raised the level 1 physics passrate by approximately 8%](learning-support-raises-level1-physics-passrate.md) — related
-- [For material students have prior knowledge of (work-energy theorem), tutorial effectiveness depends significantly on teaching quality, with the ideal Socratic implementation best](instructor-quality-matters-with-prior-knowledge.md) — related
+- [On a topic students had already met (work-energy theorem), groups led by a highly skilled Socratic teaching assistant scored higher than most other tutorial versions; on a new topic (momentum) the versions did not differ](instructor-quality-matters-with-prior-knowledge.md) — related
 - [Seeking tutoring and attending supplemental instruction sessions are associated with significantly higher academic engagement](tutoring-si-attendance-engage-stem-students.md)
-- [Online students' learning needs centre on course support and communication with tutors and other students](online-students-learning-needs-support-communication.md) — related
+- [Twenty online undergraduates named course support and communication with tutors and other students as their main learning needs when starting a new course](online-students-learning-needs-support-communication.md) — related
 - [Tutoring center visits usually showed no significant difference in individual course performance, and sometimes tutored students performed worse](tutoring-visits-no-course-grade-advantage.md) — reports the opposite
 - [Avoiding tobacco, alcohol, and khat use during university is associated with better academic performance](substance-avoidance-associated-better-performance.md) — related
 - [Higher tutorial attendance was associated with higher numbers of honors grades on the online long case examination](attendance-associated-with-honors-grades.md) — related

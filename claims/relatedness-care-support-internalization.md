@@ -12,8 +12,8 @@ newest_evidence: 2017
 source_checked: 2026-11-05
 sources:
   - id: jennifer-d-moss-2017
-    resource: "https://www.invitationaleducation.net/journal-of-invitational-theory-and-practice/"
-    title: "Jennifer D. Moss. (2017). Inviting Autonomy: Common Roots and Beliefs of Self-determination Theory and Invitational Education Theory. Journal of Invitational Theory and Practice. https://www.invitationaleducation.net/journal-of-invitational-theory-and-practice/"
+    resource: "https://eric.ed.gov/?id=EJ1251923"
+    title: "Jennifer D. Moss. (2017). Inviting Autonomy: Common Roots and Beliefs of Self-determination Theory and Invitational Education Theory. Journal of Invitational Theory and Practice. https://eric.ed.gov/?id=EJ1251923"
     author: Jennifer D. Moss
     q: 1
     i: "?"
@@ -35,7 +35,7 @@ sources:
 
 ### Jennifer D. Moss 2017
 
-Jennifer D. Moss. (2017). Inviting Autonomy: Common Roots and Beliefs of Self-determination Theory and Invitational Education Theory. Journal of Invitational Theory and Practice. https://www.invitationaleducation.net/journal-of-invitational-theory-and-practice/
+Jennifer D. Moss. (2017). Inviting Autonomy: Common Roots and Beliefs of Self-determination Theory and Invitational Education Theory. Journal of Invitational Theory and Practice. https://eric.ed.gov/?id=EJ1251923
 
 `q1 · i?` · `theoretical · r2`
 
@@ -57,7 +57,7 @@ The article's relatedness section links IE's care element to SDT's relatedness n
 - [In agentic AI-supported online learning, perceived autonomy, competence, and relatedness are each positively associated with learning motivation](sdt-needs-positive-learning-motivation-agentic-ai.md) — related
 - [School-side support (teacher, instructional, and institutional provision) is associated with learners' motivation, engagement, and need satisfaction](school-side-support-genai-engagement.md) — related
 - [Qualitative studies depict teachers as emotional socialisers whose modelling, warmth, and structure are perceived to foster students' SEC and classroom engagement](qualitative-teacher-emotional-socialiser-perceptions.md) — related
-- [Perceived individual and class-directed autonomy support positively predict students' intrinsic motivation, effort, and persistence](autonomy-support-predicts-intrinsic-motivation-effort-persistence.md) — related
+- [Students who perceive more choice, and more acceptance of their own frustration, from their teacher report higher intrinsic motivation, effort and persistence](autonomy-support-predicts-intrinsic-motivation-effort-persistence.md) — related
 - [Student‐perceived need support is positively associated with students' autonomous motivation at both the student and class levels](student-perceived-need-support-autonomous-motivation.md) — related
 - [Spaced education students felt their needs regarding communication with the teacher were fulfilled significantly better](spaced-education-better-teacher-communication-rating.md) — a narrower finding that bears on this claim
 - [Internalization of an activity occurs when it fulfills competence, autonomy, and relatedness needs](sdt-basic-needs-internalization.md) — a broader claim this one bears on

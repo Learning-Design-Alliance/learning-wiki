@@ -46,7 +46,7 @@ Wilcoxon signed-rank tests in the same study showed "a decrease in the mean non-
 
 ## Related Claims
 - [Experts outperform intermediates on mean non-zero force, maximum impulse and force volume in robotic suturing](experts-better-than-intermediates-force-parameters.md) — related
-- [Force-based parameters distinguish novices, intermediates and experts on a robotic suturing task, establishing construct validity](force-parameters-distinguish-robotic-surgery-experience-groups.md) — related
+- [On a robotic suturing task, completion time, mean force, maximum impulse and force volume differed between novices, intermediates and experts, supporting their use in assessing tissue handling](force-parameters-distinguish-robotic-surgery-experience-groups.md) — related
 - [Linear regression shows robotic surgery experience predicts task time clearly and force parameters partially across trials](regression-experience-predicts-robotic-suturing-performance.md) — related
 - [All three experience groups complete the robotic suturing task faster by the sixth trial](robotic-suturing-completion-time-learning-curve.md) — related
 - [Sensor-based force measurement discriminates skill levels, with experts suturing faster and with lower applied force than novices](force-sensing-discriminates-surgical-skill.md) — related

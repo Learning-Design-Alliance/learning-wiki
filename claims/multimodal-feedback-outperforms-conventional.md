@@ -45,7 +45,7 @@ The review reports a randomised study of 60 robotic novices allocated to CESIR m
 
 
 ## Related Claims
-- [Feedback during distance simulation improved performance, while one at-home robotic surgery practice program showed no improvement](feedback-benefits-at-home-practice-null.md) — related
+- [In a review of distance simulation, five trials found feedback more effective than no feedback, while trials of at-home practice gave mixed results](feedback-benefits-at-home-practice-null.md) — related
 - [Adjunctive VR classroom training produces higher validated robotic skills scores than self-directed simulator learning alone in novice trainees](vr-classroom-training-higher-rosats-novices.md) — related
 - [Pre-training educational video review improved simulator scores and shortened the learning curve but temporarily increased completion time](video-review-improves-scores-plateau-earlier.md) — related
 - [Evidence for technology-enhanced basic robotic skills training is concentrated at Kirkpatrick level 2, with no studies reporting transfer to operative behaviour or patient outcomes](kirkpatrick-level2-only-evidence-base.md) — a broader claim this one bears on

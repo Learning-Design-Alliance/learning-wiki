@@ -43,7 +43,7 @@ The authors recommend pairing strategic mindset interventions with explicit inst
 
 ## Claims
 
-- [Field experiment: strategic mindset intervention benefited academically prepared students' strategy use, with no significant benefit detected for average or lower-performing students](../claims/strategic-mindset-field-intervention-moderated-by-preparedness.md) [+W]
+- [Field experiment: strategic mindset intervention increased academically prepared students' reported use of effective learning strategies, with no significant benefit detected for average or lower-performing students](../claims/strategic-mindset-field-intervention-moderated-by-preparedness.md) [+W]
 - [Online strategic mindset intervention increases intentions to use effective learning strategies in college students](../claims/strategic-mindset-intervention-increases-strategy-intentions.md) [+W]
 
 ## Related Strategies

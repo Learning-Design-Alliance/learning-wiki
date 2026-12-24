@@ -45,5 +45,5 @@ Multivariate analysis in the same study; the article prints an adjusted odds rat
 
 
 ## Related Claims
-- [Mean intubation time fell from 149.81±108 sec before to 51±96 sec after the simulation session in one uncontrolled pre-post study (p<0.001)](simulation-reduces-vl-intubation-time.md) — related
-- [The mean number of attempts for successful intubation decreased from 3.81 before simulation training to 1.84 after the session (p<0.001), in one group with no comparison group](simulation-reduces-intubation-attempts.md) — related
+- [Mean videolaryngoscope intubation time on a simulator fell from 149.81±108 sec before to 51±96 sec after a simulation session in one uncontrolled pre-post study (p<0.001)](simulation-reduces-vl-intubation-time.md) — related
+- [The mean number of attempts for successful intubation on a simulator was 3.81 before simulation training and 1.84 after the session (p<0.001), in one group with no comparison group](simulation-reduces-intubation-attempts.md) — related

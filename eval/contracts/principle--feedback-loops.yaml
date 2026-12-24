@@ -250,7 +250,7 @@ actions:
         - near-transfer
         - general-achievement
     - claim: enacted-feedback-higher-uptake-than-directed-self-directed
-      marker: +M
+      marker: +W
       anchor: Default design, while the relationship is untested
       contrast: causal
       scope:

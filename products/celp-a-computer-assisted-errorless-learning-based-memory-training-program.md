@@ -23,7 +23,7 @@ A touch-screen memory-training programme developed by Lee Grace et al. that comb
 - **CELP: a computer-assisted errorless learning-based memory training program for early Alzheimer's disease**: CELP is an individualized, touch-screen computer-delivered memory training program for Chinese older adults with early Alzheimer's disease, delivered by occupational therapists in 12 thirty-minute sessions over about six weeks. It combines errorless learning with spaced retrieval and vanishing cues, and its "content and structure" mirror the therapist-led version "except for the mode of delivery." Training uses culturally relevant daily-life content such as Dim Sum categorization and community-living scenarios, with immediate positive feedback and simple-to-complex gradation. (Lee Grace Y et al. (2013))
 
 ### Claims
-- [Computer-assisted errorless learning memory training produced significant within-group improvements in general cognition, dementia rating, and prospective memory in patients with early Alzheimer's disease](../claims/celp-within-group-cognitive-gains-early-alzheimers.md) [+M]
+- [Patients with early Alzheimer's disease scored higher on two general cognitive tests after computer-assisted errorless learning memory training, but their gains did not differ significantly from a waiting-list group's](../claims/celp-within-group-cognitive-gains-early-alzheimers.md) [+M]
 
 ## Related Products and Programmes
 -

@@ -13,7 +13,7 @@ generated:
 # Social Learning
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 34 claims (21 for, 11 mixed, 2 against) · 32 studies (9 causal, 8 qualitative, 5 quant-synthesis, 4 review, 3 associational, 2 theoretical, 1 design), `q1`–`q4` · 5 of 32 report an effect size · 32 claims rest on one study
+> **Evidence** · 35 claims (21 for, 11 mixed, 3 against) · 33 studies (10 causal, 8 qualitative, 5 quant-synthesis, 4 review, 3 associational, 2 theoretical, 1 design), `q1`–`q4` · 6 of 33 report an effect size · 33 claims rest on one study
 
 ## Description
 Social learning is the element in which interaction with peers, models, or communities is treated as a direct source of learning.
@@ -45,7 +45,7 @@ Social learning is the element in which interaction with peers, models, or commu
 - [Students preferred robot-assisted storytelling and some students treated the robot as a more equal communication partner than the instructor](../claims/students-prefer-and-trust-robot-storytelling-partner.md) [~W]
 - [mCSCL benefits learning achievement, learning attitude, and peer interaction, with the largest effect on achievement](../claims/mcscl-benefits-three-outcome-types.md) [+W]
 - [DLGs help overcome stereotypes and cultural barriers, including prejudices about Roma people, Muslim immigrant women, and learners without basic education](../claims/dlg-overcome-stereotypes-cultural-barriers.md) [+W]
-- [Social presence influences how social interaction unfolds in online group learning, which in turn affects learning outcomes](../claims/social-presence-shapes-online-group-interaction-and-outcomes.md) [~W]
+- [Social presence is held to shape how social interaction unfolds in online group learning, and through it learning outcomes](../claims/social-presence-shapes-online-group-interaction-and-outcomes.md) [~W]
 - [Positive image reward prediction errors during gambling or observed gambling selectively enhance memory in both experiential and observational learning](../claims/positive-image-rpe-enhances-memory-gambling.md) [~W]
 - [Participants perceived the observational task as social learning: 93% reported attending to the observed peer and rated them as similar, reliable and believable](../claims/social-manipulation-credibility-check.md) [+W]
 - [Contrary to similar research, an asocial robot produced higher learning gains than a more social robot in a tutoring study](../claims/asocial-robot-higher-learning-gains.md) [-W]
@@ -58,6 +58,7 @@ Social learning is the element in which interaction with peers, models, or commu
 - [No significant difference in interest between male and female students taught electrochemistry with Round-robin](../claims/round-robin-electrochemistry-interest-no-gender-difference.md) [~W]
 - [Teamwork communication pedagogy through electronic networking sites increased student interest in learning](../claims/teamwork-electronic-networking-increased-interest.md) [+W]
 - [Both Dutch and Finnish pupils felt they had learned about the other culture and found interacting with pupils of a different cultural background interesting](../claims/tila-intercultural-gains-both-groups.md) [+W]
+- [For pupils eligible for free school meals, Youth United uniformed groups in school showed no evidence of benefit for attainment, self-confidence or teamwork](../claims/youth-united-fsm-subgroup-no-positive-impact.md) [-W]
 
 ## The evidence by question
 - *Does structured cooperative group work raise achievement more than individualistic, competitive or traditional whole-class instruction?* [Cooperative Learning Improves Achievement](../claims/cooperative-learning-improves-achievement.md) [+S]

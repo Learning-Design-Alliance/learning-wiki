@@ -61,5 +61,5 @@ Descriptive adherence results by arm: in the at-home group "28.3% completed less
 
 ## Related Claims
 - [Ten hours of visual speed of processing training produced significant small-to-medium improvements on the UFOV primary outcome versus an attention control group in middle-aged and older adults](cl-ufov-improvement-vsp-training.md) — related
-- [Cited studies report home microsurgical training produced outcomes similar to laboratory-microscope training](home-microsurgery-training-similar-outcomes-cited.md) — related
+- [A cited trial reports similar outcomes from home and laboratory-microscope microsurgical training, and another cited study found no significant difference between unstructured home practice and structured learning](home-microsurgery-training-similar-outcomes-cited.md) — related
 - [Booster training enlarged UFOV gains but produced no additional benefit on any secondary outcome](cl-vsp-booster-ufov-only.md) — related

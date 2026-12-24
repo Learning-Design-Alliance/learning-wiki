@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The Binet-Simon scale accurately graded fairly minute individual differences in mental ability within same-age groups, as validated against teacher and principal judgments
-description: The Binet-Simon scale accurately graded fairly minute individual differences in mental ability within same-age groups, as validated against teacher and principal judgments
+title: "In 194 children under twelve, average Binet-Simon results fell in step with teachers' ratings from very bright to very dull"
+description: "In 194 children under twelve, average Binet-Simon results fell in step with teachers' ratings from very bright to very dull"
 id: binet-simon-grades-individual-differences
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-10-24
 evidence_strength: moderate
 newest_evidence: 1914
-source_checked: 2026-12-05
 recheck_by: 1917
 sources:
   - id: carl-c-brigham-1914
@@ -30,11 +29,11 @@ sources:
     rigour: 1
 ---
 
-# The Binet-Simon scale accurately graded fairly minute individual differences in mental ability within same-age groups, as validated against teacher and principal judgments
+# In 194 children under twelve, average Binet-Simon results fell in step with teachers' ratings from very bright to very dull
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · associational `r1` · `q2`
-> **Currency** · newest study 1914 · checked against its sources 2026-12-05 (automated, 2 of 2 entries) · not reviewed by a person · **overdue for a recheck since 1917**: tool and model accuracy changes quickly
+> **Currency** · newest study 1914 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 1917**: tool and model accuracy changes quickly
 
 ## Subclaims
 `q2 i?` Average age differences (mental minus chronological age) fell steadily across the five teacher-judgment groups, from +.91 for very bright through +.03, −.47 and −.94 to −1.8 for very dull. [→ Carl C. Brigham 1914](#carl-c-brigham-1914)
@@ -48,7 +47,7 @@ Carl C. Brigham. (1914). An Experimental Critique of the Binet-Simon Scale. The 
 
 `q2 · i?` · `associational · r1`
 
-194 cases under twelve, judged by teachers into five groups (very bright to very dull) and checked against the principal's ratings; Table IV prints average age differences from +.91 (very bright, 17 cases) to −1.8 (very dull, 9 cases), supporting that the scale "measured and accurately graded fairly minute individual differences."
+194 cases under twelve, judged by teachers into five groups (very bright to very dull) and checked against the principal's ratings; Table IV prints average age differences from +.91 (very bright, 17 cases) to −1.8 (very dull, 9 cases); groups mixed ages, and individual scores overlapped between groups, from which the author concludes that the scale "measured and accurately graded fairly minute individual differences."
 
 > "From these results the conclusion is safe that in the long run the Binet-Simon scale measured and accurately graded fairly minute individual differences in mental ability."
 

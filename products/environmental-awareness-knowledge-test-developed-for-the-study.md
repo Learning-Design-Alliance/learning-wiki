@@ -13,7 +13,7 @@ generated:
 # Environmental awareness knowledge test developed for the study
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 3 claims (3 for) · 2 studies (2 causal), `q2` · 0 of 2 report an effect size · 3 claims rest on one study
+> **Evidence** · 3 claims (3 for) · 2 studies (2 causal), `q1`–`q2` · 0 of 2 report an effect size · 3 claims rest on one study
 
 ## Description
 A 50-item multiple-choice achievement test developed by Gökhan Baş to measure Turkish seventh graders' environmental-awareness knowledge aligned with the elementary science and technology curriculum.
@@ -24,7 +24,7 @@ A 50-item multiple-choice achievement test developed by Gökhan Baş to measure 
 
 ### Claims
 - [Seventh graders taught environmental topics with a Multiple Intelligences strategy gained higher environmental awareness knowledge scores than peers taught by traditional methods](../claims/mi-strategy-higher-environmental-awareness-knowledge.md) [+M]
-- [Participation in the A-BASE-DE-PROS service-learning project increased students' knowledge of the SDGs, which before participation was around 50%](../claims/aps-sdg-knowledge-increase-abase-de-pros.md) [+M]
+- [Students' knowledge of the SDGs, around 50% beforehand, was higher after taking part in the A-BASE-DE-PROS service-learning project](../claims/aps-sdg-knowledge-increase-abase-de-pros.md) [+W]
 - [The final questionnaire indicated changes in student habits and behaviours producing small savings of water and electricity, and high motivation with the activities](../claims/habit-change-and-motivation-abase-de-pros.md) [+M]
 
 ## Related Products and Programmes

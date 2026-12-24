@@ -46,5 +46,5 @@ Multi-level random-effects meta-analysis of 371 skills effect sizes from 153 stu
 
 ## Related Claims
 - [Professional development for in-service teachers produces large gains in teachers' knowledge about inclusive education (g = 0.93)](pd-large-effect-teacher-inclusive-knowledge.md) — related
-- [Active learning opportunities in professional development moderate gains in teachers' skills, with alternating input-praxis design far outperforming blocked design for teaching-method use](active-learning-moderates-skill-gains.md) — related
+- [In professional development for inclusive education, more active learning went with larger gains in teachers' skills, and alternating input and practice beat blocked sessions](active-learning-moderates-skill-gains.md) — related
 - [Teacher coaching programs improve teachers' instructional practice by a pooled 0.49 SD across 43 causal studies](coaching-pooled-instruction-effect-0-49-sd.md) — related

@@ -48,4 +48,4 @@ Results of a year-long school-level randomized study of 42 pre-k teachers and 44
 ## Related Claims
 - [At baseline, business-as-usual children scored significantly higher than Plus and Basic children on pre-test number sense and operations](mtp-ms-baseline-pretest-differences.md) — related
 - [Basic and Plus teachers showed fairly high and statistically similar adherence to the MTP-M/S curricula](mtp-ms-teacher-adherence-fidelity.md) — related
-- [Students receiving Enhanced Anchored Instruction outscored business-as-usual counterparts on the curriculum-based Fractions Computation test](eai-fractions-computation-posttest-advantage.md) — related
+- [Middle school students with maths disabilities in schools assigned to Enhanced Anchored Instruction outscored business-as-usual students on a researcher-made fractions computation test](eai-fractions-computation-posttest-advantage.md) — related

@@ -22,7 +22,7 @@ sources:
 # Self-Assessment
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 79 claims (17 for, 43 mixed, 19 against) · 67 studies (33 causal, 15 associational, 8 review, 5 theoretical, 3 quant-synthesis, 2 design, 1 qualitative), `q1`–`q4` · 21 of 67 report an effect size · 75 claims rest on one study
+> **Evidence** · 79 claims (17 for, 43 mixed, 19 against) · 71 studies (37 causal, 15 associational, 8 review, 5 theoretical, 3 quant-synthesis, 2 design, 1 qualitative), `q1`–`q4` · 22 of 71 report an effect size · 74 claims rest on one study
 
 ## Description
 Self-assessment is the element in which learners judge their own work, understanding, or progress against explicit criteria. It is useful when the goal is not only better immediate performance, but stronger self-monitoring and more accurate judgments about what to improve next.
@@ -54,7 +54,7 @@ Self-assessment is the element in which learners judge their own work, understan
 - [Prior Knowledge Needed For Accurate Self Assessment](../claims/prior-knowledge-needed-for-accurate-self-assessment.md) [+W]
 - [Self Assessment Improves Self Regulated Learning](../claims/self-assessment-improves-self-regulated-learning.md) [+M]
 - [Students reported increased personal responsibility and described the reflective self-assessment process as confidence-building during their transition to university](../claims/reflection-builds-responsibility-and-confidence-transition.md) [+W] — attached 2026-10-11 from Pedlow et al. (2026), which proposed "GenAI-focused reflective self-assessment instrument for commencing university students".
-- [In one 2×2 experiment with 120 undergraduates, an Assessment-Performance Calibration Activity (APCA) gave the most accurate self-assessment and least overconfidence, and adding a feedback-literacy script did not improve calibration further](../claims/apca-improves-self-assessment-accuracy-overconfidence.md) [+W] — attached 2026-10-11 from Dai (2026), which proposed "APCA Assessment-Performance Calibration Activity"; tests this page's relationship.
+- [In one 2×2 experiment with 120 undergraduates, the group given only an Assessment-Performance Calibration Activity (APCA) had the lowest self-assessment error and overconfidence, but the group given APCA plus a feedback-literacy script did no better than ordinary AI use](../claims/apca-improves-self-assessment-accuracy-overconfidence.md) [+W] — attached 2026-10-11 from Dai (2026), which proposed "APCA Assessment-Performance Calibration Activity"; tests this page's relationship.
 - [Guided reflection embedded in self-assessment supports commencing students to engage responsibly and confidently with GenAI while maintaining academic integrity](../claims/guided-reflection-self-assessment-responsible-genai-engagement.md) [+W]
 - [A theoretical article, citing two simulation studies, reports that novice clinical learners overestimated their performance and that their confidence exceeded their accuracy](../claims/novice-metacognitive-calibration-deficits.md) [-W]
 - [Workflow condition is associated with students' self-assessment confidence](../claims/workflow-condition-self-assessment-confidence-effect.md) [~W]
@@ -67,7 +67,7 @@ Self-assessment is the element in which learners judge their own work, understan
 - [Calibration (judgment accuracy) measures such as the Goodman-Kruskall gamma coefficient and signal detection theory's d' can be empirically compared, and calibration may vary across knowledge domains](../claims/calibration-measures-gamma-versus-dprime-compared.md) [~W]
 - [Correctness Confidence did not significantly predict recall accuracy, contrary to the authors' hypothesis](../claims/correctness-confidence-did-not-predict-recall.md) [-W]
 - [Generating examples produces overconfident judgments of learning, especially for principles and procedures](../claims/example-generation-overconfidence-judgment-bias.md) [-W]
-- [The Monitoring Exercise protected against overconfidence in the second exam score prediction but showed no significant effect on exam scores](../claims/monitoring-exercise-reduced-overconfidence-only.md) [~W]
+- [The Monitoring Exercise had no significant main effect on the accuracy of exam score predictions or on exam scores, although only the group without any intervention was reliably overconfident near the exam](../claims/monitoring-exercise-reduced-overconfidence-only.md) [~W]
 - [Paired flashcard learners show more accurate immediate metacognitive calibration than individual learners, who overestimate by roughly 20%](../claims/paired-flashcards-improve-immediate-metacognitive-calibration.md) [+W]
 - [Learners are substantially overconfident when evaluating the quality of their self-generated examples](../claims/overconfidence-evaluating-self-generated-examples.md) [-W]
 - [Response-time effects are limited to slower responding in the JOL condition during the first two training blocks](../claims/jol-slower-early-training-response-times.md) [~W]
@@ -114,10 +114,10 @@ Self-assessment is the element in which learners judge their own work, understan
 - [Situation-model-approach interventions show a medium-sized positive effect on metacomprehension accuracy and a small direct effect on comprehension](../claims/situation-model-interventions-metacomprehension-effect.md) [~W]
 - [In the CRT experiment, confidence appraisals predicted solving accuracy more strongly than goal-driven effort appraisals](../claims/confidence-predicts-accuracy-better-than-goal-driven-effort-crt.md) [~W]
 - [Oral explaining yields more accurate meta-comprehension judgments than written explaining and retrieval practice](../claims/oral-explaining-improves-meta-comprehension-accuracy.md) [~W]
-- [Students feel quite confident about their monitoring and regulation judgments even before self-scoring](../claims/students-confident-judgments-before-self-scoring.md) [~W]
+- [Primary school students feel quite confident that their monitoring and regulation judgments are accurate even before self-scoring](../claims/students-confident-judgments-before-self-scoring.md) [~W]
 - [Confidence bias is not linked to course grades or task accuracy, but lower confidence bias is associated with more left inferior frontal gyrus activity during error evaluation](../claims/confidence-bias-left-ifg-activity-not-grades.md) [~W]
 - [Law students overestimated their writing performance when self-assessing against the formal rubric](../claims/law-students-overestimate-rubric-self-assessment.md) [-W]
-- [High-affordance feedback tools supported accurate self-assessment while low-affordance tools hindered self-reflection](../claims/feedback-affordance-self-assessment.md) [~W]
+- [In a university ESL writing study, high-affordance feedback tools such as clear grammar corrections went with accurate self-assessment, while low-affordance tools often hindered self-reflection](../claims/feedback-affordance-self-assessment.md) [~W]
 - [Students tend to overestimate their clinical judgment ability relative to evaluator-assessed scores](../claims/students-overestimate-clinical-judgment.md) [-W]
 - [Doctors' self-ratings of understanding overestimate their actual ability to define and use accuracy measures](../claims/self-rated-understanding-overestimates-ability.md) [-W]
 - [Introducing regular formative self-assessment significantly improves EFL learners' self-efficacy in a quasi-experimental institute setting](../claims/self-assessment-improves-efl-self-efficacy.md) [+M] — attached 2026-11-01 from Sasan Baleghizadeh et al. (2013), which proposed "Ten-item self-assessment questionnaire adapted from Blanche and Merino (1989)"; tests this page's relationship.
@@ -125,10 +125,10 @@ Self-assessment is the element in which learners judge their own work, understan
 - [Neither metacognitive support (performance threshold or self-assessment) enhanced learning outcomes](../claims/metacognitive-supports-no-effect-istart.md) [-W] — attached 2026-11-02 from McCarthy et al. (2017), which proposed "Self-assessment metacognitive support feature".
 - [In Study 1 the treatment group's self-assessed meeting-deadlines skill decreased while the control group's increased, suggesting calibration of overconfidence](../claims/meeting-deadlines-self-assessment-calibration.md) [~W]
 - [Curriculum graduates rated their expected performance worse than Master graduates while rating case difficulty similarly](../claims/self-assessment-performance-difference.md) [~W]
-- [Self-reported confidence and familiarity with screening tools did not reliably translate into accurate sepsis determination](../claims/confidence-competence-gap-sepsis-recognition.md) [-W]
+- [Most pre-hospital practitioners said they were confident in recognising sepsis, but only a third correctly judged that a patient without sepsis did not have it](../claims/confidence-competence-gap-sepsis-recognition.md) [-W]
 - [Less surgical experience is associated with overestimation of abilities](../claims/less-experience-overestimation.md) [-W]
 - [With a more typical quiz problem, even minimal scaffolding (notes and textbook) supported reasonable self-diagnosis, unlike with the earlier extremely difficult problem](../claims/easier-quiz-problem-minimal-scaffold-self-diagnosis.md) [~W] — attached 2026-11-17 from E. Yerushalmi et al. (2009), which proposed "Self-diagnosis task with varied scaffolding supports in introductory physics".
-- [Self-assessment checklist treatment significantly improves Iranian EFL learners' writing post-test performance compared with a no-feedback control group](../claims/self-assessment-checklist-improves-efl-writing-posttest.md) [+W] — attached 2026-12-01 from Javaherbakhsh (2010), which proposed "Five-aspect writing self-assessment checklist rated on a five-point Likert scale"; tests this page's relationship.
+- [Iranian EFL learners who assessed their own writing with a checklist and received the teacher's written comments on it scored higher on a writing post-test than learners who received no feedback](../claims/self-assessment-checklist-improves-efl-writing-posttest.md) [+W] — attached 2026-12-01 from Javaherbakhsh (2010), which proposed "Five-aspect writing self-assessment checklist rated on a five-point Likert scale"; tests this page's relationship.
 
 ## The evidence by question
 

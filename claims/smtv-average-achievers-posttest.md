@@ -50,4 +50,4 @@ Subgroup analysis of the same experiment: eight average achievers per group (45 
 - [Low achievers taught with the structural method significantly outscored low achievers taught with the definitional method on the posttest](smtv-low-achievers-posttest.md) — related
 - [Students taught with the structural method retained vocabulary significantly better than students taught with the definitional method on the retention test](smtv-better-retention-test.md) — related
 - [Average and low achievers taught with the structural method outperformed their counterparts taught with the contextual method on the posttest](structural-method-better-average-low-achievers-posttest.md) — related
-- [Students taught with the structural method of vocabulary teaching scored significantly higher than students taught with the contextual method on the posttest](structural-method-outperforms-contextual-posttest-vocabulary.md) — related
+- [Average and low achievers scored higher on a vocabulary posttest with the structural method, while high achievers scored higher with the contextual method](structural-method-outperforms-contextual-posttest-vocabulary.md) — related

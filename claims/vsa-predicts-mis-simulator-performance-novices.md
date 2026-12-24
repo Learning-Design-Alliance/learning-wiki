@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Visuo-spatial ability impacts operative simulator performance in minimally invasive surgery, mainly in inexperienced novices
-description: Visuo-spatial ability impacts operative simulator performance in minimally invasive surgery, mainly in inexperienced novices
+title: "In a systematic review, visuo-spatial ability was related to performance on minimally invasive surgery simulators, mainly among inexperienced novices"
+description: "In a systematic review, visuo-spatial ability was related to performance on minimally invasive surgery simulators, mainly among inexperienced novices"
 id: vsa-predicts-mis-simulator-performance-novices
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-11-01
 evidence_strength: moderate
 newest_evidence: 2018
-source_checked: 2026-12-22
 sources:
   - id: vajsbaher-tina-2018
     resource: "https://doi.org/10.1186/s12893-018-0416-1"
@@ -21,15 +20,15 @@ sources:
     rigour: 3
 ---
 
-# Visuo-spatial ability impacts operative simulator performance in minimally invasive surgery, mainly in inexperienced novices
+# In a systematic review, visuo-spatial ability was related to performance on minimally invasive surgery simulators, mainly among inexperienced novices
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r3` · `q2`
-> **Currency** · newest study 2018 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The review states that all studies it included on visuo-spatial ability and MIS performance found VSA to have an impact on operative simulator performance, although its own table of included studies records one (Groenier et al., 2015) that found no relationship between visuo-spatial ability and performance. [→ Vajsbaher Tina 2018](#vajsbaher-tina-2018)
-`q2 i?` Novices with stronger visuo-spatial or mental rotation ability acquire MIS technical skills at a faster rate, but the advantage diminishes with simulator practice. [→ Vajsbaher Tina 2018](#vajsbaher-tina-2018)
+`q2 i?` The review concludes that novices with stronger visuo-spatial or mental rotation ability acquire MIS technical skills faster, while some included studies found that simulator practice outweighed the advantage. [→ Vajsbaher Tina 2018](#vajsbaher-tina-2018)
 
 ## Evidence
 
@@ -53,7 +52,7 @@ Systematic review synthesis of 22 correlational and 4 comparative studies (26 in
 
 - [Increased image rotation and suboptimal camera and monitor angles degrade MIS performance](image-rotation-camera-angle-degrade-mis-performance.md)
 - [Mental rotation ability shows a specific, significant influence on MIS learning and operative performance](mental-rotation-influences-mis-performance.md)
-- [Teaching orientation strategies to final-year medical students new to laparoscopy significantly increased performance and reduced cognitive burden](orientation-strategies-improve-novice-laparoscopic-performance.md) — related
+- [In one reviewed study, teaching orientation strategies to final-year medical students improved their performance on laparoscopic video and reduced cognitive burden](orientation-strategies-improve-novice-laparoscopic-performance.md) — related
 - [In neonatal minimally invasive surgery, operative performance is shaped more by recency and depth of MIS-focused training than by surgeon seniority](mis-performance-shaped-by-training-recency-not-seniority.md) — related
 - [The transparent SAPIENS model is considered ideal for inexperienced surgeons because it visualizes hidden anatomical structures](transparent-model-ideal-for-inexperienced-surgeons.md) — a narrower finding that bears on this claim
 - [Visual-spatial ability (MRT) shows no correlation with suturing skill improvement in this novice cohort](mrt-no-correlation-suturing-improvement.md) — reports the opposite

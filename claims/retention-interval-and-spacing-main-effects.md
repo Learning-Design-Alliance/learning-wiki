@@ -48,7 +48,7 @@ Repeated-measures ANOVA of S2 data (repetitions × spacing × S2 trial × retent
 - [The activation-based ACT–R spacing model fit the experiment's S2 first-trial data better than the Raaijmakers (2003) SAM model on the same restricted data set](act-r-better-fit-than-sam-spacing-model.md) — related
 - [Wider-spaced presentation sequences showed less forgetting from pre-test to post-test, in one group with no comparison group: a crossover interaction between spacing condition and trial across the retention interval](spacing-crossover-interaction-less-forgetting.md) — related
 - [The relative benefit of wider spacing increases as the number of practice repetitions increases (in a Japanese–English paired-associate experiment)](spacing-benefit-increases-with-more-practice-repetitions.md) — related
-- [Retention declines with interval (time-dependent forgetting) across images, details, and details-per-image measures](time-dependent-forgetting-across-intervals.md) — related
+- [People recalled fewer images and details 9 or 28 days after viewing than after 1 hour, but only image recall fell significantly further between 9 and 28 days](time-dependent-forgetting-across-intervals.md) — related
 - [Recall of words repeated across lists spaced up to 1 week follows a proportionality rule: recall is better after short spacing at short retention intervals but better after long spacing at long retention intervals](proportionality-rule-long-spacing-weeks.md) — related
 - [ISI effects on recall are nonmonotonic and depend jointly on retention interval](isi-effect-nonmonotonic-joint-retention-interval.md) — related
 - [Spaced Practice Improves Retention](spaced-practice-improves-retention.md) — a broader claim this one bears on

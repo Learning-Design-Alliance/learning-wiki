@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Just-in-time teaching improves cognitive gains and decreases failure and attrition rates compared with traditional teaching
-description: Just-in-time teaching improves cognitive gains and decreases failure and attrition rates compared with traditional teaching
+title: "Studies cited in a medical physics teaching report link just-in-time teaching to larger cognitive gains than traditional teaching, and to lower failure and attrition rates"
+description: "Studies cited in a medical physics teaching report link just-in-time teaching to larger cognitive gains than traditional teaching, and to lower failure and attrition rates"
 id: jitt-improves-gains-decreases-failure-attrition
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# Just-in-time teaching improves cognitive gains and decreases failure and attrition rates compared with traditional teaching
+# Studies cited in a medical physics teaching report link just-in-time teaching to larger cognitive gains than traditional teaching, and to lower failure and attrition rates
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · review `r2` · `q2`
@@ -36,7 +36,7 @@ sources:
 
 ## Subclaims
 `q2 i?` Classrooms employing JiTT pedagogy showed significant improvement in cognitive gains in undergraduate biology, chemistry, and physics courses compared to traditional teaching methods. [→ Montemayor VJ 2025](#montemayor-vj-2025)
-`q2 i?` JiTT has been shown to decrease failure rates, decrease attrition rates, and improve student perceptions of learning. [→ Montemayor VJ 2025 (2)](#montemayor-vj-2025-2)
+`q2 i?` The report cites studies in which JiTT was linked to lower failure rates, lower attrition rates, and better student perceptions of learning. [→ Montemayor VJ 2025 (2)](#montemayor-vj-2025-2)
 
 ## Evidence
 
@@ -46,7 +46,7 @@ Montemayor VJ, Bossart EL, Burmeister JW, Cetnar A, Deeley MA, Fagerstrom JM, Ha
 
 `q2 · i?` · `review · r2`
 
-Education research summarized in the report's JiTT section, using Hake's normalized-gain metric over introductory undergraduate physics students; the report states JiTT classrooms "showed significant improvement in cognitive gains" across three disciplines. No effect size is printed.
+Education research summarized in the report's JiTT section, using the normalized-gain metric that Hake described in a study of over 6000 introductory physics students. The designs of the cited JiTT studies are not described; the report states JiTT classrooms "showed significant improvement in cognitive gains" across three disciplines. No effect size is printed.
 
 > "Using this metric, compared to traditional teaching methods, classrooms employing JiTT pedagogy showed significant improvement in cognitive gains in undergraduate biology, 48 chemistry, 49 and physics 50 courses."
 
@@ -69,7 +69,7 @@ The report's JiTT section summarizes published literature indicating JiTT "decre
 - [Students self-reported less cramming and more class preparation in the JiTT course than in their non-JiTT courses, except students receiving D or F grades](jitt-improves-study-habits-self-report.md) — related
 - [Cooperative learning exercises were rated highly useful by >94% of students and were associated with roughly doubled class attendance](cooperative-learning-usefulness-attendance.md) — related
 - [Active Learning Improves Exam Performance](active-learning-improves-exam-performance.md) — a broader claim this one bears on
-- [The non-MLM group using TIP and JiTT pedagogies had an average normalized gain below the national average for courses not utilizing active engagement pedagogies](non-mlm-group-below-national-average-gain.md) — reports the opposite
+- [Physics classes that prepared for in-class tutorials with textbook reading and lecture gained less than the national average for traditional courses, while classes that prepared with multimedia modules gained about twice as much](non-mlm-group-below-national-average-gain.md) — reports the opposite
 - [CLASP students achieved an average normalized FCI gain of 0.39, above the traditional-course range and in the middle of the interactive-engagement range, despite only about a third of one quarter on mechanics](clasp-fci-normalized-gain.md) — related
 - [In Harvard's introductory physics course, average FCI posttest scores and normalized gain rose sharply in the year it switched from traditional lectures to Peer Instruction](fci-gain-increased-peer-instruction-harvard.md) — related
 - [The redesigned introductory physics course showed a large decrease in course attrition across the 2013 and 2014 cohorts](intro-physics-course-attrition-decrease-16-6-to-10-6.md) — a narrower finding that bears on this claim

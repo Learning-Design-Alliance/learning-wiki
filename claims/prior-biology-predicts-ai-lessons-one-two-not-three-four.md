@@ -48,7 +48,7 @@ Per-lesson multiple regressions on worksheet fill-in-blank scores. Lesson 1: F(1
 
 ## Related Claims
 
-- [Prior Knowledge Determines New Learning](prior-knowledge-determines-new-learning.md) — the general claim this finding bears on, with the studies behind it
+- [Learners who know more beforehand tend to know more afterwards, but on average prior knowledge barely predicts how much they gain, and this varies widely](prior-knowledge-determines-new-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Post-test biology knowledge and pre-test AI knowledge significantly predicted post-test AI knowledge](biology-and-prior-ai-predict-post-ai-knowledge.md) — related
 - [Students who transferred prior-domain knowledge tended to offer correct explanations in the other domain](transfer-associated-with-correct-cross-domain-explanations.md) — related
 - [Prior attainment predicted several dialogue variables in preliminary regression analyses](prior-attainment-predicts-dialogue-frequencies.md)

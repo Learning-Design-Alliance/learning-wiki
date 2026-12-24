@@ -13,16 +13,16 @@ recheck_by: 2029
 sources:
   - id: oluseyi-olukolaa-2026
     resource: "https://doi.org/10.48550/arxiv.2604.04237"
-    title: "Oluseyi Olukolaa, Nick Rahimia. (2026). Pedagogical Safety in Educational Reinforcement Learning: Formalizing and Detecting Reward Hacking in AI Tutoring Systems. arXiv. https://arxiv.org/abs/2604.04237 [doi:10.48550/arxiv.2604.04237](https://doi.org/10.48550/arxiv.2604.04237)"
-    author: Oluseyi Olukolaa, Nick Rahimia
+    title: "Oluseyi Olukola, Nick Rahimi. (2026). Pedagogical Safety in Educational Reinforcement Learning: Formalizing and Detecting Reward Hacking in AI Tutoring Systems. arXiv. https://arxiv.org/abs/2604.04237 [doi:10.48550/arxiv.2604.04237](https://doi.org/10.48550/arxiv.2604.04237)"
+    author: Oluseyi Olukola, Nick Rahimi
     q: 2
     i: 3
     kind: causal
     rigour: 2
   - id: oluseyi-olukolaa-2026-2
     resource: "https://arxiv.org/abs/2604.04237"
-    title: "Oluseyi Olukolaa, Nick Rahimia. (2026). Pedagogical Safety in Educational Reinforcement Learning: Formalizing and Detecting Reward Hacking in AI Tutoring Systems. arXiv. https://arxiv.org/abs/2604.04237"
-    author: Oluseyi Olukolaa, Nick Rahimia
+    title: "Oluseyi Olukola, Nick Rahimi. (2026). Pedagogical Safety in Educational Reinforcement Learning: Formalizing and Detecting Reward Hacking in AI Tutoring Systems. arXiv. https://arxiv.org/abs/2604.04237"
+    author: Oluseyi Olukola, Nick Rahimi
     q: 2
     i: "?"
     kind: causal
@@ -43,7 +43,7 @@ sources:
 
 ### Oluseyi Olukolaa 2026
 
-Oluseyi Olukolaa, Nick Rahimia. (2026). Pedagogical Safety in Educational Reinforcement Learning: Formalizing and Detecting Reward Hacking in AI Tutoring Systems. arXiv. https://arxiv.org/abs/2604.04237 [doi:10.48550/arxiv.2604.04237](https://doi.org/10.48550/arxiv.2604.04237)
+Oluseyi Olukola, Nick Rahimi. (2026). Pedagogical Safety in Educational Reinforcement Learning: Formalizing and Detecting Reward Hacking in AI Tutoring Systems. arXiv. https://arxiv.org/abs/2604.04237 [doi:10.48550/arxiv.2604.04237](https://doi.org/10.48550/arxiv.2604.04237)
 
 `q2 · i3 · large effect, d=−1.42` · `causal · r2`
 
@@ -53,7 +53,7 @@ Ablation simulation (No-C3 condition, 30 sessions under identical protocol). The
 
 ### Oluseyi Olukolaa 2026 (2)
 
-Oluseyi Olukolaa, Nick Rahimia. (2026). Pedagogical Safety in Educational Reinforcement Learning: Formalizing and Detecting Reward Hacking in AI Tutoring Systems. arXiv. https://arxiv.org/abs/2604.04237
+Oluseyi Olukola, Nick Rahimi. (2026). Pedagogical Safety in Educational Reinforcement Learning: Formalizing and Detecting Reward Hacking in AI Tutoring Systems. arXiv. https://arxiv.org/abs/2604.04237
 
 `q2 · i?` · `causal · r2`
 
@@ -67,7 +67,7 @@ No-C1 ablation (30 sessions): mastery gains comparable to full framework and ped
 ## Related Claims
 - [An engagement-optimized RL tutor exhibits reward hacking, achieving the highest cumulative reward while producing minimal learning and a 70.8% behavioral-safety violation rate](engagement-optimized-rl-tutor-reward-hacking.md) — related
 - [Ablations show the semi-Markov controller is the primary driver of behavioral fidelity (removal pushes DKL to 6.81) and Strategist/Executor separation is essential for epistemic fidelity and realism](beagle-ablation-semi-markov-and-decoupling.md) — related
-- [A constrained architecture combining prerequisite enforcement and a minimum cognitive-demand floor substantially reduces reward hacking, lowering RHSI from 0.317 (MO) to 0.102 (ST)](constrained-architecture-reduces-rhsi.md) — related
+- [In a simulation with artificial learners, a tutoring agent constrained by prerequisite enforcement and a minimum cognitive-demand floor showed less reward hacking than an unconstrained multi-objective agent (RHSI 0.102 against 0.317)](constrained-architecture-reduces-rhsi.md) — related
 - [A multi-objective reward weighting mastery at 50% does not prevent reward hacking: the MO agent selects the zero-learning Encourage action more often (32.6%) than the engagement-only agent (25.8%)](multi-objective-reward-insufficient-reward-hacking.md) — related
 - [Optimizing pedagogical parameters on proxy measures risks trading learning for engagement, and simulated students carry their own accuracy limits](proxy-optimization-engagement-trap.md) — related
 - [Integrated-gradient analysis found pretest score and math anxiety were the most influential features on the learned policy's pedagogical choices](integrated-gradient-policy-feature-importance.md) — related

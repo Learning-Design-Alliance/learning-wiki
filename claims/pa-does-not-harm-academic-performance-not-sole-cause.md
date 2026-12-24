@@ -50,7 +50,7 @@ Conclusion drawn from the random-effects meta-analysis of 44 interventions. The 
 ## Related Claims
 
 - [School-based physical activity interventions have a small positive weighted population effect on children's academic performance (rw = 0.181)](pa-interventions-small-positive-effect-academic-performance.md)
-- [Classroom physical activity increases children's on-task behaviour, with no consistent gain on attention or other cognitive tests](classroom-physical-activity-improves-attention.md) — related
+- [Classroom physical activity increases children's on-task behaviour, with mixed results on attention and other cognitive tests](classroom-physical-activity-improves-attention.md) — related
 - [Including behavior change techniques in acute physical activity interventions is the only moderator associated with larger academic effects (g = 0.54 vs 0.23)](behavior-change-techniques-moderate-acute-pa-academic-effects.md) — related
 - [Whether PA itself causes the positive mathematics effects remains unclear, with engagement, attention from adults and innovative teaching proposed as alternative explanations](pa-math-causality-alternative-explanations.md) — a narrower finding that bears on this claim
 - [Physical activity interventions delivered by staff with higher professional qualifications show larger academic performance effects than those delivered by less qualified staff](staff-qualification-moderates-pa-effect-on-academic-performance.md) — related

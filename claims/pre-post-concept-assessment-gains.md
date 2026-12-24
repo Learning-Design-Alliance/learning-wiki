@@ -83,7 +83,7 @@ Normalized change analysis of item Q.7b (Cave −0.714, p < 0.05). The authors a
 
 
 ## Related Claims
-- [Students taught with the deliberate practice assignments were 1.56 times more likely to answer phylogenetic final-exam questions correctly than comparison students, while nonphylogenetic performance did not differ significantly](deliberate-practice-phylogenetics-exam-odds.md) — related
+- [Students in the years that used deliberate practice assignments had 1.56 times the odds of answering phylogenetic final-exam questions correctly compared with students in earlier years, while nonphylogenetic performance did not differ significantly](deliberate-practice-phylogenetics-exam-odds.md) — related
 - [Intervention students scored 57.8% full credit and 93.3% at or above 75% on a challenging high-stakes tree-construction exam item](high-stakes-tree-construction-performance.md) — related
 - [Introductory physics students taught with Just-in-Time Teaching showed larger overall Force Concept Inventory gains (37.6%±2.0%) than students in traditional lecture courses (17.9%±2.5%)](jitt-larger-fci-gains-than-lecture.md) — related
 - [CLASP students achieved an average normalized FCI gain of 0.39, above the traditional-course range and in the middle of the interactive-engagement range, despite only about a third of one quarter on mechanics](clasp-fci-normalized-gain.md) — related

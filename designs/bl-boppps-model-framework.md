@@ -40,9 +40,9 @@ The BL-BOPPPS model combines blended learning with the Bridge-in, Learning Outco
 - Self-efficacy for EOB operation
 
 ### Claims
-- [Bl Boppps Improves Eob Operation Skills](../claims/bl-boppps-improves-eob-operation-skills.md) [+S]
-- [Bl Boppps Improves Eob Self Efficacy](../claims/bl-boppps-improves-eob-self-efficacy.md) [+S]
-- [Bl Boppps Higher Training Satisfaction](../claims/bl-boppps-higher-training-satisfaction.md) [+S]
+- [Bl Boppps Improves Eob Operation Skills](../claims/bl-boppps-improves-eob-operation-skills.md) [+M]
+- [Bl Boppps Improves Eob Self Efficacy](../claims/bl-boppps-improves-eob-self-efficacy.md) [+M]
+- [Bl Boppps Higher Training Satisfaction](../claims/bl-boppps-higher-training-satisfaction.md) [+M]
 
 ## Patterns Used
 - [BOPPPS (Bridge-In, Objectives, Pre-Assessment, Participatory Learning, Post-Assessment, Summary)](../patterns/boppps.md): runs each 90-minute session for operating-room nurses as the full six-phase loop—bridge-in, objectives, pre-assessment, a 40-minute participatory practice core, post-assessment, and summary

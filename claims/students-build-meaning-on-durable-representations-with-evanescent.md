@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Students build new meaning onto durable representations using evanescent representations during problem solving
-description: Students build new meaning onto durable representations using evanescent representations during problem solving
+title: "In one case study, an upper-division physics student used gestures and words to build new meaning onto his diagram while solving a problem"
+description: "In one case study, an upper-division physics student used gestures and words to build new meaning onto his diagram while solving a problem"
 id: students-build-meaning-on-durable-representations-with-evanescent
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-11-18
 evidence_strength: weak
 newest_evidence: 2018
-source_checked: 2026-12-05
 sources:
   - id: nandana-weliweriya-2018
     resource: "https://doi.org/10.1119/perc.2017.pr.103"
@@ -21,11 +20,11 @@ sources:
     rigour: 2
 ---
 
-# Students build new meaning onto durable representations using evanescent representations during problem solving
+# In one case study, an upper-division physics student used gestures and words to build new meaning onto his diagram while solving a problem
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r2` · `q1`
-> **Currency** · newest study 2018 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q1 i?` A student used gestures and words (evanescent representations) to improve and build meaning onto his diagram, then recorded the developed meaning on the durable diagram. [→ Nandana Weliweriya 2018](#nandana-weliweriya-2018)

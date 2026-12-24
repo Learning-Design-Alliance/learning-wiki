@@ -206,7 +206,7 @@ actions:
       quote: If the calculation or the concept fails, teach it first and do not add strategies yet.
     evidence:
     - claim: computation-outperforms-word-problems-same-numbers
-      marker: +M
+      marker: +W
       anchor: Default design, while the relationship is untested
       contrast: causal
       scope:
@@ -257,7 +257,7 @@ actions:
         - conceptual-understanding
         - delayed-transfer
     - claim: ps-i-fosters-learning-only-with-contrasting-cases-or-student-solutions
-      marker: +M
+      marker: ~M
       anchor: Default design, while the relationship is untested
       contrast: descriptive
       scope:

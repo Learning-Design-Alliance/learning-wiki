@@ -1,7 +1,7 @@
 ---
 type: claim
-title: No interaction was found between image type and test occasion in learning preposition senses with visual glosses
-description: No interaction was found between image type and test occasion in learning preposition senses with visual glosses
+title: "Pre-test to post-test gains in learning preposition senses did not differ significantly between planar still-image and animated stereo-image glosses"
+description: "Pre-test to post-test gains in learning preposition senses did not differ significantly between planar still-image and animated stereo-image glosses"
 id: no-interaction-image-type-test-occasion
 status: review
 generated:
@@ -15,20 +15,20 @@ sources:
     resource: "https://eric.ed.gov/?id=ED574946"
     title: "Takeshi Sato and Akio Suzuki. (2012). From a Gloss to a Learning Tool: Does Visual Aids Enhance Better Sentence Comprehension? EUROCALL Conference, Gothenburg, Sweden, Proceedings. https://eric.ed.gov/?id=ED574946"
     author: Takeshi Sato and Akio Suzuki
-    q: 2
+    q: 3
     i: "?"
     kind: causal
     rigour: 2
 ---
 
-# No interaction was found between image type and test occasion in learning preposition senses with visual glosses
+# Pre-test to post-test gains in learning preposition senses did not differ significantly between planar still-image and animated stereo-image glosses
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q2`
+> **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2012 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` The ANOVA with between and within subject variables found no interaction between the image factor and the test factor. [→ Takeshi Sato and Akio Suzuki 2012](#takeshi-sato-and-akio-suzuki-2012)
+`q3 i?` Both image groups scored higher on the post-test, and the ANOVA found no interaction between image type and test occasion. [→ Takeshi Sato and Akio Suzuki 2012](#takeshi-sato-and-akio-suzuki-2012)
 
 ## Evidence
 
@@ -36,7 +36,7 @@ sources:
 
 Takeshi Sato and Akio Suzuki. (2012). From a Gloss to a Learning Tool: Does Visual Aids Enhance Better Sentence Comprehension? EUROCALL Conference, Gothenburg, Sweden, Proceedings. https://eric.ed.gov/?id=ED574946
 
-`q2 · i?` · `causal · r2`
+`q3 · i?` · `causal · r2`
 
 Omnibus mixed ANOVA result reported in the Findings section for the 52-participant experiment; the article reports no interaction between image type and test, illustrated in Figure 1. No interaction effect size is printed.
 

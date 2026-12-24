@@ -14,7 +14,7 @@ grain_size: course
 # Learner Experience Design (LXD)
 
 > **Design Process** · [All design processes](index.md)
-> **Evidence** · 36 claims (21 for, 13 mixed, 2 against) · 44 studies (16 causal, 11 design, 8 review, 3 quant-synthesis, 2 associational, 2 qualitative, 2 theoretical), `q1`–`q4` · 4 of 44 report an effect size · 32 claims rest on one study
+> **Evidence** · 34 claims (19 for, 13 mixed, 2 against) · 45 studies (17 causal, 9 review, 9 design, 4 quant-synthesis, 2 associational, 2 qualitative, 2 theoretical), `q1`–`q4` · 6 of 45 report an effect size · 30 claims rest on one study
 
 ## Description
 Learner Experience Design imports the methods of user-centred design — user research, personas and scenarios, prototyping, usability testing, heuristic evaluation — into instructional design, and makes one substantive claim while doing it: **usability is not polish applied after the instruction, it is part of the instruction.**
@@ -65,36 +65,34 @@ LXD inherits the empathize-and-test moves from [Design Thinking](design-thinking
 
 ### Claims
 
-- [Digital game loading time caused issues but students had no significant navigation problems once the game loaded.](../claims/hero-elementary-game-loading-time-navigation-issues.md) [~W]
+- [Teachers reported that a science game was slow to load but that second graders navigated it without significant problems once it had loaded](../claims/hero-elementary-game-loading-time-navigation-issues.md) [~W]
 - [In a usability study, 12 U.S. STEM teachers rated all generated learning interactives 7 or above for usability, averaging above 8.1, with 3 of 36 requests deemed too low quality to present](../claims/teacher-usability-study-average-rating-above-8-1.md) [+W]
-- [Making year-over-year change salient helped users identify which schools improved most but lowered usability and satisfaction ratings](../claims/year-over-year-salience-mixed-effects.md) [~W]
-- [The Bloom classification UI shows low perceived workload and high usability in a 50-participant user study](../claims/bloom-ui-low-workload-high-usability.md) [+W]
-- [Several teachers found the eBooks not user friendly, citing issues with images covering the text.](../claims/hero-elementary-ebooks-not-user-friendly-images-covering-text.md) [-W]
+- [Showing year-over-year change on school report cards slightly raised the share of users who identified the most improved school but lowered usability ratings and willingness to recommend the site](../claims/year-over-year-salience-mixed-effects.md) [~W]
+- [Several teachers of second graders found a science programme's eBooks not user friendly because images covered the text](../claims/hero-elementary-ebooks-not-user-friendly-images-covering-text.md) [-W]
 - [Usability testing with educators and developers identified chatbot strengths for independent challenge-solving but limited feedback for low-participation learners](../claims/usability-test-strengths-and-limits.md) [~W]
 - [Qualitative analysis confirms the agent can identify confusing lesson content and provide actionable feedback for designers](../claims/agent-identifies-confusing-content-actionable-feedback.md) [+W]
 - [Providing a learner profile shifts an LLM's selected instructional strategies from content-focused to learner-centered](../claims/learner-profile-shifts-llm-instructional-strategy-selection.md) [+W]
 - [In directional manual testing, reward hardening halved unusable interactive pages (25%→10%) and eliminated page-entry failures (2/24→0/30)](../claims/human-evaluation-interactivity-hardening.md) [+W]
-- [Students report no usability issues with the formative assessment tool (ASQ means 5.2–5.5)](../claims/students-report-no-usability-issues-asq.md) [~W]
+- [Students using an automated grading tool for formative practice rated its usability 5.2 to 5.5 out of 7, but most asked for feedback that better explains their mistakes](../claims/students-report-no-usability-issues-asq.md) [~W]
 - [Experts reached consensus that LXD design perspectives center the learner and the human experience of interacting with learning environments](../claims/lxd-design-perspectives-consensus-learner-centered.md) [+W]
 - [Experts agreed LXD draws methods and theories from HCI and user experience design rather than solely from learning design and technology](../claims/lxd-draws-methods-theories-hci-ux.md) [+W]
-- [User experience challenges include poor matching, inadequate scaffolding, and suboptimal interface design](../claims/user-experience-challenges-srl-recommenders.md) [+W]
+- [Recommender systems meant to support self-regulated learning face user experience challenges: poor matching, inadequate scaffolding and weak interface design](../claims/user-experience-challenges-srl-recommenders.md) [+W]
 - [The experimental group rated AVDS usability as excellent while the control group rated it as good](../claims/sus-usability-excellent-experimental-good-control.md) [+W]
-- [Integrating the IDSA into an existing learning management system limited usability, as the platform predefined frontend structure and navigation](../claims/idsa-lms-integration-usability-tradeoff.md) [~W]
+- [Integrating a digital study assistant into an existing learning management system limited its usability, its developers report, because the platform partly predefined the frontend structure and navigation](../claims/idsa-lms-integration-usability-tradeoff.md) [~W]
 - [Field-tested IDSA prototype received moderate usability ratings: usage enjoyment highest, design and realization lowest](../claims/idsa-usability-ratings-enjoyment-high-design-low.md) [+W]
 - [First-level participant feedback found the iThinkSmart prototype engaging but flagged movement, navigation, graphics, and device-support issues for improvement](../claims/ithinksmart-prototype-feedback-themes.md) [+W]
 - [Middle school students rated MI Write as moderately easy to use but found its scoring easier to understand than its feedback](../claims/mi-write-usability-moderate-scoring-easier-than-feedback.md) [~W]
 - [Children's most frequent impressions concern ease of use of tangible interface and graphical UI](../claims/children-impressions-ease-of-use-and-gui.md) [~W]
 - [Students found Myartspace easy to use and reported the visit was more engaging than traditional museum visits](../claims/myartspace-easy-to-use-and-engaging.md) [+W]
-- [High-affordance feedback tools supported accurate self-assessment while low-affordance tools hindered self-reflection](../claims/feedback-affordance-self-assessment.md) [~W]
+- [In a university ESL writing study, high-affordance feedback tools such as clear grammar corrections went with accurate self-assessment, while low-affordance tools often hindered self-reflection](../claims/feedback-affordance-self-assessment.md) [~W]
 - [Design features such as straightforward access, mobile-ready platforms, self-paced modular formats, and scenario-based content are reported facilitators of e-learning implementation](../claims/e-learning-design-features-facilitators-accessibility-self-paced-scenario.md) [+W]
-- [User-friendly XR systems are accessible to trainees with various levels of expertise (effort expectancy)](../claims/xr-effort-expectancy-user-friendly-systems.md) [+W]
-- [Usability evaluations of e-learning interventions in undergraduate clinical medicine uniformly reported positive feedback, with simple intuitive interactive design identified as key](../claims/elearning-usability-evaluations-all-positive.md) [+W]
-- [93% of students rated usability and control as important to their learning](../claims/usability-and-control-rated-important-by-93-percent.md) [+W]
+- [Reviews of XR surgical training describe VR and AR interfaces as intuitive for users with different levels of technical expertise](../claims/xr-effort-expectancy-user-friendly-systems.md) [+W]
+- [All twelve usability evaluations in a review of e-learning for undergraduate clinical medicine were positive, but only one used a formal tool; that study called for simple, intuitive, interactive and enjoyable design](../claims/elearning-usability-evaluations-all-positive.md) [+W]
 - [Mobile access to the Voice Thread application resolved participants' initial difficulties uploading voice entries](../claims/mobile-app-resolved-vt-upload-difficulties.md) [~W]
 - [Exploratory correlations showed moderate to strong descriptive associations between selected user experience and cognitive load dimensions](../claims/incarne-ux-cognitive-load-correlations.md) [~W]
 - [After usability testing and refinement, the simulation was piloted with 23 residents without unanticipated technical problems](../claims/pilot-23-residents-no-implementation-issues.md) [+W]
 - [Students perceived the educational value of HoloLens as dependent on usability, learner control, and curricular integration](../claims/hololens-value-depends-on-implementation.md) [+W]
-- [Reported barriers to the VR session include headset ergonomics and occasional motion sickness](../claims/vr-barriers-headset-ergonomics-motion-sickness.md) [~W]
+- [Medical students who answered a survey after a VR anatomy session named headset ergonomics and occasional motion sickness as drawbacks](../claims/vr-barriers-headset-ergonomics-motion-sickness.md) [~W]
 - [Simulation-related variables (usability, satisfaction, presence, technology acceptance) do not predict training outcomes](../claims/simulation-variables-do-not-predict-outcomes.md) [-W]
 
 #### Supporting

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Families' geoscience sense-making during learning-on-the-move was shaped by the immersive qualities of a mobile AR app"
-description: "Families' geoscience sense-making during learning-on-the-move was shaped by the immersive qualities of a mobile AR app"
+title: "Families' talk about geologic time and geoscience processes during a garden walk was shaped by the immersive features of a mobile AR app, according to an editorial's summary of a qualitative study"
+description: "Families' talk about geologic time and geoscience processes during a garden walk was shaped by the immersive features of a mobile AR app, according to an editorial's summary of a qualitative study"
 id: mobile-ar-families-immersive-geoscience-lotm
 status: review
 generated:
@@ -15,20 +15,20 @@ sources:
     resource: "https://doi.org/10.1007/s11412-023-09404-1"
     title: "Jacob Fortman, Rebecca Quintana. (2023). Fostering collaborative and embodied learning with extended reality: Special issue introduction. International Journal of Computer-Supported Collaborative Learning. https://doi.org/10.1007/s11412-023-09404-1"
     author: Jacob Fortman, Rebecca Quintana
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: "?"
 ---
 
-# Families' geoscience sense-making during learning-on-the-move was shaped by the immersive qualities of a mobile AR app
+# Families' talk about geologic time and geoscience processes during a garden walk was shaped by the immersive features of a mobile AR app, according to an editorial's summary of a qualitative study
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · qualitative `r?` · `q2`
+> **Evidence** · 1 study · qualitative `r?` · `q1`
 > **Currency** · newest study 2023 · checked against its sources 2026-10-20 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Families' understandings of geologic time and geoscience processes were impacted by the immersive qualities of the Time Explorers MAR app during a place-based LOTM experience. [→ Jacob Fortman 2023](#jacob-fortman-2023)
+`q1 i?` In one vignette, the Time Explorers app prompted a mother and daughter to observe and feel a sandstone, and they went on to find evidence of erosion, deposition and change over time. [→ Jacob Fortman 2023](#jacob-fortman-2023)
 
 ## Evidence
 
@@ -36,15 +36,13 @@ sources:
 
 Jacob Fortman, Rebecca Quintana. (2023). Fostering collaborative and embodied learning with extended reality: Special issue introduction. International Journal of Computer-Supported Collaborative Learning. https://doi.org/10.1007/s11412-023-09404-1
 
-`q2 · i?` · `qualitative · r?`
+`q1 · i?` · `qualitative · r?`
 
-The introduction's summary of the Zimmerman, Land, Faimon, and Chiu study of family sense-making with a mobile AR app featuring a time-travel narrative across eight micro-sites in a children's garden.
+The introduction's summary of the Zimmerman, Land, Faimon, and Chiu study of family sense-making with a mobile AR app featuring a time-travel narrative across eight micro-sites in a children's garden. The summary gives no sample size, comparison or learning measure.
 
 > "Findings from this research illustrate how families’ understandings of geologic time and geoscience processes were impacted by the immersive qualities of Time Explorers."
 
 ## Discussion
-
-
 ## Related Claims
 - [Sensory immersion prompted by the MAR app supported families' geoscientific talk and observation of rock features during place-based LOTM.](sensory-immersion-prompted-geoscientific-observation.md) — a narrower finding that bears on this claim
 - [Families engaged in multiple immersive processes at the same microsites, combining sense-making conversations, observational inquiry, and deep geoscience engagement.](multiple-immersive-processes-at-microsites.md) — a narrower finding that bears on this claim

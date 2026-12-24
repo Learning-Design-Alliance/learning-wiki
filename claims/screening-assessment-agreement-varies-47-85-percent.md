@@ -65,8 +65,7 @@ Analysis of the roughly 3 to 4 percent of students per period who took more than
 > "Rates of agreement between screening assessments— that is, whether students would be considered at risk of reading difficulty— varied from 47 percent to 85 percent depending on screening assessment combinations."
 
 ## Discussion
-
-
+Problems in the article itself, found on checking this page against it: The report prints two ranges for screener agreement: 47 to 85 percent in the executive summary (and Table B2), 62 to 85 percent in the background section.
 
 ## Related Claims
 
@@ -74,4 +73,4 @@ Analysis of the roughly 3 to 4 percent of students per period who took more than
 - [MAP Reading Fluency SWCPM scores classify students into ARM proficiency categories with exact match rates of 74.6–90.8%, kappa 0.60–0.85, and overall accuracy 0.81–0.96](swcpm-classification-accuracy-arm-proficiency.md) — related
 - [The predictive value of grade 3 screening benchmarks for MCAS ELA proficiency varies widely: 15 to 69 percent of students classified as on track did not reach MCAS proficiency, and students flagged at risk rarely met proficiency](screening-predictive-value-varies-15-69-percent.md) — related
 - [Screening assessments vary in design, administration, and risk definitions such that there is no truly common definition of risk across assessments](no-common-definition-of-risk-across-screeners.md) — related
-- [Screening assessment benchmarks indicating significant risk shift up and down on the MCAS scale within and across grades, so students with the same skills may be classified differently at different times](benchmark-cut-scores-shift-on-mcas-scale.md) — related
+- [Some literacy screening benchmarks for significant risk shift up or down on the MCAS scale within and across grades, so students with the same skills may be classified differently at different times](benchmark-cut-scores-shift-on-mcas-scale.md) — related

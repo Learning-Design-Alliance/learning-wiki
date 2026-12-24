@@ -41,7 +41,7 @@ The authors recommend changing pedagogical strategies in nursing and midwifery e
 
 ## Claims
 
-- [TBL students report significantly higher classroom engagement than LBL students across all three class sessions](../claims/tbl-higher-classroom-engagement-than-lbl.md) [+M]
+- [In a trial with one school per arm, team-based learning students reported significantly higher classroom engagement than lecture students in all three class sessions](../claims/tbl-higher-classroom-engagement-than-lbl.md) [+M]
 - [Midwifery students taught postpartum hemorrhage via team-based learning show significantly higher clinical reasoning scores than lecture-based learning students at post-test and 2 weeks post-test](../claims/tbl-higher-clinical-reasoning-than-lbl-midwifery.md) [+M]
 - [TBL students maintain clinical reasoning scores above the accomplishment rate at 2 weeks while LBL students fall below it](../claims/tbl-maintains-clinical-reasoning-above-accomplishment-rate.md) [+M]
 

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Authors attribute the integrated component's limited efficacy to cognitive load from transcribing between notations for at-risk learners"
-description: "Authors attribute the integrated component's limited efficacy to cognitive load from transcribing between notations for at-risk learners"
+title: "Authors suggest, without testing it, that switching between fraction and decimal notations overloads at-risk fourth graders and may explain why integrated teaching had no clear advantage over fractions-only teaching"
+description: "Authors suggest, without testing it, that switching between fraction and decimal notations overloads at-risk fourth graders and may explain why integrated teaching had no clear advantage over fractions-only teaching"
 id: cognitive-load-transcribing-limits-integrated-benefit
 status: review
 generated:
@@ -21,14 +21,14 @@ sources:
     rigour: 2
 ---
 
-# Authors attribute the integrated component's limited efficacy to cognitive load from transcribing between notations for at-risk learners
+# Authors suggest, without testing it, that switching between fraction and decimal notations overloads at-risk fourth graders and may explain why integrated teaching had no clear advantage over fractions-only teaching
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q1`
 > **Currency** · newest study 2019 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q1 i?` The authors propose that transcribing between fraction and decimal notations creates cognitive load interfering with decimal learning for at-risk fourth graders with little rational number experience. [→ Malone et al. 2019](#malone-et-al-2019)
+`q1 i?` The authors suggest that transcribing between fraction and decimal notations may create cognitive load that interferes with decimal learning for at-risk fourth graders with little rational number experience. [→ Malone et al. 2019](#malone-et-al-2019)
 
 ## Evidence
 

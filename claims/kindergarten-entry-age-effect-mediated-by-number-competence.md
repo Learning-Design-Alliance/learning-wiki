@@ -47,4 +47,4 @@ Indirect-effects estimates (Table 5) for kindergarten start age in the mediating
 
 ## Related Claims
 - [Kindergarten number competence level predicts mathematics achievement level at the end of third grade](kindergarten-number-competence-predicts-third-grade-math-level.md) — a broader claim this one bears on
-- [Older entrants show higher kindergarten growth rates but lower growth rates in 1st and 2nd grades](entry-age-growth-rate-tradeoff.md) — related
+- [Children who enter kindergarten a year older start ahead and grow faster in kindergarten, but grow more slowly in 1st and 2nd grades, so their lead narrows](entry-age-growth-rate-tradeoff.md) — related

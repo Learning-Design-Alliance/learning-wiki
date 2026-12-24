@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Basic speech textbooks have not incorporated contemporary rhetorical theory, remaining nearly unchanged across decades
-description: Basic speech textbooks have not incorporated contemporary rhetorical theory, remaining nearly unchanged across decades
+title: "A 1996 essay argues that basic speech textbooks do not reflect contemporary rhetorical theory, based on the author's comparison of an old and a new textbook"
+description: "A 1996 essay argues that basic speech textbooks do not reflect contemporary rhetorical theory, based on the author's comparison of an old and a new textbook"
 id: basic-speech-texts-unchanged
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Basic speech textbooks have not incorporated contemporary rhetorical theory, remaining nearly unchanged across decades
+# A 1996 essay argues that basic speech textbooks do not reflect contemporary rhetorical theory, based on the author's comparison of an old and a new textbook
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r2` · `q1`
@@ -28,7 +28,7 @@ sources:
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on an ERIC document (a report, conference paper or thesis). It is kept because 2 design pages cite it; treat it as a lead to check, not an established finding.
 
 ## Subclaims
-`q1 i?` New editions of basic speech texts show virtually no difference from the oldest texts aside from an ethics chapter and updated examples. [→ Cyphert 1996](#cyphert-1996)
+`q1 i?` The author found virtually no difference between the oldest and newest speech textbooks on the shelf, aside from an ethics chapter and updated examples. [→ Cyphert 1996](#cyphert-1996)
 
 ## Evidence
 
@@ -38,7 +38,7 @@ Cyphert, Dale. (1996). Taking the Helm in Critical Pedagogy: The Basic Speech Cu
 
 `q1 · i?` · `theoretical · r2`
 
-The author's informal observation comparing the oldest and newest basic speech texts on his shelf, offered as evidence that scholarly engagement with postmodernism and critical studies has not reached speech pedagogy. The author reports "virtually no difference" between the texts.
+The author's informal observation comparing the oldest and newest basic speech texts on the author's shelf, offered as evidence that scholarly engagement with postmodernism and critical studies has not reached speech pedagogy. The author reports "virtually no difference" between the texts.
 
 > "Aside from the addition of a specific chapter on ethics and updated examples, there is virtually no difference between the oldest (Oliver, Dickey, & Zelko) and newest (Lucas) speech texts on my shelf."
 

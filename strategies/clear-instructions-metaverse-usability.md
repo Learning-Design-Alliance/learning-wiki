@@ -17,7 +17,7 @@ sources:
 # Give learners clear instructions to address usability challenges in metaverse learning platforms
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 3 studies (2 design, 1 causal), `q2` · 0 of 3 report an effect size · 3 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 2 studies (1 causal, 1 design), `q2` · 0 of 2 report an effect size · 2 claims rest on one study
 
 ## Description
 The authors recommend that "educators and developers should address usability issues" in metaverse learning environments because participants' Perceived Usability scores were relatively low, indicating "some challenges in the Metaverse environment". The concrete action proposed is giving learners clear instructions that guide students in the Metaverse platform, thereby enhancing the overall user experience.
@@ -39,7 +39,6 @@ The authors recommend that "educators and developers should address usability is
 ## Claims
 
 - [Usability testing with educators and developers identified chatbot strengths for independent challenge-solving but limited feedback for low-participation learners](../claims/usability-test-strengths-and-limits.md) [+W]
-- [The system receives a good average usability rating (SUS 69.7, grade B) but with wide individual variation, which the authors take to suggest UI consistency issues](../claims/photon-fusion-sus-good-but-variable-usability.md) [+W]
 - [High school L2 learners reported an overall moderate engagement with the metaverse environment, with the Reward Factor dimension yielding a mean of 3.77](../claims/mblt-user-engagement-descriptive-profile.md) [+W]
 
 ## Related Strategies

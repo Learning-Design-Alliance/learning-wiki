@@ -45,7 +45,7 @@ Performance analysis of the LTB curriculum for all 14 enrolled participants (mea
 
 
 ## Related Claims
-- [Suture time decreased significantly across the three simulator training stages](vats-simulator-suture-time-decrease.md) — related
+- [In a single group of surgeons, suture time decreased significantly across three consecutive simulator stages](vats-simulator-suture-time-decrease.md) — related
 - [P300 amplitude to secondary-task target tones decreases significantly over a 5-week laparoscopic training curriculum in novice medical students](p300-decrease-over-laparoscopic-training.md) — related
 - [Both educational groups had significantly lower exercise time and probe movement distance in later than in earlier simulator exercises, in within-group pre-post comparisons](simulator-training-efficiency-gains-both-groups.md) — related
 - [Task completion time for nail insertion decreased significantly across simulation runs and remained stable during retention](ar-simulator-insertion-time-decrease-retention.md) — related

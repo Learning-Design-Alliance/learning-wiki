@@ -45,5 +45,5 @@ IPA interview theme on shared space, planning and logistics: facilitators report
 
 
 ## Related Claims
-- [A facilitated Community of Practice helped isolated state American Indian Education Directors build relationships that broke down silos and combated professional isolation](cop-relationships-combat-aie-director-isolation.md) — related
+- [State American Indian Education Directors described a facilitated Community of Practice as a space to build relationships, break down silos and combat the isolation of their roles](cop-relationships-combat-aie-director-isolation.md) — related
 - [Clinician facilitators foster student trust and improve engagement, communication and clinical reasoning in CBL](cbl-clinician-facilitators-build-trust-improve-outcomes.md) — related

@@ -63,6 +63,6 @@ From the findings on integration mechanisms: in peripheral integration tutors de
 
 
 ## Related Claims
-- [Inquiry-first teaching stimulates interest, sharpens reading, and helps organize course work](inquiry-first-stimulates-interest-and-organizes-course.md) — related
+- [A teacher educator reports from experience that asking about students' existing ideas on language first stimulates interest, sharpens reading, and helps organize course work](inquiry-first-stimulates-interest-and-organizes-course.md) — related
 - [Students and tutors perceived interest integration positively — students found lessons more casual, familiar, and engaging, while tutors valued the resulting interactivity](positive-perceptions-interest-integration.md) — related
 - [Tutors struggled to design interest-based content when unfamiliar with the hobby, broadening interests or producing forced examples, and wanted more student involvement](tutor-challenges-low-interest-knowledge.md) — related

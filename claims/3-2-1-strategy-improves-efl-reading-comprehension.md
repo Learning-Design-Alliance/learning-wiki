@@ -46,7 +46,7 @@ Quasi-experiment with 85 low-intermediate Saudi EFL students (42 experimental, 4
 
 ## Related Claims
 - [EFL preparatory students explicitly taught four reading comprehension strategies with short stories scored higher on a reading comprehension post-test than a non-randomised group following the regular syllabus, in a study with no pre-test](explicit-strategy-instruction-short-stories-improve-efl-reading-comprehension.md) — related
-- [Explicit reading strategy instruction produced a statistically significant pre-to-post gain in reading comprehension for Ethiopian EFL university students](strategy-instruction-significant-prepost-gain-efl.md) — related
+- [Ethiopian EFL university students taught reading strategies gained significantly from pre-test to post-test but did not significantly outscore a class taught conventionally](strategy-instruction-significant-prepost-gain-efl.md) — related
 - [Vocabulary pre-teaching and pre-questioning produce no statistically significant difference in Saudi EFL college students' reading comprehension scores](no-difference-vocabulary-preteaching-prequestioning-saudi-efl.md) — related
 - [The 3-2-1 strategy shows its strongest effect on EFL students' ability to answer factual/detail questions](3-2-1-strategy-improves-factual-detail-questions.md) — a narrower finding that bears on this claim
 - [The 3-2-1 strategy significantly improves EFL students' ability to answer main-idea questions](3-2-1-strategy-improves-main-idea-questions.md) — a narrower finding that bears on this claim

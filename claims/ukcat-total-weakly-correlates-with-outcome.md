@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1186/1741-7015-11-244"
     title: "McManus I C, Dewberry Chris, Nicholson Sandra, Dowell Jonathan S. (2013). The UKCAT-12 study: educational attainment, aptitude test performance, demographic and socio-economic contextual factors as predictors of first year outcome in a cross-sectional collaborative study of 12 UK medical schools. BMC Medicine. https://doi.org/10.1186/1741-7015-11-244"
     author: McManus I C, Dewberry Chris, Nicholson Sandra, Dowell Jonathan S.
-    q: 3
+    q: 2
     i: 1
     kind: associational
     rigour: 3
@@ -23,11 +23,11 @@ sources:
 # Total UKCAT score correlates significantly but weakly with first-year medical school performance
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r3` · `q3` · `i1` small
+> **Evidence** · 1 study · associational `r3` · `q2` · `i1` small
 > **Currency** · newest study 2013 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i1` zUKCATtotal correlates r = .148 with OverallMark, r = .075 with SkillsMark and r = .160 with TheoryMark. [→ McManus I C 2013](#mcmanus-i-c-2013)
+`q2 i1` zUKCATtotal correlates r = .148 with OverallMark, r = .075 with SkillsMark and r = .160 with TheoryMark. [→ McManus I C 2013](#mcmanus-i-c-2013)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 McManus I C, Dewberry Chris, Nicholson Sandra, Dowell Jonathan S. (2013). The UKCAT-12 study: educational attainment, aptitude test performance, demographic and socio-economic contextual factors as predictors of first year outcome in a cross-sectional collaborative study of 12 UK medical schools. BMC Medicine. https://doi.org/10.1186/1741-7015-11-244
 
-`q3 · i1` · `associational · r3`
+`q2 · i1` · `associational · r3`
 
 Pearson correlation table (Table 2) relating UKCAT measures to outcomes in the UKCAT-12 cohort. The total score row shows correlations of r = .148 with OverallMark, r = .075 with SkillsMark and r = .160 with TheoryMark (".148*** .075*** .160***"), all P <.001.
 

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The positive GenAI writing effect is robust across dependence-aware, sensitivity, and risk-of-bias specifications, but the wide prediction interval spans near-zero to large effects
-description: The positive GenAI writing effect is robust across dependence-aware, sensitivity, and risk-of-bias specifications, but the wide prediction interval spans near-zero to large effects
+title: "The average effect of GenAI support on writing stays positive across alternative analyses (g = 0.55 to 0.80), but the 95% prediction interval runs from -0.59 to 2.19, so some settings may see no benefit or harm"
+description: "The average effect of GenAI support on writing stays positive across alternative analyses (g = 0.55 to 0.80), but the 95% prediction interval runs from -0.59 to 2.19, so some settings may see no benefit or harm"
 id: genai-writing-effect-robustness-checks
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 3
 ---
 
-# The positive GenAI writing effect is robust across dependence-aware, sensitivity, and risk-of-bias specifications, but the wide prediction interval spans near-zero to large effects
+# The average effect of GenAI support on writing stays positive across alternative analyses (g = 0.55 to 0.80), but the 95% prediction interval runs from -0.59 to 2.19, so some settings may see no benefit or harm
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r3` · `q3`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` The 95% prediction interval was wide (−0.59 to 2.19), indicating true effects in new settings could plausibly range from near-zero to large positive values. [→ Mark Feng Teng 2026](#mark-feng-teng-2026)
+`q3 i?` The 95% prediction interval was wide (−0.59 to 2.19), so the true effect in a new setting could be negative, near zero or large and positive. [→ Mark Feng Teng 2026](#mark-feng-teng-2026)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Mark Feng Teng. (2026). Effectiveness of GenAI in enhancing writing performance:
 
 `q3 · i?` · `quant-synthesis · r3`
 
-Prediction-interval diagnostic reported alongside the primary synthesis. The article states the interval "was wide (−0.59 to 2.19)", underscoring that AI-supported writing interventions may produce near-zero or even negative effects in some settings.
+Meta-analysis of 11 study-level effects with a pooled g = 0.80 (95% CI 0.37 to 1.22); the estimate was g = 0.60 when dependent effects were modelled, 0.68 without in-press studies and 0.55 in studies at high risk of bias. The article states the interval "was wide (−0.59 to 2.19)", underscoring that AI-supported writing interventions may produce near-zero or even negative effects in some settings.
 
 > "The 95% prediction interval was wide (−0.59 to 2.19), indicating that although the average effect is positive, true effects in new settings could plausibly range from near-zero to large positive values."
 

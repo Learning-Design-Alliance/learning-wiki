@@ -9,13 +9,12 @@ generated:
   at: 2026-11-05
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-12-22
 sources:
   - id: rao-lijia-2026
     resource: "https://doi.org/10.1186/s12909-026-08937-x"
     title: "Rao Lijia, Wu Jiahua, Deng Bixia, Hong Yubing, Wu Juan, Chen Yiming, Chen Mu. (2026). Efficacy of a hybrid case-based learning and simulated clinical encounter model versus lecture-based learning in dental education. BMC Medical Education. https://doi.org/10.1186/s12909-026-08937-x"
     author: Rao Lijia, Wu Jiahua, Deng Bixia, Hong Yubing, Wu Juan, Chen Yiming, Chen Mu
-    q: 2
+    q: 3
     i: "?"
     kind: causal
     rigour: 1
@@ -24,11 +23,11 @@ sources:
 # The hybrid CBL-SST-simulator model shows no significant difference from lecture-based learning in theoretical knowledge scores
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2026 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
+> **Evidence** · 1 study · causal `r1` · `q3`
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` There was no statistically significant difference in written theoretical exam scores between the hybrid and LBL groups (P > 0.05); equivalence was not tested. [→ Rao Lijia 2026](#rao-lijia-2026)
+`q3 i?` There was no statistically significant difference in written theoretical exam scores between the hybrid and LBL groups (P > 0.05); equivalence was not tested. [→ Rao Lijia 2026](#rao-lijia-2026)
 
 ## Evidence
 
@@ -36,7 +35,7 @@ sources:
 
 Rao Lijia, Wu Jiahua, Deng Bixia, Hong Yubing, Wu Juan, Chen Yiming, Chen Mu. (2026). Efficacy of a hybrid case-based learning and simulated clinical encounter model versus lecture-based learning in dental education. BMC Medical Education. https://doi.org/10.1186/s12909-026-08937-x
 
-`q2 · i?` · `causal · r1`
+`q3 · i?` · `causal · r1`
 
 Written exam administered one week after the six-week Endodontics module in the randomized pilot (n = 20). The article reports "no significant difference in theoretical exam scores" and adequate factual mastery in both groups; no effect size is printed.
 

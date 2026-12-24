@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Counterfactual probabilities of necessity and sufficiency quantify the causal effect of hints and skills on task performance
-description: Counterfactual probabilities of necessity and sufficiency quantify the causal effect of hints and skills on task performance
+title: "A causal model of an assessment can estimate how likely a hint or a skill level is to be necessary or sufficient for solving a task, though its estimates are not yet validated"
+description: "A causal model of an assessment can estimate how likely a hint or a skill level is to be necessary or sufficient for solving a task, though its estimates are not yet validated"
 id: pn-ps-counterfactuals-help-and-skill-effects
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.48550/arxiv.2608.24632"
     title: "Francesca Mangili, Alessandro Antonucci, Rafael Cabañas de Paz. (2026). Causal Modelling of Support Interventions for Student Competency Assessment. arXiv. https://arxiv.org/abs/2608.24632 [doi:10.48550/arxiv.2608.24632](https://doi.org/10.48550/arxiv.2608.24632)"
     author: Francesca Mangili, Alessandro Antonucci, Rafael Cabañas de Paz
-    q: 2
+    q: 1
     i: "?"
     kind: theoretical
     rigour: 3
 ---
 
-# Counterfactual probabilities of necessity and sufficiency quantify the causal effect of hints and skills on task performance
+# A causal model of an assessment can estimate how likely a hint or a skill level is to be necessary or sufficient for solving a task, though its estimates are not yet validated
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · theoretical `r3` · `q2`
+> **Evidence** · 1 study · theoretical `r3` · `q1`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` For question 6, the lower bound of the probability of sufficiency of feedback help for a 0D answer is 0.94, and skill-level 1D is likely necessary for answers above 0D complexity, indicating the question discriminates algorithmic skill levels well. [→ Francesca Mangili 2026](#francesca-mangili-2026)
+`q1 i?` For one task, the model put the probability that feedback is sufficient for a student to reach at least the simplest (0D) algorithm at 0.94 or higher, and found the middle skill level (1D) likely to be necessary for more complex algorithms, suggesting the task may separate skill levels well. [→ Francesca Mangili 2026](#francesca-mangili-2026)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Francesca Mangili, Alessandro Antonucci, Rafael Cabañas de Paz. (2026). Causal Modelling of Support Interventions for Student Competency Assessment. arXiv. https://arxiv.org/abs/2608.24632 [doi:10.48550/arxiv.2608.24632](https://doi.org/10.48550/arxiv.2608.24632)
 
-`q2 · i?` · `theoretical · r3`
+`q1 · i?` · `theoretical · r3`
 
-Group-level counterfactual inference (generalised probabilities of necessity and sufficiency) computed via twin networks over the compatible FSCMs for the CAT assessment with 109 students, reported in Table 2. Some intervals are wide (e.g. PN of S_alg=1D for Q6=1D between 0.11 and 0.95), but most inferences are informative.
+Group-level counterfactual inference (generalised probabilities of necessity and sufficiency) computed via twin networks over the compatible FSCMs for the CAT assessment with 109 students, reported in Table 2. Some intervals are wide (e.g. in Table 2 the probability that skill level 1D is sufficient for a 1D answer lies between 0.11 and 0.95), but the authors call most inferences informative. They present the model as an illustration and do not claim that its counterfactual estimates are correct.
 
 > "the lower bound of the probability of sufficiency ofH 6 = feedbackforQ 6 = 0Dis 0.94, meaning that providing a blank cross-array and visual feedback is very likely to enable a student to solve the task with at least a 0D algorithm, regardless of their skill level."
 

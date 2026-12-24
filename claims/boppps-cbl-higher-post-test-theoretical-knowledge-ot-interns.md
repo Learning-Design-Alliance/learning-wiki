@@ -44,7 +44,7 @@ Randomised controlled trial of 60 undergraduate OT interns (30 per group) in a o
 > "the experimental group scored significantly higher than the control group on both post-test theoretical knowledge (adjusted mean: 88.55 vs. 79.19; adjusted mean difference = 9.36, 95% CI [8.56, 10.16], F (1, 57) = 552.34, p < 0.001, partial η² = 0.91)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Some printed statistics are implausible: satisfaction correlates with theory score at r = 0.999 in the control group and 0.977 in the experimental group, and the change-score tests, t(30.14) = 22.41 and t(30.04) = 20.49, imply that all 30 control students gained almost exactly the same number of points (about 4 on theory, 5 on skills). The trial was registered retrospectively.
 
 ## Related Claims
 - [BOPPPS-CBL instruction is associated with significantly higher adjusted post-test knowledge scores than lecture-based learning in undergraduate HAI education](boppps-cbl-higher-adjusted-posttest-hai-knowledge.md) — related

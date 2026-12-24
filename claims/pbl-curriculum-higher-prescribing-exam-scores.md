@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Students in problem-based learning curricula outperform students in traditional curricula on the European Prescribing Exam
-description: Students in problem-based learning curricula outperform students in traditional curricula on the European Prescribing Exam
+title: "Across 16 European medical schools, students in problem-based curricula scored higher on a prescribing exam than students in traditional curricula, a difference the study could not separate from other school differences"
+description: "Across 16 European medical schools, students in problem-based curricula scored higher on a prescribing exam than students in traditional curricula, a difference the study could not separate from other school differences"
 id: pbl-curriculum-higher-prescribing-exam-scores
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Students in problem-based learning curricula outperform students in traditional curricula on the European Prescribing Exam
+# Across 16 European medical schools, students in problem-based curricula scored higher on a prescribing exam than students in traditional curricula, a difference the study could not separate from other school differences
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q2`
@@ -37,7 +37,7 @@ Donker, E. M., Piët, J. D., Brinkman, D. J., Richir, M. C., Papaioannidou, P., 
 
 `q2 · i?` · `associational · r2`
 
-Cross-sectional comparison across 16 European medical schools comparing exam scores between curriculum types. The article reports the PBL advantage as "+11.4% score, P < 0.001" in Examination 1 and "+6.3% score, P < 0.001" in Examination 2.
+Cross-sectional comparison across 16 European medical schools comparing exam scores between curriculum types. The article reports the PBL advantage as "+11.4% score, P < 0.001" in Examination 1 and "+6.3% score, P < 0.001" in Examination 2. Curriculum type belonged to the school: the only two schools with a national prescribing examination were also problem-based, and schools differed in when in the course the exam was taken. Participation was voluntary and mostly unsupervised at home.
 
 > "Students taught with a problem‐based learning curriculum outperformed students taught with a traditional learning curriculum in both Examination 1 (+11.4% score, P < 0.001), and Examination 2 (+6.3% score, P < 0.001)."
 

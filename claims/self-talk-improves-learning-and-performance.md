@@ -64,13 +64,16 @@ A systematic review of 47 studies on the self-talk–performance relationship, i
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does teaching learners short self-talk cues improve their performance on a task, and does it carry from motor tasks to academic work?* This table gathers the studies behind this claim and the 1 narrower claims that bear on it: **3 distinct studies** (2 quant-synthesis, 1 review), `q3`, 2 of 3 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does teaching learners short self-talk cues improve their performance on a task, and does it carry from motor tasks to academic work?* This table gathers the studies behind this claim and the 1 narrower claims that bear on it: **6 distinct studies** (4 quant-synthesis, 1 review, 1 causal), `q3`, 4 of 6 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [Hatzigeorgiadis et al. 2011](https://doi.org/10.1177/1745691611413136) | q3 · quant-synthesis · r? | i2 · medium effect, ES=.48 | this claim |
 | [Tod et al. 2011](https://doi.org/10.1123/jsep.33.5.666) | q3 · review · r? | i? | this claim |
 | [Graham & Perin 2007](https://doi.org/10.1037/0022-0663.99.3.445) | q3 · quant-synthesis · r? | i3 · large effect, weighted mean d=0.82 (95% CI 0.69–0.95) | [Strategy Instruction Improves Writing Quality](strategy-instruction-improves-writing-quality.md) (qualifies) |
+| [MacArthur et al. 2022](https://doi.org/10.1037/edu0000705) | q3 · causal · r3 | i3 · large effect on the course essay, Glass's Δ = 1.18; medium on a standardised writing test, 0.67 | [Strategy Instruction Improves Writing Quality](strategy-instruction-improves-writing-quality.md) (qualifies) |
+| [Kim et al. 2021](https://doi.org/10.1016/j.edurev.2021.100408) | q3 · quant-synthesis · r3 | i3 · large effect on writing quality, ES = 1.04 | [Strategy Instruction Improves Writing Quality](strategy-instruction-improves-writing-quality.md) (qualifies) |
+| Slavin et al. 2019 | q3 · quant-synthesis · r1 | i? | [Strategy Instruction Improves Writing Quality](strategy-instruction-improves-writing-quality.md) (qualifies) |
 <!-- synthesis:end -->
 
 ## Discussion
@@ -90,7 +93,7 @@ Open questions include how durable the effects are beyond immediate performance,
 - [Metacognitive strategy instruction, which includes comprehension monitoring, improves academic performance by a medium amount, and in one non-randomised study comprehension-monitoring training raised low achievers' reading scores](self-monitoring-comprehension-improves-learning.md) — related
 - [Five-year-olds struggle with memory-taxing serial motor tasks but perform nearly as well as nine-year-olds when the task is simple](serial-motor-task-complexity-age.md) — related
 - [Thought and language become increasingly interdependent in the first few years, with private speech evolving into inner speech as self-regulation](vygotsky-private-speech-inner-speech.md) — related
-- [Second language learners' private speech is associated with L2 development and motivation to learn the language](private-speech-associated-l2-development-motivation.md) — related
+- [University language students who were interested in learning the language reported frequent private speech in it, while those meeting a requirement reported little](private-speech-associated-l2-development-motivation.md) — related
 - [Universal self-regulation interventions improve self-regulation in children and adolescents, with a pooled effect size of d = 0.42 (95% CI, 0.32-0.53) on task performance scores.](universal-sr-interventions-improve-sr-pooled-d-042.md) — related
 - [Process-oriented (bottom-up) therapies for DCD show weak or null effects, while task-oriented approaches are effective in improving motor performance](process-oriented-weak-task-oriented-effective-dcd.md) — related
 - [Teachers and young people saw self-talk activities as most effective when grounded in authentic, realistic modelling, and young people rejected exaggerated positivity](self-talk-authentic-modelling.md) — related

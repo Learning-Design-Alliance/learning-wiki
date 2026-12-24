@@ -56,8 +56,7 @@ The RQ2 MANOVA showed a moderate multivariate complexity effect (η² = 0.11); u
 - [The interaction of complexity and desirable difficulty does not significantly affect posttest performance](complexity-difficulty-interaction-not-significant-performance.md) — related
 - [Delayed post-learning assessments of ICL, ECL, and GCL do not differ between increasing and decreasing complexity sequences](delayed-assessments-invariant-to-sequence.md) — related
 - [Real-life complex tasks carry high intrinsic cognitive load, requiring new load-management methods](real-life-tasks-high-intrinsic-load-need-management.md) — reports the opposite
-- [Task complexity strongly affects germane cognitive load in Round 1, with effects dissipating by post-test](complexity-germane-load-round-effects.md) — related
-- [Task complexity has a strong omnibus multivariate effect on performance, GCL, meta-awareness, and intrinsic interest combined](complexity-omnibus-manova-effect.md) — related
+- [Students given the full-complexity task from the start reported higher germane load in the first round only, with no group difference two days later](complexity-germane-load-round-effects.md) — related
 - [Metacognition correlates with meta-awareness in the gradually increasing complexity group in Round 2, but not significantly in the consistently high complexity group](metacognition-meta-awareness-correlation-by-condition.md) — related
 - [Learning is a process of development in which the beginner's mode of working constantly changes and cannot use expert methods](learning-is-developmental-beginner-methods-differ-from-experts.md) — related
 - [The highest-quality FB SBT studies with the most relevant outcomes shared curriculum integration and a gradual increase in task difficulty](curriculum-integration-task-difficulty-highest-quality.md) — related

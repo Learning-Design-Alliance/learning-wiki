@@ -46,7 +46,7 @@ Random-effects meta-analysis of seven studies (14 groups) comparing five-point-s
 
 ## Related Claims
 - [The coronary anastomosis learning curve on a simulator stabilizes after about 30 anastomoses](learning-curve-stabilizes-after-30-anastomoses.md) — related
-- [Simulation improves trainee scores on individual technical subtasks of coronary anastomosis](simulation-improves-anastomosis-subtask-scores.md) — a narrower finding that bears on this claim
+- [Trainees' scores on individual technical subtasks of coronary anastomosis were higher after simulation training than before it](simulation-improves-anastomosis-subtask-scores.md) — a narrower finding that bears on this claim
 - [Coronary anastomosis simulation training is associated with faster task completion than no formal simulation training](simulation-improves-coronary-anastomosis-time.md) — related
 - [Simulator fidelity does not significantly affect improvement rates in coronary anastomosis simulation training](simulator-fidelity-no-significant-effect.md) — related
 - [Junior and non-cardiothoracic residents show larger time improvements from coronary anastomosis simulation than senior residents](junior-residents-gain-more-time-from-simulation.md) — related

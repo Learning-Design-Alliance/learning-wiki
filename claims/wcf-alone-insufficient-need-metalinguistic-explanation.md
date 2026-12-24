@@ -42,10 +42,10 @@ Thematic analysis of the open-ended questionnaire. Students asked for rule expla
 > "Regarding whether WCF alone is adequate to help students learn from their misuse of English prepositions, 80% of the respondents reported that WCF alone is not enough."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The article itself prints 'only two students (12%)', but 2 of 25 is 8%; the d values (4.28, 4.62) follow from 2t/√df rather than from the printed means and SDs (about 3.6 and 4.5).
 
 ## Related Claims
-- [Most Omani EFL students report receiving and preferring direct written corrective feedback over indirect](students-prefer-direct-wcf.md) — related
+- [More Omani EFL students in one class found direct written corrective feedback effective (68%) than indirect (28%)](students-prefer-direct-wcf.md) — related
 - [Students overwhelmingly prefer focused written corrective feedback targeting specific errors at a time](students-prefer-focused-wcf.md) — related
 - [Written corrective feedback with an oral metalinguistic tutorial significantly improves Arabic EFL learners' preposition accuracy on an immediate post-test](wcf-improves-preposition-accuracy-immediate-posttest.md) — related
 - [On the immediate posttest of explicit L2 knowledge, direct CF and metalinguistic CF with rule explanations outperformed the control group while metalinguistic code CF did not.](cf-type-explicit-short-term-differences.md) — related

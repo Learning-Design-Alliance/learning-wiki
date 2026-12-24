@@ -1,7 +1,7 @@
 ---
 type: claim
-title: In-class chat engagement significantly predicts higher test scores in MAIC courses
-description: In-class chat engagement significantly predicts higher test scores in MAIC courses
+title: "Students who sent more and longer in-class chat messages scored higher on module tests in a MAIC course"
+description: "Students who sent more and longer in-class chat messages scored higher on module tests in a MAIC course"
 id: chat-engagement-predicts-test-scores
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# In-class chat engagement significantly predicts higher test scores in MAIC courses
+# Students who sent more and longer in-class chat messages scored higher on module tests in a MAIC course
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q2`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Regression analysis found in-class chat message frequency and length significantly predict standardized test and final exam scores, controlling for Module 1 scores. [→ Jifan Yu 2024](#jifan-yu-2024)
+`q2 i?` With Module 1 scores controlled, the number and length of in-class chat messages both predicted average module test scores, but only message length predicted final exam scores. [→ Jifan Yu 2024](#jifan-yu-2024)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Jifan Yu, Zheyuan Zhang, Daniel Zhang-li, Shangqing Tu, Zhanxin Hao, Ruimiao Li,
 
 `q2 · i?` · `associational · r2`
 
-Correlational analysis of over 100,000 learning records from the MAIC pilot, regressing standardized test scores on log message number and length with Module 1 controls (Table 2). The article reports 'in-class chat engagement is found to significantly predict higher test scores'; e.g., uncontrolled µ(log(MsgNum)) with AvgQuiz is 0.341***.
+Correlational analysis of students in the MAIC pilot course, relating standardized test scores to the log number and length of chat messages (Table 2). With Module 1 scores controlled, the coefficients for average module test score were 0.206 (number) and 0.177 (length), both significant; for the final exam they were 0.174 (number, not marked significant) and 0.235 (length, significant).
 
 > "A regression analysis of standardized test scores on in-class chat message metrics was performed, controlling for normalized scores from Module 1. As Table 2 shows, in-class chat engagement is found to significantly predict higher test scores."
 
@@ -54,10 +54,10 @@ Correlational analysis of over 100,000 learning records from the MAIC pilot, reg
 - [The pre/post-testing advantage cannot be attributed to extra training time: training time did not significantly predict final performance](training-time-null-covariate-latimier.md) — related
 - [Participation in Bazaar synchronous chat sessions is associated with roughly a 50 percent lower risk of dropout in an edX MOOC](chat-participation-halves-dropout-risk.md) — related
 - [Students used the synchronous chat room far more than other communication tools, while discussion forum use was relatively low](chat-room-dominant-communication-tool-usage.md) — related
-- [Better online learning outcomes in a flipped course tend to produce better in-class readiness, which further leads to better after-class performance and exam grades](spencer-2022-accumulative-fc-achievements.md) — related
+- [In a flipped calculus course, students with better online learning outcomes tended to be better prepared in class and to do better after class and on exams](spencer-2022-accumulative-fc-achievements.md) — related
 - [In face-to-face scenarios, workspace monitoring data yields a better estimate of academic achievement than LMS forum data](workspace-monitoring-beats-lms-forum-prediction.md) — related
 - [Time spent on tasks, days to hand in, and words in forums were the variables most related to final marks.](time-task-days-handin-word-forum-related-to-marks.md) — related
-- [Online learners' chat engagement and question quality improved over the five days of the online module](chat-engagement-improved-over-five-days.md) — related
+- [Online learners' chat activity was higher, and their questions were judged better, on the last day of a five-day online module than on the first](chat-engagement-improved-over-five-days.md) — related
 - [In low-performing online participants, self-organization, commuting time, and preference for intensive reviewing predict examination scores](low-performers-online-predictors.md) — related
 - [Higher e-module engagement clusters had marginally higher final course grades, with significant differences for the Journal Article assignment and Concept Map modules](engagement-final-grade-differences-journal-concept-map.md) — related
 - [Class participation significantly moderates the knowledge-score change from mid-test to post-test in flipped classroom learning](class-participation-moderates-flipped-gain.md) — related

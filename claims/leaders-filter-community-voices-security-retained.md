@@ -1,7 +1,7 @@
 ---
 type: claim
-title: District leaders filtered student and community voices through their own perspectives, so neither district fully removed security personnel despite calls to end policing in schools
-description: District leaders filtered student and community voices through their own perspectives, so neither district fully removed security personnel despite calls to end policing in schools
+title: "In two districts that kept school security personnel despite calls to end policing in schools, part of the reason was that leaders filtered student and community voices through their own beliefs"
+description: "In two districts that kept school security personnel despite calls to end policing in schools, part of the reason was that leaders filtered student and community voices through their own beliefs"
 id: leaders-filter-community-voices-security-retained
 status: review
 generated:
@@ -15,21 +15,21 @@ sources:
     resource: "https://eric.ed.gov/?id=ED641760"
     title: "Duchesneau, N., & Zapata, M. (2023). Creating Safer Schools: A Case Study. The Education Trust. https://eric.ed.gov/?id=ED641760"
     author: "Duchesneau, N., & Zapata, M."
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 3
 ---
 
-# District leaders filtered student and community voices through their own perspectives, so neither district fully removed security personnel despite calls to end policing in schools
+# In two districts that kept school security personnel despite calls to end policing in schools, part of the reason was that leaders filtered student and community voices through their own beliefs
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · qualitative `r3` · `q2`
+> **Evidence** · 1 study · qualitative `r3` · `q1`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person · recheck by 2026: local conditions change quickly
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on an ERIC document (a report, conference paper or thesis). It is kept because a design page cites it; treat it as a lead to check, not an established finding.
 
 ## Subclaims
-`q2 i?` District leaders' retention of physical security was partly due to filtering community voices through their own belief that physical security measures are necessary for school safety. [→ Duchesneau 2023](#duchesneau-2023)
+`q1 i?` District leaders' retention of physical security was partly due to filtering community voices through their own belief that physical security measures are necessary for school safety. [→ Duchesneau 2023](#duchesneau-2023)
 
 ## Evidence
 
@@ -37,9 +37,9 @@ sources:
 
 Duchesneau, N., & Zapata, M. (2023). Creating Safer Schools: A Case Study. The Education Trust. https://eric.ed.gov/?id=ED641760
 
-`q2 · i?` · `qualitative · r3`
+`q1 · i?` · `qualitative · r3`
 
-Interviews with 7 school board members and 8 district administrators in TSD and 3 district administrators in RSD, plus board meeting transcripts in RSD. The report attributes retained security to leaders' "filtering of student and community voices through their own perspectives." Qualitative interview finding; no effect size.
+Interviews with 7 school board members and 8 district administrators in TSD and 3 district administrators in RSD, plus board meeting transcripts in RSD. The report attributes retained security in part to leaders' "filtering of student and community voices through their own perspectives." Qualitative interview finding; no effect size.
 
 > "Findings suggest this choice was, in part, due to district leaders’ filtering of student and community voices through their own perspectives — including the belief that physical security measures are necessary for school safety."
 

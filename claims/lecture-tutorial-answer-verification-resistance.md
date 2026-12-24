@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Many students wanted Lecture-Tutorial answers provided, and instructors reported less resistance after adding explicit post-tutorial debriefing
-description: Many students wanted Lecture-Tutorial answers provided, and instructors reported less resistance after adding explicit post-tutorial debriefing
+title: "About a third of students in one astronomy course wanted Lecture-Tutorial answers provided, and instructors reported less resistance after presenting the follow-up clicker questions as an explicit debrief"
+description: "About a third of students in one astronomy course wanted Lecture-Tutorial answers provided, and instructors reported less resistance after presenting the follow-up clicker questions as an explicit debrief"
 id: lecture-tutorial-answer-verification-resistance
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-11-17
 evidence_strength: weak
 newest_evidence: 2015
-source_checked: 2026-12-22
 sources:
   - id: sissi-l-li-2015
     resource: "https://doi.org/10.48550/arXiv.1411.5738"
@@ -29,15 +28,15 @@ sources:
     rigour: 2
 ---
 
-# Many students wanted Lecture-Tutorial answers provided, and instructors reported less resistance after adding explicit post-tutorial debriefing
+# About a third of students in one astronomy course wanted Lecture-Tutorial answers provided, and instructors reported less resistance after presenting the follow-up clicker questions as an explicit debrief
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · design `r2` · `q1`
-> **Currency** · newest study 2015 · checked against its sources 2026-12-22 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q1 i?` A peer instructor's end-of-class summary records that in Spring 2013, 18 of 53 students wanted LT answers and 20 of 53 disliked the Lecture-Tutorials; instructors reported less resistance after their explicit debriefing changes (an instructor report, not a measured outcome). [→ Sissi L. Li 2015](#sissi-l-li-2015)
-`q1 i?` After adding explicit clicker-question debriefs and public consensus checks, instructors reported less resistance to the tutorials with almost no added lecture time. [→ Sissi L. Li 2015 (2)](#sissi-l-li-2015-2)
+`q1 i?` After introducing the usual follow-up clicker questions explicitly as a debrief and having the class answer a key tutorial question aloud together, instructors reported less resistance to the tutorials with almost no added lecture time. [→ Sissi L. Li 2015 (2)](#sissi-l-li-2015-2)
 
 ## Evidence
 
@@ -66,4 +65,4 @@ Instructor-reported outcome after modifying responses: beginning the post-tutori
 
 ## Related Claims
 - [Student ratings of tutorial utility were comparable to other course elements in SP12 but rated significantly lower than pure lecturing in FA12](tutorial-utility-ratings-semester-variation.md) — related
-- [For material students have prior knowledge of (work-energy theorem), tutorial effectiveness depends significantly on teaching quality, with the ideal Socratic implementation best](instructor-quality-matters-with-prior-knowledge.md) — related
+- [On a topic students had already met (work-energy theorem), groups led by a highly skilled Socratic teaching assistant scored higher than most other tutorial versions; on a new topic (momentum) the versions did not differ](instructor-quality-matters-with-prior-knowledge.md) — related

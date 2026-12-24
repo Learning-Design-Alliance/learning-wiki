@@ -54,6 +54,6 @@ Independent-samples t-tests and Bayesian t-tests compared HIIT and LOW groups (1
 - [The timing of acute exercise relative to learning modulates memory consolidation](acute-exercise-timing-memory.md) — related
 - [Performance improvements during early motor skill learning occur predominantly during short rest periods (micro-offline gains), replicated in a large crowdsourced sample and in a laboratory study](micro-offline-gains-replicated-crowdsourced.md) — related
 - [Random termination of practice periods does not reduce micro-offline gains, ruling out preemptive motor slowing](unpredictable-practice-termination-rules-out-preemptive-slowing.md) — related
-- [Halving practice-period duration from 10 s to 5 s leaves micro-offline gains unchanged, arguing against recovery from motor fatigue](micro-offline-gains-independent-of-practice-duration.md) — related
+- [Micro-offline gains were equivalent with 5 s and 10 s practice periods, which argues against recovery from motor fatigue as their source](micro-offline-gains-independent-of-practice-duration.md) — related
 - [Micro-offline gains are inconsistent with a dominant contribution of latent motor slowing, supporting consolidation as their driver](micro-offline-gains-support-consolidation-not-fatigue-recovery.md) — related
 - [HIIT did not selectively influence online or offline learning subcomponents relative to active control](no-selective-hiit-effect-online-offline.md) — related

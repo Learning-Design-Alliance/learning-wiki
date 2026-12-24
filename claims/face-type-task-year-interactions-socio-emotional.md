@@ -47,5 +47,5 @@ Follow-ups of the mixed ANOVA interactions showed "children were more accurate f
 
 ## Related Claims
 - [SEE+ shows near transfer to cartoon character faces in both year groups, but far transfer to real faces is weak and limited to Year 3](see-plus-near-transfer-cartoon-far-transfer-weak.md) — related
-- [SEE+ training improves 7- to 10-year-olds' performance on socio-emotional emotion recognition and theory of mind tasks relative to active and teaching-as-usual controls](see-plus-improves-socio-emotional-task-performance.md) — related
+- [SEE+ training slightly improves 7- to 10-year-olds' emotion recognition and theory of mind on tasks using the programme's own cartoon characters, with no strong evidence of transfer to photographs of real children](see-plus-improves-socio-emotional-task-performance.md) — related
 - [SEE+ shows no benefit on the cognitive and affective theory of mind vignette task](see-plus-no-benefit-vignette-task.md) — related

@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.48550/arXiv.2512.23633"
     title: "LearnLM Team, Google & Eedi. (2025). AI tutoring can safely and effectively support students: An exploratory RCT in UK classrooms. [doi:10.48550/arXiv.2512.23633](https://doi.org/10.48550/arXiv.2512.23633)"
     author: "LearnLM Team, Google & Eedi"
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 2
@@ -22,7 +22,7 @@ sources:
     resource: "https://doi.org/10.48550/arXiv.2512.23633"
     title: "LearnLM Team, Google & Eedi. (2025). AI tutoring can safely and effectively support students: An exploratory RCT in UK classrooms. [doi:10.48550/arXiv.2512.23633](https://doi.org/10.48550/arXiv.2512.23633)"
     author: "LearnLM Team, Google & Eedi"
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 2
@@ -31,12 +31,12 @@ sources:
 # Supervising tutors praised LearnLM's Socratic dialogue, and three of five interviewed tutors reported professional growth from supervising it
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · qualitative `r2` · `q2`
+> **Evidence** · 1 study (2 entries) · qualitative `r2` · `q1`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` The most prominent interview theme, raised independently by all five interviewed tutors, was LearnLM's consistent use of Socratic dialogue. [→ LearnLM Team 2025](#learnlm-team-2025)
-`q2 i?` Three tutors reported that supervising LearnLM's high standard of instruction prompted professional growth and development. [→ LearnLM Team 2025 (2)](#learnlm-team-2025-2)
+`q1 i?` The most prominent interview theme, raised independently by all five interviewed tutors, was LearnLM's consistent use of Socratic dialogue. [→ LearnLM Team 2025](#learnlm-team-2025)
+`q1 i?` Three tutors reported that supervising LearnLM's high standard of instruction prompted professional growth and development. [→ LearnLM Team 2025 (2)](#learnlm-team-2025-2)
 
 ## Evidence
 
@@ -44,7 +44,7 @@ sources:
 
 LearnLM Team, Google & Eedi. (2025). AI tutoring can safely and effectively support students: An exploratory RCT in UK classrooms. [doi:10.48550/arXiv.2512.23633](https://doi.org/10.48550/arXiv.2512.23633)
 
-`q2 · i?` · `qualitative · r2`
+`q1 · i?` · `qualitative · r2`
 
 Semi-structured interviews with a random subset of five supervising tutors, analyzed thematically. All five independently raised "LearnLM’s consistent use of Socratic dialogue" as the most prominent theme.
 
@@ -54,7 +54,7 @@ Semi-structured interviews with a random subset of five supervising tutors, anal
 
 LearnLM Team, Google & Eedi. (2025). AI tutoring can safely and effectively support students: An exploratory RCT in UK classrooms. [doi:10.48550/arXiv.2512.23633](https://doi.org/10.48550/arXiv.2512.23633)
 
-`q2 · i?` · `qualitative · r2`
+`q1 · i?` · `qualitative · r2`
 
 Same interview study of five tutors. Three reported that supervising the instruction prompted "professional growth and development," with tutors comparing the experience to watching another teacher.
 

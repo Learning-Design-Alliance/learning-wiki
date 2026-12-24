@@ -47,7 +47,7 @@ Post-session five-point Likert-style questionnaires from 191 feedback datasets, 
 ## Related Claims
 - [The simulation scenario (cardiac arrest vs life-threatening asthma) has no significant impact on subjective engagement or enjoyment](scenario-type-no-effect-subjective-engagement-enjoyment.md) — related
 - [Facilitator-observed engagement is significantly higher in VR simulation than in desktop simulation](vr-simulation-higher-observed-engagement-beri.md) — related
-- [Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (d = -0.10 across 9 tests)](immersion-principle-no-vr-benefit.md) — related
+- [Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (effect size -0.10 across 9 tests)](immersion-principle-no-vr-benefit.md) — related
 - [Conventional training received significantly higher ratings for perceived realism and immersion than VR-based training (r=0.774)](conventional-training-higher-realism-immersion.md) — related
 - [Students' mean heart rates are significantly higher during VR simulation than during desktop simulation](vr-simulation-higher-mean-heart-rate-than-desktop.md) — related
 - [Students' maximum heart rates are significantly higher during VR simulation than during desktop simulation of emergency scenarios](vr-simulation-higher-maximum-heart-rate-than-desktop.md) — related

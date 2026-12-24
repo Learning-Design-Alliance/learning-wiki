@@ -44,7 +44,7 @@ The SE-Coach's key innovative point was that prompts should be "tailored to stud
 
 - [Eye-tracker attention patterns significantly improved a student model's ability to capture self-explanation versus a time-based predictor](../claims/eye-tracking-improves-self-explanation-modeling.md) [+W]
 - [Adaptive SE-Coach scaffolding improved problem-solving performance for students in the early stage of learning Newton's Laws, at p<0.05](../claims/se-coach-adaptive-scaffolding-early-stage-learning-gains.md) [+W]
-- [Explicit tutorial interventions successfully stimulated self-explanation in the SE-Coach evaluation](../claims/se-coach-interventions-stimulate-self-explanation.md) [+W]
+- [Log data from the SE-Coach evaluation suggested that explicit tutorial interventions were quite successful at prompting self-explanation](../claims/se-coach-interventions-stimulate-self-explanation.md) [+W]
 
 ## Related Patterns
 - [Develop Understanding](../patterns/develop-understanding.md): carries out Guide with self-explanation

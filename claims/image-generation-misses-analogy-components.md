@@ -49,4 +49,4 @@ Case evaluation of the second phase, converting text analogies to static images.
 - [Creating dynamic visual analogies posed challenges in devising suitable transitions or motions](dynamic-analogy-motion-challenges.md) — related
 - [Current AI tutoring systems misinterpret complex STEM engineering diagrams, omitting edges, misclassifying component connections, and flattening hierarchical topologies](ai-systems-misinterpret-stem-diagrams.md) — a broader claim this one bears on
 - [LLM factual errors during collaborative circuit debugging occurred almost exclusively after image inputs, attributed to limited 3D spatial reasoning from breadboard or PCB photos](llm-factual-errors-after-image-inputs-3d-reasoning.md) — related
-- [The tool generates informative text-based analogies from STEM concepts in preliminary trials](tool-generates-informative-text-analogies.md) — related
+- [In its developers' own trials, a GPT-4 tool wrote informative text analogies for STEM concepts, but its image versions often left out parts of the analogy](tool-generates-informative-text-analogies.md) — related

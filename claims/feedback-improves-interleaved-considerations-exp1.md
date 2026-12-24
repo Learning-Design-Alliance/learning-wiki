@@ -50,5 +50,5 @@ After feedback, the effectiveness difference between strategies was no longer st
 - [Learners Misjudge Spacing Benefits](learners-misjudge-spacing-benefits.md) — a broader claim this one bears on
 - [Interleaving Improves Discrimination](interleaving-improves-discrimination.md) — related
 - [Perceived effort is higher and perceived learning lower for interleaving than blocking, and experience-mediated increases in perceived learning raise interleaving choices](interleaving-effort-learning-ratings-onan.md) — related
-- [The intervention corrects erroneous strategy beliefs: perceived effectiveness of blocked practice falls and interleaved practice rises in the intervention condition](intervention-corrects-interleaving-beliefs.md) — related
+- [The intervention shifts strategy beliefs: students rate blocked practice as less effective and interleaved practice as more effective, though the between-group difference for interleaving is not significant after a delay](intervention-corrects-interleaving-beliefs.md) — related
 - [Many students are unaware of interleaved practice's learning benefits and perceive it as more effortful than blocking](students-unaware-interleaving-benefits-effortful.md) — related

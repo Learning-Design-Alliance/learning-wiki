@@ -45,5 +45,5 @@ Thematic analysis of a group interview with five control-group students; they al
 Problems in the article itself, found on checking this page against it: Self-efficacy post-test means of 32.70 (SD 3.87) and 17.10 (SD 3.72) imply a gap of about four SDs, which does not fit F(1, 41) = 9.85 and partial eta squared 0.194; the achievement F prints 33 error df where 44 students and one covariate give 41.
 
 ## Related Claims
-- [Teachers support interdisciplinary curriculum integration but identify resource limitations, not curricular constraints, as the main barrier](e-textile-steam-integration-attitudes-barriers.md) — related
+- [Science teachers who had attended an e-textile STEAM camp favoured interdisciplinary teaching and named limited resources, more than curriculum standards, as the barrier](e-textile-steam-integration-attitudes-barriers.md) — related
 - [First-year senior high school students in a flipped-classroom weaving class scored higher on the textile weaving post-test than a class taught in the traditional teacher-centred way](fc-enhances-weaving-achievement-shs.md) — related

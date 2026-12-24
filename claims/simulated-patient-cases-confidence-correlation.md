@@ -45,6 +45,5 @@ Observational cohort questionnaire study of 4th- and 5th-year dental students; 8
 
 
 ## Related Claims
-- [Student perception of the simulated patient cases was overwhelmingly positive, with 96.70% agreeing the cases developed clinical skills](simulated-cases-positive-perceptions.md) — related
 - [Students reported increased confidence across technical and non-technical skills, highest for dental dam placement and lowest for endodontic therapy](simulated-cases-confidence-item-ratings.md) — related
 - [Feedback-oriented and interactive instructional methods are associated with improvements in clinical reasoning, procedural skills, and learner confidence in orthodontic postgraduate education](feedback-oriented-interactive-methods-improve-orthodontic-clinical-competence.md) — related

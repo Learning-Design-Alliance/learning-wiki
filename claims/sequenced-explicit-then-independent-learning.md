@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Sequenced explicit instruction then guided independent learning: students benefit from explicit instruction early and guided independence as fluency develops"
-description: "Sequenced explicit instruction then guided independent learning: students benefit from explicit instruction early and guided independence as fluency develops"
+title: "Load reduction instruction recommends explicit instruction in the early stages of learning, then guided independent learning as fluency develops"
+description: "Load reduction instruction recommends explicit instruction in the early stages of learning, then guided independent learning as fluency develops"
 id: sequenced-explicit-then-independent-learning
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Sequenced explicit instruction then guided independent learning: students benefit from explicit instruction early and guided independence as fluency develops
+# Load reduction instruction recommends explicit instruction in the early stages of learning, then guided independent learning as fluency develops
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Under LRI, students benefit from predominantly explicit instruction in early stages of task and content mastery, then are further enriched by a guided independent phase as automaticity and fluency develop. [→ Andrew J. Martin 2023](#andrew-j-martin-2023)
+`q2 i?` The load reduction instruction (LRI) framework argues that students benefit from predominantly explicit instruction in the early stages of task and content mastery, and then from a guided independent phase as automaticity and fluency develop. [→ Andrew J. Martin 2023](#andrew-j-martin-2023)
 
 ## Evidence
 
@@ -47,4 +47,4 @@ The review's theoretical argument for LRI holds that the sequencing of explicit 
 ## Related Claims
 - [Expertise reversal effect: learners with developed fluency do not benefit from unnecessarily explicit instruction and benefit more from open problem-solving approaches](expertise-reversal-effect-lri.md) — related
 - [Mentored inquiry with staged mechanistic sensemaking supports the transition from intuitive to formal equation reasoning](mentored-inquiry-supports-transition-from-intuitive-to-formal-equation-reasoning.md) — related
-- [Progressive scaffold fading moved teachers from guided participation toward independent justification, generalization, and task design](ai-scaffold-fading-independent-justification.md) — related
+- [Teachers described AI-guided modules that gave explicit guidance early and later asked them to justify and generalize without hints as like a coach fading away](ai-scaffold-fading-independent-justification.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The article argues that pairing GenAI-vulnerable assessment formats as twins mitigates validity threats by triangulating evidence
-description: The article argues that pairing GenAI-vulnerable assessment formats as twins mitigates validity threats by triangulating evidence
+title: "The article argues that pairing a GenAI-vulnerable assessment with a less vulnerable twin on the same outcomes mitigates validity threats by triangulating evidence"
+description: "The article argues that pairing a GenAI-vulnerable assessment with a less vulnerable twin on the same outcomes mitigates validity threats by triangulating evidence"
 id: assessment-twins-triangulate-evidence-mitigate-threats
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# The article argues that pairing GenAI-vulnerable assessment formats as twins mitigates validity threats by triangulating evidence
+# The article argues that pairing a GenAI-vulnerable assessment with a less vulnerable twin on the same outcomes mitigates validity threats by triangulating evidence
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r2` · `q1`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q1 i?` The twin approach helps mitigate GenAI validity threats by triangulating evidence across pedagogically valuable, yet GenAI-vulnerable, assessment formats. [→ Jasper Roe 2026](#jasper-roe-2026)
+`q1 i?` The authors argue that the twin approach mitigates GenAI validity threats by pairing a valuable but GenAI-vulnerable task with a less vulnerable one, such as an essay with an oral defence, so that performance on each can be cross-checked. [→ Jasper Roe 2026](#jasper-roe-2026)
 
 ## Evidence
 
@@ -37,12 +37,11 @@ Jasper Roe, Mike Perkins, Louie Giray. (2026). Assessment twins: An approach for
 
 `q1 · i?` · `theoretical · r2`
 
-This is the article's own conceptual argument, not an empirical test: the authors explain how triangulation across twin tasks mitigates validity threats. The article offers no data; the support is the theoretical rationale itself, described as "triangulating evidence across pedagogically valuable, yet GenAI-vulnerable, assessment formats".
+This is the article's own conceptual argument, not an empirical test: the authors explain how triangulation across twin tasks mitigates validity threats. The authors say there are no existing empirical cases of a twin strategy in action. The article offers no data; the support is the theoretical rationale itself, described as "triangulating evidence across pedagogically valuable, yet GenAI-vulnerable, assessment formats".
 
 > "We explain how the twin approach helps mitigate validity threats by triangulating evidence across pedagogically valuable, yet GenAI-vulnerable, assessment formats."
 
 ## Discussion
-
 ## Related Claims
 
 - [Proposition 4: evidence gathered through distinct demands supports capability claims better than multiple records of the same performance](proposition-4-distinct-evidence-demands.md) — the general claim this finding bears on, with the studies behind it

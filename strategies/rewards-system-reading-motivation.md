@@ -38,7 +38,7 @@ After observing that one experimental participant scored below the maximum and s
 
 ## Claims
 
-- [Experimental-group students with learning disabilities scored higher on a reading comprehension test after the group story-mapping intervention than control-group students](../claims/group-story-mapping-higher-comprehension-scores.md) [+W]
+- [In a four-student study, the two students with learning disabilities taught with group story-mapping scored higher on a reading comprehension test than the two who were not](../claims/group-story-mapping-higher-comprehension-scores.md) [+W]
 
 ## Related Strategies
 

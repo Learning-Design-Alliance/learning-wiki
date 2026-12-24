@@ -68,4 +68,4 @@ In the same ANCOVA analysis of the two intervention groups, the article reports 
 - [Scenario-based simulation yields higher post-test knowledge scores than video-based training in anaesthesia undergraduates learning perioperative anaphylaxis management](sbs-higher-post-test-than-vbt-perioperative-anaphylaxis.md) — related
 - [Scenario-based training produced higher post-test BLS skill scores than video training and control in nurse anesthesia students](sg-posttest-bls-skill-exceeds-vg-cg.md) — related
 - [The control group showed no statistically significant change in BLS knowledge or skill from pre-test to post-test](control-group-no-bls-knowledge-skill-change.md) — related
-- [Both video-based and simulation-based training significantly improve paediatric BLS knowledge immediately after training](video-and-simulation-improve-bls-knowledge-immediately.md) — related
+- [Paediatric basic life support knowledge scores rose from before to just after both video-based and simulation-based training, with no significant difference between the two](video-and-simulation-improve-bls-knowledge-immediately.md) — related

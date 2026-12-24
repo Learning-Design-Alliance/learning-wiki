@@ -17,7 +17,7 @@ sources:
 # Use OFC+CBL for cognitive reasoning development and reserve on-site SBL for psychomotor skill training in a blended approach
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 8 claims (8 for) · 4 studies (3 causal, 1 quant-synthesis), `q2`–`q3` · 4 of 4 report an effect size · 8 claims rest on one study
+> **Evidence** · 8 claims (8 for) · 4 studies (3 causal, 1 quant-synthesis), `q1`–`q3` · 4 of 4 report an effect size · 8 claims rest on one study
 
 ## Description
 The article's practical implication is that "OFC + CBL is most appropriate when the educational objective is to strengthen cognitive reasoning, conceptual clarity, and decision-making in complex scenarios, especially when simulation resources are limited." In-person SBL "remains necessary for tasks requiring psychomotor competence, procedural confidence, and experiential error analysis." The recommended implementation is "a blended approach that uses OFC + CBL for cognitive development and SBL for skill-based training" to provide comprehensive preparation for nursing students.

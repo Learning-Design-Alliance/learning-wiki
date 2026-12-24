@@ -51,7 +51,7 @@ Retrospective analysis of routinely collected clerkship assessment data at the U
 
 ## Related Claims
 - [Mini-CEX scores show grade inflation from the first assessment, with low and high OSCE performers receiving almost identical inflated scores](mini-cex-grade-inflation-from-first-assessment.md) — related
-- [End-of-rotation OSCE total score correlated moderately with FCB-CHOPS (r = 0.61) and mini-CEX (r = 0.48), indicating overlapping but non-identical constructs](osce-correlates-fcb-chops-mini-cex.md) — reports the opposite
+- [In one small radiation oncology cohort, end-of-rotation OSCE scores correlated moderately with workplace-based plan-review (FCB-CHOPS, r = 0.61) and mini-CEX (r = 0.48) scores](osce-correlates-fcb-chops-mini-cex.md) — reports the opposite
 - [Both educators' evaluations and students' self-assessments correlate weakly but significantly with first-year OSCE communication scores](weak-osce-correlations-self-and-educator-ratings.md) — related
 - [Correlations between different OSCE station scores are weak, with a pooled Pearson correlation of 0.27](pt-osce-station-station-correlation-weak.md) — related
 - [Prior OSCE performance did not significantly predict 'overall' mini-CEX scores in the multifactorial model](osce-performance-did-not-predict-mini-cex-scores.md) — related

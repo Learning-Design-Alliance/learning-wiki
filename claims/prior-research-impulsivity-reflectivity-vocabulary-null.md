@@ -49,7 +49,7 @@ The article reports, citing Rastegar and Safari (2017), that these personality l
 - [Oral and written output-based instruction do not differ significantly in effect on vocabulary learning of impulsive EFL learners](no-oral-written-difference-impulsive-vocabulary.md) — related
 - [Impulsive EFL learners taught with written output-based instruction significantly outperform control-group learners on vocabulary posttests](impulsive-written-output-outperforms-control-vocabulary.md) — related
 - [Oral and written output-based instruction do not differ significantly in effect on vocabulary learning of reflective EFL learners](no-oral-written-difference-reflective-vocabulary.md) — related
-- [Impulsive EFL learners taught with oral output-based instruction significantly outperform control-group learners, with a moderate effect](impulsive-oral-output-outperforms-control-vocabulary.md) — related
+- [Impulsive EFL learners taught with oral output-based instruction scored significantly higher on a vocabulary posttest than control-group learners, a moderate difference](impulsive-oral-output-outperforms-control-vocabulary.md) — related
 - [Reflective EFL learners taught with written output-based instruction significantly outperform control-group learners on vocabulary posttests](reflective-written-output-outperforms-control-vocabulary.md) — related
 - [Reflective EFL learners taught with oral output-based instruction significantly outperform control-group learners on vocabulary posttests](reflective-oral-output-outperforms-control-vocabulary.md) — related
 - [Reflectivity does not have a statistically significant effect on reading comprehension of Iranian EFL learners](reflectivity-no-effect-reading-comprehension-iranian-efl.md) — related

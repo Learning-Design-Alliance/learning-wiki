@@ -11,16 +11,16 @@ evidence_strength: moderate
 newest_evidence: 2018
 sources:
   - id: gordon-2018
-    resource: "https://consortium.uchicago.edu/surveys"
-    title: "Gordon, M.F., Jiang, J.Y., Kapadia Matsko, K., Ronfeldt, M., Greene Nolan, H.G., & Reininger, M. (2018). On the path to becoming a teacher: The landscape of student teaching in Chicago Public Schools. Chicago, IL: University of Chicago Consortium on School Research. https://consortium.uchicago.edu/surveys"
+    resource: "https://eric.ed.gov/?id=ED589727"
+    title: "Gordon, M.F., Jiang, J.Y., Kapadia Matsko, K., Ronfeldt, M., Greene Nolan, H.G., & Reininger, M. (2018). On the path to becoming a teacher: The landscape of student teaching in Chicago Public Schools. Chicago, IL: University of Chicago Consortium on School Research. https://eric.ed.gov/?id=ED589727"
     author: "Gordon, M.F., Jiang, J.Y., Kapadia Matsko, K., Ronfeldt, M., Greene Nolan, H.G., & Reininger, M."
     q: 2
     i: 0
     kind: associational
     rigour: 2
   - id: gordon-2018-2
-    resource: "https://consortium.uchicago.edu/surveys"
-    title: "Gordon, M.F., Jiang, J.Y., Kapadia Matsko, K., Ronfeldt, M., Greene Nolan, H.G., & Reininger, M. (2018). On the path to becoming a teacher: The landscape of student teaching in Chicago Public Schools. Chicago, IL: University of Chicago Consortium on School Research. https://consortium.uchicago.edu/surveys"
+    resource: "https://eric.ed.gov/?id=ED589727"
+    title: "Gordon, M.F., Jiang, J.Y., Kapadia Matsko, K., Ronfeldt, M., Greene Nolan, H.G., & Reininger, M. (2018). On the path to becoming a teacher: The landscape of student teaching in Chicago Public Schools. Chicago, IL: University of Chicago Consortium on School Research. https://eric.ed.gov/?id=ED589727"
     author: "Gordon, M.F., Jiang, J.Y., Kapadia Matsko, K., Ronfeldt, M., Greene Nolan, H.G., & Reininger, M."
     q: 2
     i: 2
@@ -42,7 +42,7 @@ sources:
 
 ### Gordon 2018
 
-Gordon, M.F., Jiang, J.Y., Kapadia Matsko, K., Ronfeldt, M., Greene Nolan, H.G., & Reininger, M. (2018). On the path to becoming a teacher: The landscape of student teaching in Chicago Public Schools. Chicago, IL: University of Chicago Consortium on School Research. https://consortium.uchicago.edu/surveys
+Gordon, M.F., Jiang, J.Y., Kapadia Matsko, K., Ronfeldt, M., Greene Nolan, H.G., & Reininger, M. (2018). On the path to becoming a teacher: The landscape of student teaching in Chicago Public Schools. Chicago, IL: University of Chicago Consortium on School Research. https://eric.ed.gov/?id=ED589727
 
 `q2 · i0` · `associational · r2`
 
@@ -52,7 +52,7 @@ For the 2014-15 cohort linked to first-year REACH observation scores, "the corre
 
 ### Gordon 2018 (2)
 
-Gordon, M.F., Jiang, J.Y., Kapadia Matsko, K., Ronfeldt, M., Greene Nolan, H.G., & Reininger, M. (2018). On the path to becoming a teacher: The landscape of student teaching in Chicago Public Schools. Chicago, IL: University of Chicago Consortium on School Research. https://consortium.uchicago.edu/surveys
+Gordon, M.F., Jiang, J.Y., Kapadia Matsko, K., Ronfeldt, M., Greene Nolan, H.G., & Reininger, M. (2018). On the path to becoming a teacher: The landscape of student teaching in Chicago Public Schools. Chicago, IL: University of Chicago Consortium on School Research. https://eric.ed.gov/?id=ED589727
 
 `q2 · i2` · `associational · r2`
 

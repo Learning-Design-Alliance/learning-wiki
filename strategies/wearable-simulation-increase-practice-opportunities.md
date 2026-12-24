@@ -41,7 +41,7 @@ The article recommends using simulation tools combined with operating videos and
 - [Hypoglycemia incidence does not differ significantly between simulation-trained and traditionally trained patients](../claims/hypoglycemia-no-significant-difference-training.md) [+W]
 - [Simulation-tool training shortens the detailed teaching and mastery stages of insulin injection learning compared with traditional training](../claims/simulation-tool-shortens-insulin-injection-learning-time.md) [+W]
 - [First subcutaneous injection success rate is higher with simulation-tool training (73.33%) than traditional training (46.67%)](../claims/simulation-training-first-injection-success-rate.md) [+W]
-- [Simulation-tool training yields higher injection skill scores at first injection, pre-discharge, and one month after discharge](../claims/simulation-training-higher-injection-skill-scores.md) [+W]
+- [Diabetic patients trained with a simulation tool scored higher on insulin injection skills than traditionally trained patients at first injection, before discharge and one month after discharge](../claims/simulation-training-higher-injection-skill-scores.md) [+W]
 - [Subcutaneous fat hyperplasia incidence is lower with simulation-tool training (3.3%) than traditional training (15.0%)](../claims/simulation-training-lower-fat-hyperplasia.md) [+W]
 
 ## Related Patterns

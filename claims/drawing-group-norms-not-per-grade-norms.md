@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Drawing ability scores rise from grade IB to grade 8A, but the data support group norms rather than a distinctive norm for each grade
-description: Drawing ability scores rise from grade IB to grade 8A, but the data support group norms rather than a distinctive norm for each grade
+title: "Drawing scores rose unevenly from grade 1B to 8A, and the author could suggest typical scores only for groups of grades, not for each grade"
+description: "Drawing scores rose unevenly from grade 1B to 8A, and the author could suggest typical scores only for groups of grades, not for each grade"
 id: drawing-group-norms-not-per-grade-norms
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Drawing ability scores rise from grade IB to grade 8A, but the data support group norms rather than a distinctive norm for each grade
+# Drawing scores rose unevenly from grade 1B to 8A, and the author could suggest typical scores only for groups of grades, not for each grade
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
 > **Currency** · newest study 1915 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Median drawing scores increase across grades, yet adjacent grades are so similar that norms can only be established for groups of grades, not for each grade individually. [→ Childs 1915](#childs-1915)
+`q2 i?` Median drawing scores rose from about 5.5 in grade 1B to 9.5 in grade 8A, but unevenly, with a long plateau after grade 3, so the author gave characteristic scores for five groups of grades and not for each grade. [→ Childs 1915](#childs-1915)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Childs, H. G. (1915). Measurement of the drawing ability of two thousand one hun
 
 `q2 · i?` · `design · r2`
 
-Summary of the combined distribution tables for 1,405 pupils in system A and 487 pupils in one school of system B, tabulated by grade. The author concludes that "no distinctive norm can be established for each grade" and instead proposes five grade groups with characteristic scores ranging from about 4.5-5.5 for the lowest group to 8.6-9.3 for the highest.
+Summary of the combined distribution tables for 1,405 pupils in system A and 487 pupils in one school of system B, tabulated by grade. The author concludes that "no distinctive norm can be established for each grade" and instead proposes five grade groups with characteristic scores ranging from about 4.5-5.5 for the lowest group to 8.6-9.3 for the highest. He cautions that the findings should not be taken as establishing norms of drawing ability, because they cover one kind of drawing in a very limited number of schools.
 
 > "From this it would seem that no distinctive norm can be established for each grade, but rather by groups as indicated below."
 

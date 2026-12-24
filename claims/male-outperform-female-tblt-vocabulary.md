@@ -50,7 +50,7 @@ Independent-sample t-test comparing post-test scores of the 10 male and 15 femal
 ## Related Claims
 - [Task-based teaching of technical vocabulary produces significantly better post-test performance than traditional translation-based teaching in Iranian ESP courses](tblt-beats-traditional-esp-vocabulary.md) — related
 - [No significant difference in vocabulary achievement between male and female young learners learning vocabulary through games](no-gender-difference-game-based-vocabulary-learning.md) — reports the opposite
-- [Gender differences in learning success differ by method: favoring females in Laban Section III and males throughout the traditional group](gender-differences-by-method.md) — related
+- [In two small folk dance groups, women scored higher than men in one dance section when taught with Laban notation, and men scored higher overall when taught traditionally](gender-differences-by-method.md) — related
 - [Female players significantly outperform male players on tutorial scores even though males play more games per day](females-outperform-males-tutorial-scores.md) — reports the opposite
 - [Secondary students' expectations of educational games differ by gender](gender-differences-game-expectations-secondary.md) — related
 - [Female EFL learners outperform male peers in vocabulary learning, with a significant gender effect (F(1,168)=28.40, partial η²=.145)](female-learners-outperform-males-vocabulary-gain.md) — reports the opposite

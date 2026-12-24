@@ -45,7 +45,7 @@ Observation surfaced in Session 4, where faculty worked through four faculty-sou
 
 
 ## Related Claims
-- [A six-session faculty learning community on AI was implemented in a physics department, engaging nineteen faculty across biweekly meetings](physics-faculty-learning-community-ai-workshop-series.md) — related
+- [In a six-session physics faculty learning community on AI, the nine faculty who answered a closing survey most often valued seeing colleagues' approaches, local student data and airing concerns](physics-faculty-learning-community-ai-workshop-series.md) — related
 - [Nursing students and faculty report concerns that AI use may weaken critical thinking, enable plagiarism and misinformation, and create unequal access](ai-concerns-critical-thinking-plagiarism-nursing.md) — related
 - [Structured integration of AI can enhance students' digital literacy, content retention, and critical thinking skills in the academic context](structured-ai-integration-enhances-literacy-retention-critical-thinking.md) — related
 - [Engineering faculty report reluctant engagement with GenAI, concerns about cognitive offloading, and frustration with uncoordinated institutional policy](faculty-reluctant-engagement-genai.md) — related

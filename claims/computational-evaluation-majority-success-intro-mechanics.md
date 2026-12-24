@@ -92,7 +92,7 @@ Proctored final-lab evaluation in a large introductory mechanics course, deliver
 ## Related Claims
 
 - [Students solved analytic and computational homework problems with similar success rates (84.6% vs 85.8%)](analytic-vs-computational-homework-equal-success.md) — related
-- [After computational homework, many introductory mechanics students could model a new physical situation they had no prior experience with](computational-homework-novel-situation-modeling.md) — a broader claim this one bears on
+- [After computational homework, about 60% of introductory mechanics students correctly modeled a new physical situation in a proctored programming assignment](computational-homework-novel-situation-modeling.md) — a broader claim this one bears on
 - [Average homework H-scores correlate negatively with proctored exam performance, with the correlation strengthening from Spring 2024 to Spring 2026](h-score-negative-exam-correlation-strengthening.md) — related
 - [Introductory physics students' COMPASS scores became less favorable after instruction across mechanics and electromagnetism courses using computational modeling](compass-scores-less-favorable-post-instruction.md) — related
 - [Prior programming experience did not predict success on the proctored computational evaluation.](prior-programming-experience-no-advantage.md) — related

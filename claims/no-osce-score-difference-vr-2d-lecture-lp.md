@@ -48,7 +48,7 @@ In this three-arm randomized controlled trial at Grenoble Alpes University (n = 
 - [No statistically significant difference in procedural performance between VR and slideshow lecture groups](vr-slideshow-similar-procedural-performance-usg-lp.md) — related
 - [No statistically significant difference in anxiety change (STAI-Y1) between the three teaching modalities before an LP OSCE](no-stai-anxiety-change-difference-three-modalities.md) — related
 - [VR-supplemented and purely conventional training produce no significant difference on the Standard Lumbar Puncture Rating Score or total procedure time](vr-lp-training-rating-score-and-time-null.md) — related
-- [Adding 10 minutes of VR training to conventional training yields overall LP proficiency comparable to 30 minutes of purely conventional training in preclinical medical students](vr-supplemented-lp-training-comparable-overall-proficiency.md) — related
+- [Replacing 10 of 30 minutes of conventional lumbar puncture training with VR made no significant difference to overall proficiency in preclinical medical students](vr-supplemented-lp-training-comparable-overall-proficiency.md) — related
 - [No statistically significant difference between flipped classroom and traditional classroom groups in lumbar puncture scores](lumbar-puncture-fc-tc-no-significant-difference.md) — related
 - [Technology acceptance is higher after immersive 180° video-based VR instruction than after 2D video instruction in an exploratory secondary analysis](vr-180-video-higher-technology-acceptance-exploratory.md) — related
 - [Immersive 180° VR video instruction shows no significant advantage over 2D video on quiz-based learning achievement in a single-day trial](vr-180-video-quiz-achievement-no-difference.md) — related

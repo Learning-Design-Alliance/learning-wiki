@@ -39,7 +39,7 @@ The study recommends subgroup-specific actions based on how each group performs 
 
 ## Claims
 
-- [Ninth grade GPAs are the single most predictive indicator of high school graduation, college enrollment, and degree completion for all English Learner groups](../claims/gpa-most-predictive-attainment-english-learners.md) [~W] — (also cited [+W])
+- [Ninth grade GPA is the best single predictor of high school graduation, college enrollment and degree completion for English Learners, except long-term English Learners with an IEP](../claims/gpa-most-predictive-attainment-english-learners.md) [~W] — (also cited [+W])
 - [Indicator performance differs across EL subgroups: former and late-arriving ELs had stronger ninth-grade GPAs and attendance than never ELs, while long-term ELs without IEPs had much lower GPAs](../claims/el-subgroup-indicator-distributions.md) [+W]
 - [ELs with identified disabilities made slower progress toward English skills and had lower attendance, and were more likely to opt out of bilingual services](../claims/els-with-disabilities-slower-progress-lower-attendance.md) [+W]
 

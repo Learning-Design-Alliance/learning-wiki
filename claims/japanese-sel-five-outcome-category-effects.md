@@ -51,7 +51,7 @@ Per-category pooled effect sizes from the same 85-study random-effects meta-anal
 - [Publication type, number of participants, and school level of children moderate the overall effects of universal school-based SEL programs in Japan](japanese-sel-moderators-publication-type-participants-school-level.md) — related
 - [Intervention type moderates effects on positive social behavior: SST and CBT are significantly more effective than stress management education](intervention-type-moderates-positive-social-behavior.md) — related
 - [SEL programs improve social emotional skills](sel-programs-improve-social-emotional-skills.md) — a broader claim this one bears on
-- [SEL interventions improve attitudes, self-regulation, behaviour, and academic performance across reported effect-size ranges](sel-interventions-improve-school-outcomes.md) — a broader claim this one bears on
+- [A review of meta-analyses links socio-emotional learning interventions with better attitudes, behaviour and academic performance, with effects from near zero to large](sel-interventions-improve-school-outcomes.md) — a broader claim this one bears on
 - [Universal school-based SEL programs improve students' behaviour, with a small and, in recent randomised trials, negligible effect on academic achievement](sel-programs-improve-behavior-and-achievement.md) — related
 - [SEL programs reduce disruptive behavior problems and emotional distress and foster prosocial behavior](sel-programs-reduce-behavior-problems-distress.md) — a broader claim this one bears on
 - [The SEL intervention did not significantly improve positive identity or any other developmental asset or well-being category except social competencies](sel-intervention-no-positive-identity-gain.md) — reports the opposite

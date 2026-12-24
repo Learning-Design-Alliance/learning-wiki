@@ -13,7 +13,7 @@ generated:
 # HoloAnatomy
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 3 claims (1 for, 2 mixed) · 1 study (1 qualitative), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · 3 claims (1 for, 2 mixed) · 1 study (1 qualitative), `q1` · 0 of 1 report an effect size · 3 claims rest on one study
 
 ## Description
 HoloAnatomy is a mixed-reality anatomy-learning software platform developed by Case Western Reserve University for use with Microsoft HoloLens headsets.

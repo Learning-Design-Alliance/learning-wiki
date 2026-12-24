@@ -49,7 +49,7 @@ Skills were assessed with a 13-item validated checklist during the simulated sce
 - [At one-month follow-up the experimental group outperformed controls on six specific checklist tasks](modified-peyton-six-checklist-tasks-retention.md) — related
 - [No significant Group × Time interaction in theoretical knowledge: knowledge gains occurred similarly in high- and medium-fidelity groups](no-group-time-interaction-knowledge-fidelity.md) — related
 - [High-fidelity simulation training improves knowledge acquisition among practising registered nurses (moderate pooled effect)](hfs-knowledge-acquisition-practising-nurses.md) — related
-- [Among health professionals, a high-fidelity active simulator configuration supported improved performance during hands-on training](high-fidelity-active-best-for-experienced-professionals.md) — related
+- [Health professionals on a high-fidelity simulator with real-time feedback came closest to ventilation targets in practice, but not in the final test](high-fidelity-active-best-for-experienced-professionals.md) — related
 - [Item-level skill performance varied between fidelity groups: the high-fidelity group did better on dressing selection and wound edges but worse on anatomic location](item-level-skill-differences-fidelity-groups.md) — related
 - [Kappa agreement on pressure injury cleaning improved from 0.81 to 0.91 after realistic simulation](realistic-simulation-improves-wound-cleaning-kappa.md) — related
 - [The effect of simulator fidelity on skill acquisition may depend on trainee level of training, but only one of 17 studies addressed it](fidelity-effect-depends-on-trainee-level-one-study.md) — related

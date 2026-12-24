@@ -45,7 +45,7 @@ Cluster-randomised controlled trial in which 147 third-year medical students com
 
 
 ## Related Claims
-- [Blended learning remains more cost-effective to operate only up to staffing levels 20% higher than face-to-face delivery](bl-cost-effective-up-to-20-percent-higher-staffing.md) — related
+- [In a cost model of an evidence-based medicine course, blended learning stayed more cost-effective to run than face-to-face teaching with 20% more staff time but not with 50% more, and only if the trial's slightly higher blended scores hold](bl-cost-effective-up-to-20-percent-higher-staffing.md) — related
 - [EBM competency does not differ significantly between medical students taught via blended learning versus face-to-face delivery](bl-f2f-no-significant-ebm-competency-difference.md) — related
 - [Blended and didactic learning produce no significant difference in EBM competency on the ACE tool](bl-vs-dl-no-competency-difference-ace.md) — related
 - [The type of EBM knowledge test used substantially changes the estimated level of EBM knowledge in the same medical students](ebm-test-choice-affects-knowledge-estimation.md) — related

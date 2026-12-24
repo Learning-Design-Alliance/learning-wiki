@@ -45,6 +45,5 @@ This is the author's interpretive argument, not a tested result: the article off
 
 
 ## Related Claims
-- [Clicker and flashcard groups did not differ significantly in FCI score at the start or end of the semester](clicker-flashcard-fci-pre-post-no-difference.md) — related
 - [Faculty PD workshops typically fall into the prescriptive, individually-focused dissemination category of change efforts, which the authors argue can limit faculty's sense that their experiences matter](faculty-pd-workshops-prescriptive-dissemination-category.md) — related
 - [Dissemination and policy change efforts fail in isolation because they omit beliefs, culture, and incentives](dissemination-policy-efforts-fail-in-isolation.md) — related

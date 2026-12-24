@@ -38,7 +38,7 @@ This strategy directs examiners who can do good mechanical Binet testing without
 
 ## Claims
 
-- [The Binet-Simon scale accurately graded fairly minute individual differences in mental ability within same-age groups, as validated against teacher and principal judgments](../claims/binet-simon-grades-individual-differences.md) [+W]
+- [In 194 children under twelve, average Binet-Simon results fell in step with teachers' ratings from very bright to very dull](../claims/binet-simon-grades-individual-differences.md) [+W]
 - [Binet-Simon results fit normal children's chronological ages better in early years, while the Yerkes-Bridges point scale gives better results from age eight or nine on, due to scoring methods](../claims/binet-versus-yerkes-bridges-age-fit.md) [~W]
 - [Yerkes-Bridges coefficients of intelligence of 1.20 or more are attained by very different percentages of children at successive ages (34.5% at ages 4-5 down to 0% at ages 16-17 and 18-on), so they do not represent the same degree of brightness at all ages.](../claims/non-comparable-brightness-coefficients-yerkes-bridges.md) [+W]
 - [The Binet-Simon metric scale works well with normal and slightly atypical children but is less satisfactory with imbeciles and idiots and almost worthless for dements](../claims/binet-scale-fails-severe-defect-and-dementia.md) [~W]

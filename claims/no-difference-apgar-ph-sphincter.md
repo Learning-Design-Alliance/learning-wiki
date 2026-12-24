@@ -46,6 +46,6 @@ Table 4 prints Apgar < 4 at 1 min p = 0.56, Apgar < 7 at 5 min p = 0.33, umbilic
 
 ## Related Claims
 - [Fewer infants with shoulder dystocia were delivered instrumentally in the post-training period, with no increase in anal sphincter injury](fewer-instrumental-deliveries-post-training.md) — related
-- [Sustained simulation-based shoulder dystocia team training is associated with a significant decrease in brachial plexus injury at birth, from 73% to 17% of complicated deliveries](probe-training-brachial-plexus-injury-decrease.md) — related
+- [After a delivery unit began recurring simulation-based shoulder dystocia team training, brachial plexus injury at birth fell from 73% to 17% of affected deliveries](probe-training-brachial-plexus-injury-decrease.md) — related
 - [Among shoulder dystocia cases, the risk of permanent brachial plexus birth injury was significantly lower after simulation training (43.5% vs 6.0%)](sd-cases-bpbi-risk-lower-post-training.md) — related
 - [Successful posterior arm delivery was documented significantly more often after simulation training (11.3% vs 23.4%), the most significant change in SD management](posterior-arm-delivery-increased-post-training.md) — related

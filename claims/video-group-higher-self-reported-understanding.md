@@ -50,6 +50,6 @@ Participant opinion survey after the learning modules, asking how confident stud
 - [Students rated their understanding of, and ability to explain, key neural communication concepts higher after a seminar of embodied Nerf-gun activities than before it (one group, no comparison)](embodied-nerf-activities-increase-self-reported-understanding-neural-communication.md) — related
 - [Multimedia Principle Improves Learning](multimedia-principle-improves-learning.md) — related
 - [MLM-script presentations fall between the other two groups: above the Textbook group but below the MLM group, as multimedia learning theory predicts](mlm-script-intermediate-between-mlm-and-textbook.md) — related
-- [Learners value classroom listening practice and prefer video or equal weighting over audio-only materials](learners-prefer-video-over-audio-materials.md) — related
+- [Most of 36 surveyed learners of Spanish had no preference between audio and video for classroom listening practice; those who did chose video more often (31%) than audio (11%)](learners-prefer-video-over-audio-materials.md) — related
 - [Treatment-group students rated Osmosis above the textbook for information retention, concept learning, and test-score improvement](osmosis-rated-above-textbook-perceptions.md) — related
 - [Students with AI-facilitated discussions reported significantly higher confidence in understanding the course material](gpt-facilitator-higher-learning-confidence.md) — related

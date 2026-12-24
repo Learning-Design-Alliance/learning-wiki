@@ -50,7 +50,7 @@ Comparative analysis of 245 students' course assessment scores by demographic su
 ## Related Claims
 - [The first-generation student score gap shows a small, statistically non-significant reduction on the student-created problem assessment](problem-project-first-gen-gap-not-significant.md) — related
 - [No reduction in the EOP/non-EOP score gap is observed on the student-created problem assessment](problem-project-no-eop-gap-reduction.md) — related
-- [The score gap between URG and non-URG students is significantly reduced on the student-created problem assessment, with near-equal performance between the groups](problem-project-reduces-urg-score-gap.md) — related
+- [In one physics course, the score gap between URG and non-URG students was near zero on a student-created problem assignment, graded non-blind, but not on exams](problem-project-reduces-urg-score-gap.md) — related
 - [Large gender differences on FCI and CSEM appear on both pretest and post-test in introductory physics courses, with FCI gaps of 10%–20%](gender-gap-fci-csem-pre-post.md) — related
 - [As the Bloom's level of introductory biology exams increases, female students' performance declines more rapidly than male students' of equal prior academic ability, creating a gender-based achievement gap](higher-blooms-exams-widen-gender-gap-intro-biology.md) — related
 - [After traditional instruction, female students in regular calculus-based courses score significantly lower than male students on the MCS post-test](mcs-posttest-gender-difference-calculus-based.md) — related

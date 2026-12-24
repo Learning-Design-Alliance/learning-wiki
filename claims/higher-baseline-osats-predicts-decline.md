@@ -47,6 +47,6 @@ Multivariable logistic regression in the skill decay group identified baseline O
 ## Related Claims
 - [Higher-order OSATS subdomains are most vulnerable to decay while fundamental psychomotor domains remain stable](higher-order-osats-subdomains-vulnerable-to-decay.md) — related
 - [Children with higher initial levels in NRS or CS show slower subsequent linear growth in the same component](negative-intercept-slope-correlations-numeracy.md) — a broader claim this one bears on
-- [Robotic simulation technical performance (OSATS) declines significantly after training gaps of roughly three months or more](robotic-simulation-osats-decay-after-training-gap.md) — related
+- [Robotic simulation technical performance (OSATS) was significantly lower after training gaps of at least one month (median about three months)](robotic-simulation-osats-decay-after-training-gap.md) — related
 - [OSATS >21 was the only significant predictive factor for grade B/C bile leak on multivariable analysis](osats-only-significant-multivariable-predictor-bile-leak.md) — related
 - [Cumulative robotic HJ experience significantly influenced OSATS scores, and prior laparoscopic PD experience was associated with an earlier learning curve decline](surgeon-experience-predicts-osats-robotic-hj.md) — related

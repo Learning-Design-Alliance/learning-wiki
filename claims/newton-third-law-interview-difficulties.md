@@ -46,7 +46,7 @@ Think-aloud interviews with twelve students from different sections about equili
 
 
 ## Related Claims
-- [After working through the tutorial, all eight interviewed students drew correct free body diagrams and Newton's second law equations for a near-transfer three-box problem](post-tutorial-near-far-transfer-success.md) — related
+- [After working through a video tutorial, all eight interviewed students set up a similar three-box problem correctly, though some still doubted that the boxes push on each other equally](post-tutorial-near-far-transfer-success.md) — related
 - [A student who guessed on an exam problem she could solve used free-body diagrams successfully once prompted, then earned straight A's — her error was epistemological framing, not missing knowledge](case-student-reframing-straight-as.md) — related
 - [Think-aloud interviews suggest students drawing productive diagrams were engaged in conceptual sense-making and made fewer mistakes when they used their diagrams](interviews-diagram-sense-making.md) — related
 - [Preliminary evaluations show that a majority of students unable to solve tutorial problems without help can solve similar problems after working through the video tutorial](video-tutorials-enable-solving-similar-problems.md) — related

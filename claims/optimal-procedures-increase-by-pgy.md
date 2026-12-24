@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Optimal number of procedures for a reproducible assessment is 10, 17, 15, and 17 for PGY 2, 3, 4, and 5 respectively, with senior years requiring more procedures
-description: Optimal number of procedures for a reproducible assessment is 10, 17, 15, and 17 for PGY 2, 3, 4, and 5 respectively, with senior years requiring more procedures
+title: "Reliable smartphone (SIMPL) ratings of surgical residents in the operating room need about 10 rated procedures in postgraduate year 2 and 15 to 17 in years 3 to 5"
+description: "Reliable smartphone (SIMPL) ratings of surgical residents in the operating room need about 10 rated procedures in postgraduate year 2 and 15 to 17 in years 3 to 5"
 id: optimal-procedures-increase-by-pgy
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Optimal number of procedures for a reproducible assessment is 10, 17, 15, and 17 for PGY 2, 3, 4, and 5 respectively, with senior years requiring more procedures
+# Reliable smartphone (SIMPL) ratings of surgical residents in the operating room need about 10 rated procedures in postgraduate year 2 and 15 to 17 in years 3 to 5
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q2`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` To reach an index of dependability of 0.8, the optimal numbers of procedures were 10, 17, 15, and 17 for PGY 2 through PGY 5, and senior-year residents required more procedures than junior-year residents. [→ Sun Ting 2024](#sun-ting-2024)
+`q2 i?` To reach an index of dependability of 0.8, the optimal numbers of procedures were 10, 17, 15, and 17 for PGY 2 through PGY 5, so year 2 residents needed the fewest. The authors summarize this as senior years requiring more procedures than junior years, though year 3 needed as many as year 5. [→ Sun Ting 2024](#sun-ting-2024)
 
 ## Evidence
 

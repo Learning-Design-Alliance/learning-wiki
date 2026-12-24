@@ -45,5 +45,5 @@ Randomized controlled trial in which students from two classes were allocated by
 Problems in the article itself, found on checking this page against it: Table 2 prints the learning strategies row the wrong way round (experimental 47.60, control 49.28); the printed totals add up only if the two values are swapped, which agrees with the text. The article also names a paired t-test for two independent groups of 64 and 59.
 
 ## Related Claims
-- [Nursing undergraduates in the smart-classroom blended group scored significantly higher on theoretical assessment, experimental assessment, and subjective questions than the lecture-based control group](smart-classroom-blended-higher-theory-and-practical-scores.md) — related
+- [Nursing undergraduates in the smart-classroom blended class scored significantly higher than the lecture-taught class on the theory exam, through its subjective rather than its objective questions](smart-classroom-blended-higher-theory-and-practical-scores.md) — related
 - [Blended BOPPPS teaching is associated with higher total scores than lecture-based learning in Chinese medical undergraduates](blended-boppps-higher-total-scores.md) — a broader claim this one bears on

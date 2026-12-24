@@ -10,7 +10,7 @@ generated:
 sources:
   - id: davison-2024
     resource: "https://www.nwea.org"
-    title: "Davison, M., Postell, S., Isaacs, J., & Hashim, A. K. (2024). High dosage tutoring for academically at-risk students. Research brief. https://www.nwea.org"
+    title: "Hashim, A. K., Davison, M., Postell, S., & Isaacs, J. (2024). High dosage tutoring for academically at-risk students. Research brief. https://www.nwea.org"
     author: "Davison, M., Postell, S., Isaacs, J., & Hashim, A. K"
 ---
 
@@ -46,4 +46,4 @@ The brief organizes effective high dosage tutoring around a set of implementatio
 -
 
 ## Key Sources
-- Davison, M., Postell, S., Isaacs, J., & Hashim, A. K. (2024). High dosage tutoring for academically at-risk students. Research brief. https://www.nwea.org
+- Hashim, A. K., Davison, M., Postell, S., & Isaacs, J. (2024). High dosage tutoring for academically at-risk students. Research brief. https://www.nwea.org

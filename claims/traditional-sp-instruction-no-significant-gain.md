@@ -45,6 +45,6 @@ Repeated-measures ANOVA study of two intact classes. The article states the cont
 
 
 ## Related Claims
-- [Teaching semantic prosody of English verbs through the DDL approach significantly improves EFL learners' vocabulary choice appropriateness compared with traditional instruction](ddl-semantic-prosody-improves-vocabulary-choice.md) — related
+- [An EFL class that learned the semantic prosody of English verbs from corpus lines (DDL) gained more in choosing appropriate verbs than a class that learned it from dictionaries](ddl-semantic-prosody-improves-vocabulary-choice.md) — related
 - [Most treatment-group learners improved their vocabulary choice appropriateness scores by 3 to 7 points, with only one student not improving](ddl-treatment-individual-score-gains.md) — related
 - [Traditional vocabulary techniques alone produced no statistically significant pretest-to-posttest gain in the control group](traditional-techniques-no-significant-gain.md) — related

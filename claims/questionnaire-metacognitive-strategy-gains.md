@@ -12,16 +12,16 @@ newest_evidence: 2009
 source_checked: 2026-12-01
 sources:
   - id: zhao-2009
-    resource: "https://www.ccsenet.org/journal/index.php/elt"
-    title: "Zhao, N. (2009). Metacognitive Strategy Training and Vocabulary Learning of Chinese College Students. English Language Teaching, 2(4). https://www.ccsenet.org/journal/index.php/elt"
+    resource: "https://eric.ed.gov/?id=EJ1083695"
+    title: "Zhao, N. (2009). Metacognitive Strategy Training and Vocabulary Learning of Chinese College Students. English Language Teaching, 2(4). https://eric.ed.gov/?id=EJ1083695"
     author: Zhao, N.
     q: 2
     i: "?"
     kind: causal
     rigour: 1
   - id: zhao-2009-2
-    resource: "https://www.ccsenet.org/journal/index.php/elt"
-    title: "Zhao, N. (2009). Metacognitive Strategy Training and Vocabulary Learning of Chinese College Students. English Language Teaching, 2(4). https://www.ccsenet.org/journal/index.php/elt"
+    resource: "https://eric.ed.gov/?id=EJ1083695"
+    title: "Zhao, N. (2009). Metacognitive Strategy Training and Vocabulary Learning of Chinese College Students. English Language Teaching, 2(4). https://eric.ed.gov/?id=EJ1083695"
     author: Zhao, N.
     q: 2
     i: "?"
@@ -43,7 +43,7 @@ sources:
 
 ### Zhao 2009
 
-Zhao, N. (2009). Metacognitive Strategy Training and Vocabulary Learning of Chinese College Students. English Language Teaching, 2(4). https://www.ccsenet.org/journal/index.php/elt
+Zhao, N. (2009). Metacognitive Strategy Training and Vocabulary Learning of Chinese College Students. English Language Teaching, 2(4). https://eric.ed.gov/?id=EJ1083695
 
 `q2 · i?` · `causal · r1`
 
@@ -53,7 +53,7 @@ Second administration of the 28-item five-scale Likert questionnaire to the expe
 
 ### Zhao 2009 (2)
 
-Zhao, N. (2009). Metacognitive Strategy Training and Vocabulary Learning of Chinese College Students. English Language Teaching, 2(4). https://www.ccsenet.org/journal/index.php/elt
+Zhao, N. (2009). Metacognitive Strategy Training and Vocabulary Learning of Chinese College Students. English Language Teaching, 2(4). https://eric.ed.gov/?id=EJ1083695
 
 `q2 · i?` · `causal · r1`
 
@@ -70,5 +70,5 @@ Descriptive comparison of category means between the two questionnaire administr
 
 ## Related Claims
 - [Before training, Chinese college students rarely used metacognitive strategies in vocabulary learning, with planning strategies the least used](baseline-low-metacognitive-strategy-use.md) — related
-- [Explicit metacognitive strategy instruction increases ESL learners' use of monitoring and assessment strategies but not planning strategies](metacognitive-instruction-increases-monitoring-assessment-not-planning.md) — reports the opposite
+- [After explicit metacognitive strategy instruction, ESL learners reported using more monitoring and assessment strategies but not more planning strategies](metacognitive-instruction-increases-monitoring-assessment-not-planning.md) — reports the opposite
 - [Socially oriented metacognitive strategies remained the weakest after training, with four items still below the scale average](social-strategies-lowest-after-training.md) — related

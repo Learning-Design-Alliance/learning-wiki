@@ -12,8 +12,8 @@ newest_evidence: 2023
 sources:
   - id: patall-2023
     resource: "https://eric.ed.gov/?id=ED631356"
-    title: "Patall, E. A., Yates, N., Lee, J., Chen, S., Bhat, P., Lee, K., Beretvas, S. N., Guan, S., Cohen, M., Zhai, F., Brecht-Heitz, S., DeLorenzo, D., & Gonzales, K. (2023). A meta-analysis of teachers’ provision of structure in the classroom and students’ academic competence beliefs, engagement, and achievement. Educational Psychologist. https://eric.ed.gov/?id=ED631356"
-    author: "Patall, E. A., Yates, N., Lee, J., Chen, S., Bhat, P., Lee, K., Beretvas, S. N., Guan, S., Cohen, M., Zhai, F., Brecht-Heitz, S., DeLorenzo, D., & Gonzales, K."
+    title: "Patall, E. A., Yates, N., Lee, J., Chen, M., Bhat, B. H., Lee, K., Beretvas, S. N., Lin, S., Yang, S. M., Jacobson, N. G., Harris, E., & Hanson, D. J. (2023). A meta-analysis of teachers’ provision of structure in the classroom and students’ academic competence beliefs, engagement, and achievement. Educational Psychologist. https://eric.ed.gov/?id=ED631356"
+    author: "Patall, E. A., Yates, N., Lee, J., Chen, M., Bhat, B. H., Lee, K., Beretvas, S. N., Lin, S., Yang, S. M., Jacobson, N. G., Harris, E., & Hanson, D. J."
     q: 2
     i: "?"
     kind: quant-synthesis
@@ -33,7 +33,7 @@ sources:
 
 ### Patall 2023
 
-Patall, E. A., Yates, N., Lee, J., Chen, S., Bhat, P., Lee, K., Beretvas, S. N., Guan, S., Cohen, M., Zhai, F., Brecht-Heitz, S., DeLorenzo, D., & Gonzales, K. (2023). A meta-analysis of teachers’ provision of structure in the classroom and students’ academic competence beliefs, engagement, and achievement. Educational Psychologist. https://eric.ed.gov/?id=ED631356
+Patall, E. A., Yates, N., Lee, J., Chen, M., Bhat, B. H., Lee, K., Beretvas, S. N., Lin, S., Yang, S. M., Jacobson, N. G., Harris, E., & Hanson, D. J. (2023). A meta-analysis of teachers’ provision of structure in the classroom and students’ academic competence beliefs, engagement, and achievement. Educational Psychologist. https://eric.ed.gov/?id=ED631356
 
 `q2 · i?` · `quant-synthesis · r2`
 
@@ -42,8 +42,6 @@ The article reports, citing Korpershoek and colleagues (2016), a meta-analysis o
 > "This meta-analysis suggested that primary school classroom management programs had a small, statistically significant effect (g = 0.08 to 0.39) on most outcomes, with stronger effects emerging for interventions focused on social-emotional development and teacher development."
 
 ## Discussion
-
-
 ## Related Claims
 - [Programs focusing on students' social-emotional development contribute most to classroom management intervention effectiveness, especially on social-emotional outcomes](social-emotional-focus-largest-contribution.md) — possibly the same claim (merge candidate)
 - [Classroom management interventions in primary education show small but significant average effects (g = 0.22) on academic, behavioral, and social-emotional outcomes but not on motivational outcomes](classroom-management-small-significant-effects-g022.md) — possibly the same claim (merge candidate)

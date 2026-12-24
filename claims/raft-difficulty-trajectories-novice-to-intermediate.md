@@ -45,7 +45,7 @@ Analysis of difficulty trajectories (Figure 7) for the adaptive condition: all s
 
 
 ## Related Claims
-- [LMS process indicators documented adaptive engagement during the eight-week intervention, with most experimental students reaching mastery by unit end](lms-process-indicators-pilot.md) — related
+- [In an adaptive sixth-grade science unit with an 80% mastery threshold, students needed 2–4 remediation cycles each; 60% reached mastery without repeated remediation and all reached it by the end of the unit](lms-process-indicators-pilot.md) — related
 - [Within-condition learning gains appeared only in the adaptive condition: RAFT scores rose significantly pre- to post-test while RoR showed no significant improvement](within-condition-gains-only-raft.md) — related
 - [Students who received adaptive RAFT training achieved significantly higher post-test scores than students who received non-adaptive RoR training](adaptive-raft-higher-posttest-scores-ror.md) — related
 - [After experiencing both trainers, most students judged RAFT more effective and rated it higher on engagement and feedback](student-preferences-favor-raft.md) — related

@@ -40,7 +40,7 @@ M-TBL is "TBL without the peer evaluation step, which is the final step in the o
 - Self-directed learning and mastery of practical nursing skills
 
 ### Claims
-- [Mtbl Flipped Increases Team Approach Nursing](../claims/mtbl-flipped-increases-team-approach-nursing.md) [+M]
+- [Mtbl Flipped Increases Team Approach Nursing](../claims/mtbl-flipped-increases-team-approach-nursing.md) [+W]
 - [Mtbl Flipped Increases Critical Thinking Disposition](../claims/mtbl-flipped-increases-critical-thinking-disposition.md) [+M]
 - [Mtbl Flipped Increases Self Learning Time](../claims/mtbl-flipped-increases-self-learning-time.md) [+M]
 

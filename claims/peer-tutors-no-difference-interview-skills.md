@@ -46,4 +46,4 @@ The review reports Nestel and Kidd's randomized two-group post-test (n = 40 prec
 
 ## Related Claims
 - [Peer-teaching has beneficial effects on student-teacher learning outcomes](peer-teaching-benefits-student-teachers.md) — a broader claim this one bears on
-- [Peer tutors using Peyton's four-step method taught basic suturing skills to undergraduates as effectively as faculty, with no significant OSCE score difference between PAL and FAL groups](pal-fal-equivalent-suturing-osce.md) — related
+- [Undergraduates taught basic suturing with Peyton's four-step method by peer tutors or by faculty did not differ significantly in OSCE scores](pal-fal-equivalent-suturing-osce.md) — related

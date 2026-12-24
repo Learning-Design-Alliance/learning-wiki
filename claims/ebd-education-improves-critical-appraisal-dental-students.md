@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1111/eje.70066"
     title: "de Mendonça C. I. D., da Mata A. D. S. P., da Costa Rosa B. F., Marques J. R. O. F., Silveira J. M. L., & da Silva Marques D. N. (2026). Impact of Evidence‐Based Dentistry Education on Dental Students' Critical Appraisal Skills: A Prospective Cohort Study. European Journal of Dental Education, 30(3), 1133–1141. https://doi.org/10.1111/eje.70066"
     author: "de Mendonça C. I. D., da Mata A. D. S. P., da Costa Rosa B. F., Marques J. R. O. F., Silveira J. M. L., & da Silva Marques D. N."
-    q: 3
+    q: 1
     i: "?"
     kind: causal
     rigour: 1
@@ -23,11 +23,11 @@ sources:
 # Dental students' critical appraisal performance on a risk-of-bias tool rose from pre-test to post-test after EBD education in one uncontrolled pre-post study
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q3`
+> **Evidence** · 1 study · causal `r1` · `q1`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` The percentage of correct answers rose from 29.2% at baseline to 57.3% after EBD training, a statistically significant rise in one uncontrolled pre-post study. [→ de Mendonça C. I. D. 2026](#de-mendonca-c-i-d-2026)
+`q1 i?` The percentage of correct answers rose from 29.2% at baseline to 57.3% after EBD training, a statistically significant rise in one uncontrolled pre-post study; unanswered items fell from 416 to 35 over the same period, and incorrect answers rose from 199 to 267. [→ de Mendonça C. I. D. 2026](#de-mendonca-c-i-d-2026)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 de Mendonça C. I. D., da Mata A. D. S. P., da Costa Rosa B. F., Marques J. R. O. F., Silveira J. M. L., & da Silva Marques D. N. (2026). Impact of Evidence‐Based Dentistry Education on Dental Students' Critical Appraisal Skills: A Prospective Cohort Study. European Journal of Dental Education, 30(3), 1133–1141. https://doi.org/10.1111/eje.70066
 
-`q3 · i?` · `causal · r1`
+`q1 · i?` · `causal · r1`
 
-Prospective cohort study of 79 dental students completing the Cochrane risk-of-bias tool before and after EBD instruction. The article reports "The percentage of correct answers increased markedly from 325 (29.2%) at T0 to 650 (57.3%) at T1, nearly doubling after EBD training."
+Single-group study of 79 dental students completing the Cochrane risk-of-bias tool on the same two articles before and after 4.5 or 16 hours of EBD instruction, with expert ratings as the answer key. The article reports "The percentage of correct answers increased markedly from 325 (29.2%) at T0 to 650 (57.3%) at T1, nearly doubling after EBD training." Many of the added correct answers replaced blanks (416 unanswered before, 35 after), and incorrect answers also rose, from 199 to 267.
 
 > "A significant association was found between students' critical appraisal performance before and after EBD training (McNemar–Bowker Test = 395.450, df = 6, p = 0.001) (Table 4)."
 

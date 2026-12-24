@@ -36,7 +36,7 @@ sources:
 
 ## Subclaims
 `q3 i3` Intervention classes using a 10-question argumentative script showed a significantly lower mean number of argumentations with five or fewer nodes (a depth measure) than control classes, with a large effect size. [→ Hsu 2015](#hsu-2015)
-`q3 i?` The intervention groups developed more elaborated reasons, evidence, counterarguments, and rebuttals in the collaborative argumentation process than the control groups. [→ Hsu 2015 (2)](#hsu-2015-2)
+`q3 i?` The authors read the lower count of short argumentations as a sign that the intervention classes developed more elaborated reasons, evidence, counterarguments or rebuttals; they did not test these separately. [→ Hsu 2015 (2)](#hsu-2015-2)
 
 ## Evidence
 
@@ -46,7 +46,7 @@ Hsu, P.-S., Van Dyke, M., & Chen, Y. (2015). Examining the effect of teacher gui
 
 `q3 · i3` · `causal · r1`
 
-Cluster-randomised experiment: six seventh-grade science classes, each randomly assigned to intervention or control; an independent-samples t test on the depth measure found "a significant difference between the means in the depth feature" with t (4) = -2.817, p < .05, d = 2.3.
+Cluster-randomised experiment: six seventh-grade science classes (126 students, one teacher), each randomly assigned to intervention or control, discussed whether cell phones should be banned in school; control classes were asked only the first and last of the ten questions; an independent-samples t test on the depth measure found "a significant difference between the means in the depth feature" with t (4) = -2.817, p < .05, d = 2.3.
 
 > "This study indicated a significant difference between the means in the depth feature (i.e., argumentation with 5 or fewer nodes) of the two groups (t (4) = -2.817, p < .05), with a large effect size of d = 2.3."
 

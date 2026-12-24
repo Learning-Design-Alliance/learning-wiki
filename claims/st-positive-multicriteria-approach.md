@@ -47,4 +47,4 @@ Phase 2 benefit assessment in the seven-participant interview study. Participant
 ## Related Claims
 - [For themselves, beginning physics teachers unanimously valued consistency and relative completeness of an explanation over its simplicity and mnemonic value](sts-value-consistency-for-themselves.md) — related
 - [Participants reported that the symptom-oriented approach and integration of epidemiological knowledge improved their understanding of diagnostic reasoning](symptom-oriented-approach-epidemiology-themes.md) — related
-- [Teachers reacted unanimously positively to new audio supports on the ReadWorks platform and offered them to all students, not only struggling readers](teachers-positive-reactions-readworks-audio-supports.md) — related
+- [Three teachers interviewed about new audio supports on the ReadWorks platform reacted positively and often offered them to all students, not only struggling readers](teachers-positive-reactions-readworks-audio-supports.md) — related

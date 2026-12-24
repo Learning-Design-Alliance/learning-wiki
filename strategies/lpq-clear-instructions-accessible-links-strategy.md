@@ -17,7 +17,7 @@ sources:
 # Provide easily accessible web-based LPQs with clear instructions and manage frequency to sustain engagement
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (3 for, 1 mixed, 1 against) · 1 study (1 associational), `q2` · 0 of 1 report an effect size · 5 claims rest on one study
+> **Evidence** · 4 claims (2 for, 1 mixed, 1 against) · 1 study (1 associational), `q2` · 0 of 1 report an effect size · 4 claims rest on one study
 
 ## Description
 The article recommends implementing more easily accessible web-based LPQs with clear instructions of use, and increasing the frequency of LPQs during lectures, which "could contribute to a more engaging and effective learning environment for some students". It draws on students' qualitative suggestions (more accessible links, more LPQs per lecture) and on the correlation between instruction clarity and LPQs helping identify focus areas.
@@ -43,7 +43,6 @@ The article recommends implementing more easily accessible web-based LPQs with c
 
 - [Students were mixed on whether LPQs should be used more frequently in lectures](../claims/lpq-frequency-increase-mixed-overuse-risk.md) [~W]
 - [LPQs were broadly reported to keep most students engaged and to motivate participation in in-person lectures](../claims/lpq-kept-students-engaged-motivated.md) [+W]
-- [Approximately 93% of surveyed students reported that LPQs helped them better understand the lecture](../claims/lpq-aided-lecture-comprehension.md) [+W]
 - [93% of surveyed students reported LPQs helped them identify areas needing further study](../claims/lpq-identified-focus-study-areas.md) [+W]
 - [LPQs showed limited positive impact on studying outside class, and students attending LPQ lectures more often did not feel LPQs encouraged out-of-class study](../claims/lpq-limited-out-of-class-study-impact.md) [-W]
 

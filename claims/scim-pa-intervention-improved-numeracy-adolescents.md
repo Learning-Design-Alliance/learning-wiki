@@ -67,5 +67,5 @@ Same cluster RCT, same mixed-model analysis of national numeracy tests. The arti
 - [The DWBH intervention improved academic performance despite having no effect on physical activity levels, suggesting relational and motivational mechanisms beyond PA dose](scim-dwbh-effect-despite-no-pa-increase.md) — related
 - [High intervention adherence (78–83% of target dose) was achieved, delivering 94–100 min/week of additional physical activity](scim-high-adherence-delivery.md) — related
 - [The physical activity interventions also improved reading performance versus controls, with very small effect sizes for both PAL and DWBH](scim-pa-intervention-improved-reading-adolescents.md) — related
-- [Exploratory sub-group analyses suggested PAL worked better for girls than boys in literacy and numeracy, with small effects](pal-gender-subgroup-girls-benefit.md) — related
+- [Physically Active Lessons had no overall effect on attainment; an exploratory analysis suggested girls gained more than boys in literacy, but not significantly in numeracy](pal-gender-subgroup-girls-benefit.md) — related
 - [Integrating task-relevant physical activity into math lessons for one school year improves math achievement in 7-year-old children more than regular math teaching](active-math-improves-math-achievement-rct.md) — related

@@ -50,3 +50,4 @@ School-level randomized trials in NYC (fourth and seventh graders paid for inter
 - [After three years of Teacher Incentive Fund implementation, pay-for-performance bonuses had small positive impacts on student math and reading achievement in ten evaluation districts](tif-pay-for-performance-small-positive-achievement-impacts.md) — related
 - [Paying middle-school students for attendance, behavior, uniforms, and homework yields marginally significant reading gains and non-significant math gains in Washington, DC](dc-input-incentives-marginal-reading-gains.md) — related
 - [Input-based incentives produce achievement gains at lower cost than major education reforms of recent decades](input-incentives-cost-effective-comparison.md) — related
+- [Paying Year 11 pupils for effort raised teacher-recorded classwork effort for part of the year, with no reliable difference in attendance, behaviour or homework](financial-incentives-improve-classwork-effort-only.md) — related

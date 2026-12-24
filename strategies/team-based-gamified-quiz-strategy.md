@@ -44,8 +44,8 @@ The article recommends integrating gamification platforms such as Kahoot® into 
 
 ## Claims
 
-- [Team-based Kahoot® quizzes yield significantly higher quiz scores than individual play in histology teaching sessions](../claims/team-based-kahoot-quiz-scores-higher-than-individual.md) [+W]
-- [Playing the Kahoot® quiz twice per teaching session further enhanced team-based quiz performance](../claims/repeated-kahoot-quiz-enhances-team-scores.md) [+W]
+- [Teams scored higher than individual players on in-class Kahoot® quizzes in histology teaching sessions](../claims/team-based-kahoot-quiz-scores-higher-than-individual.md) [+W]
+- [Teams that played the same Kahoot® quiz at the start and end of a histology session had the highest quiz scores](../claims/repeated-kahoot-quiz-enhances-team-scores.md) [+W]
 - [Participation in the voluntary gamified quizzes was very high, with 93% of students taking part](../claims/high-voluntary-participation-kahoot-quizzes.md) [+W]
 - [Students perceived the gamified quizzes as a risk-free anonymous environment for practicing histology without fear of judgment](../claims/kahoot-risk-free-anonymous-practice-environment.md) [+W]
 - [Students reported high satisfaction and increased motivation to learn from the gamified histology course](../claims/kahoot-satisfaction-motivation-histology.md) [+W]

@@ -50,4 +50,4 @@ Qualitative narration of the perspectives of the FBL instructors, including quot
 - [The pre-to-post gain in perceived perioperative competence is significantly larger with sandwich feedback-based learning than with traditional training](sandwich-feedback-larger-ppcsr-gain.md) — related
 - [Sandwich feedback-based training produces higher observed perioperative performance (DOPS) than traditional training](sandwich-feedback-higher-dops-performance.md) — related
 - [The competence-gain advantage of sandwich feedback holds across all PPCS-R dimensions except professional development](ppcsr-dimension-gains-except-professional-development.md) — related
-- [Embedding movement into routine lessons was perceived as feasible, acceptable and beneficial when designed as whole-class, creative, curriculum-based activity](movement-feasible-whole-class-design.md) — a broader claim this one bears on
+- [In co-design workshops, ten secondary teachers and seven young people saw movement in routine lessons as feasible and acceptable when it was whole-class, creative and tied to the curriculum](movement-feasible-whole-class-design.md) — a broader claim this one bears on

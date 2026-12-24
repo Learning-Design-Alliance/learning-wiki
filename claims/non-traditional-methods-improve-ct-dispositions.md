@@ -48,7 +48,7 @@ Meta-analysis using random effects model (RevMan 5.2) of eight CCTDI datasets fr
 - [Critical Thinking](../learner-variables/critical-thinking.md) — outcome: instruction changes it
 
 ## Related Claims
-- [Commercialized critical thinking measures have limited validity for nursing-specific contextual performance](commercialized-ct-measures-limited-validity.md) — related
+- [Authors of a nursing education meta-analysis argue that the CCTDI and CCTST capture only part of critical thinking and cannot show how students reason in specific patient situations](commercialized-ct-measures-limited-validity.md) — related
 - [Concept mapping is effective in improving critical thinking, while problem-based learning is not significantly effective](concept-mapping-effective-pbl-not-significant.md) — reports the opposite
 - [CCTDI subscale improvements favour non-traditional methods on six of seven dispositions, with maturity not reaching significance](cctdi-subscales-favour-non-traditional-methods.md) — a narrower finding that bears on this claim
 - [Non-traditional teaching methods significantly improve critical thinking skills in nursing students compared to control groups](non-traditional-methods-improve-ct-skills.md) — related
@@ -56,13 +56,13 @@ Meta-analysis using random effects model (RevMan 5.2) of eight CCTDI datasets fr
 - [GAI-assisted teaching significantly improves analytical and problem-solving skills compared with traditional teaching (SMD = 1.53; OR = 10.28)](gai-teaching-improves-analytical-problem-solving-skills.md) — related
 - [Problem-based learning shows a small but significant pooled advantage over lecture-based learning in dental education (SMD = 0.33)](pbl-small-significant-advantage-dental.md) — related
 - [Modern teaching methods significantly improve nursing students' problem-solving abilities (SMD = 1.05)](modern-methods-improve-nursing-problem-solving-meta.md) — related
-- [Nursing students taught with Think-Pair-Show gained significantly more critical thinking over a 17-week course than students taught without it](tps-greater-ct-gain-nursing-students.md) — a narrower finding that bears on this claim
+- [Nursing students taught with Think-Pair-Share gained significantly more on a critical thinking test over a 17-week course than students taught without it](tps-greater-ct-gain-nursing-students.md) — a narrower finding that bears on this claim
 - [PBL and traditional teaching do not differ significantly in their effect on pre-service teachers’ critical thinking dispositions](pbl-no-difference-critical-thinking-disposition.md) — related
 - [The e-PBL infection control program significantly improved overall critical thinking disposition in nursing home staff compared with e-learning without PBL](e-pbl-improves-critical-thinking-disposition-nh-staff.md) — a narrower finding that bears on this claim
 - [Evidence on whether problem-based learning improves nursing students' critical thinking is mixed, with meta-analyses reaching opposite conclusions](pbl-critical-thinking-mixed-meta-analytic-evidence.md) — related
 - [Concept mapping outperformed lecture instruction for first-year nursing students' critical review skills in one study, but showed no significant advantage over lecture for junior nursing students in another](concept-mapping-versus-lecture-critical-review-mixed.md) — related
 - [PBL activities improve EFL learners' critical thinking skills compared with traditional teaching methods, according to studies the review narrates](pbl-enhances-cts-versus-traditional-teaching-song-2024.md) — related
-- [PBL significantly improves nursing students' critical thinking compared with traditional lectures, with a small pooled effect size (ES=0.29).](pbl-improves-nursing-critical-thinking-small-effect.md) — related
+- [Nursing students taught with problem-based learning scored slightly higher in critical thinking than students taught by lecture in a pooled analysis of mostly non-equivalent control-group studies (ES=0.29)](pbl-improves-nursing-critical-thinking-small-effect.md) — related
 - [PBL shows no statistically significant effect on nursing students' problem solving compared with traditional lectures (ES=0.39, p=.11).](pbl-no-significant-effect-problem-solving.md) — related
 - [Teaching philosophy for children increased critical thinking disposition scores among female first-grade junior high students](p4c-increased-critical-thinking-khash-girls.md) — a narrower finding that bears on this claim
 - [A university class taught with the 4C learning model scored higher on a critical thinking essay test than a class taught with lectures and presentations in a philosophy of science course](4c-model-higher-critical-thinking-philosophy-of-science.md) — a narrower finding that bears on this claim

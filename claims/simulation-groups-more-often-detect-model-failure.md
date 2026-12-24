@@ -47,4 +47,4 @@ Analysis of students' reported t′-scores across rounds (Fig. 2 bean plots) in 
 ## Related Claims
 - [A student pair's iterative redesign raised their pendulum t'-score from 0.18 to 3.71, leading them to conclude the two amplitude measurements differed](pendulum-pair-t-score-progression.md) — related
 - [SQILab students made more measurement trials with substantially lower average uncertainty than a prior non-SQILab cohort in a similar pendulum experiment](sqilab-iterate-improve-measurement-quality.md) — related
-- [Students in both conditions trusted simulated pendulums more than physical ones, and simulation users reported a somewhat better lab experience and wanted more simulations in future](student-trust-and-experience-survey-findings.md) — related
+- [Most students in both conditions trusted simulated pendulums more than physical ones, and simulation users found the lab less difficult and wanted slightly more simulations in future](student-trust-and-experience-survey-findings.md) — related

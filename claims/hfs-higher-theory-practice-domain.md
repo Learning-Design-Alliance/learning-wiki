@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The relationship-between-theory-and-practice domain is the sole SSHF domain in which the HFS group outscored the MFS group
-description: The relationship-between-theory-and-practice domain is the sole SSHF domain in which the HFS group outscored the MFS group
+title: "Nursing students using high-fidelity simulation rated the link between theory and practice higher than students using medium-fidelity simulation at another university, who rated every other satisfaction domain higher"
+description: "Nursing students using high-fidelity simulation rated the link between theory and practice higher than students using medium-fidelity simulation at another university, who rated every other satisfaction domain higher"
 id: hfs-higher-theory-practice-domain
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 1
 ---
 
-# The relationship-between-theory-and-practice domain is the sole SSHF domain in which the HFS group outscored the MFS group
+# Nursing students using high-fidelity simulation rated the link between theory and practice higher than students using medium-fidelity simulation at another university, who rated every other satisfaction domain higher
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` HFS students scored significantly higher than MFS students on the relationship between theory and practice domain (4.55 vs 4.29). [→ Alconero-Camarero 2021](#alconero-camarero-2021)
+`q2 i?` HFS students scored significantly higher than MFS students on the relationship between theory and practice domain of a satisfaction questionnaire (4.55 vs 4.29). [→ Alconero-Camarero 2021](#alconero-camarero-2021)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Alconero-Camarero, A.R., Sarabia-Cobo, C.M., Catalán-Piris, M.J., González-Gó
 
 `q2 · i?` · `causal · r1`
 
-Domain-level ANOVA in Table 1 reports relationship between theory and practice at 4.29 (MFS, SD 0.64) vs 4.55 (HFS, SD 0.42), Student's t = −4.850, significant at p < 0.005 — the only domain where HFS exceeded MFS.
+Domain-level ANOVA in Table 1 reports relationship between theory and practice at 4.29 (MFS, SD 0.64) vs 4.55 (HFS, SD 0.42), Student's t = −4.850, significant at p < 0.005 — the only domain where HFS exceeded MFS. The two groups were at different universities with different courses, so the gap cannot be put down to fidelity alone, and on the single item "Simulation is beneficial to relate theory to practice" the MFS group scored higher (4.87 vs 4.70).
 
 > "In contrast, the lowest score in the MFS group was obtained in the domain “relationship between theory and practice”; that is, how case simulations worked when they are related to the theory learned."
 

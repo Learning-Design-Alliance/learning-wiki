@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Most students report using LLMs to get solutions more often than they believe is ideal for learning, and this gap widened after the lesson
-description: Most students report using LLMs to get solutions more often than they believe is ideal for learning, and this gap widened after the lesson
+title: "More than half of surveyed physics students reported using LLMs to get solutions more often than they believe is ideal for learning, 53% before a lesson on LLMs and 75% in the smaller group surveyed after it"
+description: "More than half of surveyed physics students reported using LLMs to get solutions more often than they believe is ideal for learning, 53% before a lesson on LLMs and 75% in the smaller group surveyed after it"
 id: usage-exceeds-ideal-for-solution-generation
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.48550/arxiv.2609.21037"
     title: "Jake O'Brien, Margaret Ellis, Alma Robinson, John Simonetti, and Naren Ramakrishnan. (2026). Skepticism vs. Convenience: Physics Students' Perceptions and Use of Large Language Models Before and After Instruction. https://arxiv.org/abs/2609.21037 [doi:10.48550/arxiv.2609.21037](https://doi.org/10.48550/arxiv.2609.21037)"
     author: "Jake O'Brien, Margaret Ellis, Alma Robinson, John Simonetti, and Naren Ramakrishnan"
-    q: 2
+    q: 1
     i: "?"
     kind: causal
     rigour: 1
 ---
 
-# Most students report using LLMs to get solutions more often than they believe is ideal for learning, and this gap widened after the lesson
+# More than half of surveyed physics students reported using LLMs to get solutions more often than they believe is ideal for learning, 53% before a lesson on LLMs and 75% in the smaller group surveyed after it
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q2`
+> **Evidence** · 1 study · causal `r1` · `q1`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` After the lesson, 75% of students reported using LLMs for getting solutions to problems more often than they believe ideal, up from 53% before the lesson. [→ Jake O'Brien 2026](#jake-obrien-2026)
+`q1 i?` After the lesson, 75% of responding students reported using LLMs for getting solutions to problems more often than they believe ideal, up from 53% before the lesson. [→ Jake O'Brien 2026](#jake-obrien-2026)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Jake O'Brien, Margaret Ellis, Alma Robinson, John Simonetti, and Naren Ramakrishnan. (2026). Skepticism vs. Convenience: Physics Students' Perceptions and Use of Large Language Models Before and After Instruction. https://arxiv.org/abs/2609.21037 [doi:10.48550/arxiv.2609.21037](https://doi.org/10.48550/arxiv.2609.21037)
 
-`q2 · i?` · `causal · r1`
+`q1 · i?` · `causal · r1`
 
-Comparison of self-reported usage frequency against beliefs about ideal usage for learning, from pre- and post-survey multiple-choice items (Tables III and IV). The solution-generation gap grew from "75% of students, up from 53% in the pre-survey"; other purposes shifted minimally. Descriptive percentages only.
+Comparison of self-reported usage frequency against beliefs about ideal usage for learning, from pre- and post-survey multiple-choice items (Tables III and IV). For getting solutions, the share using LLMs more than they think ideal was "75% of students, up from 53% in the pre-survey"; for conceptual explanations it was 38%, against 22% before. The surveys were anonymous and unmatched (53 students before, 42 after), and the authors warn that shifts may reflect different respondents rather than the lesson. Descriptive percentages only.
 
 > "After the lesson, a large portion of students report using LLMs for getting solutions to problems more often than they believe they should (75% of students, up from 53% in the pre-survey)."
 

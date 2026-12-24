@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Causalidad inversa y teoría del alejamiento en las explicaciones de las estaciones del año
-description: Causalidad inversa y teoría del alejamiento en las explicaciones de las estaciones del año
+title: "En una prueba piloto con 16 futuras docentes, muchas explicaron las estaciones del año por el clima (causalidad inversa) y otras por la distancia al Sol"
+description: "En una prueba piloto con 16 futuras docentes, muchas explicaron las estaciones del año por el clima (causalidad inversa) y otras por la distancia al Sol"
 id: estaciones-causalidad-inversa-teoria-alejamiento
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.48550/arXiv.0809.0013"
     title: "Alejandro Gangui, María C. Iglesias, Cynthia P. Quinteros. (2008). DIAGNOSTICO SITUACIONAL DE LOS DOCENTES DE PRIMARIA EN FORMACIÓN SOBRE ALGUNOS FENOMENOS ASTRONÓMICOS. [doi:10.48550/arXiv.0809.0013](https://doi.org/10.48550/arXiv.0809.0013)"
     author: Alejandro Gangui, María C. Iglesias, Cynthia P. Quinteros
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: "?"
 ---
 
-# Causalidad inversa y teoría del alejamiento en las explicaciones de las estaciones del año
+# En una prueba piloto con 16 futuras docentes, muchas explicaron las estaciones del año por el clima (causalidad inversa) y otras por la distancia al Sol
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · qualitative `r?` · `q2`
+> **Evidence** · 1 study · qualitative `r?` · `q1`
 > **Currency** · newest study 2008 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Ante las preguntas sobre las estaciones del año, muchas alumnas usaron otro fenómeno-efecto (el clima) en lugar de proponer un modelo explicativo-causa, y otras respuestas hicieron uso de la teoría del alejamiento. [→ Alejandro Gangui 2008](#alejandro-gangui-2008)
+`q1 i?` Ante las preguntas sobre las estaciones del año, muchas alumnas usaron otro fenómeno-efecto (el clima) en lugar de proponer un modelo explicativo-causa, y otras respuestas hicieron uso de la teoría del alejamiento. [→ Alejandro Gangui 2008](#alejandro-gangui-2008)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Alejandro Gangui, María C. Iglesias, Cynthia P. Quinteros. (2008). DIAGNOSTICO SITUACIONAL DE LOS DOCENTES DE PRIMARIA EN FORMACIÓN SOBRE ALGUNOS FENOMENOS ASTRONÓMICOS. [doi:10.48550/arXiv.0809.0013](https://doi.org/10.48550/arXiv.0809.0013)
 
-`q2 · i?` · `qualitative · r?`
+`q1 · i?` · `qualitative · r?`
 
-Análisis de respuestas de la prueba piloto a las preguntas 3 y 5. Muchas alumnas, "en lugar de proponer un modelo explicativo –causa– que justificara un determinado fenómeno –efecto–, hacían uso de otro fenómeno-efecto", como "Por los distintos climas"; otras respuestas, "como se esperaba, hacían uso de la teoría de alejamiento".
+Análisis de respuestas a las preguntas 3 y 5 en una prueba piloto con 16 alumnas de los profesorados de enseñanza primaria e inicial de Buenos Aires, muestra que los autores consideran no significativa. Muchas alumnas, "en lugar de proponer un modelo explicativo –causa– que justificara un determinado fenómeno –efecto–, hacían uso de otro fenómeno-efecto", como "Por los distintos climas"; otras respuestas, "como se esperaba, hacían uso de la teoría de alejamiento".
 
 > "Respecto de las preguntas dirigidas a explorar los modelos utilizados para explicar las estaciones del año (3 y 5) encontramos una causalidad inversa."
 
@@ -45,7 +45,7 @@ Análisis de respuestas de la prueba piloto a las preguntas 3 y 5. Muchas alumna
 
 
 ## Related Claims
-- [Para el ciclo día-noche el modelo más frecuente coincide con el científico aceptado, aunque algunas alumnas apelaron a un modelo geocéntrico](ciclo-dia-noche-modelo-cientifico-frecuente.md) — related
+- [En una prueba piloto con 16 futuras docentes, el modelo más frecuente para explicar el ciclo día-noche coincidió con el científico, aunque algunas apelaron a un modelo geocéntrico](ciclo-dia-noche-modelo-cientifico-frecuente.md) — related
 - [Los estudiantes de secundaria tienen dificultades persistentes para reconocer los cambios observables en el movimiento aparente del Sol y los momentos singulares del año](students-difficulties-solar-movement-observable-changes.md) — related
 - [Respuestas muy variadas sobre definiciones astronómicas corrientes y terminología cotidiana](terminologia-cotidiana-respuestas-variadas.md) — related
 - [Algunos futuros docentes explican las estaciones usando el clima como causa, confundiendo causa y efecto (causalidad singular)](causalidad-singular-clima-estaciones.md) — possibly the same claim (merge candidate)

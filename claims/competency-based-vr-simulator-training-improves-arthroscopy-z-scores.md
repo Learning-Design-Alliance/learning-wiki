@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1186/s12891-018-2072-0"
     title: "Rahm Stefan, Wieser Karl, Bauer David E., Waibel Felix WA, Meyer Dominik C., Gerber Christian, Fucentese Sandro F. (2018). Efficacy of standardized training on a virtual reality simulator to advance knee and shoulder arthroscopic motor skills. BMC Musculoskeletal Disorders. https://doi.org/10.1186/s12891-018-2072-0"
     author: Rahm Stefan, Wieser Karl, Bauer David E., Waibel Felix WA, Meyer Dominik C., Gerber Christian, Fucentese Sandro F.
-    q: 3
+    q: 1
     i: "?"
     kind: causal
     rigour: 1
@@ -23,11 +23,11 @@ sources:
 # Residents' overall arthroscopic performance z-scores rose significantly from pre-training to post-training after a standardized competency-based virtual reality simulator training program, in one uncontrolled pre-post study
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q3`
+> **Evidence** · 1 study · causal `r1` · `q1`
 > **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Residents' overall mean z-score improved significantly from −9.82 pre training to −2.61 post training (p < 0.001). [→ Rahm Stefan 2018](#rahm-stefan-2018)
+`q1 i?` Residents' overall mean z-score improved significantly from −9.82 pre training to −2.61 post training (p < 0.001). [→ Rahm Stefan 2018](#rahm-stefan-2018)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Rahm Stefan, Wieser Karl, Bauer David E., Waibel Felix WA, Meyer Dominik C., Gerber Christian, Fucentese Sandro F. (2018). Efficacy of standardized training on a virtual reality simulator to advance knee and shoulder arthroscopic motor skills. BMC Musculoskeletal Disorders. https://doi.org/10.1186/s12891-018-2072-0
 
-`q3 · i?` · `causal · r1`
+`q1 · i?` · `causal · r1`
 
 Pre/post within-subject comparison of 20 residents on a validated VirtaMed knee and shoulder arthroscopy simulator, analyzed with Wilcoxon signed-rank tests. The overall mean z-score "improved significantly pre- to post training" from −9.82 to −2.61, p < 0.001; no standardized effect size is printed.
 

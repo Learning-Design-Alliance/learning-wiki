@@ -45,7 +45,7 @@ ENA was run on 10 verbal idea units and four gestures for 112 participants using
 ## Related Claims
 - [High-learning groups demonstrate more frequent and stronger cross-modal connections linking verbal explanations with digital representations and embodied gestures.](high-learning-groups-stronger-cross-modal-connections.md) — related
 - [Epistemic network analysis shows high-learning groups integrate re-annotations with knowledge-confirming discourse more densely than low-learning groups](ena-high-learning-dense-reannotation-discourse-networks.md) — related
-- [Deictic gestures had stronger connections to other features in the high-learning group, suggesting a more effective use of embodied representations to ground abstract concepts and direct attention.](deictic-gestures-stronger-connections-high-learning.md) — related
+- [In an immersive astronomy simulation, pointing gestures were more strongly connected to talk and simulation actions in student groups with higher learning gains](deictic-gestures-stronger-connections-high-learning.md) — related
 - [Experimental participants performed the stopcock hand-turning gesture significantly more often during recall, while three other gestures were matched](stopcock-gesture-recall-significant.md) — related
 - [Epistemic Network Analysis revealed a knowledge co-construction tendency in active questioners versus a co-regulation tendency in responsive navigators](ena-coconstruction-versus-coregulation.md) — related
 - [High-literacy students' ENA networks center on links among AI Improvement Commands, Clarification Questions, and Meta-Commands, described as a collaborative, epistemic approach](high-literacy-collaborative-refinement-network.md) — related

@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2016
 sources:
   - id: khanlarzadeh-and-nemati-2016
-    resource: "https://www.urmia.ac.ir/ijltr"
-    title: "Mobin Khanlarzadeh, Majid Nemati. (2016). The effect of written corrective feedback on grammatical accuracy of EFL students: An improvement over previous unfocused designs. Iranian Journal of Language Teaching Research 4(2). https://www.urmia.ac.ir/ijltr"
+    resource: "https://eric.ed.gov/?id=EJ1127349"
+    title: "Mobin Khanlarzadeh, Majid Nemati. (2016). The effect of written corrective feedback on grammatical accuracy of EFL students: An improvement over previous unfocused designs. Iranian Journal of Language Teaching Research 4(2). https://eric.ed.gov/?id=EJ1127349"
     author: Mobin Khanlarzadeh, Majid Nemati
     q: 2
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Khanlarzadeh and Nemati 2016
 
-Mobin Khanlarzadeh, Majid Nemati. (2016). The effect of written corrective feedback on grammatical accuracy of EFL students: An improvement over previous unfocused designs. Iranian Journal of Language Teaching Research 4(2). https://www.urmia.ac.ir/ijltr
+Mobin Khanlarzadeh, Majid Nemati. (2016). The effect of written corrective feedback on grammatical accuracy of EFL students: An improvement over previous unfocused designs. Iranian Journal of Language Teaching Research 4(2). https://eric.ed.gov/?id=EJ1127349
 
 `q2 · i?` · `causal · r1`
 
@@ -46,5 +46,5 @@ One-way between-subjects ANOVA comparing the two intact classes (experimental n 
 
 ## Related Claims
 - [Writing gains from written corrective feedback decline between post-test and delayed post-test](wcf-gains-decline-delayed-posttest.md) — related
-- [Preposition accuracy gains from written corrective feedback are retained two weeks after treatment](wcf-gains-retained-delayed-posttest.md) — related
+- [Students given written corrective feedback with an oral grammar tutorial still used prepositions more accurately than a comparison group two weeks later](wcf-gains-retained-delayed-posttest.md) — related
 - [Written corrective feedback with an oral metalinguistic tutorial significantly improves Arabic EFL learners' preposition accuracy on an immediate post-test](wcf-improves-preposition-accuracy-immediate-posttest.md) — related

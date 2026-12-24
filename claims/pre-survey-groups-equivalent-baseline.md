@@ -45,6 +45,6 @@ Pre-survey of prior learning status (Pearson's chi-square test) and motivation (
 
 
 ## Related Claims
-- [Peer role-playing simulation improves mini-CEX-rated physical examination and clinical reasoning performance in real MSK outpatient encounters](peer-roleplay-improves-msk-mini-cex-scores.md) — related
+- [Medical students who did a supervised peer role-play the day before were rated higher on physical examination and clinical reasoning with real MSK outpatients than students whose schedule left it out](peer-roleplay-improves-msk-mini-cex-scores.md) — related
 - [Baseline characteristics and prior laparoscopic experience did not differ significantly between the structured VRST and control groups](no-baseline-differences-vrst-groups.md) — related
 - [Prior vocational education, prior obstetric emergency experience, and gender showed no significant influence on simulation performance](no-significant-influence-prior-experience-gender-simulation.md) — related

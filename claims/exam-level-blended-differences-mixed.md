@@ -45,4 +45,4 @@ Follow-up tests within the repeated measures ANCOVA of unit exam scores in the t
 
 
 ## Related Claims
-- [Across the three unit exams, exam performance was significantly higher in the blended learning semester than in the traditional baseline semester (partial η2 = 0.14)](blended-semester-higher-exam-performance.md) — a broader claim this one bears on
+- [Exam performance was higher in a blended semester than in the earlier traditional semester (partial η2 = 0.14), on the first two unit exams but not the third](blended-semester-higher-exam-performance.md) — a broader claim this one bears on

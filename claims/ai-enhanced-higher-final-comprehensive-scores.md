@@ -47,7 +47,7 @@ Same three-arm RCT; final comprehensive score combined a theoretical examination
 ## Related Claims
 - [In a three-arm RCT, nursing students using an AI-enhanced blended teaching model achieved significantly higher module scores than blended and traditional teaching groups](ai-enhanced-group-higher-module-scores-rct.md) — related
 - [Case-based inference accuracy was significantly higher in the AI-enhanced group than in both comparison groups](ai-enhanced-higher-case-inference-accuracy.md) — related
-- [Blended problem-based learning produced significantly higher posttest academic achievement than PBL and traditional lecture instruction](bpbl-higher-academic-achievement-than-pbl-and-lecture.md) — related
+- [Nursing students in a blended problem-based learning class scored significantly higher on the course exam than those in problem-based or lecture classes](bpbl-higher-academic-achievement-than-pbl-and-lecture.md) — related
 - [The AI-enhanced group showed significantly higher one-month knowledge retention than both comparison groups](ai-enhanced-higher-knowledge-retention.md) — related
 - [Questionnaire outcomes favored the AI-enhanced group on tutor recognition, blended acceptance, and autonomous learning habits, but not knowledge organization ability](questionnaire-outcomes-mixed-favoring-ai-enhanced.md) — related
 - [Students' final comprehensive evaluation grade averaged 78.38 ± 7.12 under the O-AMAS blended course](oamas-final-comprehensive-grade-78.md) — related

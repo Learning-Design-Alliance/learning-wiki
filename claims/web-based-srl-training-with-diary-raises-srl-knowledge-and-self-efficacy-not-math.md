@@ -6,10 +6,9 @@ id: web-based-srl-training-with-diary-raises-srl-knowledge-and-self-efficacy-not
 status: review
 generated:
   by: claude/unspecified
-  at: 2026-09-24
+  at: 2026-12-24
 evidence_strength: moderate
-newest_evidence: 2022
-source_checked: 2026-12-04
+newest_evidence: 2026
 sources:
   - id: bellhäuser-2022
     resource: "https://doi.org/10.3389/fpsyg.2022.813381"
@@ -27,17 +26,27 @@ sources:
     i: "?"
     kind: causal
     rigour: 2
+  - id: athavale-et-al-2026
+    resource: "https://doi.org/10.1007/s11409-026-09500-1"
+    title: "Athavale, S., Lim, L., & Bannert, M. (2026). Effects of a self-regulated learning training on adolescents’ metacognitive awareness, learning processes and outcomes: a multi-method perspective. *Metacognition and Learning, 21*(1), 51. [https://doi.org/10.1007/s11409-026-09500-1](https://doi.org/10.1007/s11409-026-09500-1)"
+    author: "Athavale, S., Lim, L., & Bannert, M."
+    q: 2
+    i: 2
+    n: 69 students in grades seven and eight
+    kind: causal
+    rigour: 2
 ---
 
 # Web-based SRL training combined with a learning diary (Group TD) produced statistically significant pre-post gains in SRL knowledge, the SRL overall score and self-efficacy, but not in mathematics scores, among prospective university students in an online preparation course
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
-> **Currency** · newest study 2022 · checked against its sources 2026-12-04 (automated, 2 of 2 entries) · not reviewed by a person
+> **Evidence** · 2 studies (3 entries) · 2 causal `r2` · `q2`–`q3` · `i2` medium · n=69 students in grades seven and eight
+> **Currency** · newest study 2026 · 2 of 3 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Group TD showed statistically significant increases in SRL knowledge (β = 3.95; p < 0.001), the SRL overall score (β = 0.31; p < 0.001) and self-efficacy (β = 0.20; p = 0.04) but not in mathematics scores. [→ Bellhäuser 2022](#bellhauser-2022)
 `q3 i?` Group TD showed statistically significant increases on the SRL subscales planning (β = 0.55; p < 0.001) and metacognition (β = 0.44; p < 0.01), while Groups C and D showed none. [→ Bellhäuser 2022 (2)](#bellhauser-2022-2)
+`q2 i2` A short digital training without a diary raised adolescents’ self-reported metacognitive awareness but did not reliably change essay scores, knowledge gains or transfer. [→ Athavale et al. 2026](#athavale-et-al-2026)
 
 ## Evidence
 
@@ -61,8 +70,21 @@ Planned gain contrasts on the seven SRL questionnaire subscales. "Group TD showe
 
 > "Although Group C and Group D showed no statistically significant increases in any of the SRL subscales, Group TD showed statistically significant increases in planning (β = 0.55; p < 0.001) and in metacognition (β = 0.44; p < 0.01)."
 
+### Athavale et al. 2026
+
+Athavale, S., Lim, L., & Bannert, M. (2026). Effects of a self-regulated learning training on adolescents’ metacognitive awareness, learning processes and outcomes: a multi-method perspective. *Metacognition and Learning, 21*(1), 51. [https://doi.org/10.1007/s11409-026-09500-1](https://doi.org/10.1007/s11409-026-09500-1)
+
+`q2 · quasi-experiment, classes assigned to conditions` · `i2 · medium effect on self-reported metacognitive awareness, d = 0.50; learning outcomes not significant` · `n=69 students in grades seven and eight` · `causal · r2`
+
+In two private schools in Germany, classes in grades seven and eight were assigned to a digital training in self-regulated learning (an 8-min video and a follow-up activity; 37 students) or to a matched training on ergonomics (32 students). After an online essay task on the same day, the trained students reported higher metacognitive awareness (d = 0.50), but essay scores (d = 0.08), knowledge gains (d = 0.37) and transfer did not differ reliably. The learners were younger, the training was far shorter, there was no diary, and the comparison was between groups rather than before and after.
+
+> "Results showed significantly higher metacognitive awareness in the EG, but no effects on essay performance, domain-knowledge gains, or learning transfer."
+
 ## Discussion
+
 Problems in the article itself, found on checking this page against it: The time-investment contrast between Groups D and TD is printed as p = 0.02, but means of 28.23 h (SD 14.13, n 28) and 29.32 h (SD 17.79, n 40) differ by 1.09 h, which cannot be significant; C versus D (p < 0.01) is also not reproducible from the printed means and SDs.
+
+A study with younger learners points the same way: a digital training raised what students said about their own regulation, but did not reliably change what they learned. It had no diary and lasted minutes rather than weeks, so it supports the split between self-reports and achievement, not the effect of this particular combination.
 
 ## Related Claims
 
@@ -87,7 +109,7 @@ Problems in the article itself, found on checking this page against it: The time
 - [Students showed a large, statistically significant increase in engagement from pre- to post-intervention in the 5-week Mindsets program (d ≈ 1.11)](mindsets-engagement-pre-post-increase.md) — related
 - [In association-rule mining of survey data from 530 college students in online courses, goal setting, environment structuring and time management were the strategies most often associated with lower digital distraction](srl-strategies-associated-lower-digital-distraction.md) — related
 - [Instructional lecture produced no immediate significant change in metacognitive knowledge or regulation of cognition](instructional-no-immediate-mkc-mrc-change.md) — related
-- [Using the chatbot-based journaling system improves self-reported SRL strategy use from pre-survey to 12-week follow-up in all groups, including baseline](journaling-system-improves-srl-all-groups.md) — related
+- [Students who used a chatbot-based journaling app for three weeks reported more use of cognitive and metacognitive learning strategies 12 weeks later than before, with no comparison group that did not journal](journaling-system-improves-srl-all-groups.md) — related
 - [Students’ prompt self-efficacy increased significantly after the scaffolded GenAI course (t = 3.729, p < .001)](prompt-self-efficacy-significant-increase.md) — related
 - [The GenAI feedback group showed a statistically significant post-intervention improvement in the Task Strategies dimension of SRL compared with the tutor group](genai-feedback-improved-task-strategies-srl.md) — a narrower finding that bears on this claim
 - [A survey of agentic AI in education reports an unidentified randomized trial (86 K-12 students) finding a significant SRL-strategy gain from agentic coaching](agentic-srl-coaching-rct-86-significant-strategy-gain.md) — related
@@ -117,7 +139,7 @@ Problems in the article itself, found on checking this page against it: The time
 - [Self-efficacy and performance goal motivation did not change significantly in any of the three groups](no-change-self-efficacy-performance-goal.md) — reports the opposite
 - [Motivational scaffolding in an e-learning environment produces a large main effect on academic self-efficacy in higher education students](motivational-scaffolding-raises-academic-self-efficacy-elearning.md) — related
 - [Pintrich SRL-based activities improve elementary teacher candidates' overall self-regulated learning perceptions](pintrich-srl-activities-improve-srl-perceptions.md) — a narrower finding that bears on this claim
-- [Explicit metacognitive strategy instruction increases ESL learners' use of monitoring and assessment strategies but not planning strategies](metacognitive-instruction-increases-monitoring-assessment-not-planning.md) — related
+- [After explicit metacognitive strategy instruction, ESL learners reported using more monitoring and assessment strategies but not more planning strategies](metacognitive-instruction-increases-monitoring-assessment-not-planning.md) — related
 - [The SRL intervention shows no significant post-test effect on math self-efficacy or STEM vocational interest](srl-intervention-no-posttest-effect-self-efficacy-stem-interest.md) — related
 - [Grade 10 students showed significant pre-to-post changes in the intended direction on nearly all causal attribution, self-regulation, and achievement motivation variables after an eight-session intervention, in one uncontrolled pre-post study](intervention-improves-attributions-self-regulation-motivation.md) — related
 - [Self-directed learning subscale scores—self-monitoring, motivation, self-control, and self-confidence—rose significantly from pre-test to post-test in one group with no comparison group after collaborative learning, with all pre-post effect sizes classified as large](collaborative-learning-raises-all-four-sdl-subscales.md) — related
@@ -136,3 +158,4 @@ Problems in the article itself, found on checking this page against it: The time
 - [Self-reported academic self-efficacy rose among students who chose a cognitive-behavioral pre-exam anxiety programme, but not in two non-randomised comparison groups](cbt-anxiety-intervention-increases-academic-self-efficacy.md) — related
 - [Feedback-enhanced reflective journaling produced higher post-test self-reported self-regulation than reflective journaling alone among Taekwondo athletes](feedback-enhanced-journaling-self-regulation-taekwondo.md) — related
 - [A brief digital SRL training raised secondary students’ self-reported metacognitive awareness, including planning and monitoring awareness](srl-training-raises-adolescent-metacognitive-awareness.md) — related
+- [The SRL training did not improve essay performance, domain-knowledge gains, or learning transfer relative to the control training](srl-training-no-outcome-benefits-adolescents.md) — the learning-outcome result of the study added here

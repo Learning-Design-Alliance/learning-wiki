@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Data scarcity and long-form generation remain bottlenecks: on Prompt 8 prompting outperforms SFT and GRPO"
-description: "Data scarcity and long-form generation remain bottlenecks: on Prompt 8 prompting outperforms SFT and GRPO"
+title: "On the essay prompt with the least training data and longest essays, the best prompted model outperformed fine-tuned and GRPO-trained models at matching target proficiency"
+description: "On the essay prompt with the least training data and longest essays, the best prompted model outperformed fine-tuned and GRPO-trained models at matching target proficiency"
 id: data-scarcity-and-length-bottleneck-prompt-8
 status: review
 generated:
@@ -22,14 +22,14 @@ sources:
     rigour: 2
 ---
 
-# Data scarcity and long-form generation remain bottlenecks: on Prompt 8 prompting outperforms SFT and GRPO
+# On the essay prompt with the least training data and longest essays, the best prompted model outperformed fine-tuned and GRPO-trained models at matching target proficiency
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2026 · checked against its sources 2026-10-20 (automated, 1 of 1 entry) · not reviewed by a person · recheck by 2029: tool and model accuracy changes quickly
 
 ## Subclaims
-`q2 i?` On Prompt 8, which has only 723 training essays and requires substantially longer responses (average length ≈650), prompting-based methods outperform both SFT and GRPO. [→ Heejin Do 2026](#heejin-do-2026)
+`q2 i?` On Prompt 8, which has only 723 training essays and requires substantially longer responses (average length ≈650), Claude Sonnet with score-level rubric prompting reached a QWK of 0.634, against at most 0.261 for SFT and 0.372 for GRPO; the authors suggest data scarcity and length as one possible explanation. [→ Heejin Do 2026](#heejin-do-2026)
 
 ## Evidence
 
@@ -39,7 +39,7 @@ Heejin Do, Jakub Kontak, Mrinmaya Sachan. (2026). SWIM: Student Writing Simulati
 
 `q2 · i?` · `causal · r2`
 
-Discussion-section analysis of the clearest failure case, Prompt 8 in Table 5, where prompting-based methods outperform both SFT and GRPO. The paper reports Prompt 8 "contains only 723 training essays (less than half the size of most other prompts)" with average length ≈650.
+Discussion-section analysis of the clearest failure case, Prompt 8 in Table 5. Three of the four Claude Sonnet prompting configurations (QWK 0.474 to 0.634) outperform both SFT (0.177 and 0.261) and GRPO (0.333 and 0.372); zero-shot Claude contrastive prompting (0.157) and all GPT-5.4 configurations (0.061 to 0.177) do not outperform GRPO. The paper reports Prompt 8 "contains only 723 training essays (less than half the size of most other prompts)" with average length ≈650.
 
 > "Prompt 8 contains only 723 training essays (less than half the size of most other prompts) while requiring substantially longer responses (average length ≈650 )."
 

@@ -46,5 +46,5 @@ Design study (Sengupta et al., 2015b) in a 90% free-lunch charter school: dyads 
 
 ## Related Claims
 - [Third and fourth graders participated productively in an engineering design process centered on user-centered design and collaboration](claim-elementary-students-engineering-participation.md) — a broader claim this one bears on
-- [User testing led students to refine both software and hardware, making final drawing-machine designs more generative and communicative](claim-user-testing-generative-communicative-designs.md) — a narrower finding that bears on this claim
+- [After user testing, most elementary students' drawing-machine designs let users draw several shapes instead of one, a change the authors attribute to user feedback](claim-user-testing-generative-communicative-designs.md) — a narrower finding that bears on this claim
 - [Wheeled-car drawing machines led students without prior instruction to develop rough measures of rate and speed for user instructions](claim-rate-kinematics-drawing-machines.md) — related

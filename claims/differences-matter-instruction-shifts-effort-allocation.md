@@ -64,5 +64,5 @@ Self-reported mental effort invested in detecting commonalities in Experiment 1 
 
 
 ## Related Claims
-- [Scripting shifted student effort toward grounding discussions and away from group-issue discussions](script-shifts-effort-toward-grounding.md) — related
-- [In Experiment 1, learners interleaved more only when high utility value of distinguishing was combined with instruction that differences matter, with the two factors interacting rather than showing main effects](interleaving-requires-utility-value-plus-differences-matter-instruction.md) — related
+- [Scripted groups spent a larger share of their messages on grounding discussions and a smaller share on group issues than unscripted groups](script-shifts-effort-toward-grounding.md) — related
+- [In Experiment 1, telling learners that differences matter increased interleaving only when the learning goal gave distinguishing the categories a high utility value](interleaving-requires-utility-value-plus-differences-matter-instruction.md) — related

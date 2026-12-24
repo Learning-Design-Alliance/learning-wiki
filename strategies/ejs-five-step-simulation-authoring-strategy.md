@@ -17,7 +17,7 @@ sources:
 # Guide students to build their own EJS simulations in five steps: new project, design interface, add code, test and run, share
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article lays out a step-by-step recipe for students or tutors creating their own simulations in EJS: (i) create a new simulation from the File menu and set basic parameters; (ii) design the simulation by dragging and dropping components such as buttons, sliders, text fields, and graphs; (iii) add code in the Script tab specifying dynamical variables and equations of motion; (iv) test and run with one click, launching the simulation in a web browser; and (v) optionally export and share the simulation as a Java applet or standalone application. EJS includes numerical methods, so "the student does not need to re-implement them, only would need to provide the initial conditions".
@@ -41,7 +41,6 @@ The article lays out a step-by-step recipe for students or tutors creating their
 
 ## Claims
 
-- [Third-year physics majors and their teachers gave largely positive survey feedback on the EJS U-tube simulation](../claims/ejs-u-tube-simulation-positive-survey-feedback.md) [+W]
 
 ## Related Patterns
 - [Use-Modify-Create Progression](../patterns/use-modify-create-progression.md): carries out Create

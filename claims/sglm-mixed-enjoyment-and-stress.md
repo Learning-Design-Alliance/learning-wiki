@@ -64,5 +64,5 @@ Stress sub-theme from the same written-reflection corpus, coded in 13 of 26 refl
 
 
 ## Related Claims
-- [Students found argumentation-based activities fun and instructive, with experimenting the most-liked part](student-views-argumentation-activities-fun-instructive.md) — related
+- [Seventh graders in an argumentation-based science unit most often said they liked the experiments and disliked filling out worksheets](student-views-argumentation-activities-fun-instructive.md) — related
 - [Students perceive peer interaction—companionship, support as a social buffer, and cooperation toward shared goals—as a key element of fun in learning](peer-interaction-fun-element.md) — related

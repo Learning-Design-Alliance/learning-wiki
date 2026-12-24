@@ -13,7 +13,7 @@ generated:
 # Iterative Learning
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 21 claims (13 for, 7 mixed, 1 against) · 21 studies (6 causal, 4 quant-synthesis, 4 design, 3 review, 2 associational, 2 qualitative), `q1`–`q4` · 5 of 21 report an effect size · 20 claims rest on one study
+> **Evidence** · 21 claims (13 for, 7 mixed, 1 against) · 21 studies (6 causal, 4 quant-synthesis, 4 design, 3 review, 2 associational, 2 qualitative), `q1`–`q4` · 6 of 21 report an effect size · 20 claims rest on one study
 
 ## Description
 Iterative learning is the element in which learners improve through repeated cycles of attempt, feedback, revision, and retry. It is useful when quality emerges through refinement rather than one-shot performance.
@@ -43,7 +43,7 @@ Iterative learning is the element in which learners improve through repeated cyc
 - [In a case analysis, probing instructor feedback with required revise-and-resubmit moved one teacher candidate toward citing student evidence, though his progress was not linear and another candidate improved on some criteria but not others](../claims/probing-feedback-revise-resubmit-evidence.md) [+W]
 - [Feedback improves learning, with a medium average effect that varies widely by feedback type](../claims/feedback-improves-learning.md) [+M]
 - [Lasting pedagogical change is more likely when teachers try out strategies, receive feedback, and iteratively improve across multiple workshops](../claims/iterative-follow-up-supports-lasting-change.md) [+W]
-- [Claremont residents develop lesson planning skill through 5 weeks of iterative revision with instructor feedback before clinical placements](../claims/iterative-lesson-planning-before-clinical-placement.md) [+W]
+- [Claremont's teacher residency has residents spend 5 weeks revising one lesson plan with instructor feedback before clinical placements](../claims/iterative-lesson-planning-before-clinical-placement.md) [+W]
 - [Review-revise iterations improve synthesized problem quality, with gains largely stabilizing by the third iteration](../claims/review-revise-iterations-quality-stabilizes.md) [+W]
 - [Refinement gains stabilize or decline beyond three iterations, and beam-size gains become negligible beyond two samples](../claims/refinement-iterations-and-beam-size-tuning-results.md) [~W]
 - [Most models struggle to engage with a student's prior debugging attempts even when the iteration history is provided](../claims/models-struggle-acknowledging-debugging-progression.md) [-W]
@@ -55,7 +55,7 @@ Iterative learning is the element in which learners improve through repeated cyc
 - [High-quality revisers corrected one or two lower order aspects at a time, proofread at the end, and went beyond the suggestions provided in the peer feedback](../claims/high-quality-revisers-incremental-correction-and-proofreading.md) [~W]
 - [Learning curves: residents require roughly 45–90 attempts to achieve competency in neuraxial procedures](../claims/learning-curve-attempts-neuraxial-competency.md) [~W]
 - [The coronary anastomosis learning curve on a simulator stabilizes after about 30 anastomoses](../claims/learning-curve-stabilizes-after-30-anastomoses.md) [+W]
-- [Repeated simulator attempts improve VRS performance, with expert groups showing no further improvement](../claims/vrs-simulator-performance-curves-improve.md) [+W]
+- [Novices' and residents' scores on vitreoretinal surgery simulators rose over repeated attempts, while experienced surgeons' scores did not improve in two small studies](../claims/vrs-simulator-performance-curves-improve.md) [+W]
 - [The OSATS learning curve for robotic gastroenterostomy shows a turning point after 34 procedures, with lower grade B/C DGE after the turning point](../claims/osats-rge-learning-curve-turning-point-34.md) [~W]
 - [In the voluntary follow-up, within-session gains were positive across all 5 attempts, with CR and aggregate formative scores rising from attempt 1 to 2 but statistically uncertain later trajectories](../claims/maple-cr-followup-repeated-use-patterns.md) [+W]
 

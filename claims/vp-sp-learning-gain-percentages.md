@@ -46,7 +46,7 @@ Descriptive learning-gain analysis in the randomized trial, calculated by the fo
 
 ## Related Claims
 - [Clinical reasoning skills of ophthalmology residents significantly improve after a 30-minute virtual-patient exercise (pretest 12.7 ± 3.84 to posttest 16.30 ± 3.19)](vp-exercise-improves-clinical-reasoning-significantly.md) — related
-- [Virtual patients and standardized patients are equally effective for acquiring clinical reasoning skills in ophthalmology residents, with both producing significant pretest-to-posttest gains](vp-sp-equally-effective-clinical-reasoning-ophthalmology.md) — related
+- [Ophthalmology residents randomised to virtual or standardized patients made similar pretest-to-posttest gains in clinical reasoning, with no significant difference between the groups](vp-sp-equally-effective-clinical-reasoning-ophthalmology.md) — related
 - [Retention of clinical reasoning skills one month after the exercise does not differ between virtual-patient and standardized-patient training, though scores slightly decline from posttest](vp-sp-retention-one-month-no-difference.md) — possibly the same claim (merge candidate)
 - [Virtual patient simulations show mixed effects: improved diagnostic accuracy in one trial, no advantage over video teaching in another, and short-lived knowledge gains](virtual-patients-mixed-psychiatry.md) — related
 - [Simulation training improves attitudes toward suicide risk assessment compared with active comparators immediately after training and compared with inactive comparators at 2–4 months](simulation-training-improves-attitudes-suicide-risk.md) — related

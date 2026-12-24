@@ -40,7 +40,7 @@ An implementable lesson recipe for upper secondary to JC physics on motion, in w
 ## Claims
 
 - [Students reported that Tracker lessons supported fun, self-directed inquiry learning of physics](../claims/students-reported-fun-inquiry-tracker-lessons.md) [+W]
-- [Tracker video modeling lets students incrementally and iteratively improve self-proposed models of real motion using evidence from video analysis](../claims/tracker-video-modeling-iterative-self-invented-models.md) [+W]
+- [The author of a Grade 9 Tracker performance task argues that video modeling lets students improve their own models of real motion step by step, using evidence from video analysis](../claims/tracker-video-modeling-iterative-self-invented-models.md) [+W]
 
 ## Related Strategies
 

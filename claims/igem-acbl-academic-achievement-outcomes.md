@@ -79,4 +79,3 @@ Postgraduate enrollment counted for both cohorts: "80% (24/30) of students were 
 ## Related Claims
 - [iGEM-based ACBL participants rated their research-process abilities, including literature processing, experimental design, presentation, and grant management, higher than matched controls did](igem-acbl-research-ability-gains.md) — related
 - [Participation in the iGEM competition develops students' lab, research, communication, project-management, and interdisciplinary teamwork skills](igem-participation-skill-development.md) — a broader claim this one bears on
-- [The authors' mentored projects show high competition placement rates and frequent publication](mentored-science-project-outcome-rates.md) — related

@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.48550/arxiv.2607.20149"
     title: "Ralf Raumanns, Theresa Elstner, Louis Ferger-Andrews, Louise M. Carlsen, Martin Potthast, Gerard Schouten, Josien P. W. Pluim, and Veronika Cheplygina. (2026). Data annotations as pedagogical hints: from subjective labels to critical thinking. https://arxiv.org/abs/2607.20149 [doi:10.48550/arxiv.2607.20149](https://doi.org/10.48550/arxiv.2607.20149)"
     author: Ralf Raumanns, Theresa Elstner, Louis Ferger-Andrews, Louise M. Carlsen, Martin Potthast, Gerard Schouten, Josien P. W. Pluim, and Veronika Cheplygina
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 2
@@ -23,12 +23,12 @@ sources:
 # Students rated the manual annotation activity as more effective than traditional lectures for understanding bias and reported increased motivation
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r2` · `q2`
+> **Evidence** · 1 study · design `r2` · `q1`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Most participants agreed the labelling activity was more effective in helping them understand bias in AI than traditional lectures. [→ Ralf Raumanns 2026](#ralf-raumanns-2026)
-`q2 i?` The majority suggested embedding a data annotation task in other AI or data science courses, and most reported increased motivation to understand AI concepts. [→ Ralf Raumanns 2026](#ralf-raumanns-2026)
+`q1 i?` Most participants agreed the labelling activity was more effective in helping them understand bias in AI than traditional lectures. [→ Ralf Raumanns 2026](#ralf-raumanns-2026)
+`q1 i?` The majority suggested embedding a data annotation task in other AI or data science courses, and most reported increased motivation to understand AI concepts. [→ Ralf Raumanns 2026](#ralf-raumanns-2026)
 
 ## Evidence
 
@@ -36,9 +36,9 @@ sources:
 
 Ralf Raumanns, Theresa Elstner, Louis Ferger-Andrews, Louise M. Carlsen, Martin Potthast, Gerard Schouten, Josien P. W. Pluim, and Veronika Cheplygina. (2026). Data annotations as pedagogical hints: from subjective labels to critical thinking. https://arxiv.org/abs/2607.20149 [doi:10.48550/arxiv.2607.20149](https://doi.org/10.48550/arxiv.2607.20149)
 
-`q2 · i?` · `design · r2`
+`q1 · i?` · `design · r2`
 
-Descriptive Likert analysis (7-point scale) of survey responses from 43 students across the two courses. The article reports "more effective in helping them understand bias in AI" and majority support for embedding similar tasks; the article also notes roughly one-quarter remained neutral on motivation.
+Descriptive Likert analysis (7-point scale) of survey responses from 43 students across the two courses, with no comparison group taught by lecture. The article reports "more effective in helping them understand bias in AI" and majority support for embedding similar tasks; the article also notes roughly one-quarter remained neutral on motivation.
 
 > "most of the participants agreed that the labelling activity was more effective in helping them understand bias in AI (PE2). Consistent with this, most participants suggested embedding a data anno- tation assignment within other AI or data science courses"
 

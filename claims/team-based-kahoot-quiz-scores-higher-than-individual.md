@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Team-based Kahoot® quizzes yield significantly higher quiz scores than individual play in histology teaching sessions
-description: Team-based Kahoot® quizzes yield significantly higher quiz scores than individual play in histology teaching sessions
+title: "Teams scored higher than individual players on in-class Kahoot® quizzes in histology teaching sessions"
+description: "Teams scored higher than individual players on in-class Kahoot® quizzes in histology teaching sessions"
 id: team-based-kahoot-quiz-scores-higher-than-individual
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-11-08
 evidence_strength: moderate
 newest_evidence: 2019
-source_checked: 2026-12-05
 sources:
   - id: felszeghy-szabolcs-2019
     resource: "https://doi.org/10.1186/s12909-019-1701-0"
@@ -21,11 +20,11 @@ sources:
     rigour: 2
 ---
 
-# Team-based Kahoot® quizzes yield significantly higher quiz scores than individual play in histology teaching sessions
+# Teams scored higher than individual players on in-class Kahoot® quizzes in histology teaching sessions
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
-> **Currency** · newest study 2019 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Students quizzed in team mode at the beginning of teaching sessions scored 69% versus 58% for individual players, and teams at the end scored 87% versus 82% for individuals (p < 0.05). [→ Felszeghy Szabolcs 2019](#felszeghy-szabolcs-2019)
@@ -38,7 +37,7 @@ Felszeghy Szabolcs, Pasonen-Seppänen Sanna, Koskela Ali, Nieminen Petteri, Här
 
 `q2 · i?` · `causal · r2`
 
-Quasi-experimental study randomly dividing 215 first-year medical and dental students into five groups; one-way ANOVA with Tukey's HSD compared quiz scores. Team mode outperformed individual mode at both timing points, "team mode (G2 69%) vs. individual player mode (G1 58%; p < 0.05)".
+Quasi-experimental study randomly dividing 215 first-year medical and dental students into five groups; one-way ANOVA with Tukey's HSD compared quiz scores. The scores are answers given during the quiz by teams or by individuals; final exam results were not compared between the five groups. Team mode outperformed individual mode at both timing points, "team mode (G2 69%) vs. individual player mode (G1 58%; p < 0.05)".
 
 > "Significantly higher percentages of correct test scores were obtained when students completed the tests in either the beginning of the histology teaching sessions in team mode (G2 69%) vs. individual player mode (G1 58%; p < 0.05) or at the end as a team (G4: 87%) vs. individual player mode (G3 82%; p < 0.05)."
 
@@ -46,7 +45,7 @@ Quasi-experimental study randomly dividing 215 first-year medical and dental stu
 
 
 ## Related Claims
-- [Playing the Kahoot® quiz twice per teaching session further enhanced team-based quiz performance](repeated-kahoot-quiz-enhances-team-scores.md) — related
+- [Teams that played the same Kahoot® quiz at the start and end of a histology session had the highest quiz scores](repeated-kahoot-quiz-enhances-team-scores.md) — related
 - [Students attributed competencies in teamwork, time management, quick thinking, critical thinking, communication, and confidence to team-based gamified quizzing](student-reported-competencies-gamified-quizzing.md) — related
 - [Playing all five Kahoot quizzes was associated with significantly higher exam scores than playing none or only one](five-kahoots-higher-than-none-or-one.md) — related
 - [Engagement with online quizzes is associated with higher practical exam scores](quiz-engagement-linked-to-practical-exam.md) — related

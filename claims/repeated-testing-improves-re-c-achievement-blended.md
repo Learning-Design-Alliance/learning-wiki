@@ -61,7 +61,7 @@ Same RCT, ANCOVA-adjusted post-training means with non-parametric bootstrapped 9
 > "Calculation of the adjusted means yielded 7.03 (95% CI: [6.60, 7.47]) and 8.13 (95% CI: [7.71, 8.56]) for the control and intervention group, respectively."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The printed statistics do not agree: F(1, 106) = 12.72 and the adjusted means with their intervals imply d of about 0.7, not the printed .94, and the control group's post-test SD of 3.71 (mean 6.98 on a 0-9 scale) does not fit its own confidence interval of 6.60-7.47. The direction and significance are not affected; quote the size with caution.
 
 ## Related Claims
 - [Risk competence scores rose from pre-test to post-test among students in the blended learning program (Cohen's d = 2.61)](blended-re-c-program-large-overall-gain.md) — related
@@ -70,5 +70,5 @@ Same RCT, ANCOVA-adjusted post-training means with non-parametric bootstrapped 9
 - [Students in the online communication training reported a significantly larger pre/post gain in self-assessed communication skills than the face-to-face group](online-group-double-self-assessed-gain.md) — related
 - [A blended learning course combining H5P online modules with face-to-face standardized patient training was feasible and acceptable for medical students](blended-learning-communication-course-feasibility-pilot.md) — related
 - [Blended learning (virtual flipped classroom plus demonstration) achieves higher laboratory OSPE scores than traditional lectures in practical immunohematology training](blended-learning-higher-laboratory-ospe-immunohematology.md) — related
-- [Blended ALS training with e-learning produced knowledge post-test scores statistically equivalent to traditional face-to-face training](blended-als-knowledge-posttest-equivalent.md) — related
+- [Blended ALS training with e-learning and traditional face-to-face training led to knowledge post-test scores that did not differ significantly](blended-als-knowledge-posttest-equivalent.md) — related
 - [Self-assessed understanding of patient communication and confidence rose significantly after the communication lecture in both online and face-to-face groups](lecture-main-effect-understanding-confidence-gains.md) — related

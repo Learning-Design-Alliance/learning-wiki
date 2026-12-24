@@ -50,7 +50,7 @@ Moderation model with text comprehension as outcome in the longitudinal SPELL sa
 - [Boys taught by synthetic phonics showed better word reading than girls in their classes, with spelling and reading comprehension as good as the girls'](synthetic-phonics-boys-better-word-reading.md) — related
 - [Exploratory analyses found videos more beneficial for retention among boys than girls and among fifth graders more than sixth graders](modality-gender-grade-interactions.md) — related
 - [Child age and comprehension pretest scores moderated SPELL effects on second-grade language comprehension, with older children and children with higher comprehension pretest scores benefiting more in the SPELL condition](spell-age-pretest-moderation-language-comprehension.md) — related
-- [Exploratory sub-group analyses suggested PAL worked better for girls than boys in literacy and numeracy, with small effects](pal-gender-subgroup-girls-benefit.md) — related
+- [Physically Active Lessons had no overall effect on attainment; an exploratory analysis suggested girls gained more than boys in literacy, but not significantly in numeracy](pal-gender-subgroup-girls-benefit.md) — related
 - [Gender differences in reading outcomes at age 10 depend on the type of phonics teaching received in early literacy programmes](gender-reading-outcomes-depend-on-phonics-method.md) — related
 - [Children with immigrant status benefited more than ethnic Danish children from SPELL+PD on second-grade language comprehension](spell-immigrant-status-spell-pd-moderation.md) — related
 - [No significant gender difference in reading competence after the second schoolyear among Icelandic children](no-gender-gap-icelandic-second-grade-literacy.md) — related

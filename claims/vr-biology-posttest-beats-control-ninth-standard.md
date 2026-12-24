@@ -46,7 +46,7 @@ Problems in the article itself, found on checking this page against it: Printed 
 
 ## Related Claims
 - [The experimental group showed significant gains from pre-test to post-test on both VR-in-biology and online-learning-environment scores](vr-experimental-group-significant-gains.md) — related
-- [Seventh-graders taught the 'Systems of the Human Body' unit with the simulation method scored significantly higher on the post-test than peers taught by traditional lecture](simulation-method-higher-posttest-human-body-unit.md) — related
+- [Seventh-graders taught the 'Systems of the Human Body' unit with the simulation method scored higher on the post-test than peers taught by traditional lecture, but the reported significance does not match the printed scores](simulation-method-higher-posttest-human-body-unit.md) — related
 - [Sixth-graders taught the Solar System through immersive VR attained significantly higher adjusted post-test achievement than students taught the same content traditionally, controlling for pre-test scores](vr-solar-system-higher-adjusted-achievement.md) — related
 - [Grade 10 students taught with a structured BIO-VR intervention scored significantly higher on an immediate post-test of eukaryotic cell structure and function than students receiving conventional instruction](bio-vr-posttest-advantage-cell-biology.md) — related
 - [VR-based laboratory simulations of body acceleration improved university students' physics learning outcomes compared with traditional lab activities](vr-simulations-improve-body-acceleration-outcomes.md) — related

@@ -46,7 +46,7 @@ Thematic analysis of the same six-student focus group; the disadvantage theme ce
 
 ## Related Claims
 - [Thai first-grade EFL learners perceived multisensory phonics instruction as creating a cheerful atmosphere, emotional benefits, and improved memory retention](learner-perceptions-multisensory-phonics-positive.md) — related
-- [Anxiety in foreign language classroom learning experiences is linked with oral performance among Japanese EFL learners](flca-linked-with-oral-performance-japanese-efl.md) — a broader claim this one bears on
-- [Speaking practice opportunities and teacher support reduced classroom anxiety and increased self-efficacy for one learner](speaking-practice-reduced-flca-increased-self-efficacy.md) — related
+- [In a case study of two Japanese learners of English, one linked worrying about speaking in class with poor oral grades](flca-linked-with-oral-performance-japanese-efl.md) — a broader claim this one bears on
+- [One Japanese learner's account linked years in an English speaking club and a teacher's encouragement to less classroom anxiety and more confidence](speaking-practice-reduced-flca-increased-self-efficacy.md) — related
 - [Thai first-grade EFL students taught with multisensory phonics instruction significantly outperformed control students on a phoneme identification post-test](multisensory-phonics-improves-phoneme-identification-thai-efl.md) — related
 - [Thai first-grade EFL students taught with multisensory phonics instruction significantly outperformed control students on a phoneme segmentation post-test](multisensory-phonics-improves-phoneme-segmentation-thai-efl.md) — related

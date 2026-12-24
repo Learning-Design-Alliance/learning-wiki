@@ -47,7 +47,7 @@ The review's implementation analysis of feasibility reports from included studie
 ## Related Claims
 - [Implementation of co-regulation strategies was shaped by classroom context, facilitator experience and mindset, and varied in ease across strategies](co-regulation-implementation-factors-context-experience-strategy-ease.md) — related
 - [Competing priorities for instructional time (environmental context) was the most salient barrier to teachers' implementation of a supplemental language curriculum](competing-time-priorities-dominant-barrier-language-curriculum.md) — related
-- [Demanding curriculum characteristics including overload, mandated flexibility constraints, and lack of time hinder implementation](macro-demanding-curriculum-hinders-implementation.md) — related
+- [Foreign-language teachers report that an overloaded curriculum, a mandate that leaves little room to adapt, and lack of time get in the way of putting a new curriculum into practice](macro-demanding-curriculum-hinders-implementation.md) — related
 - [Implementation of the OMP was hindered mainly by lack of time and workload, and facilitated by alignment with existing practice, workplace atmosphere and laminated reminder cards](omp-implementation-barriers-facilitators.md) — related
 - [Strength of commitment was not significantly correlated with probability of realization, which participants attributed to workplace factors](commitment-strength-realization-null-correlation.md) — related
 - [Time was a key parental barrier to implementing physical literacy activities at home, with facilitators including simple, inclusive activities and minimal equipment](playshop-home-implementation-barriers-facilitators.md) — related

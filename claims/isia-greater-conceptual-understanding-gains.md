@@ -49,4 +49,4 @@ Quasi-experimental comparison of two pre-existing classes taught with ISIA (n = 
 - [Argumentation-based learning activities did not produce a statistically significant difference in 7th graders' conceptual understanding of Force and Motion compared with regular instruction](argumentation-no-significant-conceptual-understanding-gain-force-motion.md) — related
 - [TAIA produced higher adjusted post-test scientific achievement than worksheet-supported inquiry, controlling for pre-test and ICT competency](taia-higher-posttest-achievement-rural.md) — related
 - [ISIA students gained significantly more confidence in their learning than conventional-instruction peers](isia-greater-confidence-in-learning.md) — related
-- [ISIA students developed significantly greater inquiry process skills than conventional-instruction peers](isia-greater-inquiry-process-skills.md) — related
+- [Students taught physics with the ISIA rated their own inquiry process skills higher than conventionally taught students did](isia-greater-inquiry-process-skills.md) — related

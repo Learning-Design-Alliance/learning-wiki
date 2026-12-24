@@ -46,6 +46,6 @@ Theme 2 negative finding from teacher reports and student group interviews. One 
 
 ## Related Claims
 - [Teachers and students reported that the digital self-assessment tool raised students' awareness of 21st-century skills and helped them identify the skills during making](assessmake21-raised-skill-awareness.md) — related
-- [Episodes of off-task play with maker materials caused temporal fragmentation of groups' joint attention on the learning challenge](temporal-fragmentation-joint-attention-makerspace.md) — related
+- [In one makerspace group, playing with laser pens briefly broke up joint work on the challenge, but the students returned to it and finished](temporal-fragmentation-joint-attention-makerspace.md) — related
 - [Trace data can capture the temporal progress of regulation as learners engage in learning tasks over time](trace-data-capture-temporal-regulation.md) — related
 - [Focus-group participants described the metaverse as more engaging, freer and anonymity-supportive, but noted gameplay sometimes drew attention away from content](focus-group-engagement-anonymity-gameplay-distraction.md) — related

@@ -47,7 +47,7 @@ Rovers, S. F. E., Clarebout, G., Savelberg, H. H. C. M., de Bruin, A. B. H., & v
 
 `q2 · i3` · `review · r2`
 
-Review reports Winne and Jamieson-Noel (2002), in which students studied a lightning-formation chapter in PrepMate and achievement calibration was assessed against traced study tactics; median calibration r = .88 with variability across items.
+Review reports Winne and Jamieson-Noel (2002), in which students studied a lightning-formation chapter in PrepMate and students' estimates of their own scores were compared with their actual scores, and their reports of study tactics with software traces of those tactics. Median calibration was r = .88 for achievement, with variability across items, and r = .34 for study tactics.
 
 > "It was found that despite a consistent general tendency for overconfidence, students were quite well calibrated in terms of their achievement, with a median calibration of r= .88"
 

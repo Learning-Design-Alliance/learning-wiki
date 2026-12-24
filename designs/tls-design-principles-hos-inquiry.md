@@ -37,7 +37,7 @@ This is the article's own enumerated set of nine design principles for its TLS, 
 - Understanding scientific questions, hypotheses, experimental design, and the role of creativity and imagination in science
 
 ### Claims
-- [Post Tls Research Questions Hypotheses Understanding](../claims/post-tls-research-questions-hypotheses-understanding.md) [+M]
+- [Post Tls Research Questions Hypotheses Understanding](../claims/post-tls-research-questions-hypotheses-understanding.md) [+W]
 
 ## Related Designs
 - 

@@ -39,7 +39,7 @@ After completing the modules, students take on the task of 'telling younger stud
 
 ## Claims
 
-- [A second cohort given a peer-teaching task appeared to understand the module better, and the authors recommend the approach](../claims/second-cohort-peer-teaching-better-understanding.md) [+W]
+- [Teachers had the impression that a second cohort, whose tasks included teaching younger students, understood the module better than the first, and they recommend the approach](../claims/second-cohort-peer-teaching-better-understanding.md) [+W]
 
 ## Related Strategies
 - 

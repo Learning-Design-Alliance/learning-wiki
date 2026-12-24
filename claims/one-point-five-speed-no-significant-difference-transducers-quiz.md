@@ -46,5 +46,5 @@ In the same randomized pilot trial, the transducers quiz comparison at 1.5× vs 
 
 ## Related Claims
 - [Control-group performance did not differ between the two quizzes, suggesting the artifacts and transducers assessments were of comparable difficulty](control-groups-quiz-difficulty-equivalence-check.md) — related
-- [Watching a novel lecture at 1.5× speed significantly reduced immediate quiz performance compared with 1.0× speed for the artifacts video](one-point-five-speed-significant-detriment-artifacts-quiz.md) — related
+- [Watching a novel lecture at 1.5× speed significantly reduced immediate quiz performance compared with 1.0× speed for one of two videos tested (ultrasound artifacts), but not significantly for the other](one-point-five-speed-significant-detriment-artifacts-quiz.md) — related
 - [FastPerson video summarization halves viewing time with no significant quiz-score loss versus normal playback](fastperson-halves-viewing-time-no-quiz-loss.md) — related

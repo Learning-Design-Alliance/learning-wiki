@@ -60,5 +60,5 @@ The article's second stated commonality across prior studies, attributed to Diam
 
 
 ## Related Claims
-- [Tools of the Mind curriculum effects are mixed across evaluations: null in prekindergarten, substantial in high-poverty kindergarten schools](tools-of-the-mind-mixed-evaluation-results.md) — related
+- [Tools of the Mind effects are mixed across randomised evaluations: none in a larger prekindergarten trial, substantial in high-poverty kindergarten schools](tools-of-the-mind-mixed-evaluation-results.md) — related
 - [Tools of the Mind improves kindergarten mathematics in the full sample, with vocabulary and fluid-reasoning gains specific to high-poverty schools](tools-mind-kindergarten-academic-gains.md) — related

@@ -13,7 +13,7 @@ generated:
 # Language Focus Instruction
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 18 claims (12 for, 4 mixed, 2 against) · 18 studies (9 causal, 4 quant-synthesis, 4 review, 1 theoretical), `q1`–`q3` · 1 of 18 report an effect size · 17 claims rest on one study
+> **Evidence** · 19 claims (13 for, 4 mixed, 2 against) · 19 studies (10 causal, 4 quant-synthesis, 4 review, 1 theoretical), `q1`–`q3` · 3 of 19 report an effect size · 18 claims rest on one study
 
 ## Description
 
@@ -65,6 +65,7 @@ Typical moves are noticing and analysing model texts, short explicit explanation
 - Positions the teacher as someone who mediates learners' access to the language of the subject. See [Teacher as mediator, not content disseminator](../principles/teacher-as-mediator-not-content-disseminator.md).
 
 ### Claims
+
 - [Explicit and task-based genre instruction led EFL students to outperform implicit and self-study instruction](../claims/explicit-task-based-outperform-implicit-self-study-classified-ads.md) [+M] on lexical and discourse features of classified ads. This supports teaching genre language explicitly.
 - [Explicit instruction in discourse markers improved low-proficiency Saudi EFL learners' reading comprehension](../claims/explicit-dm-instruction-improves-saudi-efl-reading-comprehension.md) [+M] relative to regular reading instruction. This supports a discourse-move strand.
 - [Explicit L2 grammar instruction leads to larger learning effects than implicit instruction](../claims/explicit-l2-grammar-instruction-superior-to-implicit.md) [+S], as reported in the reviewed synthesis literature. This supports explicit treatment of structures.
@@ -77,6 +78,7 @@ Typical moves are noticing and analysing model texts, short explicit explanation
 - [Implicit genre-based teaching was better than self-study for move structure](../claims/implicit-better-than-self-study-move-structure.md) [+W]. This is the author's discussion-section interpretation, and it suggests even implicit exposure to a genre beats leaving learners alone with it.
 - [Vocabulary instruction should focus on procedures of meaning negotiation as much as on declarative word meanings](../claims/teach-lexical-procedures-not-only-definitions.md) [+W]. This is a theoretical argument without empirical data.
 - [Learners in a task-based writing course reported progress](../claims/tbl-writing-learner-reported-progress.md) [+W] on content, organization, vocabulary, fluency and logic. The data are self-reported.
+- [Year 6 pupils given extra small-group Grammar for Writing teaching wrote better than classmates taught only in the whole class (effect size 0.21)](../claims/small-group-outperforms-whole-class-grammar-writing.md) [+W]
 
 ## Related Elements
 - [Explicit Teaching](../elements/explicit-teaching.md): the general stance this element applies to language.

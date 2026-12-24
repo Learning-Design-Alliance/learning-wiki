@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 1 quant-synthesis `r?`, 1 review `r?` · `q3` · `i2` medium
-> **Currency** · newest study 2016 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 
 Question prompts are questions embedded in learning materials, tasks, or dialogue that ask learners to respond before, during, or after instruction. They are hypothesized to improve learning by prompting active processing — retrieval, self-explanation, and connection to prior knowledge — rather than passive reading or listening.
 
@@ -41,7 +41,7 @@ Question prompts are questions embedded in learning materials, tasks, or dialogu
 
 `q3 i?` Adjunct (inserted) questions accompanying prose text produce a strong facilitative effect on retention of the specific material they ask about, and higher-order adjunct questions generalize this benefit to related and unrelated test material more than factual recall questions do; factual pre-questions can depress learning of unrelated, unquestioned content. [→ Hamaker 1986](#hamaker-1986)
 
-`q3 i2` Elaborative interrogation — prompting learners to explain why a stated fact is true — shows a medium average effect on deep-learning outcomes (d = 0.42) across a meta-analysis of 24 studies compiled in a synthesis of learning-strategy research. [→ Hattie & Donoghue 2016](#hattie-donoghue-2016)
+`q3 i2` Elaborative interrogation — prompting learners to explain why a stated fact is true — shows a medium average effect on achievement (d = 0.42) in one meta-analysis of 24 studies compiled in a synthesis of learning-strategy research, which places it among the strategies for acquiring deep learning. [→ Hattie & Donoghue 2016](#hattie-donoghue-2016)
 
 ## Evidence
 
@@ -59,18 +59,20 @@ Hattie, J. A. C., & Donoghue, G. M. (2016). Learning strategies: a synthesis and
 
 `q3 · synthesis compiling meta-analytic results (1 meta-analysis, 24 studies, 164 effects) from a learning-strategies database` · `i2 · medium effect, d=0.42` · `n=24 studies (2,150 participants; prorated to 15,450)` · `review · r?`
 
-This paper synthesizes meta-analytic evidence on learning strategies into a model of surface, deep, and transfer learning phases. Elaborative interrogation — a self-regulation strategy in which learners generate explanations for why a stated fact or idea is true — is classified under "acquiring deep learning." Its own summary table reports this strategy at an average effect size of d = 0.42 (medium), drawn from one meta-analysis covering 24 studies, 2,150 participants (prorated to 15,450), and 164 effects — notably smaller than several other deep-learning strategies in the same table (e.g., elaboration and organisation, d = 0.75; meta-cognitive strategies, d = 0.61). The paper itself does not name the underlying meta-analysis beyond attributing its strategy database to Hattie's earlier *Visible Learning* synthesis.
+This paper synthesizes meta-analytic evidence on learning strategies into a model of surface, deep, and transfer learning phases. Elaborative interrogation — a self-regulation strategy in which learners generate explanations for why a stated fact or idea is true — is classified under "acquiring deep learning." Its own summary table reports this strategy at an average effect size of d = 0.42 (medium), drawn from one meta-analysis covering 24 studies, 2,150 participants (prorated to 15,450), and 164 effects — notably smaller than several other deep-learning strategies in the same table (e.g., elaboration and organisation, d = 0.75; meta-cognitive strategies, d = 0.61). The main text does not say which meta-analysis this is; it draws its database from four sources, among them Hattie's earlier *Visible Learning* synthesis and a meta-analysis by Donoghue and colleagues.
 
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does the gain reach content the pre-questions did not ask about?* This table gathers the studies behind this claim and the 1 narrower claims that bear on it: **3 distinct studies** (2 review, 1 quant-synthesis), `q2`–`q3`, 1 of 3 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does the gain reach content the pre-questions did not ask about?* This table gathers the studies behind this claim and the 1 narrower claims that bear on it: **5 distinct studies** (2 quant-synthesis, 2 review, 1 causal), `q2`–`q4`, 3 of 5 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [Hamaker 1986](https://doi.org/10.3102/00346543056002212) | q3 · quant-synthesis · r? | i? | this claim |
 | [Hattie & Donoghue 2016](https://doi.org/10.1038/npjscilearn.2016.13) | q3 · review · r? | i2 · medium effect, d=0.42 | this claim |
 | [Steven C. Pan 2023](https://doi.org/10.1007/s10648-023-09814-5) | q2 · review · r3 | i? | [Effects of pre-instruction testing on untested but studied materials are highly inconsiste](pretesting-untested-materials-inconsistent.md) (qualifies) |
+| [St. Hilaire et al. 2023](https://doi.org/10.3758/s13423-023-02353-8) | q4 · quant-synthesis · r3 | i0 · negligible average effect, g = 0.04 | [Effects of pre-instruction testing on untested but studied materials are highly inconsiste](pretesting-untested-materials-inconsistent.md) (qualifies) |
+| [Little & Bjork 2016](https://doi.org/10.3758/s13421-016-0621-z) | q3 · causal · r2 | i1 · small effect, d = 0.35 for multiple-choice pretests against reading only | [Effects of pre-instruction testing on untested but studied materials are highly inconsiste](pretesting-untested-materials-inconsistent.md) (qualifies) |
 <!-- synthesis:end -->
 
 ## Discussion
@@ -104,6 +106,6 @@ This paper synthesizes meta-analytic evidence on learning strategies into a mode
 - [Answering inserted adjunct questions with the text available produces higher delayed transfer learning than answering post-reading questions](inserted-adjunct-questions-better-learning-than-post-reading.md) — related
 - [Prior-knowledge activation instructions before study had little effect on retention in Experiment 2](prior-knowledge-activation-little-effect-on-retention.md) — related
 - [Higher-level quiz questions engage learners in generative activities as well as retrieval](higher-level-quiz-questions-engage-generative-activities.md) — related
-- [Self-explanation prompts placed before instruction are more effective than those embedded during or placed after instruction](self-explanation-prompts-before-instruction-most-effective.md) — related
+- [One review reports, second-hand from a meta-analysis, that self-explanation prompts work best when placed before instruction](self-explanation-prompts-before-instruction-most-effective.md) — related
 - [Higher-level formative assessment questions lead to greater learning gains than lower-order questions](higher-level-questions-greater-gains-than-lower-order.md) — related
 - [Literature students' lower-order outcomes such as factual recall rose from pre-test to post-test, while higher-order analytical skills showed minimal growth, in the control group receiving traditional lectures](lecture-gains-limited-lower-order-outcomes.md) — related

@@ -17,7 +17,7 @@ sources:
 # Examine manipulative strategies across populations, domains, outcomes, and settings before issuing broad professional recommendations
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (1 for, 2 mixed) · 2 studies (1 review, 1 theoretical), `q2`–`q3` · 0 of 2 report an effect size · 3 claims rest on one study
+> **Evidence** · 3 claims (1 for, 2 mixed) · 5 studies (3 causal, 1 review, 1 theoretical), `q2`–`q3` · 3 of 5 report an effect size · 2 claims rest on one study
 
 ## Description
 The commentary argues that coarse endorsements such as "manipulatives work" can create unrealistic expectancies or instructional misapplications, because the affordances and constraints of manipulatives are not self-evident. It recommends that "the effectiveness of strategies that use instructional manipulatives should be carefully examined across populations, domains, outcomes and settings prior to broad professional recommendations", and warns that conflating theory with empirical support can lead practitioners to misapply or indiscriminately reject promising approaches.

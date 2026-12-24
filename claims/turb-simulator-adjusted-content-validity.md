@@ -15,7 +15,7 @@ sources:
     resource: "https://doi.org/10.1007/s00345-026-06441-x"
     title: "Sener Tarik Emre, de Oliveira Tiago Ribeiro, Demirkiran Engin Denizhan, Perri Davide, Pereira Sergio, Caballero Juan Pablo, Osorio Luis, Kartalas Ioannis Goumas, Ramos Rodrigo, Castro Afonso Sousa, Reis Daniel Oliveira, Paciotti Marco, Mariappan Paramananthan, Diana Pietro, Dragos Laurian, Veneziano Domenico, Biyani Chandra Shekhar, Somani Bhaskar, Liatsikos Evangelos. (2026). Face and content validation of TURP and TURB simulation models: an EAU European School of Urology (ESU) Lower Urinary Tract Endoscopy Working Group Study. World Journal of Urology. https://doi.org/10.1007/s00345-026-06441-x"
     author: Sener Tarik Emre, de Oliveira Tiago Ribeiro, Demirkiran Engin Denizhan, Perri Davide, Pereira Sergio, Caballero Juan Pablo, Osorio Luis, Kartalas Ioannis Goumas, Ramos Rodrigo, Castro Afonso Sousa, Reis Daniel Oliveira, Paciotti Marco, Mariappan Paramananthan, Diana Pietro, Dragos Laurian, Veneziano Domenico, Biyani Chandra Shekhar, Somani Bhaskar, Liatsikos Evangelos
-    q: 3
+    q: 1
     i: "?"
     kind: design
     rigour: 2
@@ -24,11 +24,11 @@ sources:
 # The TURB simulator achieves excellent adjusted content validity for core skills (S-CVI/Ave 0.97; all-items 0.81), with tumor identification, resection technique, and base sampling rated 1.00
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r2` · `q3`
+> **Evidence** · 1 study · design `r2` · `q1`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person · recheck by 2029: tool and model accuracy changes quickly
 
 ## Subclaims
-`q3 i?` For the TURB simulator, I-CVI values were 1.00 for tumor identification, resection technique and depth control, tumor base sampling, completeness assessment, overall usefulness, and cystoscope/resectoscope handling, while bleeding (0.29), obturator reflex (0.14), and energy adjustment (0.29) were rated lowest; the adjusted core-skills S-CVI/Ave was 0.97 against an all-items value of 0.81. [→ Sener Tarik Emre 2026](#sener-tarik-emre-2026)
+`q1 i?` For the TURB simulator, I-CVI values were 1.00 for tumor identification, resection technique and depth control, tumor base sampling, completeness assessment, overall usefulness, and cystoscope/resectoscope handling, while bleeding (0.29), obturator reflex (0.14), and energy adjustment (0.29) were rated lowest; the adjusted core-skills S-CVI/Ave was 0.97 against an all-items value of 0.81. [→ Sener Tarik Emre 2026](#sener-tarik-emre-2026)
 
 ## Evidence
 
@@ -36,7 +36,7 @@ sources:
 
 Sener Tarik Emre, de Oliveira Tiago Ribeiro, Demirkiran Engin Denizhan, Perri Davide, Pereira Sergio, Caballero Juan Pablo, Osorio Luis, Kartalas Ioannis Goumas, Ramos Rodrigo, Castro Afonso Sousa, Reis Daniel Oliveira, Paciotti Marco, Mariappan Paramananthan, Diana Pietro, Dragos Laurian, Veneziano Domenico, Biyani Chandra Shekhar, Somani Bhaskar, Liatsikos Evangelos. (2026). Face and content validation of TURP and TURB simulation models: an EAU European School of Urology (ESU) Lower Urinary Tract Endoscopy Working Group Study. World Journal of Urology. https://doi.org/10.1007/s00345-026-06441-x
 
-`q3 · i?` · `design · r2`
+`q1 · i?` · `design · r2`
 
 Content validity questionnaire analysis for the TURB simulator by the fourteen experts, reporting I-CVI per item and scale-level indices. The article states "The S-CVI/Ave for all items was 0.81" and 0.97 for core skills; distinguishing novice from advanced learners received an I-CVI of 0.86, indicating experts saw some construct-discrimination potential.
 

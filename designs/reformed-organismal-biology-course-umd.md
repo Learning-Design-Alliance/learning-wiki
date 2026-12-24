@@ -44,7 +44,7 @@ A reformed version of the third course in Maryland's introductory biology sequen
 - [In a reformed introductory biology course, students report expecting knowledge to consist of facts given by authority, and this expectation shapes their exam and study strategies](../claims/biology-students-authority-facts-expectation.md) [-W]
 - [One interviewed student responded negatively to equations in biology, viewing biology as tangible and perceivable and treating equations as material to memorize for exams](../claims/student-negative-epistemology-biology-tangible.md) [-W]
 - [Students in a reformed biology course report that math and physics are not necessary for understanding biology, and this expectation shapes their participation in physics-based activities and exam approaches](../claims/biology-students-math-physics-unnecessary-expectation.md) [-W]
-- [Students' epistemologies about math-physics-biology connections can shift through biologically authentic instruction, though many introductory biology students initially see no connection](../claims/student-epistemology-shifts-interdisciplinary-biology.md) [+W]
+- [One student reported that biologically authentic instruction changed how she saw physics and math in biology, while another still saw equations as separate from biology](../claims/student-epistemology-shifts-interdisciplinary-biology.md) [+W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

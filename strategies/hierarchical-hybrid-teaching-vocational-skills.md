@@ -44,9 +44,9 @@ The article's practical implications recommend that vocational instructors adopt
 - [Without video review, hands-on activities enhance vocational students' practical skill performance more effectively than virtual simulations](../claims/hands-on-beats-virtual-simulation-without-video-review.md) [+W]
 - [Hands-on activity groups show fewer erroneous operations than correct ones, and hands-on with video review students use video more than virtual simulation peers](../claims/hands-on-lower-error-frequency-higher-video-use.md) [+W]
 - [Video review enhances practical skill performance in both modalities and eliminates the hands-on versus virtual simulation difference](../claims/video-review-eliminates-modality-performance-gap.md) [+W]
-- [Video review raises learning interest under virtual simulation but not under hands-on activity](../claims/video-review-raises-interest-only-in-virtual-simulation.md) [~W]
+- [Video review raised students' self-reported interest overall; the gain was significant within virtual simulation but not within hands-on activity, and the interaction was not significant](../claims/video-review-raises-interest-only-in-virtual-simulation.md) [~W]
 - [Video review scaffolds self-regulated learning, and hands-on activity groups show greater self-regulation than virtual simulation groups](../claims/video-review-scaffolds-self-regulated-learning.md) [+W]
-- [Video review produces more structured reflective behavior patterns, with modality-specific video interaction sequences](../claims/video-review-structured-reflective-behavior-patterns.md) [+W]
+- [Students who could review a video while practising circuit fault detection showed more recurring action sequences than students who could not, and the sequences differed between virtual and hands-on practice](../claims/video-review-structured-reflective-behavior-patterns.md) [+W]
 
 ## Related Patterns
 - [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice

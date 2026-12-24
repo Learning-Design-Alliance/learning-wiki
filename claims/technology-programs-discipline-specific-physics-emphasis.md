@@ -46,9 +46,8 @@ Content-specialist scoring of physics exam questions plotted in the rigor-releva
 
 ## Related Claims
 - [Engineering physics exam questions demand more approach selection or synthesis while Technology questions often prescribe a specific approach](engineering-physics-questions-higher-scaffolding-autonomy.md) — related
-- [Collected exam questions required no cognitive processes above apply and no originality in analysis or high-level interdependence](exam-questions-capped-at-apply-and-standardized-analysis.md) — related
+- [Introductory physics exam questions collected from engineering and technology programs required no cognitive process above apply and no original analysis or high-level interdependence](exam-questions-capped-at-apply-and-standardized-analysis.md) — related
 - [No significant differences between Engineering and Technology exam questions in novelty and level of communication](no-significant-difference-novelty-communication.md) — related
-- [The framework shows high scoring consistency, with 79% agreement and 81% inter-rater reliability on physics questions](framework-scoring-high-consistency-physics.md) — related
 - [Variation among Engineering programs is as large as variation between Engineering and Technology programs](within-sector-variability-rivals-between-sector.md) — related
 - [All participant groups scored higher on lower cognitive levels (Remembering, Understanding, Applying) than on higher levels (Analysing, Evaluating, Creating)](lower-cognitive-levels-outscore-higher.md) — related
 - [Building low-cost robot prototypes let high-school students work on electricity, kinematics, dynamics and modern-physics topics](cl-prototypes-physics-topics.md) — a narrower finding that bears on this claim

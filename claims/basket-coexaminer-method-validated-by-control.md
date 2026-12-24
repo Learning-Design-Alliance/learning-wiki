@@ -46,6 +46,6 @@ Statistical analysis of 26 PACES diets and six nPACES diets using a control cond
 
 
 ## Related Claims
-- [In MRCP(UK) PACES/nPACES, no examiners showed significant sex bias and only one examiner showed evidence consistent with ethnic bias](no-sex-bias-one-ethnic-bias-examiner.md) — related
+- [In MRCP(UK) PACES and nPACES, no examiner showed significant sex bias after correction for multiple tests, and only one showed apparent ethnic bias in both formats](no-sex-bias-one-ethnic-bias-examiner.md) — related
 - [Non-cognitive personal quality test scores show significant relationships with tutor-assessed professional behaviours in years 1 and 2 of medical school](non-cognitive-tests-predict-tutor-rated-behaviours.md) — related
 - [Some examiners are significantly more hawkish or doveish than their co-examiners, and hawkishness is stable across examination formats (r = 0.402)](hawkishness-common-and-stable.md) — related

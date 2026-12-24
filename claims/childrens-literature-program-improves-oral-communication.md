@@ -56,7 +56,7 @@ One-way ANOVA on the oral communication post-test yielded F = 251.525, p = .0001
 - [The program significantly improved pupils' use of language learning strategies versus control](childrens-literature-program-improves-language-learning-strategies.md) — related
 - [Experimental group taught with oral communicative tasks significantly outperformed the control group on all post-task speaking components](oct-post-task-outperformed-control.md) — related
 - [Teaching Arabic oral skills with a Virtual Trip Model produces significantly higher post-test achievement than traditional teaching among third graders](vtm-improves-arabic-oral-skills-post-test.md) — related
-- [Pupils' life skills and language learning strategies improved significantly from pre-test to post-test within both experimental groups](within-group-pre-post-gains-life-skills-strategies.md) — related
+- [Two classes of Egyptian fifth graders scored higher on life skills measures and a learning strategies questionnaire after an eight-week English programme using stories and songs](within-group-pre-post-gains-life-skills-strategies.md) — related
 - [Culture-based activities improve EFL learners' communicative and linguistic competence](culture-based-activities-improve-communicative-linguistic-competence.md) — related
 - [Interpersonal relations of experimental students were not enhanced despite cooperative learning embedded in the programs](gift-interpersonal-relations-not-enhanced.md) — related
 - [PPA program produced larger pre-to-post gains than regular physical education in curriculum-based mathematical and linguistic scores and in teacher-rated social competence (school readiness)](ppa-school-readiness-domain-gains.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: MSLQ learning strategy scores improved significantly pre- to post-course, with practice effects ruled out for cognitive and resource management strategies but possibly contributing to metacognitive strategy gains
-description: MSLQ learning strategy scores improved significantly pre- to post-course, with practice effects ruled out for cognitive and resource management strategies but possibly contributing to metacognitive strategy gains
+title: "Students' self-rated learning strategies on the MSLQ rose significantly from before to after a Student Success Course, though repeated testing may explain part of the metacognitive gain"
+description: "Students' self-rated learning strategies on the MSLQ rose significantly from before to after a Student Success Course, though repeated testing may explain part of the metacognitive gain"
 id: ssc-improved-mslq-learning-strategies
 status: review
 generated:
@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.5206/cjsotl-rcacea.2017.3.12"
     title: "Bowering, E. R., Mills, J., & Merritt, A. (2017). Learning How to Learn: A Student Success Course for At Risk Students. The Canadian Journal for the Scholarship of Teaching and Learning, 8(3). http://ir.lib.uwo.ca/cjsotl_rcacea/vol8/iss3/12 [doi:10.5206/cjsotl-rcacea.2017.3.12](https://doi.org/10.5206/cjsotl-rcacea.2017.3.12)"
     author: "Bowering, E. R., Mills, J., & Merritt, A."
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 2
@@ -22,22 +22,22 @@ sources:
     resource: "https://doi.org/10.5206/cjsotl-rcacea.2017.3.12"
     title: "Bowering, E. R., Mills, J., & Merritt, A. (2017). Learning How to Learn: A Student Success Course for At Risk Students. The Canadian Journal for the Scholarship of Teaching and Learning, 8(3). http://ir.lib.uwo.ca/cjsotl_rcacea/vol8/iss3/12. [doi:10.5206/cjsotl-rcacea.2017.3.12](https://doi.org/10.5206/cjsotl-rcacea.2017.3.12)"
     author: "Bowering, E. R., Mills, J., & Merritt, A."
-    q: 2
+    q: 1
     i: "?"
     kind: causal
     rigour: 1
 ---
 
-# MSLQ learning strategy scores improved significantly pre- to post-course, with practice effects ruled out for cognitive and resource management strategies but possibly contributing to metacognitive strategy gains
+# Students' self-rated learning strategies on the MSLQ rose significantly from before to after a Student Success Course, though repeated testing may explain part of the metacognitive gain
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
+> **Evidence** · 1 study (2 entries) · causal `r1` · `q1`
 > **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
 > **Design limits** · Bowering 2017 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-11-04)
 
 ## Subclaims
-`q2 i?` MSLQ learning strategies improved from pre-test (M = 4.30) to post-test (M = 4.77), F(1, 64) = 20.74, p = .001, with significant gains on cognitive, metacognitive, and resource management strategies. [→ Bowering 2017](#bowering-2017)
-`q2 i?` Practice effects did not explain improvements in cognitive or resource management strategies but may have contributed to higher metacognitive strategy scores. [→ Bowering 2017 (2)](#bowering-2017-2)
+`q1 i?` Self-reported MSLQ learning strategies improved from pre-test (M = 4.30) to post-test (M = 4.77), F(1, 64) = 20.74, p = .001, with significant gains on cognitive, metacognitive, and resource management strategies. [→ Bowering 2017](#bowering-2017)
+`q1 i?` Practice effects did not explain improvements in cognitive or resource management strategies but may have contributed to higher metacognitive strategy scores. [→ Bowering 2017 (2)](#bowering-2017-2)
 
 ## Evidence
 
@@ -45,9 +45,9 @@ sources:
 
 Bowering, E. R., Mills, J., & Merritt, A. (2017). Learning How to Learn: A Student Success Course for At Risk Students. The Canadian Journal for the Scholarship of Teaching and Learning, 8(3). http://ir.lib.uwo.ca/cjsotl_rcacea/vol8/iss3/12 [doi:10.5206/cjsotl-rcacea.2017.3.12](https://doi.org/10.5206/cjsotl-rcacea.2017.3.12)
 
-`q2 · i?` · `design · r2`
+`q1 · i?` · `design · r2`
 
-Pre-post MSLQ analysis in the Results section; the article reports every subscale showed significant improvement over time (ps < 0.05), with pre-test scores ranging from 3.37 (peer learning) to 4.71 (time and study environment) on a seven-point maximum.
+Pre-post analysis of MSLQ self-report scores for students who all took the course; the article reports every subscale showed significant improvement over time (ps < 0.05), with pre-test scores ranging from 3.37 (peer learning) to 4.71 (time and study environment) on a seven-point maximum.
 
 > "As was true for the LASSI, MSLQ learning strategies improved from pre-test (M = 4.30, SE = 0.09) to post-test (M = 4.77, SE = .09), F(1, 64) = 20.74, p = .001"
 
@@ -55,9 +55,9 @@ Pre-post MSLQ analysis in the Results section; the article reports every subscal
 
 Bowering, E. R., Mills, J., & Merritt, A. (2017). Learning How to Learn: A Student Success Course for At Risk Students. The Canadian Journal for the Scholarship of Teaching and Learning, 8(3). http://ir.lib.uwo.ca/cjsotl_rcacea/vol8/iss3/12. [doi:10.5206/cjsotl-rcacea.2017.3.12](https://doi.org/10.5206/cjsotl-rcacea.2017.3.12)
 
-`q2 · i?` · `causal · r1`
+`q1 · i?` · `causal · r1`
 
-Practice-effect control analysis using a randomly chosen comparison section (n = 15) that took the LASSI only at first class. The article reports the intervention group "scored 0.45 higher than the comparison group at post -test, p = .03" on metacognitive strategies.
+Practice-effect control analysis using a randomly chosen comparison section (n = 15) that also took the course but completed only the LASSI at the first class, and so met the MSLQ for the first time at the last class. The article reports the intervention group "scored 0.45 higher than the comparison group at post -test, p = .03" on metacognitive strategies.
 
 > "Practice ef fects did  not explain improvements in cognitive strategies or resource management strategies (ps > 0.1) but may have contributed to higher m etacognitive strategies scores (as the intervention group scored 0.45 higher than the comparison group at post -test, p = .03)"
 
@@ -65,7 +65,7 @@ Practice-effect control analysis using a randomly chosen comparison section (n =
 
 
 ## Related Claims
-- [Students on academic probation showed significant pre- to post-course improvement on the LASSI learning strategies inventory after the Student Success Course](ssc-improved-lassi-learning-strategies.md) — related
+- [Students on academic probation rated their own learning strategies significantly higher on the LASSI questionnaire after a 14-week Student Success Course than before it](ssc-improved-lassi-learning-strategies.md) — related
 - [The combined training-plus-diary condition improved specific SRL components: SRL knowledge, metacognitive strategies, cognitive strategies (elaboration, organisation, critical thinking), and resource management strategies (time-management, effort regulation)](combined-condition-improved-specific-srl-components.md) — related
 - [Students in differentiated classes grow significantly more on elaboration, critical thinking, metacognitive self-regulation and effort regulation](growth-on-learning-strategy-scales.md) — related
 - [Students reported cognitive benefits of case-based learning, with CBL2 frequencies higher but time-management problems reported](cbl-cognitive-impact-student-opinions.md) — related

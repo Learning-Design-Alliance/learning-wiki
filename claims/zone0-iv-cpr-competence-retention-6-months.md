@@ -9,7 +9,6 @@ generated:
   at: 2026-11-04
 evidence_strength: weak
 newest_evidence: 2026
-source_checked: 2026-12-05
 sources:
   - id: trampal-ramos-á-2026
     resource: "https://doi.org/10.2196/95529"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2026 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q3 i?` At 6 months, competence was 96% (22/23) in the experimental group vs 62% (8/13) in the control group (P=.02; OR 13.75, 95% CI 1.39-136.39). [→ Trampal Ramos Á 2026](#trampal-ramos-a-2026)
@@ -38,7 +37,7 @@ Trampal Ramos Á, Charneco Salguero G, González-Tejerina B, Moreno-Palacios E, 
 
 `q3 · i?` · `causal · r2`
 
-Pilot randomized educational trial of 52 nursing students randomized 2:1 to SimZone 0 interactive video plus SimZone 1 seminar or SimZone 1 alone; Fisher exact test at 6 months showed "the experimental group showing markedly higher competence retention" (96% vs 62%).
+Pilot randomized educational trial of 52 nursing students randomized 2:1 to SimZone 0 interactive video plus SimZone 1 seminar or SimZone 1 alone; Fisher exact test at 6 months showed "the experimental group showing markedly higher competence retention" (96% vs 62%). Only 36 of the 52 students were assessed at 6 months, the difference was not significant right after training (P=.06) or at 3 months (P=.05), and the experimental group had about 30 minutes more instruction, so the effect of the video cannot be separated from extra time.
 
 > "At 6 months, the difference was statistically significant (P=.02; OR 13.75, 95% CI 1.39-136.39), with the experimental group showing markedly higher competence retention."
 

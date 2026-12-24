@@ -16,7 +16,7 @@ sources:
     resource: "https://doi.org/10.1007/s40670-026-02638-2"
     title: "Olvet DM, Kruidering M, Fulton TB, Truong B, Endo K, Lucito R, Willey JM. (2026). Can Generative Artificial Intelligence Reliably Score Open-Ended Question Assessments in Undergraduate Medical Education? Medical Science Educator 36:1539–1552. https://doi.org/10.1007/s40670-026-02638-2"
     author: Olvet DM, Kruidering M, Fulton TB, Truong B, Endo K, Lucito R, Willey JM
-    q: 3
+    q: 2
     i: "?"
     kind: design
     rigour: 3
@@ -25,11 +25,11 @@ sources:
 # The most challenging holistic-rubric question reached only moderate inter-rater reliability (kw=0.54) after three iterations
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r3` · `q3`
+> **Evidence** · 1 study · design `r3` · `q2`
 > **Currency** · newest study 2026 · checked against its sources 2026-10-20 (automated, 1 of 1 entry) · not reviewed by a person · recheck by 2029: tool and model accuracy changes quickly
 
 ## Subclaims
-`q3 i?` IRR for question 1H, scored with a holistic rubric and chosen as the most challenging question, improved to substantial in iteration 2 but decreased to moderate (kw=0.54) in iteration 3. [→ Olvet DM 2026](#olvet-dm-2026)
+`q2 i?` IRR for question 1H, scored with a holistic rubric and chosen as the most challenging question, improved to substantial in iteration 2 but decreased to moderate (kw=0.54) in iteration 3. [→ Olvet DM 2026](#olvet-dm-2026)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ sources:
 
 Olvet DM, Kruidering M, Fulton TB, Truong B, Endo K, Lucito R, Willey JM. (2026). Can Generative Artificial Intelligence Reliably Score Open-Ended Question Assessments in Undergraduate Medical Education? Medical Science Educator 36:1539–1552. https://doi.org/10.1007/s40670-026-02638-2
 
-`q3 · i?` · `design · r3`
+`q2 · i?` · `design · r3`
 
 Holistic-rubric results from the same three-iteration faculty-versus-GPT-4 comparison. The article reports question 1H never reached almost perfect agreement, and reliability declined between iterations 2 and 3.
 

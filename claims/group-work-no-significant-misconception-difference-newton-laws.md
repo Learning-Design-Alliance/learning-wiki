@@ -42,7 +42,7 @@ Quasi-experimental comparison in three classes of an Anatolian Vocational High S
 > "The data obtained showed that there was no significant difference in post-tests between the experimental and control group students in terms of misconceptions (p>,05)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Tables 3 to 6 swap the group sizes and labels (experimental n is 49 in the text and Table 6 but 32 in Tables 3 and 4), and df is printed as 80 for 81 students.
 
 ## Related Claims
 - [Descriptively, experimental-group students showed fewer Newton's-law misconceptions than control-group students despite the null test result](group-work-descriptive-fewer-misconceptions.md) — related

@@ -23,7 +23,7 @@ sources:
     title: "Weiss, C. M., Ran, S., & Halperin, E. (2023). Educating for inclusion: Diversity education programs can reduce prejudice toward outgroups in Israel. *Proceedings of the National Academy of Sciences, 120*(16), e2218621120. [doi:10.1073/pnas.2218621120](https://doi.org/10.1073/pnas.2218621120)"
     author: "Weiss, C. M., Ran, S., & Halperin, E."
     q: 4
-    i: "?"
+    i: 1
     n: 270 students (study 1, 12 classes) + 767 students (study 2, 46 classes, 29 treated)
     kind: causal
     rigour: 2
@@ -41,8 +41,8 @@ sources:
 # Building Empathy Improves Intergroup Attitudes
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 3 studies · 2 causal `r2`, 1 quant-synthesis `r?` · `q3`–`q4`
-> **Currency** · newest study 2023 · 1 of 3 entries checked against their sources (automated) · not reviewed by a person
+> **Evidence** · 3 studies · 2 causal `r2`, 1 quant-synthesis `r?` · `q3`–`q4` · `i1` small
+> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 
 Empathy-building activities — such as perspective-taking exercises, empathic role-play, and narrative engagement with outgroup members' experiences — improve learners' attitudes toward members of other social groups.
 
@@ -50,7 +50,7 @@ Empathy-building activities — such as perspective-taking exercises, empathic r
 
 `q3 i?` Across three laboratory experiments, inducing empathy for one member of a stigmatized group (a woman with AIDS, a homeless man, a convicted murderer) led to more positive attitudes toward the group as a whole, though for the most stigmatized group the immediate effect was weak and appeared mainly 1–2 weeks later. [→ Batson et al. 1997](#batson-et-al-1997)
 
-`q4 i?` A month-long classroom diversity program for Israeli elementary students, which combined mediated exposure to outgroup children with discussions emphasizing perspective-taking, raised positive affect toward outgroups by roughly a third of a standard deviation up to 8–13 weeks later, but did not change a behavioral contact measure; perspective-taking was one of three targeted mechanisms, so the effect cannot be attributed to empathy alone. [→ Weiss et al. 2023](#weiss-et-al-2023)
+`q4 i1` A month-long classroom diversity program for Israeli elementary students, which combined mediated exposure to outgroup children with discussions emphasizing perspective-taking, raised positive affect toward outgroups by roughly a third of a standard deviation up to 8–13 weeks later, but did not change registration for an intergroup contact event, though more treated students chose a pro-diversity wristband in the second study; perspective-taking was one of three targeted mechanisms, so the effect cannot be attributed to empathy alone. [→ Weiss et al. 2023](#weiss-et-al-2023)
 
 `q3 i?` A meta-analytic review of 418 prejudice-reduction experiments (2007–2019) finds that mentalizing (perspective-taking) is the modal intervention and that reported effects are optimistic, but flags publication bias, a preponderance (76%) of light-touch interventions with unclear long-term impact, and limited effects in landmark studies, which heavily qualifies the claim. [→ Paluck et al. 2021](#paluck-et-al-2021)
 
@@ -68,9 +68,9 @@ Three experiments manipulated whether participants felt empathy for a single mem
 
 Weiss, C. M., Ran, S., & Halperin, E. (2023). Educating for inclusion: Diversity education programs can reduce prejudice toward outgroups in Israel. *Proceedings of the National Academy of Sciences, 120*(16), e2218621120. [doi:10.1073/pnas.2218621120](https://doi.org/10.1073/pnas.2218621120)
 
-`q4 · two cluster-randomized field experiments (classes randomized), preregistered on OSF and AsPredicted` · `i? · the abstract prints no effect size; the full text may` · `n=270 students (study 1, 12 classes) + 767 students (study 2, 46 classes, 29 treated)` · `causal · r2`
+`q4 · two cluster-randomized field experiments (classes randomized), preregistered on OSF and AsPredicted` · `i1 · about a third of a SD on positive affect toward outgroups` · `n=270 students (study 1, 12 classes) + 767 students (study 2, 46 classes, 29 treated)` · `causal · r2`
 
-Jewish students in grades 4–6 in Israeli schools were block-randomized by class to a month-long curriculum built around the TV series "You Can't Ask That", with follow-up classroom discussions teaching intragroup heterogeneity, intergroup similarity and the value of taking outgroup members' perspectives; controls had no activity. In study 1 (practitioner-delivered) positive affect toward outgroups rose by over a third of a SD, about eight points on a 0–100 feeling thermometer; in study 2 (teacher-delivered) it rose by almost a third of a SD both 1–2 and 8–13 weeks after treatment, and contact intentions rose by a fifth to a third of a SD. Registration for an actual intergroup contact event was not affected. The authors give only "suggestive evidence" that perspective-taking was the operative mechanism, since the program combined it with two other mechanisms and with mediated outgroup exposure.
+Jewish students in grades 4–6 in Israeli schools were block-randomized by class to a month-long curriculum built around the TV series "You Can't Ask That", with follow-up classroom discussions teaching intragroup heterogeneity, intergroup similarity and the value of taking outgroup members' perspectives; controls had no activity. In study 1 (practitioner-delivered) positive affect toward outgroups rose by over a third of a SD, about eight points on a 0–100 feeling thermometer; in study 2 (teacher-delivered) it rose by almost a third of a SD both 1–2 and 8–13 weeks after treatment, and contact intentions rose by a fifth to a third of a SD. Registration for an actual intergroup contact event was not affected, but in study 2 treated students were more likely to choose a pro-diversity wristband over a personal one. The authors give only "suggestive evidence" that perspective-taking was the operative mechanism, since the program combined it with two other mechanisms and with mediated outgroup exposure.
 
 ### Paluck et al. 2021
 
@@ -94,7 +94,7 @@ The authors review 418 prejudice-reduction experiments published 2007–2019, es
 | Warren-Gordon 2019 | q1 · qualitative · r1 | i? | [Direct one-on-one interaction with community partners is reported to help students see com](csl-one-on-one-partner-contact-disrupts-stereotypes.md) (supports) |
 | [Sherman 2020](https://doi.org/10.22492/ije.8.3.05) | q2 · qualitative · r2 | i? | [Students perceive that interacting with others in experiential learning fosters empathy an](students-interaction-empathy-perspective-taking.md) (supports) |
 | [Adam Palmquist 2025](https://doi.org/10.1007/s40692-025-00354-1) | q2 · review · r2 | i? | [Review reports a game-based learning course increased adolescents' empathy and compassion ](game-based-learning-empathy-sec.md) (supports) |
-| [Litam 2019](https://doi.org/10.15241/sdal.9.4.396) | q3 · causal · r2 | i? | [Attitudes and demographics predicted empathy in the prostitute-label group but not the tra](label-condition-moderates-empathy-predictors.md) (qualifies) |
+| [Litam 2019](https://doi.org/10.15241/sdal.9.4.396) | q3 · causal · r2 | i? | [Counselor race predicted overall self-reported empathy in the group shown 'prostitute' labels, while no overall prediction was found in the group shown 'sex trafficking' labels](label-condition-moderates-empathy-predictors.md) (qualifies) |
 <!-- synthesis:end -->
 
 ## Discussion

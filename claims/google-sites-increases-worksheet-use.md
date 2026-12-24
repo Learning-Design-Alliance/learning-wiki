@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Access to a structured Google Sites learning pathway increases consistent use of the faculty-recommended nine-step ECG interpretation worksheet.
-description: Access to a structured Google Sites learning pathway increases consistent use of the faculty-recommended nine-step ECG interpretation worksheet.
+title: "Students given a Google Sites ECG learning pathway more often reported using the nine-step interpretation worksheet than students taught as usual"
+description: "Students given a Google Sites ECG learning pathway more often reported using the nine-step interpretation worksheet than students taught as usual"
 id: google-sites-increases-worksheet-use
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-11-03
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-12-06
 sources:
   - id: el-ayech-boudiche-faten-2026
     resource: "https://doi.org/10.62438/tunismed.v103i12.6186"
@@ -21,15 +20,15 @@ sources:
     rigour: 2
 ---
 
-# Access to a structured Google Sites learning pathway increases consistent use of the faculty-recommended nine-step ECG interpretation worksheet.
+# Students given a Google Sites ECG learning pathway more often reported using the nine-step interpretation worksheet than students taught as usual
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
-> **Currency** · newest study 2026 · checked against its sources 2026-12-06 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 > **Design limits** · El Ayech Boudiche Faten 2026: groups were assigned but students were analysed as independent (read from the study by two models, 2026-11-04)
 
 ## Subclaims
-`q2 i?` All learners in the Google Sites (+) group reported using the nine-step ECG interpretation worksheet systematically, whereas 37.5% of learners in the control group reported not using it during their clinical cardiology rotation. [→ El Ayech Boudiche Faten 2026](#el-ayech-boudiche-faten-2026)
+`q2 i?` All learners in the Google Sites (+) group reported using the nine-step ECG interpretation worksheet systematically, whereas 37.5% of learners in the control group reported not using it during their clinical cardiology rotation; the text gives no significance test for this difference. [→ El Ayech Boudiche Faten 2026](#el-ayech-boudiche-faten-2026)
 
 ## Evidence
 

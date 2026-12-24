@@ -47,5 +47,5 @@ This is the article's own statement in its Implications section comparing the th
 
 ## Related Claims
 - [In a 24-participant three-modality user study, learners' workflows and engagement with fundamental mechanics problems varied across instructional modalities](workflows-vary-across-mr-et-tc-modalities.md) — related
-- [Both interactive post-lecture conditions outperformed lecture-only instruction on adjusted post-test scores, while MR and ET did not differ significantly](interactive-conditions-outperform-lecture-only.md) — related
+- [Adding a mixed reality or hands-on toolkit activity after a lecture raised adjusted post-test scores over the lecture alone in a small randomised pilot, and the two activities did not differ significantly](interactive-conditions-outperform-lecture-only.md) — related
 - [Instructional modality significantly affects baseline-adjusted post-test performance in undergraduate solid mechanics, F(2, 20) = 3.60, p = .048, partial η² = .263](modality-ancova-effect-post-test-solid-mechanics.md) — related

@@ -17,7 +17,7 @@ sources:
 # Pair TBL courses with faculty development sessions and student orientation on TBL objectives
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q1` · 1 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 The article reports that faculty development is essential because untrained faculty members may struggle to guide discussions effectively, limiting the potential benefits of TBL. Accordingly, "Faculty Development sessions were held immediately before TBL to ensure standardized instructions", and a faculty member provided a pre-course orientation to students explaining the importance of TBL and its learning objectives. The authors recommend that when conducting a TBL course, advantages and disadvantages be considered and faculty and students discuss comprehensive learning objectives.
@@ -40,7 +40,7 @@ The article reports that faculty development is essential because untrained facu
 ## Claims
 
 - [Script concordance test performance rose significantly from pre-test to post-test in fourth-year medical students in one uncontrolled pre-post study of a team-based learning course on clinical symptoms](../claims/sct-performance-improves-after-tbl-clinical-reasoning.md) [+W]
-- [Self-assessed clinical reasoning competency rises significantly on all six measured items after team-based learning](../claims/self-assessed-clinical-reasoning-competency-improves-tbl.md) [+W]
+- [Self-assessed clinical reasoning competency was significantly higher on all six measured items after team-based learning, in one uncontrolled pre-post study](../claims/self-assessed-clinical-reasoning-competency-improves-tbl.md) [+W]
 
 ## Related Strategies
 

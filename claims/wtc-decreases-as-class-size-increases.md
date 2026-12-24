@@ -1,7 +1,7 @@
 ---
 type: claim
-title: WTC decreases as class size increases on both talk-time and turns of talk
-description: WTC decreases as class size increases on both talk-time and turns of talk
+title: "In three EFL classes observed for six weeks, students in the class of 5 talked longer and took more turns than students in the classes of 10 and 15"
+description: "In three EFL classes observed for six weeks, students in the class of 5 talked longer and took more turns than students in the classes of 10 and 15"
 id: wtc-decreases-as-class-size-increases
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-09-27
 evidence_strength: weak
 newest_evidence: 2012
-source_checked: 2026-12-06
 sources:
   - id: zeinab-moradi-khazaei-2012
     resource: "https://doi.org/10.5539/elt.v5n11p181"
@@ -21,14 +20,14 @@ sources:
     rigour: 1
 ---
 
-# WTC decreases as class size increases on both talk-time and turns of talk
+# In three EFL classes observed for six weeks, students in the class of 5 talked longer and took more turns than students in the classes of 10 and 15
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r1` · `q2`
-> **Currency** · newest study 2012 · checked against its sources 2026-12-06 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2012 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Class observation showed that as class size increased, WTC decreased on both indicators, turn of talk and talk time. [→ Zeinab Moradi Khazaei 2012](#zeinab-moradi-khazaei-2012)
+`q2 i?` Willingness to communicate, measured as talk time and turns of talk, was highest in the class of 5 (means 15.37 and 146), lower in the class of 10 (8.06 and 81) and lowest in the class of 15 (5.37 and 51); the difference between the two larger classes was not significant. [→ Zeinab Moradi Khazaei 2012](#zeinab-moradi-khazaei-2012)
 
 ## Evidence
 
@@ -38,16 +37,16 @@ Zeinab Moradi Khazaei, Ahmad Moin Zadeh & Saeed Ketabi. (2012). Willingness to C
 
 `q2 · i?` · `associational · r1`
 
-Six weeks of observation of three classes (5, 10, and 15 students), each lasting one and a half hours, recorded each student's talk time and turns of talk; both indicators decreased as class size increased. No effect size is printed.
+Six weeks of observation of three classes (5, 10, and 15 students), each lasting one and a half hours, recorded each student's talk time and turns of talk; both indicators were lower in the larger classes. In post-hoc tests the class of 5 differed significantly from the other two, which did not differ from each other. There was one existing class of each size (30 adult intermediate learners in all), so class size cannot be separated from other differences between the classes. No effect size is printed.
 
 > "Class observation revealed that as class size increased, WTC decreased; this held true with regard to both indicators, namely turn of talk and talk time."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 5 is inconsistent: a within-group sum of squares of 1720.026 on 27 df gives a mean square of 63.7, not the printed 4.019, so the printed F = 15.12 does not follow from the sums of squares. The class means and the pattern are usable, the test statistic is doubtful.
 
 ## Related Claims
-- [Participation in interpersonal audio discussions produced no statistically significant changes in overall willingness to communicate, though most students reported unchanged or increased WTC](audio-discussions-no-significant-wtc-change.md) — related
-- [Interpersonal audio discussions with feedback and self-assessment elicit a statistically significant increase in introductory L2 learners' perceived pronunciation ability](audio-discussions-increase-perceived-pronunciation-ability.md) — related
+- [Introductory French students' overall willingness to communicate did not change significantly over three interpersonal audio discussions, and most reported it unchanged or increased](audio-discussions-no-significant-wtc-change.md) — related
+- [Introductory French students rated their pronunciation higher relative to peers after a semester of interpersonal audio discussions with feedback and self-assessment](audio-discussions-increase-perceived-pronunciation-ability.md) — related
 - [WTC differs significantly across class sizes in Iranian EFL classes, with the smallest class showing the highest WTC](class-size-significant-wtc-difference-iranian-efl.md) — related
 - [Both learners perceived they were expected to talk more in American university English classes than in Japanese university classes](us-classes-expected-more-talk-than-japanese.md) — related
-- [Student proportion of words spoken in whole-class talk increased in both dose groups after VSDR](vsdr-increased-student-talk-proportion.md) — related
+- [Students' share of words in whole-class talk was higher after VSDR in both dose groups, although high-dose students spoke fewer words in total](vsdr-increased-student-talk-proportion.md) — related

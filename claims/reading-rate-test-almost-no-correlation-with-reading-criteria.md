@@ -47,4 +47,4 @@ Grade VIII reading study: the rate subtest of the Monroe Silent Reading Test cor
 
 ## Related Claims
 - [Of the so-called reading tests used, Thorndike's Visual Vocabulary is the best measure of reading ability](visual-vocabulary-best-of-reading-tests.md) — a broader claim this one bears on
-- [Rate tests that mechanically control comprehension yield more reliable results than uncontrolled rate tests](comprehension-controlled-rate-tests-more-reliable.md) — related
+- [Gates judged reading-rate tests that mechanically control comprehension to be best, although all the rate tests agreed about equally well with his rate criterion](comprehension-controlled-rate-tests-more-reliable.md) — related

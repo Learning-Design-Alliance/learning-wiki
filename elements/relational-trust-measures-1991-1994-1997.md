@@ -17,7 +17,7 @@ sources:
 # Relational Trust measures built from teacher-parent, teacher-principal, and teacher-teacher trust scales across 1991, 1994, and 1997
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 4 claims (3 for, 1 mixed) · 4 studies (3 associational, 1 design), `q2`–`q3` · 0 of 4 report an effect size · 4 claims rest on one study
+> **Evidence** · 4 claims (3 for, 1 mixed) · 4 studies (3 associational, 1 design), `q2` · 0 of 4 report an effect size · 4 claims rest on one study
 
 ## Description
 Relational Trust is measured in three survey waves. The 1991 Trust measure combines Teacher-Parent Trust, Teacher-Principal Trust, and Teacher Reports of Conflict (386 schools); the 1994 measure adds Teacher-Teacher Trust (253 schools); and the 1997 measure combines Teacher-Parent Trust, Teacher-Principal Trust, and Teacher-Teacher Trust (397 schools). The 1994 Teacher-Teacher Trust scale includes items such as "Teachers in this school trust each other" and "It's O.K. in this school to discuss feelings, worries, or frustrations with other teachers," with individual reliability 0.85 and school reliability 0.67.

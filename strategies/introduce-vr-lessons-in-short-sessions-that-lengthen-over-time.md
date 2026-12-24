@@ -39,7 +39,7 @@ Teachers start learners new to VR with brief sessions and extend them as learner
 ## Claims
 
 - [Dizziness or discomfort in VR leads some pre-service teachers to stop early and miss content](../claims/motion-discomfort-in-vr-makes-some-pre-service-teachers-stop-and-miss-content.md) [+W]
-- [Immersion in the virtual classroom did not induce unwanted negative side effects (cybersickness)](../claims/vr-immersion-no-cybersickness.md) [-M]
+- [Trainee teachers' simulator sickness scores did not change significantly after a first session in a virtual classroom](../claims/vr-immersion-no-cybersickness.md) [-W]
 - [Motion sickness after the iVR experience was negligible for most participants, but a minority felt significant discomfort](../claims/ivr-motion-sickness-negligible-minority-discomfort.md) [+M]
 - [Simulator sickness was low (median SSQ 1.9) with no serious adverse events](../claims/ncpr-vr-low-simulator-sickness.md) [-M]
 - [No significant safety issues arose in VR-IWS use; one young participant reported minor dizziness in one session only](../claims/vr-iws-no-significant-safety-issues.md) [+M]

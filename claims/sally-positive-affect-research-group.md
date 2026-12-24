@@ -48,4 +48,4 @@ Case-study analysis of interview extracts from the second interview with one stu
 - [Case studies of upper-division physics students show that progression or regression in commitment to a physics identity depends on willingness to explore and availability to explore](identity-status-progression-explore-availability.md) — a broader claim this one bears on
 - [In the case of Sally, exploring physics through legitimate peripheral practice led to declaring a physics major and a shift from moratorium to identity achieved status](sally-moratorium-to-achieved.md) — related
 - [Mentees' physics and researcher identity shifted from low-level to higher-level over the remote REU program](remote-reu-identity-growth.md) — related
-- [CoP participation shifted from peripheral, support-seeking engagement to central, contributing membership recognized by peers](cop-participation-peripheral-to-central-shift.md) — related
+- [In a five-year case study, one physics teacher's participation in a community of practice shifted from support-seeking to contributing membership recognized by peers](cop-participation-peripheral-to-central-shift.md) — related

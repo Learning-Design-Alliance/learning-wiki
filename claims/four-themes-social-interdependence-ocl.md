@@ -50,5 +50,5 @@ Qualitative study of four focus groups (17 students, three to seven per group) a
 ## Related Claims
 - [In one experiment with undergraduate business majors in asynchronous online small groups, reward interdependence raised agreement that group work was beneficial and generated better ideas](reward-interdependence-benefit-attitudes.md) — related
 - [Structuring positive interdependence (role, reward, or both) did not affect posttest achievement for undergraduate business majors in asynchronous online small group work](interdependence-type-no-achievement-effect-asynchronous.md) — related
-- [Kindergarten triads sharing one computer with three mice and interdependent roles enhanced social skills](kindergarten-triads-shared-computer-social-skills.md) — related
+- [Sharing one computer with three mice and interdependent roles is reported to have enhanced the social skills of kindergarten triads](kindergarten-triads-shared-computer-social-skills.md) — related
 - [Perceived positive social interdependence rose from before to after team-based learning classes both online and face to face, with no significant difference in overall gain between the two](ocl-non-inferior-social-interdependence-tbl.md) — related

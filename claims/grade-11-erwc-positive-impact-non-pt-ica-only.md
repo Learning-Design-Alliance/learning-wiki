@@ -46,6 +46,6 @@ Student-level randomized controlled trial in 17 schools in the 2020/21 Evaluatio
 
 ## Related Claims
 - [In the grade 12 quasi-experimental evaluation, there was no statistically significant difference in achievement between ERWC and comparison students for either the Non-PT ICA or the PT ICA sample](grade-12-erwc-no-significant-impact.md) — related
-- [Summative examinations have a dual function: measuring achieved learning while also shaping and supporting learning through engagement with tasks](summative-assessment-dual-function-measure-and-support-learning.md) — related
+- [Authors argue that summative examinations should support learning through engagement with tasks as well as measure what was learned](summative-assessment-dual-function-measure-and-support-learning.md) — related
 - [The positive ERWC impact on EPT scores is robust to sensitivity analyses varying matching methods and analytic sample composition](erwc-impact-robust-sensitivity-analyses.md) — related
 - [ITS use has a significant positive effect on U.S. K-12 students' learning outcomes (g=0.271)](its-positive-effect-us-k12-achievement.md) — related

@@ -46,7 +46,7 @@ Question 2 on the pre-/posttest assessed the wave nature of a single photon; Tab
 
 ## Related Claims
 - [Think-aloud interviews with 15 upper-level undergraduate and graduate students identified common difficulties with single-photon MZI concepts](think-aloud-interviews-mzi-common-difficulties.md) — a broader claim this one bears on
-- [Different colors in the two superposition components led five of nine students to interpret Visualization IV as two half-energy photons](distinct-colors-suggest-half-energy-photons.md) — related
+- [Five of nine interviewed students read a two-color depiction of a single-photon superposition as two half-energy photons](distinct-colors-suggest-half-energy-photons.md) — related
 - [The class using the revised visualization (2014) showed a significantly different, lower frequency of incorrect superposition ideas than the 2013 class](revised-visualization-lower-incorrect-ideas-inclass.md) — related
 - [The MZI single-photon QuILT produced an average normalized pretest-to-posttest gain of 0.63 in a preliminary in-class evaluation with 18 upper-level undergraduate students](mzi-single-photon-quilt-normalized-gain-0-63.md) — related
 - [Working through the Mach-Zehnder interferometer QuILT improved average performance from 48% to 83%, with all but one of 12 students earning perfect scores on three polarizer questions](quilt-mach-zehnder-pre-post-gain.md) — related

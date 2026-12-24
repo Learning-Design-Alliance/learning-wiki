@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Case comparisons produced significantly higher learning gains than single cases for organic chemistry students with low prior knowledge (attributed to Kranz et al., under review)
-description: Case comparisons produced significantly higher learning gains than single cases for organic chemistry students with low prior knowledge (attributed to Kranz et al., under review)
+title: "An unpublished study (Kranz et al., under review) is reported to have found higher learning gains with case comparisons than with single cases for organic chemistry students with low prior knowledge"
+description: "An unpublished study (Kranz et al., under review) is reported to have found higher learning gains with case comparisons than with single cases for organic chemistry students with low prior knowledge"
 id: case-comparisons-higher-learning-gain-low-prior-knowledge
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 1
 ---
 
-# Case comparisons produced significantly higher learning gains than single cases for organic chemistry students with low prior knowledge (attributed to Kranz et al., under review)
+# An unpublished study (Kranz et al., under review) is reported to have found higher learning gains with case comparisons than with single cases for organic chemistry students with low prior knowledge
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · associational `r1`–`r2` · `q2`–`q3` · `i2` medium
@@ -36,7 +36,7 @@ sources:
 
 ## Subclaims
 `q2 i?` The article reports, citing Kranz et al. (under review), that using the case-comparison task format led to significantly higher learning gains for students with low prior knowledge compared to single cases. [→ Martin 2025](#martin-2025)
-`q2 i2` The article further cites Alfieri et al.'s meta-analysis finding that students working with case comparisons identified significantly more features than students working with single cases (d = 0.60). [→ Martin 2025 (2)](#martin-2025-2)
+`q3 i2` The article further cites Alfieri et al.'s meta-analysis finding that students working with case comparisons identified significantly more features than students working with single cases (d = 0.60). [→ Martin 2025 (2)](#martin-2025-2)
 
 ## Evidence
 
@@ -46,7 +46,7 @@ Martin, P. P., Kranz, D., & Graulich, N. (2025). Revealing Rubric Relations: Inv
 
 `q2 · i?` · `associational · r2`
 
-The review attributes this finding to Kranz et al. (under review), a manuscript not yet published; its design was not read and is not described here. The article states the task format "leads to a significantly higher learning gain" for low-prior-knowledge students.
+The article is a study of scoring rubrics that did not itself compare task formats. It attributes this finding to Kranz et al. (under review), a manuscript not yet published at the time, and does not say how students were assigned to the two formats. The article states the task format "leads to a significantly higher learning gain" for low-prior-knowledge students.
 
 > "The three categories were applied to analyze students' mechanistic reasoning on case comparisons, demonstrating that using this task format leads to a significantly higher learning gain for organic chemistry students with low prior knowledge as compared to single cases (Kranz et al., under review)."
 

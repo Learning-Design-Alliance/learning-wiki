@@ -48,4 +48,4 @@ Quantitative assessment of learning used six true/false and extended-matching qu
 ## Related Claims
 - [Baseline (pre-exposure) question performance improved between iterations of the environment, attributed by the authors to more senior student cohorts](baseline-improvement-between-iterations.md) — related
 - [The percentage of questions answered correctly increased from 46.6% pre-intervention to 60% post-intervention (p=0.02)](correct-answer-percentage-46-6-to-60-percent.md) — related
-- [Medical students across years received a model-based cardiovascular e-learning environment positively](lpm-ele-positive-student-feedback.md) — related
+- [Medical students rated a model-based cardiovascular e-learning environment favourably and asked for more clinical cases, fewer abbreviations and less information per page](lpm-ele-positive-student-feedback.md) — related

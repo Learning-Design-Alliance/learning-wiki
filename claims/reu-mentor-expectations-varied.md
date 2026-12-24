@@ -46,5 +46,5 @@ Focus-group theme on mentor relationships. One mentor gave a small project match
 
 ## Related Claims
 - [Barriers in mentor-mentee relationships and differing expectations introduced challenges in remote REU programs](remote-reu-mentor-mentee-barriers.md) — related
-- [Mentorship was important to apprentices, but mentor quality and time with mentors varied across programs](rtap-mentorship-value-and-variability.md) — related
+- [Mentorship was important to teacher apprentices of color, but mentor quality and time with mentors varied between apprentices](rtap-mentorship-value-and-variability.md) — related
 - [In inter-organisational knowledge transfer of eLearning object development, providers and receivers experienced mismatched expectations on the scope and depth of technical skills to be transferred](mismatched-expectations-technical-skill-knowledge-transfer.md) — related

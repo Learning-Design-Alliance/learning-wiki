@@ -49,5 +49,5 @@ Momentary time sampling of the same video samples in the classroom-level RCT; mi
 - [PTR-YC increases preschool children's social skills more than business-as-usual, as measured by the SSIS social skills subscale](ptr-yc-increases-ssis-social-skills-vs-bau.md) — related
 - [PTR-YC reduces preschool children's problem behavior more than business-as-usual, as measured by the SSIS problem behavior subscale](ptr-yc-reduces-ssis-problem-behavior-vs-bau.md) — related
 - [Treatment reduced the percentage of children in the clinical or borderline range on the SSIS-RS Problem Behavior subscale (SRD = −.186)](best-in-class-reduced-ssis-problem-behavior.md) — related
-- [SSIS-CIP produces small-to-medium positive effects on teacher-rated social skills in primary-grade classrooms](ssis-cip-teacher-rated-social-skills-effects.md) — related
+- [SSIS-CIP raised teacher-rated social skills by a small amount in primary classrooms, mainly in classes that started low, with no difference in independently observed social behavior](ssis-cip-teacher-rated-social-skills-effects.md) — related
 - [PFS reduces teacher-reported problem behavior (SSiS) in preschoolers](pfs-reduces-teacher-reported-problem-behavior.md) — related

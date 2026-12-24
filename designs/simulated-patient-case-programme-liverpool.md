@@ -17,7 +17,7 @@ sources:
 # Simulated patient case programme: e-portfolio workbooks, tutor case videos, simulated clinics and 3D-printed teeth
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 associational), `q2` · 1 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 associational), `q2` · 1 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 A hybrid learning intervention for 4th- and 5th-year dental students consisting of five simulated patient cases over 14 weeks. Students completed online e-portfolio (PebblePad) workbooks divided into "History & Examination, Special Investigations, Risk Assessment, Diagnosis & Treatment Planning and Reflection", watched asynchronous tutor case presentation videos lasting "between 15 and 20 min", attended simulated clinic sessions on phantom head simulators with customised 3D-printed teeth, and completed post-clinical reflection using Rolfe's model and SMART goal-setting.
@@ -40,7 +40,6 @@ A hybrid learning intervention for 4th- and 5th-year dental students consisting 
 
 ### Claims
 - [Simulated Patient Cases Confidence Correlation](../claims/simulated-patient-cases-confidence-correlation.md) [+M]
-- [Simulated Cases Positive Perceptions](../claims/simulated-cases-positive-perceptions.md) [+M]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

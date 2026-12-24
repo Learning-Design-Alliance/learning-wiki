@@ -9,13 +9,12 @@ generated:
   at: 2026-10-18
 evidence_strength: moderate
 newest_evidence: 2016
-source_checked: 2026-12-22
 sources:
   - id: charlotte-e-wolff-2016
     resource: "https://doi.org/10.1007/s11251-016-9367-z"
     title: "Charlotte E. Wolff, Halszka Jarodzka, Niek van den Bogert, Henny P. A. Boshuizen. (2016). Teacher vision: expert and novice teachers' perception of problematic classroom management scenes. Instr Sci 44:243-265. https://doi.org/10.1007/s11251-016-9367-z"
     author: Charlotte E. Wolff, Halszka Jarodzka, Niek van den Bogert, Henny P. A. Boshuizen
-    q: 3
+    q: 2
     i: "?"
     kind: associational
     rigour: 1
@@ -23,7 +22,7 @@ sources:
     resource: "https://doi.org/10.1007/s11251-016-9367-z"
     title: "Charlotte E. Wolff, Halszka Jarodzka, Niek van den Bogert, Henny P. A. Boshuizen. (2016). Teacher vision: expert and novice teachers' perception of problematic classroom management scenes. Instr Sci 44:243-265. https://doi.org/10.1007/s11251-016-9367-z"
     author: Charlotte E. Wolff, Halszka Jarodzka, Niek van den Bogert, Henny P. A. Boshuizen
-    q: 3
+    q: 2
     i: 3
     kind: associational
     rigour: 1
@@ -32,12 +31,12 @@ sources:
 # Experts revisited (monitored) more classroom areas showing student interaction, while novices revisited areas lacking classroom activity
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · associational `r1` · `q3` · `i3` large
-> **Currency** · newest study 2016 · checked against its sources 2026-12-22 (automated, 2 of 2 entries) · not reviewed by a person
+> **Evidence** · 1 study (2 entries) · associational `r1` · `q2` · `i3` large
+> **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` In all four videos experts revisited more areas than novices, and the groups monitored different kinds of areas. [→ Charlotte E. Wolff 2016](#charlotte-e-wolff-2016)
-`q3 i3` Type 2 videos received more revisits than Type 1 videos regardless of expertise. [→ Charlotte E. Wolff 2016 (2)](#charlotte-e-wolff-2016-2)
+`q2 i?` In all four videos more areas were revisited significantly more by experts than by novices, and the groups monitored different kinds of areas, although total revisits did not differ significantly by expertise (p = 0.079). [→ Charlotte E. Wolff 2016](#charlotte-e-wolff-2016)
+`q2 i3` Type 2 videos received more revisits than Type 1 videos regardless of expertise. [→ Charlotte E. Wolff 2016 (2)](#charlotte-e-wolff-2016-2)
 
 ## Evidence
 
@@ -45,7 +44,7 @@ sources:
 
 Charlotte E. Wolff, Halszka Jarodzka, Niek van den Bogert, Henny P. A. Boshuizen. (2016). Teacher vision: expert and novice teachers' perception of problematic classroom management scenes. Instr Sci 44:243-265. https://doi.org/10.1007/s11251-016-9367-z
 
-`q3 · i?` · `associational · r1`
+`q2 · i?` · `associational · r1`
 
 Confidence-interval analysis (99% or higher) of per-AOI revisits across all 64 AOIs in all four videos found experts revisited areas showing "physical and verbal interactions of or between students" while novices returned to regions with little or no student activity, e.g. an area with fluorescent green shoelaces.
 
@@ -55,7 +54,7 @@ Confidence-interval analysis (99% or higher) of per-AOI revisits across all 64 A
 
 Charlotte E. Wolff, Halszka Jarodzka, Niek van den Bogert, Henny P. A. Boshuizen. (2016). Teacher vision: expert and novice teachers' perception of problematic classroom management scenes. Instr Sci 44:243-265. https://doi.org/10.1007/s11251-016-9367-z
 
-`q3 · i3` · `associational · r1`
+`q2 · i3` · `associational · r1`
 
 Mixed-design repeated measures ANOVA on total AOI revisits found a significant video-type effect with printed effect size g2 = 0.20 (the article's notation for eta-squared, in the large range); blatant escalating disruptions in Type 2 videos warranted more frequent monitoring. The between-subjects expertise effect was not significant, F(1, 60) = 3.187, p = 0.079, and there was no interaction, F < 1.
 

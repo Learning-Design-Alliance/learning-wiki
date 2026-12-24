@@ -45,7 +45,7 @@ The article recommends implementing PBL through "reviewing and presenting proble
 - [In city-located primary schools, PBL yielded a significantly greater mathematical literacy increase than DI](../claims/pbl-beats-di-city-schools.md) [+W]
 - [In transition-area primary schools, PBL yielded a significantly greater mathematical literacy increase than DI](../claims/pbl-beats-di-transition-schools.md) [+W]
 - [In village-located primary schools, PBL yielded a significantly greater mathematical literacy increase than DI](../claims/pbl-beats-di-village-schools.md) [+W]
-- [Problem-based learning produced a significantly greater increase in primary students' mathematical literacy than direct instruction](../claims/pbl-greater-literacy-gain-than-direct-instruction.md) [+W]
+- [Fifth graders taught geometry with problem-based learning gained more in mathematical literacy than those taught with direct instruction, in a non-randomised study](../claims/pbl-greater-literacy-gain-than-direct-instruction.md) [+W]
 
 ## Related Strategies
 

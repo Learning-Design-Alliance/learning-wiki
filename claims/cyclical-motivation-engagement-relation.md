@@ -48,8 +48,8 @@ The review reports a study by Martin et al. (2017) using data collected around t
 - [Motivation](../learner-variables/motivation.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
-- [A pronounced drop in performance occurs at week 8 after the first exam in an area of law, which is attributed to cyclic drops in motivation](week-8-performance-drop-motivation.md) — related
+- [Law students' practice exam grades dropped by about 0.24 points in week 8 after their first exam in an area of law, which the authors attribute to motivation](week-8-performance-drop-motivation.md) — related
 - [SRL phase transitions during clinical reasoning with a multimedia system are frequent, cyclical, and dominated by Forethought→Performance and Performance→Forethought transitions](srl-phase-transitions-cyclical-clinical-reasoning.md) — related
 - [Achievement across the four instructional units followed a non-linear, sinusoid-like pattern with a pronounced drop in the final measure, and a non-linear latent growth model fit better than a linear one](nonlinear-achievement-growth-pattern.md) — related
 - [Teacher-student cyclical entrainment was considerably higher in the desirable-style teacher's classroom than in the struggling-style teacher's classroom](coherence-entrainment-higher-desirable-style-classroom.md) — related
-- [Team design activity is problem-centered and cyclic, with the linear Problem-Solution-Method pattern the least frequent type](cyclic-problem-centered-design-patterns.md) — related
+- [In two e-learning design teams, design talk was problem-centered and cyclic, and the linear Problem-Solution-Method pattern was the least frequent of the five most common patterns](cyclic-problem-centered-design-patterns.md) — related

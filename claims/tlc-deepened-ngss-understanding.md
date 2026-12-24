@@ -46,4 +46,4 @@ Post-TLC teacher survey data reported in the TLC Early Implementers' Reaction se
 
 ## Related Claims
 - [Early Implementer teachers' weekly use of phenomena to frame science instruction more than doubled from 2015-16 to 2016-17](ngss-early-implementers-phenomena-use-increased.md) — related
-- [Teachers' reported weekly use of the 5E instructional model for lesson planning rose from 13 percent to 42 percent over the Initiative](ngss-early-implementers-5e-use-increased.md) — related
+- [Teachers' reported weekly use of the 5E instructional model for lesson planning rose from 13 percent in 2014-15 to 42 percent in 2016-17 among participants in the California NGSS Early Implementers Initiative](ngss-early-implementers-5e-use-increased.md) — related

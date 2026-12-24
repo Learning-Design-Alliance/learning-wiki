@@ -47,5 +47,5 @@ The paper used qualitative data to explore possible mechanisms for the school's 
 ## Related Claims
 - [The Kauffman School's hallmarks are largely being implemented faithfully](kauffman-school-hallmarks-implemented-faithfully.md) — possibly the same claim (merge candidate)
 - [Key stakeholders believe the Kauffman School's methods positively influence students' behavior, attitudes, and performance](kauffman-stakeholders-believe-methods-improve-behavior-attitudes-performance.md) — possibly the same claim (merge candidate)
-- [Personalized Learning Effects Vary With Fidelity](personalized-learning-effects-vary-with-fidelity.md) — related
+- [One evaluation suggests personalized learning works better where schools implement it more fully; another found no clear relationship](personalized-learning-effects-vary-with-fidelity.md) — related
 - [Research in the teaching-method-centered paradigm does not support its premises that using more named methods, or implementing them faithfully, is more effective](method-centered-paradigm-premises-lack-research-support.md) — related

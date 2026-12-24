@@ -18,7 +18,7 @@ sources:
 # Self-Testing
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 16 claims (13 for, 2 mixed, 1 against) · 19 studies (8 review, 7 causal, 4 quant-synthesis), `q2`–`q4` · 10 of 19 report an effect size · 12 claims rest on one study
+> **Evidence** · 16 claims (13 for, 2 mixed, 1 against) · 27 studies (12 causal, 8 review, 4 quant-synthesis, 3 associational), `q1`–`q4` · 11 of 27 report an effect size · 9 claims rest on one study
 
 ## Description
 Self-testing is the element in which learners quiz themselves or otherwise attempt to retrieve knowledge without immediate external prompting. It is useful when the goal is to strengthen retention and help learners gauge what they actually know.

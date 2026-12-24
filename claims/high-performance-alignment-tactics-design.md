@@ -47,4 +47,4 @@ Epistemic network analysis of co-occurrences between learning tactics and MOOC u
 ## Related Claims
 - [Content and assessment oriented tactic is a distinct, integrated tactic rather than a simple combination of content and assessment tactics](content-assessment-tactic-integrated-not-splice.md) — related
 - [Learners from different performance groups differ in priorities of learning tactic usage across learning sessions](performance-groups-differ-tactic-usage.md) — related
-- [Learning tactics shaped by instructional cues are embedded in different units of study in the MOOC](instructional-cues-embed-tactics-units.md) — related
+- [MOOC learners' dominant learning tactics differed between course units in line with each unit's learning design](instructional-cues-embed-tactics-units.md) — related

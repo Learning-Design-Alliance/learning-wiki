@@ -65,4 +65,4 @@ Same mixed-effects analysis. The post-discussion row reports "(-14.476, -0.369)"
 
 ## Related Claims
 - [The number of conflicting labels before discussion shows no relationship with accuracy gains from AI agent discussions, while post-discussion conflict frequency negatively predicts gains](claim-conflicting-labels-before-discussion-no-gain.md) — related
-- [More controversial, unresolved AI-coder debates produce higher discussion-prompted coding accuracy, while compromising and collaborating modes reduce it](claim-controversial-debates-improve-discussion-prompted-accuracy.md) — related
+- [AI-coder debates that were longer and less often resolved went with higher discussion-prompted coding accuracy, while compromising and collaborating discussions went with lower accuracy](claim-controversial-debates-improve-discussion-prompted-accuracy.md) — related

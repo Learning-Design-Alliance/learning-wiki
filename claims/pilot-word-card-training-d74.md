@@ -46,4 +46,4 @@ Pilot study in which children were randomly assigned to decoding, whole-word or 
 
 ## Related Claims
 - [Exploratory analyses indicate a significantly greater trained-over-untrained word advantage for the PA and DEC training conditions](trained-word-advantage-pa-dec-exploratory.md) — related
-- [Transfer to untrained words occurs for spelling but not for reading outcomes](morphology-transfer-untrained-words-spelling-not-reading.md) — related
+- [Morphology instruction shows a significant effect on spelling untrained words, but the effect on reading untrained words is not statistically reliable](morphology-transfer-untrained-words-spelling-not-reading.md) — related

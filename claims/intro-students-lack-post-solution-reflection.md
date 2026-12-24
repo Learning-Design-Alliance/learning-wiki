@@ -47,4 +47,4 @@ Survey result on reflection after solving introductory physics problems, reporte
 ## Related Claims
 - [Students and faculty alike report a general lack of reflection after solving physics problems](lack-of-reflection-after-problem-solving.md) — possibly the same claim (merge candidate)
 - [On the AAPS survey, faculty respond more expert-like than Ph.D. students, who respond more expert-like than introductory students, with large effect sizes](aaps-expertise-gradient-effect-sizes.md) — a broader claim this one bears on
-- [Most students engaged only superficially with the reflective homework reports, and report quality and practice quantity did not correlate with grades or problem-solving proficiency.](superficial-reflection-no-correlation-with-grades.md) — related
+- [In one physics section of 24 students, most reflected only superficially in homework reports, and neither report quality nor amount of reported practice correlated with grades](superficial-reflection-no-correlation-with-grades.md) — related

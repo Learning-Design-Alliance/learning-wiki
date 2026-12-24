@@ -51,5 +51,5 @@ Stepwise multiple regression on the Experiment 1 baseline group (n = 36) examine
 - [Declarative memory predicts learning of complex grammatical rules during initial grammar learning](declarative-memory-predicts-complex-grammar-learning.md) — related
 - [Passive, exposure-based training before test boosts learning of both simple and complex grammatical rules relative to test-only performance](exposure-training-boosts-grammar-learning.md) — related
 - [Memory-subsystem correlations with grammar learning appear only when training precedes test, implicating memory during acquisition rather than test](memory-effects-require-training-phase.md) — related
-- [Simple-before-complex training order yields better grammar learning than complex-before-simple order, driven by the simple rule](simple-first-training-order-better-grammar-learning.md) — related
+- [Learners trained on the simple rule before the complex rule scored higher on an artificial grammar than those trained in the reverse order, a difference confined to the simple rule](simple-first-training-order-better-grammar-learning.md) — related
 - [Working memory did not reliably correlate with grammar learning in any of the three experiments](working-memory-no-correlation-grammar-learning.md) — related

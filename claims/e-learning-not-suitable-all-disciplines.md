@@ -46,6 +46,6 @@ Thematic synthesis of included studies. The review reports "Eight out of 24 pape
 
 ## Related Claims
 - [Integration of e-learning into curricula via blended learning and flipped classroom models](e-learning-integration-blended-flipped-curricula.md) — related
-- [The universality of a single computational thinking framework is problematic when applying it to a different context](ct-framework-universality-problematic-across-contexts.md) — related
+- [Weller and colleagues argue that one computational thinking framework does not carry over well to a different context, such as an introductory physics class](ct-framework-universality-problematic-across-contexts.md) — related
 - [All three Malaysian universities adopted RLOs across medicine, nursing, pharmacy, and biomedical science curricula](all-three-universities-adopted-rlos.md) — related
 - [Lack of IT skills is a key barrier to e-learning in health sciences education](lack-it-skills-barrier-e-learning.md) — related

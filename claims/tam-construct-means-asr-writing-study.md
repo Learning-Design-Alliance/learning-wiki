@@ -48,6 +48,6 @@ Descriptive statistics from the TAM-informed survey (Table 1) report means out o
 
 - [Through Chapelle's CALL evaluation criteria, participants experienced ASR writing as useful, authentic, meaning-focused, and matched to their proficiency level](chapelle-criteria-asr-writing-affordances.md) — related
 - [Adult ESL learners report above-neutral perceptions of ASR as a writing tool on usefulness, ease of use, and intention to use](esl-learners-positive-perceptions-asr-writing.md) — a broader claim this one bears on
-- [Assignment support was the highest-rated Class Companion function (83% Effective/Very Effective, M = 3.38), while assessing knowledge and skills was the lowest (71%)](assignment-support-highest-rated-ai-companion-function.md)
+- [Students gave an AI course companion their highest mean rating for help with assignments (M = 3.38 of 4) and their lowest for assessing knowledge and skills (M = 2.88)](assignment-support-highest-rated-ai-companion-function.md)
 - [Flexibility in using fragmented time and platform ease of use received the highest student ratings (both 8.3), while perceived video quality received the lowest (7.1)](usability-items-highest-rated-video-quality-lowest.md) — related
 - [Among the four NMP-Q constructs, not being able to communicate scored highest and not being able to access information lowest](unable-to-communicate-highest-nmpq-construct.md) — related

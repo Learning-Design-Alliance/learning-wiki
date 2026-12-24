@@ -38,7 +38,7 @@ newest_evidence: 2017
 The "hypercorrection effect" describes the phenomenon where errors committed with high confidence are more likely to be corrected and remembered accurately later than low-confidence errors, likely due to increased attention triggered by the surprise of being wrong.
 
 ## Subclaims
-`q2 i?` Correcting high-confidence errors leads to superior long-term retention of the correct information compared to correcting low-confidence errors. [→ Metcalfe 2017](#metcalfe-2017)
+`q2 i?` After corrective feedback, high-confidence errors are more likely than low-confidence errors to be corrected on a retest, whether it comes at once or after a considerable delay; in older adults the difference is much smaller. [→ Metcalfe 2017](#metcalfe-2017)
 `q3 i?` Feedback that contradicts a high-confidence answer is better remembered, in both its appearance and its content, a pattern the authors read as consistent with surprise drawing attention to the feedback at encoding. [→ Fazio & Marsh 2009](#fazio-marsh-2009)
 
 ## Evidence
@@ -49,9 +49,9 @@ Primary evidence link: https://doi.org/10.1146/annurev-psych-010416-044022
 
 Metcalfe, J. (2017). Learning from errors. *Annual Review of Psychology, 68*, 465–489. [https://doi.org/10.1146/annurev-psych-010416-044022](https://doi.org/10.1146/annurev-psych-010416-044022)
 
-`q2 · narrative review` · `i? · the abstract prints no effect size; the full text may` · `n=N/A` · `review · r?`
+`q2 · narrative review` · `i? · narrative review with no pooled effect size` · `n=N/A` · `review · r?`
 
-This comprehensive review synthesizes decades of research on learning from errors. It identifies the hypercorrection effect as a robust finding across multiple domains and age groups, highlighting the importance of generating answers (even if wrong) and receiving immediate corrective feedback.
+This comprehensive review synthesizes decades of research on learning from errors. It finds the hypercorrection effect consistent in young adults, on immediate and delayed retests, and also reports it for word reading and for science misconceptions when a text states and refutes the misconception; older adults correct high-confidence errors only slightly more than low-confidence ones. It stresses that corrective feedback must be given and attended to, but not that it must be immediate: in one study college students did equally well with feedback delayed by up to a week, and children in grades 3 to 5 did better with it. Whether corrected errors later return is not settled.
 
 ### Fazio & Marsh 2009
 
@@ -80,7 +80,7 @@ The effect is dependent on receiving immediate, non-punitive, and clear correcti
 - [Pretesting enhances learning](pretesting-enhances-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Erroneous examples improve conceptual understanding by forcing comparison with correct models.](erroneous-examples-build-conceptual-knowledge.md)
 - [Prompting learners to self-explain improves understanding and problem solving on immediate tests by a moderate average amount, with little evidence yet on delayed or classroom gains.](self-explanation-improves-conceptual-understanding.md)
-- [Emotion dynamics during problem-solving predict learning outcomes in a manner that depends on scaffolding design](emotion-dynamics-during-problem-solving-predict-learning-outcomes-context-dependently.md) — related
+- [How students' displayed emotions during problem-solving correlate with posttest scores depends on the scaffolding design](emotion-dynamics-during-problem-solving-predict-learning-outcomes-context-dependently.md) — related
 - [Feedback Enhances Retrieval Practice](feedback-enhances-retrieval-practice.md) — related
 - [Retrieval practice improves long-term retention](retrieval-practice-improves-retention.md) — a broader claim this one bears on
 - [Corrective feedback facilitates L2 grammatical development, with explicit feedback stronger immediately and implicit feedback better maintained over time](cf-facilitates-l2-grammar-explicit-implicit-durability.md) — related

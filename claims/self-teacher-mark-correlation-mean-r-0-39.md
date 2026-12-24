@@ -65,5 +65,5 @@ Homogeneity test of the correlation coefficients: chi square = 9.30 (df = 29), s
 
 ## Related Claims
 - [Student self-marks exceed teacher marks by a mean effect size of 0.47, with most studies showing overrating](self-marks-exceed-teacher-marks-mean-d-0-47.md) — related
-- [Total point score correlates with teachers' school marks at .80, .41, and .50 in the fourth, sixth, and eighth grades, and brightness coefficients rise with amount of schooling](point-scale-school-mark-and-schooling-correlations.md) — related
+- [Total point score correlates with teachers' school marks at .80, .41, and .50 in the fourth, sixth, and eighth grades, and pupils advanced in grade have higher brightness coefficients than pupils behind grade](point-scale-school-mark-and-schooling-correlations.md) — related
 - [Huang's meta-analysis of 39 independent samples reported average cross-lagged correlations between self-concept and achievement of roughly .19 to .27](huang-2011-meta-analysis-self-concept-achievement-correlations.md) — related

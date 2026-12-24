@@ -45,7 +45,6 @@ CFA of the PIQNS, GeNTS, and WEANS in the 842-student sample, estimated by maxim
 
 
 ## Related Claims
-- [Nursing students report moderate scores for PI, educator competence perception, and willingness to engage in geriatric nursing](descriptive-scores-pi-gents-weans.md) — related
 - [The GenAI-SRL scale shows satisfactory reliability, convergent validity, and discriminant validity across its six dimensions](genai-srl-scale-reliability-validity.md) — related
 - [SFAILQ shows high reliability, convergent validity with digital literacy (r = 0.49–0.68), and discriminant validity (HTMT below 0.80)](sfailq-reliability-convergent-discriminant.md) — related
 - [The survey instrument's nine constructs show convergent and discriminant validity in this sample](genai-motivation-survey-measurement-validity.md) — related
@@ -54,7 +53,7 @@ CFA of the PIQNS, GeNTS, and WEANS in the 842-student sample, estimated by maxim
 - [TAILS dimensions show high internal consistency, with Cronbach's alpha values above 0.90](tails-high-internal-consistency.md) — related
 - [AITAQS dimension reliabilities fall within 0.721–0.745 Cronbach's α, exceeding acceptability thresholds, with all CR values above 0.7 though some AVE values fall below 0.5.](aitaqs-reliability-alpha-cr-ave.md) — related
 - [All eight SAICS dimensions showed high internal consistency (Cronbach's alpha ≥ 0.89), high factor loadings (0.76–0.96), and convergent validity (inter-dimension correlations r > 0.34)](saics-reliability-convergent-validity.md) — related
-- [PI, educator competence perception, and willingness to engage in geriatric nursing are pairwise positively correlated](pairwise-correlations-pi-competence-willingness.md) — related
+- [Nursing students' professional identity (PI), perception of educator competence, and willingness to engage in geriatric nursing are pairwise positively correlated](pairwise-correlations-pi-competence-willingness.md) — related
 - [Among Chinese vocational nursing students, professional identity is positively associated with willingness to engage in geriatric nursing](pi-associated-with-geriatric-willingness.md) — related
 - [Convergent and discriminant validity are supported by AVE values exceeding 0.50 and discriminant validity criteria met for both factors.](dkscqn-ave-discriminant-validity.md) — related
 - [Convergent validity supported by CR and AVE values](hspncs-convergent-validity-cr-ave.md) — related

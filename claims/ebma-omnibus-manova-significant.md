@@ -45,7 +45,7 @@ Omnibus multivariate test in the same MANOVA analysis of the 119-student experim
 
 
 ## Related Claims
-- [Learning motivation increased significantly more for students taught reading with EBMA than for control students](ebma-increases-learning-motivation.md) — a narrower finding that bears on this claim
-- [Eighth-grade EFL students taught reading with an Englishgame-based mobile application achieved higher reading post-test scores than students taught conventionally](ebma-improves-reading-achievement-jhs.md) — a narrower finding that bears on this claim
+- [Self-reported learning motivation rose more among eighth graders taught reading with an English-game mobile app than in a conventionally taught group](ebma-increases-learning-motivation.md) — a narrower finding that bears on this claim
+- [Eighth graders who used an English-game mobile app scored higher on a reading post-test than a conventionally taught group, but they had started 11 points ahead and gained less](ebma-improves-reading-achievement-jhs.md) — a narrower finding that bears on this claim
 - [Wilks' Lambda MANOVA showed significant posttest differences among the three groups with a large multivariate effect size (η² = .53)](wilks-lambda-manova-group-differences-vocabulary.md) — related
 - [The omnibus MANOVA showed a statistically significant overall difference between the Instagram and control groups across all four posttests](instagram-feed-manova-omnibus-group-difference.md) — related

@@ -11,16 +11,16 @@ evidence_strength: moderate
 newest_evidence: 2018
 sources:
   - id: gordon-2018
-    resource: "https://consortium.uchicago.edu/surveys"
-    title: "Gordon, M.F., Jiang, J.Y., Kapadia Matsko, K., Ronfeldt, M., Greene Nolan, H.G., & Reininger, M. (2018). On the path to becoming a teacher: The landscape of student teaching in Chicago Public Schools. Chicago, IL: University of Chicago Consortium on School Research. https://consortium.uchicago.edu/surveys"
+    resource: "https://eric.ed.gov/?id=ED589727"
+    title: "Gordon, M.F., Jiang, J.Y., Kapadia Matsko, K., Ronfeldt, M., Greene Nolan, H.G., & Reininger, M. (2018). On the path to becoming a teacher: The landscape of student teaching in Chicago Public Schools. Chicago, IL: University of Chicago Consortium on School Research. https://eric.ed.gov/?id=ED589727"
     author: "Gordon, M.F., Jiang, J.Y., Kapadia Matsko, K., Ronfeldt, M., Greene Nolan, H.G., & Reininger, M."
     q: 2
     i: "?"
     kind: associational
     rigour: 2
   - id: gordon-2018-2
-    resource: "https://consortium.uchicago.edu/surveys"
-    title: "Gordon, M.F., Jiang, J.Y., Kapadia Matsko, K., Ronfeldt, M., Greene Nolan, H.G., & Reininger, M. (2018). On the path to becoming a teacher: The landscape of student teaching in Chicago Public Schools. Chicago, IL: University of Chicago Consortium on School Research. https://consortium.uchicago.edu/surveys"
+    resource: "https://eric.ed.gov/?id=ED589727"
+    title: "Gordon, M.F., Jiang, J.Y., Kapadia Matsko, K., Ronfeldt, M., Greene Nolan, H.G., & Reininger, M. (2018). On the path to becoming a teacher: The landscape of student teaching in Chicago Public Schools. Chicago, IL: University of Chicago Consortium on School Research. https://eric.ed.gov/?id=ED589727"
     author: "Gordon, M.F., Jiang, J.Y., Kapadia Matsko, K., Ronfeldt, M., Greene Nolan, H.G., & Reininger, M."
     q: 2
     i: "?"
@@ -42,7 +42,7 @@ sources:
 
 ### Gordon 2018
 
-Gordon, M.F., Jiang, J.Y., Kapadia Matsko, K., Ronfeldt, M., Greene Nolan, H.G., & Reininger, M. (2018). On the path to becoming a teacher: The landscape of student teaching in Chicago Public Schools. Chicago, IL: University of Chicago Consortium on School Research. https://consortium.uchicago.edu/surveys
+Gordon, M.F., Jiang, J.Y., Kapadia Matsko, K., Ronfeldt, M., Greene Nolan, H.G., & Reininger, M. (2018). On the path to becoming a teacher: The landscape of student teaching in Chicago Public Schools. Chicago, IL: University of Chicago Consortium on School Research. https://eric.ed.gov/?id=ED589727
 
 `q2 · i?` · `associational · r2`
 
@@ -52,7 +52,7 @@ For 2014-15 student teachers hired by CPS, mentors' own ratings of teaching effe
 
 ### Gordon 2018 (2)
 
-Gordon, M.F., Jiang, J.Y., Kapadia Matsko, K., Ronfeldt, M., Greene Nolan, H.G., & Reininger, M. (2018). On the path to becoming a teacher: The landscape of student teaching in Chicago Public Schools. Chicago, IL: University of Chicago Consortium on School Research. https://consortium.uchicago.edu/surveys
+Gordon, M.F., Jiang, J.Y., Kapadia Matsko, K., Ronfeldt, M., Greene Nolan, H.G., & Reininger, M. (2018). On the path to becoming a teacher: The landscape of student teaching in Chicago Public Schools. Chicago, IL: University of Chicago Consortium on School Research. https://eric.ed.gov/?id=ED589727
 
 `q2 · i?` · `associational · r2`
 
@@ -68,6 +68,6 @@ The same hired-cohort analysis found mentor qualifications "including their year
 - [CPS mentor teachers were more qualified than other teachers, but their qualifications were generally unrelated to student teachers' preparedness or first-year performance](cps-mentor-teachers-more-qualified-qualifications-unrelated-to-outcomes.md) — related
 - [Student teachers who perceived their mentors modeled effective instruction and provided coaching, feedback, and job assistance felt better prepared, and domain-specific coaching was related to higher first-year REACH ratings](cps-mentor-coaching-and-modeling-associated-with-preparedness-and-effectiveness.md) — related
 - [Student teachers hired by their field-placement school had higher first-year evaluation ratings than those hired elsewhere in CPS](cps-student-teachers-hired-in-placement-school-higher-first-year-ratings.md) — related
-- [Mentoring residents improves mentors' own teaching practice](mentoring-residents-improves-mentor-practice.md) — related
+- [Nearly all surveyed teacher-residency mentors (94%) reported that mentoring residents made them more effective teachers](mentoring-residents-improves-mentor-practice.md) — related
 - [Student teaching in higher- or lower-achieving CPS schools made no difference in teachers' first-year REACH ratings](cps-placement-school-characteristics-unrelated-first-year-effectiveness.md) — related
 - [Career selection events (hiring, pre-tenure, tenure) prioritize research over teaching, providing little or no selection for student-centered pedagogy](career-selection-prioritizes-research-over-teaching.md) — related

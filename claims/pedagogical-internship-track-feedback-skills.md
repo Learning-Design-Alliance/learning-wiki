@@ -46,9 +46,9 @@ Interview quote from Respondent 5 in the 'Emphasizing feedback' subtheme, identi
 
 ## Related Claims
 - [Participants reported significant improvement in their ability to deliver, receive, and implement feedback between the seminar and the time of survey](group-processing-improves-feedback-delivery-reception-implementation.md) — possibly the same claim (merge candidate)
-- [Interacting repeatedly across convenings built trust that enabled districts to give and receive critiques of one another's plans](repeated-convenings-trust-enables-critique.md) — related
+- [District teams reported that meeting the same peers across many convenings built trust and made it easier to give and receive critiques of one another's plans](repeated-convenings-trust-enables-critique.md) — related
 - [A structured feedback format enabled peer observers to observe systematically and helped presenters identify areas to improve](structured-peer-feedback-format-improves-presentations.md) — related
 - [Participants reported acquiring a pedagogical toolbox of simulation, feedback, and teaching-orchestration skills through the internship track.](pedagogical-internship-track-toolbox-theme.md) — a broader claim this one bears on
-- [Peer review helped students notice their own mistakes through reviewing others' work](peer-review-reveals-own-mistakes.md) — related
+- [One student reported that reviewing other groups' work showed how groups miss mistakes in their own work that they notice in others'](peer-review-reveals-own-mistakes.md) — related
 - [The outside perspective of video-assisted debriefing helped participants observe teammates and see how individual actions related to team performance, though most participants focused mainly on themselves](vad-outside-view-observational-learning.md) — related
 - [Leadership training was the component trainees most strongly valued, enabling them to change their own practice and initiate change in their facilities](etatmba-leadership-training-enabled-practice-change.md) — related

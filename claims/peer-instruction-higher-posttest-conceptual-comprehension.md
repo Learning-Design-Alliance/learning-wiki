@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Peer instruction produced significantly higher post-test conceptual comprehension scores than traditional lecture in a pre-service teacher methodology course
-description: Peer instruction produced significantly higher post-test conceptual comprehension scores than traditional lecture in a pre-service teacher methodology course
+title: "Pre-service teachers taught a methodology course with peer instruction scored higher on a conceptual comprehension post-test than those taught by traditional lecture"
+description: "Pre-service teachers taught a methodology course with peer instruction scored higher on a conceptual comprehension post-test than those taught by traditional lecture"
 id: peer-instruction-higher-posttest-conceptual-comprehension
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# Peer instruction produced significantly higher post-test conceptual comprehension scores than traditional lecture in a pre-service teacher methodology course
+# Pre-service teachers taught a methodology course with peer instruction scored higher on a conceptual comprehension post-test than those taught by traditional lecture
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2` · `i3` large
@@ -36,7 +36,7 @@ sources:
 
 ## Subclaims
 `q2 i?` The peer instruction group's mean post-test score (M = 37.219) was statistically significantly higher than the traditional lecture group's (M = 31.216). [→ Al-Hebaishi 2017](#al-hebaishi-2017)
-`q2 i3` The computed effect size of peer instruction on conceptual understanding was d = 1.81, described as a very large effect size. [→ Al-Hebaishi 2017 (2)](#al-hebaishi-2017-2)
+`q2 i3` The difference between the groups in post-test conceptual understanding was d = 1.81, which the author describes as a very large effect size. [→ Al-Hebaishi 2017 (2)](#al-hebaishi-2017-2)
 
 ## Evidence
 

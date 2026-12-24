@@ -46,7 +46,7 @@ The study's main learning materials were four weather and climate agent-based mo
 - [Ninth-grade students in a Productive Failure design scored significantly higher than Direct Instruction students on complex systems explanatory knowledge about climate](../claims/pf-beats-di-complex-systems-explanatory-knowledge.md) [+W]
 - [Both treatment groups significantly improved complex systems explanatory knowledge, and students taught by the content-expert teacher learned more than those taught by less expert teachers](../claims/pf-complex-systems-knowledge-teacher-expertise-effect.md) [+W]
 - [PF and DI groups showed no significant difference in climate declarative knowledge gains](../claims/no-group-difference-climate-declarative-knowledge.md) [~W]
-- [DI students relied on notes rather than exploring the agent-based models, while PF classes showed lively collaborative exploration and questioning](../claims/di-passive-note-reliance-vs-pf-exploration.md) [+W]
+- [Students taught by direct instruction and told to take notes searched those notes rather than exploring agent-based models, while productive-failure classes discussed ideas and explored the models](../claims/di-passive-note-reliance-vs-pf-exploration.md) [+W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

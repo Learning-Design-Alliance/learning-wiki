@@ -45,7 +45,6 @@ Independent t-tests on baseline outcome scores for 60 NPs (30 per group); Table 
 
 
 ## Related Claims
-- [Propensity score matching produced baseline-equivalent treatment and comparison groups on all measured variables](psm-baseline-equivalence-mtss-study.md) — related
 - [In the full-sample analysis, baseline demographic and prior-achievement differences between treatment and matched comparison groups were minimal, with effect sizes below the WWC threshold](air-tutors-full-sample-baseline-equivalence.md) — related
 - [Baseline characteristics and prior laparoscopic experience did not differ significantly between the structured VRST and control groups](no-baseline-differences-vrst-groups.md) — related
 - [NPs in the SNPCOHS program scored significantly higher than the comparison group on professional attributes, knowledge, skills, and perceived self-efficacy at both week 4 and week 8](snpcohs-higher-than-comparison-week4-week8.md) — related

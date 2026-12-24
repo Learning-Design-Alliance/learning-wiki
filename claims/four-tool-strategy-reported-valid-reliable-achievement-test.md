@@ -12,7 +12,7 @@ newest_evidence: 2013
 sources:
   - id: rajesh-b-khaparde-2013
     resource: "https://doi.org/10.48550/arXiv.1311.6251"
-    title: "Rajesh B. Khaparde. (2013). A Comprehensive Assessment Strategy for Physics Laboratory Courses. Homi Bhabha Centre for Science Education, TIFR. Originally published 2009. [doi:10.48550/arXiv.1311.6251](https://doi.org/10.48550/arXiv.1311.6251)"
+    title: "Rajesh B. Khaparde. (2013). A Comprehensive Assessment Strategy for Physics Laboratory Courses. Homi Bhabha Centre for Science Education, TIFR. [doi:10.48550/arXiv.1311.6251](https://doi.org/10.48550/arXiv.1311.6251)"
     author: Rajesh B. Khaparde
     q: 1
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Rajesh B. Khaparde 2013
 
-Rajesh B. Khaparde. (2013). A Comprehensive Assessment Strategy for Physics Laboratory Courses. Homi Bhabha Centre for Science Education, TIFR. Originally published 2009. [doi:10.48550/arXiv.1311.6251](https://doi.org/10.48550/arXiv.1311.6251)
+Rajesh B. Khaparde. (2013). A Comprehensive Assessment Strategy for Physics Laboratory Courses. Homi Bhabha Centre for Science Education, TIFR. [doi:10.48550/arXiv.1311.6251](https://doi.org/10.48550/arXiv.1311.6251)
 
 `q1 · i?` · `design · r2`
 

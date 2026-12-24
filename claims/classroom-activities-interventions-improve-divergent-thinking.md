@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Classroom activities and targeted interventions—peer collaboration, mind mapping, storytelling, and perspective-taking—improve children's divergent thinking"
-description: "Classroom activities and targeted interventions—peer collaboration, mind mapping, storytelling, and perspective-taking—improve children's divergent thinking"
+title: "In single studies cited by a review, divergent thinking improved with peer collaboration but not without it, and children taught with mind mapping or perspective-taking activities outperformed comparison children"
+description: "In single studies cited by a review, divergent thinking improved with peer collaboration but not without it, and children taught with mind mapping or perspective-taking activities outperformed comparison children"
 id: classroom-activities-interventions-improve-divergent-thinking
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 3
 ---
 
-# Classroom activities and targeted interventions—peer collaboration, mind mapping, storytelling, and perspective-taking—improve children's divergent thinking
+# In single studies cited by a review, divergent thinking improved with peer collaboration but not without it, and children taught with mind mapping or perspective-taking activities outperformed comparison children
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r?` · `q2`
@@ -36,7 +36,7 @@ sources:
 
 ## Subclaims
 `q2 i?` Spanish 9–10-year-olds given reading and writing tasks in classroom cooperation over 2 months improved divergent thinking, while those given the same tasks in a non-cooperative context did not improve. [→ Bruce S. Rawlings & Sarah J. Cutting 2024](#bruce-s-rawlings-sarah-j-cutting-2024)
-`q2 i?` A large-scale review identified pedagogical features enhancing children's creativity spanning the physical environment, pedagogical and psychosocial factors, and external partnerships. [→ Bruce S. Rawlings & Sarah J. Cutting 2024 (2)](#bruce-s-rawlings-sarah-j-cutting-2024-2)
+`q2 i?` A large-scale review identified pedagogical features that appear to enhance children's creativity, spanning the physical environment, pedagogical and psychosocial factors, and external partnerships. [→ Bruce S. Rawlings & Sarah J. Cutting 2024 (2)](#bruce-s-rawlings-sarah-j-cutting-2024-2)
 
 ## Evidence
 
@@ -46,7 +46,7 @@ Bruce S. Rawlings & Sarah J. Cutting. (2024). Linking Disparate Strands: A Criti
 
 `q2 · i?` · `causal · r?`
 
-The review reports a classroom study in which "reading and writing tasks in the context of classroom cooperation over 2 months" improved psychometrically measured divergent thinking, while a non-cooperative standard-curricula context did not.
+The review reports a classroom study in which "reading and writing tasks in the context of classroom cooperation over 2 months" improved psychometrically measured divergent thinking, while a non-cooperative standard-curricula context did not. It also cites one study each in which children who did mind mapping (10–11-year-olds) or a perspective-taking intervention (10–14-year-olds) did better on divergent thinking tests than comparison children; a storytelling intervention was followed by higher rated creativity in a storytelling task, not a divergent thinking test.
 
 > "Spanish 9–10-year-olds who were given reading and writing tasks in the context of classroom cooperation over 2 months showed an improvement in divergent thinking, as measured by psychometric testing."
 
@@ -67,7 +67,7 @@ The review cites a large-scale review identifying pedagogical features that "app
 - [Creativity](../learner-variables/creativity.md) — outcome: instruction changes it
 
 ## Related Claims
-- [High-quality pretend play is an important facilitator of perspective taking and later abstract thought](pretend-play-facilitates-perspective-taking-abstract-thought.md) — related
+- [A 2002 review concludes that high-quality pretend play probably supports perspective taking and later abstract thought, without an experiment showing that play causes them](pretend-play-facilitates-perspective-taking-abstract-thought.md) — related
 - [Collaborative Writing Improves Text Quality](collaborative-writing-improves-text-quality.md) — related
 - [Students exposed to robot storytelling report significantly higher enjoyment than students exposed to robot explanation in a 1-week classroom study](robot-storytelling-higher-enjoyment-than-explanation.md) — related
 - [Research-led creativity training for teachers enhances children's divergent thinking and moves teachers' conceptions closer to researchers' definitions](teacher-creativity-training-enhances-children-divergent-thinking.md) — a broader claim this one bears on

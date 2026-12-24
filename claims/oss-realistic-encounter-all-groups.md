@@ -50,5 +50,5 @@ Questionnaire survey in a simulated role play within a regular communication cou
 - [Free-text feedback: most students found the OSS realistic, while SPs mainly raised practical issues such as heat and clothing](oss-free-text-advantages-challenges.md) — related
 - [Teachers rated the physical strain of wearing the OSS significantly higher than standardised patients and students did](oss-physical-strain-teachers-higher.md) — related
 - [Students perceived the GPT-based virtual patient encounters as realistic and easy to converse with](ai-virtual-patient-perceived-realistic.md) — related
-- [Expert evaluation found the virtual patient realistic and immediate ACT feedback increased therapists' awareness of intervention choices](expert-evaluation-realism-and-feedback-awareness.md) — related
-- [Simulated encounters with older adults of different ages raise students' awareness of individualized needs, including the digital divide](sp-awareness-real-world-geriatric-challenges.md) — related
+- [Two psychologists rated an AI virtual patient as realistic and said its immediate ACT feedback made them more aware of their intervention choices](expert-evaluation-realism-and-feedback-awareness.md) — related
+- [Nursing students described greater awareness of older adults' individual needs, including the digital divide, after simulated encounters with patients of different ages](sp-awareness-real-world-geriatric-challenges.md) — related

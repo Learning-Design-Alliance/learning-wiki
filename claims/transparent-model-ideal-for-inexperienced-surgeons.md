@@ -47,7 +47,7 @@ Surgeon-feedback section reporting residents' qualitative assessments of the two
 ## Related Claims
 - [ENT residents rate the SAPIENS 3D-printed temporal bone models as closely resembling human temporal bone anatomy and dissection (Mowry scores 53.2 and 55.4 of 61)](sapiens-mowry-scores-closely-resemble-human-temporal-bone.md) — related
 - [Residents rate SAPIENS 3D-printed models as very similar to fresh-frozen human temporal bone across all surgical steps (4/5 and 4.2/5)](sapiens-similar-to-fresh-frozen-temporal-bone.md) — related
-- [Visuo-spatial ability impacts operative simulator performance in minimally invasive surgery, mainly in inexperienced novices](vsa-predicts-mis-simulator-performance-novices.md) — a broader claim this one bears on
+- [In a systematic review, visuo-spatial ability was related to performance on minimally invasive surgery simulators, mainly among inexperienced novices](vsa-predicts-mis-simulator-performance-novices.md) — a broader claim this one bears on
 - [Digital visualization of structures that are hard to see on body donors improved the quality of preparation in dissection courses](digital-visualization-improves-dissection-quality.md) — related
 - [Residents who did virtual temporal bone dissections reported improved learning of anatomy](virtual-temporal-bone-anatomy-learning.md) — related
 - [Virtual dissection showed tendential benefit on muscle listing and 2D/3D reporting of anatomical structures, but not on listing vessels, nerves and bones](virtual-dissection-2d-3d-reporting-tendential-benefit.md) — related

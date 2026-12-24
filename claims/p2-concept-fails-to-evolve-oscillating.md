@@ -47,7 +47,7 @@ DEAF analysis applied to a single question probing graphical interpretation of v
 ## Related Claims
 - [Global DEAF analysis of tutorial-based instruction reached maximum performance and homogeneity of approximately (0.75, 0.75) at the ninth application, coinciding with the exam date](deaf-global-maximum-075-at-exam-date.md) — a broader claim this one bears on
 - [A concept probing displacement from the velocity vs time graph showed full evolution to maximum but then regressed to earlier states, indicating no definitive learning](p3-full-evolution-then-regression.md) — related
-- [DEAF analysis of tutorial-based active instruction with 20 engineering students did not show the tutorial methodology as the most effective, falsifying the working hypothesis](tutorial-methodology-hypothesis-falsified-deaf.md) — related
+- [Twenty engineering students taught with tutorials for six weeks made only slight, fluctuating progress in interpreting motion graphs, short of the high, uniform performance the authors expected](tutorial-methodology-hypothesis-falsified-deaf.md) — related
 - [Performance curves across 10 consecutive test applications were generally flat, with scores improving slightly then decaying and oscillating between sessions](flat-performance-curves-ten-applications.md) — related
 - [ENEM 2012_Q60 shows completers still confuse position with velocity and struggle to represent motion graphically](enem-position-velocity-confusion-2012-q60.md) — related
 - [In one uncontrolled pre-post study, gain curves for learning about falling bodies through PI showed a more or less linear evolution over ten measurement points, without peaks, dips or interference usually reported](linear-learning-curve-no-peaks-pi.md) — related

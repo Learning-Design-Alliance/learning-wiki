@@ -1,15 +1,14 @@
 ---
 type: claim
-title: "A review chapter (Karpicke 2017) reports, second-hand, experiments in which retrieval practice produced more learning than concept mapping (Karpicke & Blunt 2011) and than imagery strategies such as the keyword mnemonic (Karpicke & Smith 2012)"
-description: "A review chapter (Karpicke 2017) reports, second-hand, experiments in which retrieval practice produced more learning than concept mapping (Karpicke & Blunt 2011) and than imagery strategies such as the keyword mnemonic (Karpicke & Smith 2012)"
+title: "Retrieval practice beat concept mapping and imagery strategies in experiments one review reports, but a pre-registered repeat found no difference from concept mapping once concept mappers had equal time to memorise"
+description: "Retrieval practice beat concept mapping and imagery strategies in experiments one review reports, but a pre-registered repeat found no difference from concept mapping once concept mappers had equal time to memorise"
 id: retrieval-practice-produces-more-learning-than-concept-mapping-and-imagery-elaboration
 status: review
 generated:
   by: claude/unspecified
-  at: 2026-09-24
+  at: 2026-12-24
 evidence_strength: weak
-newest_evidence: 2017
-source_checked: 2026-12-23
+newest_evidence: 2024
 sources:
   - id: karpicke-2017
     resource: "https://doi.org/10.1016/B978-0-12-809324-5.21055-9"
@@ -27,18 +26,38 @@ sources:
     i: "?"
     kind: review
     rigour: 3
+  - id: mayrhofer-et-al-2023
+    resource: "https://doi.org/10.3389/fpsyg.2023.1258359"
+    title: "Mayrhofer, R., Kuhbandner, C., & Frischholz, K. (2023). Re-examining the testing effect as a learning strategy: the advantage of retrieval practice over concept mapping as a methodological artifact. *Frontiers in Psychology, 14*, 1258359. [https://doi.org/10.3389/fpsyg.2023.1258359](https://doi.org/10.3389/fpsyg.2023.1258359)"
+    author: "Mayrhofer, R., Kuhbandner, C., & Frischholz, K."
+    q: 3
+    i: "?"
+    n: 230 participants, mostly young adults
+    kind: causal
+    rigour: 2
+  - id: jaeger-et-al-2024
+    resource: "https://doi.org/10.3758/s13421-024-01671-z"
+    title: "Jaeger, A., Martins, T. H. P. G., Rodrigues, J. P. P., Muniz, B. F. B., da Silveira Fonseca, A. L. S., & de Oliveira Gonçalves, A. (2024). The benefits of elaborative encoding over retrieval practice for associative learning. *Memory & Cognition, 53*(5), 1592–1607. [https://doi.org/10.3758/s13421-024-01671-z](https://doi.org/10.3758/s13421-024-01671-z)"
+    author: "Jaeger, A., Martins, T. H. P. G., Rodrigues, J. P. P., Muniz, B. F. B., da Silveira Fonseca, A. L. S., & de Oliveira Gonçalves, A."
+    q: 3
+    i: 3
+    n: 52 and 23 undergraduates in the two imagery experiments
+    kind: causal
+    rigour: 2
 ---
 
-# A review chapter (Karpicke 2017) reports, second-hand, experiments in which retrieval practice produced more learning than concept mapping (Karpicke & Blunt 2011) and than imagery strategies such as the keyword mnemonic (Karpicke & Smith 2012)
+# Retrieval practice beat concept mapping and imagery strategies in experiments one review reports, but a pre-registered repeat found no difference from concept mapping once concept mappers had equal time to memorise
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · review `r2`–`r3` · `q2`
-> **Currency** · newest study 2017 · checked against its sources 2026-12-23 (automated, 2 of 2 entries) · not reviewed by a person
+> **Evidence** · 3 studies (4 entries) · 2 causal `r2`, 1 review `r2`–`r3` · `q2`–`q3` · `i3` large
+> **Currency** · newest study 2024 · 2 of 4 entries checked against their sources (automated) · not reviewed by a person
 <!-- deprecated title (2026-10-05, overstated its evidence): Retrieval practice produces more learning than elaborative study techniques, including concept mapping and imagery-based strategies such as the keyword mnemonic -->
 
 ## Subclaims
 `q2 i?` The chapter reports, citing Karpicke and Blunt (2011), that retrieval practice consistently produced more learning than concept mapping on a short-answer test 1 week later with verbatim and inference questions. [→ Karpicke 2017](#karpicke-2017)
 `q2 i?` The chapter reports, citing Karpicke and Smith (2012), advantages of repeated retrieval practice over the keyword mnemonic and a mediator-generation strategy in vocabulary learning. [→ Karpicke 2017 (2)](#karpicke-2017-2)
+`q3 i?` In a pre-registered repeat with 230 participants, retrieval practice beat concept mapping on fact questions a week later only when concept mappers had no extra time to memorise; with that time added, the scores did not differ. [→ Mayrhofer et al. 2023](#mayrhofer-et-al-2023)
+`q3 i3` In two experiments with pairs of known words, imagining the pair in one scene matched a single round of retrieval without feedback for recognition after 24 hours and beat it for remembering the pairing (d = 0.89 and 0.47). [→ Jaeger et al. 2024](#jaeger-et-al-2024)
 
 ## Evidence
 
@@ -62,10 +81,33 @@ The chapter reports, second-hand, a series of vocabulary-learning experiments by
 
 > "In a series of experiments, Karpicke and Smith (2012) had students learn vocabulary words and showed advantages of repeated retrieval practice over elaborative imagery strategies, including the keyword mnemonic ( Atkinson, 1975) and a mediator-generation strategy ( Pyc and Rawson, 2010 )."
 
+### Mayrhofer et al. 2023
+
+Mayrhofer, R., Kuhbandner, C., & Frischholz, K. (2023). Re-examining the testing effect as a learning strategy: the advantage of retrieval practice over concept mapping as a methodological artifact. *Frontiers in Psychology, 14*, 1258359. [https://doi.org/10.3389/fpsyg.2023.1258359](https://doi.org/10.3389/fpsyg.2023.1258359)
+
+`q3 · pre-registered experiment` · `i? · no effect size reported` · `n=230 participants, mostly young adults` · `causal · r2`
+
+A pre-registered experiment with 230 participants repeated the Karpicke and Blunt (2011) comparison and added two concept-mapping conditions. All studied a 277-word science text for 30 minutes in total and were tested one week later. On 14 questions about stated facts, retrieval practice that included a second period of memorising beat concept mapping without one (0.73 against 0.59, p < 0.001). When the concept mappers also had 5 minutes to memorise their maps, the scores did not differ (0.73 against 0.70, p = 0.854). On the two inference questions the retrieval group scored lower than the three mapping groups taken together (0.71 against 0.78, d = 0.36), a result the authors treat as tentative because there were so few questions.
+
+> "However, performance did not differ (p = 0.854) between the RP + AM + AI condition and the CM + AM + AI condition (MCM + AM + AI = 0.70, SD = 0.16)"
+
+### Jaeger et al. 2024
+
+Jaeger, A., Martins, T. H. P. G., Rodrigues, J. P. P., Muniz, B. F. B., da Silveira Fonseca, A. L. S., & de Oliveira Gonçalves, A. (2024). The benefits of elaborative encoding over retrieval practice for associative learning. *Memory & Cognition, 53*(5), 1592–1607. [https://doi.org/10.3758/s13421-024-01671-z](https://doi.org/10.3758/s13421-024-01671-z)
+
+`q3 · within-subject experiments` · `i3 · large effect in favour of imagery, d = 0.89 on associative memory in Experiment 1` · `n=52 and 23 undergraduates in the two imagery experiments` · `causal · r2`
+
+Two experiments (52 and 23 Brazilian undergraduates) compared one round of retrieval practice without feedback with one round of imagining the two words of a pair interacting in a scene. After 24 hours, the two did not differ in recognising the words (p = 0.905 and p = 0.572). Imagery was better for remembering which words went together (d = 0.89 and d = 0.47). This differs from the review's experiments, which used repeated retrieval of foreign vocabulary: here the words were known, retrieval happened once, and the test was recognition a day later.
+
+> "Unexpectedly, however, the imagery task yielded a significantly greater associative memory performance than retrieval practice, p < 0.001, d = 0.89."
+
 ## Discussion
+
 Problems in the article itself, found on checking this page against it: src_001.txt is cut off at about 120,000 characters, partway through section 2.27.6.2, so the sections behind classroom-quizzing-improves-exam-performance-across-grades-and-content, students-report-classroom-retrieval-practice-helps-learning-and-reduces-exam-nervousness, whether-element-interactivity-limits-retrieval-practice-effects-is-contested and two entries of retrieval-practice-benefits-extend-to-nonverbal-spatial-and-differently-structured-text-materials could not be read; those were checked only against the sentences the pages quote.
 
 Both entries are one review chapter's summaries of its author's own earlier experiments, so the page's evidence is second-hand: no sample size, design detail or effect size for Karpicke and Blunt (2011) or Karpicke and Smith (2012) is recorded. Adding those primary articles, and later studies that compared retrieval with concept mapping under other conditions (the chapter itself points to Lechuga et al. 2015), would let the claim be coded on its own evidence. Whether concept mapping helps on its own is a separate question; see [concept mapping](concept-mapping-improves-learning.md).
+
+The added studies do not simply confirm the review. Mayrhofer et al. (2023) reproduced the advantage over concept mapping with the original procedure, then lost it when concept mappers were also given time to memorise, so the earlier comparison mixed retrieval with extra study. Jaeger et al. (2024) found imagery better than retrieval for word pairings, but with one retrieval, no feedback and a recognition test after a day, which is not the repeated vocabulary retrieval the review describes. A result of no reliable difference is not proof that the strategies are equal. Other studies on this question were found but could not be read in full, so they are not weighed here: Lechuga et al. (2015); Camerer et al. (2018); Gonçalves et al. (2025); Lenski et al. (2024).
 
 ## Related Claims
 

@@ -47,4 +47,4 @@ Randomized trial with 75 Public Health professors assigned to a training video o
 ## Related Claims
 - [A brief training video increases inter-rater reliability of grant reviewers' scale selections for both novice and experienced reviewers](training-video-increases-inter-rater-reliability.md) — related
 - [Trained reviewers spend more time reading the grant review criteria than untrained reviewers](training-video-increases-criteria-reading-time.md) — related
-- [Randomized cadaveric study: mentored cadaver practice after lecture and video doubles accurate subacromial injection rate versus lecture and video alone](cadaver-practice-improves-sai-accuracy.md) — related
+- [Randomised cadaveric study: ten minutes of mentored cadaver practice after a lecture and video gave more accurate subacromial injections (8 of 12) than the lecture and video alone (3 of 12)](cadaver-practice-improves-sai-accuracy.md) — related

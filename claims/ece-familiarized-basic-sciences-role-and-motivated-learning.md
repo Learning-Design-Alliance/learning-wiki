@@ -67,4 +67,4 @@ Same post-intervention survey cohort, rated on the Mirzazadeh et al. five-point 
 ## Related Claims
 - [Students perceive that early clinical exposure improves problem-solving and confidence, and many redefine their understanding of professionalism](ece-perceived-problem-solving-professionalism-confidence.md) — related
 - [In three studies from Indian medical schools, most medical students reported that early clinical exposure improved their communication skills](ece-improves-communication-skills-perceptions.md) — related
-- [Early clinical exposure increases medical knowledge test scores and motivates learning](ece-improves-knowledge-motivation.md) — a broader claim this one bears on
+- [Medical students' knowledge test scores were higher after early clinical exposure than before it in one study, and students in several studies said it motivated their learning](ece-improves-knowledge-motivation.md) — a broader claim this one bears on

@@ -17,7 +17,7 @@ sources:
 # Integrated assessment sequence alternating curriculum-based instruction, dynamic practice sessions, and CRA-based assessments across a semester
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The study's treatment followed a 14-week integrated sequence printed in Table 1, moving from a pre-CRA through intervening curriculum-based instruction, dynamic practice sessions, CRA-based DSAs, and a post-CRA revised to include the common-error DRA. This pattern embeds dynamic assessment inside a standard course calendar rather than treating assessment as a separate end-of-course event.
@@ -38,7 +38,7 @@ The study's treatment followed a 14-week integrated sequence printed in Table 1,
 
 ### Claims
 
-- [Integrating dynamic speaking assessments with standardized criterion-referenced assessments significantly improves post-test performance](../claims/integrated-dynamic-standardized-assessment-improves-post-cra.md) [+W]
+- [A class given dynamic speaking assessments built on the content of a criterion-referenced test scored higher on that test than the previous year's class](../claims/integrated-dynamic-standardized-assessment-improves-post-cra.md) [+W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: VR training reduced camera path length in inexperienced surgeons, a statistically significant improvement over untrained controls (p = 0.02)
-description: VR training reduced camera path length in inexperienced surgeons, a statistically significant improvement over untrained controls (p = 0.02)
+title: "VR training reduced camera path length on a VR simulator test in inexperienced surgeons, a statistically significant improvement over untrained controls (p = 0.02)"
+description: "VR training reduced camera path length on a VR simulator test in inexperienced surgeons, a statistically significant improvement over untrained controls (p = 0.02)"
 id: vr-training-reduces-camera-path-length
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# VR training reduced camera path length in inexperienced surgeons, a statistically significant improvement over untrained controls (p = 0.02)
+# VR training reduced camera path length on a VR simulator test in inexperienced surgeons, a statistically significant improvement over untrained controls (p = 0.02)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
@@ -46,6 +46,6 @@ In the same randomized trial, distance travelled by the camera during the standa
 
 ## Related Claims
 - [After VR training, improvements in number of collisions (p = 0.07) and probe path length were not statistically significant versus untrained controls](vr-training-collision-and-probe-improvements-nonsignificant.md) — related
-- [A 5-hour VR arthroscopy training program reduced standard-test completion time in inexperienced surgeons compared with untrained controls (p = 0.03)](vr-training-reduces-arthroscopy-task-time.md) — related
-- [VR training reduced depth of collisions with surrounding tissue in inexperienced surgeons relative to untrained controls (p = 0.02)](vr-training-reduces-collision-depth.md) — related
+- [A 5-hour VR arthroscopy training program reduced completion time on a VR simulator test in inexperienced surgeons compared with untrained controls (p = 0.03)](vr-training-reduces-arthroscopy-task-time.md) — related
+- [VR training reduced depth of collisions with surrounding tissue on a VR simulator test in inexperienced surgeons relative to untrained controls (p = 0.02)](vr-training-reduces-collision-depth.md) — related
 - [Non-dominant camera path length differs significantly across experience groups, with novices travelling furthest](nd-camera-path-length-group-difference.md) — related

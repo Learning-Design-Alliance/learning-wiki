@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Secret objectives bridge inquiry-style laboratories and problem-based learning by letting students create the problem themselves
-description: Secret objectives bridge inquiry-style laboratories and problem-based learning by letting students create the problem themselves
+title: "Leaving unexplained discrepancies in lab experiments for students to find (\"secret objectives\") is proposed as a bridge between inquiry labs and problem-based learning, because students then create the problem themselves"
+description: "Leaving unexplained discrepancies in lab experiments for students to find (\"secret objectives\") is proposed as a bridge between inquiry labs and problem-based learning, because students then create the problem themselves"
 id: secret-objectives-bridge-pbl-inquiry
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 1
 ---
 
-# Secret objectives bridge inquiry-style laboratories and problem-based learning by letting students create the problem themselves
+# Leaving unexplained discrepancies in lab experiments for students to find ("secret objectives") is proposed as a bridge between inquiry labs and problem-based learning, because students then create the problem themselves
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r1` · `q1`
 > **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q1 i?` When students find a secret objective, they have created the problem that could serve as the starting point for a traditional problem-based learning activity, allowing PBL to be facilitated within laboratory courses without disturbing lecture courses. [→ Paul A. Bartlett 2019](#paul-a-bartlett-2019)
+`q1 i?` The authors argue that when students find a secret objective, an inconsistency between the experiment and the information they were given, they have created the problem that could start a problem-based learning (PBL) activity, so PBL could be brought into laboratory courses without disturbing lecture courses. [→ Paul A. Bartlett 2019](#paul-a-bartlett-2019)
 
 ## Evidence
 

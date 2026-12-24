@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Treatment intensity moderated child performance: ADR in only one setting promoted higher achievement in language while ADR in both settings promoted higher achievement in early literacy"
-description: "Treatment intensity moderated child performance: ADR in only one setting promoted higher achievement in language while ADR in both settings promoted higher achievement in early literacy"
+title: "Adapted dialogic reading in one setting (home only or whole class only) went with higher expressive language scores, while reading in both settings went with higher print awareness but not higher phonological awareness"
+description: "Adapted dialogic reading in one setting (home only or whole class only) went with higher expressive language scores, while reading in both settings went with higher print awareness but not higher phonological awareness"
 id: adr-treatment-intensity-moderates-language-literacy-outcomes
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-12-02
 evidence_strength: moderate
 newest_evidence: 2016
-source_checked: 2026-12-10
 sources:
   - id: cevriye-ergül-2016
     resource: "https://doi.org/10.11114/jets.v4i7.1565"
@@ -21,15 +20,15 @@ sources:
     rigour: "?"
 ---
 
-# Treatment intensity moderated child performance: ADR in only one setting promoted higher achievement in language while ADR in both settings promoted higher achievement in early literacy
+# Adapted dialogic reading in one setting (home only or whole class only) went with higher expressive language scores, while reading in both settings went with higher print awareness but not higher phonological awareness
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r?` · `q2`
-> **Currency** · newest study 2016 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` ADR implemented in only one setting (either at home or in the classroom) promoted higher achievement in language. [→ Cevriye Ergül 2016](#cevriye-ergul-2016)
-`q2 i?` ADR implemented in both settings promoted higher achievement in early literacy. [→ Cevriye Ergül 2016](#cevriye-ergul-2016)
+`q2 i?` Children who had ADR only at home or only as whole-class reading scored higher on one expressive language test (TELD) than the other three ADR groups; the groups did not differ on TELD receptive language. [→ Cevriye Ergül 2016](#cevriye-ergul-2016)
+`q2 i?` The two groups with ADR at home and in the classroom scored higher on print awareness than the home-only group and the group with whole-class plus small-group reading, but one of them scored lower than every other ADR group on phonological awareness. [→ Cevriye Ergül 2016](#cevriye-ergul-2016)
 
 ## Evidence
 
@@ -39,7 +38,7 @@ Cevriye Ergül, Gözde Akoğlu, Ayse D. Sarıca, Gökçe Karaman, Mümin Tufan, 
 
 `q2 · i?` · `causal · r?`
 
-Same quasi-experimental study across six treatment conditions in six schools. The abstract reports 'ADR implemented in only one setting' promoted higher achievement in language 'while ADR implemented in both settings promoted higher achievement in early literacy'; no effect sizes or test statistics are printed for this pattern.
+Quasi-experimental study of 112 kindergarteners in six schools, with one class for each of five ADR conditions and a control, so condition cannot be separated from teacher. The abstract reports 'ADR implemented in only one setting' promoted higher achievement in language 'while ADR implemented in both settings promoted higher achievement in early literacy'. The tables support this only in part: the home-only and whole-class-only groups led on TELD expressive language (F = 4.09, ω² = .09 across all six groups), but the classroom group with added small-group reading was mostly no better than the control group; the both-settings groups led on print awareness (F = 2.80, partial η² = .09 across all groups), but one of them had the lowest phonological awareness score of the ADR groups.
 
 > "ADR implemented in only one setting (either at home or in the classroom) promoted higher achievement in language while ADR implemented in both settings promoted higher achievement in early literacy."
 

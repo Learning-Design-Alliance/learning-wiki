@@ -46,4 +46,4 @@ Qualitative classroom observations and teacher interviews across intervention cl
 
 ## Related Claims
 - [Student interview themes indicated the HGCs were fun, easy to use, novel, challenging, provided choice and allowed students to develop strategies and self-regulate their efforts](student-interview-themes-hgc-engagement.md) — related
-- [Daily 20-minute use of Nintendo DS handheld game consoles with Dr Kawashima's Brain Training produced significantly greater improvement in mental-maths automaticity than traditional classroom instruction over a 10-week term](hgc-brain-training-improves-mental-maths-automaticity.md) — related
+- [Classes using Dr Kawashima's Brain Training on Nintendo DS consoles for 20 minutes a day gained more in mental-maths speed and accuracy over a 10-week term than classes taught by traditional methods](hgc-brain-training-improves-mental-maths-automaticity.md) — related

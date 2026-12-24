@@ -26,7 +26,7 @@ The Responsible-DKT approach is organized as a reusable four-stage pipeline: raw
 - [Responsible-DKT outperforms a neural-symbolic baseline without knowledge injection and a fully data-driven PyTorch DKT in predictive accuracy across training ratios and sequence lengths](../claims/responsible-dkt-outperforms-baselines-predictive-accuracy.md) [+W]
 - [The neural-symbolic architecture enables empirical evaluation of embedded pedagogical rules, showing that repeated-incorrect (non-mastery) patterns play a stronger role in prediction updates](../claims/non-mastery-rules-stronger-prediction-role.md) [+W]
 - [Symbolic knowledge injection improves temporal reliability of predictions, yielding lower early- and mid-sequence errors and the lowest prediction inconsistency rates across sequence lengths](../claims/responsible-dkt-temporal-reliability.md) [+W]
-- [Failing to sort student attempt sequences by ServerTimestamp violates temporal causality and can systematically overestimate PKT model performance](../claims/pkt-temporal-causality-violation-inflates-performance.md) [+W]
+- [Failing to sort student attempts by ServerTimestamp lets a programming knowledge tracing model see future attempts, though correcting the order changed measured performance inconsistently](../claims/pkt-temporal-causality-violation-inflates-performance.md) [+W]
 
 ## Related Research Methods
 -

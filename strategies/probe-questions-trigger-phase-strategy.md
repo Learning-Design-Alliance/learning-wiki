@@ -41,7 +41,7 @@ Teachers pose open-ended probe questions during or after free exploration to foc
 ## Claims
 
 - [Inquiry-based science activities increased spontaneous exploratory play in preschoolers relative to controls](../claims/inquiry-based-science-increases-preschool-exploratory-play.md) [+W]
-- [An inquiry-based programme increased children's observed informative explorations targeting specific variables, compared with two control classrooms whose allocation is not described as random](../claims/inquiry-programme-increases-informative-explorations-cvs.md) [+W]
+- [Children in two classrooms given an inquiry-based science programme made more informative explorations of specific variables after it, while those of children in two control classrooms declined](../claims/inquiry-programme-increases-informative-explorations-cvs.md) [+W]
 - [Percentage of uninformative explorations decreased in experimental but not control children](../claims/inquiry-preschool-science-uninformative-decrease.md) [+W]
 
 ## Related Patterns

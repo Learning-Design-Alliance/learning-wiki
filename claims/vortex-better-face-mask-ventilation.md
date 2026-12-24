@@ -48,5 +48,5 @@ Randomized controlled simulation study; successful face-mask ventilation was rec
 - [Vortex-trained students achieved a better composite airway management outcome score (56.3% vs 27.1% rated AMOS=2, P=0.002)](vortex-better-amos-composite-score.md) — related
 - [The Vortex group's improvement was not universal across all measurements: both groups performed cricothyrotomy too early, traumatic intubation persisted in the Vortex group, and face-mask ventilation difficulties appeared in both groups](vortex-improvement-not-universal.md) — related
 - [Vortex-trained students showed reduced prolonged apnea episodes compared with controls (47.9% vs 81.3%, P=0.0009)](vortex-reduced-prolonged-apnea.md) — related
-- [Real-time feedback training does not improve ventilation quality; both groups fail the 500–600 mL tidal volume target](real-time-feedback-no-ventilation-improvement.md) — related
+- [Ventilation quality did not differ between medical students with and without real-time CPR feedback, and both groups fell well short of the 500–600 mL tidal volume target](real-time-feedback-no-ventilation-improvement.md) — related
 - [Vortex-trained students achieved a better overall patient outcome (41.7% vs 10.4%, P=0.0005)](vortex-better-patient-outcome.md) — related

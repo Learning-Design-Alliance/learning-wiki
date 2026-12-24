@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Gesture instructions hindered specific recall for participants with lower propensity to gesture (Study 2)
-description: Gesture instructions hindered specific recall for participants with lower propensity to gesture (Study 2)
+title: "Gesture instructions hindered specific recall of narratives for participants with low or average propensity to gesture, but not for those with high propensity (Study 2)"
+description: "Gesture instructions hindered specific recall of narratives for participants with low or average propensity to gesture, but not for those with high propensity (Study 2)"
 id: gesture-instruction-hinders-low-propensity-gesturers
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Gesture instructions hindered specific recall for participants with lower propensity to gesture (Study 2)
+# Gesture instructions hindered specific recall of narratives for participants with low or average propensity to gesture, but not for those with high propensity (Study 2)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` In Study 2, the interaction between gesture condition and propensity to gesture was significant, with instructed gesturing harming recall for participants one SD below the mean in propensity to gesture. [→ Thakore 2024](#thakore-2024)
+`q3 i?` In Study 2, the interaction between gesture condition and propensity to gesture was significant, with instructed gesturing lowering specific recall for participants at the mean or one SD below it in propensity to gesture, and no difference one SD above the mean. [→ Thakore 2024](#thakore-2024)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Thakore, K., Das, T., Jahan, S., & Sweller, N. (2024). From Hands to Mind: How G
 
 `q3 · i?` · `causal · r2`
 
-Face-to-face experiment with 98 participants who first retold a cartoon to measure naturalistic propensity to gesture, then read narratives aloud. The mixed model showed "the interaction between gesture condition and propensity to gesture was significant χ2(1) = 6.89, p = 0.008"; the simple-effect sentence is truncated in the supplied text.
+Face-to-face experiment with 98 participants who first retold a cartoon to measure naturalistic propensity to gesture, then read narratives aloud. The mixed model showed "the interaction between gesture condition and propensity to gesture was significant χ2(1) = 6.89, p = 0.008". The spontaneous group recalled more at one SD below the mean, χ2(1) = 16.57, p < 0.001, and at the mean, χ2(1) = 9.47, p = 0.002, but not at one SD above it, χ2(1) = 0.20, p = 0.654.
 
 > "The interaction between gesture condition and propensity to gesture was significant χ2(1) = 6.89, p = 0.008 (see Fig. 3)."
 

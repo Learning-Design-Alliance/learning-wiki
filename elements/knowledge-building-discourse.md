@@ -13,7 +13,7 @@ generated:
 # Knowledge-Building Discourse
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 21 claims (15 for, 3 mixed, 3 against) · 24 studies (8 causal, 4 quant-synthesis, 4 associational, 3 qualitative, 2 review, 2 theoretical, 1 design), `q1`–`q4` · 5 of 24 report an effect size · 18 claims rest on one study
+> **Evidence** · 21 claims (15 for, 3 mixed, 3 against) · 25 studies (9 causal, 4 quant-synthesis, 4 associational, 3 qualitative, 2 review, 2 theoretical, 1 design), `q1`–`q4` · 5 of 25 report an effect size · 17 claims rest on one study
 
 ## Description
 Knowledge-building discourse is structured, sustained discussion in which learners collectively work to improve ideas rather than merely exchange opinions. Talk is treated as a medium for advancing community understanding — questioning, elaborating, and revising explanations — in the tradition of Scardamalia and Bereiter's knowledge-building pedagogy.
@@ -61,7 +61,7 @@ Structured discourse deepens conceptual understanding because articulating and d
 - [Knowledge-sharing discourse was the most common mode in KF discussions, while knowledge-building discourse was comparatively rare](../claims/knowledge-sharing-most-common-knowledge-building-rare.md) [-W]
 - [Students whose beliefs aligned with knowledge building showed more productive participation patterns on Knowledge Forum](../claims/kb-aligned-beliefs-productive-participation.md) [+W]
 - [A promising-ideas tool enabled children of about 8 years old to identify, communicate, respond to and build upon promising ideas in knowledge-building discourse](../claims/promising-ideas-tool-young-children.md) [+W]
-- [The intervention increased students' elaborated explanations and cumulative and exploratory talk](../claims/qt-increases-explanations-cumulative-exploratory-talk.md) [+W]
+- [After a year of a Quality Talk-based literary programme, primary students gave more elaborated explanations and engaged in more cumulative and exploratory talk than students in business-as-usual classes](../claims/qt-increases-explanations-cumulative-exploratory-talk.md) [+W]
 - [Group meta-discourse in Knowledge Forum is associated with higher individual learning among university students](../claims/meta-discourse-groups-higher-individual-learning.md) [+W]
 - [Cross-class super notes in Knowledge Forum prompt rise-above syntheses and serve as an epistemic ladder supporting deeper understanding](../claims/super-notes-epistemic-ladder-cross-class-knowledge-building.md) [+W]
 - [The more skilled adult partners displayed skilled counterargument, evidence use, frequent questioning, and meta-talk about the discourse](../claims/skilled-partner-discourse-moves.md) [+W]

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Threshold-setting methods are compared using reading scores from over 728,923 students on a computer-adaptive test of nearly 12,000 items
-description: Threshold-setting methods are compared using reading scores from over 728,923 students on a computer-adaptive test of nearly 12,000 items
+title: "On a large computer-adaptive reading test, response-time methods for flagging low effort disagreed: the cumulative-proportion method often set no threshold, while the 30% normative and mixture methods flagged many responses that were correct well above chance"
+description: "On a large computer-adaptive reading test, response-time methods for flagging low effort disagreed: the cumulative-proportion method often set no threshold, while the 30% normative and mixture methods flagged many responses that were correct well above chance"
 id: large-scale-cat-threshold-method-comparison
 status: review
 generated:
@@ -21,14 +21,14 @@ sources:
     rigour: "?"
 ---
 
-# Threshold-setting methods are compared using reading scores from over 728,923 students on a computer-adaptive test of nearly 12,000 items
+# On a large computer-adaptive reading test, response-time methods for flagging low effort disagreed: the cumulative-proportion method often set no threshold, while the 30% normative and mixture methods flagged many responses that were correct well above chance
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r?` · `q2`
 > **Currency** · newest study 2021 · checked against its sources 2026-10-20 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` The study compares response time threshold-setting methods using reading test scores from over 728,923 3rd–8th-grade students in 2,056 schools taking a CAT of nearly 12,000 items. [→ James Soland 2021](#james-soland-2021)
+`q2 i?` For 7,826 items, normative thresholds could always be set, while the cumulative-proportion method set them for 5,987; responses flagged by the cumulative-proportion and 10% normative methods were correct at about the chance rate (25%), but those flagged by the 30% normative and mixture methods were correct about 45% of the time. [→ James Soland 2021](#james-soland-2021)
 
 ## Evidence
 
@@ -38,7 +38,7 @@ James Soland, Megan Kuhfeld, Joseph Rios. (2021). Comparing different response t
 
 `q2 · i?` · `associational · r?`
 
-Large-scale observational comparison described in the abstract: reading test scores from "over 728,923 3rd–8th-grade students in 2,056 schools" on a CAT with nearly 12,000 items were used to compare threshold-setting methods. No results are printed in the supplied text.
+Four thresholds were compared on the same item responses from 728,923 students in grades 3–8 in 2,056 schools, using the 7,826 items with 100 or more responses. The mixture method set thresholds for 7,597 items, but 13.3% of them were above 100 seconds. Methods often disagreed about which responses showed low effort: the mixture and 30% normative methods flagged many more than the cumulative-proportion method.
 
 > "we use reading test scores from over 728,923 3rd–8th-grade students in 2,056 schools across the United States taking a CAT consisting of nearly 12,000 items to compare threshold-setting methods."
 

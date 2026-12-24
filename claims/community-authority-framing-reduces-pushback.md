@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Framing EDI activities as coming from the broader physics community reduces student pushback
-description: Framing EDI activities as coming from the broader physics community reduces student pushback
+title: "An instructor reports less student pushback after framing EDI activities as coming from the broader physics community"
+description: "An instructor reports less student pushback after framing EDI activities as coming from the broader physics community"
 id: community-authority-framing-reduces-pushback
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Framing EDI activities as coming from the broader physics community reduces student pushback
+# An instructor reports less student pushback after framing EDI activities as coming from the broader physics community
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q1`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q1 i?` Motivating EDI discussions using the broader physics community as the authority, rather than the instructor, increased student buy-in and reduced pushback at Carleton. [→ Martha-Elizabeth Baylor 2022](#martha-elizabeth-baylor-2022)
+`q1 i?` At Carleton, the instructor reported more student buy-in and less pushback once EDI discussions were motivated by what the broader physics community cares about rather than by the instructor. [→ Martha-Elizabeth Baylor 2022](#martha-elizabeth-baylor-2022)
 
 ## Evidence
 

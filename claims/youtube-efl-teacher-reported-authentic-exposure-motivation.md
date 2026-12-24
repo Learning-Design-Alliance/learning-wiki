@@ -46,6 +46,6 @@ Qualitative component based on interviews with 10 EFL teachers who incorporated 
 
 ## Related Claims
 - [The article's discussion reports an improvement of at least 60% in usage of new words and 50% in listening skills](youtube-efl-discussion-reported-60-vocab-50-listening-gains.md) — related
-- [Integrating YouTube videos into EFL instruction produced significantly higher post-test content learning than lecture-based instruction](youtube-integration-higher-efl-posttest-scores.md) — related
+- [EFL student teachers taught a course with YouTube videos, discussion and slides scored higher on a content test than a group taught by lecture](youtube-integration-higher-efl-posttest-scores.md) — related
 - [Teachers believe varied teaching methods and authentic materials increase their desire to teach listening comprehension](varied-methods-authentic-materials-boost-teacher-motivation.md) — related
 - [Saudi female EFL students perceived captioned films as practical vocabulary-learning tools providing authentic language exposure and motivation](students-perceive-films-practical-authentic-motivating.md) — related

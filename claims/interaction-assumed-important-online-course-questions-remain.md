@@ -37,7 +37,7 @@ Picciano, A. G. (2002). Beyond Student Perceptions: Issues of Interaction, Prese
 
 `q1 · i?` · `associational · r?`
 
-The article's framing statement about the state of the research literature: it reports that the literature "supports the assumption that interaction is important for a successful course" while open questions remain. No effect sizes or studies are quantified in the available text.
+The article's framing statement about the state of the research literature: it reports that the literature "supports the assumption that interaction is important for a successful course" while open questions remain. In the article's own course of 23 graduate students, perceived interaction correlated with perceived learning (.6732), but the number of discussion postings was not significantly correlated with exam scores (.1318) or written assignment scores (.4577); the third of students who posted most did score higher on the written assignment (81.1 versus 63.7 and 64.4).
 
 > "The research literature on Web-based learning supports the assumption that interaction is important for a successful course, yet questions exist regarding the nature and extent of the interaction and its effects on student performance."
 
@@ -45,4 +45,4 @@ The article's framing statement about the state of the research literature: it r
 
 
 ## Related Claims
-- [Coaching is more effective when it is job-embedded with frequent face-to-face interaction between coach and teacher](job-embedded-coaching-active-learning.md) — related
+- [Coached teachers rated one-to-one meetings and classroom visits as among their most valuable interactions with a coach, and more often than non-coached peers said they had time to try and evaluate new ideas](job-embedded-coaching-active-learning.md) — related

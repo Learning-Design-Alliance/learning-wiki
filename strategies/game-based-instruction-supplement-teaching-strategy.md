@@ -39,9 +39,9 @@ The authors conclude that converting textbook content into images and simulation
 
 ## Claims
 
-- [Scenario simulation game-based instruction produced significantly greater improvement in carbon footprint knowledge than e-textbook instruction in fifth graders](../claims/game-based-instruction-beats-etextbook-science-outcomes.md) [+W]
+- [A fifth-grade class taught with a scenario simulation game gained more carbon footprint knowledge than a similar class using an e-textbook](../claims/game-based-instruction-beats-etextbook-science-outcomes.md) [+W]
 - [Gender had no significant effect on learning outcomes under game-based instruction after adjusting for prior knowledge](../claims/gender-no-significant-effect-game-based-outcomes.md) [+W]
-- [Low-scoring students (pre-test 60–79) improved more than average/high-scoring students under game-based instruction](../claims/low-score-group-gains-game-based-instruction.md) [+W]
+- [Low-scoring students (pre-test 60–79) gained more points than higher-scoring students under game-based instruction, and to a smaller extent under an e-textbook](../claims/low-score-group-gains-game-based-instruction.md) [+W]
 - [In the e-textbook control group, neither gender showed a significant pre-to-post improvement and post-test scores did not differ by gender](../claims/etextbook-gender-differences-non-significant.md) [~W]
 - [In the e-textbook control group, the low-score subgroup improved significantly while the average/high-score subgroup did not](../claims/etextbook-low-score-subgroup-significant-gain.md) [+W]
 

@@ -70,4 +70,4 @@ The same ANOVA showed a significant main effect of Test Block, which the article
 - [Early offline gain after interleaved practice is reduced by ctDCS: IP-Sham improves from final training block to the 5-min test while IP-ctDCS remains stable](ctdcs-reduces-early-offline-gain.md) — reports the opposite
 - [Cathodal tDCS to M1 during interleaved practice weakens encoding, producing poorer performance across training and at all retention tests](ctdcs-m1-impairs-encoding-during-ip.md) — related
 - [Consolidation trajectories differ by schedule: IP-Sham is stable over 6 h then improves after sleep, while RP-Sham forgets in the first 6 h](ip-stable-then-sleep-gain-rp-forgets.md) — related
-- [Stimulation at PMd during repetitive practice fails to induce the early (6-h) time-dependent consolidation typical of interleaved practice](pmd-tdcs-no-early-6h-consolidation.md) — related
+- [Stimulation at PMd during repetitive practice of motor sequences did not produce the 6-hour improvement seen after interleaved practice](pmd-tdcs-no-early-6h-consolidation.md) — related

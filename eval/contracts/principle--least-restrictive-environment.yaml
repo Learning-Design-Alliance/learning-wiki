@@ -371,7 +371,7 @@ actions:
       quote: Keep out-of-district and residential placements for last.
     evidence:
     - claim: progressive-inclusion-limited-out-of-district-placements
-      marker: +M
+      marker: +W
       anchor: Default design, while the relationship is untested
       contrast: descriptive
       scope:

@@ -69,7 +69,7 @@ Two-way ANOVA on pre-post learning gains in the same 49-student classroom study.
 - [Prior Knowledge](../learner-variables/prior-knowledge.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
-- [Agent-condition learning gains trended higher (marginal), with Agent LPK students gaining significantly more than Non-Agent HPK students](agent-condition-learning-gains-trend-lpk.md) — related
+- [Motivational pedagogical agents did not significantly raise learning gains in an adaptive algebra system (p = .064), and students with low prior knowledge gained more than those with high prior knowledge](agent-condition-learning-gains-trend-lpk.md) — related
 - [Motivational pedagogical agents did not significantly improve posttest scores or error rates in an adaptive algebra system after controlling for pretest](motivational-pa-null-conceptual-gains.md) — related
 - [High- and low-prior-knowledge learners differ significantly on an algebra posttest and on intrinsic and germane cognitive load, but not on extraneous load](high-and-low-prior-knowledge-learners-differ-in-posttest-intrinsic-and-germane-load.md) — a broader claim this one bears on
 - [Propositional knowledge showed a prior knowledge main effect but no instructional method × prior knowledge interaction](no-expertise-reversal-propositional-knowledge.md) — related

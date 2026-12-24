@@ -47,7 +47,7 @@ Quasi-experiment with 565 undergraduate chemistry students nested in lab section
 
 ## Related Claims
 - [The framing-prompt effect on transfer gains was marginally significant only among students with low spatial skills](framing-effect-limited-to-low-spatial-skills.md) — related
-- [Instructors preferred the drawing-focused framing practice that was less effective than the control condition](instructors-prefer-less-effective-draw-framing.md) — possibly the same claim (merge candidate)
+- [Four teaching assistants interviewed all recommended that students draw molecules on paper, although the drawing-focused prompt had yielded lower transfer gains than the control condition](instructors-prefer-less-effective-draw-framing.md) — possibly the same claim (merge candidate)
 - [Relatively slight differences in framing prompts drastically changed the technology's effectiveness, with the same technology used in both experimental conditions](slight-framing-differences-drastic-effects.md) — possibly the same claim (merge candidate)
 - [Model-focused prompts reduced model-errors and drawing-focused prompts reduced draw-errors, with effects significant only for students with low spatial skills](framing-prompts-reduce-matching-error-types.md) — related
 - [Framing prompts showed no effect on reproduction of chemistry knowledge](no-framing-effect-reproduction-test.md) — related

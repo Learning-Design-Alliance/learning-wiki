@@ -47,7 +47,7 @@ Child focus groups and teacher interviews across the five case study schools, th
 
 ## Related Claims
 - Children, teachers and senior leaders were generally aligned in their perspectives on Passport, with greater divergence within each group than between groups — related
-- [Students report peer support and distraction as effective coping, rarely self-regulation or professional help-seeking](students-prefer-peer-support-diversion-over-professional-help.md) — related
+- [Asked what helps in distress, vocational students most often named emotional support and distraction; 12.7% of answers named professional help and 5.3% self-regulation](students-prefer-peer-support-diversion-over-professional-help.md) — related
 - [Some children became upset during Passport discussions of grief and loss, and how teachers managed that upset shaped children's experience of the content](passport-grief-content-upset-teacher-management.md) — related
 - [Teachers reported delivering Passport with high fidelity while simultaneously making adaptations to lesson content, timings and activities](passport-teachers-high-fidelity-with-adaptations.md) — related
 - [Several teachers and senior leaders were open to continuing Passport, but staff generally wanted a more immersed, integrated version rather than a standalone fixed-term intervention](passport-sustainability-openness-embedded-preference.md) — related

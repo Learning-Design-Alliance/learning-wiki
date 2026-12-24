@@ -46,5 +46,5 @@ The article's literature review of existing assessments (e.g., Kuo et al., PSRUS
 
 ## Related Claims
 - [Students in an upper-division physics lab engage in meaningful modeling of measurement tools, not just knob-turning](students-meaningfully-model-measurement-tools.md) — related
-- [Instructors of optics and electronics labs, mostly upper-division, identify every Modeling Framework subtask as an important learning outcome](instructors-identify-all-modeling-subtasks-important.md) — related
+- [Each Modeling Framework subtask is named as an important learning outcome by several optics and electronics lab instructors, most often making measurements (80%) and least often enacting revisions (34%)](instructors-identify-all-modeling-subtasks-important.md) — related
 - [Black-box simulation programs do not teach all the skills desired in upper-division physics courses](black-box-applets-insufficient-upper-division.md) — related

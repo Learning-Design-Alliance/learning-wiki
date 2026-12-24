@@ -67,6 +67,6 @@ Correctness sub-measure required the final numerical answer and unit to be exact
 - [Long-Term Memory](../learner-variables/long-term-memory.md) — outcome: instruction changes it
 
 ## Related Claims
-- [Interleaved homework yields higher surprise criterial test scores than blocked homework in undergraduate physics, with larger effects in Stage 2](interleaving-criterial-test-benefit-physics.md) — related
-- [Interleaving benefits on criterial tests cannot be attributed to increased study time](interleaving-benefit-not-study-time.md) — related
+- [Undergraduate physics students given interleaved homework scored higher on surprise criterial tests than those given blocked homework, with a larger difference in Stage 2](interleaving-criterial-test-benefit-physics.md) — related
+- [Students given interleaved and blocked physics homework reported similar study time, so more studying is an unlikely explanation for the interleaving advantage on surprise tests](interleaving-benefit-not-study-time.md) — related
 - [Interleaving benefits were not detected on high-stakes midterm exams taken after cramming](interleaving-no-midterm-benefit-cramming.md) — related

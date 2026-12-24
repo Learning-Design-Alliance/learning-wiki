@@ -49,7 +49,7 @@ Qualitative participant data from the included studies. The review contrasts thi
 - [Safety](../learner-variables/safety.md) — outcome: instruction changes it
 
 ## Related Claims
-- [Participants perceive manikin death as reflecting inadequate resuscitation, but facilitator reassurance and debriefing resolve this](death-perceived-as-failure-mitigated-by-debrief.md) — related
+- [Participants tend to see a paediatric manikin's death as a sign of inadequate resuscitation, and report that facilitator reassurance and debriefing help them work through the discomfort](death-perceived-as-failure-mitigated-by-debrief.md) — related
 - [Healthcare professionals report that paediatric manikin death increases the realism of simulation scenarios](manikin-death-increases-scenario-realism.md) — related
 - [Paediatric manikin death does not impair resuscitation performance measured against the NRP algorithm](manikin-death-no-performance-impairment-nrp.md) — related
 - [Participation in neonatal simulation raises salivary cortisol, but the rise is not dependent on whether the manikin dies](cortisol-rise-simulation-not-scenario-dependent.md) — related

@@ -66,5 +66,4 @@ Dimension-level descriptives (Table 2): understanding averaged 64.82 ± 8.89 and
 
 ## Related Claims
 - [Narrative competence correlates positively with self-directed learning (r = 0.603), nursing professional values (r = 0.504), and digital literacy (r = 0.460)](narrative-competence-bivariate-correlations-sdl-npv-dl.md) — related
-- [Nursing students report moderate scores for PI, educator competence perception, and willingness to engage in geriatric nursing](descriptive-scores-pi-gents-weans.md) — related
 - [The pooled mean medical narrative competence score of Chinese clinical nurses is 147.38, at the lower end of the moderate level](pooled-ncs-mean-147-lower-moderate-china-nurses.md) — related

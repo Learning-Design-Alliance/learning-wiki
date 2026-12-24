@@ -13,7 +13,7 @@ recheck_by: 2015
 sources:
   - id: bakman-2012
     resource: "https://doi.org/10.48550/arXiv.1205.3380"
-    title: "Bakman, Y. (2012). Identifying Unfair Items in Educational Measurement. Originally published 2007. [doi:10.48550/arXiv.1205.3380](https://doi.org/10.48550/arXiv.1205.3380)"
+    title: "Bakman, Y. (2012). Identifying Unfair Items in Educational Measurement. [doi:10.48550/arXiv.1205.3380](https://doi.org/10.48550/arXiv.1205.3380)"
     author: Bakman, Y.
     q: 2
     i: "?"
@@ -34,7 +34,7 @@ sources:
 
 ### Bakman 2012
 
-Bakman, Y. (2012). Identifying Unfair Items in Educational Measurement. Originally published 2007. [doi:10.48550/arXiv.1205.3380](https://doi.org/10.48550/arXiv.1205.3380)
+Bakman, Y. (2012). Identifying Unfair Items in Educational Measurement. [doi:10.48550/arXiv.1205.3380](https://doi.org/10.48550/arXiv.1205.3380)
 
 `q2 · i?` · `design · r2`
 
@@ -46,5 +46,4 @@ Conclusion of the comparison section, grounded in the real-test example: Item 25
 
 
 ## Related Claims
-- [The proposed method identifies unfair items with positive item-total correlations that the traditional method misses, supported by expert judgments](method-finds-unfair-items-positive-correlation.md) — possibly the same claim (merge candidate)
-- [Deleting identified unfair items brings fair-item points closer to the ideal line, halving the sum of positive distances](unfair-item-deletion-halves-positive-distances.md) — related
+- [On one 40-item test, a regression-based method flagged three unfair items, supported by expert judgment, that a negative item-total correlation rule would have missed](method-finds-unfair-items-positive-correlation.md) — possibly the same claim (merge candidate)

@@ -46,5 +46,5 @@ Item-level paired analyses from the same 39-faculty before-and-after study (Tabl
 
 ## Related Claims
 - [Mentored participants' computing identity narratives show stronger connections among interest, competence, recognition, and sense of belonging](mentorship-integrated-identity-network.md) — related
-- [Mentorship was important to apprentices, but mentor quality and time with mentors varied across programs](rtap-mentorship-value-and-variability.md) — related
+- [Mentorship was important to teacher apprentices of color, but mentor quality and time with mentors varied between apprentices](rtap-mentorship-value-and-variability.md) — related
 - [Nursing faculty's self-reported willingness to mentor was higher after a 30-minute online session on mentoring than before it (Wilcoxon p=0.013), with no comparison group](wilcoxon-supported-wtm-increase.md) — a narrower finding that bears on this claim

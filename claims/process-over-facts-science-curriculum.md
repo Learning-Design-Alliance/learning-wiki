@@ -45,7 +45,7 @@ The author's opening thesis statement in this essay, offered as the guiding rati
 
 
 ## Related Claims
-- [Students who learn about scientists who got wrong answers come to see scientific answers as elusive rather than found in the back of a book](wrong-answer-scientists-teach-answers-are-elusive.md) — related
+- [A physics teacher argues that teaching about scientists who got wrong answers can show students that scientific answers are elusive rather than found in the back of a book](wrong-answer-scientists-teach-answers-are-elusive.md) — related
 - [Aligning electronics course content with the frequency distribution of real research electronics work can better prepare undergraduates for research careers](align-course-to-real-usage-distribution.md) — related
 - [Explicit teaching of problem-solving practices in a cooperative group format helped students perform better on qualitative exam questions than traditionally-taught students](cooperative-group-problem-solving-qualitative-exam-gains.md) — related
 - [The article argues geometry teaching should target ten enumerated outcomes, with the general powers rather than the content as the chief aim](geometry-ten-aims-powers-over-content.md) — a broader claim this one bears on

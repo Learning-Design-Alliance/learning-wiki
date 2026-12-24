@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` In Heller and Reif's study, students required to use effective strategies, those only shown them, and those given no information performed progressively better, in that order, on a subsequent task. [→ Alexandru Maries and Chandralekha Singh 2023](#alexandru-maries-and-chandralekha-singh-2023)
+`q2 i?` In Heller and Reif's study, students required to use effective strategies did best on a subsequent problem-solving task, those shown the strategies but free to use any did less well, and those given no information did worst. [→ Alexandru Maries and Chandralekha Singh 2023](#alexandru-maries-and-chandralekha-singh-2023)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Alexandru Maries and Chandralekha Singh. (2023). Helping students become profici
 
 `q2 · i?` · `review · r?`
 
-The review reports Heller and Reif's three-group study of systematic strategy use during physics problem-solving; "students from groups 3, 2, and 1 performed progressively better on a subsequent problem-solving task". No effect size printed.
+The review reports Heller and Reif's three-group study of systematic strategy use during physics problem-solving, in which group 1 was required to use the strategies, group 2 was only shown them and group 3 was shown nothing; "students from groups 3, 2, and 1 performed progressively better on a subsequent problem-solving task". No effect size printed.
 
 > "students were either 1) shown effective problem-solving strategies and required to use these strategies in a problem-solving session, 2) shown effective problem-solving strategies, but allowed to use any strategies they wanted during a problem-solving session, or 3) not shown any information about effective problem-solving strategies. They found that students from groups 3, 2, and 1 performed progressively better on a subsequent problem-solving task."
 

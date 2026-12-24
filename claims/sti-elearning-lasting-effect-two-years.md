@@ -47,7 +47,7 @@ Cohort analysis comparing quickscan scores by time since completing the program 
 ## Related Claims
 - [In one uncontrolled pre-post study, participants' scores rose from pre-test to post-test on 5 of 11 knowledge and attitude questions after completing the e-learning program 'The STI-consultation', with statistically significant changes](sti-elearning-knowledge-attitude-increase.md) — related
 - [A case-based e-learning course on patient safety significantly increased medical students' technical knowledge, and the gains persisted one year later](elpas-knowledge-gains-retained-one-year.md) — related
-- [Knowledge gains declined significantly from post-training to 3-month follow-up while remaining above baseline](pr-knowledge-decline-at-3-months-above-baseline.md) — related
+- [Clinicians' pulmonary rehabilitation knowledge scores were still above baseline three months after a short training program, with a small decline since training that was not significant after correction](pr-knowledge-decline-at-3-months-above-baseline.md) — related
 - [Dementia supporters who completed a Kolb-based experiential learning program after training showed significant increases in motivation at every follow-up, while control-group motivation gains did not persist](kolb-experiential-program-sustains-supporter-motivation.md) — related
 - [Recent sepsis training was associated with higher confidence but not higher knowledge scores](recent-training-confidence-not-knowledge.md) — related
 - [Participants who completed their most recent ultrasound course most recently showed a trend towards lower and more variable assessment scores](recent-course-completion-trend-lower-scores.md) — related

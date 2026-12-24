@@ -47,7 +47,7 @@ The review describes Andes' two claimed routes to learning: grading every studen
 ## Related Claims
 - [Students received significantly higher homework scores during GenAI-evaluation periods, but this advantage did not transfer to downstream exams](genai-homework-advantage-no-transfer.md) — related
 - [Faculty testing of AI chatbots on real student homework found feedback quality uneven, prompting-dependent, and focused on surface features](ai-chatbot-homework-feedback-limits.md) — related
-- [AI chatbots provide students detailed feedback, step-by-step homework solutions, and self-quizzing support](chatbot-homework-study-assistance.md) — related
+- [Reviewed papers name detailed feedback, step-by-step homework solutions and self-quizzing as main ways AI chatbots can support students](chatbot-homework-study-assistance.md) — related
 - [Self-determination theory holds that autonomy support raises intrinsic motivation, and a meta-analysis finds expected tangible rewards undermine it](autonomy-supports-intrinsic-motivation.md) — related
 - [Doing homework in Andes raised physics exam performance by approximately one standard deviation over pencil-and-paper homework in a US Naval Academy field evaluation](andes-homework-support-increases-learning.md) — related
 - [Answer-only web-based homework produced gains comparable to fully graded pencil-and-paper homework and better gains than ungraded pencil-and-paper homework in the physics comparisons the article reviews](wbh-versus-pph-learning-gains-comparisons.md) — related

@@ -9,13 +9,12 @@ generated:
   at: 2026-11-21
 evidence_strength: weak
 newest_evidence: 2026
-source_checked: 2026-12-22
 sources:
   - id: rachel-langgin-2026
     resource: "https://doi.org/10.48550/arXiv.2609.10717"
     title: "Rachel Langgin, Bradlee Tejeda and Carl-Johan Haster. (2026). GW Explorer: A Beginner's Guide –– Developing a Computational Gravitational-Wave Outreach Curriculum for High School Students. [doi:10.48550/arXiv.2609.10717](https://doi.org/10.48550/arXiv.2609.10717)"
     author: Rachel Langgin, Bradlee Tejeda and Carl-Johan Haster
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 2
@@ -24,11 +23,11 @@ sources:
 # Students in both pilots singled out interactive real-time plotting as the component most responsible for building understanding and computational comfort, with undergraduates also naming parameter exploration
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2026 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
+> **Evidence** · 1 study · design `r2` · `q1`
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Qualitative feedback in both cohorts identified interactive plotting as the most influential component; the high-school cohort (Notebook 1 only) also named loops and function manipulation, and the undergraduate cohort named parameter exploration. [→ Rachel Langgin 2026](#rachel-langgin-2026)
+`q1 i?` Qualitative feedback in both cohorts identified interactive plotting as the most influential component; the high-school cohort (Notebook 1 only) also named loops and function manipulation, and the undergraduate cohort named parameter exploration. [→ Rachel Langgin 2026](#rachel-langgin-2026)
 
 ## Evidence
 
@@ -36,7 +35,7 @@ sources:
 
 Rachel Langgin, Bradlee Tejeda and Carl-Johan Haster. (2026). GW Explorer: A Beginner's Guide –– Developing a Computational Gravitational-Wave Outreach Curriculum for High School Students. [doi:10.48550/arXiv.2609.10717](https://doi.org/10.48550/arXiv.2609.10717)
 
-`q2 · i?` · `design · r2`
+`q1 · i?` · `design · r2`
 
 Qualitative post-survey responses from the UNLV undergraduate cohort echo the high school workshop findings on interactive plotting (the high-school students, who covered only Notebook 1, named real-time plotting, loops and function manipulation); "qualitative responses singled out interactive waveform plotting and parameter exploration as the most influential components", with students noting real-time plotting improved intuition beyond passive instruction.
 

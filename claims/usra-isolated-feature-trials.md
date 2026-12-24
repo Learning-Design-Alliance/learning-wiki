@@ -68,6 +68,6 @@ The review reports, citing Cai et al., that an "artificial intelligence‐assist
 - [Expert instructor presence, repetitive practice and multiple learning strategies were the most common instructional design features](usra-common-design-features.md) — related
 - [Simulation Based Education Improves Outcomes](simulation-based-education-improves-outcomes.md) — a broader claim this one bears on
 - [Cook et al. found multiple learning strategies was the only instructional design feature with a significantly positive pooled effect on Kirkpatrick level 4 patient outcomes (0.53, p < 0.001)](multiple-learning-strategies-pooled-patient-outcomes.md) — a broader claim this one bears on
-- [The HUSP simulator enabled students to reach Kirkpatrick level 2 (acquisition of knowledge and skills)](husp-kirkpatrick-level-2.md) — related
+- [Medical students trained on the HUSP ultrasound simulator did not differ significantly from traditionally taught students in success at locating nerves](husp-kirkpatrick-level-2.md) — related
 - [Interactivity, practice sessions, repetition and feedback are key e-learning features associated with improved learning outcomes (cited meta-analytic evidence)](interactivity-practice-repetition-feedback-key-features.md) — related
 - [More interactive, repetitive and distributed simulation experiences show greater effects, while other design features show inconsistent effects](simulation-design-features-interactive-repetitive-distributed.md) — related

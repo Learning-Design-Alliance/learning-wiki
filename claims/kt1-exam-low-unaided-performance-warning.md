@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.48550/arxiv.2609.05719"
     title: "M. Mikhasenko, M. Stahl, I. Segal, D. Parmar, A. Zimmer, and A. Kazatsky. (2026). AI in Particle Physics Education: Research Problems and Foundational Skills. https://arxiv.org/abs/2609.05719 [doi:10.48550/arxiv.2609.05719](https://doi.org/10.48550/arxiv.2609.05719)"
     author: M. Mikhasenko, M. Stahl, I. Segal, D. Parmar, A. Zimmer, and A. Kazatsky
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 2
@@ -23,11 +23,11 @@ sources:
 # Written examination scores were low and confounded, providing a serious warning about students' unaided performance on foundational calculations
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r2` · `q2`
+> **Evidence** · 1 study · design `r2` · `q1`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` The 27 students who took the AI-free written examination received a mean score of 20.6 out of 80, with only two reaching 40 points; the score was confounded by the homework-heavy incentive structure. [→ M. Mikhasenko 2026](#m-mikhasenko-2026)
+`q1 i?` The 27 students who took the AI-free written examination received a mean score of 20.6 out of 80, with only two reaching 40 points; the score was confounded by the homework-heavy incentive structure. [→ M. Mikhasenko 2026](#m-mikhasenko-2026)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 M. Mikhasenko, M. Stahl, I. Segal, D. Parmar, A. Zimmer, and A. Kazatsky. (2026). AI in Particle Physics Education: Research Problems and Foundational Skills. https://arxiv.org/abs/2609.05719 [doi:10.48550/arxiv.2609.05719](https://doi.org/10.48550/arxiv.2609.05719)
 
-`q2 · i?` · `design · r2`
+`q1 · i?` · `design · r2`
 
 Written examination record from the KT1 course: "The 27 students who took the examination received a mean score of 20.6 out of 80, and only two reached 40 points." The article states the incentive structure reduced the marginal effect of maximizing exam score, skewing the mean.
 

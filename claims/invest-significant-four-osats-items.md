@@ -37,13 +37,11 @@ van Det M. J., Meijerink W. J. H. J., Hoff C., Middel L. J., Koopal S. A., Pieri
 
 `q3 · i3` · `causal · r2`
 
-Item-level analysis of the randomized trial's OSATS ratings found "a statistically significant (P < 0.05) and clinically relevant (ES > 0.80) difference in skills acquisition in favor of the INVEST group" on the four named items; Table 1 prints per-item ES values of 2.82, 2.34, 1.99 and 1.97.
+Item-level analysis of the randomized trial's OSATS ratings found "a statistically significant (P < 0.05) and clinically relevant (ES > 0.80) difference in skills acquisition in favor of the INVEST group" on the four named items; Table 1 prints per-item ES values of 2.82, 2.34, 1.99 and 1.97. The trial had 10 residents, each doing six operations, rated by supervising surgeons who knew the training condition; the other three items did not differ significantly.
 
 > "Analysis of the absolute and relative improvements in the seven separate skills on the OSATS global rating scale indicated a statistically significant (P < 0.05) and clinically relevant (ES > 0.80) difference in skills acquisition in favor of the INVEST group for the following skills: time and motion, use of assistants, flow of operation, and knowledge of the procedure (Table 1)."
 
 ## Discussion
-
-
 ## Related Claims
 - [Continued training yields significant gains in most OSATS subdomains except knowledge of instruments](continued-training-osats-subdomain-gains.md) — related
 - [From pre-test to post-test, fellows' global rating scale scores rose in all domains except Preparation, while the most senior group continues to lead in Time and Motion, Flow, and Overall performance](global-rating-improvements-seniority-gaps-persist.md) — related

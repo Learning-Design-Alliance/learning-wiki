@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Graphic organizer strategy produced greater incremental growth in vocabulary building over time than traditional instruction
-description: Graphic organizer strategy produced greater incremental growth in vocabulary building over time than traditional instruction
+title: "More students in a class taught with graphic organizers made large vocabulary test gains over a semester than in a class taught traditionally"
+description: "More students in a class taught with graphic organizers made large vocabulary test gains over a semester than in a class taught traditionally"
 id: go-strategy-incremental-vocabulary-growth
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Graphic organizer strategy produced greater incremental growth in vocabulary building over time than traditional instruction
+# More students in a class taught with graphic organizers made large vocabulary test gains over a semester than in a class taught traditionally
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2012 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Across five tests, 43% of experimental students gained 40% or more in mean scores versus 2% of control students, indicating larger incremental vocabulary growth in the GO group. [→ Al-Hinnawi 2012](#al-hinnawi-2012)
+`q2 i?` Across five tests, 43% of experimental students gained 40% or more in mean scores versus 2% of control students, with no significance test reported for this comparison. [→ Al-Hinnawi 2012](#al-hinnawi-2012)
 
 ## Evidence
 
@@ -46,4 +46,4 @@ Descriptive growth analysis using Microsoft Excel comparing scores on five tests
 
 ## Related Claims
 - [Prior research on graphic organizers shows generally positive but not unanimous effects on vocabulary learning](go-prior-research-mixed-positive.md) — a broader claim this one bears on
-- [Graphic organizer strategy instruction improved vocabulary building scores of Jordanian university EFL students compared with traditional instruction](go-strategy-improved-efl-vocabulary-building.md) — related
+- [A class of Jordanian university EFL students taught vocabulary with graphic organizers scored higher on a vocabulary test than a class taught traditionally](go-strategy-improved-efl-vocabulary-building.md) — related

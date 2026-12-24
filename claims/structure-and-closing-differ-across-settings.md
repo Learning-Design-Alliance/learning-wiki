@@ -46,4 +46,4 @@ Component-level analysis of variance across the same 28-student observational da
 
 ## Related Claims
 - [Fourth-year medical students' overall communication performance did not differ significantly across classroom, clinical and OSCE settings](overall-communication-performance-no-difference-across-settings.md) — related
-- [Dental students' communication skills with standardized patients remained consistent in several domains and improved over time in others across 2016–2022](dental-sp-communication-seven-year-trends.md) — related
+- [At one dental school, standardized patients' ratings of session closing rose across the 2016–2022 student cohorts, while the authors judged some other communication domains consistent](dental-sp-communication-seven-year-trends.md) — related

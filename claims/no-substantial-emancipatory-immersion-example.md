@@ -46,7 +46,7 @@ In the vignette-sampling procedure of the qualitative analysis, the authors repo
 
 
 ## Related Claims
-- [Families' geoscience sense-making during learning-on-the-move was shaped by the immersive qualities of a mobile AR app](mobile-ar-families-immersive-geoscience-lotm.md) — related
+- [Families' talk about geologic time and geoscience processes during a garden walk was shaped by the immersive features of a mobile AR app, according to an editorial's summary of a qualitative study](mobile-ar-families-immersive-geoscience-lotm.md) — related
 - [The editorial reports that immersive VR became a resource for collaborative meaning making through 'emancipatory immersion' (Silseth et al.)](vr-collaborative-meaning-making-emancipatory-immersion.md) — reports the opposite
 - [Families engaged in multiple immersive processes at the same microsites, combining sense-making conversations, observational inquiry, and deep geoscience engagement.](multiple-immersive-processes-at-microsites.md) — related
 - [Sensory immersion prompted by the MAR app supported families' geoscientific talk and observation of rock features during place-based LOTM.](sensory-immersion-prompted-geoscientific-observation.md) — related

@@ -53,7 +53,6 @@ MANCOVA on post-test engagement scores (pretest as covariate) among 121 undergra
 - [Students communicate more frequently but with lower-quality content in the synchronous chat room than in the asynchronous discussion forum](synchronous-vs-asynchronous-communication-quality.md) — related
 - [No significant interaction effect of learning approach and discussion type on self-regulation](no-interaction-self-regulation.md) — related
 - [The time students had to prepare responses before interacting was connected with all three dimensions of online learner engagement across asynchronous, synchronous, and quasi-synchronous debates](time-to-prepare-connected-all-ole-dimensions.md) — related
-- [Proposed course provides highest human interaction among compared courses](proposed-course-highest-human-interaction.md) — related
 - [Synchronous online forum discussion produces no statistically significant difference in lexical density compared with asynchronous blog writing](ofd-blog-no-difference-lexical-density.md) — related
 - [Synchronous online forum discussion produces no statistically significant difference in lexical diversity compared with asynchronous blog writing in EFL post-test writing](ofd-blog-no-difference-lexical-diversity.md) — related
 - [Synchronous online forum discussion produces no statistically significant difference in syntactic complexity compared with asynchronous blog writing, though the OFD mean was slightly higher](ofd-blog-no-difference-syntactic-complexity.md) — related

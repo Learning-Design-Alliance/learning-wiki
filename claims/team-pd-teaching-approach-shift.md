@@ -65,8 +65,8 @@ Quantitative survey study (N = 33) of an 8–12-week online training with a team
 
 
 ## Related Claims
-- [In-service mathematics teachers in the online TPACK program shifted from teacher-centered to valuing student-centered instructional strategies for teaching with technologies](online-tpack-program-shift-student-centered-strategies.md) — related
-- [Short online pedagogy courses shifted university teachers’ interpretations of a learning-focused teaching video from knowledge transmission toward learning facilitation](short-online-training-shifts-interpretations-learning-focused-video.md) — related
+- [Case studies of three mathematics teachers in an online TPACK program describe a shift from teacher-centered instruction to valuing student-centered strategies for teaching with technologies](online-tpack-program-shift-student-centered-strategies.md) — related
+- [After short online pedagogy courses, more university teachers interpreted a learning-focused teaching video as learning facilitation rather than knowledge transmission](short-online-training-shifts-interpretations-learning-focused-video.md) — related
 - [Studies of mathematics PLC describe participating teachers as changing their collaboration norms, their understanding of mathematics and its teaching, and their ability to design and carry out teaching](plc-participation-changes-teacher-norms-understanding-practice.md) — a broader claim this one bears on
 - [Team-based professional development can help higher education teachers learn to reflect critically on their teaching, but true reflection is often not achieved](team-pd-critical-reflection.md) — related
 - [Teachers in online team-based training reported significantly greater confidence in their technological pedagogical content knowledge after training](team-pd-tpck-confidence-gain.md) — related

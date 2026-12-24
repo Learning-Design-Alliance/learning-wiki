@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Method-specific training differs across named active learning methods: no SCALE-UP users had formal professional development, while all ISLE users trained through direct engagement with multiple training forms"
-description: "Method-specific training differs across named active learning methods: no SCALE-UP users had formal professional development, while all ISLE users trained through direct engagement with multiple training forms"
+title: "In interviews with physics instructors, none of the four SCALE-UP users had formal professional development in the method, while all five ISLE users had learned it by direct engagement and at least one other form of training"
+description: "In interviews with physics instructors, none of the four SCALE-UP users had formal professional development in the method, while all five ISLE users had learned it by direct engagement and at least one other form of training"
 id: method-specific-training-varies-scale-up-isle
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 3
 ---
 
-# Method-specific training differs across named active learning methods: no SCALE-UP users had formal professional development, while all ISLE users trained through direct engagement with multiple training forms
+# In interviews with physics instructors, none of the four SCALE-UP users had formal professional development in the method, while all five ISLE users had learned it by direct engagement and at least one other form of training
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · qualitative `r3` · `q2`
@@ -36,7 +36,7 @@ sources:
 
 ## Subclaims
 `q2 i?` None of the SCALE-UP instructors received method-specific training through formal professional development, relying instead on informal professional development and direct engagement. [→ Ibukunoluwa Bukola 2026](#ibukunoluwa-bukola-2026)
-`q2 i?` All ISLE instructors received method-specific training through direct engagement and more than one form of method-specific training. [→ Ibukunoluwa Bukola 2026 (2)](#ibukunoluwa-bukola-2026-2)
+`q2 i?` All five ISLE instructors reported method-specific training through direct engagement with the method, and all reported more than one form of training. [→ Ibukunoluwa Bukola 2026 (2)](#ibukunoluwa-bukola-2026-2)
 
 ## Evidence
 
@@ -56,7 +56,7 @@ Ibukunoluwa Bukola, Eric Brewe, Adrienne L. Traxler, and Meagan Sundstrom. (2026
 
 `q2 · i?` · `qualitative · r3`
 
-Interview coding of method-specific training for the five ISLE users (Fig. 3b). The article reports all ISLE instructors trained via direct engagement with multiple training forms, while most Tutorials and Peer Instruction instructors trained via formal professional development.
+Interview coding of method-specific training for the five ISLE users (Fig. 3b). The article reports all ISLE instructors trained through direct engagement with the method and had more than one form of training, while most Tutorials and Peer Instruction instructors trained via formal professional development.
 
 > "All ISLE instructors reported receiving method-specific training through direct engagement with the method and they all reported receiving more than one form of method-specific training"
 

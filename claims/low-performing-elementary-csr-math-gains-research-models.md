@@ -11,8 +11,8 @@ evidence_strength: mixed
 newest_evidence: 2010
 sources:
   - id: orland-2010
-    resource: "https://www.ed.gov/about/offices/list/opepd/ppss/reports.html#title"
-    title: "Orland, M., Hoffman, A., & Vaughn, III, E. S. (2010). Evaluation of the Comprehensive School Reform Program Implementation and Outcomes: Fifth-Year Report. U.S. Department of Education. https://www.ed.gov/about/offices/list/opepd/ppss/reports.html#title"
+    resource: "https://eric.ed.gov/?id=ED610218"
+    title: "Orland, M., Hoffman, A., & Vaughn, III, E. S. (2010). Evaluation of the Comprehensive School Reform Program Implementation and Outcomes: Fifth-Year Report. U.S. Department of Education. https://eric.ed.gov/?id=ED610218"
     author: "Orland, M., Hoffman, A., & Vaughn, III, E. S."
     q: 2
     i: "?"
@@ -34,7 +34,7 @@ sources:
 
 ### Orland 2010
 
-Orland, M., Hoffman, A., & Vaughn, III, E. S. (2010). Evaluation of the Comprehensive School Reform Program Implementation and Outcomes: Fifth-Year Report. U.S. Department of Education. https://www.ed.gov/about/offices/list/opepd/ppss/reports.html#title
+Orland, M., Hoffman, A., & Vaughn, III, E. S. (2010). Evaluation of the Comprehensive School Reform Program Implementation and Outcomes: Fifth-Year Report. U.S. Department of Education. https://eric.ed.gov/?id=ED610218
 
 `q2 · i?` · `causal · r2`
 

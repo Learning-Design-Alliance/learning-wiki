@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Latent profile analysis of RIASEC interests in Dutch Grade 9 students reveals seven distinct vocational interest profiles
-description: Latent profile analysis of RIASEC interests in Dutch Grade 9 students reveals seven distinct vocational interest profiles
+title: "In a sample of 358 Dutch Grade 9 students, vocational interests fell into seven profiles, and about four in ten students had no dominant interest area"
+description: "In a sample of 358 Dutch Grade 9 students, vocational interests fell into seven profiles, and about four in ten students had no dominant interest area"
 id: seven-vocational-interest-profiles-grade-9
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.1037/edu0000475"
     title: "Slot, E. M., Bronkhorst, L. H., Akkerman, S. F., & Wubbels, T. (2021). Vocational Interest Profiles in Secondary School: Accounting for Multiplicity and Exploring Associations With Future-Oriented Choices. Journal of Educational Psychology, 113(5), 1059–1071. https://doi.org/10.1037/edu0000475"
     author: "Slot, E. M., Bronkhorst, L. H., Akkerman, S. F., & Wubbels, T."
-    q: 3
+    q: 1
     i: "?"
     kind: associational
     rigour: "?"
 ---
 
-# Latent profile analysis of RIASEC interests in Dutch Grade 9 students reveals seven distinct vocational interest profiles
+# In a sample of 358 Dutch Grade 9 students, vocational interests fell into seven profiles, and about four in ten students had no dominant interest area
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r?` · `q3`
+> **Evidence** · 1 study · associational `r?` · `q1`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` A latent profile analysis on six realistic, investigative, artistic, social, enterprising, and conventional interests revealed seven distinct vocational interest profiles among 358 Grade 9 students. [→ Slot 2021](#slot-2021)
+`q1 i?` A latent profile analysis of realistic, investigative, artistic, social, enterprising, and conventional interests found seven vocational interest profiles among 358 Grade 9 students; 40.8% of students were in profiles with no dominant interest (low, neutral or broad) and 59.2% in profiles with one to three dominant interests. [→ Slot 2021](#slot-2021)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Slot, E. M., Bronkhorst, L. H., Akkerman, S. F., & Wubbels, T. (2021). Vocational Interest Profiles in Secondary School: Accounting for Multiplicity and Exploring Associations With Future-Oriented Choices. Journal of Educational Psychology, 113(5), 1059–1071. https://doi.org/10.1037/edu0000475
 
-`q3 · i?` · `associational · r?`
+`q1 · i?` · `associational · r?`
 
-Latent profile analysis of six RIASEC interest scales in a sample of 358 Grade 9 secondary students in the Netherlands, which "revealed seven distinct vocational interest profiles". No effect size is printed for this structural result.
+Latent profile analysis of six self-rated RIASEC interest scales in a sample of 358 Grade 9 students in higher general and preuniversity education at four schools in the Netherlands (45% of those asked), which "revealed seven distinct vocational interest profiles". No effect size is printed for this structural result.
 
 > "A latent profile analysis on six realistic, investigative, artistic, social, enterprising, and conventional interests revealed seven distinct vocational interest profiles across a sample of 358 Grade 9 students"
 

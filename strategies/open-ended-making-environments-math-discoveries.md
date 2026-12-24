@@ -42,7 +42,7 @@ A specific implementable approach: facilitate wonderful and powerful mathematica
 
 - [30% of youth weavers shifted toward planning or implementing new over/under sequences from first to last project](../claims/30-percent-youth-shift-to-new-over-under-sequences.md) [+W]
 - [76% of youth weavers shifted their practice to experiment with embedding shapes into their designs from first to last project](../claims/76-percent-youth-shift-to-embedding-shapes-weaving.md) [+W]
-- [Twelve of thirteen youth did some experimenting or leveling up in their planned or implemented designs](../claims/twelve-of-thirteen-youth-experimented-or-leveled-up.md) [+W]
+- [In a six-session weaving workshop, twelve of thirteen middle schoolers tried more complex shapes or weaving sequences in their later designs](../claims/twelve-of-thirteen-youth-experimented-or-leveled-up.md) [+W]
 
 ## Related Strategies
 

@@ -47,4 +47,4 @@ Secondary analysis of the task-time data in the same 17-participant repeated-mea
 ## Related Claims
 - [OSATS-assessed technical skill improves over six repeated high-fidelity ureterorenoscopy simulation sessions with evidence of plateauing in both tasks](osats-improves-plateau-six-sessions-ureterorenoscopy.md) — related
 - [Total operative time for both ureterorenoscopy simulation tasks decreases over the training sessions](operative-time-decreases-over-training-sessions.md) — related
-- [Procedural checklist scores improve over the sessions with similar plateauing, and all steps except the timed basket catch are accomplished](checklist-scores-improve-plateau-steps-mastered.md) — related
+- [Medical students' checklist scores in simulated ureterorenoscopy rose over six sessions and then plateaued, with every step accomplished except the timed basket catch](checklist-scores-improve-plateau-steps-mastered.md) — related

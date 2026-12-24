@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Error Management framing refutes the assumption that encouraging errors during training leads learners to make more performance errors
-description: Error Management framing refutes the assumption that encouraging errors during training leads learners to make more performance errors
+title: "CPR trainees told that errors are part of learning performed chest compressions at least as well a week later as trainees told to avoid errors or told nothing about errors"
+description: "CPR trainees told that errors are part of learning performed chest compressions at least as well a week later as trainees told to avoid errors or told nothing about errors"
 id: em-not-detrimental-to-performance
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Error Management framing refutes the assumption that encouraging errors during training leads learners to make more performance errors
+# CPR trainees told that errors are part of learning performed chest compressions at least as well a week later as trainees told to avoid errors or told nothing about errors
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Explicitly encouraging errors during BLS training produced performance comparable to avoiding errors or receiving no error-related instructions, refuting the assumption that EM leads to more performance errors. [→ Schmidt Michelle 2024](#schmidt-michelle-2024)
+`q3 i?` One week after BLS training, correct compression depth was reached by 63.8% of students told that errors are part of learning, 40.5% told to avoid errors and 40.4% given no error instructions; correct compression rate was equivalent (42.8%, 45.8% and 47.1%). [→ Schmidt Michelle 2024](#schmidt-michelle-2024)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Schmidt Michelle, Schauwinhold Michael Tobias, Loeffler Leonie Anne Kathrin, Kla
 
 `q3 · i?` · `causal · r2`
 
-Authors' interpretation in the Discussion of the three-arm randomized equivalence trial (n = 427). The equivalence results on CD, CR, and self-confidence support the conclusion that EM instructions were not detrimental to short-term CPR performance.
+Three-arm equivalence trial (n = 427) in which groups of 12 first-year health students were randomized. The error management group already had more correct compression depth before training (46.4% versus 27.2% and 34.5%), which may have contributed to its higher score. The equivalence results on CD, CR, and self-confidence support the conclusion that EM instructions were not detrimental to short-term CPR performance.
 
 > "This refutes the assumption that promoting errors as an essential part of the learning process can result in learners making more errors. Instead, our results show that in the context of medical education, performance is comparable when explicitly encouraged to try out and make errors compared to avoiding errors or receiving no specific error-related instructions."
 

@@ -47,5 +47,5 @@ Authors' discussion-level comparison against their own previously unpublished lo
 ## Related Claims
 - [First-year medical students voluntarily completed a mean of 59 ECG rhythm strip practice cases when a mandatory module and summative exam were in place, yielding 18,466 feedback instances across 314 students](mean-59-ecg-rhythm-strips-practiced-18466-feedback-instances.md) — related
 - [Mathematical models (Gompertz for accuracy, Michaelis-Menten for time) significantly correlated both cases practiced and practice time with exam diagnostic accuracy (p<0.001), estimating 34 cases and about 112 minutes for 75% accuracy](gompertz-michaelis-menten-learning-curve-ecg-exam-accuracy.md) — related
-- [Usage of the online cases rose sharply when a summative component was added, even for purely optional cases](summative-component-increases-optional-case-usage.md) — related
-- [Summative examinations increase the odds of correctly identifying at least three of five ECG diagnoses about five-fold compared with formative examinations](summative-assessment-increases-ecg-diagnosis-odds.md) — related
+- [More students used the online cases, including purely optional ones, in the year when graded mini-tests were added than in the year before](summative-component-increases-optional-case-usage.md) — related
+- [Students whose ECG examination was summative had about five times the odds of correctly identifying at least three of five diagnoses as students in other cohorts whose examination was formative](summative-assessment-increases-ecg-diagnosis-odds.md) — related

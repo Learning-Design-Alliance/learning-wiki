@@ -9,8 +9,8 @@ generated:
   at: 2026-10-09
 sources:
   - id: jahneille-cunningham-2024
-    resource: "https://education.uw.edu/sites/default/files/programs/epsc/Users%20Guide%20Road%20Map%20Survey.pdf"
-    title: "Jahneille Cunningham, Rebecca Colina Neri, and Carlos Sandoval. (2024). Codesigning Culturally Responsive and Sustaining Education With Families and Communities. WestEd brief. https://education.uw.edu/sites/default/files/programs/epsc/Users%20Guide%20Road%20Map%20Survey.pdf"
+    resource: "https://eric.ed.gov/?id=ED673574"
+    title: "Jahneille Cunningham, Rebecca Colina Neri, and Carlos Sandoval. (2024). Codesigning Culturally Responsive and Sustaining Education With Families and Communities. WestEd brief. https://eric.ed.gov/?id=ED673574"
     author: Jahneille Cunningham, Rebecca Colina Neri, and Carlos Sandoval
 ---
 
@@ -48,4 +48,4 @@ A specific implementable routine for incorporating family input into decision-ma
 -
 
 ## Key Sources
-- Jahneille Cunningham, Rebecca Colina Neri, and Carlos Sandoval. (2024). Codesigning Culturally Responsive and Sustaining Education With Families and Communities. WestEd brief. https://education.uw.edu/sites/default/files/programs/epsc/Users%20Guide%20Road%20Map%20Survey.pdf
+- Jahneille Cunningham, Rebecca Colina Neri, and Carlos Sandoval. (2024). Codesigning Culturally Responsive and Sustaining Education With Families and Communities. WestEd brief. https://eric.ed.gov/?id=ED673574

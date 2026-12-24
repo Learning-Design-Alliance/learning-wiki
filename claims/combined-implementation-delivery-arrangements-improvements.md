@@ -47,4 +47,4 @@ Narrative synthesis of three cluster-RCTs (Lalonde 2017; Lalonde 2008; Haga 2021
 ## Related Claims
 - [Implementation-strategies interventions consistently improved pharmacists' knowledge, skills, or attitudes in chronic disease management across six RCTs](implementation-strategies-improve-pharmacist-cdm-competency.md) — related
 - [A combined implementation-strategies–delivery-arrangements intervention on pharmacogenetics and medication therapy management showed no significant knowledge improvement](haga-pgx-mtm-no-knowledge-improvement.md) — related
-- [Hybrid training produces a larger effect on nurses' skills than onsite training](hybrid-training-larger-skill-effects-than-onsite.md) — related
+- [Across trials of community nurse training, hybrid programmes show a larger effect on nurses' skills than onsite programmes, each compared with its own control group](hybrid-training-larger-skill-effects-than-onsite.md) — related

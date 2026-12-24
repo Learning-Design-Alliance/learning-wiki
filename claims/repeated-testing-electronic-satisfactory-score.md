@@ -1,7 +1,7 @@
 ---
 type: claim
-title: In repeated testing after one month, paper-form students did not reach their earlier score while electronic-form students had no problems gaining a satisfactory score
-description: In repeated testing after one month, paper-form students did not reach their earlier score while electronic-form students had no problems gaining a satisfactory score
+title: "Students who had taken an interactive electronic test did not reach the same score when they retook it on paper a month later, but gained a satisfactory score when they retook it electronically"
+description: "Students who had taken an interactive electronic test did not reach the same score when they retook it on paper a month later, but gained a satisfactory score when they retook it electronically"
 id: repeated-testing-electronic-satisfactory-score
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 1
 ---
 
-# In repeated testing after one month, paper-form students did not reach their earlier score while electronic-form students had no problems gaining a satisfactory score
+# Students who had taken an interactive electronic test did not reach the same score when they retook it on paper a month later, but gained a satisfactory score when they retook it electronically
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q1`
 > **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q1 i?` When the same didactic test was retaken after about a month, students in the experimental group had no problems gaining a satisfactory score in electronic form, unlike their paper-form performance. [→ Magdin and Turcáni 2015](#magdin-and-turcani-2015)
+`q1 i?` When the electronic-testing group retook the same test after about a month, they did not reach their earlier score on paper or on the blackboard, but had no problems gaining a satisfactory score in electronic form. [→ Magdin and Turcáni 2015](#magdin-and-turcani-2015)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Martin MAGDIN, Milan TURČÁNI. (2015). A Few Observations and Remarks on Time E
 
 `q1 · i?` · `causal · r1`
 
-Repeated testing of the experimental group after about one month, shown in Fig. 7: on paper or blackboard students did not reach the same score and showed problems in critical thinking and formal transcription, while "in repeated testing in electrical form, the students had no problems to gain satisfactory score".
+Repeated testing of the experimental group (14 students, who had taken the tests electronically) after about one month; the article prints no retest scores or statistical test: on paper or blackboard students did not reach the same score and showed problems in critical thinking and formal transcription, while "in repeated testing in electrical form, the students had no problems to gain satisfactory score".
 
 > "As the figure Fig. 7 shows, the students did not get to the same score after taking the same didactic test after some time (1 month) either in paper form or on the blackboard. At the same time, the results of the repeated tests show that during their taking, many problems in critical thinking and in the creation of the formal transcription arose."
 

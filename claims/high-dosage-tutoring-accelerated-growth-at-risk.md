@@ -1,7 +1,7 @@
 ---
 type: claim
-title: High dosage tutoring can produce accelerated academic growth for academically at-risk students if implemented effectively and at proper scale
-description: High dosage tutoring can produce accelerated academic growth for academically at-risk students if implemented effectively and at proper scale
+title: "High dosage tutoring can raise test scores for academically at-risk students, but its effectiveness when run at scale is not yet known"
+description: "High dosage tutoring can raise test scores for academically at-risk students, but its effectiveness when run at scale is not yet known"
 id: high-dosage-tutoring-accelerated-growth-at-risk
 status: review
 generated:
@@ -11,34 +11,34 @@ evidence_strength: weak
 newest_evidence: 2024
 source_checked: 2026-10-19
 sources:
-  - id: davison-2024
-    resource: "https://www.nwea.org/research/publication/high-dosage-tutoring-for-academically-at-risk-students/"
-    title: "Davison, M., Postell, S., Isaacs, J., & Hashim, A. K. (2024). High dosage tutoring for academically at-risk students. Research brief. https://www.nwea.org/research/publication/high-dosage-tutoring-for-academically-at-risk-students/"
-    author: "Davison, M., Postell, S., Isaacs, J., & Hashim, A. K."
+  - id: hashim-2024
+    resource: "https://eric.ed.gov/?id=ED645334"
+    title: "Hashim, A. K., Davison, M., Postell, S., & Isaacs, J. (2024). High dosage tutoring for academically at-risk students. Research brief. https://eric.ed.gov/?id=ED645334"
+    author: "Hashim, A. K., Davison, M., Postell, S., & Isaacs, J."
     q: 2
     i: "?"
     kind: review
     rigour: "?"
 ---
 
-# High dosage tutoring can produce accelerated academic growth for academically at-risk students if implemented effectively and at proper scale
+# High dosage tutoring can raise test scores for academically at-risk students, but its effectiveness when run at scale is not yet known
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r?` · `q2`
 > **Currency** · newest study 2024 · checked against its sources 2026-10-19 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` When high dosage tutoring is implemented effectively and at the proper scale, accelerated academic growth is possible for at-risk students. [→ Davison 2024](#davison-2024)
+`q2 i?` High dosage tutoring has produced large test-score gains in experimental settings and can help at-risk students when its design principles are followed closely, but evidence on its effects at district scale is limited and mixed. [→ Hashim 2024](#hashim-2024)
 
 ## Evidence
 
-### Davison 2024
+### Hashim 2024
 
-Davison, M., Postell, S., Isaacs, J., & Hashim, A. K. (2024). High dosage tutoring for academically at-risk students. Research brief. https://www.nwea.org/research/publication/high-dosage-tutoring-for-academically-at-risk-students/
+Hashim, A. K., Davison, M., Postell, S., & Isaacs, J. (2024). High dosage tutoring for academically at-risk students. Research brief. https://eric.ed.gov/?id=ED645334
 
 `q2 · i?` · `review · r?`
 
-The brief's own synthesis statement, reviewing the collection of research on high dosage tutoring. It asserts that "accelerated academic growth is possible" under effective, properly scaled implementation; no effect size or study-level statistics are printed in the available text.
+The brief's own synthesis statement, reviewing the collection of research on high dosage tutoring. It asserts that "accelerated academic growth is possible" under effective, properly scaled implementation; the one effect size it prints is 0.37 standard deviations, from a recent study of students who completed tutoring programs. It also states that the "effectiveness of HDT programs at scale is unknown", with evaluations at scale finding mixed or inconsistent results.
 
 > "If implemented effectively and at the proper scale, accelerated academic growth is possible."
 

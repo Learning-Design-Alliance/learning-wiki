@@ -1,7 +1,7 @@
 ---
 type: claim
-title: A syllabus that clearly connects service work to course content shows the strongest relationship with civic competence outcomes
-description: A syllabus that clearly connects service work to course content shows the strongest relationship with civic competence outcomes
+title: "A syllabus that clearly connects service work to course content had the strongest correlation with students' self-reported civic competence in community-based learning courses"
+description: "A syllabus that clearly connects service work to course content had the strongest correlation with students' self-reported civic competence in community-based learning courses"
 id: syllabus-service-content-connection-strongest-pedagogical-relationship
 status: review
 generated:
@@ -12,8 +12,8 @@ newest_evidence: 2013
 source_checked: 2026-11-05
 sources:
   - id: stokamer-2013
-    resource: "https://www.proquest.com/docview/3468983"
-    title: "Stokamer, S. (2013). Pedagogical Catalysts of Civic Competence: The Development of a Critical Epistemological Model for Community-Based Learning. Journal of Higher Education Outreach and Engagement, 17(1). https://www.proquest.com/docview/3468983"
+    resource: "https://eric.ed.gov/?id=EJ1005302"
+    title: "Stokamer, S. (2013). Pedagogical Catalysts of Civic Competence: The Development of a Critical Epistemological Model for Community-Based Learning. Journal of Higher Education Outreach and Engagement, 17(1). https://eric.ed.gov/?id=EJ1005302"
     author: Stokamer, S.
     q: 2
     i: 3
@@ -21,36 +21,36 @@ sources:
     rigour: 1
 ---
 
-# A syllabus that clearly connects service work to course content shows the strongest relationship with civic competence outcomes
+# A syllabus that clearly connects service work to course content had the strongest correlation with students' self-reported civic competence in community-based learning courses
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r1` · `q2` · `i3` large
 > **Currency** · newest study 2013 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i3` A syllabus clearly connecting service work to course content correlated with civic competence at r = .569, the strongest pedagogical relationship found in this correlational survey analysis. [→ Stokamer 2013](#stokamer-2013)
+`q2 i3` A syllabus clearly connecting service work to course content correlated with students' self-reported civic competence at r = .569, the strongest pedagogical relationship found in this correlational survey analysis. [→ Stokamer 2013](#stokamer-2013)
 
 ## Evidence
 
 ### Stokamer 2013
 
-Stokamer, S. (2013). Pedagogical Catalysts of Civic Competence: The Development of a Critical Epistemological Model for Community-Based Learning. Journal of Higher Education Outreach and Engagement, 17(1). https://www.proquest.com/docview/3468983
+Stokamer, S. (2013). Pedagogical Catalysts of Civic Competence: The Development of a Critical Epistemological Model for Community-Based Learning. Journal of Higher Education Outreach and Engagement, 17(1). https://eric.ed.gov/?id=EJ1005302
 
 `q2 · correlational analysis` · `i3 · r = .569 (i3 under r bins)` · `associational · r1`
 
-Pearson correlation analysis of pedagogical items with civic competence outcome mean scores from the five-year course evaluation dataset. The syllabus-service connection (r = .569) and diversity exploration (r = .552) were the two strongest associations reported.
+Pearson correlation analysis of pedagogical items with civic competence outcome mean scores from five years of course evaluation surveys, in which students reported both the teaching practices and their own learning. The syllabus-service connection (r = .569) and diversity exploration (r = .552) were the two strongest associations reported.
 
 > "The pedagogical practices with the strongest relationships to civic competence were exploration of diversity (r = .552) and a syllabus that clearly connects service work to course content ( r = .569)."
 
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Which course features go with better outcomes: an explicit link to course concepts, diversity, structured reflection?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **3 distinct studies** (1 associational, 1 causal, 1 qualitative), `q1`–`q2`, 1 of 3 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Which course features go with better outcomes: an explicit link to course concepts, diversity, structured reflection?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **7 distinct studies** (4 causal, 2 associational, 1 qualitative), `q1`–`q3`, 2 of 7 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
-| Stokamer 2013 | q2 · associational · r1 | i3 · r = .569 (i3 under r bins); i2 | this claim; [Exploration of diversity is associated with all civic competence outcomes in community-bas](diversity-enhances-all-civic-competence-outcomes.md) (supports) |
-| [Sturgill 2014](https://doi.org/10.20343/teachlearninqu.2.1.81) | q2 · causal · r1 | i? | [In one graduate service-learning course, guided written reflection contained more analytic](guided-reflection-yields-more-higher-order-paragraphs-than-free.md) (supports) |
+| Stokamer 2013 | q2 · associational · r1 | i3 · r = .569 (i3 under r bins); i2 | this claim; [Students who reported exploring diversity in community-based learning courses also rated their civic competence higher on every outcome](diversity-enhances-all-civic-competence-outcomes.md) (supports) |
+| [Sturgill 2014](https://doi.org/10.20343/teachlearninqu.2.1.81) | q2 · causal · r1 | i? | [In small studies, reflection guided by specific questions tended to reach higher levels than free or loosely prompted reflection, though the results are not uniform](guided-reflection-yields-more-higher-order-paragraphs-than-free.md) (supports) |
 | [Engeström & Käyhkö 2021](https://doi.org/10.1080/10508406.2021.1908296) | q1 · qualitative · r2 | i? | [Community projects need conceptual framing to avoid narrowing the learning object](community-projects-need-conceptual-framing-to-avoid-narrowing-the-learning-object.md) (supports) |
 <!-- synthesis:end -->
 
@@ -63,5 +63,5 @@ One correlational analysis of a five-year course-evaluation dataset is recorded.
 
 ## Related Claims
 - [A specific civic education subject provides valuable knowledge but is insufficient on its own to develop civic competence](civic-subject-alone-insufficient.md) — related
-- [Exploration of diversity is associated with all civic competence outcomes in community-based learning courses](diversity-enhances-all-civic-competence-outcomes.md) — related
+- [Students who reported exploring diversity in community-based learning courses also rated their civic competence higher on every outcome](diversity-enhances-all-civic-competence-outcomes.md) — related
 - [Community projects need conceptual framing to avoid narrowing the learning object](community-projects-need-conceptual-framing-to-avoid-narrowing-the-learning-object.md) — related

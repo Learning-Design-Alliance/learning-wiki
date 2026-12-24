@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Teachers' Grow use is strongly influenced by technology professional development, their own use of technology, and principal support for Grow"
-description: "Teachers' Grow use is strongly influenced by technology professional development, their own use of technology, and principal support for Grow"
+title: "Teachers who report more technology professional development, more technology use of their own, and stronger principal support also report greater use of and belief in the Grow data reports"
+description: "Teachers who report more technology professional development, more technology use of their own, and stronger principal support also report greater use of and belief in the Grow data reports"
 id: tech-pd-own-use-influence-grow
 status: review
 generated:
@@ -21,7 +21,7 @@ sources:
     rigour: 2
 ---
 
-# Teachers' Grow use is strongly influenced by technology professional development, their own use of technology, and principal support for Grow
+# Teachers who report more technology professional development, more technology use of their own, and stronger principal support also report greater use of and belief in the Grow data reports
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q2`
@@ -38,7 +38,7 @@ John Q. Easton, Stuart Luppescu. (2004). Teacher and Principal Responses to the 
 
 `q2 · i?` · `associational · r2`
 
-HLM analysis of the 2003 survey; the printed table reports professional development in technology at 0.36 (SE 0.05, p < 0.000) and teacher use of technology at 0.44 (SE 0.06, p < 0.000). Bar graphs of Grow scores by quartile of each factor show, in the brief's words, "large differences" — descriptive, untested visual contrasts. No standardized effect size is printed.
+HLM analysis of the 2003 survey; the printed table reports professional development in technology at 0.36 (SE 0.05, p < 0.000) and teacher use of technology at 0.44 (SE 0.06, p < 0.000). Principal use of Grow is also a significant predictor at 0.19 (SE 0.05, p < 0.000). The outcome is a self-report scale from one survey. Bar graphs of Grow scores by quartile of each factor show, in the brief's words, "large differences" — descriptive, untested visual contrasts. No standardized effect size is printed.
 
 > "We find that teachers' Grow use is strongly influenced by three important factors: Professional Development in Technology , Teachers' Own Use of Technology, and Principal Support for Grow."
 

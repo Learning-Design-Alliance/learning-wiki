@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "In a within-subject study, Tutorly improved post-test performance from 61.9% to 76.6% for learners studying exploratory data analysis from a streamcast"
-description: "In a within-subject study, Tutorly improved post-test performance from 61.9% to 76.6% for learners studying exploratory data analysis from a streamcast"
+title: "After a session using both Tutorly and YouTube with ChatGPT, learners scored higher on an exploratory data analysis quiz (61.9% before, 76.6% after)"
+description: "After a session using both Tutorly and YouTube with ChatGPT, learners scored higher on an exploratory data analysis quiz (61.9% before, 76.6% after)"
 id: tutorly-within-subject-post-test-gain
 status: review
 generated:
@@ -9,26 +9,25 @@ generated:
   at: 2026-11-20
 evidence_strength: moderate
 newest_evidence: 2024
-source_checked: 2026-12-22
 sources:
   - id: wengxi-li-2024
     resource: "https://doi.org/10.48550/arXiv.2405.12946"
     title: "Wengxi Li, Roy Pea, Nick Haber, and Hari Subramonyam. (2024). Tutorly: Turning Programming Videos Into Apprenticeship Learning Environments with LLMs. [doi:10.48550/arXiv.2405.12946](https://doi.org/10.48550/arXiv.2405.12946)"
     author: Wengxi Li, Roy Pea, Nick Haber, and Hari Subramonyam
-    q: 3
+    q: 1
     i: "?"
     kind: causal
     rigour: 1
 ---
 
-# In a within-subject study, Tutorly improved post-test performance from 61.9% to 76.6% for learners studying exploratory data analysis from a streamcast
+# After a session using both Tutorly and YouTube with ChatGPT, learners scored higher on an exploratory data analysis quiz (61.9% before, 76.6% after)
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q3`
-> **Currency** · newest study 2024 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
+> **Evidence** · 1 study · causal `r1` · `q1`
+> **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Using Tutorly while learning from a programming streamcast significantly improved participants' post-test questionnaire performance compared to their baseline. [→ Wengxi Li 2024](#wengxi-li-2024)
+`q1 i?` Quiz scores rose from 61.9% before to 76.6% after a session in which every participant used both Tutorly and YouTube with ChatGPT, so the gain cannot be credited to Tutorly alone. [→ Wengxi Li 2024](#wengxi-li-2024)
 
 ## Evidence
 
@@ -36,9 +35,9 @@ sources:
 
 Wengxi Li, Roy Pea, Nick Haber, and Hari Subramonyam. (2024). Tutorly: Turning Programming Videos Into Apprenticeship Learning Environments with LLMs. [doi:10.48550/arXiv.2405.12946](https://doi.org/10.48550/arXiv.2405.12946)
 
-`q3 · i?` · `causal · r1`
+`q1 · i?` · `causal · r1`
 
-A within-subject user study with 16 participants learning exploratory data analysis from a streamcast; the article reports Tutorly "significantly improved their performance from 61.9% to 76.6%" on a post-test questionnaire. No effect size is printed.
+Sixteen people who knew R but were new to exploratory data analysis took a five-question pre-test, worked with one video in Tutorly and another on YouTube with ChatGPT in random order, then took a five-question post-test on a new video. There was no quiz between the two conditions, so the rise from 61.9% to 76.6% does not compare Tutorly with the alternative. By learning goal, only chart interpretation rose significantly (p = .039); choosing a visualisation (p = .150) and proposing a hypothesis (p = .544) did not. No effect size is printed.
 
 > "In a within-subject study with 16 participants learning exploratory data analysis from a streamcast, Tutorly significantly improved their performance from 61.9% to 76.6% based on a post-test questionnaire."
 

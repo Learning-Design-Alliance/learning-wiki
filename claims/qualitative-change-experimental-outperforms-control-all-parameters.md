@@ -60,5 +60,5 @@ The authors' summary of the qualitative comparison in Results: the experimental 
 
 ## Related Claims
 - [PCMC-A favored children over both control groups on standardized cognition and parent-reported behavior, with effect sizes from one-quarter to one-half a standard deviation](pcmc-a-cognition-behavior-gains-quarter-half-sd.md) — related
-- [A teacher-coaching CAL program produces significant intent-to-treat gains in elementary and middle school math performance of 0.12-0.22 standard deviations](cal-teacher-coaching-itt-math-gains-012-022-sd.md) — related
+- [Weekly coaching of teachers in using computer-assisted learning raised grade 3-6 math scores by 0.12-0.17 standard deviations over a year, with no significant effect in grades 7-8](cal-teacher-coaching-itt-math-gains-012-022-sd.md) — related
 - [Graduated prompts training also increased the number of transformations children applied correctly, indicating progression in task-solving strategies](graduated-prompts-training-transformations.md) — related

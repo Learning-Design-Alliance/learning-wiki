@@ -47,8 +47,8 @@ Independent-samples t-test comparing posttest SRSSDL scores of the experimental 
 ## Related Claims
 - [Undergraduates in a blended learning environment achieved significantly higher self-directed learning post-test scores than students in two traditionally taught control groups](blended-learning-higher-sdl-posttest-than-traditional.md) — related
 - [The chatbot-supported experimental group’s self-directed learning scores showed a statistically significant rise from pretest to posttest in a within-group comparison.](chatbot-significant-sdl-gain-pretest-posttest.md) — related
-- [Self-directed learning scores increased significantly within all three groups over the course](sdl-gains-significant-in-all-groups.md) — related
+- [Self-rated readiness for self-directed learning rose significantly from pre-test to post-test in the blended group and in both face-to-face groups](sdl-gains-significant-in-all-groups.md) — related
 - [Undergraduates in a blended learning environment achieved significantly higher self-regulated learning post-test scores than students in two traditionally taught control groups](blended-learning-higher-srl-posttest-than-traditional.md) — related
 - [An eight-week flipped classroom procedure increased ninth graders' self-directed learning readiness relative to traditional instruction](flipped-classroom-increased-self-directed-learning-readiness.md) — related
-- [Self-regulated learning scores increased significantly within the blended group and Control 1 but not significantly within Control 2](srl-within-group-gains-mixed-across-controls.md) — related
+- [Self-rated self-regulated learning rose significantly from pre-test to post-test in the blended group and one face-to-face group but not in the other face-to-face group](srl-within-group-gains-mixed-across-controls.md) — related
 - [Teacher candidates taught with an eight-week self-directed learning (SDL) design rated their SDL skills higher at posttest, adjusted for pretest, than those taught by lecture](sdl-instructional-design-raises-total-sdl-scores.md) — related

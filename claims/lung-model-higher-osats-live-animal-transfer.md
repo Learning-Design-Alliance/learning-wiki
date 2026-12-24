@@ -61,12 +61,12 @@ Domain-level OSATS comparison in the same live animal assessment (Fig. 4). Four 
 > "higher scores were observed in four of the five OSATS domains, including thoracoscope handling (4.11 ± 0.65 vs. 3.19 ± 0.85; p < 0.001), tissue handling (3.65 ± 0.74 vs. 2.73 ± 0.91; p < 0.001), orientation (4.00 ± 0.56 vs. 3.04 ± 0.82; p < 0.001), and specimen extraction (3.50 ± 0.86 vs. 2.69 ± 0.88; p = 0.002), whereas stapling scores were comparable between groups (3.92 ± 0.62 vs. 3.76 ± 0.65; p = 0.390)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Describes itself as a randomised trial with a computer-generated list and also as "a retrospective analysis of routine simulation training". It does not say whether the OSATS raters were blinded.
 
 ## Related Claims
 - [Residents trained on the 3D-printed lung model reported greater confidence performing thoracoscopic wedge resection than FLS-trained residents](lung-model-greater-trainee-confidence.md) — related
 - [Residents trained on a high-fidelity 3D-printed lung model scored higher on a posttraining thoracic anatomy test than residents trained on an FLS box trainer](lung-model-higher-posttraining-anatomy-scores.md) — related
 - [Hybrid tools combining checklists with global rating scales (ASSET, OSATS) show promise but require further validation in the live operative theater](hybrid-tools-asset-osats-promise-live-theater-unvalidated.md) — a broader claim this one bears on
-- [High-fidelity simulation methods (simulators, 3D models, cadaver-based practice) are associated with superior Acquisition retention, though some studies report contradictory findings](high-fidelity-simulation-associated-with-superior-acquisition-retention.md) — a broader claim this one bears on
+- [In a review of ultrasound training, practice with simulators, 3D models or cadavers was associated with better retention of scanning (image acquisition) skill, though some studies found the opposite](high-fidelity-simulation-associated-with-superior-acquisition-retention.md) — a broader claim this one bears on
 - [Trainees trained on an animal-experiment-based simulation platform achieved significantly higher anatomy scores than control trainees (d = 0.68)](simulation-platform-higher-anatomy-scores-endoscopic-thyroidectomy.md) — related
 - [Educator-guided D-Box simulator training enabled novices to perform acceptable wedge resection, though the educator's score advantage was not significant](educator-guided-dbox-training-novice-wedge-resection.md) — related

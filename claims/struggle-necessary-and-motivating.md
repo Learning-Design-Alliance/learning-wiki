@@ -46,6 +46,6 @@ Reflexive narrative from Mohan in the struggle-as-motivation subsection of the f
 
 ## Related Claims
 - [Experienced effort-by-need frustration is neither a necessary requirement nor a typical concomitant of high-quality learning](need-frustration-not-necessary-for-learning.md) — reports the opposite
-- [Students' self-reports of task effortfulness do not validly indicate a task's object-level cognitive requirements](effort-self-reports-not-valid-cognitive-requirements.md) — related
+- [Students' self-reports of task effortfulness may reflect their feelings and motivational beliefs as well as the task's cognitive requirements](effort-self-reports-not-valid-cognitive-requirements.md) — related
 - [In-situ analysis of challenge episodes reveals a wide range of cognitive, motivational, emotional, and socially oriented micro-level challenges in collaborative learning](challenge-episodes-reveal-micro-level-challenges.md) — related
 - [Negative emotions are not uniformly detrimental; differentiation by valence, arousal, and object focus is needed](negative-emotions-not-uniformly-detrimental.md) — related

@@ -52,4 +52,4 @@ The dissertation reports, citing Yoshii (2006), a mixed-design repeated-measure 
 - [In Chun and Plass's CyberBuch studies, the text + picture annotation group significantly outperformed text-definition and text + video groups on a vocabulary test](chun-plass-text-picture-outperformed-text-video.md) — related
 - [Multiple (text+visual) hypertext glosses have a large, positive effect on L2 vocabulary acquisition compared with single (text-only) glosses](multiple-glosses-large-positive-effect-l2-vocabulary.md) — related
 - [Both giving and receiving marginal L1 glosses improve L2 vocabulary learning on a fill-in-the-blank test relative to no glosses](marginal-l1-glosses-improve-fill-in-blank-vocabulary.md) — related
-- [Video annotations outperform picture and text-only annotations for learning difficult vocabulary words](video-annotations-outperform-pictures-for-difficult-words.md) — related
+- [Seventh-graders who read with video annotations scored higher on difficult English words than classes given picture or text-only annotations](video-annotations-outperform-pictures-for-difficult-words.md) — related

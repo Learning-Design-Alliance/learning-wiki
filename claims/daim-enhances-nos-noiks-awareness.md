@@ -51,4 +51,4 @@ Qualitative DAIM findings from classroom observation schedules and questionnaire
 - [Grade 9 learners exposed to the DAIM intervention improved their Meteorological Literacy Test scores far more than control-group learners](daim-intervention-improves-mlt-scores.md) — related
 - [Grade 9 learners held little Indigenous Knowledge Systems knowledge and saw no connection between IKS and weather-related geography](learners-little-iks-knowledge-no-weather-connection.md) — related
 - [Both groups held largely equipollent, co-existing scientific and IKS-based views of weather before the intervention](equipollent-coexisting-weather-views.md) — related
-- [Most learners agreed that using indigenous knowledge to learn geography can help them understand the weather better](learners-endorse-iks-for-weather-understanding.md) — related
+- [In one South African school, 16 grade 9 learners (reported as 80%) agreed that using indigenous knowledge to learn geography can help them understand the weather better](learners-endorse-iks-for-weather-understanding.md) — related

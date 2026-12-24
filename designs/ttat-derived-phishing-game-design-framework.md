@@ -41,7 +41,7 @@ The book proposes a game design framework in which the elements of a model deriv
 ### Claims
 
 - [Six Motivational Elements Phishing Game Framework](../claims/six-motivational-elements-phishing-game-framework.md) [+M]
-- [The mobile game is somewhat effective in enhancing the user's phishing awareness](../claims/mobile-game-somewhat-effective-phishing-awareness.md) [+W]
+- [Participants who played an anti-phishing mobile game raised their score at telling phishing from legitimate websites from 55% to 84%, while a group who read an anti-phishing website barely changed](../claims/mobile-game-somewhat-effective-phishing-awareness.md) [+W]
 - [Threat perception, safeguard effectiveness, self-efficacy, perceived severity and perceived susceptibility positively impact threat avoidance behaviour, whereas safeguard cost negatively impacts it](../claims/framework-elements-impact-avoidance-behaviour.md) [+W]
 - [Playing the mobile phishing-identification game significantly improved participants' phishing avoidance behaviour from pre-test to post-test](../claims/mobile-phishing-game-improves-avoidance-behaviour.md) [+W]
 - [Scores for participants who played the mobile anti-phishing game rose from pre-test to post-test when identifying phishing and legitimate websites, while a randomly assigned website-reading group barely changed, in one small two-group study](../claims/mobile-game-significant-pre-post-phishing-improvement.md) [+W]

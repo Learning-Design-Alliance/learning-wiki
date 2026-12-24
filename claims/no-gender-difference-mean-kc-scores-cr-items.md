@@ -14,8 +14,8 @@ sources:
     resource: "https://doi.org/10.1187/cbe.14-01-0018"
     title: "Federer Meghan Rector, Nehm Ross H., Pearl Dennis K. (2016). Examining Gender Differences in Written Assessment Tasks in Biology: A Case Study of Evolutionary Explanations. CBE—Life Sciences Education. https://doi.org/10.1187/cbe.14-01-0018"
     author: Federer Meghan Rector, Nehm Ross H., Pearl Dennis K.
-    q: 3
-    i: "?"
+    q: 2
+    i: 0
     kind: associational
     rigour: 2
 ---
@@ -23,11 +23,11 @@ sources:
 # Males and females show no significant difference in mean key-concept scores on constructed-response natural selection items or item strands
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r2` · `q3`
+> **Evidence** · 1 study · associational `r2` · `q2` · `i0` negligible
 > **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Mean KC scores did not differ significantly between males and females on individual CR items or on four-item strands. [→ Federer Meghan Rector 2016](#federer-meghan-rector-2016)
+`q2 i0` Mean KC scores did not differ significantly between males and females on individual CR items or on four-item strands. [→ Federer Meghan Rector 2016](#federer-meghan-rector-2016)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Federer Meghan Rector, Nehm Ross H., Pearl Dennis K. (2016). Examining Gender Differences in Written Assessment Tasks in Biology: A Case Study of Evolutionary Explanations. CBE—Life Sciences Education. https://doi.org/10.1187/cbe.14-01-0018
 
-`q3 · i?` · `associational · r2`
+`q2 · i0` · `associational · r2`
 
-Mean raw-score analysis of ACORNS constructed-response responses from undergraduate biology majors and nonmajors (e.g., ELSP strand n = 680, MSLG n = 184, SRPE n = 640) compared independent t tests of male and female KC scores. The article reports "no significant difference in mean KC scores"; equivalence was not tested.
+Mean raw-score analysis of ACORNS constructed-response responses from undergraduate biology majors and nonmajors (e.g., ELSP strand n = 680, MSLG n = 184, SRPE n = 640) compared independent t tests of male and female KC scores. The article reports "no significant difference in mean KC scores", with Cohen's d of 0.00, 0.02 and 0.10 for the three strands; equivalence was not tested.
 
 > "There was no significant difference in mean KC scores between males and females on individual CR items or on strands of items (i.e., four-item sequence, grouped by item features; Table 3)."
 
@@ -45,7 +45,7 @@ Mean raw-score analysis of ACORNS constructed-response responses from undergradu
 
 
 ## Related Claims
-- [The vast majority of ACORNS items showed no differential item functioning by gender; only the Prosimian and Penguin items showed KC performance differences](dif-limited-to-prosimian-penguin-items.md) — related
+- [Most ACORNS items showed no differential functioning by gender; males had slightly more difficulty using key concepts on only two items (Prosimian and Penguin)](dif-limited-to-prosimian-penguin-items.md) — related
 - [Item familiarity relates to differential test functioning by gender: males tended to incorporate fewer KCs for unfamiliar taxa, while females tended to incorporate fewer NIs for familiar taxa](item-familiarity-dtf-gender.md) — reports the opposite
 - [No significant gender effects emerged when comparing MC (CINS) and CR (ACORNS) mean performance, though pairwise comparisons suggested females were more frequently ranked higher on CR items](mc-cr-format-gender-comparison.md) — related
 - [Item position within a strand showed no significant gender achievement differences on constructed-response explanation tasks](no-gender-difference-item-position.md) — related

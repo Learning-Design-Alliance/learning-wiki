@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Small isolated effects on family conflict (negative) and parent-teacher joining (positive) appeared but were not enduring and may be spurious
-description: Small isolated effects on family conflict (negative) and parent-teacher joining (positive) appeared but were not enduring and may be spurious
+title: "Being offered FAST was followed by slightly more reported family conflict in one cohort and slightly better parent-teacher joining in the other, but neither effect lasted or recurred and both may be spurious"
+description: "Being offered FAST was followed by slightly more reported family conflict in one cohort and slightly better parent-teacher joining in the other, but neither effect lasted or recurred and both may be spurious"
 id: fast-isolated-small-effects-possibly-spurious
 status: review
 generated:
@@ -16,19 +16,19 @@ sources:
     title: "Bos, J., Spier, E., Bandeira de Mello, V., González, R., & Huang, F. (2018). Investing in Innovation (i3) Validation Study of Families and Schools Together (FAST) Final Report. American Institutes for Research. https://evidenceforessa.org/program/families-and-schools-together-fast/"
     author: "Bos, J., Spier, E., Bandeira de Mello, V., González, R., & Huang, F."
     q: 3
-    i: "?"
+    i: 1
     kind: causal
     rigour: 3
 ---
 
-# Small isolated effects on family conflict (negative) and parent-teacher joining (positive) appeared but were not enduring and may be spurious
+# Being offered FAST was followed by slightly more reported family conflict in one cohort and slightly better parent-teacher joining in the other, but neither effect lasted or recurred and both may be spurious
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r3` · `q3`
+> **Evidence** · 1 study · causal `r3` · `q3` · `i1` small
 > **Currency** · newest study 2018 · checked against its sources 2026-10-16 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q3 i?` FAST showed a small statistically significant negative effect on family conflict for Cohort 2 at end of Grade 1 (effect size .26 SD), not found for Cohort 1 or other time points, and may be spurious. [→ Bos 2018](#bos-2018)
+`q3 i1` Families in schools offered FAST reported more conflict than control families in Cohort 2 at the end of Grade 1 (.26 SD), and parent-teacher Joining was higher in Cohort 1 at the end of kindergarten (.28 SD); the authors did not find either effect in the other cohort or at other time points and say both may be spurious. [→ Bos 2018](#bos-2018)
 
 ## Evidence
 
@@ -36,14 +36,14 @@ sources:
 
 Bos, J., Spier, E., Bandeira de Mello, V., González, R., & Huang, F. (2018). Investing in Innovation (i3) Validation Study of Families and Schools Together (FAST) Final Report. American Institutes for Research. https://evidenceforessa.org/program/families-and-schools-together-fast/
 
-`q3 · i?` · `causal · r3`
+`q3 · i1` · `causal · r3`
 
-RCT analysis using the Child-Parent Relationship Scale Conflict subscale found a negative effect of ".26 SD" for Cohort 2 at Grade 1 only; no effect on the Closeness subscale or at other time points, so the authors judged it possibly spurious.
+Sixty schools were randomised to offer FAST or not. On the Child-Parent Relationship Scale Conflict subscale, families in FAST schools reported more conflict (.26 SD) in Cohort 2 at the end of Grade 1 only, with no effect on the Closeness subscale. Joining, a parent-teacher relationship subscale, was higher (.28 SD) in Cohort 1 at the end of kindergarten and the difference disappeared in Grades 1 and 2. The authors judged both possibly spurious.
 
 > "offering FAST had a small yet statistically significant negative effect on family conflict for Cohort 2 at the end of Grade 1 (effect size .26 SD), meaning that families in Cohort 2 in FAST treatment group schools reported more conflict than families in control group schools who were not offered FAST."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The report's summary understates its own tables: Exhibit 6 marks a negative vocabulary (PPVT-IV) effect for Cohort 1 in Grade 1 (appendix: -0.23 SD, p = .019) and the appendix prints a school-based involvement effect for Cohort 2 in kindergarten (0.24 SD, p = .012), while the prose says there was no significant effect on either.
 
 ## Learner Variables
 - [Social Supports](../learner-variables/social-supports.md) — outcome: instruction changes it

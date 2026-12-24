@@ -49,7 +49,7 @@ Structural path estimates from the CB-SEM of 980 students; the article reports s
 ## Related Claims
 - [All six predictor constructs correlate positively and significantly with ethical GenAI use, ranging from r = 0.370 to r = 0.507](bivariate-correlations-ethical-genai-predictors.md) — related
 - [GenAI literacy dimensions predict critical monitoring beyond traits, use frequency, and perceptions, with critical-ethical awareness the strongest predictor](genai-literacy-predicts-critical-monitoring.md) — related
-- [AI task scaffolding is positively associated with critical thinking and technical problem-solving among AI-using university students](ai-task-scaffolding-positive-higher-order-outcomes.md) — related
+- [AI task scaffolding is positively associated with self-rated critical thinking and technical problem-solving among AI-using university students](ai-task-scaffolding-positive-higher-order-outcomes.md) — related
 - [Critical-ethical awareness plays a dual role: it negatively predicts general GenAI reliance but positively predicts shortcut reliance](critical-ethical-awareness-dual-role-reliance.md) — related
 - [AI literacy is strongly associated with students' critical AI evaluation in generative-AI-supported learning](ai-literacy-enhances-critical-ai-evaluation.md) — related
 - [Ethical reasoning and reflective thinking are reported as the strongest predictors of sustainable and trustworthy AI use](ethical-reasoning-strongest-predictor-trustworthy-ai-use.md) — reports the opposite

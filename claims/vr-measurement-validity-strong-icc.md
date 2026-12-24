@@ -65,5 +65,5 @@ Inter-rater reliability across participants in both methods; mean ICCs ranged fr
 
 
 ## Related Claims
-- [Novices made fewer total errors in VR than in cross-sectional viewing, with a trend approaching significance](novices-fewer-errors-vr-trend.md) — related
+- [Novices' total errors were not significantly lower in VR than in cross-sectional viewing of temporal bones, although their fiducial measurement errors were](novices-fewer-errors-vr-trend.md) — related
 - [Novices unexpectedly scored higher than experts on OSAUS for HMD measurement in a simulated setting](osaus-novice-higher-than-expert-scores.md) — related

@@ -46,7 +46,7 @@ Unpaired t tests with Bonferroni correction on BEG-coded behavior of the 36 inte
 
 ## Related Claims
 - [Intervention students spent proportionally more time discussing question sets and supporting peers, and less time off-table, than comparison students](beg-individual-engagement-favors-intervention.md) — related
-- [Kindergarten triads sharing one computer with three mice and interdependent roles enhanced social skills](kindergarten-triads-shared-computer-social-skills.md) — related
+- [Sharing one computer with three mice and interdependent roles is reported to have enhanced the social skills of kindergarten triads](kindergarten-triads-shared-computer-social-skills.md) — related
 - [In school studies, cooperative and peer-learning methods that reward groups on every member's individual learning raised achievement more than methods without such rewards](cooperative-learning-group-rewards-and-individual-accountability.md) — a broader claim this one bears on
 - [Linear path design in EERs tends to foster collaboration, while open-path structures enable positive social interdependence](eer-path-design-collaboration.md) — related
 - [Traditional group work without structured interdependence was followed by falling learning and achievement goals and rising social reinforcement goals](unstructured-group-work-shifts-goals-social-reinforcement.md) — related

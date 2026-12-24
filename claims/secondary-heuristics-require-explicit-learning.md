@@ -51,7 +51,7 @@ Theoretical argument in the section on explicit learning of heuristics: the arti
 - [Heuristic and algorithmic training conditions do not differ in posttest problem-solving performance](no-posttest-difference-between-training-conditions.md) — related
 - [Studying worked examples is more effective and more efficient than problem solving for novice learners (the worked example effect)](worked-example-effect-novices-review.md) — related
 - [Strategy Instruction Improves Learning](strategy-instruction-improves-learning.md) — a broader claim this one bears on
-- [Youth engaged free-choice learning heuristics in everyday problem-solving but typically skipped the assess phase](youth-skip-assess-phase-free-choice-heuristics.md) — related
+- [High school students used problem-solving heuristics in everyday life but did not necessarily assess their solutions afterwards](youth-skip-assess-phase-free-choice-heuristics.md) — related
 - [Explicit CT instruction combined with practice improves students' unbiased reasoning on instructed and practiced heuristics-and-biases items from pretest to immediate posttest](ct-instruction-practice-improves-unbiased-reasoning.md) — a narrower finding that bears on this claim
 - [Very general skills may be biologically primary and therefore unteachable; claimed general-skills training should be tested with far transfer](general-skills-possibly-primary-unteachable.md) — reports the opposite
 - [Learning mathematics and physical science is secondary learning that requires effort, unlike instinctive primary learning](primary-versus-secondary-learning.md) — a broader claim this one bears on

@@ -49,6 +49,6 @@ Independent t-test comparing post-test scores of 9 control and 12 intervention G
 - [Experimental and control groups did not differ significantly in pre-test science achievement before the intervention](7e-study-pretest-equivalence.md) — related
 - [Experimental and control groups were statistically equivalent in ICT knowledge before the intervention](groups-equivalent-pretest-tpack.md) — related
 - [The four groups were equivalent in prior science knowledge before the intervention](gpa-study-pretest-equivalence.md) — related
-- [First-year medical students taught respiratory physiology with simulation-based education showed significantly greater knowledge gain than students receiving traditional small group teaching](sbe-greater-knowledge-gain-than-tsgt-first-year-physiology.md) — related
+- [First-year medical students gained about 3 points on a respiratory physiology test after simulation-based teaching and about 2 after small group teaching, but the reported test of the difference is unreliable](sbe-greater-knowledge-gain-than-tsgt-first-year-physiology.md) — related
 - [Pre- and post-test scores did not differ significantly between Group A and Group B, the two teams assigned different physiological topics](no-topic-group-difference-model-making.md) — related
 - [E-learning with toolbox did not significantly outperform printed-algorithm teaching on post-intervention simulated performance](e-learning-no-better-than-algorithm-gps.md) — related

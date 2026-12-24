@@ -66,6 +66,5 @@ Descriptive post-test comparison on the motivation-to-learn-science scale in the
 
 ## Related Claims
 - [Fourth graders taught science with the Jigsaw strategy acquired more scientific concepts than peers taught the traditional way](jigsaw-improves-scientific-concept-acquisition-fourth-grade.md) — related
-- [Think–Pair–Share instruction produces a large statistically significant achievement advantage over traditional teaching in third-grade science](tps-large-achievement-advantage-third-grade-science.md) — related
-- [Blended teaching produced significantly higher mathematics achievement than traditional teaching among third graders, accounting for 32.6% of posttest variance](blended-teaching-third-grade-maths-achievement.md) — related
+- [Third graders in blended-teaching classes scored higher on a mathematics test than those in traditionally taught classes, after adjusting for pretest scores](blended-teaching-third-grade-maths-achievement.md) — related
 - [GPA-based interdisciplinary science instruction produced significantly higher science achievement than regular instruction after five weeks](gpa-interdisciplinary-science-posttest-advantage.md) — related

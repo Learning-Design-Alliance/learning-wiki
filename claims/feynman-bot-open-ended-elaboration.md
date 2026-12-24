@@ -46,7 +46,7 @@ Thematic analysis of open-ended responses in the same controlled experiment; all
 
 ## Related Claims
 - [A majority of Feynman Bot users reported feeling comfortable enough with the material to teach it to new learners, and over 80% preferred the bot over rewatching or rereading](feynman-bot-comfort-and-preference.md) — related
-- [Self-regulated learners who discussed lecture material with the Feynman Bot achieved higher mean learning gains than passive learners studying the same material for the same time](feynman-bot-higher-learning-gain.md) — related
+- [In a small trial with 14 working adults, those who discussed lectures with the Feynman Bot had a higher mean learning gain than passive learners, with no significance test reported](feynman-bot-higher-learning-gain.md) — related
 - [Learning gains were more consistent (lower standard deviation) among Feynman Bot learners than passive learners, including a negative gain in the control group](feynman-bot-consistent-gains.md) — related
 - [Open reproduction questions yield fewer reproductive answers but more elaborative answers and more non-response than closed reproduction questions](open-vs-closed-reproduction-question-response-patterns.md) — related
 - [Prompting learners to self-explain, one generative strategy, improves learning by a moderate average amount; other generative activities are not tested by the evidence recorded here](generative-processing-improves-learning.md) — a broader claim this one bears on

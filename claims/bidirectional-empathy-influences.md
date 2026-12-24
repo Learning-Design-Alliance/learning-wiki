@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Formal empathy teaching, role models, and encouragement can each either enhance or diminish medical student empathy depending on their quality
-description: Formal empathy teaching, role models, and encouragement can each either enhance or diminish medical student empathy depending on their quality
+title: "Medical students report that formal empathy teaching, role models and encouragement can each strengthen or weaken their empathy, depending on their quality"
+description: "Medical students report that formal empathy teaching, role models and encouragement can each strengthen or weaken their empathy, depending on their quality"
 id: bidirectional-empathy-influences
 status: review
 generated:
@@ -36,16 +36,16 @@ sources:
     rigour: 3
 ---
 
-# Formal empathy teaching, role models, and encouragement can each either enhance or diminish medical student empathy depending on their quality
+# Medical students report that formal empathy teaching, role models and encouragement can each strengthen or weaken their empathy, depending on their quality
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · review `r3` · `q2`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Formal empathy teaching mostly had a positive influence, but formulaic 'tick-box' assessment approaches detrimentally affected students' ability to empathise. [→ Howick et al. 2023](#howick-et-al-2023)
-`q2 i?` Positive role models encouraged empathy while negative role models had the opposite effect, reported across 12 studies. [→ Howick et al. 2023 (2)](#howick-et-al-2023-2)
-`q2 i?` Encouragement from peers or seniors improved students' ability to express empathy, though not all encouragement was positive. [→ Howick et al. 2023 (3)](#howick-et-al-2023-3)
+`q2 i?` Formal empathy teaching was mostly believed to have a positive influence, but students described formulaic 'tick-box' approaches, taught to pass exams, as harming their ability to empathise. [→ Howick et al. 2023](#howick-et-al-2023)
+`q2 i?` Positive role models were reported to encourage empathy and negative role models to have the opposite effect, across 12 studies. [→ Howick et al. 2023 (2)](#howick-et-al-2023-2)
+`q2 i?` Students reported that encouragement from peers or seniors improved their ability to express empathy, though not all encouragement was positive. [→ Howick et al. 2023 (3)](#howick-et-al-2023-3)
 
 ## Evidence
 

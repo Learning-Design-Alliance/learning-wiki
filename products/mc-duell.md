@@ -13,7 +13,7 @@ generated:
 # MC-Duell
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 8 claims (5 for, 3 against) · 5 studies (3 causal, 1 associational, 1 design), `q2`–`q3` · 1 of 5 report an effect size · 8 claims rest on one study
+> **Evidence** · 8 claims (5 for, 3 against) · 5 studies (3 causal, 1 associational, 1 design), `q1`–`q3` · 1 of 5 report an effect size · 8 claims rest on one study
 
 ## Description
 MC-Duell is an AngularJS and ExpressJS web application developed by Kirsch for real-time competitive evidence-based-medicine multiple-choice quiz matches.
@@ -29,7 +29,7 @@ MC-Duell is an AngularJS and ExpressJS web application developed by Kirsch for r
 - [MC-Duell training produced no evidence of improved e-test performance; score gains were attributable to chance](../claims/mc-duell-no-e-test-learning-effect.md) [-W]
 - [Medical students rated friendly peer competition and focus on the activity highest among the engagement features of gamified TurningPoint games, and focus on the prize lowest](../claims/peer-competition-focus-top-engagement-aspects.md) [+W]
 - [Competition-widget modules increase engagement: more time in the training module and more tests taken, with less self-reported outside study time](../claims/competition-widgets-increase-module-engagement.md) [+M]
-- [Internal medicine residents identified the leaderboard as the single most important motivator of participation in a gamified knowledge competition.](../claims/leaderboard-top-motivator-residents-kaizen-im.md) [+M]
+- [Internal medicine residents identified the leaderboard as the single most important motivator of participation in a gamified knowledge competition.](../claims/leaderboard-top-motivator-residents-kaizen-im.md) [+W]
 - [The multiple-choice practice advantage over true—false practice on comprehension outcomes was consistently observed across Experiments 2, 3, and 4](../claims/mc-over-tf-advantage-consistent-across-experiments.md) [+M]
 
 ## Related Products and Programmes

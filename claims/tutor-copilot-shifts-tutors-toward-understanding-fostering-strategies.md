@@ -9,7 +9,6 @@ generated:
   at: 2026-10-12
 evidence_strength: moderate
 newest_evidence: 2025
-source_checked: 2026-12-23
 sources:
   - id: rose-e-wang-2024
     resource: "https://doi.org/10.48550/arxiv.2410.03017"
@@ -33,12 +32,12 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 causal `r3` · `q3`
-> **Currency** · newest study 2025 · checked against its sources 2026-12-23 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2025 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
 > **Design limits** · Rose E. Wang 2025 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-10-25)
 
 ## Subclaims
 `q3 i?` In a logit regression on 241,005 classified tutor messages, treatment tutors used "prompting the student to explain" approximately 10% more than control tutors, and control tutors used generic encouragement approximately 10% more; both differences were robust across specifications and multiple-testing adjustments. [→ Rose E. Wang 2024](#rose-e-wang-2024)
-`q3 i?` In an alternative specification (z-scored log odds, not accounting for repeated pairs), control tutors appeared to rely more on strategies that directly lead students to the solution or provide passive support, such as giving away the answer or providing the solution strategy; in the main specification, reduced answer-giving appeared only among the most experienced treatment tutors. [→ Rose E. Wang 2025 (2)](#rose-e-wang-2025-2)
+`q3 i?` In an alternative specification (z-scored log odds, not accounting for repeated pairs), control tutors appeared to rely more on strategies that directly lead students to the solution or provide passive support, such as giving away the answer or providing the solution strategy; in the main specification, reduced answer-giving appeared only among the highest-rated and the most experienced treatment tutors. [→ Rose E. Wang 2025 (2)](#rose-e-wang-2025-2)
 
 ## Evidence
 
@@ -58,7 +57,7 @@ Rose E. Wang, Ana T. Ribeiro, Carly D. Robinson, Susanna Loeb, and Dora Demszky.
 
 `q3 · i?` · `causal · r3`
 
-Same message-classifier comparison across treatment and control sessions (Figure 3). The article characterizes control tutors' strategies as solution-focused and passive, which help students complete tasks but do less to develop deeper understanding. No effect size is printed for this contrast.
+Alternative analysis of the same classified messages, using z-scored log odds that do not account for repeated student-tutor pairs (Figure 8). In the main regression, giving away the answer and giving the solution strategy did not differ significantly between the groups. The article characterizes control tutors' strategies as solution-focused and passive, which help students complete tasks but do less to develop deeper understanding. No effect size is printed for this contrast.
 
 > "In contrast, control tutors tended to rely on strategies that focus on directly leading students to the solution or providing passive support."
 
@@ -69,7 +68,7 @@ Same message-classifier comparison across treatment and control sessions (Figure
 - [Tutor Copilot Raises Exit Ticket Mastery 4Pp](tutor-copilot-raises-exit-ticket-mastery-4pp.md)
 - [Tutor CoPilot's benefit is largest for lower-rated and less-experienced tutors (9 p.p. and 7 p.p.), diminishing as tutor effectiveness increases](tutor-copilot-benefits-concentrated-among-lower-rated-tutors.md) — related
 - [Tutors perceive Tutor CoPilot as helpful for on-the-spot explanations but flag suggestions that are not grade-level appropriate and 'too smart'](tutors-perceive-tutor-copilot-helpful-but-grade-level-issues.md) — related
-- [Human tutoring has a medium effect over no tutoring, and in one small study students learned as well when tutors only prompted them as when tutors also explained and gave feedback](tutoring-effectiveness-comes-from-scaffolding-and-feedback.md) — a broader claim this one bears on
+- [Human tutoring has a medium effect over no tutoring, and one small study found no reliable difference in learning when tutors only prompted students instead of explaining and giving feedback](tutoring-effectiveness-comes-from-scaffolding-and-feedback.md) — a broader claim this one bears on
 - [Offloading work to AI costs learning: students given answers did well in practice but scored lower on an unassisted exam](gpt4-access-harms-learning-after-withdrawal.md) — a broader claim this one bears on
 - [Limiting verbose Math Agent guidance sharply reduced answer giveaway but decreased cognitive engagement](math-agent-guidance-limit-tradeoff.md) — related
 - [Giving an AI tutor student mastery data slightly raised conversation turns or next-item correctness, depending on the data given; gains from attempt-history summaries were within the margin of error](student-context-personalization-improves-tutor-metrics.md) — related

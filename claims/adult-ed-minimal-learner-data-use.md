@@ -65,8 +65,8 @@ Instructor reports from the study sites. Even non-users of the data saw its valu
 
 ## Related Claims
 
-- [Personalized Learning Effects Vary With Fidelity](personalized-learning-effects-vary-with-fidelity.md) — the general claim this finding bears on, with the studies behind it
+- [One evaluation suggests personalized learning works better where schools implement it more fully; another found no clear relationship](personalized-learning-effects-vary-with-fidelity.md) — the general claim this finding bears on, with the studies behind it
 - [Pre-tests reduced adult learners' persistence in a MOOC, though they improved post-test scores among those who completed it](pretesting-can-harm-motivation.md) — related
 - [Adult learner groups are more heterogeneous than child groups, calling for individualized instruction and varied learning strategies](adult-learner-groups-more-heterogeneous.md) — related
 - [Professional-degree postgraduates more often examine and diagnose osteoporosis cases, while preventive advice-giving does not differ by track](clinical-practice-osteoporosis-by-degree-track.md) — related
-- [Diagnosing the learner before teaching prevents instruction that misses the learner's actual need](diagnose-learner-before-teaching-rationale.md) — related
+- [Clinical teachers are advised to diagnose the learner's need before teaching, so that instruction does not miss it](diagnose-learner-before-teaching-rationale.md) — related

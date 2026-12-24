@@ -21,7 +21,7 @@ sources:
 # Elaboration Theory
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 12 claims (3 for, 9 mixed) · 14 studies (4 causal, 4 quant-synthesis, 3 review, 2 theoretical, 1 associational), `q2`–`q4` · 2 of 14 report an effect size · 9 claims rest on one study
+> **Evidence** · 12 claims (3 for, 9 mixed) · 30 studies (15 causal, 5 quant-synthesis, 4 review, 4 associational, 2 theoretical), `q2`–`q4` · 5 of 30 report an effect size
 
 ## Description and scope
 
@@ -116,7 +116,7 @@ Claims this page cited before it was rewritten as a conditional model. They are 
 
 - [Chunking reduces working memory load by grouping information into fewer, more meaningful units.](../claims/chunking-reduces-working-memory-load.md) [~S] — not settled: the text available could not confirm the entries (abstract)
 - [Prompting learners to self-explain improves understanding and problem solving on immediate tests by a moderate average amount, with little evidence yet on delayed or classroom gains.](../claims/self-explanation-improves-conceptual-understanding.md) [~S] — not settled: the text available could not confirm the entries (abstract)
-- [A training-design argument, not tested by any study recorded here, holds that practising whole complex tasks improves transfer of complex skills](../claims/whole-task-performance-improves-transfer.md) [~M] — checked by the judge: all 1 entries pass (abstract)
+- [Courses built around whole tasks with the 4C/ID model raised performance on average in one meta-analysis, but no study recorded here isolates whole-task practice as the cause of better transfer](../claims/whole-task-performance-improves-transfer.md) [~M] — checked by the judge: all 1 entries pass (abstract)
 
 ## Illustrative design instance and observation record
 
@@ -132,7 +132,7 @@ This pattern is scoped to sequencing organised content over a unit or course; it
 
 ## Claims
 
-- [Hierarchical top-down schema-based instruction improved transfer performance compared with single-level and control instruction](../claims/hierarchical-schema-instruction-transfer.md) [+W]
+- [One study reports that hierarchical top-down schema-based instruction improved novices' transfer more than single-level or conventional instruction](../claims/hierarchical-schema-instruction-transfer.md) [+W]
 
 ## Related Patterns
 - [Four-Component Instructional Design](4cid-four-component-instructional-design.md)

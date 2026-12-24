@@ -24,7 +24,7 @@ A differentiated curriculum framework that organizes objectives, content, proces
 - **Use a model of student ownership as a reflection tool for instructors and students to make informed decisions about changes to the lab learning environment**: The article proposes that an ownership model can serve as a practical reflection tool: it "may also be a useful tool for instructors and students alike to reflect on their shared experiences during lab projects and make informed decisions about changes to the learning environment." The grid model supports such reflection by organizing shared project experiences by phase and interaction type. (Dimitri R. Dounas-Frazer et al. (2019))
 
 ### Claims
-- [Grid Model-based science curriculum raises 4th graders' internal goal orientation post-test scores relative to the general curriculum](../claims/grid-model-raises-internal-goal-orientation.md) [+M]
+- [Fourth graders in two classes taught a Grid Model science curriculum reported higher internal goal orientation afterwards than comparison classes taught the general curriculum](../claims/grid-model-raises-internal-goal-orientation.md) [+M]
 - [Grid Model curriculum raises task value post-test scores of public-school students relative to controls](../claims/grid-model-raises-task-value-public-schools.md) [+M]
 - [Grid Model curriculum raises self-efficacy post-test scores of public-school students relative to controls](../claims/grid-model-raises-self-efficacy-public-schools.md) [+M]
 - [Grid Model curriculum shows no significant post-test effect on external goal orientation, learning control belief, or test anxiety](../claims/grid-model-no-effect-external-control-anxiety.md) [~M]

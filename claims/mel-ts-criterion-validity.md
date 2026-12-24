@@ -1,7 +1,7 @@
 ---
 type: claim
-title: In a preregistered within-subjects experiment (N = 131, eight measurements), the translated scale showed criterion validity via sensitivity to task complexity, extraneous load, and motivation
-description: In a preregistered within-subjects experiment (N = 131, eight measurements), the translated scale showed criterion validity via sensitivity to task complexity, extraneous load, and motivation
+title: "In a within-subjects experiment (N = 131), load ratings rose strongly with task complexity, but distracting details and incentives had small effects that were not consistent across languages"
+description: "In a within-subjects experiment (N = 131), load ratings rose strongly with task complexity, but distracting details and incentives had small effects that were not consistent across languages"
 id: mel-ts-criterion-validity
 status: review
 generated:
@@ -16,19 +16,19 @@ sources:
     title: "Tino Endres, Lisa Bender, Stoo Sepp, Shirong Zhang, Louise David, Melanie Trypke, et al. (2025). Developing the Mental Effort and Load–Translingual Scale (MEL‑TS) as a Foundation for Translingual Research in Self‑Regulated Learning. Educational Psychology Review. https://doi.org/10.1007/s10648-024-09978-8"
     author: Tino Endres, Lisa Bender, Stoo Sepp, Shirong Zhang, Louise David, Melanie Trypke, et al
     q: 3
-    i: "?"
+    i: 3
     kind: design
     rigour: 2
 ---
 
-# In a preregistered within-subjects experiment (N = 131, eight measurements), the translated scale showed criterion validity via sensitivity to task complexity, extraneous load, and motivation
+# In a within-subjects experiment (N = 131), load ratings rose strongly with task complexity, but distracting details and incentives had small effects that were not consistent across languages
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r2` · `q3`
+> **Evidence** · 1 study · design `r2` · `q3` · `i3` large
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person · recheck by 2028: tool and model accuracy changes quickly
 
 ## Subclaims
-`q3 i?` The scale's ratings were sensitive to differences in task complexity, an extraneous load manipulation, and motivation for complex tasks in a within-subjects experiment with eight measurements. [→ Tino Endres 2025](#tino-endres-2025)
+`q3 i3` Mental load ratings were much higher after complex tasks (η2 = .65) in English, Chinese and German. Distracting details raised load ratings slightly (η2 = .03), and only in the English sample. A scenario with incentives raised effort ratings only on complex tasks (η2 = .05). [→ Tino Endres 2025](#tino-endres-2025)
 
 ## Evidence
 
@@ -36,9 +36,9 @@ sources:
 
 Tino Endres, Lisa Bender, Stoo Sepp, Shirong Zhang, Louise David, Melanie Trypke, et al. (2025). Developing the Mental Effort and Load–Translingual Scale (MEL‑TS) as a Foundation for Translingual Research in Self‑Regulated Learning. Educational Psychology Review. https://doi.org/10.1007/s10648-024-09978-8
 
-`q3 · i?` · `design · r2`
+`q3 · i3` · `design · r2`
 
-Preregistered experiment validating the English, Chinese, and German versions with first-language participants, using established demand manipulations from the cognitive load literature (task complexity, seductive details, imaginary scenario and incentives). The article reports demonstrated "sensitivity to differences in task complexity, extraneous load manipulation, and motivation for complex tasks". No effect sizes are printed in the available text.
+Preregistered experiment validating the English, Chinese, and German versions with first-language participants, using established demand manipulations from the cognitive load literature (task complexity, seductive details, imaginary scenario and incentives). The article reports demonstrated "sensitivity to differences in task complexity, extraneous load manipulation, and motivation for complex tasks". The impact code is for the effect of complexity on load ratings, F(1, 130) = 243.70, p < .001, η2 = .65. The scenario with incentives had no overall effect on effort ratings (p = .488), and its effect on complex tasks was not significant in the English or Chinese sample alone.
 
 > "In a within-subjects design with eight measurements (N = 131), we demonstrated the scale's criterion validity by showing sensitivity to differences in task complexity, extraneous load manipulation, and motivation for complex tasks."
 

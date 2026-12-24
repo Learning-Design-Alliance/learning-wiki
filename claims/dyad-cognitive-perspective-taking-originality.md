@@ -55,7 +55,7 @@ Children were semi-randomly assigned to work with a (grand)parent or a stranger,
 - [Child-parent dyads manifested more cognitive perspective taking than child-stranger dyads, but no group difference was found in social-emotional perspective taking](child-parent-more-cognitive-perspective-taking-than-stranger-dyads.md) — related
 - [Regardless of dyad type, dyads' Extend/revise and Recognize/agree behaviors facilitated fluency, while child-parent dyad type showed a negative effect](dyad-cognitive-perspective-taking-facilitates-fluency.md) — related
 - [Listen/understand negatively affected dyads' appropriateness, while Extend/revise's negative effect became insignificant once Inviting behavior was controlled](listen-understand-reduces-appropriateness.md) — related
-- [Perspective taking increases the creativity of dyadic interactions](perspective-taking-increases-dyad-creativity.md) — a broader claim this one bears on
+- [Perspective taking was reported to increase the creativity of interactions between dyads (Hawlina et al., 2017)](perspective-taking-increases-dyad-creativity.md) — a broader claim this one bears on
 - [In young students' collaborative PF, dyads that produced more constructive utterances generated more solution ideas](constructive-utterances-solution-ideas-correlation.md) — related
 - [Cognitive conflict from differing group opinions motivates students to revise their ideas in ILSC learning](cognitive-conflict-drives-idea-revision-ilsc.md) — related
 - [Children are more likely to be main authors of the product with educators, whereas with parents children mostly observe while the parent creates](child-authorship-educators-versus-parents.md) — related

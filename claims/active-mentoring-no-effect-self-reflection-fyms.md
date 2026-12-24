@@ -47,4 +47,4 @@ Randomized controlled educational intervention with 46 final-year medical studen
 ## Related Claims
 - [Introspection (SRIS-IN) improved across all participants by rotation's end regardless of mentoring style](introspection-improved-regardless-mentoring.md) — related
 - [Passive-mentored students rarely initiated mentor contact despite assigned availability](passive-mentoring-students-rarely-seek-contact.md) — related
-- [Daily Slack contact plus regular Zoom mentoring sustains school research activities independently of region](tan-q-online-mentoring-sustainability.md) — related
+- [The Tan-Q programme supports student research in schools across regions with dedicated mentors, daily Slack contact and regular Zoom mentoring](tan-q-online-mentoring-sustainability.md) — related

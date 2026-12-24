@@ -45,8 +45,8 @@ The article attributes this claim to cited prior work (references 11 and 18) as 
 
 
 ## Related Claims
-- [Recording written predictions before observation improves conceptual engagement and reduces uncritical acceptance of confirming outcomes (attributed to prior literature)](prediction-before-observation-improves-engagement.md) — possibly the same claim (merge candidate)
+- [A quantum superposition module has students write a prediction before each simulator observation, citing earlier work that this improves conceptual engagement and reduces uncritical acceptance of confirming outcomes](prediction-before-observation-improves-engagement.md) — possibly the same claim (merge candidate)
 - [Explaining one's own potentially incorrect ideas can reduce learning, while explaining known-correct content supports it](explaining-own-incorrect-ideas-reduces-learning.md) — related
 - [Children who actively generate their own predictions show better conceptual learning about water displacement than children who observe matched predictions from another learner](diy-prediction-better-conceptual-learning-than-yoked-observation.md) — related
 - [Constructive learning beats active and passive learning](constructive-learning-beats-active-passive.md) — a broader claim this one bears on
-- [Students who passively observe a demonstration learn no more than students who have not seen it, so demonstrations require active prediction to be effective](passive-observation-demonstrations-no-learning-gain.md) — related
+- [Students who passively observe a demonstration learn no more than students who have not seen it, so demonstrations need to engage students actively, for instance by having them predict the outcome](passive-observation-demonstrations-no-learning-gain.md) — related

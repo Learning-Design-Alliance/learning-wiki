@@ -40,8 +40,8 @@ The article describes four application stages for learning with mind mapping: "O
 
 ## Claims
 
-- [Improvement (N-gain) in mathematical reasoning ability is greater for students learning with mind mapping strategy than for students receiving conventional learning](../claims/mind-mapping-greater-kpm-n-gain.md) [+W]
-- [Students learning with mind mapping strategy (SMM) achieve higher mathematical reasoning ability (KPM) posttest scores than students receiving conventional learning (PK)](../claims/mind-mapping-higher-kpm-achievement.md) [+W]
+- [Grade 8 classes taught with a mind mapping strategy showed larger gains in mathematical reasoning than conventionally taught classes, mainly in the medium-ranked school](../claims/mind-mapping-greater-kpm-n-gain.md) [+W]
+- [Grade 8 classes taught with a mind mapping strategy scored higher on a mathematical reasoning post-test than conventionally taught classes, but they also started higher](../claims/mind-mapping-higher-kpm-achievement.md) [+W]
 - [Descriptively, SMM students scored higher on pretest, posttest, and N-gain of mathematical reasoning ability than PK students overall](../claims/descriptive-kpm-means-smm-pk.md) [+W]
 - [There is an interaction between learning (SMM vs PK) and school rank in enhancing mathematical reasoning ability, with high-rank schools benefiting most from SMM](../claims/learning-school-rank-interaction-kpm.md) [+W]
 - [There is no interaction between learning (SMM vs PK) and early mathematical ability (KAM) in increasing mathematical reasoning ability](../claims/no-learning-kam-interaction-kpm.md) [+W]

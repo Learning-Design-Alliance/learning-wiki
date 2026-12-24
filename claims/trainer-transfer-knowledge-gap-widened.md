@@ -66,5 +66,5 @@ Authors' interpretation in the Conclusions section, based on the widening descri
 ## Related Claims
 - [Traditional classroom food safety training of managerial employees produced cumulative knowledge gains essentially no larger than those in untreated control stores](traditional-food-safety-training-no-gain-over-control.md) — related
 - [Classroom training was the most common method reported by managerial employees while on-the-job training was most common for non-managerial employees](training-methods-differ-by-employee-type.md) — related
-- [The performance gap between blended-teaching and control groups widens significantly over the course of the intervention](rg-uclass-performance-gap-widens-over-time.md) — related
+- [The test-score gap between a class taught with a blended platform and a conventionally taught class was larger at the end of the course than at the first test](rg-uclass-performance-gap-widens-over-time.md) — related
 - [An organized online teaching intervention significantly improved college students' foreign language learning performance (LPCFL)](did-online-teaching-intervention-improved-lpcfl.md) — related

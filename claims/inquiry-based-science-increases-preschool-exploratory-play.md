@@ -45,11 +45,11 @@ A MANOVA on total explorations (informative plus uninformative) in a quasi-exper
 
 
 ## Related Claims
-- [Inquiry-based preschool science intervention increased informative explorations relative to controls](inquiry-preschool-science-informative-explorations.md) — a narrower finding that bears on this claim
+- [Preschoolers in classrooms given inquiry-based science activities made more informative explorations than children in comparison classrooms](inquiry-preschool-science-informative-explorations.md) — a narrower finding that bears on this claim
 - [Intervention group explored more overall at post-test relative to controls](inquiry-preschool-science-overall-exploration-increase.md) — possibly the same claim (merge candidate)
 - [Post-test percentage of uninformative explorations was significantly lower for experimentals than controls](inquiry-preschool-science-uninformative-posttest-difference.md) — related
 - [Percentage of uninformative explorations decreased from pre-test to post-test in the intervention group but not controls](inquiry-preschool-science-uninformative-decrease.md) — related
 - [Intervention group showed a significant pre-test to post-test interaction for informative explorations](inquiry-preschool-science-informative-interaction.md) — related
 - [Lower pre-test exploratory levels predicted greater gain scores, with the covariate significantly predicting difference scores](inquiry-preschool-science-pretest-covariate-gain.md) — related
-- [An inquiry-based programme increased children's observed informative explorations targeting specific variables, compared with two control classrooms whose allocation is not described as random](inquiry-programme-increases-informative-explorations-cvs.md) — related
+- [Children in two classrooms given an inquiry-based science programme made more informative explorations of specific variables after it, while those of children in two control classrooms declined](inquiry-programme-increases-informative-explorations-cvs.md) — related
 - [A 2-week iPad mathematical-apps intervention produced small, non-significant differences in kindergarten number-sense scores compared with traditional play-based activities](ipad-apps-small-nonsignificant-numeracy-gains-kindergarten.md) — related

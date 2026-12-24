@@ -48,4 +48,4 @@ Multilevel analyses among 1,193 8th grade Belgian students nested in 57 math cla
 - [A global factor across autonomy support, structure, and involvement provides optimal support to classroom-level engagement (global hypothesis supported)](need-supportive-global-hypothesis-supported.md) — related
 - [Specific imbalance factors in autonomy support, structure, and involvement contribute to some aspects of classroom-level engagement](need-supportive-specific-imbalance-factors-contribute.md) — related
 - [Greatest engagement benefits do not emerge in classrooms high on two or three need-supportive practices (synergistic hypothesis not supported)](need-supportive-synergistic-hypothesis-fails.md) — related
-- [Main effects and the interaction of classroom autonomy support and structure were tested on the three engagement components using multilevel analyses](multilevel-test-autonomy-structure-interaction-engagement.md) — related
+- [Classroom autonomy support and structure interacted for students' emotional engagement, but not for behavioral or cognitive engagement](multilevel-test-autonomy-structure-interaction-engagement.md) — related

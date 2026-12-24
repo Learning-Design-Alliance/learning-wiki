@@ -56,5 +56,5 @@ Qualitative synthesis of active verbal cueing excerpts in the review's results. 
 - [Combined verbal and nonverbal cueing most often draws attention to landmarks and clarifies tool use](combined-cueing-landmarks-and-tools.md) — related
 - [Students incorrectly considered partially hinting images helpful](students-misjudge-hint-images-as-helpful.md) — related
 - [Teachers and students expect PAs to scaffold self-regulated learning by providing hints and questions rather than directly giving solutions](pa-scaffolding-hints-not-solutions.md) — related
-- [Professors initially employed systematic problem-solving heuristics (visualizing, considering conservation laws, examining limiting cases) that students rarely used](expert-systematic-heuristics-under-intuition-failure.md) — related
+- [Faced with a physics problem that defeated their intuition, professors still began with systematic heuristics (visualizing, looking for conservation laws, examining limiting cases) that introductory students rarely used](expert-systematic-heuristics-under-intuition-failure.md) — related
 - [At the interpersonal level, pedagogical agents scaffold learning by giving feedback, prompts, hints, and task-related messages](pa-interpersonal-scaffolding-feedback-prompts.md) — related

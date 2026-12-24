@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Forums were perceived as serial monologues with mandatory participation and were rarely a preferred tool
-description: Forums were perceived as serial monologues with mandatory participation and were rarely a preferred tool
+title: "Trainees were divided on course forums: some found them motivating, others took part only because they had to, and few named them as a favourite tool"
+description: "Trainees were divided on course forums: some found them motivating, others took part only because they had to, and few named them as a favourite tool"
 id: forums-serial-monologues-mandatory-participation
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 1
 ---
 
-# Forums were perceived as serial monologues with mandatory participation and were rarely a preferred tool
+# Trainees were divided on course forums: some found them motivating, others took part only because they had to, and few named them as a favourite tool
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r1` · `q2`
 > **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Only 5.79% of respondents chose forums as their favourite tool, and interviewees described participation as pressured by mandatory nature and lacking real exchange. [→ Banegas 2014](#banegas-2014)
+`q2 i?` Only 5.79% of responses named forums as the favourite tool. Of 24 interviewees, 9 saw forums and collaborative work as demotivating, one saying he took part only because it was mandatory, and 10 saw them as motivating because they built a feeling of community. [→ Banegas 2014](#banegas-2014)
 
 ## Evidence
 
@@ -45,7 +45,6 @@ Survey and interview data on tool preferences. The authors report forum use is "
 
 
 ## Related Claims
-- [Students respond positively to e-mail exchanges, guest speaker interviews, and video projects aimed at cross-cultural awareness](positive-student-response-cross-cultural-activities.md) — related
 - [Teachers perceived the potential of Web 2.0 tools but did not currently consider including them in their courses, citing lack of training](teachers-not-yet-include-web20-tools-lack-training.md) — related
 - [Prenatal clinicians prefer live, dynamic sessions over online video-based training modules](tic-live-sessions-preference-prenatal.md) — related
 - [Survey respondents rated top tips (76%), case studies (72%), videos (56%), additional resources (55%), and forums/discussion groups (48%) as extremely useful learning formats](learning-preferences-top-tips-case-studies-videos.md) — reports the opposite

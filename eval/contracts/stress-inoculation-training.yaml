@@ -419,7 +419,7 @@ actions:
       quote: Report the instruments separately and choose the one that matches the objective.
     evidence:
     - claim: coping-skills-instrument-divergence
-      marker: ~M
+      marker: ~W
       anchor: Choosing configurations from evidence
       contrast: causal
       scope:

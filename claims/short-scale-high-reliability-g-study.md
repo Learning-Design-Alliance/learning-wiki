@@ -47,4 +47,4 @@ Generalizability-theory analysis (G study) of two raters independently assessing
 
 ## Related Claims
 - [A single rater assessing three debriefings by a debriefer achieves high reliability (φ = 0.84) with the SHORT scale](short-single-rater-three-observations-reliable.md) — related
-- [D-studies indicate three raters suffice in a crossed design, while a nested design reaches Phi 0.83 with two raters and ten items](d-study-raters-items-phi-acls.md) — related
+- [D-studies project acceptable reliability with three raters and ten items in a crossed design, but with two raters and ten items in a nested design (Phi 0.83)](d-study-raters-items-phi-acls.md) — related

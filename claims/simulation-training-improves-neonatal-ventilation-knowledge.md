@@ -64,8 +64,8 @@ Wilcoxon paired-sample test of pre- vs posttraining knowledge questionnaire scor
 
 
 ## Related Claims
-- [Among students, a medium-fidelity passive simulator configuration was associated with improved ventilation frequency and pressure during hands-on training](medium-fidelity-best-for-novice-students.md) — related
+- [Students on a medium-fidelity simulator improved their ventilation rate and held target pressure in practice, but the three set-ups did not differ at the final test](medium-fidelity-best-for-novice-students.md) — related
 - [At the final assessment, no significant differences were observed among simulator configuration groups in tutor evaluation scores for either cohort](no-final-assessment-differences-between-configurations.md) — related
-- [Among health professionals, a high-fidelity active simulator configuration supported improved performance during hands-on training](high-fidelity-active-best-for-experienced-professionals.md) — related
+- [Health professionals on a high-fidelity simulator with real-time feedback came closest to ventilation targets in practice, but not in the final test](high-fidelity-active-best-for-experienced-professionals.md) — related
 - [A significant difference in mean ventilation rate across configurations was observed among health professionals at the final assessment, with the high-fidelity passive group closest to the reference rate](professionals-final-bpm-difference.md) — related
 - [In-person WHO ENC training significantly improves nurses' and midwives' BVM ventilation, knowledge-check and case-scenario scores immediately after the course](enc-inperson-training-immediate-gains-nigeria.md) — related

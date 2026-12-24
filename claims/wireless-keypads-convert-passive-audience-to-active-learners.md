@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Wireless keypads with immediate-response questions convert a passive lecture audience into active learners by providing rapid feedback
-description: Wireless keypads with immediate-response questions convert a passive lecture audience into active learners by providing rapid feedback
+title: "Two physics instructors argue that frequent keypad questions requiring immediate responses turn a passive lecture audience into active learners and give the teacher rapid feedback"
+description: "Two physics instructors argue that frequent keypad questions requiring immediate responses turn a passive lecture audience into active learners and give the teacher rapid feedback"
 id: wireless-keypads-convert-passive-audience-to-active-learners
 status: review
 generated:
@@ -12,8 +12,8 @@ newest_evidence: 2007
 source_checked: 2026-11-08
 sources:
   - id: burnstein-2007
-    resource: "https://iopscience.iop.org/journal/0031-9120"
-    title: "Burnstein, R. A. and Lederman, L. M. (2007). Wireless Keypads −− A New Classroom Technology Using Enhanced Multiple-Choice Questions. Physics Education. https://iopscience.iop.org/journal/0031-9120"
+    resource: "https://doi.org/10.48550/arXiv.0812.4492"
+    title: "Burnstein, R. A. and Lederman, L. M. (2007). Wireless Keypads −− A New Classroom Technology Using Enhanced Multiple-Choice Questions. Physics Education. https://doi.org/10.48550/arXiv.0812.4492"
     author: Burnstein, R. A. and Lederman, L. M.
     q: 1
     i: "?"
@@ -21,7 +21,7 @@ sources:
     rigour: 1
 ---
 
-# Wireless keypads with immediate-response questions convert a passive lecture audience into active learners by providing rapid feedback
+# Two physics instructors argue that frequent keypad questions requiring immediate responses turn a passive lecture audience into active learners and give the teacher rapid feedback
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r1` · `q1`
@@ -29,13 +29,13 @@ sources:
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on a source with no registered publication record (a web page, book or unpublished report). It is kept because 2 design pages cite it; treat it as a lead to check, not an established finding.
 
 ## Subclaims
-`q1 i?` Using wireless keypads to elicit immediate student responses and project response histograms turns passive lecture audiences into active learners and gives teachers rapid feedback. [→ Burnstein 2007](#burnstein-2007)
+`q1 i?` The authors argue that interrupting a lecture with many questions answered at once by wireless keypad turns a passive audience into active learners, and that projecting a histogram of the responses gives the teacher rapid feedback. [→ Burnstein 2007](#burnstein-2007)
 
 ## Evidence
 
 ### Burnstein 2007
 
-Burnstein, R. A. and Lederman, L. M. (2007). Wireless Keypads −− A New Classroom Technology Using Enhanced Multiple-Choice Questions. Physics Education. https://iopscience.iop.org/journal/0031-9120
+Burnstein, R. A. and Lederman, L. M. (2007). Wireless Keypads −− A New Classroom Technology Using Enhanced Multiple-Choice Questions. Physics Education. https://doi.org/10.48550/arXiv.0812.4492
 
 `q1 · i?` · `design · r1`
 

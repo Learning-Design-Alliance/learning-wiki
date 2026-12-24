@@ -47,11 +47,12 @@ Age moderator analysis in the unassisted-discovery meta-analysis, Q(2) = 12.29, 
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*For whom, in which domain and on which measure does the cost of unassisted discovery (and the benefit of enhanced discovery) change?* This table gathers the studies behind this claim and the 2 narrower claims that bear on it: **1 distinct studies** (1 quant-synthesis), `q3`, 1 of 1 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*For whom, in which domain and on which measure does the cost of unassisted discovery (and the benefit of enhanced discovery) change?* This table gathers the studies behind this claim and the 2 narrower claims that bear on it: **2 distinct studies** (1 quant-synthesis, 1 review), `q2`–`q3`, 1 of 2 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [Alfieri 2011](https://doi.org/10.1037/a0021017) | q3 · quant-synthesis · r2 | i2; i3; i1 | this claim; [The advantage of explicit instruction over unassisted discovery is largest in the verbal/s](domain-moderates-unassisted-discovery-deficit.md) (qualifies); [Dependent measure moderates discovery effects: acquisition scores amplify the explicit-ins](dependent-measure-moderates-discovery-effects.md) (qualifies) |
+| Weimer 1974 | q2 · review · r2 | i? | [The advantage of explicit instruction over unassisted discovery is largest in the verbal/s](domain-moderates-unassisted-discovery-deficit.md) (qualifies) |
 <!-- synthesis:end -->
 
 ## Discussion

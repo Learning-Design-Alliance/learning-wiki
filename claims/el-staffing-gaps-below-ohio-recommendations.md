@@ -47,5 +47,5 @@ Comparison of current estimated investments in six case study school districts a
 ## Related Claims
 - [BCLAD-authorized educators are in low supply in California and their assignments are often misaligned with bilingual program demand](bclad-supply-low-and-misaligned-with-demand.md) — related
 - [Strict class size caps raise per-student staffing costs as enrollment shrinks—a worked example shows a 44 percent cost increase when 1st grade enrollment falls from 75 to 52 students](class-size-caps-raise-costs-enrollment-decline.md) — related
-- [More than half of surveyed LEAs employ dedicated family liaisons who bridge schools and multilingual families](sv-leas-family-liaisons-bridge-multilingual-families.md) — related
+- [In a small study of Silicon Valley school districts and charter networks, more than half of respondents employed dedicated family liaisons, who link schools and multilingual families](sv-leas-family-liaisons-bridge-multilingual-families.md) — related
 - [Case study districts show potential underinvestment in family support and engagement, with most reporting no English Learner family/community liaisons](underinvestment-in-el-family-engagement-liaisons.md) — related

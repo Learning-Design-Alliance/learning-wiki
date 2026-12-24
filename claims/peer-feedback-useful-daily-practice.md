@@ -47,4 +47,3 @@ Post-assessment ratings from the 25-learner pilot at one institution; all respon
 ## Related Claims
 - [Learner knowledge and confidence in delivering peer feedback rose from pre-test to post-test after a pre-course interprofessional peer feedback module plus trauma simulation, in one single-group pre-post study](peer-feedback-module-improved-knowledge-confidence.md) — related
 - [Junior anesthesiology residents completing an RCDP-based ACLS simulation curriculum report high satisfaction and expect improved clinical performance](rcdp-acls-residents-high-satisfaction.md) — related
-- [Participants rated RCDP training positively: 95.7% responded, 97% agreed the theme was important for daily practice, and 78% judged repetition more effective than traditional simulation](positive-learner-reaction-to-rcdp-pediatric-cpr-training.md) — related

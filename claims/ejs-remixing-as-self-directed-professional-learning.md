@@ -47,7 +47,6 @@ In the conclusion, the author frames joining the Open Source Physics and EJS com
 ## Related Claims
 - [A teacher reports that changing simulation source code deepened his own learning of computational physics and the physics concepts being modelled](remixing-simulation-source-code-deepens-teacher-physics-learning.md) — a narrower finding that bears on this claim
 - [Open-source physics computer models have the potential to deepen students' conceptual understanding through student-centred guided inquiry](physics-models-potential-guided-inquiry-conceptual-understanding.md) — related
-- [Students can conduct inquiry learning of science using teacher-created computer simulations, with more ambitious tasks including students creating and remixing their own simulations as representations of their understanding](ejs-simulations-support-inquiry-learning.md) — related
-- [A Singapore teacher community has remixed 75 EJS models and lesson packages toward a national digital library](osp-community-remixed-75-ejs-models.md) — related
+- [A physics educator argues from experience that students can learn science by inquiry with teacher-created simulations, and that more ambitious tasks have them create and remix their own](ejs-simulations-support-inquiry-learning.md) — related
 - [Elementary teachers review the remixed energy simulation positively, with all six agreeing the added features are useful](six-teachers-positive-review-remixed-energy-simulation.md) — related
 - [Teachers in the Singapore OSP community appropriate Open Source Physics resources in three ways: create, adapt, and use](osp-teachers-create-adapt-use.md) — related

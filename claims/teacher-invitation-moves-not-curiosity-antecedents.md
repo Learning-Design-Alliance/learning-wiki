@@ -9,7 +9,6 @@ generated:
   at: 2026-10-26
 evidence_strength: weak
 newest_evidence: 2025
-source_checked: 2026-12-10
 sources:
   - id: ali-2025
     resource: "https://doi.org/10.1038/s41539-025-00330-5"
@@ -25,10 +24,10 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q2`
-> **Currency** · newest study 2025 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` T:IND and T:ID showed no unique additional influence on curiosity after controlling for prior student curiosity. [→ Ali 2025](#ali-2025)
+`q2 i?` Neither move appeared as an antecedent of student curiosity in the second-grade or third-grade network; the authors suggest that T:IND may add nothing once earlier student curiosity is taken into account. [→ Ali 2025](#ali-2025)
 
 ## Evidence
 
@@ -38,7 +37,7 @@ Ali, F., Wang, Y., Wang, S. J.-W. & Zhu, G. (2025). Triggers of curiosity in soc
 
 `q2 · i?` · `associational · r2`
 
-A null result from the multivariate DAG analysis: teacher moves inviting questions and ideas occasionally led to student questions but often produced statements or opinions, so "after controlling for prior S:CUR, T:IND by the teacher may play no additional role in predicting CUR."
+A null result from a network analysis of 4166 utterances over 28 lessons with 22 students in one school. The authors offer two explanations: teacher moves inviting questions and ideas led to student questions only occasionally and often produced statements or opinions, and "after controlling for prior S:CUR, T:IND by the teacher may play no additional role in predicting CUR."
 
 > "after controlling for prior S:CUR, T:IND by the teacher may play no additional role in predicting CUR, as indeed uncovered in our multivariate network analysis."
 

@@ -47,7 +47,7 @@ Consensus outcome of the two-round modified Delphi survey. Table 3 lists the eig
 
 ## Related Claims
 - [AHP weighting ranks Communication and Health Education Skills highest (0.235) among the seven competency dimensions](ahp-weights-communication-highest-tb-educator-competency.md) — related
-- [The indicator system's predictive validity — whether scores correlate with clinical performance and patient outcomes — remains unverified and requires future multi-center testing](indicator-system-predictive-validity-unverified.md) — related
+- [A 34-indicator competency framework for emergency medicine residents rests on the consensus of 19 experts, and whether its scores predict clinical performance or patient outcomes is untested](indicator-system-predictive-validity-unverified.md) — related
 - [A two-round modified Delphi process with 19 emergency experts produced a three-tier core competency indicator system of 5 first-level, 14 second-level and 34 third-level indicators for emergency residency training in China](delphi-emergency-residency-indicator-system-5-14-34.md) — related
 - [AHP weighting placed skill highest (0.405) among first-level dimensions, with implicit competencies (self-concept, trait, motivation) jointly carrying 53% of total weight](ahp-weights-skill-highest-implicit-53-percent.md) — related
 - [Semi-structured interviews with senior emergency specialists surfaced implicit competency indicators, such as stress resilience and rapid communication skills, not fully captured in the literature](interviews-surfaced-implicit-indicators-stress-resilience.md) — related

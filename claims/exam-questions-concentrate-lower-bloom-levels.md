@@ -51,7 +51,7 @@ Manual content analysis of 115 question papers from University of Agriculture Fa
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | Anees 2017 | q2 · associational · r1 | i? | this claim |
-| [Zakani 2019](https://doi.org/10.5206/cjsotl-rcacea.2019.1.7994) | q2 · associational · r1 | i? | [Collected exam questions required no cognitive processes above apply and no originality in](exam-questions-capped-at-apply-and-standardized-analysis.md) (supports) |
+| [Zakani 2019](https://doi.org/10.5206/cjsotl-rcacea.2019.1.7994) | q2 · associational · r1 | i? | [Introductory physics exam questions collected from engineering and technology programs required no cognitive process above apply and no original analysis or high-level interdependence](exam-questions-capped-at-apply-and-standardized-analysis.md) (supports) |
 | [Deborah K. Anderson 2023](https://doi.org/10.1128/jmbe.00151-22) | q3 · causal · r2 | i? | [Students perform better overall on LOCS exam questions than on HOCS exam questions](locs-exam-questions-outperform-hocs.md) (qualifies) |
 <!-- synthesis:end -->
 
@@ -64,7 +64,7 @@ Manual content analysis of 115 question papers from University of Agriculture Fa
 - [Analysis of 52 higher-education assessment plans found outcome-based orientation dominant, with dynamic elements subsumed under summative scoring](assessment-plans-outcome-based-dominant.md) — related
 - [A 50-disposable-account staging rehearsal produced 56 evidence rows, with 46 (82.1%) assigned to higher-order Bloom categories](fifty-account-rehearsal-56-rows-82-percent-higher-order.md) — related
 - [Student-agent interaction produced far more help-seeking but a non-uniform cognitive distribution dominated by lower-order engagement (54.52%), unlike the balanced distribution of student-instructor interaction](agent-context-lower-order-dominance.md) — related
-- [Collected exam questions required no cognitive processes above apply and no originality in analysis or high-level interdependence](exam-questions-capped-at-apply-and-standardized-analysis.md) — possibly the same claim (merge candidate)
+- [Introductory physics exam questions collected from engineering and technology programs required no cognitive process above apply and no original analysis or high-level interdependence](exam-questions-capped-at-apply-and-standardized-analysis.md) — possibly the same claim (merge candidate)
 - [Students perform better overall on LOCS exam questions than on HOCS exam questions](locs-exam-questions-outperform-hocs.md) — related
 - [Students answer lower-taxonomy-category questions more frequently, but only by a factor of about 2](lower-taxonomy-questions-answered-more.md) — related
 - [Grading time varied systematically with Bloom's taxonomy category: procedural knowledge was fastest to grade and conceptual knowledge slowest](grading-time-varies-with-bloom-taxonomy-category.md) — related

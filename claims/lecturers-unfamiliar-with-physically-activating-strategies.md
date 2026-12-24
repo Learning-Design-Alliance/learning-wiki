@@ -46,7 +46,7 @@ Semi-structured interviews with 16 lecturers at Heidelberg University of Educati
 
 
 ## Related Claims
-- [Group work, the most common physically activating method, often produces only minimal movement](group-work-minimal-physical-activation.md) — related
+- [Lecturers say group work, the physically activating method they mention most, often leads to hardly any movement](group-work-minimal-physical-activation.md) — related
 - [Conventional measures — physical activity breaks and sit-stand desks — are hardly used in university teaching](conventional-measures-rarely-used-university-teaching.md) — a narrower finding that bears on this claim
 - [Five barriers hinder implementation of physically active university teaching: uncertainty, lack of space, lack of time, students' unwillingness to move, and organisational social norms](five-barriers-physically-active-teaching.md) — related
 - [Lecturers perceive students as reluctant to move during courses, whether from general unwillingness or a habituated sitting habit](students-perceived-unwillingness-to-move.md) — a narrower finding that bears on this claim

@@ -13,7 +13,7 @@ generated:
 # Newly developed three-item External Mandate scale
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 mixed) · 1 study (1 associational), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 mixed) · 1 study (1 associational), `q2` · 1 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 A three-item self-report scale developed by Li et al. to measure university EFL students’ perceived externally mandated generative-AI use in academic writing.
@@ -22,7 +22,7 @@ A three-item self-report scale developed by Li et al. to measure university EFL 
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [External Mandate shows no significant direct relationship with Deep Revision Engagement](../claims/external-mandate-no-direct-effect-deep-revision.md) [~M]
+- [A teacher's requirement to use AI shows no significant direct relationship with university EFL students' self-reported deep revision engagement](../claims/external-mandate-no-direct-effect-deep-revision.md) [~M]
 
 ## Related Products and Programmes
 

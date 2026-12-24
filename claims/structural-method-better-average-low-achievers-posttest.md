@@ -12,15 +12,15 @@ newest_evidence: 2011
 sources:
   - id: malik-behlol-mohammad-munir-kaini-2011
     resource: "https://doi.org/10.5539/elt.v4n1p90"
-    title: "Malik Behlol & Mohammad Munir Kaini. (2011). Comparative Effectiveness of Contextual and Structural Method of Teaching Vocabulary. English Language Teaching, 4(1). http://www.ccsenet.org/elt [doi:10.5539/elt.v4n1p90](https://doi.org/10.5539/elt.v4n1p90)"
+    title: "Malik Behlol & Mohammad Munir Kaini. (2011). Comparative Effectiveness of Contextual and Structural Method of Teaching Vocabulary. English Language Teaching, 4(1). https://eric.ed.gov/?id=EJ1080442 [doi:10.5539/elt.v4n1p90](https://doi.org/10.5539/elt.v4n1p90)"
     author: "Malik Behlol & Mohammad Munir Kaini"
     q: 3
     i: "?"
     kind: causal
     rigour: 1
   - id: malik-behlol-mohammad-munir-kaini-2011-2
-    resource: "http://www.ccsenet.org/elt"
-    title: "Malik Behlol & Mohammad Munir Kaini. (2011). Comparative Effectiveness of Contextual and Structural Method of Teaching Vocabulary. English Language Teaching, 4(1). http://www.ccsenet.org/elt"
+    resource: "https://eric.ed.gov/?id=EJ1080442"
+    title: "Malik Behlol & Mohammad Munir Kaini. (2011). Comparative Effectiveness of Contextual and Structural Method of Teaching Vocabulary. English Language Teaching, 4(1). https://eric.ed.gov/?id=EJ1080442"
     author: "Malik Behlol & Mohammad Munir Kaini"
     q: 3
     i: "?"
@@ -43,7 +43,7 @@ sources:
 
 ### Malik Behlol & Mohammad Munir Kaini 2011
 
-Malik Behlol & Mohammad Munir Kaini. (2011). Comparative Effectiveness of Contextual and Structural Method of Teaching Vocabulary. English Language Teaching, 4(1). http://www.ccsenet.org/elt [doi:10.5539/elt.v4n1p90](https://doi.org/10.5539/elt.v4n1p90)
+Malik Behlol & Mohammad Munir Kaini. (2011). Comparative Effectiveness of Contextual and Structural Method of Teaching Vocabulary. English Language Teaching, 4(1). https://eric.ed.gov/?id=EJ1080442 [doi:10.5539/elt.v4n1p90](https://doi.org/10.5539/elt.v4n1p90)
 
 `q3 · i?` · `causal · r1`
 
@@ -53,7 +53,7 @@ Posttest comparison of average-achiever subgroups (12 per group) in the matched-
 
 ### Malik Behlol & Mohammad Munir Kaini 2011 (2)
 
-Malik Behlol & Mohammad Munir Kaini. (2011). Comparative Effectiveness of Contextual and Structural Method of Teaching Vocabulary. English Language Teaching, 4(1). http://www.ccsenet.org/elt
+Malik Behlol & Mohammad Munir Kaini. (2011). Comparative Effectiveness of Contextual and Structural Method of Teaching Vocabulary. English Language Teaching, 4(1). https://eric.ed.gov/?id=EJ1080442
 
 `q3 · i?` · `causal · r1`
 
@@ -66,5 +66,5 @@ Posttest comparison of low-achiever subgroups (10 per group); means were "39.8 a
 
 ## Related Claims
 - [High achievers taught with the contextual method outperformed high achievers taught with the structural method on the posttest](contextual-method-better-for-high-achievers-posttest.md) — reports the opposite
-- [Students taught with the structural method of vocabulary teaching scored significantly higher than students taught with the contextual method on the posttest](structural-method-outperforms-contextual-posttest-vocabulary.md) — a broader claim this one bears on
+- [Average and low achievers scored higher on a vocabulary posttest with the structural method, while high achievers scored higher with the contextual method](structural-method-outperforms-contextual-posttest-vocabulary.md) — a broader claim this one bears on
 - [Average achievers taught with the structural method significantly outscored average achievers taught with the definitional method on the posttest](smtv-average-achievers-posttest.md) — related

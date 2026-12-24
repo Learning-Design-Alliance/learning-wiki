@@ -64,10 +64,9 @@ Tests of between-subject effects in the same pedagogical experiment show the int
 
 
 ## Related Claims
-- [The benefit of fine art integration was greatest for Powers and smallest for Perimeter, a topic the authors note is already visual by nature](art-integration-effect-varies-by-topic-visuality.md) — related
+- [Classes taught mathematics with fine art outscored traditionally taught classes most on powers and least on perimeter, a topic the author notes is already visual](art-integration-effect-varies-by-topic-visuality.md) — related
 - [Students successful in fine art (previous-year mark of 5) who received art-integrated mathematics instruction outperformed equally successful fine art students taught traditionally on all four tests](fine-art-successful-students-benefit-most.md) — a narrower finding that bears on this claim
 - [Class IX physical science students taught with the constructivist 7E model achieved significantly higher post-test and gain scores than students taught with traditional methods](7e-model-higher-science-achievement-secondary.md) — related
 - [In a quasi-experiment with 40 fifth-grade girls in Kermanshah, Iran, those taught science through inquiry-based instruction supported by the 5E learning cycle achieved significantly higher post-test scores than those taught by traditional methods](5e-inquiry-higher-achievement-than-traditional.md) — related
-- [Students taught with the animation model significantly outperformed traditionally taught control students on the ATP generation post-test](animation-outperformed-traditional-instruction-atp-achievement.md) — related
 - [Students receiving a computational thinking intervention significantly outperform control students on intervened mathematics topics in primary school](ct-intervention-improves-intervened-math-topics.md) — related
 - [Fourth-grade pupils taught geometry and mathematics through an integrated physical-activity program improved significantly from pre- to post-test, while the traditionally taught control group did not](integrated-pa-geometry-improvement-pre-post.md) — related

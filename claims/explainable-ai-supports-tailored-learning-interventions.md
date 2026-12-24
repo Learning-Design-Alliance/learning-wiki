@@ -45,9 +45,8 @@ Theoretical argument in a conceptual paper: explainable AI is said to improve ou
 
 
 ## Related Claims
-- [Radar charts after feedback helped novice nurses identify strengths, weaknesses and track progress across clinical domains](mini-cex-dops-radar-charts-progress-tracking.md) — related
+- [Educators said radar charts of assessment scores show novice nurses their strengths, weaknesses and progress](mini-cex-dops-radar-charts-progress-tracking.md) — related
 - [Students value bonus exercises, but tailored and untailored exercises were rated similarly](bonus-exercise-tailoring-no-perception-difference.md) — reports the opposite
 - [Intelligent tutoring systems are a mature, technologically sophisticated implementation of AI-driven personalized learning with mostly positive outcomes in programming, mathematics, and STEM](its-mature-implementation-personalized-learning.md) — a broader claim this one bears on
 - [GenAI can provide personalised feedback in group work, but the depth of personalisation is contested](genai-personalised-feedback-contested-depth.md) — related
 - [EFL learners perceive AI-mediated instruction as engaging, personalized, anxiety-reducing, and empowering for autonomous learning](learner-perceptions-ai-engagement-personalization.md) — related
-- [AI's key contribution in STEM education is intelligent scaffolding that lowers the threshold for understanding knowledge, driving a shift from knowledge transmission to capability development](ai-intelligent-scaffolding-lowers-knowledge-threshold.md) — related

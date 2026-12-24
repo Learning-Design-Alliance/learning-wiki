@@ -15,7 +15,7 @@ sources:
     resource: "https://doi.org/10.1119/perc.2017.pr.006"
     title: "Ben Archibeque, Florian Genz, Maxwell Franklin, Scott Franklin, and Eleanor Sayre. (2018). Quantitative Measures of Equity in Small Groups. arXiv. Originally published 2017. [doi:10.1119/perc.2017.pr.006](https://doi.org/10.1119/perc.2017.pr.006)"
     author: Ben Archibeque, Florian Genz, Maxwell Franklin, Scott Franklin, and Eleanor Sayre
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 2
@@ -24,11 +24,11 @@ sources:
 # The second analyzed group was rated inequitable in total speaking time, with the largest difference over nine times larger
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r2` · `q2`
+> **Evidence** · 1 study · design `r2` · `q1`
 > **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2021**: local conditions change quickly
 
 ## Subclaims
-`q2 i?` Group 2's speaking percentages (Brittany 12%, Jessica 4%, Justin 38%, Pat 5%) produced five instances of one member speaking twice as much as another, with the largest difference over nine times larger, rated inequitable. [→ Ben Archibeque 2018](#ben-archibeque-2018)
+`q1 i?` Group 2's speaking percentages (Brittany 12%, Jessica 4%, Justin 38%, Pat 5%) produced five instances of one member speaking twice as much as another, with the largest difference over nine times larger, rated inequitable. [→ Ben Archibeque 2018](#ben-archibeque-2018)
 
 ## Evidence
 
@@ -36,7 +36,7 @@ sources:
 
 Ben Archibeque, Florian Genz, Maxwell Franklin, Scott Franklin, and Eleanor Sayre. (2018). Quantitative Measures of Equity in Small Groups. arXiv. Originally published 2017. [doi:10.1119/perc.2017.pr.006](https://doi.org/10.1119/perc.2017.pr.006)
 
-`q2 · i?` · `design · r2`
+`q1 · i?` · `design · r2`
 
 Case analysis of a later four-student episode tasked with creating an algebraic equation for carbon dioxide entering the atmosphere. The article states "we say this group is inequitable with respect to total speaking time."
 

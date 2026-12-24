@@ -45,5 +45,4 @@ The review reports, citing the UReTER program evaluation (Zheng et al.), a 94% p
 
 
 ## Related Claims
-- [Students in three consortium districts reported positive experiences with the cross-grade mentorship program and with campus social workers](west-kern-student-climate-survey-outcomes.md) — related
-- [Providers identified learning materials, mentorship, practice, staff rotation, ongoing training, and equipment availability as factors influencing retention](qualitative-factors-influencing-retention.md) — related
+- [Health providers in Tanzania named learning materials, mentorship, regular practice, repeated training, equipment and staying in the same unit as what helped them retain emergency birth-care skills](qualitative-factors-influencing-retention.md) — related

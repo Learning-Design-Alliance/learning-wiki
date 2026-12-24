@@ -14,7 +14,7 @@ grain_size: course
 # Design Thinking
 
 > **Design Process** · [All design processes](index.md)
-> **Evidence** · 8 claims (5 for, 2 mixed, 1 against) · 15 studies (4 causal, 3 quant-synthesis, 3 review, 2 design, 2 theoretical, 1 qualitative), `q1`–`q4` · 3 of 15 report an effect size · 5 claims rest on one study
+> **Evidence** · 8 claims (5 for, 2 mixed, 1 against) · 18 studies (5 causal, 4 quant-synthesis, 4 review, 2 design, 2 theoretical, 1 qualitative), `q1`–`q4` · 4 of 18 report an effect size · 5 claims rest on one study
 
 ## Description
 Design Thinking organizes the *design* of a course around five moves: empathize with the people who will learn, define the problem their situation actually poses, ideate broadly before committing, prototype cheaply, and test with real learners. Its defining commitment is that the design problem is discovered rather than assumed — the designer begins by investigating learners and their context, and treats the first course outline as a hypothesis to be falsified rather than a plan to be executed.

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: CoI-based online instruction did not significantly change social presence perceptions compared with direct instruction
-description: CoI-based online instruction did not significantly change social presence perceptions compared with direct instruction
+title: "Social presence ratings did not differ significantly between students taught online with community-of-inquiry activities and students taught by direct instruction"
+description: "Social presence ratings did not differ significantly between students taught online with community-of-inquiry activities and students taught by direct instruction"
 id: coi-instruction-no-social-presence-difference
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# CoI-based online instruction did not significantly change social presence perceptions compared with direct instruction
+# Social presence ratings did not differ significantly between students taught online with community-of-inquiry activities and students taught by direct instruction
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
@@ -37,7 +37,7 @@ Aktı-Aslan, S. & Turgut, Y. E. (2021). Effectiveness of community of inquiry ba
 
 `q2 · i?` · `causal · r1`
 
-Independent samples t-test in the same quasi-experiment found no significant social presence difference between groups; the experimental mean (27.42) was descriptively higher than the control mean (25.53). No effect size was printed for this comparison.
+Independent samples t-test in the same quasi-experiment found no significant social presence difference between groups; the experimental mean (27.42) was descriptively higher than the control mean (25.53). Conditions were assigned by department, and ratings were collected only after the course. No effect size was printed for this comparison.
 
 > "The results revealed non -significant difference between the groups’ SP scores ( 𝑡𝑡(79) = 1.625; 𝑝𝑝 > .05). However, the students in the experimental group had higher scores (𝑋𝑋 = 27.42) than the students in the control group (𝑋𝑋 = 25.53)."
 
@@ -46,4 +46,4 @@ Independent samples t-test in the same quasi-experiment found no significant soc
 
 ## Related Claims
 - [CoI-based online instruction produced significantly higher overall community of inquiry perceptions than direct instruction](coi-instruction-higher-overall-coi-perception.md) — related
-- [CoI-based online instruction produced significantly higher teaching presence perceptions than direct instruction](coi-instruction-higher-teaching-presence.md) — related
+- [Students taught online with community-of-inquiry activities reported higher teaching presence than students in another department taught by direct instruction](coi-instruction-higher-teaching-presence.md) — related

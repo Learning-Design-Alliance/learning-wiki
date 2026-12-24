@@ -26,7 +26,7 @@ Skusie is a bilingual humanoid social-robot system developed by Yanghee Kim and 
 - [Added cooperation prompts helped disagreeing pairs of children choose together](../claims/cooperation-prompts-helped-pairs-agree.md) [+W]
 - [Personalized, friend-like communication calling children by name invited even shy children to participate](../claims/friend-like-personalized-communication-invites-participation.md) [+W]
 - [Flexible design with a human wizard anticipated kindergarteners' developing communication styles in robot-mediated interaction](../claims/flexible-design-anticipating-children-communication-styles.md) [+W]
-- [Anchoring activities in familiar contexts, such as photos of the children's own school, immediately engaged every child](../claims/familiar-contexts-boost-engagement.md) [+W]
+- [In a kindergarten robot activity, replacing an imaginary school with photos of the children's own school immediately engaged every child](../claims/familiar-contexts-boost-engagement.md) [+W]
 - [A bilingual robot speaking Spanish and English equally was essential for integrating Spanish and English speakers](../claims/bilingual-robot-integrates-language-diversity.md) [+W]
 - [Wizard prompts that waited for delivery and a growing lexicon improved the robot's responsiveness over iterations](../claims/wizard-prompt-waiting-improved-responsiveness.md) [+W]
 

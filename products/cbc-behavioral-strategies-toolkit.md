@@ -24,7 +24,7 @@ A consultation-oriented behavioral intervention toolkit developed for Conjoint B
 ### Claims
 
 - [CBC significantly improves directly observed classroom behaviors, including on-task, off-task, appropriate social behaviors, and motor movements, in rural classrooms](../claims/cbc-improves-observed-classroom-behaviors-rural.md) [+W]
-- [CBC and behavioral plan implementation were delivered with high fidelity in the rural trial](../claims/cbc-fidelity-high-rural-trial.md) [+W]
+- [In a rural trial, teachers in the consultation condition delivered 82% of observed behaviour-plan steps, two thirds of them at a quality rated highly effective](../claims/cbc-fidelity-high-rural-trial.md) [+W]
 - [The BASC School Problems effect is driven by significant improvements in Learning Problems and Attention Problems subscales favoring CBC](../claims/cbc-improves-learning-attention-problems-subscale.md) [+W]
 - [The teacher-parent relationship improves under CBC and partially mediates CBC effects on several student outcomes](../claims/teacher-parent-relationship-partially-mediate-cbc-effects.md) [+W]
 - [CBC improves teacher-reported school problems among rural K-3 students with disruptive behaviors more than business as usual](../claims/cbc-improves-teacher-reported-school-problems-rural.md) [+W]

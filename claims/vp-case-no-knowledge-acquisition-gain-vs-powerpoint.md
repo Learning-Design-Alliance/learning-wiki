@@ -10,10 +10,10 @@ generated:
 evidence_strength: moderate
 newest_evidence: 2018
 sources:
-  - id: samira-j-2018
+  - id: jeimy-2018
     resource: "https://doi.org/10.1186/s13104-018-3463-x"
-    title: "Samira J, Wang JY, Richardson L. (2018). Evaluation of virtual patient cases for teaching diagnostic and management skills in internal medicine: a mixed methods study. BMC Research Notes. https://doi.org/10.1186/s13104-018-3463-x"
-    author: Samira J, Wang JY, Richardson L.
+    title: "Jeimy, S., Wang, J. Y., & Richardson, L. (2018). Evaluation of virtual patient cases for teaching diagnostic and management skills in internal medicine: a mixed methods study. BMC Research Notes, 11, 357. https://doi.org/10.1186/s13104-018-3463-x"
+    author: "Jeimy, S., Wang, J. Y., & Richardson, L."
     q: 3
     i: "?"
     kind: causal
@@ -27,13 +27,13 @@ sources:
 > **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Trainees randomized to a virtual patient case on upper gastrointestinal bleed scored similarly on a 10-item multiple-choice post-test to trainees randomized to a PowerPoint presentation, for both medical expert and non-medical expert CanMEDS topics. [→ Samira J 2018](#samira-j-2018)
+`q3 i?` Trainees randomized to a virtual patient case on upper gastrointestinal bleed scored similarly on a 10-item multiple-choice post-test to trainees randomized to a PowerPoint presentation, for both medical expert and non-medical expert CanMEDS topics. [→ Jeimy 2018](#jeimy-2018)
 
 ## Evidence
 
-### Samira J 2018
+### Jeimy 2018
 
-Samira J, Wang JY, Richardson L. (2018). Evaluation of virtual patient cases for teaching diagnostic and management skills in internal medicine: a mixed methods study. BMC Research Notes. https://doi.org/10.1186/s13104-018-3463-x
+Jeimy, S., Wang, J. Y., & Richardson, L. (2018). Evaluation of virtual patient cases for teaching diagnostic and management skills in internal medicine: a mixed methods study. BMC Research Notes, 11, 357. https://doi.org/10.1186/s13104-018-3463-x
 
 `q3 · i?` · `causal · r2`
 

@@ -64,7 +64,7 @@ Table 3 of the same trial reports adjusted effects on correct compression depth:
 
 
 ## Related Claims
-- [App-guided laypersons significantly delayed the call for help and first chest compression compared with unassisted controls in a simulated cardiac arrest](app-use-delays-call-and-first-compression.md) — related
+- [In a simulated cardiac arrest, pupils allowed or required to use a CPR app called for help and began chest compressions later than pupils without the app](app-use-delays-call-and-first-compression.md) — related
 - [Hands-off time during chest compressions was longer with facultative app use but not significantly different with mandatory app use](hands-off-during-compression-group-differences.md) — related
 - [Compression skill success rates among final-year medical students are low despite generally high self-efficacy perceptions](low-compression-success-rates-despite-high-sep.md) — related
 - [Real-time feedback systems generally improve CPR quality in simulation-based training, particularly compression rate and depth](real-time-feedback-improves-cpr-quality-simulation.md) — a broader claim this one bears on

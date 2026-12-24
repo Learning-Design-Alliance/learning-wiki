@@ -48,7 +48,7 @@ Bootstrap path analysis of the 2020 and 2021 questionnaire data. The article rep
 - [Motivation](../learner-variables/motivation.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
-- [Opportunities for social interaction during online classes have a positive indirect effect on self-directed study time through emotional and behavioral engagement, in both the first and second years of the pandemic](social-interaction-indirect-effect-self-directed-study.md) — related
+- [First-year students who report more opportunities for social interaction in online classes also report more self-directed study time, a link that runs through emotional and behavioral engagement, in both the first and second years of the pandemic](social-interaction-indirect-effect-self-directed-study.md) — related
 - [First-year students differed between 2020 and 2021 in interaction opportunities, emotional engagement, and self-directed study time, but not behavioral engagement](year-differences-interaction-engagement-study-time.md) — related
 - [Opportunities for social interaction during online classes significantly predicted emotional engagement with online learning at both time points](social-interaction-predicts-emotional-engagement.md) — related
 - [Correlationally, more opportunities for social interaction during class were associated with more engagement and, in 2021 only, with more self-directed study time](interaction-correlations-engagement-self-study.md) — related

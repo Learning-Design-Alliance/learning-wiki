@@ -65,5 +65,5 @@ Independent-samples t-test on pre-test scores of the PI and TI groups (each n=15
 
 ## Related Claims
 - [Processing instruction significantly improves Iranian EFL learners' writing ability from pre-test to post-test](pi-significant-pre-post-writing-gain-iranian-efl.md) — related
-- [Traditional instruction also significantly improves Iranian EFL learners' writing ability from pre-test to post-test](ti-significant-pre-post-writing-gain-iranian-efl.md) — related
+- [Iranian EFL learners' writing scores also rose significantly from pre-test to post-test under traditional instruction](ti-significant-pre-post-writing-gain-iranian-efl.md) — related
 - [The experimental and control groups did not differ significantly in writing scores at pre-test, supporting attribution of post-test differences to the instructional methods](groups-equivalent-at-pretest-writing.md) — related

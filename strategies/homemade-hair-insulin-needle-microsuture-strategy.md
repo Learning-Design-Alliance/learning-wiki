@@ -38,7 +38,7 @@ The article describes a do-it-yourself microsuture made by threading human hair 
 
 ## Claims
 
-- [Cited studies report home microsurgical training produced outcomes similar to laboratory-microscope training](../claims/home-microsurgery-training-similar-outcomes-cited.md) [+W]
+- [A cited trial reports similar outcomes from home and laboratory-microscope microsurgical training, and another cited study found no significant difference between unstructured home practice and structured learning](../claims/home-microsurgery-training-similar-outcomes-cited.md) [+W]
 
 ## Related Strategies
 

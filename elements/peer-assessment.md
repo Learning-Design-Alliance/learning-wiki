@@ -18,7 +18,7 @@ sources:
 # Peer Assessment
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 29 claims (15 for, 13 mixed, 1 against) · 26 studies (9 causal, 7 associational, 3 quant-synthesis, 3 design, 2 qualitative, 1 review, 1 theoretical), `q1`–`q4` · 6 of 26 report an effect size · 25 claims rest on one study
+> **Evidence** · 29 claims (15 for, 13 mixed, 1 against) · 31 studies (13 causal, 7 associational, 4 quant-synthesis, 3 design, 2 qualitative, 1 review, 1 theoretical), `q1`–`q4` · 7 of 31 report an effect size · 23 claims rest on one study
 
 ## Description
 Peer assessment is the element in which learners evaluate the work or reasoning of peers against shared criteria. It is useful when the goal is both better feedback for the work and stronger learner judgment about quality.
@@ -41,11 +41,11 @@ Peer assessment is the element in which learners evaluate the work or reasoning 
 
 ### Claims
 <!-- Claims bearing on this element, each a link to a claim page followed by its evidence tag, e.g. [+M] -->
-- [Peer Feedback Improves Writing](../claims/peer-feedback-improves-writing.md) [+M]
+- [Peer feedback improves university students' writing compared with no feedback; adding it to teacher feedback has given mixed results](../claims/peer-feedback-improves-writing.md) [+M]
 - [Peer assessment improves academic performance by a small average amount relative to no assessment or to teacher assessment](../claims/peer-assessment-improves-performance.md) [+M]
 - [In two online comparisons, a rubric changed what peer reviewers commented on (one study) and helped peer raters place writing in quality tiers, most for complex criteria (the other); the first study says the rubric restrained reflective thinking](../claims/rubrics-improve-peer-feedback-quality.md) [+M]
 - [The quality of feedback students give peers predicts gains in their own work, but no recorded study isolates a causal benefit of the assessor role](../claims/peer-assessment-benefits-assessor.md) [+M]
-- [In two secondary-school writing studies, peer reviewers' own performance predicted how helpful their feedback was but not how accurately it identified problems](../claims/peer-feedback-accuracy-depends-on-expertise.md) [~M]
+- [In one secondary-school study, peer reviewers' own writing performance predicted how helpful their feedback was but not how accurately it identified problems; in another, peer ratings were about as reliable in lower- as in higher-performing schools](../claims/peer-feedback-accuracy-depends-on-expertise.md) [~M]
 - [Peer and self-assessment both show significant effects on academic performance with no significant difference between their impacts](../claims/peer-self-assessment-improve-performance-equally.md) [+W]
 - [Proposition 2: mutual evaluation emphasizing reasons and responsive comparison will improve evaluative judgment more than unexplained self-rating](../claims/proposition-2-mutual-evaluation-improves-judgment.md) [+W]
 - [Participating in peer assessment causes a small but significant improvement in short-term achievement on unit quizzes in a college statistics course](../claims/peer-assessment-improves-unit-quiz-achievement.md) [+W] — attached 2026-10-15 from Sun DL et al. (2015), which proposed "Online homework platform enabling anonymized peer assessment distribution and in-class randomized experiments".
@@ -74,7 +74,7 @@ Peer assessment is the element in which learners evaluate the work or reasoning 
 ## The evidence by question
 
 - *Should learners assess each other's work, and does it need a rubric or script?* [Peer assessment improves academic performance by a small average amount relative to no assessment or to teacher assessment](../claims/peer-assessment-improves-performance.md) [+M]
-- *How accurately do learners judge work, and what does the accuracy of their judgments depend on?* [In two secondary-school writing studies, peer reviewers' own performance predicted how helpful their feedback was but not how accurately it identified problems](../claims/peer-feedback-accuracy-depends-on-expertise.md) [~M]
+- *How accurately do learners judge work, and what does the accuracy of their judgments depend on?* [In one secondary-school study, peer reviewers' own writing performance predicted how helpful their feedback was but not how accurately it identified problems; in another, peer ratings were about as reliable in lower- as in higher-performing schools](../claims/peer-feedback-accuracy-depends-on-expertise.md) [~M]
 - *Does the learner doing the assessing learn from it, as well as the learner being assessed?* [The quality of feedback students give peers predicts gains in their own work, but no recorded study isolates a causal benefit of the assessor role](../claims/peer-assessment-benefits-assessor.md) [+M]
 
 ## Related Elements

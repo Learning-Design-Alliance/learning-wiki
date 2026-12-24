@@ -45,7 +45,7 @@ The article demonstrates a PDSA ramp as "a framework for creating increasingly c
 
 - [Participants in the culmination phases of the PDSA trauma simulation ramp rated it highly effective, with 100% agreeing it was an effective clinical teaching tool and more than 95% agreeing it would impact future practice, teamwork, and communication.](../claims/pdsa-ramp-simulations-high-participant-ratings.md) [+W]
 - [The PDSA ramp simulations identified knowledge gaps, performance deficiencies, and latent safety threats that were addressed in real time and through later cycles.](../claims/pdsa-simulations-identified-gaps-and-lsts.md) [+W]
-- [The stepwise ramp let critical team skills be taught and reinforced in a manageable way, with leadership skills easier in smaller team structures before commanding larger teams in later cycles.](../claims/stepwise-complexity-eases-leadership-skill-teaching.md) [+W]
+- [The authors of a stepwise trauma simulation programme judged that leadership skills were easier to teach in small teams first, before learners commanded larger teams in later cycles](../claims/stepwise-complexity-eases-leadership-skill-teaching.md) [+W]
 - [Teams that narrowed the first problem and ran small Plan-Do-Study-Act tests before scaling saw themselves as more effective improvers](../claims/small-pdsa-cycles-narrow-first-problem.md) [+W]
 
 ## Related Strategies

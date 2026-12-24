@@ -1,7 +1,7 @@
 ---
 type: claim
-title: STAD cooperative learning alone and traditional teaching have approximately equal effects on undergraduate achievement in electrochemical cells
-description: STAD cooperative learning alone and traditional teaching have approximately equal effects on undergraduate achievement in electrochemical cells
+title: "In a small quasi-experiment, STAD cooperative learning alone did not raise first-year undergraduates' electrochemical cells scores significantly above traditional teaching"
+description: "In a small quasi-experiment, STAD cooperative learning alone did not raise first-year undergraduates' electrochemical cells scores significantly above traditional teaching"
 id: stad-alone-equals-traditional-teaching-electrochemical-cells
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-11-01
 evidence_strength: moderate
 newest_evidence: 2016
-source_checked: 2026-12-10
 sources:
   - id: ataman-karaçöp-2016
     resource: "https://doi.org/10.5539/ies.v9n11p104"
@@ -21,11 +20,11 @@ sources:
     rigour: 1
 ---
 
-# STAD cooperative learning alone and traditional teaching have approximately equal effects on undergraduate achievement in electrochemical cells
+# In a small quasi-experiment, STAD cooperative learning alone did not raise first-year undergraduates' electrochemical cells scores significantly above traditional teaching
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2016 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The corrected post-test scores of the STAD-only group (CLG) and the traditionally taught control group (CG) did not differ significantly. [→ Ataman Karaçöp 2016](#ataman-karacop-2016)
@@ -46,8 +45,7 @@ Bonferroni multiple comparison follow-up to the ANCOVA on post-EcAT scores of th
 
 
 ## Related Claims
-- [The three study groups differed significantly in prior knowledge of electrochemical cells before instruction, with the CLMG group starting highest](pretest-differences-electrochemical-groups.md) — related
 - [Students in all three instructional groups hold the misconception that no ions pass through the salt bridge to maintain load balance in a working electrochemical cell](salt-bridge-ion-passage-misconception-all-groups.md) — related
 - [Teaching electrochemical cells via STAD cooperative learning combined with models raises undergraduate achievement more than STAD alone or traditional teaching](stad-with-models-beats-stad-and-traditional-electrochemical-cells.md) — related
 - Undergraduate students using a web-based ITS scored significantly higher on the post-test than students receiving traditional face-to-face instruction — related
-- [Students taught through the STAD model of cooperative learning achieved significantly higher mathematics learning achievement than students taught through problem-based learning.](stad-cooperative-learning-higher-math-achievement-than-pbl.md) — related
+- [In a comparison of two college mathematics classes, the class taught with STAD cooperative learning scored slightly higher on mathematics achievement after the course than the class taught with problem-based learning](stad-cooperative-learning-higher-math-achievement-than-pbl.md) — related

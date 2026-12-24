@@ -32,7 +32,7 @@ No claim in this wiki tests a warm-up as a session opener. The guidance below is
 - Music or sound equipment, if music is used.
 
 #### Constraints
-- Participants in co-development workshops disagreed about competition and self-consciousness when movement was embedded in lessons. [Movement embedded in routine lessons was seen as feasible when whole-class and creative, but competition and self-consciousness divided opinion](../claims/movement-feasible-whole-class-design.md) [~M]. As a proposal, avoid competitive warm-up games and allow students to opt into a lighter role.
+- Participants in co-development workshops disagreed about competition and self-consciousness when movement was embedded in lessons. [Movement embedded in routine lessons was seen as feasible when whole-class and creative, but competition and self-consciousness divided opinion](../claims/movement-feasible-whole-class-design.md) [~W]. As a proposal, avoid competitive warm-up games and allow students to opt into a lighter role.
 - Young people cautioned that personal or high-stakes activities would be better as individual activities. [Flexible-thinking activities were judged workable when low-stakes and whole-class](../claims/flexible-thinking-low-stakes-design.md) [~M]. As a proposal, keep the warm-up impersonal and low-stakes.
 - Warm-ups consume session time. No claim in this wiki measures the time cost or its payoff, so the length is a design judgement.
 
@@ -53,12 +53,12 @@ No claim in this wiki tests a warm-up as a session opener. The guidance below is
 - Playful, low-stakes rounds can model supportive peer talk, in line with [Positive Self-Talk](../principles/positive-self-talk.md) (proposal).
 
 ### Claims
-- [Improvisation engaged student-actors intellectually, physically and intuitively with the play's theme](../claims/improvisation-intellectual-physical-engagement.md) [+M]. This is the nearest evidence that improvisational play can engage students with content. It was observed in rehearsals and performances, and no claim in this wiki tests it in an opening warm-up.
+- [Improvisation engaged student-actors intellectually, physically and intuitively with the play's theme](../claims/improvisation-intellectual-physical-engagement.md) [+W]. This is the nearest evidence that improvisational play can engage students with content. It was observed in rehearsals and performances, and no claim in this wiki tests it in an opening warm-up.
 - [High school students' journal entries grew more in words and sentences during a sequence of collaborative improv games than in comparison writing classes or a prior baseline period](../claims/improv-games-increase-writing-fluency.md) [+M]. Students who took part in a sequence of structured improv games showed measured gains in their writing. No claim in this wiki tests these games as session openers.
 - [Bodily activation with gestures and poses deepened student teachers' understanding of physics concepts in a digitized dance-physics performance](../claims/bodily-activation-deepened-physics-understanding-digital-performance.md) [+W]. This suggests that bodily activation can support understanding. It is a small case with one teacher and three students, and it is weak evidence.
 - [Embodied dance improvisation supports physics engagement and sense-making](../claims/embodied-dance-improvisation-supports-physics-engagement-and-sensemaking.md) [+M]. This is qualitative support for improvisational movement as a way into content with high-school girls who already had dance training. No claim in this wiki tests it as a warm-up.
-- [Choosing their own music was reported as the cornerstone of students taking ownership of the choreography](../claims/music-choice-drives-student-ownership.md) [+M]. If a warm-up uses music, giving students a say in the choice may build ownership. The report comes from dance workshops.
-- [Embedding movement in routine lessons was perceived as feasible, acceptable and beneficial when whole-class, creative and curriculum-based](../claims/movement-feasible-whole-class-design.md) [+M]. This supports whole-class, curriculum-linked movement as a design choice. The evidence is perceptions from co-development workshops.
+- [Choosing their own music was reported as the cornerstone of students taking ownership of the choreography](../claims/music-choice-drives-student-ownership.md) [+W]. If a warm-up uses music, giving students a say in the choice may build ownership. The report comes from dance workshops.
+- [Embedding movement in routine lessons was perceived as feasible, acceptable and beneficial when whole-class, creative and curriculum-based](../claims/movement-feasible-whole-class-design.md) [+W]. This supports whole-class, curriculum-linked movement as a design choice. The evidence is perceptions from co-development workshops.
 
 ## Related Elements
 - [Act It Out](../elements/act-it-out.md): the enactment the warm-up prepares students for.

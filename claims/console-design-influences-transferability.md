@@ -49,6 +49,6 @@ The review reports, citing Reitano et al. 2023 (29 medical and non-medical stude
 - [Skill transferability is demonstrated in cross-platform simulated training amongst experts and novices](cross-platform-skill-transfer-novices-experts.md) — related
 - [Participants perceive skills as transferable between the Hugo RAS and dV-trainer, with higher workload reported on the SP platform](participant-perceptions-transferability-workload.md) — related
 - [Prior robotic surgical experience is the main driver of better baseline performance and skills progression](prior-robotic-experience-driver-transfer.md) — related
-- [Prior laparoscopic and robotic experience transferred to the Versius platform, enabling proficiency in fewer than 40 cases under structured proctoring](skill-transfer-prior-experience-versius.md) — related
+- [Learning the Versius robot, one surgeon with prior robotic experience reached proficiency after 23 prostatectomies and one with only laparoscopic experience after 37, while another had not after 36](skill-transfer-prior-experience-versius.md) — related
 - [Quality and efficiency metrics (economy of motion, master workspace range) are equivalent across the two robotic platforms, with one significant workspace-range exception](quality-efficiency-metrics-equivalent.md) — related
 - [The transfer process violates the ergodicity assumption, so group-mean analyses conceal person-specific transferrer types](ergodicity-violation-conceals-transferrer-types.md) — related

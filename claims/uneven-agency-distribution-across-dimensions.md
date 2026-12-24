@@ -47,4 +47,4 @@ Case study of two UiO engineering students who scored 11 (low agency). They spen
 ## Related Claims
 - [Computational essays supported redistribution of epistemic agency across programming, inquiry, modeling, and communication dimensions](computational-essays-support-epistemic-agency.md) — related
 - [Educational contexts, scaffolding, expectations, and student backgrounds constrain how students take up epistemic agency](contexts-constrain-epistemic-agency-uptake.md) — related
-- [Delegating intellectual work to generative AI risks eroding epistemic agency through reduced critical effort and cognitive offloading](genai-delegation-erodes-epistemic-agency.md) — related
+- [Greater trust in generative AI goes with less reported critical-thinking effort, and the authors argue that routine delegation puts epistemic agency at risk](genai-delegation-erodes-epistemic-agency.md) — related

@@ -49,5 +49,5 @@ Proof-of-concept classroom study using DIRECT (29 multiple-choice questions) as 
 - [Group work shifted many students from the productive cognitive resource to unproductive resources on resources-equivalent DIRECT questions](group-work-shifts-productive-to-unproductive-resources.md) — related
 - [Students often bypass articulating assumptions when a ready-made mathematical model is available](assumptions-bypassed-with-ready-mathematical-model.md) — related
 - [The authors judge the panel project a meaningful addition to a 2–3 week circuits unit despite the time cost of engineering activities](panel-project-meaningful-addition-to-circuits-unit.md) — related
-- [Analogical instruction produced significantly higher electric concept achievement than traditional instruction in 11th-grade physics](analogical-instruction-higher-electric-concept-achievement.md) — related
+- [An 11th-grade physics class taught with analogies scored higher on an electric concept test than a class taught traditionally](analogical-instruction-higher-electric-concept-achievement.md) — related
 - [Students retained unproductive cognitive resources significantly more after instruction, and retained the productive resource significantly less, in the group session](unproductive-resources-more-stable-posttest.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Total point score correlates with teachers' school marks at .80, .41, and .50 in the fourth, sixth, and eighth grades, and brightness coefficients rise with amount of schooling"
-description: "Total point score correlates with teachers' school marks at .80, .41, and .50 in the fourth, sixth, and eighth grades, and brightness coefficients rise with amount of schooling"
+title: "Total point score correlates with teachers' school marks at .80, .41, and .50 in the fourth, sixth, and eighth grades, and pupils advanced in grade have higher brightness coefficients than pupils behind grade"
+description: "Total point score correlates with teachers' school marks at .80, .41, and .50 in the fourth, sixth, and eighth grades, and pupils advanced in grade have higher brightness coefficients than pupils behind grade"
 id: point-scale-school-mark-and-schooling-correlations
 status: review
 generated:
@@ -29,7 +29,7 @@ sources:
     rigour: 1
 ---
 
-# Total point score correlates with teachers' school marks at .80, .41, and .50 in the fourth, sixth, and eighth grades, and brightness coefficients rise with amount of schooling
+# Total point score correlates with teachers' school marks at .80, .41, and .50 in the fourth, sixth, and eighth grades, and pupils advanced in grade have higher brightness coefficients than pupils behind grade
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · associational `r1` · `q2`

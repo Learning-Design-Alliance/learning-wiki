@@ -64,7 +64,7 @@ The chapter reports, citing Kizilcec et al. (2017), an intervention study in whi
 
 
 ## Related Claims
-- [A brief values-affirmation writing exercise raised African American seventh-graders' grades in two small field experiments, but a large same-district replication found no effect](self-affirmation-improves-outcomes.md) — related
+- [A brief values-affirmation writing exercise raised African American seventh-graders' grades in two small field experiments, but a large replication in another district found no effect, one year after the same team had found a small benefit there](self-affirmation-improves-outcomes.md) — related
 - [Belonging Interventions Improve Outcomes](belonging-interventions-improve-outcomes.md) — a broader claim this one bears on
 - [The openness of a free MOOC does not guarantee equitable access: YWYL enrollment skewed toward developed countries because unrestricted high-speed internet is a necessity](mooc-openness-does-not-guarantee-equitable-access.md) — related
 - [Difficulty accessing technology and internet connection issues are barriers to completing MOOCs, especially in developing countries](mooc-technology-access-barrier.md) — related

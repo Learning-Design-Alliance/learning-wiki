@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 2022
 sources:
   - id: breaking-barriers-2022
-    resource: "https://WestEd.org/permissions"
-    title: "Breaking Barriers, California Alliance of Child and Family Services, Santa Clara County Office of Education, & WestEd. (2022). Supporting California's children through a whole child approach: A field guide for creating integrated, school-based systems of care. https://WestEd.org/permissions"
+    resource: "https://eric.ed.gov/?id=ED621273"
+    title: "Breaking Barriers, California Alliance of Child and Family Services, Santa Clara County Office of Education, & WestEd. (2022). Supporting California's children through a whole child approach: A field guide for creating integrated, school-based systems of care. https://eric.ed.gov/?id=ED621273"
     author: "Breaking Barriers, California Alliance of Child and Family Services, Santa Clara County Office of Education, & WestEd"
     q: 1
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Breaking Barriers 2022
 
-Breaking Barriers, California Alliance of Child and Family Services, Santa Clara County Office of Education, & WestEd. (2022). Supporting California's children through a whole child approach: A field guide for creating integrated, school-based systems of care. https://WestEd.org/permissions
+Breaking Barriers, California Alliance of Child and Family Services, Santa Clara County Office of Education, & WestEd. (2022). Supporting California's children through a whole child approach: A field guide for creating integrated, school-based systems of care. https://eric.ed.gov/?id=ED621273
 
 `q1 · i?` · `design · r1`
 
@@ -56,4 +56,4 @@ The guide asserts, citing published reviews (Lewallen et al. 2015; Darling-Hammo
 - [Health factors and academic outcomes are linked: meeting nutritional and fitness needs, school-based health centers, and positive school climate are associated with achievement, attendance, and behavior](health-factors-linked-academic-outcomes.md) — a narrower finding that bears on this claim
 - [A field guide asserts that authentic family–school partnerships benefit student achievement and argues that without staff training and coaching the school–family divide persists](family-school-partnerships-need-staff-capacity.md) — related
 - [Profiled New Mexico community schools showed improvement across attendance, graduation, achievement, climate, health access, and family engagement indicators](nm-community-schools-improved-outcomes-three-sites.md) — a narrower finding that bears on this claim
-- [Positive changes in student attitude, behavior, and mentality and improved cognitive, physical, and social-emotional development were observed](gamified-vr-positive-changes-attitude-behavior-development.md) — related
+- [Studies of gamified virtual reality report positive changes in student attitude and behavior and in cognitive development, but few examined social-emotional or physical development](gamified-vr-positive-changes-attitude-behavior-development.md) — related

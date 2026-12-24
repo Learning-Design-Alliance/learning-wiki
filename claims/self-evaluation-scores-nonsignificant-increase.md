@@ -46,7 +46,7 @@ In the same paired pre-post pilot analysis, participants self-evaluated with the
 
 ## Related Claims
 - [Simulated Patients Rate Higher Than Self Evaluation](simulated-patients-rate-higher-than-self-evaluation.md)
-- [Simulated-patient-rated communication performance increases significantly from pre- to postinstruction encounters](simulated-patient-competence-scores-increase-postlecture.md) — related
+- [Simulated patients rated eight medical physics trainees' communication higher after a short training than before it](simulated-patient-competence-scores-increase-postlecture.md) — related
 - [Dental students rated their communication skills slightly but not significantly higher after targeted communication training with simulated patients, in one uncontrolled pre-post study, although the abstract reports a significant improvement](targeted-training-simulated-patients-improved-communication-skills.md) — related
 - [Studies of simulated patient-based CST report positive effects on trainee confidence and communication performance](sp-cst-positive-effects-confidence-performance.md) — a broader claim this one bears on
 - [Supervisor ratings of dental students' performance changed across five encounters while self-ratings did not change significantly, in one group with no comparison group](supervisor-ratings-change-self-ratings-flat-over-self-dops.md) — related

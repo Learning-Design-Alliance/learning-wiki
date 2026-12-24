@@ -61,5 +61,5 @@ Problems in the article itself, found on checking this page against it: The 85% 
 
 ## Related Claims
 - [High school students in a project-based robotics + AI curriculum developed robotics understanding by troubleshooting hardware and operational factors of physical robots](hardware-troubleshooting-builds-robotics-understanding.md) — related
-- [Playful and creative engagement with robots supported students' learning of robotics and AI, including recognizing that robot behavior is driven by sensor data rather than human-like perception](playful-exploration-supports-robotics-ai-learning.md) — related
+- [In a qualitative study of 15 high school students, playful changes to robot code were occasions for learning about robotics and AI, as when one student realised the robot acted on sensor data rather than sight](playful-exploration-supports-robotics-ai-learning.md) — related
 - [MindShield AI project students developed data handling, AI literacy, research, and teamwork competencies, including explaining LSTM architecture (10 of 12)](mindshield-stem-competency-gains.md) — related

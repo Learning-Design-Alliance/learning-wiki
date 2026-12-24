@@ -46,4 +46,4 @@ Interest in game development was measured on a Likert scale before and after the
 
 ## Related Claims
 - [Major downward difficulty adaptation increases situational interest in game-based math learning, while major upward adaptation decreases it and minor adaptation has no effect](difficulty-adaptation-strength-direction-situational-interest.md) — related
-- [Students who played iThinkSmart VR mini games reported higher interest in learning CT concepts than students who did not use the educational game](ithinksmart-vr-higher-learning-interest.md) — related
+- [Students who played iThinkSmart VR mini games reported higher interest in learning CT concepts than students taught by lecture with Kahoot! quizzes](ithinksmart-vr-higher-learning-interest.md) — related

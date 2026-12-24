@@ -46,6 +46,6 @@ Citywide quartile comparison of the Teacher-Parent Trust scale in the 2005 surve
 
 
 ## Related Claims
-- [Teacher-parent interaction and trust are lower in bottom-quartile schools, and even top-rated schools show limited very strong trust](teacher-parent-interaction-trust-differences.md) — possibly the same claim (merge candidate)
+- [In Chicago's lowest-rated schools for teacher-parent trust, two-thirds of teachers report minimal or no trust, and even in the highest-rated schools only 27 percent report very strong trust](teacher-parent-interaction-trust-differences.md) — possibly the same claim (merge candidate)
 - [Joint problem solving distinguishes top- from bottom-quartile Chicago high schools: half of top-quartile teachers describe strong processes plus 13 percent very strong, while bottom-quartile teachers most often describe weak processes (46 percent)](joint-problem-solving-quartile-contrast-1997.md) — related
 - [Parental support for student learning is substantially higher in top-quartile schools than in bottom-quartile schools](parental-support-higher-top-quartile-schools.md) — related

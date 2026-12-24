@@ -24,7 +24,7 @@ sources:
     title: "Xie Zhi-Bo, Cheng Xin-Yu, Li Xiao-Yan, Zhang Yi-Fan. (2025). Team based learning pedagogy enhances the education quality: a systematic review and meta-analysis. BMC Medical Education. https://doi.org/10.1186/s12909-025-07175-x"
     author: Xie Zhi-Bo, Cheng Xin-Yu, Li Xiao-Yan, Zhang Yi-Fan
     q: 3
-    i: 2
+    i: 3
     kind: quant-synthesis
     rigour: 1
 ---
@@ -32,14 +32,14 @@ sources:
 # Students in TBL groups report higher satisfaction than students in LBL groups
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 2 studies · 2 quant-synthesis `r1`–`r2` · `q3` · `i2`–`i3`
+> **Evidence** · 2 studies · 2 quant-synthesis `r1`–`r2` · `q3` · `i3` large
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 
 `q3 i3` Students in the TBL group were more satisfied than those in the LBL group, whether satisfaction was measured continuously or dichotomously. [→ Fu Jie 2026](#fu-jie-2026)
 
-`q3 i2` The level of satisfaction among students in the TBL group was significantly higher than in the LBL group (SMD = 1.08). [→ Xie Zhi-Bo 2025](#xie-zhi-bo-2025)
+`q3 i3` The level of satisfaction among students in the TBL group was significantly higher than in the LBL group (SMD = 1.08). [→ Xie Zhi-Bo 2025](#xie-zhi-bo-2025)
 
 ## Evidence
 
@@ -57,7 +57,7 @@ Meta-analysis of student satisfaction from 10 studies, analyzed separately by da
 
 Xie Zhi-Bo, Cheng Xin-Yu, Li Xiao-Yan, Zhang Yi-Fan. (2025). Team based learning pedagogy enhances the education quality: a systematic review and meta-analysis. BMC Medical Education. https://doi.org/10.1186/s12909-025-07175-x
 
-`q3 · i2` · `quant-synthesis · r1`
+`q3 · i3` · `quant-synthesis · r1`
 
 Pooled analysis of two studies measuring student satisfaction, using a fixed-effects model with zero heterogeneity. The analysis found satisfaction among TBL students was "significantly higher" than among LBL students.
 
@@ -88,5 +88,4 @@ Pooled analysis of two studies measuring student satisfaction, using a fixed-eff
 - [VR teaching raises teaching interest and teaching satisfaction relative to traditional approaches](vr-teaching-interest-satisfaction.md) — related
 - [Students taught with TBL reported a more positive learning attitude than students taught with lectures in four nonrandomized Chinese studies (pooled SMD = 3.23)](tbl-increases-learning-attitude.md) — related
 - [Students report higher satisfaction and more positive emotional responses with simulation-based teaching than with traditional practical instruction](simulation-higher-satisfaction-positive-emotions.md) — a narrower finding that bears on this claim
-- [Students report positive accountability, preference for TBL over lectures, and satisfaction on the TBL-SAI after the course](tbl-sai-positive-student-assessment.md) — related
 - [Nursing students in TBL show higher classroom engagement, more positive attitudes, and higher satisfaction than LBL students](tbl-higher-engagement-satisfaction-nursing.md) — related

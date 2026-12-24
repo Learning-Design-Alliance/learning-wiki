@@ -47,7 +47,7 @@ Multilevel regression of SPA survey data from eight LMICs (n = 19171 in the adju
 ## Related Claims
 - [The positive effect of supervision alone is largest when both quality assurance and data collection systems are present](both-organisational-contexts-largest-supervision-effect.md) — related
 - [Supervision alone is positively associated with clinical quality in facilities with data collection systems](data-collection-systems-moderate-supervision-effect.md) — reports the opposite
-- [Supervision alone is positively associated with clinical quality only in facilities with quality assurance activities](quality-assurance-moderates-supervision-effect.md) — related
+- [Supervision alone is associated with better clinical quality in facilities with quality assurance activities, but not in facilities without them](quality-assurance-moderates-supervision-effect.md) — related
 - [Supervision combined with training shows the strongest association with clinical quality among the modalities tested](supervision-with-training-associated-with-quality.md) — related
 - [Supervision combined with feedback is significantly associated with better clinical quality](supervision-with-feedback-associated-with-quality.md) — related
 - [A perceived supportive work environment is positively associated with higher-quality care](supportive-environment-associated-with-quality.md) — related

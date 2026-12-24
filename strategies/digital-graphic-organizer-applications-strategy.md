@@ -17,7 +17,7 @@ sources:
 # Use digital graphic organizer applications for collaborative concept mapping
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (1 for, 1 mixed) · 3 studies (2 causal, 1 quant-synthesis), `q3`–`q4` · 2 of 3 report an effect size · 1 claim rests on one study
+> **Evidence** · 2 claims (1 for, 1 mixed) · 3 studies (2 causal, 1 quant-synthesis), `q2`–`q4` · 2 of 3 report an effect size · 1 claim rests on one study
 
 ## Description
 The article highlights technology applications featuring graphic organizers that "have opened the door for collaborative opportunities providing a platform for students to work on their project in real-time in partners or even groups." Applications include Popplet, Bubbl.us, and Educreations, which increase technology skills and science knowledge.
@@ -40,7 +40,7 @@ The article highlights technology applications featuring graphic organizers that
 
 ## Claims
 
-- [Concept mapping supports retention of science knowledge over five days](../claims/concept-mapping-supports-retention-delayed-posttest.md) [+W]
+- [Third graders who made concept maps lost fewer points over five days after a science unit than peers who answered teacher questions, though the difference in loss was not tested](../claims/concept-mapping-supports-retention-delayed-posttest.md) [+W]
 - [Learner-constructed graphic organizers are not shown to outperform provided ones: the one direct test, with college readers, favoured provided organizers on transfer](../claims/learner-constructed-graphic-organizers-outperform-provided.md) [~W]
 
 ## Related Strategies

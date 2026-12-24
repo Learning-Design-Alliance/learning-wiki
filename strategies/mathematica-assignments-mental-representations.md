@@ -17,7 +17,7 @@ sources:
 # Mathematica programming assignments to build mental representations of mathematical objects
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 2 studies (1 quant-synthesis, 1 review), `q3`–`q4` · 0 of 2 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 7 studies (4 causal, 2 quant-synthesis, 1 review), `q2`–`q4` · 4 of 7 report an effect size
 
 ## Description
 The course teaches with the programming language Mathematica, having students reproduce selected figures from the papers they read and manipulate equations symbolically with only high-level mathematical understanding. The authors report: "We have found, supported by post-class student feedback, that programming assignments reinforce students' emerging mental representations of unfamiliar kinds of mathematical objects." Notebooks are distributed pared-down and developed in front of students, with the full version provided only after class.

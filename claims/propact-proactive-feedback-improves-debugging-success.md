@@ -46,7 +46,7 @@ Within-subjects experiment with 26 pair-programming dyads comparing ProPACT feed
 
 
 ## Related Claims
-- [Proactive multimodal feedback significantly increases feedback uptake compared to control](propact-feedback-increases-feedback-uptake.md) — related
+- [Pairs of programmers made more code changes in response to proactive AI feedback than in a no-feedback control condition](propact-feedback-increases-feedback-uptake.md) — related
 - [Proactive feedback produces significant post-intervention increases in Joint Mental Effort of dyads](propact-feedback-increases-jme-post-intervention.md) — related
 - [Proactive feedback produces significant post-intervention increases in Joint Visual Attention of dyads](propact-feedback-increases-jva-post-intervention.md) — related
 - [Proactive multimodal feedback significantly reduces debugging time on task compared to control](propact-feedback-reduces-debugging-time.md) — related

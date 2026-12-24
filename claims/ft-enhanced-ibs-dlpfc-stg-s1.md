@@ -46,5 +46,5 @@ fNIRS hyperscanning of teacher-student dyads; one-sample t-tests within the 0.13
 
 ## Related Claims
 - [Structured teacher-student interaction yields higher interbrain synchrony in left DLPFC than spontaneous interaction](structured-interaction-increases-left-dlpfc-ibs.md) — related
-- [Flipped classroom teaching with structured interaction improves learning outcomes more than lecture-based teaching and a video-lecture control](structured-interaction-flipped-classroom-improves-learning.md) — related
+- [In one-to-one laboratory sessions, flipped teaching with structured interaction led to higher post-test scores than lecture-based teaching or a video lecture with spontaneous interaction](structured-interaction-flipped-classroom-improves-learning.md) — related
 - [Perceived quantity of teacher-student interaction does not predict learning improvements](interaction-quantity-does-not-predict-learning.md) — related

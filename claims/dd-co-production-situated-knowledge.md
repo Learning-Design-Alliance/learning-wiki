@@ -1,7 +1,7 @@
 ---
 type: claim
-title: A university-wide Deliberative Democracy process enabled higher education stakeholders to integrate situated knowledge through structured dialogue to co-produce AAI-EdTech ethical principles
-description: A university-wide Deliberative Democracy process enabled higher education stakeholders to integrate situated knowledge through structured dialogue to co-produce AAI-EdTech ethical principles
+title: "Students, educators and leaders interviewed after a university deliberative democracy consultation described it as a structured dialogue that drew on their situated knowledge to co-produce ethical principles for AI and analytics in educational technology"
+description: "Students, educators and leaders interviewed after a university deliberative democracy consultation described it as a structured dialogue that drew on their situated knowledge to co-produce ethical principles for AI and analytics in educational technology"
 id: dd-co-production-situated-knowledge
 status: review
 generated:
@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1007/s40593-023-00380-z"
     title: "Teresa Swist, Simon Buckingham Shum, Kalervo N. Gulson. (2024). Co-producing AIED Ethics Under Lockdown: an Empirical Study of Deliberative Democracy in Action. International Journal of Artificial Intelligence in Education 34:670–705. https://doi.org/10.1007/s40593-023-00380-z"
     author: Teresa Swist, Simon Buckingham Shum, Kalervo N. Gulson
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 2
@@ -22,21 +22,21 @@ sources:
     resource: "https://doi.org/10.1007/s40593-023-00380-z"
     title: "Teresa Swist, Simon Buckingham Shum, Kalervo N. Gulson. (2024). Co-producing AIED Ethics Under Lockdown: an Empirical Study of Deliberative Democracy in Action. International Journal of Artificial Intelligence in Education 34:670–705. https://doi.org/10.1007/s40593-023-00380-z"
     author: Teresa Swist, Simon Buckingham Shum, Kalervo N. Gulson
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: "?"
 ---
 
-# A university-wide Deliberative Democracy process enabled higher education stakeholders to integrate situated knowledge through structured dialogue to co-produce AAI-EdTech ethical principles
+# Students, educators and leaders interviewed after a university deliberative democracy consultation described it as a structured dialogue that drew on their situated knowledge to co-produce ethical principles for AI and analytics in educational technology
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · qualitative `r2` · `q2`
+> **Evidence** · 1 study (2 entries) · qualitative `r2` · `q1`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Students, educators and leaders perceived the DD process as a unique, structured and supportive process for co-producing ethical principles. [→ Teresa Swist 2024](#teresa-swist-2024)
-`q2 i?` The process supported an interactive information exchange in which participants generated new knowledge for the principles. [→ Teresa Swist 2024 (2)](#teresa-swist-2024-2)
+`q1 i?` Students, educators and leaders perceived the DD process as a unique, structured and supportive process for co-producing ethical principles. [→ Teresa Swist 2024](#teresa-swist-2024)
+`q1 i?` Interviewees viewed the process as an interactive information exchange in which participants generated new knowledge for the principles. [→ Teresa Swist 2024 (2)](#teresa-swist-2024-2)
 
 ## Evidence
 
@@ -44,9 +44,9 @@ sources:
 
 Teresa Swist, Simon Buckingham Shum, Kalervo N. Gulson. (2024). Co-producing AIED Ethics Under Lockdown: an Empirical Study of Deliberative Democracy in Action. International Journal of Artificial Intelligence in Education 34:670–705. https://doi.org/10.1007/s40593-023-00380-z
 
-`q2 · i?` · `qualitative · r2`
+`q1 · i?` · `qualitative · r2`
 
-Qualitative interview study of the UTS DD consultation: 13 stakeholders (students n=5, educators n=4, leaders n=4) interviewed after the process. Theme 1 reports a "structured and contextual process built upon a culture of trust" scaffolding elicitation of stakeholder opinions.
+Qualitative interview study of the UTS DD consultation: 13 stakeholders (students n=5, educators n=4, leaders n=4) interviewed after the process. The leaders were not members of the deliberating group but had engaged with the process at least once. Theme 1 reports a "structured and contextual process built upon a culture of trust" scaffolding elicitation of stakeholder opinions.
 
 > "This project's particular application of DD offered students, educators, and leaders a structured and contextual process built upon a culture of trust that scaffolded the conscious/careful elicitation of different stakeholder opinions and experiences."
 
@@ -54,7 +54,7 @@ Qualitative interview study of the UTS DD consultation: 13 stakeholders (student
 
 Teresa Swist, Simon Buckingham Shum, Kalervo N. Gulson. (2024). Co-producing AIED Ethics Under Lockdown: an Empirical Study of Deliberative Democracy in Action. International Journal of Artificial Intelligence in Education 34:670–705. https://doi.org/10.1007/s40593-023-00380-z
 
-`q2 · i?` · `qualitative · r?`
+`q1 · i?` · `qualitative · r?`
 
 Theme 2 of the same interview study reports an "interactive information exchange" empowering participants to generate new knowledge; students and educators reported learning from experts and from diverse stakeholder perspectives.
 

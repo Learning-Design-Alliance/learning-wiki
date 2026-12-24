@@ -47,7 +47,7 @@ Composite score built by PCA over six behavioral metrics; the LME showed "a sign
 ## Related Claims
 - [Rotational path length does not reliably decrease over teleoperation training, suggesting continued exploration of joint-level strategies](rotational-path-length-no-training-reduction.md) — related
 - [Teleoperation trainees become more efficient over training, with reduced translational path length and faster trial durations retained at delayed testing](teleoperation-efficiency-improves-over-training.md) — related
-- [Task errors (drops, collisions, collision duration) decrease significantly over teleoperation training and are retained](teleoperation-error-metrics-decrease-over-training.md) — related
+- [Task errors (drops, collisions, collision duration) were lower after teleoperation practice than in the first training block, on a retention test given immediately after training](teleoperation-error-metrics-decrease-over-training.md) — related
 - [Subjective cognitive workload decreases across teleoperation training and lower workload is associated with higher performance](workload-decreases-with-teleoperation-skill.md) — related
 - [Kinematic-based metrics such as reduced path length and lower instrument vibration correlate with higher rubric scores and distinguish experts from novices](kinematic-metrics-correlate-rubric-performance.md) — related
 - [PCA-derived weights for the composite UX metric favor effectiveness most heavily, with efficiency weighted negatively](pca-weights-favor-effectiveness.md) — related

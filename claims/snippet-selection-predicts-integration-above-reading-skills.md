@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Snippet selection contributes to integration quality over and above reading fluency and reading comprehension
-description: Snippet selection contributes to integration quality over and above reading fluency and reading comprehension
+title: "Snippet selection predicts integration quality over and above reading fluency and reading comprehension"
+description: "Snippet selection predicts integration quality over and above reading fluency and reading comprehension"
 id: snippet-selection-predicts-integration-above-reading-skills
 status: review
 generated:
@@ -15,20 +15,20 @@ sources:
     resource: "https://doi.org/10.1007/s11251-022-09613-5"
     title: "Kullberg, N., Kiili, C., Bråten, I., González-Ibáñez, R., & Leppänen, P. H. T. (2023). Sixth graders' selection and integration when writing from multiple online texts. Instructional Science. https://doi.org/10.1007/s11251-022-09613-5"
     author: "Kullberg, N., Kiili, C., Bråten, I., González-Ibáñez, R., & Leppänen, P. H. T."
-    q: 3
+    q: 2
     i: "?"
     kind: associational
     rigour: 2
 ---
 
-# Snippet selection contributes to integration quality over and above reading fluency and reading comprehension
+# Snippet selection predicts integration quality over and above reading fluency and reading comprehension
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r2` · `q3`
+> **Evidence** · 1 study · associational `r2` · `q2`
 > **Currency** · newest study 2023 · checked against its sources 2026-10-20 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q3 i?` In hierarchical regression, reading measures explained 16.2% of variance in integration quality, and snippet selection scores added a statistically significant 4.3% increase in explained variance. [→ Kullberg 2023](#kullberg-2023)
+`q2 i?` In hierarchical regression, reading measures explained 16.2% of variance in integration quality, and snippet selection scores added a statistically significant 4.3% increase in explained variance. [→ Kullberg 2023](#kullberg-2023)
 
 ## Evidence
 
@@ -36,7 +36,7 @@ sources:
 
 Kullberg, N., Kiili, C., Bråten, I., González-Ibáñez, R., & Leppänen, P. H. T. (2023). Sixth graders' selection and integration when writing from multiple online texts. Instructional Science. https://doi.org/10.1007/s11251-022-09613-5
 
-`q3 · i?` · `associational · r2`
+`q2 · i?` · `associational · r2`
 
 Hierarchical multiple regression with 162 students' integration quality as the dependent measure. Step 1 (reading fluency, reading comprehension) explained 16.2% of variance; adding snippet selection in step 2 yielded "a statistically significant 4.3% increase in the explained variance, with R2 = 0.205".
 

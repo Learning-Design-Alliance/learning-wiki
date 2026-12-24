@@ -47,6 +47,6 @@ The article reports its fourth core contribution: a fuzzy model that infers qual
 
 ## Related Claims
 - [Educational ontologies are rarely used in practical e-learning platforms, mainly due to cost, complexity, integration, performance, and scalability problems, which ontology reuse can partially overcome](ontology-adoption-barriers-practical-elearning.md) — related
-- [In a classroom study of the G4L system, the Bayesian knowledge propagation algorithm demonstrated the highest knowledge gains, and log-data analysis revealed significant differences in self-regulated learning patterns between learners](bn-highest-knowledge-gains-g4l.md) — related
-- [Existing deep sequential knowledge tracing encoders treat concept nodes as isolated deterministic vectors, limiting handling of structural sparsity and epistemic uncertainty](kt-encoders-entity-isolated-deterministic-limits.md) — related
+- [University students using a Bayesian version of an adaptive tutor gained most on measured knowledge per unit, but groups started unequal and no test was reported](bn-highest-knowledge-gains-g4l.md) — related
+- [The authors of one knowledge tracing model argue that most deep sequential models treat concepts as isolated and give point estimates, which limits them when data are sparse or noisy](kt-encoders-entity-isolated-deterministic-limits.md) — related
 - [In a 252-student thermodynamics exam grading study, LLMs struggled with numerical tasks such as counting and addition but were beneficial for grading free-form exam responses](llm-grading-freeform-strengths.md) — related

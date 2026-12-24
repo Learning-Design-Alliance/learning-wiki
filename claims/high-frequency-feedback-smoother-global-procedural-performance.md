@@ -46,7 +46,7 @@ Randomized prospective study of 47 medical students trained to insert a nasogast
 
 ## Related Claims
 - [Learners self-rated trainers' feedback as more valuable after repeated practice than after the first independent performance, in pre-post assessments within each group](feedback-valued-more-after-repeated-practice.md) — related
-- [Repetitive deliberate practice with intermittent feedback significantly improves early procedural skill performance regardless of feedback frequency](repetitive-practice-intermittent-feedback-improves-procedural-skills.md) — related
+- [Students' nasogastric tube checklist scores rose from the first to the sixth practice repetition under both high- and low-frequency feedback](repetitive-practice-intermittent-feedback-improves-procedural-skills.md) — related
 - [Feedback frequency effects are mixed: higher-frequency intermittent feedback aided procedural skill acquisition, but overly intensive feedback can be inconducive early in learning](feedback-frequency-mixed-effects.md) — related
 - [Perceived cognitive workload decreases over the training in both feedback groups without between-group differences](workload-decreases-over-training-both-groups.md) — related
 - [Skill-specific self-efficacy improves substantially over training with no difference between feedback-frequency groups](self-efficacy-improves-regardless-of-feedback-frequency.md) — related

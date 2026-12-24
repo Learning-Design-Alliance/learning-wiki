@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Field-based internships and on-the-job coaching by expert principals are reported as principals' most valuable but least experienced learning opportunity"
-description: "Field-based internships and on-the-job coaching by expert principals are reported as principals' most valuable but least experienced learning opportunity"
+title: "Principals often report coaching and mentoring as their most valuable learning opportunity but the one they are least likely to experience in many states"
+description: "Principals often report coaching and mentoring as their most valuable learning opportunity but the one they are least likely to experience in many states"
 id: principal-internships-expert-coaching-value
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Field-based internships and on-the-job coaching by expert principals are reported as principals' most valuable but least experienced learning opportunity
+# Principals often report coaching and mentoring as their most valuable learning opportunity but the one they are least likely to experience in many states
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
@@ -53,6 +53,6 @@ The report's review of coaching and mentoring in education distinguishes coachin
 - [Far fewer elementary principals participate in authentic, job-embedded professional learning than have access to professional development content](principals-lack-authentic-job-embedded-learning.md) — related
 - [State policy differences shape principals' access to high-quality learning: California principals report more access than national peers, North Carolina principals less](state-policy-shapes-principal-learning-access.md) — related
 - [Competency-focused internships improved the depth, clarity, and practicality of principal preparation internships compared with hour-accumulation models](competency-focused-internships-improved-experience.md) — related
-- [Mentorship was important to apprentices, but mentor quality and time with mentors varied across programs](rtap-mentorship-value-and-variability.md) — a narrower finding that bears on this claim
+- [Mentorship was important to teacher apprentices of color, but mentor quality and time with mentors varied between apprentices](rtap-mentorship-value-and-variability.md) — a narrower finding that bears on this claim
 - [Equity-oriented leadership preparation through applied and reflective learning can deepen aspiring principals' understanding of bias and equitable practices](equity-oriented-principal-preparation.md) — related
 - [Successful writing preparation in P&A often depends on K-12 foundations, mentor/institution choice, or self-direction, creating inequality](reliance-on-background-creates-writing-education-inequality.md) — related

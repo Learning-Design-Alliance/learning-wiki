@@ -47,4 +47,4 @@ Weighted-regression moderator analysis of across-stations alpha (Table 1) in the
 
 ## Related Claims
 - [Across items within stations, Likert scales show higher mean alpha than checklist scales](osce-likert-higher-alpha-across-items.md) — related
-- [The assessment showed high inter-station reliability and acceptable inter-rater reliability, but 14 stations would be required for absolute (Phi ≥ 0.8) reliability](sim-assessment-reliability-alpha-icc-generalizability.md) — related
+- [In a pilot with 13 surgical trainees, an eight-station simulation assessment had good internal consistency (alpha 0.81), but an estimated 14 stations would be needed to judge reliably whether a trainee is competent](sim-assessment-reliability-alpha-icc-generalizability.md) — related

@@ -17,7 +17,7 @@ sources:
 # Interleave a narrated video with live commentary and Kahoot! quizzes to engage online audiences and surface misconceptions
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · 3 claims (3 for) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 3 claims rest on one study
 
 ## Description
 In synchronous online events the researchers showed the video in parts, commenting between segments, and ran Kahoot! multiple-choice quizzes that participants answered from their mobile phones. They report the quizzes let people answer "without the fear of being judged", kept attention high, and brought out common misconceptions about seasons and the astronomical noon.
@@ -43,7 +43,7 @@ In synchronous online events the researchers showed the video in parts, commenti
 
 - [Kahoot! quizzes during synchronous online lessons engaged nearly the whole class, including shy students](../claims/kahoot-engagement-whole-class-online-lessons.md) [+W]
 - [Roughly a third of school students in synchronous online sessions show misconceptions about seasons, polar day/night, and the zenith position of the Sun](../claims/school-students-astronomy-misconceptions-online-sessions.md) [+W]
-- [A non-negligible share of the general public holds misconceptions about the seasons, the poles, and the Sun's zenith position](../claims/general-public-astronomy-misconceptions-kahoot-2020.md) [+W]
+- [Among about 40 viewers who joined a live astronomy quiz, 23% thought summer comes from the Sun being closer and 25% put the polar day and night down to Earth's rotation](../claims/general-public-astronomy-misconceptions-kahoot-2020.md) [+W]
 
 ## Related Strategies
 

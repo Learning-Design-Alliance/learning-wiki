@@ -45,7 +45,7 @@ In the two online experiments with competitive answer options, retention was "ge
 
 
 ## Related Claims
-- [The stepwise-MCQ benefit is most robust for questions with noncompetitive answer options and for learners who report trying to retrieve the answer during the delay.](stepwise-mcq-benefit-moderators.md) — reports the opposite
+- [Showing a vocabulary question 4 seconds before its answer options helps mainly learners who report trying to recall the answer during the delay; the benefit was not significantly larger for easy-to-guess options](stepwise-mcq-benefit-moderators.md) — reports the opposite
 - [Stepwise-MCQ benefits generalize across translation directions and across both easy-to-guess (noncompetitive) and hard-to-guess (competitive) answer options.](stepwise-mcq-benefits-generalize.md) — related
 - [Answering MCQs benefits learning when learners retrieve knowledge from memory to evaluate plausible alternatives, but such retrieval may not occur with easy-to-guess answers.](mcq-retrieval-not-always-occurs.md) — related
 - [Stepwise MCQs, which delay answer options by 4 s, enhance vocabulary retention significantly compared to standard MCQs in three of four experiments, measured days after practice.](stepwise-mcqs-enhance-vocabulary-retention.md) — related

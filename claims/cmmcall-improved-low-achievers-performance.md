@@ -47,5 +47,5 @@ A t-test compared low-achievers' academic performance before and after using the
 ## Related Claims
 - [Low-achievers perceived the CMMCALL program positively and reported it improved their grammar understanding](low-achievers-positive-perceptions-cmmcall.md) — related
 - [Low-achievers reported improved understanding of specific tense forms after using CMMCALL](cmmcall-tense-understanding-reports.md) — related
-- [Teaching ninth-grade English reading texts with electronic mind maps (IMindMap) produced significantly higher reading comprehension posttest scores than the traditional method](emindmap-improves-reading-comprehension-jordan-grade9.md) — related
+- [Ninth-graders taught English reading texts with electronic mind maps (IMindMap) scored higher on a reading comprehension posttest than a class taught the traditional way](emindmap-improves-reading-comprehension-jordan-grade9.md) — related
 - [MSBLP remedial teaching produced significant gain-score differences over traditional teaching in English skills among grade-3 primary students](msblp-significant-gains-over-traditional-english-teaching.md) — related

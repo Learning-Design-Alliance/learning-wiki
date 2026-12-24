@@ -42,7 +42,7 @@ The article describes an implementable activity: students are invited in a first
 ## Claims
 
 - [Male students wrote good-quality MCQ in Pathophysiology significantly more frequently than female students](../claims/gender-difference-good-mcq-production.md) [~W]
-- [Students who wrote good-quality MCQ on Respiratory pathophysiology scored significantly better on that section than students who wrote good MCQ on Blood](../claims/good-mcq-quality-respiratory-exam-gain.md) [+W]
+- [Among the few students who wrote good multiple-choice questions, those writing on Respiratory pathophysiology scored higher on that section than those writing on Blood, but the full randomised groups did not differ](../claims/good-mcq-quality-respiratory-exam-gain.md) [+W]
 - [Assigning third-year students to write MCQ on Blood versus Respiratory pathophysiology did not significantly change exam performance on the four topics](../claims/mcq-topic-assignment-pathophysiology-null.md) [~W]
 - [Students who wrote MCQ obtained better exam results than students who did not, but participants also outperformed non-participants on other topics, suggesting self-selection](../claims/mcq-writers-outperform-non-writers.md) [~W]
 - [Second-year medical students who wrote MCQ on Immunopathology scored significantly better on that exam section than students who wrote MCQ on the other section](../claims/mcq-writing-immunopathology-exam-gain.md) [+W]

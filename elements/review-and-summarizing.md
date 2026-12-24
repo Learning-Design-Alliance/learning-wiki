@@ -13,7 +13,7 @@ generated:
 # Review And Summarizing
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 4 claims (1 for, 3 mixed) · 5 studies (5 causal), `q2`–`q3` · 0 of 5 report an effect size · 3 claims rest on one study
+> **Evidence** · 4 claims (1 for, 3 mixed) · 5 studies (5 causal), `q2`–`q3` · 1 of 5 report an effect size · 3 claims rest on one study
 
 ## Description
 Review and summarizing is an instructional element in which learners revisit previously encountered content and condense it — orally, in writing, or graphically — into their own words. It functions both as a consolidation activity, strengthening and reorganizing memory traces, and as a formative check that surfaces misconceptions and gaps for the learner and instructor alike.

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Moderate stress and anxiety can facilitate health professional students' learning in simulation, improving preparedness and performance"
-description: "Moderate stress and anxiety can facilitate health professional students' learning in simulation, improving preparedness and performance"
+title: "Reviewed studies link moderate stress and anxiety in simulation with better preparation and performance among health professional students, but findings are mixed"
+description: "Reviewed studies link moderate stress and anxiety in simulation with better preparation and performance among health professional students, but findings are mixed"
 id: moderate-stress-anxiety-facilitates-simulation-learning
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 3
 ---
 
-# Moderate stress and anxiety can facilitate health professional students' learning in simulation, improving preparedness and performance
+# Reviewed studies link moderate stress and anxiety in simulation with better preparation and performance among health professional students, but findings are mixed
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · review `r2`–`r3` · `q2`
@@ -46,7 +46,7 @@ Madsgaard, A., Smith‐Strøm, H., Hunskår, I., & Røykenes, K. (2022). A rolle
 
 `q2 · i?` · `review · r2`
 
-The review's synthesis found that "moderate stress and anxiety have a positive effect and can facilitate students' learning", citing Behrens et al. (2019), Ko and Choi (2020), Groot et al. (2020) and Al-Ghareeb et al. (2019).
+The review's synthesis found that "moderate stress and anxiety have a positive effect and can facilitate students' learning", citing Behrens et al. (2019) and Ko and Choi (2020) on preparedness. It also reports that moderate stress and low-level anxiety were associated with greater practical competency and optimal performance (Demaria et al., 2010; Al-Ghareeb et al., 2019).
 
 > "However, our results also found that moderate stress and anxiety have a positive effect and can facilitate students' learning because the anxiety associated with SBE improves students' preparedness"
 

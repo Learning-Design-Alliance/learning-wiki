@@ -51,4 +51,4 @@ Observation card Axis B (Motivating Wiki) mean 2 vs standard 1.5, t = 10.01, sig
 - [Students found the vocabulary wiki usable, simple, and easy-to-use during the wiki-based vocabulary course](wiki-vocabulary-usable-easy.md) — related
 - [Students showed positive perceptions and attitudes toward the vocabulary wiki](wiki-vocabulary-positive-perceptions.md) — related
 - [Students' vocabulary rose slightly from pre-test to post-test after the vocabulary wiki course, in one group with no comparison group](wiki-vocabulary-slight-improvement-observed.md) — related
-- [Only medium-level incongruity between individual knowledge and wiki information causes cognitive conflict that motivates equilibration](medium-incongruity-inverted-u-cognitive-conflict.md) — related
+- [A model of learning with wikis proposes that only medium-level incongruity between a person's knowledge and the wiki's information causes the cognitive conflict that motivates equilibration](medium-incongruity-inverted-u-cognitive-conflict.md) — related

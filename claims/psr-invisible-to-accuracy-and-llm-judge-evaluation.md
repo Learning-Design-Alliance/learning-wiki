@@ -48,4 +48,3 @@ Appendix C comparison scoring reasoning traces of five open-source models with G
 ## Related Claims
 - [LLMs satisfy mathematical prerequisite dependencies far less often than human learners despite matching or exceeding human accuracy](llms-violate-prerequisite-dependencies-despite-high-accuracy.md) — a narrower finding that bears on this claim
 - [The LLM-judge separates weak submissions but its ranking of the strongest systems has almost no agreement with crowd ranking (Spearman ρ = −0.17)](llm-judge-ranks-strongest-systems-poorly.md) — related
-- [Within-judge variance of the repeated LLM-judge rubric is negligible, but cross-model-family agreement remains untested](within-judge-stability-llm-rubric.md) — related

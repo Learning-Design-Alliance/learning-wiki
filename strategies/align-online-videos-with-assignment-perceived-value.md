@@ -40,7 +40,7 @@ The article recommends that instructors revise courses so videos better support 
 
 ## Claims
 
-- [Within videos, students concentrated access and pauses on concrete, assignment-required content (actions, formulas, problem-solving techniques) and engaged less with conceptual or epistemological sections](../claims/students-focus-on-concrete-assignment-content-in-videos.md) [+M]
+- [In two physics course videos, students paused most at concrete, assignment-relevant content (actions, formulas, problem-solving techniques) and engaged less with conceptual or epistemological sections](../claims/students-focus-on-concrete-assignment-content-in-videos.md) [+M]
 - [In a blended introductory mechanics course, students accessed laboratory videos far more consistently than lecture-oriented videos, with lecture access falling below 40% late in the semester while lab access remained above 84%](../claims/lab-videos-accessed-more-than-lecture-videos.md) [+M]
 - [Students revisited laboratory videos repeatedly throughout the semester while lecture-oriented videos were usually accessed by each student only once](../claims/lab-videos-reaccessed-more-than-lecture-videos.md) [+M]
 - [Students accessed laboratory videos most just before lab due dates, but showed little spike around homework due dates and rarely revisited old videos before exams](../claims/video-access-timing-tied-to-assignments.md) [+M]

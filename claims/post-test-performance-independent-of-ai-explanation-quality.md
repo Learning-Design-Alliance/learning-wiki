@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Post-test performance was approximately equal regardless of AI explanation quality, suggesting the dialogue process rather than explanation correctness drives the gain
-description: Post-test performance was approximately equal regardless of AI explanation quality, suggesting the dialogue process rather than explanation correctness drives the gain
+title: "Students discussing their errors with an AI peer answered about 68-71% of matched post-test questions correctly whether the AI had explained the key concept clearly or inaccurately"
+description: "Students discussing their errors with an AI peer answered about 68-71% of matched post-test questions correctly whether the AI had explained the key concept clearly or inaccurately"
 id: post-test-performance-independent-of-ai-explanation-quality
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Post-test performance was approximately equal regardless of AI explanation quality, suggesting the dialogue process rather than explanation correctness drives the gain
+# Students discussing their errors with an AI peer answered about 68-71% of matched post-test questions correctly whether the AI had explained the key concept clearly or inaccurately
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
@@ -28,7 +28,7 @@ sources:
 > **Design limits** · Weijers 2025: groups were assigned but students were analysed as independent (read from the study by two models, 2026-11-21)
 
 ## Subclaims
-`q2 i?` Students performed approximately and statistically equally on matched post-test questions whether the AI clearly explained, mentioned, failed to address, or inaccurately explained the key concept. [→ Weijers 2025](#weijers-2025)
+`q2 i?` Post-test accuracy on matched questions did not differ significantly whether the AI clearly explained the key concept (68.9%), mentioned it (67.6%), failed to address it (70.8%), or explained it inaccurately (69.7%). [→ Weijers 2025](#weijers-2025)
 
 ## Evidence
 
@@ -38,7 +38,7 @@ Weijers, R., Wu, D., Betts, H., Jacod, T., Guan, L. Y., Sujaya, V., Dev, K., Goe
 
 `q2 · i?` · `causal · r2`
 
-Expert-annotated analysis of 822 treatment interactions plotted against matched post-test correctness (Figure 2): percentages 67.6–70.8 across annotation categories, Point-Biserial r=-0.01, p=0.914. "approximately and statistically equal performance regardless of AI explanation quality".
+Physics graduate students graded all 822 interactions in the treatment group, and Figure 2 plots the grades against matched post-test answers: 67.6–70.8% correct across categories, point-biserial r=-0.01, p=0.914. The figure prints counts of 33, 24, 74 and 161 for the four categories. Explanation quality was not assigned at random, and the authors only suggest that the process of discussing matters more than the explanation. They report "approximately and statistically equal performance regardless of AI explanation quality".
 
 > "But instead we see approximately and statistically equal performance regardless of AI explanation quality. This suggests that rather than directly internalizing the AI explanation, it is more the process here that is key"
 

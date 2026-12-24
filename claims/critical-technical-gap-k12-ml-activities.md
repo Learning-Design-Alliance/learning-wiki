@@ -38,7 +38,7 @@ Pierre Haritz, Hendrik Krone, and Thomas Liebig. (2026). Addressing Trust in AI 
 
 `q2 · i?` · `theoretical · r2`
 
-Systematic review of 133 K-12 ML activities analyzing the learning contexts in which ML is introduced. The review reports the co-occurrence of technical and societal perspectives at "roughly 3% of cases" and, separately, only four activities combining both perspectives; no inferential statistics are printed.
+This conceptual paper reports the result of a separate systematic review (Krone and Ginster, 2026) of the learning contexts in 133 K-12 ML activities; it did not carry out the review itself. It gives the co-occurrence of technical and societal perspectives at "roughly 3% of cases" and, separately, only four activities combining both perspectives; no inferential statistics are printed.
 
 > "Across a corpus of 133 activities, a technical and a societal perspective on the same algorithm co-occur in roughly 3% of cases."
 

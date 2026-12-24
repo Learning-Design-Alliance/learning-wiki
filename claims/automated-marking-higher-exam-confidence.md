@@ -43,11 +43,11 @@ Independent samples t-test on post-intervention survey data; composite Likert-sc
 > "Self-reported “Exam Confidence“ was significantly higher in the intervention group (M= 4.3/5.0) compared to the control group (M= 3.4/5.0),t(140) = 4.56,p < .001,d= 0.76."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed statistics do not fit together for the main outcome: adjusted means 81.2 (SE 1.2) and 64.4 (SE 1.4) imply F of about 83, but F(1,139) = 24.32 is reported. The exam-confidence result used here is internally consistent.
 
 ## Related Claims
 - [In a 16-week quasi-experiment, A-Level STEM students receiving high-frequency automated marking scored 16.8 percentage points higher on a blind-graded final mock exam than control students with human marking](automated-marking-16-point-mock-gain-a-level-stem.md) — related
-- [Coaching is more effective when support is personalized to teachers' needs and classroom contexts](personalized-coaching-coherence-fit.md) — related
+- [Teachers whose coaching was tailored to them more often said their professional development fit their needs than non-coached peers did, and better fit went with higher confidence in using technology with students](personalized-coaching-coherence-fit.md) — related
 - [Automated marking reduced assessment turnaround from 11.2 days to 0.1 days and enabled intervention students to complete 4.1 times the practice volume of controls](automated-marking-turnaround-and-practice-volume.md) — related
 - [Peer assessment through tests, marks, and grades produces learning gains and reduced anxiety, with most participants reporting learning benefits](peer-marks-tests-learning-gains.md) — related
 - [In a randomised experiment, AI access raised students' enjoyment of learning (p = 0.063) with no statistically detectable effect on self-assessed knowledge or felt effectiveness](genai-raises-learning-enjoyment.md) — related

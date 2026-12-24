@@ -45,7 +45,6 @@ Likert-scale ratings of three proposed MPH additions (Fig 4) in the graduate sur
 
 
 ## Related Claims
-- [Students in three consortium districts reported positive experiences with the cross-grade mentorship program and with campus social workers](west-kern-student-climate-survey-outcomes.md) — related
 - [Students perceive that early clinical exposure improves problem-solving and confidence, and many redefine their understanding of professionalism](ece-perceived-problem-solving-professionalism-confidence.md) — related
 - [Over 80% of surveyed MPH graduates needed competencies in all 11 domains at work, felt they were largely obtained from the MPH, and were mostly confident using them](mph-graduates-competencies-largely-obtained-and-used.md) — related
-- [Ongoing professional development and mentorship are critical to coaches' growth and confidence in their coaching skills](ongoing-pd-mentorship-critical-coach-growth.md) — related
+- [Ongoing professional development is described as critical to coaches' growth and confidence in their coaching skills, and coaches also benefit from mentorship](ongoing-pd-mentorship-critical-coach-growth.md) — related

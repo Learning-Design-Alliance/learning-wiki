@@ -47,5 +47,5 @@ Linear regression on part-name task with 180 6–9-year-olds in immediate-test, 
 ## Related Claims
 - [Adults rate a video about how a car engine works as requiring the highest understanding age of 22 surveyed video topics, above 12 years](adults-underestimate-children-mechanism-understanding.md) — related
 - [Children abstracted synchronicity from the video, and older children retained that abstraction a week later](children-abstract-synchronicity-from-video.md) — related
-- [Watching the video improved children's ability to detect real car-engine experts, with the advantage widening with age](video-improves-expert-detection-age-interaction.md) — related
+- [Children who watched a video on how car engines work were better at picking out real car-engine experts than children who had not, with the advantage widening with age](video-improves-expert-detection-age-interaction.md) — related
 - [Children who watched the video remembered engine-part movements better than controls, with comparable memory immediately and a week later](video-improves-part-movement-memory-children.md) — related

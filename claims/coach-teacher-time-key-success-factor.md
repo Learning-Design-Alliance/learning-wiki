@@ -38,7 +38,7 @@ Hardy, A., & Bakhshaei, M. (2021). Funding coaching is not enough: The role of t
 
 `q2 · i?` · `qualitative · r1`
 
-Qualitative finding from the authors' three-year coaching research: teacher-coach time is described as among the most important success factors, yet coaches' time is routinely threatened by other responsibilities. No effect sizes or test statistics are printed.
+Finding stated in a practice brief that draws on the authors' three-year coaching study and gives no methods or data: teacher-coach time is described as among the most important success factors, yet coaches' time is routinely threatened by other responsibilities. No effect sizes or test statistics are printed.
 
 > "Our research shows that the amount of time spent between teachers and coaches is one of the most important factors in a successful coaching program. However, coaches' time for coaching is often threatened by other responsibilities."
 
@@ -49,7 +49,7 @@ Qualitative finding from the authors' three-year coaching research: teacher-coac
 - [Pairing coaching with group trainings is associated with larger effects on instruction and achievement; instructional materials with larger, and video libraries with smaller, effects on instruction](coaching-complementary-elements-moderators.md) — the general claim this finding bears on, with the studies behind it
 
 - [Coaching dosage shows precisely estimated null effects: more coaching hours are not associated with larger program effects](coaching-dosage-null-effect.md) — the general claim this finding bears on, with the studies behind it
-- [Coaching time focused on instructional delivery improves coached teachers' practices, while time focused on behavioral management is associated with a significant decrease in practice quality](coaching-focus-instructional-delivery-versus-behavior-management.md) — a narrower finding that bears on this claim
+- [Coaching time focused on instructional delivery is associated with improvement in coached teachers' practices, while time focused on behavioural management is associated with a significant decrease in practice quality](coaching-focus-instructional-delivery-versus-behavior-management.md) — a narrower finding that bears on this claim
 - [Frequent feedback and coaching for teachers is positively associated with charter school achievement impacts](teacher-feedback-coaching-associated-charter-success.md) — related
-- [Coaching is more effective when it is job-embedded with frequent face-to-face interaction between coach and teacher](job-embedded-coaching-active-learning.md) — a narrower finding that bears on this claim
+- [Coached teachers rated one-to-one meetings and classroom visits as among their most valuable interactions with a coach, and more often than non-coached peers said they had time to try and evaluate new ideas](job-embedded-coaching-active-learning.md) — a narrower finding that bears on this claim
 - [Coaching can be effective in all delivery modes: face-to-face, distance, and a combination](coaching-effective-all-delivery-modes.md) — related

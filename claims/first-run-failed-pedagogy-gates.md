@@ -46,5 +46,5 @@ First billed run of the live test loop over the scripted-persona suites (§5, Re
 
 ## Related Claims
 - [Half of the apparent ceiling violations in the first run were auditor grounding rejections, not over-help; real ceiling compliance was about 77%](auditor-artifact-real-compliance-77.md) — related
-- [An automated calibration loop drove a deployed LLM tutor to full compliance on all four acceptance gates, reaching a 0% earnest revise rate and 100% hint-ceiling compliance](llm-tutor-full-compliance-four-gates.md) — reports the opposite
+- [After repeated fixes, an LLM tutor passed all four of its answer-withholding checks in scripted tests of about two dozen turns, with no real students involved](llm-tutor-full-compliance-four-gates.md) — reports the opposite
 - [Withholding failures of a capable LLM tutor form a descending over-help ladder, from blatant solution leaks to naming the exact bug to over-citing general facts](over-help-ladder-gross-to-subtle.md) — related

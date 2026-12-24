@@ -45,8 +45,8 @@ Quasi-experimental pre-post-delayed-test study with parallel classes as controls
 
 
 ## Related Claims
-- [Degree of adaptivity moderates the adaptive teaching effect: only highly adaptive units outperform control, and boost self-efficacy](degree-of-adaptivity-moderates-adaptive-teaching-effect.md) — related
-- [Subject domain moderates the adaptive teaching effect: benefits in languages, none in STEM or humanities](domain-moderates-adaptive-teaching-effect.md) — related
+- [Technology-supported adaptive units outperformed parallel classes only when they held more than 18 adaptive elements; self-efficacy in using technology was also higher right after those units](degree-of-adaptivity-moderates-adaptive-teaching-effect.md) — related
+- [Classes taught with technology-supported adaptive units outperformed parallel classes in languages, but not in STEM or humanities](domain-moderates-adaptive-teaching-effect.md) — related
 - [In Study 1, university students using ChatTutor scored significantly higher than teaching-as-usual students on a delayed conceptual knowledge test four weeks after the lesson, but did not differ significantly from ChatGPT students](chattutor-delayed-conceptual-knowledge-study1.md) — related
 - [In Study 1, the three conditions did not differ significantly on the immediate post-test of conceptual knowledge](chattutor-immediate-posttest-null-study1.md) — related
 - [Technology-enhanced adaptive teaching shows no significant effects on monitoring accuracy, subject-specific interest, or self-efficacy](adaptive-teaching-no-metacognitive-motivational-effects.md) — related

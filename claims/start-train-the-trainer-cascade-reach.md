@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Train-the-trainer workshops reached 134 clinical psychologists and 39 admiral nurses, and survey respondents cascaded START to 75 staff and 136 carers
-description: Train-the-trainer workshops reached 134 clinical psychologists and 39 admiral nurses, and survey respondents cascaded START to 75 staff and 136 carers
+title: "After train-the-trainer workshops in START for 173 clinicians, 40 answered the one-year follow-up survey and 16 of them had trained colleagues"
+description: "After train-the-trainer workshops in START for 173 clinicians, 40 answered the one-year follow-up survey and 16 of them had trained colleagues"
 id: start-train-the-trainer-cascade-reach
 status: review
 generated:
@@ -36,7 +36,7 @@ sources:
     rigour: 2
 ---
 
-# Train-the-trainer workshops reached 134 clinical psychologists and 39 admiral nurses, and survey respondents cascaded START to 75 staff and 136 carers
+# After train-the-trainer workshops in START for 173 clinicians, 40 answered the one-year follow-up survey and 16 of them had trained colleagues
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · design `r2` · `q2`
@@ -44,7 +44,7 @@ sources:
 
 ## Subclaims
 `q2 i?` Across 14 training sessions between October 2014 and September 2015, 134 clinical psychologists and 39 admiral nurses were trained in nine UK locations. [→ Lord Kathryn 2017](#lord-kathryn-2017)
-`q2 i?` Of 40 survey respondents, 16 trained 75 other healthcare professionals in using START and 11 personally delivered it to 22 carers. [→ Lord Kathryn 2017 (2)](#lord-kathryn-2017-2)
+`q2 i?` Of 40 survey respondents (26% of the 151 attendees who could still be contacted), 16 trained 75 other healthcare professionals in using START and 11 personally delivered it to 22 carers. [→ Lord Kathryn 2017 (2)](#lord-kathryn-2017-2)
 `q2 i?` Following cascaded training, a total of 136 carers had received START across 11 different service areas. [→ Lord Kathryn 2017 (3)](#lord-kathryn-2017-3)
 
 ## Evidence
@@ -65,7 +65,7 @@ Lord Kathryn, Rapaport Penny, Cooper Claudia, Livingston Gill. (2017). Dissemina
 
 `q2 · i?` · `design · r2`
 
-Descriptive 1-year follow-up email survey of attendees: of the 40 respondents, "16 have trained a total of 75 other healthcare professionals in using START and 11 have personally delivered START to 22 carers".
+Descriptive 1-year follow-up email survey of attendees, answered by 40 of the 151 who could still be contacted (26%). The authors think it likely that those who did not respond had not implemented START. Of the 40 respondents, "16 have trained a total of 75 other healthcare professionals in using START and 11 have personally delivered START to 22 carers".
 
 > "Of the 40 responding healthcare professionals who completed the survey, 16 have trained a total of 75 other healthcare professionals in using START and 11 have personally delivered START to 22 carers."
 

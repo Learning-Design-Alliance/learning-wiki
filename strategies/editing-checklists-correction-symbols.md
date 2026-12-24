@@ -44,7 +44,7 @@ In the editing stage, students use teacher-provided editing checklists to check 
 - [EDIT Strategy gains at posttest appear for spelling, punctuation, and substance errors but not capitalization or overall appearance](../claims/edit-strategy-error-type-posttest-pattern.md) [+W]
 - [EDIT Strategy effects maintained at 5 weeks for total, spelling, punctuation, and substance errors](../claims/edit-strategy-maintenance-5-weeks.md) [+W]
 - [EDIT Strategy effects persist at 12 weeks for total, spelling, and punctuation errors, with a non-significant substance difference](../claims/edit-strategy-maintenance-12-weeks.md) [+W]
-- [Access to spell check and editing tools without explicit instruction did not improve, and may have reduced, control students' error correction](../claims/tool-access-alone-insufficient-editing.md) [~W]
+- [College students with intellectual and developmental disabilities who had spell check and editing tools but no explicit editing instruction corrected no more errors at posttest than at pretest](../claims/tool-access-alone-insufficient-editing.md) [~W]
 - [Interviewed students valued idea generation and peer evaluation but reported difficulties with editing checklists and unhelpful peer feedback](../claims/mixed-interview-perceptions-peer-evaluation.md) [~W]
 
 ## Related Strategies

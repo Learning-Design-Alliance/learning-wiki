@@ -48,7 +48,7 @@ SEM with clerkship performance as outcome (n = 618); the authors attribute the n
 - [Motivation](../learner-variables/motivation.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
-- [Autonomous motivation is related to GPA only indirectly, via achieving strategy, in medical students](autonomous-motivation-achieving-strategy-gpa-path.md) — related
+- [Among Dutch medical students, autonomous motivation is related to GPA only indirectly, through an achieving study strategy, and in separate group models that path was significant only for ethnic-majority students](autonomous-motivation-achieving-strategy-gpa-path.md) — related
 - [Autonomous motivation types positively relate to school achievement while controlled types show weak negative or null relations](autonomous-vs-controlled-motivation-achievement.md) — reports the opposite
 - [The motivation–strategy–performance model differs by ethnic group, with achieving strategy mediating autonomous motivation and GPA only for Dutch students](achieving-strategy-mediation-dutch-only.md) — related
 - [Non-Western minority students report higher autonomous motivation and deeper study strategy than Dutch majority students](non-western-students-higher-autonomous-motivation-deep-strategy.md) — related

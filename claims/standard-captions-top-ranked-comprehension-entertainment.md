@@ -37,7 +37,7 @@ Fiona Draxler, Henrike Weingärtner, Maximiliane Windl, Albrecht Schmidt, and Le
 
 `q3 · i?` · `causal · r2`
 
-Final ranking task after all four clips in the 49-participant within-subject study (Fig. 4). On a 1-7 liking scale, Standard Captions were liked best (MD = 7, SD = 1.01), both highlight variants at median 6, and Timed Keywords at 3 (SD = 1.71).
+Final ranking task after all four clips in the 66-participant within-subject study (Figure 5), with caption order counterbalanced. On an absolute 1-7 rating, Standard Captions were rated best (MD = 6, SD = 1.37), both highlight variants also had a median of 6 with more spread, and Timed Keywords had a median of 2 (SD = 1.78).
 
 > "Standard Captions captions were top-ranked for comprehension and entertainment, while Timed Keyword Highlights was top-ranked for learning. Timed Keywords obtained the lowest overall ranking for all three use cases."
 

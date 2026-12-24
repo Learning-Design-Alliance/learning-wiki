@@ -49,4 +49,4 @@ Across three field studies, the abstract states they "show no effects on extrane
 - [No effects of visible instructor on motivation across three field studies](no-visible-instructor-motivation-effects.md) — related
 - [No difference in extraneous cognitive load between modality conditions in VR, contrary to the modality principle](vr-modality-no-extraneous-load-difference.md) — related
 - [No effects of visible instructor on social presence in Studies 2 and 3](no-visible-instructor-social-presence-studies23.md) — related
-- [A visible instructor increased well-being in Study 3 (d = 1.01)](visible-instructor-wellbeing-study3.md) — related
+- [Students randomly given a lecture video with a visible instructor rated their well-being higher in one of three field experiments (d = 1.01), with no difference in learning](visible-instructor-wellbeing-study3.md) — related

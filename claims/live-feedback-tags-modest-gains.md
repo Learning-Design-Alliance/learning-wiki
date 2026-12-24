@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Live feedback tags provided only modest adaptability gains under a five-tag turn-end schema
-description: Live feedback tags provided only modest adaptability gains under a five-tag turn-end schema
+title: "Adding end-of-turn feedback tags to a personalised AI tutor gave less adaptable replies than onboarding personalisation alone, and users rarely used the tags"
+description: "Adding end-of-turn feedback tags to a personalised AI tutor gave less adaptable replies than onboarding personalisation alone, and users rarely used the tags"
 id: live-feedback-tags-modest-gains
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-11-21
 evidence_strength: weak
 newest_evidence: 2025
-source_checked: 2026-12-22
 sources:
   - id: bhavishya-tarun-2025
     resource: "https://doi.org/10.1109/fie63693.2025.11328658"
@@ -29,14 +28,14 @@ sources:
     rigour: 2
 ---
 
-# Live feedback tags provided only modest adaptability gains under a five-tag turn-end schema
+# Adding end-of-turn feedback tags to a personalised AI tutor gave less adaptable replies than onboarding personalisation alone, and users rarely used the tags
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
-> **Currency** · newest study 2025 · checked against its sources 2026-12-22 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Adding live feedback tags to personalization yielded an Adaptability score of 4.55, lower than static personalization alone (5.43). [→ Bhavishya Tarun 2025](#bhavishya-tarun-2025)
+`q2 i?` Adding live feedback tags to personalization yielded a mean Adaptability score of 4.55 out of 10 from a GPT-based evaluator, lower than static personalization alone (5.43) and higher than the untuned model (2.78). [→ Bhavishya Tarun 2025](#bhavishya-tarun-2025)
 `q2 i?` Feedback tags were used sparingly, with only 19 tags recorded across all turns (about 9.5% of turns). [→ Bhavishya Tarun 2025 (2)](#bhavishya-tarun-2025-2)
 
 ## Evidence
@@ -47,7 +46,7 @@ Bhavishya Tarun, Haoze Du, Dinesh Kannan, Edward F. Gehringer. (2025). Human-in-
 
 `q2 · i?` · `causal · r1`
 
-Comparative pipeline evaluation showing the Personalized + Feedback pipeline scored 4.55 on Adaptability versus 5.43 for static Personalized. Authors note tags "applied only at the end of each turn, provide limited real-time improvement."
+Four pipelines answered the same questions over about 200 turns in eight sessions, and a GPT-based evaluator scored every reply; there was no human rater and no significance test. The Personalized + Feedback pipeline scored 4.55 on Adaptability versus 5.43 for static Personalized, and was also lower on correctness, clarity and readability. The authors call this a modest gain and note that tags "applied only at the end of each turn, provide limited real-time improvement."
 
 > "The modest gain from feedback tags suggests that our five feedback tags, applied only at the end of each turn, provide limited real-time improvement."
 

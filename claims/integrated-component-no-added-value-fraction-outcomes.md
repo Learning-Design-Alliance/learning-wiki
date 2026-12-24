@@ -48,7 +48,7 @@ Cross-classified partially nested multilevel model analysis comparing FM+DM vers
 - [Proportional Reasoning](../learner-variables/proportional-reasoning.md) — outcome: instruction changes it
 
 ## Related Claims
-- [Authors attribute the integrated component's limited efficacy to cognitive load from transcribing between notations for at-risk learners](cognitive-load-transcribing-limits-integrated-benefit.md) — related
+- [Authors suggest, without testing it, that switching between fraction and decimal notations overloads at-risk fourth graders and may explain why integrated teaching had no clear advantage over fractions-only teaching](cognitive-load-transcribing-limits-integrated-benefit.md) — related
 - [Integrated fraction-decimal intervention also produces significantly stronger performance than control on all four fraction outcomes](fm-dm-intervention-superior-fraction-outcomes-vs-control.md) — related
 - [Full fraction magnitude intervention produces superior fraction outcomes compared to control group on both near- and far-transfer measures](fm-intervention-superior-fraction-outcomes-vs-control.md) — related
 - [Integrated intervention's advantage on broader rational number outcomes is driven entirely by the near-transfer measure aligned with taught tasks](integrated-advantage-driven-by-aligned-near-transfer.md) — related

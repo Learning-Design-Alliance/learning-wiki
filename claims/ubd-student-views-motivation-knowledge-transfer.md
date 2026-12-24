@@ -47,7 +47,7 @@ Content analysis of two focus group interviews with 10 students, coded by three 
 ## Related Claims
 - [Students report that daily-life WebQuest tasks made learning fun and that group work strengthened solutions and motivation](student-opinions-webquest-daily-life-groupwork.md) — related
 - [Students' views on the animated 5E activities clustered around active learning, motivation and enjoyment, with time demands as the main disadvantage](student-views-animated-5e-advantages.md) — related
-- [Content analysis of experimental-group journals identifies increased motivation, enhanced conceptual understanding, and interest-curiosity as primary themes of gamified learning experiences](journal-themes-motivation-understanding-curiosity.md) — related
+- [In journals about gamified lessons, pre-service teachers most often wrote of increased motivation, better conceptual understanding, and interest and curiosity](journal-themes-motivation-understanding-curiosity.md) — related
 - [Interview participants identified unsuitable teaching approaches, low engagement, and boredom as the main weaknesses of virtual education](virtual-education-weakness-engagement-boredom.md) — related
 - [Focus group interviews found the e-learning material's effectiveness was influenced by its story and characters and by consistency with interviewees' daily interests](ebm-elearning-effectiveness-story-characters-daily-interests.md) — related
 - [Instructors identified clarity of verbal instruction, loss of non-verbal cues and student motivation as key moderators of virtual skills teaching](instructor-themes-clarity-motivation-virtual-teaching.md) — related

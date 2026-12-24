@@ -17,7 +17,7 @@ sources:
 # Train English teachers through workshops to design and apply electronic mind maps
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (4 for) · 2 studies (2 causal), `q2`–`q3` · 2 of 2 report an effect size · 4 claims rest on one study
+> **Evidence** · 4 claims (4 for) · 2 studies (2 causal), `q2` · 2 of 2 report an effect size · 4 claims rest on one study
 
 ## Description
 The study's principal recommendation is professional development: "Conducting workshops on how to prepare and apply the electronic mind mapping technique" and urging English teachers to attend so they can use it in teaching English language skills at different levels. In the study itself, the researcher trained the experimental group's teacher on IMindMap until proficient, and the teacher then ran a two-hour training session for students on using and designing the maps.
@@ -39,7 +39,7 @@ The study's principal recommendation is professional development: "Conducting wo
 
 ## Claims
 
-- [Teaching ninth-grade English reading texts with electronic mind maps (IMindMap) produced significantly higher reading comprehension posttest scores than the traditional method](../claims/emindmap-improves-reading-comprehension-jordan-grade9.md) [+W]
+- [Ninth-graders taught English reading texts with electronic mind maps (IMindMap) scored higher on a reading comprehension posttest than a class taught the traditional way](../claims/emindmap-improves-reading-comprehension-jordan-grade9.md) [+W]
 - [The effect of using electronic mind maps on ninth-graders' reading comprehension was medium in size](../claims/emindmap-medium-effect-size-reading.md) [+W]
 - [Fifth-grade female students taught an English unit with e-Mind Maps scored significantly higher on the post achievement test than students taught with the traditional teacher-guide method](../claims/e-mind-maps-achievement-posttest-advantage.md) [+W]
 - [The effect size of using e-Mind Maps on fifth-graders' English achievement was high (η² = 0.39)](../claims/e-mind-maps-achievement-effect-size-high.md) [+W]

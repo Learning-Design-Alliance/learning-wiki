@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "The SE-12 is a unidimensional, reliable, and partially valid instrument for assessing clinicians' communication self-efficacy"
-description: "The SE-12 is a unidimensional, reliable, and partially valid instrument for assessing clinicians' communication self-efficacy"
+title: "The SE-12 is a unidimensional, reliable and partially valid measure of clinicians' communication self-efficacy, but 9 of its 12 items show a ceiling effect"
+description: "The SE-12 is a unidimensional, reliable and partially valid measure of clinicians' communication self-efficacy, but 9 of its 12 items show a ceiling effect"
 id: se-12-reliable-partially-valid-instrument
 status: review
 generated:
@@ -21,14 +21,14 @@ sources:
     rigour: 2
 ---
 
-# The SE-12 is a unidimensional, reliable, and partially valid instrument for assessing clinicians' communication self-efficacy
+# The SE-12 is a unidimensional, reliable and partially valid measure of clinicians' communication self-efficacy, but 9 of its 12 items show a ceiling effect
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
 > **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2019**: tool and model accuracy changes quickly
 
 ## Subclaims
-`q2 i?` The SE-12 demonstrated unidimensionality, high internal consistency, scalability, and acceptable test-retest reliability, with partial construct validity. [→ Axboe Mette K. 2016](#axboe-mette-k-2016)
+`q2 i?` The SE-12 demonstrated unidimensionality, high internal consistency, scalability, and acceptable test-retest reliability, with partial construct validity and a ceiling effect in 9 of 12 items. [→ Axboe Mette K. 2016](#axboe-mette-k-2016)
 
 ## Evidence
 
@@ -38,7 +38,7 @@ Axboe Mette K., Christensen Kaj S., Kofoed Poul-Erik, Ammentorp Jette. (2016). D
 
 `q2 · i?` · `design · r2`
 
-Questionnaire validation study of 292 clinicians (195 in test-retest) at three Danish hospitals. Exploratory factor analysis, Mokken scale analysis, and test-retest showed "a Cronbach's α of 0.95" and ICC 0.71, just above the 0.70 cut-off.
+Questionnaire validation study of 292 clinicians (195 in test-retest) at three Danish hospitals. Exploratory factor analysis, Mokken scale analysis, and test-retest showed "a Cronbach's α of 0.95" and ICC 0.71, just above the 0.70 cut-off. Two of three validity hypotheses were confirmed. The authors note that the ceiling effect leaves limited room for detecting improvement.
 
 > "A Cronbach's α of 0.95 and a Loevinger's H coefficient of 0.71 provided evidence of statistical reliability and scalability. The test-retest reliability had a value of 0.71 when evaluated using intra-class correlation."
 
@@ -48,7 +48,6 @@ Questionnaire validation study of 292 clinicians (195 in test-retest) at three D
 ## Related Claims
 - [The objective-based AI literacy assessment demonstrates psychometric stability with high reliability (KR-20 = 0.862) and approximate unidimensionality](ob-ai-literacy-assessment-psychometrically-stable.md) — related
 - [CTAT shows robust psychometric properties for higher education CS/AI students, with reliable internal consistency and adequate IRT item parameters](ctat-robust-psychometric-properties.md) — related
-- [The 13-item attitude questionnaire demonstrated good internal consistency (Cronbach's α = 0.873) but was not formally validated as a psychometric instrument](rat-questionnaire-internal-consistency-alpha-0873.md) — related
 - [The 16-item CT–PCK Survey shows internal consistency reliability around .71–.72 and person separation reliability of .69](ct-pck-reliability-internal-consistency.md) — related
 - [GLAT shows robust structural validity and reliability under a 2-parameter logistic IRT model](glat-2pl-structural-validity-reliability.md) — related
 - [The post-study survey instrument showed high internal consistency (alpha = 0.90)](cyberagents-survey-alpha-090.md) — related

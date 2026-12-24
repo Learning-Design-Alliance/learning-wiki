@@ -50,6 +50,6 @@ Error-type analysis of drafts from the two-group experiment (control and experim
 
 ## Related Claims
 - [Tertiary L1 Malay learners given online corrective feedback via email outperformed the conventional corrective feedback control group on the final draft](ocf-outperforms-ccf-final-draft.md) — related
-- [Review reports that asking students to notice particular errors decreased errors in a subsequent draft without reducing overall writing quality (Chandler)](noticing-errors-decreases-errors-preserves-quality.md) — related
+- [When students were asked to notice particular errors in their writing, errors fell in the next draft without lower overall quality, in one study (Chandler, 2003) as reported by Barnawi](noticing-errors-decreases-errors-preserves-quality.md) — related
 - [Experimental group showed greater accuracy in discourse analysis](sct-tblt-accuracy-advantage.md) — related
 - [Interviewees reported ChatGPT supported CSL academic writing through error correction and by inspiring ideas and refining expression](chatgpt-dual-feedback-error-correction-idea-inspiration.md) — related

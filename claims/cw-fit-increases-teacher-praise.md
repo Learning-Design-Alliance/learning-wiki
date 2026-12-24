@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1177/1098300714565244"
     title: "Debra Kamps, Howard Wills, Harriett Dawson-Bannister, Linda Heitzman-Powell, Esther Kottwitz, Blake Hansen, and Kandace Fleming (2015). Class-Wide Function-Related Intervention Teams \"CW-FIT\" Efficacy Trial Outcomes. Journal of Positive Behavior Interventions. https://doi.org/10.1177/1098300714565244"
     author: Debra Kamps, Howard Wills, Harriett Dawson-Bannister, Linda Heitzman-Powell, Esther Kottwitz, Blake Hansen, and Kandace Fleming
-    q: 4
+    q: 3
     i: "?"
     kind: causal
     rigour: 2
@@ -23,11 +23,11 @@ sources:
 # CW-FIT significantly increases teacher praise and attention to appropriate behaviors
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q4`
+> **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q4 i?` CW-FIT classroom teachers increased praise/points from 4 to 40 per 20-minute observation, a significant change much greater than in comparison classrooms. [→ Debra Kamps 2015](#debra-kamps-2015)
+`q3 i?` CW-FIT classroom teachers increased praise/points from 4 to 40 per 20-minute observation, a significant change much greater than in comparison classrooms. [→ Debra Kamps 2015](#debra-kamps-2015)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Debra Kamps, Howard Wills, Harriett Dawson-Bannister, Linda Heitzman-Powell, Esther Kottwitz, Blake Hansen, and Kandace Fleming (2015). Class-Wide Function-Related Intervention Teams "CW-FIT" Efficacy Trial Outcomes. Journal of Positive Behavior Interventions. https://doi.org/10.1177/1098300714565244
 
-`q4 · i?` · `causal · r2`
+`q3 · i?` · `causal · r2`
 
 GLMM analysis of teacher praise/points frequencies in the randomized trial. CW-FIT teachers went "from 4 to 40 praises/points" while comparison teachers changed only from 4.46 to 4.62.
 

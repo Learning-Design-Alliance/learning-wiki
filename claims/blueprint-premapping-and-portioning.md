@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Student pre-mapping (blueprint) condensed the NKLM so lecturers headed directly for relevant content, and portioning the catalogue reduced effort
-description: Student pre-mapping (blueprint) condensed the NKLM so lecturers headed directly for relevant content, and portioning the catalogue reduced effort
+title: "Four medical faculties report that student pre-mapping (a blueprint) let lecturers go directly to relevant NKLM content, and that portioning the catalogue temporarily reduced effort"
+description: "Four medical faculties report that student pre-mapping (a blueprint) let lecturers go directly to relevant NKLM content, and that portioning the catalogue temporarily reduced effort"
 id: blueprint-premapping-and-portioning
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# Student pre-mapping (blueprint) condensed the NKLM so lecturers headed directly for relevant content, and portioning the catalogue reduced effort
+# Four medical faculties report that student pre-mapping (a blueprint) let lecturers go directly to relevant NKLM content, and that portioning the catalogue temporarily reduced effort
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · qualitative `r2` · `q2`

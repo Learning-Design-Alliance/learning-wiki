@@ -47,4 +47,4 @@ The editors' descriptive overview (type e) of the first two special-issue papers
 ## Related Claims
 - [Young primary school students can act as successful tutors of a teachable agent](young-students-successful-agent-tutors.md) — a narrower finding that bears on this claim
 - [Teachable agents in educational games can help achieve deeper levels of learning that transfer outside the game](teachable-agents-deeper-learning-transfer.md) — a broader claim this one bears on
-- [The competitive Game Show increased students' tutoring engagement relative to baseline](game-show-increases-tutoring-engagement.md) — a narrower finding that bears on this claim
+- [A competitive Game Show led students to answer their simulated tutee more often and more deeply, but they tutored fewer problems in less time and learned no more](game-show-increases-tutoring-engagement.md) — a narrower finding that bears on this claim

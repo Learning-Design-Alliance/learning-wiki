@@ -9,7 +9,6 @@ generated:
   at: 2026-12-02
 evidence_strength: moderate
 newest_evidence: 2024
-source_checked: 2026-12-10
 sources:
   - id: slemp-2024
     resource: "https://doi.org/10.1037/pspi0000459"
@@ -25,10 +24,10 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r?` · `q4`
-> **Currency** · newest study 2024 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q4 i?` Competence- and relatedness-supportive behaviors explained incremental variance in basic need satisfaction even after controlling for the more established effects of autonomy support. [→ Slemp 2024](#slemp-2024)
+`q4 i?` Competence- and relatedness-supportive behaviors explained incremental variance in basic need satisfaction even after controlling for the more established effects of autonomy support; the largest addition was relatedness support for relatedness satisfaction (ΔR² = .191), and the smallest was competence support for autonomy satisfaction (ΔR² = .025). [→ Slemp 2024](#slemp-2024)
 
 ## Evidence
 
@@ -38,7 +37,7 @@ Slemp, G. R., Field, J. G., Ryan, R. M., Forner, V. W., Van den Broeck, A. & Lew
 
 `q4 · i?` · `quant-synthesis · r?`
 
-Meta-analytic incremental variance analysis. The review reports that competence- and relatedness-supportive behaviors "explained incremental variance in basic need satisfaction" after controlling for autonomy support; no variance percentages or coefficients are printed in the available text.
+Regression on meta-analysed correlations (Table 2), so the results show association, not cause. The review reports that competence- and relatedness-supportive behaviors "explained incremental variance in basic need satisfaction" after controlling for autonomy support. Adding competence support raised explained variance by .025 for autonomy, .058 for competence and .062 for relatedness satisfaction; adding relatedness support raised it by .038, .039 and .191; adding both raised it by .044, .067 and .194.
 
 > "competence- and relatedness-supportive behaviors explained incremental variance in basic need satisfaction even after controlling for the more established effects of autonomy support."
 

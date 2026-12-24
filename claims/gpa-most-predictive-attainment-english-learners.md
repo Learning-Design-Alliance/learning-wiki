@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Ninth grade GPAs are the single most predictive indicator of high school graduation, college enrollment, and degree completion for all English Learner groups
-description: Ninth grade GPAs are the single most predictive indicator of high school graduation, college enrollment, and degree completion for all English Learner groups
+title: "Ninth grade GPA is the best single predictor of high school graduation, college enrollment and degree completion for English Learners, except long-term English Learners with an IEP"
+description: "Ninth grade GPA is the best single predictor of high school graduation, college enrollment and degree completion for English Learners, except long-term English Learners with an IEP"
 id: gpa-most-predictive-attainment-english-learners
 aliases: [gpa-most-predictive-indicator-el-groups]
 status: review
@@ -22,7 +22,7 @@ sources:
     rigour: 2
 ---
 
-# Ninth grade GPAs are the single most predictive indicator of high school graduation, college enrollment, and degree completion for all English Learner groups
+# Ninth grade GPA is the best single predictor of high school graduation, college enrollment and degree completion for English Learners, except long-term English Learners with an IEP
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q2`
@@ -31,7 +31,7 @@ sources:
 
 ## Subclaims
 
-`q2 i?` GPAs predicted high school graduation, college enrollment, and degree completion better than attendance, course failure rates, English proficiency level, test scores, suspensions, and background characteristics for all English Learner groups. [→ Allensworth 2025](#allensworth-2025)
+`q2 i?` Ninth grade GPA predicted high school graduation, college enrollment, and degree completion better than attendance, course failure rates, English proficiency level, test scores, and suspensions for former, late-arriving, and long-term English Learners without an IEP; for long-term English Learners with an IEP every indicator predicted weakly, and attendance predicted college enrollment and degree completion better than GPA. [→ Allensworth 2025](#allensworth-2025)
 
 ## Evidence
 
@@ -41,7 +41,7 @@ Allensworth, E.M., de la Torre, M., Franklin, K., & Xu, J. (2025). Identifying I
 
 `q2 · i?` · `associational · r2`
 
-Logistic regression analyses of administrative records and National Student Clearinghouse data for 185,441 CPS first-time ninth graders compared McFadden pseudo-R2 across models to identify the best predictors. The study reports that "GPAs were the most predictive" of all three attainment outcomes, followed by attendance and course failures.
+Logistic regression analyses of administrative records and National Student Clearinghouse data for 185,441 CPS first-time ninth graders, about 67,600 of them former or active English Learners, compared McFadden pseudo-R2 across models to identify the best predictors. The study reports that "GPAs were the most predictive" of all three attainment outcomes, followed by attendance and course failures. Its table of ninth grade indicators shows an exception: for long-term English Learners with an IEP, attendance had a higher pseudo-R2 than GPA for college enrollment (0.068 against 0.033) and degree completion (0.067 against 0.059).
 
 > "GPAs were the most predictive of high school graduation, college enrollment, and degree completion for all English Learner groups, followed by attendance and course failure rates."
 
@@ -78,7 +78,7 @@ The same logistic regression comparison shows grades, attendance, and course fai
 ## Related Claims
 
 - [Course grades and GPA predict high school and college outcomes better than standardized test scores or coursework](grades-better-predictor-than-test-scores.md) — related
-- [GPA combined with test scores was the best prediction of college degree attainment for all English Learner groups, but the test-score relationship partly reflects school composition](gpa-test-scores-best-college-degree-prediction-el.md) — related
+- [Ninth-grade GPA with test scores was the best two-indicator prediction of college degree attainment for all English Learner groups, but the test-score relationship weakens within the same high school](gpa-test-scores-best-college-degree-prediction-el.md) — related
 - [Combining GPA or course failure rates with attendance provides the best prediction of high school graduation for most EL groups, while GPA plus test scores best predicts college degree attainment](indicator-combinations-best-prediction-el.md) — related
 - [High school GPA is a better predictor of college graduation than standardized test scores, yet districts continue to rely on test-based readiness benchmarks](gpa-better-predictor-than-test-scores.md) — related
 - [Ninth-grade GPA strongly predicts on-time high school graduation, with an especially large gap between F and D students](ninth-grade-gpa-predicts-graduation.md) — related

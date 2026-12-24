@@ -45,11 +45,11 @@ Finding from the qualitative analysis of open-ended questions about perceived op
 
 
 ## Related Claims
-- [MR training produces considerably lower social presence than real-life exercises, with slightly lower physical presence](mr-lower-social-presence-than-rle.md) — related
+- [Medical first responders in mixed reality training reported considerably lower social presence, and slightly lower physical presence, than those in real-life exercises](mr-lower-social-presence-than-rle.md) — related
 - [MR-MCI training shows promise in preparing medical first responders for mass casualty incidents and may increase training frequency](mr-mci-training-shows-promise.md) — a broader claim this one bears on
 - [Perceived learning gains are moderate for MR participants and high for RLE participants](mr-moderate-rle-high-learning-gains.md) — related
 - [MR and RLE groups report similar stress, exhaustion, and self-efficacy levels after mass casualty incident training](mr-rle-similar-stress-exhaustion-self-efficacy.md) — related
-- [Students view AI videos as appropriate for simple, visualizable, and supplemental learning contexts but inappropriate for complex, subjective, or interactive ones](students-contextualize-ai-video-appropriateness.md) — related
+- [Asked where AI-generated videos would and would not work, computing students most often named simple topics as suitable and complex topics as unsuitable](students-contextualize-ai-video-appropriateness.md) — related
 - [Interprofessional mass casualty incident simulation increased disaster-response confidence in 96% of participating pre-licensed nursing students](mass-casualty-simulation-confidence.md) — related
 - [Irish dietitians interviewed view SBE as a supportive tool that can help build student confidence but not a replacement for real patient contact](sbe-supportive-not-replacement-view.md) — possibly the same claim (merge candidate)
 - [Virtual reality shows promising cognitive learning outcomes as a supplement to classroom training and some simulator procedure training, but is not expected to replace traditional flight simulators soon](vr-supplements-classroom-and-procedure-training-cognitive-outcomes.md) — related

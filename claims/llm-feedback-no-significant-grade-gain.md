@@ -28,7 +28,7 @@ sources:
 > **Currency** · newest study 2025 · checked against its sources 2026-10-28 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Average final grades improved from 27.6/30 (AY 2022/23, schematic feedback) to 28.2/30 (AY 2023/24, combined feedback), but the difference was not statistically significant. [→ Letteri 2025](#letteri-2025)
+`q2 i?` Average final grades were 27.6/30 in the cohort with schematic feedback (AY 2022/23, n = 116) and 28.2/30 in the next cohort, with combined feedback (AY 2023/24, n = 110), but the difference was not statistically significant. [→ Letteri 2025](#letteri-2025)
 
 ## Evidence
 
@@ -38,7 +38,7 @@ Letteri, I. & Vittorini, P. (2025). Enhancing Student Feedback in Data Science E
 
 `q2 · quasi-experiment (two academic-year cohorts, not randomised)` · `i?` · `causal · r1`
 
-Comparison of final grades between two consecutive, non-randomised cohorts: AY 2022/23 (139 enrolled, schematic feedback from traditional AI) and AY 2023/24 (136 enrolled, combined feedback with LLMs), using independent-samples t-tests. Grades were collected only from students who attended the first exam session, so the analysed numbers are smaller than the enrolled cohorts (106 graded students in the 2023/24 cohort's exercise analysis; the analysed n for each year in the cohort comparison is given only in Table 4). The article reports the difference in average grade as not statistically significant.
+Comparison of final grades between two consecutive, non-randomised cohorts: AY 2022/23 (139 enrolled, schematic feedback from traditional AI) and AY 2023/24 (136 enrolled, combined feedback with LLMs), using independent-samples t-tests. Grades were collected only from students who attended the first exam session, so the analysed numbers are smaller than the enrolled cohorts: 116 students in 2022/23 (mean 27.6, 95% CI 26.8 to 28.5) and 110 in 2023/24 (mean 28.2, 95% CI 27.3 to 29.1). The article reports the difference in average grade as not statistically significant.
 
 > "The comparison between the two A Ys 2022/23 and 2023/24 (when we introduced the feedback based on LLMs) shows an improvement in the average ﬁnal grades (from 27.6/30 of the A Y 2022/23 to 28.2/30 of the A Y 2023/23), even if this difference is not statistically signiﬁcant (see bottom of Table 4)."
 

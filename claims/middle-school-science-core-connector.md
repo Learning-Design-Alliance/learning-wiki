@@ -45,7 +45,7 @@ Bipartite network of subjects and physics terms projected onto subjects, evaluat
 
 
 ## Related Claims
-- [Integrated Science is weakly connected or disconnected from other science subjects, raising concerns it cannot fulfill its intended bridging role](integrated-science-weak-connectivity-bridging.md) — related
+- [In South Korea's 2022 curriculum, the achievement standards for Integrated Science connect weakly or not at all with those of earlier Science and high school physics subjects, so the subject may not bridge them as intended](integrated-science-weak-connectivity-bridging.md) — related
 - [Connectivity among the high school subjects Physics, Mechanics and Energy, and Electromagnetism and Quantum is low](low-connectivity-high-school-physics-subjects.md) — related
 - [Integrating Physics and Mathematics into one network raises average degree (22.58) while lowering density relative to either subject alone](integrated-network-higher-degree-lower-density.md) — related
-- [The Indonesian national curriculum's Phase E/F structure creates room for project-based cultural-context learning in physics](indonesian-curriculum-phase-e-f-project-room.md) — related
+- [Indonesia's Grades 11-12 physics curriculum (Phase F) covers fewer core topics to leave time for project-based activities, according to the authors of a culture-based physics unit](indonesian-curriculum-phase-e-f-project-room.md) — related

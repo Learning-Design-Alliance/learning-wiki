@@ -50,7 +50,7 @@ Pearson product-moment correlation in the 355-nurse survey found "a weak yet sta
 - [Presence of a sepsis screening tool showed no significant association with nurses' knowledge or confidence](screening-tool-no-knowledge-confidence-link.md) — related
 - [Invested mental effort and interest are only weakly and inconsistently positively correlated across measurement points, with some correlations non-significant](effort-interest-weak-inconsistent-positive-correlation.md) — related
 - [Positive motivational assessments of introductory activities correlate weakly with learning outcomes on near-in-time tests but not with distant exam results](motivational-assessments-correlate-weakly-near-tests.md) — related
-- [Self-reported confidence and familiarity with screening tools did not reliably translate into accurate sepsis determination](confidence-competence-gap-sepsis-recognition.md) — a narrower finding that bears on this claim
+- [Most pre-hospital practitioners said they were confident in recognising sepsis, but only a third correctly judged that a patient without sepsis did not have it](confidence-competence-gap-sepsis-recognition.md) — a narrower finding that bears on this claim
 - [There is a weak to moderate positive correlation between SBWGTT placement time and the presence of complications](correlation-placement-time-complications-sbwgtt.md) — related
 - [Self‐assessed nutritional competencies did not correlate with actual nutritional knowledge, suggesting a mismatch between perceived and actual proficiency](self-assessment-knowledge-no-correlation.md) — related
 - [Practice frequency and perceived competence were positively but weakly correlated (Spearman's r = 0.303, p = 0.019)](practice-frequency-perceived-competence-correlation.md) — related

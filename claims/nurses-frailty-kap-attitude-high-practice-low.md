@@ -13,7 +13,7 @@ recheck_by: 2031
 sources:
   - id: lyu-jie-2026
     resource: "https://doi.org/10.3389/fpubh.2026.1920309"
-    title: "Lyu Jie, Yang Jun, Kong Ling-Na, Xie Fen, Huang Ying, Liao Ping. (2026). Nurses‚Äô knowledge, attitudes, practices, and educational needs regarding frailty: a multicenter cross-sectional survey in southwestern China. Frontiers in Public Health. https://doi.org/10.3389/fpubh.2026.1920309"
+    title: "Lyu Jie, Yang Jun, Kong Ling-Na, Xie Fen, Huang Ying, Liao Ping. (2026). Nurses’ knowledge, attitudes, practices, and educational needs regarding frailty: a multicenter cross-sectional survey in southwestern China. Frontiers in Public Health. https://doi.org/10.3389/fpubh.2026.1920309"
     author: Lyu Jie, Yang Jun, Kong Ling-Na, Xie Fen, Huang Ying, Liao Ping
     q: 2
     i: "?"
@@ -34,7 +34,7 @@ sources:
 
 ### Lyu Jie 2026
 
-Lyu Jie, Yang Jun, Kong Ling-Na, Xie Fen, Huang Ying, Liao Ping. (2026). Nurses‚Äô knowledge, attitudes, practices, and educational needs regarding frailty: a multicenter cross-sectional survey in southwestern China. Frontiers in Public Health. https://doi.org/10.3389/fpubh.2026.1920309
+Lyu Jie, Yang Jun, Kong Ling-Na, Xie Fen, Huang Ying, Liao Ping. (2026). Nurses’ knowledge, attitudes, practices, and educational needs regarding frailty: a multicenter cross-sectional survey in southwestern China. Frontiers in Public Health. https://doi.org/10.3389/fpubh.2026.1920309
 
 `q2 · i?` · `associational · r2`
 

@@ -41,7 +41,7 @@ When students struggle to identify the turtle's heading or use control flow, the
 ## Claims
 
 - [Constant-speed shape-drawing activities in ViMAP develop agent-based thinking and debugging in elementary and high school novices](../claims/vimap-constant-speed-shapes-agent-thinking-debugging.md) [+W]
-- [Acceleration-based spiral activities help learners articulate continuous change as repeated discrete increments of step size](../claims/vimap-acceleration-spirals-continuous-change.md) [+W]
+- [In two small studies of the ViMAP programming environment, students used speed-up and slow-down commands to draw spirals and expressed continuous change as repeated, discrete changes in step size](../claims/vimap-acceleration-spirals-continuous-change.md) [+W]
 
 ## Related Patterns
 - [Embodied Concept Enactment](../patterns/embodied-concept-enactment.md): carries out Enact with the body

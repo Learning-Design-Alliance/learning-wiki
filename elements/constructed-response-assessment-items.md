@@ -13,7 +13,7 @@ generated:
 # Constructed-Response Assessment Items
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 85 claims (27 for, 56 mixed, 2 against) · 64 studies (22 design, 14 causal, 12 associational, 11 review, 2 quant-synthesis, 2 theoretical, 1 qualitative), `q1`–`q4` · 9 of 64 report an effect size · 85 claims rest on one study
+> **Evidence** · 82 claims (25 for, 55 mixed, 2 against) · 61 studies (22 design, 13 causal, 11 review, 10 associational, 2 quant-synthesis, 2 theoretical, 1 qualitative), `q1`–`q4` · 8 of 61 report an effect size · 82 claims rest on one study
 
 ## Description
 Constructed-response items ask students to recall information and produce their own answer rather than recognize a provided one, which reduces guessing compared with [selected-response items](selected-response-assessment-items.md). Two major kinds are used: **completion/short-answer** items (answerable in a word, phrase, number, or symbol — the same underlying format whether phrased as a statement to complete or a question to answer) and **extended-response** items (answers ranging from a paragraph to several pages, often called essay questions when they run long).
@@ -60,7 +60,7 @@ The central disadvantage of extended-response items is unreliable scoring: diffe
 - [Newer LLM generations such as GPT-4 generally outperform GPT-3.5 in short-answer grading accuracy, but this advantage is not consistent across all tasks and domains](../claims/gpt4-advantage-uneven-across-tasks.md) [+W]
 - [Prompt quality and detailed scoring rubrics significantly influence the accuracy and consistency of LLM-generated grades](../claims/prompt-rubric-quality-drives-llm-grading.md) [~W]
 - [AI-assigned total scores on a handwritten chemistry exam align strongly with TA-assigned totals (R2 = 0.91), while per-problem agreement is lower (R2 = 0.61–0.85)](../claims/ai-total-scores-align-with-ta-grades-chemistry-exam.md) [+W]
-- [The GED essay is scored holistically on a six-point scale by two independent readers](../claims/ged-essay-holistic-six-point-two-readers.md) [+W]
+- [The 1988 GED essay was to be scored holistically on a six-point scale by two independent readers, with a third when their scores differed by more than one point](../claims/ged-essay-holistic-six-point-two-readers.md) [+W]
 - [Human inter-rater reliability with a single rubric exceeded the ±5-point equivalence margin used for rubric-source comparisons](../claims/human-inter-rater-disagreement-exceeds-margin.md) [+W]
 - [A page-by-page, rubric-guided multimodal LLM workflow graded an authentic handwritten exam in about three hours at roughly $100 in token costs, versus about $3,500 in TA time](../claims/ai-grading-workflow-feasibility-cost.md) [~W]
 - [Adapting the scoring mechanism substantially reduced ceiling effects found in the pilot study](../claims/skt-srl-scoring-reduced-ceiling-effects.md) [~W]
@@ -76,7 +76,7 @@ The central disadvantage of extended-response items is unreliable scoring: diffe
 - [Hint-based prompts raise ChatGPT scoring agreement with human experts to 98–100%, while no-hint prompts are unstable (Q2 precision 0.42)](../claims/hint-prompts-raise-llm-scoring-agreement.md) [+W]
 - [Human evaluators' prioritization of essential features was significantly better for low-quality essays than for average- and high-scoring essays](../claims/human-prioritization-varies-by-essay-quality.md) [~W]
 - [In one study of five LLMs scoring 60 undergraduate essays on IELTS rubric dimensions, systematic underestimation of human scores was the dominant bias trend, with some models also compressing scores into a narrow range](../claims/llm-essay-scoring-systematic-underestimation.md) [~W]
-- [LLM agreement with human examiners is limited in fast mode and improves in reasoning or thinking modes](../claims/llm-fast-mode-limited-thinking-mode-better-agreement.md) [~W]
+- [LLM agreement with human examiners is limited in fast mode and improves in thinking mode for three of four models tested](../claims/llm-fast-mode-limited-thinking-mode-better-agreement.md) [~W]
 - [A short strict-grader preamble knocks 14 of 17 open-weights LLM graders out of the graded band on a computer-vision exam, with three stopping grading outright](../claims/llm-grader-strict-persona-collapse.md) [~M]
 - [Machine–machine agreement exceeds human–machine agreement but remains below human–human agreement](../claims/machine-machine-above-human-machine-below-human-human.md) [~W]
 - [A multi-armed bandit controller achieves scoring accuracy comparable to exhaustive grid search while reducing LLM calls by 78.4% and token consumption by 72.8%](../claims/mab-prompt-selection-reduces-aes-costs.md) [~W]
@@ -89,16 +89,15 @@ The central disadvantage of extended-response items is unreliable scoring: diffe
 - [Removing detailed rubric explanations from prompts improved grading accuracy across all approaches in an ablation study](../claims/simplified-prompts-outperform-detailed-rubrics.md) [~W]
 - [Word count correlates with suggested final grade, with the ordering Gemini Pro > humans > ChatGPT > Gemini among statistically significant correlations (human Spearman's rho = 0.603)](../claims/wordcount-grade-correlation-llm-human.md) [~W]
 - [Open response format is associated with higher Alpha than multiple choice in knowledge tests](../claims/knowledge-test-alpha-response-format.md) [+W]
-- [Cognitive artifact scoring in the digital workbook achieved high intercoder reliability, with average Spearman's rho of 0.97 overall](../claims/high-intercoder-reliability-workbook-scoring.md) [+W]
 - [Grading variability: 40.7% of grade variance lies between teachers and essay quality is the largest random effect](../claims/variance-decomposition-teacher-grading.md) [+W]
 - [Experiential attitudes toward feedback predict agreement with expert criteria on weak-essay grades](../claims/feedback-attitudes-predict-expert-consensus.md) [~W]
-- [Composition scores based on only two compositions are too unreliable for measurement, requiring roughly 17 compositions to match the Terman test's reliability](../claims/composition-reliability-requires-many-samples.md) [+W]
+- [Scores based on only two compositions were too unreliable to measure pupils' writing ability, with about 17 compositions estimated as needed for a reliability of 0.85](../claims/composition-reliability-requires-many-samples.md) [+W]
 - [Text reading relates more strongly to multiple-choice, cloze, and oral open-ended comprehension tasks than to written open-ended and retell tasks](../claims/comprehension-task-type-moderates-text-reading-relation.md) [~W]
 - [The scale reduces spread on individual compositions without reducing the spread of median scores across compositions (range of medians 32 points in both conditions)](../claims/hillegas-scale-preserves-median-spread.md) [~W]
 - [Random Forest performed slightly better overall than SVM and Complement Naive Bayes for classifying short exam answers, with an average F-score of 0.82](../claims/random-forest-slightly-better-for-answer-classification.md) [~W]
 - [Rubric-aligned NLP features for evidence and organization outperform proxy-feature and coherence baselines and generalize across datasets](../claims/rubric-aligned-nlp-features-outperform-proxies.md) [+W]
 - [LLM grading performance is markedly worse for open-ended history and philosophy questions than for content-based astronomy and astrobiology questions](../claims/llm-grading-worse-on-open-ended-questions.md) [~W]
-- [Automated concept-based scoring for c-rater model building achieved kappa comparable to manually built models in 11 of 12 scenarios](../claims/c-rater-automated-concept-scoring-comparable-kappa.md) [+W]
+- [Building c-rater scoring models with an automatically generated lexicon gave kappa comparable to manually built models in 11 of 12 scenarios](../claims/c-rater-automated-concept-scoring-comparable-kappa.md) [+W]
 - [SVM with RoBERTa sentence embeddings was the most accurate automatic scoring method (κ = .82) among the four tested combinations](../claims/roberta-svm-most-accurate-scoring-pisa.md) [~W]
 - [Wise-crowd content models for summary assessment correlate well with an educational rubric, manually and via two automated NLP methods](../claims/wise-crowd-content-model-summary-assessment.md) [+W]
 - [Klein '11 LSA approach achieved its desired effectiveness only after manually marking the majority of student answers, totaling 83 percent across scenarios](../claims/klein-lsa-manual-marking-83-percent.md) [~W]
@@ -111,7 +110,7 @@ The central disadvantage of extended-response items is unreliable scoring: diffe
 - [Cross-prompt finetuning of a pre-finetuned 8B LLM on 50 instances per prompt achieves average QWK of 0.85, comparable to professional human graders (0.87)](../claims/cross-prompt-finetuning-8b-human-level.md) [~W]
 - [Fine-tuning several pre-trained LLMs with class balancing, data augmentation, and tailored input modification reaches near human-level automated scoring accuracy on most extended-response mathematics assessment items](../claims/fine-tuned-llms-near-human-math-scoring.md) [~W]
 - [Feature-based short-answer scoring systems may be less susceptible to certain student gaming attempts than end-to-end neural models](../claims/feature-based-asas-less-gaming-susceptible.md) [~W]
-- [The two human raters of ASAP D7 showed an average inter-rater agreement of 0.60 QWK across rubrics, with rubric-level agreements ranging from 0.46 (Ideas–Conventions) to 0.79 (Ideas–Organization)](../claims/d7-human-rater-agreement-qwk-060.md) [+W]
+- [Two human raters of the ASAP D7 essays agreed at 0.60 QWK on average across four rubrics, from 0.54 for Style to 0.69 for Ideas](../claims/d7-human-rater-agreement-qwk-060.md) [+W]
 - [The introduction reports that deep learning and NLP techniques predicted fine-grained rubric scores of student essays with success well beyond the agreement level between two human raters](../claims/deep-learning-essay-scoring-beyond-human-rater-agreement.md) [~W]
 - [Holistic scoring of German university students' essays posed significant challenges to both a neural model and an SVM with n-gram features](../claims/german-essay-scoring-challenges-both-models.md) [~W]
 - [The proposed AES system predicts holistic essay scores through predicted rubric scores, achieving a QWK of 0.78, competitive with cutting-edge AES tools reporting 0.77–0.81](../claims/aes-holistic-qwk-078-competitive.md) [+W]
@@ -122,9 +121,7 @@ The central disadvantage of extended-response items is unreliable scoring: diffe
 - [Expert graders show high agreement among themselves when scoring a written exam on first degree equations](../claims/expert-inter-rater-agreement-high-written-exam.md) [+W]
 - [LLM-generated essay scores correlated moderately to strongly with expert human assessor scores](../claims/llm-essay-scoring-correlates-with-experts.md) [~W]
 - [Global rating scales by expert practitioners are as reliable as item-specific checklists and less labour intensive to devise](../claims/global-rating-scales-as-reliable-as-checklists.md) [~W]
-- [Inter-rater scoring of the writing tests showed good correlation-coefficient reliability](../claims/inter-rater-reliability-writing-scores.md) [+W]
 - [The parabola achievement test used was a 27-item open-ended instrument with high internal consistency (Cronbach's alpha 0.942) and near-perfect inter-rater agreement](../claims/pat-27-item-reliable-achievement-test.md) [+W]
-- [The Algebra Achievement Test showed acceptable internal consistency and inter-rater reliability in this study](../claims/aat-reliability-k21-interrater.md) [~W]
 - [The Writing Pal automated writing evaluation achieves expert-equivalent accuracy, with 44-55% exact and 94-96% adjacent accuracy](../claims/writing-pal-awe-expert-equivalent-accuracy.md) [+W]
 - [Concordance between LLM and human ratings is generally, not uniformly, higher for binary rubric components than for ternary components](../claims/higher-concordance-binary-than-ternary-components.md) [~W]
 - [Mistral 7B shows high ICCs but low Fleiss kappa when scoring summary statements](../claims/mistral-7b-high-icc-low-fleiss-kappa.md) [~W]

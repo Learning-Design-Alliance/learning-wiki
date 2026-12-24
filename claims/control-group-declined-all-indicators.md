@@ -47,7 +47,7 @@ Problems in the article itself, found on checking this page against it: Printed 
 
 ## Related Claims
 - Carrying out the plan (d = 0.053) and looking back at the solution (d = 0.006) show near-zero effects of the intervention — related
-- [The combined model's advantage appears at every problem-solving stage, with the largest gains for focusing the problem, planning, and implementing the plan](stage-level-n-gain-inquiry-ao.md) — related
+- [A class taught by inquiry with an advance organizer gained more than an inquiry-only class at every problem-solving stage, with the widest gap in evaluating solutions](stage-level-n-gain-inquiry-ao.md) — related
 - [A larger share of experimental-class students improved (73%) than control-class students (53%), while fewer experimental students declined (27% vs 42%)](student-change-proportions-rubric-pbl.md) — related
 - [The visualization-based worked-example group's scores held up better than the control group's on understanding the problem and planning strategies](understanding-problem-indicator-largest-gain.md) — related
 - [Visuals improved fourth graders' scores on the devising-a-plan step](visuals-improve-devising-a-plan-step.md) — related

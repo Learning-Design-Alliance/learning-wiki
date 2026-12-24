@@ -51,7 +51,6 @@ Evaluation survey distributed on the last day of the school, using a 5-point Lik
 - [Across all survey items, learners rated the CME modules highly, with median Likert scores of 4 and means above 4.0 for content quality, clarity, motivation, competence, and perceived educational value](espe-cme-high-likert-satisfaction.md) — related
 - [Participants rated the one-day workshop highly, with overall satisfaction averaging 4.78 out of 5](pa-workshop-satisfaction-478-of-5.md) — related
 - [Students reported positive usability and acceptance of MentorChat](mentorchat-positive-usability-acceptance.md) — related
-- [Students rate the project component of the sustainable physics course very positively](high-student-ratings-project-component.md) — related
 - [Undergraduate students rated the two-day forest physics exercise highly, averaging 6.1 on a 1–7 enjoyment scale](positive-student-feedback-forest-physics-exercise.md) — related
 - [Students perceived the interactive E-learning module positively, with average Likert ratings between 4 and 5 for resource material and 4.09–4.61 for the E-learning activity](positive-student-perceptions-elearning-pharmacology.md) — related
 - All evaluated curriculum components received consistently high satisfaction ratings, with e-learning and hands-on stations most valued — related

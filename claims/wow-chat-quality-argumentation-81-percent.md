@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Disengaged teenage boys engaged in quality argumentation in 81% of their argumentative exchanges while chatting in World of Warfare"
-description: "Disengaged teenage boys engaged in quality argumentation in 81% of their argumentative exchanges while chatting in World of Warfare"
+title: "Teenage boys identified as disengaged at school engaged in quality argumentation in 81% of their argumentative exchanges while chatting in the online game WoW"
+description: "Teenage boys identified as disengaged at school engaged in quality argumentation in 81% of their argumentative exchanges while chatting in the online game WoW"
 id: wow-chat-quality-argumentation-81-percent
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.1007/s11412-013-9185-0"
     title: "Gerry Stahl, Nancy Law & Friedrich Hesse. (2013). Reigniting CSCL flash themes. Computer-Supported Collaborative Learning 8:369–374. https://doi.org/10.1007/s11412-013-9185-0"
     author: "Gerry Stahl, Nancy Law & Friedrich Hesse"
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 1
 ---
 
-# Disengaged teenage boys engaged in quality argumentation in 81% of their argumentative exchanges while chatting in World of Warfare
+# Teenage boys identified as disengaged at school engaged in quality argumentation in 81% of their argumentative exchanges while chatting in the online game WoW
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · qualitative `r1` · `q2`
+> **Evidence** · 1 study · qualitative `r1` · `q1`
 > **Currency** · newest study 2013 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` In an ethnographic study of 22 teenage boys identified as disengaged at school, subjects chatting in the fantasy multiuser videogame World of Warfare engaged in quality argumentation in 81% of their argumentative exchanges. [→ Gerry Stahl 2013](#gerry-stahl-2013)
+`q1 i?` In an ethnographic study of 22 teenage boys identified as disengaged at school, subjects chatting in the fantasy multiuser videogame WoW engaged in quality argumentation in 81% of their argumentative exchanges. [→ Gerry Stahl 2013](#gerry-stahl-2013)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Gerry Stahl, Nancy Law & Friedrich Hesse. (2013). Reigniting CSCL flash themes. Computer-Supported Collaborative Learning 8:369–374. https://doi.org/10.1007/s11412-013-9185-0
 
-`q2 · i?` · `qualitative · r1`
+`q1 · i?` · `qualitative · r1`
 
 The editorial reports an ethnographic study by Esra Alagoz of 22 teenage boys identified as disengaged at school, finding they "engaged in quality argumentation in 81 % of their argumentative exchanges" in WoW chat, in contrast to their school performance.
 

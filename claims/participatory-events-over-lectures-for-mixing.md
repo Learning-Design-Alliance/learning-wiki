@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Participatory events such as hackathons foster cross-disciplinary mixing and experimentation confidence, while conventional lectures were poorly attended
-description: Participatory events such as hackathons foster cross-disciplinary mixing and experimentation confidence, while conventional lectures were poorly attended
+title: "One university's research makerspace team judged hackathons critical for mixing disciplines and building confidence in experimenting, and dropped conventional lectures that were poorly attended"
+description: "One university's research makerspace team judged hackathons critical for mixing disciplines and building confidence in experimenting, and dropped conventional lectures that were poorly attended"
 id: participatory-events-over-lectures-for-mixing
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# Participatory events such as hackathons foster cross-disciplinary mixing and experimentation confidence, while conventional lectures were poorly attended
+# One university's research makerspace team judged hackathons critical for mixing disciplines and building confidence in experimenting, and dropped conventional lectures that were poorly attended
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r1` · `q1`
@@ -37,7 +37,7 @@ Nick S. Jones, Oscar Ces. (2020). Democratizing University Research. [doi:10.485
 
 `q1 · i?` · `design · r1`
 
-Practitioner observation from the programme's trial events, reported in the section on exploiting events for interdisciplinary mixing. The authors also learned from experimental seminar series that "conventional lectures were poorly attended" and moved to exclusively participatory events requiring active learning and community building.
+The authors' own judgement of the programme's trial events, with no participant data given; it appears in the section on exploiting events for interdisciplinary mixing. The authors also learned from experimental seminar series that "conventional lectures were poorly attended" and moved to exclusively participatory events requiring active learning and community building.
 
 > "We have found that hackathons (from COPD to VoiceTech [20, 21]) have been critical for mixing across disciplines, for creating a focussed environment in which confidence in experimenting can be fostered and for bridging to industry."
 
@@ -47,4 +47,3 @@ Practitioner observation from the programme's trial events, reported in the sect
 ## Related Claims
 - [Hackathon participants reported increases in understanding, interest, skills, and confidence, and most expected to apply what they learned within the following year](hackathon-self-reported-gains-and-adoption.md) — related
 - [Only half of the ten first-day attendees participated in the second-day competition, and completed objectives varied greatly from 2 to 10 across teams](quantum-hackathon-competition-participation-performance.md) — related
-- [Students enjoyed the first day's microcycle lectures and activities (lecture ratings 3.71–4.42 on a 5-point scale), but second-day competition participants were neutral on feeling motivated to complete challenges](quantum-hackathon-enjoyment-motivation-ratings.md) — related

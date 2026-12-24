@@ -18,7 +18,7 @@ sources:
 # Adaptive Learning
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 46 claims (30 for, 13 mixed, 3 against) · 45 studies (17 causal, 11 review, 5 quant-synthesis, 4 design, 3 associational, 3 qualitative, 2 theoretical), `q1`–`q4` · 6 of 45 report an effect size · 45 claims rest on one study
+> **Evidence** · 45 claims (29 for, 13 mixed, 3 against) · 44 studies (17 causal, 10 review, 5 quant-synthesis, 4 design, 3 associational, 3 qualitative, 2 theoretical), `q1`–`q4` · 7 of 44 report an effect size · 44 claims rest on one study
 
 ## Description
 Adaptive learning tailors content, pacing, support, or task sequence in response to evidence about a learner's current performance, needs, or prior knowledge.
@@ -73,14 +73,13 @@ Adaptive learning tailors content, pacing, support, or task sequence in response
 - [Exploratory ANCOVA controlling for mastery probability favored the adaptive condition, but is not interpretable as a causal treatment effect](../claims/mastery-probability-covariate-ancova-favors-adaptive.md) [~W]
 - [Personalization and differentiated instruction are rare in blended learning designs](../claims/personalization-limited-blended-designs.md) [~W]
 - [Adaptive scaffolding shows descriptively higher effects than adaptable scaffolding in simulation-based learning, though the difference is not statistically significant](../claims/adaptive-scaffolding-descriptively-higher-than-adaptable.md) [+W]
-- [Technology-supported adaptive teaching units showed significant learning gains, larger for low-prior-knowledge students and high implementation fidelity](../claims/adaptive-teaching-units-learning-gains-moderated.md) [+W]
+- [Students' knowledge scores rose from pretest to posttest across technology-supported adaptive teaching units, more so with low prior knowledge and high implementation fidelity](../claims/adaptive-teaching-units-learning-gains-moderated.md) [+W]
 - [Adaptive task difficulty significantly improved performance for students at non-academic-track schools compared to control](../claims/adaptive-task-difficulty-benefits-nonacademic-track.md) [+W]
 - [Adaptive task difficulty significantly improved fraction knowledge for students in the inattentive unfavorable (lower-SES-associated) profile compared to no scaffolding](../claims/adaptive-task-difficulty-benefits-unfavorable-profile.md) [+W]
 - [Technology-supported personalized learning approaches, especially adaptive learning technologies, are reported to raise student achievement more than traditional non-adaptive instruction](../claims/tech-personalized-learning-raises-achievement.md) [+W]
 - [AI in psychomotor ITS is used predominantly for feedback construction rather than for task recommendation or adaptation](../claims/its-ai-feedback-over-recommendation.md) [-W]
 - [Personalized and transparent automated guidance improved science learning mainly for low-prior-knowledge students, and two specific guidance types yielded similar gains](../claims/personalized-transparent-automated-guidance-science-learning.md) [~W]
 - [The type of emotional support and slant given to a learner depends on the score the learner achieved (Experiment 1: conscientiousness)](../claims/feedback-type-depends-on-achieved-score.md) [+W] — attached 2026-10-27 from Matt Dennis et al. (2016), which proposed "Algorithm for adapting emotional support and slant to learner personality and performance"; tests this page's relationship.
-- [Many countries face serious STEM education problems, and tailoring instruction to students' knowledge levels is identified as a key challenge](../claims/stem-problems-tailoring-instruction-challenge.md) [+W]
 - [Computer-based learning systems need to adapt to learners' needs to provide effective personalised instruction](../claims/adaptation-needed-for-personalised-instruction.md) [+W]
 - [Task correctness and perceived difficulty varied less across learners in difficulty-adapted game levels than in the basic levels before them](../claims/adaptation-balances-outcome-variance-across-learners.md) [+W]
 - [Only a minority of included SBST programs tailored training to pre-existing skill levels or explicitly assessed learner motivation](../claims/dp-sbst-tailoring-and-motivation-rarely-assessed.md) [-W]

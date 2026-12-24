@@ -46,5 +46,4 @@ The article's analytical discussion of challenges in teaching science at univers
 
 
 ## Related Claims
-- [Tertiary institutions face substantial ICT infrastructure constraints, with 54.2% of colleges lacking well-equipped computer laboratories and only 46% ICT usage reported](ict-infrastructure-constraints-tertiary-colleges.md) — related
 - [Incorporating space science and technology into university-level curricula serves a dual purpose of exploiting technology benefits and revitalizing educational systems to build national capacity](space-science-curricula-dual-purpose-national-capacity.md) — a broader claim this one bears on

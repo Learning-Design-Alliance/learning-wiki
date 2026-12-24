@@ -50,9 +50,9 @@ Three-way ANOVA with one repeated measure on pretest/posttest critical thinking 
 ## Related Claims
 - [Students taught with the integrated approach showed significantly more positive attitudes toward reading literature than control students](integrated-approach-attitudes-toward-reading-literature.md) — related
 - [Students taught Elementary Algebra with e-books showed significantly higher mathematical critical thinking gains than students taught with conventional textbooks](ebooks-higher-critical-thinking-gain-than-textbooks.md) — related
-- [Structured inquiry-based worksheets in plant morphology produce significantly higher post-test critical and creative thinking scores than conventional worksheets](structured-inquiry-worksheets-critical-creative-thinking.md) — related
+- [Biology education students who used structured inquiry worksheets in plant morphology scored higher on critical and creative thinking post-tests than a class using conventional worksheets](structured-inquiry-worksheets-critical-creative-thinking.md) — related
 - [Open inquiry-based worksheets in plant physiology produce significantly higher post-test critical and creative thinking scores than conventional worksheets](open-inquiry-worksheets-critical-creative-thinking.md) — related
-- [Guided inquiry-based worksheets in plant ecology produce significantly higher post-test critical and creative thinking scores than conventional worksheets](guided-inquiry-worksheets-critical-creative-thinking.md) — related
+- [Biology education students who used guided inquiry worksheets in plant ecology scored higher on critical and creative thinking post-tests than a class using conventional worksheets](guided-inquiry-worksheets-critical-creative-thinking.md) — related
 - [TAIA produced higher adjusted post-test scientific achievement than worksheet-supported inquiry, controlling for pre-test and ICT competency](taia-higher-posttest-achievement-rural.md) — related
 - [The effect of the integrated approach on critical thinking differed between the two universities (three-way interaction)](integrated-approach-critical-thinking-school-interaction.md) — related
 - [The control group taught with the conventional method showed no changes in the learning environment on the integrative collaboration criteria](control-group-no-changes-conventional-teaching.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Cooperative Learning activities improve EFL university students' oral fluency of speaking compared with conventional instruction"
-description: "Cooperative Learning activities improve EFL university students' oral fluency of speaking compared with conventional instruction"
+title: "EFL university students taught through cooperative learning activities for a month scored higher on oral fluency than a control group"
+description: "EFL university students taught through cooperative learning activities for a month scored higher on oral fluency than a control group"
 id: cooperative-learning-activities-improve-efl-oral-fluency
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# Cooperative Learning activities improve EFL university students' oral fluency of speaking compared with conventional instruction
+# EFL university students taught through cooperative learning activities for a month scored higher on oral fluency than a control group
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
@@ -37,7 +37,7 @@ Hassan Alrayah. (2018). The Effectiveness of Cooperative Learning Activities in 
 
 `q2 · i?` · `causal · r1`
 
-Quasi-experiment with 48 first-year EFL students split into experimental and control groups of 24 each; fluency measured via recorded interviews. The post-test t-test favored the experimental group: "The t –value (8.578) was significant at (.000) level" (df 46).
+Quasi-experiment with 48 first-year EFL students divided into experimental and control groups of 24 each (how they were divided, and what the control group was taught, are not described); fluency measured via recorded interviews. The post-test t-test favored the experimental group: "The t –value (8.578) was significant at (.000) level" (df 46).
 
 > "The result in Table 4 states that there is statistically significant difference between the mean scores in the post test in favor of the experimental group. The t –value (8.578) was significant at (.000) level."
 

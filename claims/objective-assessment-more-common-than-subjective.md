@@ -46,4 +46,4 @@ Narrative synthesis classifying each study's assessment as objective (time, moti
 
 ## Related Claims
 - [Only three bespoke rater-based assessment tools and one sensor-based method exist for assessing non-technical skills in robotic-assisted surgery](paucity-bespoke-nts-assessment-tools-ras.md) — related
-- [Most studies (60.7%) of arthroscopic skills training combined objective metrics with subjective assessment scales](combined-objective-subjective-assessment-majority-studies.md) — related
+- [In a review of 28 studies of arthroscopic training, about half combined objective metrics with subjective rating scales, and none compared the two](combined-objective-subjective-assessment-majority-studies.md) — related

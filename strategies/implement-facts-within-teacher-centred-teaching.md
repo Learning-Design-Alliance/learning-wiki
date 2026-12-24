@@ -41,7 +41,7 @@ The article's central implementable recommendation is that formative assessment 
 
 ## Claims
 
-- [Teaching with FACTs produces significantly better inquiry-skill post-test results than teacher-centred teaching without FACTs in upper-secondary science](../claims/facts-improve-inquiry-skills-teacher-centred.md) [+W]
+- [Upper-secondary classes taught with formative assessment classroom techniques (FACTs) scored higher on an inquiry-skills post-test than classes taught by the same teachers without them](../claims/facts-improve-inquiry-skills-teacher-centred.md) [+W]
 - [Only the designing-experiments inquiry skill improved significantly, and its gain correlates with the highest frequency of FACT use](../claims/designing-experiments-skill-significant-gain.md) [+W]
 - [FACTs benefit lower-performing students most: significant gains for Passed and Passed-very-well students but not for Passed-with-distinction students](../claims/facts-benefit-lower-performing-students.md) [+W]
 - [Gender was not a determining factor in FACT efficacy, although only males showed a significant pre-to-post gain](../claims/gender-not-determining-factor-facts.md) [~W]

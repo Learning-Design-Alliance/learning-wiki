@@ -46,4 +46,4 @@ Findings from two studies in a systematic review comparing blended learning with
 
 ## Related Claims
 - [ODE and blended learning show inconsistent effects on physicians' knowledge, skills, attitudes, satisfaction, and behavior change compared with self-directed or face-to-face learning](ode-inconsistent-effects-physician-training.md) — a broader claim this one bears on
-- [Blended ALS training with e-learning produced knowledge post-test scores statistically equivalent to traditional face-to-face training](blended-als-knowledge-posttest-equivalent.md) — related
+- [Blended ALS training with e-learning and traditional face-to-face training led to knowledge post-test scores that did not differ significantly](blended-als-knowledge-posttest-equivalent.md) — related

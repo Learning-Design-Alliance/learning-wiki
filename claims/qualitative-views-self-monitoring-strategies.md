@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Teachers and students reported that self-monitoring strategies supported academic self-monitoring but produced little behavioral change and were not used for self-regulation
-description: Teachers and students reported that self-monitoring strategies supported academic self-monitoring but produced little behavioral change and were not used for self-regulation
+title: "Teachers saw self-monitoring strategies as academically helpful to fifth graders, but teachers and students reported little change in behavior"
+description: "Teachers saw self-monitoring strategies as academically helpful to fifth graders, but teachers and students reported little change in behavior"
 id: qualitative-views-self-monitoring-strategies
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 1
 ---
 
-# Teachers and students reported that self-monitoring strategies supported academic self-monitoring but produced little behavioral change and were not used for self-regulation
+# Teachers saw self-monitoring strategies as academically helpful to fifth graders, but teachers and students reported little change in behavior
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1`–`r2` · `q1`
@@ -36,7 +36,7 @@ sources:
 
 ## Subclaims
 `q1 i?` Teachers (N=7) viewed strategies applied during the process as academically effective, but a prevailing view (N=7) was that behavior change would be hard to occur on such short notice. [→ Arslantas 2017](#arslantas-2017)
-`q1 i?` A majority of students (N=7) reported no change in their behaviors from checklists and rubrics, and (N=7) that they could not perceive benefits from self-evaluations. [→ Arslantas 2017 (2)](#arslantas-2017-2)
+`q1 i?` Seven students reported no change in their behaviors from checklists and rubrics, and seven said they could not perceive benefits from self-evaluations. [→ Arslantas 2017 (2)](#arslantas-2017-2)
 
 ## Evidence
 
@@ -56,7 +56,7 @@ Arslantas, S. & Kurnaz, A. (2017). The effect of using self -monitoring strategi
 
 `q1 · i?` · `causal · r1`
 
-In a four-question fixed-format questionnaire, which the authors also call interviews, given to 10 students from each of the two experimental groups, "A majority of students interviewed (N =7) expressed there was no change in their behaviors" from checklists and rubrics, and a majority (N=7) said self-evaluations were already available in workbooks but they could not perceive any benefits.
+In a four-question fixed-format questionnaire, which the authors also call interviews, given to 10 students from each of the two experimental groups, "A majority of students interviewed (N =7) expressed there was no change in their behaviors" from checklists and rubrics, and seven said self-evaluations were already available in workbooks but they could not perceive any benefits. The article calls each seven a majority, although 20 students were questioned.
 
 > "A majority of students interviewed (N =7) expressed there was no change in their behaviors."
 

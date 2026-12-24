@@ -17,7 +17,7 @@ sources:
 # Use isomorphic problem pairs in instruction and discuss or require justification of their isomorphism
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 6 claims (5 for, 1 mixed) · 5 studies (4 causal, 1 theoretical), `q2`–`q3` · 0 of 5 report an effect size · 4 claims rest on one study
+> **Evidence** · 6 claims (5 for, 1 mixed) · 5 studies (4 causal, 1 theoretical), `q1`–`q3` · 0 of 5 report an effect size · 4 claims rest on one study
 
 ## Description
 The article recommends exploiting isomorphic problems as teaching tools: give students paired problems similar to those in the study and later discuss their isomorphism to help them discern underlying similarities, or tell students the problems are isomorphic and ask them to justify the isomorphism. It also suggests rewarding students for identifying isomorphic problems in homework, e.g., solving one in detail and laying out a plan for the other, to motivate conceptual analysis and planning before implementation.
@@ -43,7 +43,7 @@ The article recommends exploiting isomorphic problems as teaching tools: give st
 - [Even with an explicit instruction to make an analogy with a solved tension problem, only 35% of introductory physics students correctly solved the isomorphic friction problem.](../claims/explicit-analogy-instruction-insufficient-friction.md) [+W]
 - [Giving students both isomorphic problems simultaneously did not improve performance or reveal the underlying similarity](../claims/ipp-pairing-did-not-add-insight.md) [+W]
 - [Providing both paired problems (tension and friction) did not significantly improve introductory students' performance on the friction problem compared with giving only the friction problem.](../claims/ipp-friction-car-incline-no-transfer.md) [+W]
-- [Transfer between isomorphic questions depends on contextual closeness: no significant gain for the far pair (7)-(8) but significant gain for the closer pair (9)-(10)](../claims/transfer-depends-on-context-closeness.md) [~W]
+- [Answering a paired quantitative question first went with better performance on the conceptual question for a momentum pair with similar contexts, but not for a projectile pair that needed farther transfer](../claims/transfer-depends-on-context-closeness.md) [~W]
 - [Introductory students overlooked the similarity between isomorphic friction and tension problems: 28% correct on the friction problem versus 72% on the tension problem](../claims/isomorphic-friction-tension-overlooked-similarity.md) [+W]
 
 ## Related Patterns

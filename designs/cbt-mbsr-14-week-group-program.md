@@ -17,7 +17,7 @@ sources:
 # Structured 14-week group-based CBT-MBSR intervention program
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 The intervention is a "structured 14-week guided self-help program" delivered in weekly 120-minute group sessions led by four CBT experts and supervised by two MBSR therapists. It combines conventional CBT methods (behavioral experiments, thought records, thematic discussions) with core MBSR practices: mindfulness meditation, body scan, and mindful breathing. Sessions progress through three phases: initial rapport and anxiety psychoeducation (sessions 1–3), mid-phase cognitive restructuring of anxiety-provoking events (4–7), and later deep application of techniques (8–11), with homework assigned to reinforce skills.
@@ -39,7 +39,6 @@ The intervention is a "structured 14-week guided self-help program" delivered in
 - Enhancing mindfulness and subjective well-being
 
 ### Claims
-- [Cbt Mbsr Reduced Test Anxiety Tvet Rct](../claims/cbt-mbsr-reduced-test-anxiety-tvet-rct.md) [+M]
 - [Cbt Mbsr Increased Mindfulness Tvet](../claims/cbt-mbsr-increased-mindfulness-tvet.md) [+M]
 - [Cbt Mbsr Improved Academic Achievement Meat](../claims/cbt-mbsr-improved-academic-achievement-meat.md) [+M]
 

@@ -67,3 +67,4 @@ The review reports the two-year follow-up of the P4C cohort after transfer to se
 - [A five-week P4C intervention lowered anxiety symptoms in elementary students compared to a wait-list control group](p4c-decreased-anxiety-elementary-cluster-trial.md) — related
 - [The program showed a delayed effect on perspective-taking at 6 months, with controls deteriorating while intervention students maintained empathy levels](doremifa-delayed-perspective-taking-effect.md) — related
 - [Teaching philosophy for children increased critical thinking disposition scores among female first-grade junior high students](p4c-increased-critical-thinking-khash-girls.md) — related
+- [Philosophy for Children showed no clear overall gain on the Cognitive Abilities Test (0.07), with a small gain only for pupils who started in Year 5](p4c-cat-scores-mixed-by-year-group.md) — reports the opposite

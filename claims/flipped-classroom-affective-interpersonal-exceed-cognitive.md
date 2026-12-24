@@ -45,5 +45,5 @@ Random effects categorical subgroup analysis across 218 effect sizes from 43 stu
 
 
 ## Related Claims
-- [Within the cognitive domain, flipped classrooms show the largest effects on understanding and achievement and a negative effect on evaluation](flipped-classroom-cognitive-suboutcome-effect-sizes.md) — related
+- [Within the cognitive domain, flipped classrooms show the largest effects on understanding and achievement; the negative effect on evaluation rests on a single effect size](flipped-classroom-cognitive-suboutcome-effect-sizes.md) — related
 - [Flipped classrooms in higher education show a medium overall positive effect on student outcomes compared with traditional lecture-based classrooms](flipped-classroom-medium-overall-effect-higher-education.md) — related

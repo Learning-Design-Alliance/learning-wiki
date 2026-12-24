@@ -9,11 +9,10 @@ generated:
   at: 2026-11-19
 evidence_strength: weak
 newest_evidence: 2021
-source_checked: 2026-12-10
 sources:
   - id: haldolaarachchige-2021
     resource: "https://doi.org/10.48550/arXiv.2101.00993"
-    title: "Haldolaarachchige, N., & Hettiarachchilage, K. (2021). A Set of Virtual Experiments of Fluids, Waves, Thermodynamics, Optics, and Modern Physics for Virtual Teaching of Introductory Physics. Preprint. Originally published 2020. [doi:10.48550/arXiv.2101.00993](https://doi.org/10.48550/arXiv.2101.00993)"
+    title: "Haldolaarachchige, N., & Hettiarachchilage, K. (2021). A Set of Virtual Experiments of Fluids, Waves, Thermodynamics, Optics, and Modern Physics for Virtual Teaching of Introductory Physics. Preprint. [doi:10.48550/arXiv.2101.00993](https://doi.org/10.48550/arXiv.2101.00993)"
     author: "Haldolaarachchige, N., & Hettiarachchilage, K."
     q: 1
     i: "?"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r1` · `q1`
-> **Currency** · newest study 2021 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q1 i?` The virtual experiments in the manual are based on open education resource simulations and are designed to reproduce the experience of in-person physical lab experiments. [→ Haldolaarachchige 2021](#haldolaarachchige-2021)
@@ -34,7 +33,7 @@ sources:
 
 ### Haldolaarachchige 2021
 
-Haldolaarachchige, N., & Hettiarachchilage, K. (2021). A Set of Virtual Experiments of Fluids, Waves, Thermodynamics, Optics, and Modern Physics for Virtual Teaching of Introductory Physics. Preprint. Originally published 2020. [doi:10.48550/arXiv.2101.00993](https://doi.org/10.48550/arXiv.2101.00993)
+Haldolaarachchige, N., & Hettiarachchilage, K. (2021). A Set of Virtual Experiments of Fluids, Waves, Thermodynamics, Optics, and Modern Physics for Virtual Teaching of Introductory Physics. Preprint. [doi:10.48550/arXiv.2101.00993](https://doi.org/10.48550/arXiv.2101.00993)
 
 `q1 · i?` · `design · r1`
 

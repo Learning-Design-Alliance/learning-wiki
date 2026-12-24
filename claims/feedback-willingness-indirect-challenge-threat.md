@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Feedback valence had no significant direct effect on willingness to invest effort in four experiments, but had significant indirect effects via threat (all four) and via challenge (Experiments 1 and 2) pointing in opposite directions
-description: Feedback valence had no significant direct effect on willingness to invest effort in four experiments, but had significant indirect effects via threat (all four) and via challenge (Experiments 1 and 2) pointing in opposite directions
+title: "Feedback valence had no significant effect on willingness to invest effort in four experiments, but had indirect effects pointing in opposite directions, via threat and via challenge (Experiments 1 and 2) or self-efficacy (Experiment 4)"
+description: "Feedback valence had no significant effect on willingness to invest effort in four experiments, but had indirect effects pointing in opposite directions, via threat and via challenge (Experiments 1 and 2) or self-efficacy (Experiment 4)"
 id: feedback-willingness-indirect-challenge-threat
 status: review
 generated:
@@ -29,15 +29,15 @@ sources:
     rigour: 2
 ---
 
-# Feedback valence had no significant direct effect on willingness to invest effort in four experiments, but had significant indirect effects via threat (all four) and via challenge (Experiments 1 and 2) pointing in opposite directions
+# Feedback valence had no significant effect on willingness to invest effort in four experiments, but had indirect effects pointing in opposite directions, via threat and via challenge (Experiments 1 and 2) or self-efficacy (Experiment 4)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
 > **Currency** · newest study 2024 · checked against its sources 2026-10-27 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Feedback condition did not significantly affect willingness to invest effort in Experiments 1 and 2. [→ Tamara van Gog 2024](#tamara-van-gog-2024)
-`q3 i?` Feedback had significant indirect effects on willingness to invest effort via challenge (positive feedback; Experiments 1 and 2) and via threat (negative feedback; all four experiments), which pointed in different directions; the authors offer this as an explanation for the non-significant direct effect. [→ Tamara van Gog 2024 (2)](#tamara-van-gog-2024-2)
+`q3 i?` Feedback condition did not significantly affect self-reported willingness to invest effort in any of the four experiments. [→ Tamara van Gog 2024](#tamara-van-gog-2024)
+`q3 i?` Feedback had significant indirect effects on willingness to invest effort via challenge (positive feedback; Experiments 1 and 2) and via threat (negative feedback; Experiments 1, 2 and 4), which pointed in different directions; the authors offer this as an explanation for the non-significant direct effect. [→ Tamara van Gog 2024 (2)](#tamara-van-gog-2024-2)
 
 ## Evidence
 
@@ -47,7 +47,7 @@ Tamara van Gog, Eva Janssen, Florence Lucas, Maaike Taheij (2024). A Motivationa
 
 `q3 · i?` · `causal · r2`
 
-One-way ANOVAs in the two between-subjects feedback experiments found "no significant differences in how much effort they reported they would be willing to invest"; equivalence was not tested.
+One-way ANOVAs in the two between-subjects feedback experiments found "no significant differences in how much effort they reported they would be willing to invest". The same held in Experiment 3, F(2, 164) = 1.78, p = 0.674, and Experiment 4, F(2, 164) = 2.41, p = 0.093; equivalence was not tested.
 
 > "There were, however, no significant differences in how much effort they reported they would be willing to invest in Experiment 1, F(1, 129) = 0.25, p = 0.619, or Experiment 2, F(1, 120) = 1.17, p = 0.282"
 
@@ -57,12 +57,12 @@ Tamara van Gog, Eva Janssen, Florence Lucas, Maaike Taheij (2024). A Motivationa
 
 `q3 · i?` · `causal · r2`
 
-Path analyses showed significant indirect effects of feedback on willingness to invest effort "via challenge (in Experiments 1 and 2) and threat (in all experiments)", pointing in different directions, which the authors offer as an explanation for the non-significant direct effect of feedback on willingness. In Experiment 4 the opposing pathway was via self-efficacy rather than challenge.
+Path analyses showed significant indirect effects of feedback on willingness to invest effort "via challenge (in Experiments 1 and 2) and threat (in all experiments)", pointing in different directions, which the authors offer as an explanation for the non-significant direct effect of feedback on willingness. In Experiment 4 the opposing pathway was via self-efficacy rather than challenge. The abstract and discussion name all four experiments for threat, but the results section reports this mediation for Experiment 4 and not for Experiment 3.
 
 > "Participants who received positive feedback showed relatively high levels of challenge and higher levels of challenge were related to more willingness to invest effort. Participants who received negative feedback showed relatively high levels of threat and higher levels of threat were also related to more willingness to invest effort."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The article contradicts itself: abstract and discussion say the indirect effect via threat held in all four experiments, the results section says Experiment 4 and 'not in 3'.
 
 ## Related Claims
 - [With reduced construct overlap and a no-feedback control, feedback did not significantly affect challenge (Experiments 3 and 4), and negative feedback raised expected effort required only in Experiment 3](challenge-effect-absent-revised-measures.md) — related

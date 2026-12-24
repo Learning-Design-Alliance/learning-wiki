@@ -40,7 +40,7 @@ The authors operationalize bias as a situation where "the model exhibits a highe
 ## Claims
 
 - [No statistically significant evidence that the model scores Ghanaian students differently by gender or home language relative to human raters](../claims/no-significant-asr-bias-gender-home-language.md) [+W]
-- [Standard ML models predicting student pass/fail from VLE data exhibit biased true-positive rates across demographic subgroups](../claims/baseline-ml-models-biased-tpr-oulad.md) [+W]
+- [A baseline logistic-regression model predicting student pass/fail from virtual learning environment data had unequal true-positive rates across demographic subgroups](../claims/baseline-ml-models-biased-tpr-oulad.md) [+W]
 
 ## Related Strategies
 

@@ -50,7 +50,6 @@ Descriptive trend in the SPM storytelling data across pre-, post-, and delayed p
 ## Related Claims
 - [Fluency showed a trend toward significance for the treatment group between pre- and post-tests (p=.055), suggesting digital game pressure may push learners to speak faster](pan-fluency-trend-toward-significance.md) — related
 - [One month of playing the digital information gap game PàN produced no statistically significant improvement in FSL learners' comprehensibility, fluency, or overall pronunciation](pan-game-no-significant-pronunciation-gains.md) — related
-- [The control group's pre-test to post-test fluency decrease was not statistically significant but represented a medium effect (r=0.5)](spaceteam-control-pre-post-decline-medium-effect.md) — related
 - [Playing Spaceteam ESL as a warm-up produced no significant difference in fluency improvement between treatment and control groups over time](spaceteam-esl-no-significant-group-difference-fluency.md) — related
 - [From post-test to delayed post-test the CI group showed further DCT gains while the SI group showed losses](dct-delayed-trends-ci-gains-si-losses.md) — related
 - [Explicit bottom-up listening instruction improves overall listening proficiency as measured by the CASEC listening test](bu-instruction-improves-listening-proficiency.md) — related

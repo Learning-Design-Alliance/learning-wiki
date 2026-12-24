@@ -50,7 +50,7 @@ Repeated-measures ANOVA in the same N = 285 quasi-experimental study showed a sm
 - [Cooperative games increase students' perceived competence in physical education class](cooperative-games-increase-perceived-competence.md) — related
 - [The effect of cooperative games on enjoyment is partly mediated by social relatedness and by perceived competence](relatedness-competence-mediate-enjoyment.md) — related
 - [Cooperative games show no specific effect on autonomy, flow, or recovery in physical education](cooperative-games-no-autonomy-flow-recovery-effect.md) — related
-- [Cooperative learning reduced emotional problems and increased peer relatedness for all students, not only marginalized students](cooperative-learning-main-effects-emotional-problems-relatedness.md) — related
+- [Cooperative learning reduced students' self-reported emotional problems and raised peer relatedness across the whole sample, not mainly among marginalized students](cooperative-learning-main-effects-emotional-problems-relatedness.md) — related
 - [The SRL narrative intervention did not produce group differences in perceived autonomy or perceived relatedness](srl-intervention-no-autonomy-relatedness-gains.md) — related
 - [Cooperative learning reduces the gender gap in students' perceived social competences, as tested in a large-scale nationwide longitudinal experiment](cooperative-learning-reduces-gender-gap-perceived-social-competences.md) — related
 - [Enjoyment of physical activity increased significantly more in the dance group than in controls](hiphop-dance-enjoyment-increase.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Stress responses during simulation (salivary cortisol, STAI, cognitive appraisal) do not differ between in situ and off-site settings, though simulation itself raised cortisol and STAI in both
-description: Stress responses during simulation (salivary cortisol, STAI, cognitive appraisal) do not differ between in situ and off-site settings, though simulation itself raised cortisol and STAI in both
+title: "Stress responses during simulation (salivary cortisol, STAI, cognitive appraisal) do not differ between in situ and off-site settings, though cortisol and STAI rose from baseline to peak in both"
+description: "Stress responses during simulation (salivary cortisol, STAI, cognitive appraisal) do not differ between in situ and off-site settings, though cortisol and STAI rose from baseline to peak in both"
 id: iss-oss-stress-no-difference
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# Stress responses during simulation (salivary cortisol, STAI, cognitive appraisal) do not differ between in situ and off-site settings, though simulation itself raised cortisol and STAI in both
+# Stress responses during simulation (salivary cortisol, STAI, cognitive appraisal) do not differ between in situ and off-site settings, though cortisol and STAI rose from baseline to peak in both
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
@@ -56,7 +56,7 @@ Sørensen JL, van der Vleuten C, Rosthøj S, Østergaard D, LeBlanc V, Johansen 
 
 `q3 · i?` · `causal · r2`
 
-Post hoc analysis showing simulation-based medical education triggered objective and subjective stress in both settings; CA "decreased significantly from baseline to peak" (p<0.0001) where an increase was expected.
+Post hoc analysis of the change from baseline to peak within both settings, with no group that had no simulation: cortisol and STAI rose, while CA "decreased significantly from baseline to peak" (p<0.0001) where an increase was expected.
 
 > "The salivary cortisol and STAI levels increased significantly from baseline to peak in the ISS and OSS groups following the first (caesarean section) and the second (postpartum haemorrhage) simulation (overall tests for no difference between pre and post: all p<0.0001)."
 

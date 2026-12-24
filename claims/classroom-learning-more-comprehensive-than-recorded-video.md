@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Learning was more comprehensive in the classroom setting than from a recorded video, even with the same instructor
-description: Learning was more comprehensive in the classroom setting than from a recorded video, even with the same instructor
+title: "Physiology students answered more comprehension questions correctly on live-lecture topics than on pre-recorded-lecture topics, but overall scores did not differ"
+description: "Physiology students answered more comprehension questions correctly on live-lecture topics than on pre-recorded-lecture topics, but overall scores did not differ"
 id: classroom-learning-more-comprehensive-than-recorded-video
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 1
 ---
 
-# Learning was more comprehensive in the classroom setting than from a recorded video, even with the same instructor
+# Physiology students answered more comprehension questions correctly on live-lecture topics than on pre-recorded-lecture topics, but overall scores did not differ
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q1`
 > **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q1 i?` The authors conclude that learning is more comprehensive when students are in a classroom setting rather than learning from a recorded video provided by the same instructor. [→ Rim Mekonnen Hadgu 2016](#rim-mekonnen-hadgu-2016)
+`q1 i?` Students who watched the recordings answered 51% of comprehension questions on those lectures correctly, against 78% on live lectures by the same instructor (p < 0.05); across all questions the scores were 76.2% and 77.7%, not a significant difference. [→ Rim Mekonnen Hadgu 2016](#rim-mekonnen-hadgu-2016)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Rim Mekonnen Hadgu, Sophia Hoang-Vy Huynh, & Chaya Gopalan. (2016). The Use of P
 
 `q1 · i?` · `causal · r1`
 
-The authors' concluding interpretation of their own quasi-experimental comparison, offered as a general conclusion rather than a tested effect; the article prints no effect size for this statement. The conclusion adds that "automatizing learning has its limitations".
+Exam answers of 60 students in one physiology course were compared for two live lectures and two pre-recorded ones that replaced cancelled classes. The lectures covered different topics, so the difference may come from the topics or questions rather than the format. Only 36% of students watched at least half of the recordings. The quoted sentence is the authors' own conclusion; no effect size is printed. The conclusion adds that "automatizing learning has its limitations".
 
 > "It is evident from our study that learning is more comprehe nsive when students are in a classroom setting rather than learning from a recorded video although the same instructor provides lecture recordings."
 

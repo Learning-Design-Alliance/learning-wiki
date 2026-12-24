@@ -1,7 +1,7 @@
 ---
 type: claim
-title: SEL programs cannot produce meaningful long-term growth in authoritarian, punitive, or exclusionary environments; restorative practices are needed
-description: SEL programs cannot produce meaningful long-term growth in authoritarian, punitive, or exclusionary environments; restorative practices are needed
+title: "A Learning Policy Institute report argues that SEL programs cannot support meaningful long-term growth in authoritarian, punitive or exclusionary schools, and recommends restorative practices"
+description: "A Learning Policy Institute report argues that SEL programs cannot support meaningful long-term growth in authoritarian, punitive or exclusionary schools, and recommends restorative practices"
 id: sel-requires-educative-inclusive-environments
 status: review
 generated:
@@ -21,14 +21,14 @@ sources:
     rigour: 2
 ---
 
-# SEL programs cannot produce meaningful long-term growth in authoritarian, punitive, or exclusionary environments; restorative practices are needed
+# A Learning Policy Institute report argues that SEL programs cannot support meaningful long-term growth in authoritarian, punitive or exclusionary schools, and recommends restorative practices
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
 > **Currency** · newest study 2020 · checked against its sources 2026-10-20 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` SEL programs cannot enable meaningful long-term student growth in environments that are authoritarian, punitive, and exclusionary rather than educative and inclusive. [→ Darling-Hammond 2020](#darling-hammond-2020)
+`q2 i?` The report argues that SEL programs cannot enable meaningful long-term student growth in environments that are authoritarian, punitive, and exclusionary rather than educative and inclusive. [→ Darling-Hammond 2020](#darling-hammond-2020)
 
 ## Evidence
 

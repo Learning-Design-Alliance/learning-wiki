@@ -1,7 +1,7 @@
 ---
 type: claim
-title: CBL-FC students achieve significantly higher post-intervention test scores than LBL students in pulmonary imaging education
-description: CBL-FC students achieve significantly higher post-intervention test scores than LBL students in pulmonary imaging education
+title: "In a quasi-randomized study of 26 students, those taught pulmonary imaging with case-based flipped classes scored higher on the post-test than those taught by lecture, with no difference on the theoretical knowledge questions"
+description: "In a quasi-randomized study of 26 students, those taught pulmonary imaging with case-based flipped classes scored higher on the post-test than those taught by lecture, with no difference on the theoretical knowledge questions"
 id: cbl-fc-higher-post-test-scores-pulmonary-imaging
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 1
 ---
 
-# CBL-FC students achieve significantly higher post-intervention test scores than LBL students in pulmonary imaging education
+# In a quasi-randomized study of 26 students, those taught pulmonary imaging with case-based flipped classes scored higher on the post-test than those taught by lecture, with no difference on the theoretical knowledge questions
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Post-intervention test scores were significantly higher in the CBL-FC group than the LBL group (p<0.001). [→ Mao Haijia 2026](#mao-haijia-2026)
+`q2 i?` Post-intervention test scores were significantly higher in the CBL-FC group than the LBL group (p<0.001), but scores on the single-choice theoretical knowledge questions did not differ (p = 0.628). [→ Mao Haijia 2026](#mao-haijia-2026)
 
 ## Evidence
 
@@ -37,12 +37,12 @@ Mao Haijia, Zhao Zhenhua, Yang Jianfeng, Zhao Li. (2026). Effectiveness of a cas
 
 `q2 · i?` · `causal · r1`
 
-Quasi-randomized controlled study of 26 third-year medical imaging students assigned by student ID parity to CBL-FC (n=13) or LBL (n=13). Post-test means: CBL-FC "78.67 ± 6.71" vs LBL "67.07 ± 4.50"; the quote reports the significant between-group difference.
+Quasi-randomized controlled study of 26 third-year medical imaging students assigned by student ID parity to CBL-FC (n=13) or LBL (n=13). Post-test means: CBL-FC "78.67 ± 6.71" vs LBL "67.07 ± 4.50"; the quote reports the significant between-group difference. Single-choice theoretical knowledge scores were similar (42.08 vs 40.86, p = 0.628), so the advantage came from the short-answer and case questions.
 
 > "Consequently, the post-test scores in the CBL-FC group were significantly higher than those in the LBL group (p<0.001)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The lecture group's three printed sub-scores add to 69.79, not the printed post-test mean of 67.07.
 
 ## Related Claims
 - [Students taught pulmonary imaging with CBL-FC scored higher than an LBL group on application of imaging principles and diagnostic reasoning, in a quasi-randomized comparison where CBL-FC also added peer interaction](cbl-fc-improves-application-and-diagnostic-reasoning.md) — related

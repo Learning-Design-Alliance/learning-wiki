@@ -15,7 +15,7 @@ sources:
     resource: "https://doi.org/10.48550/arxiv.2609.26569"
     title: "Sidharth Anupkrishnan, Itir Sayar, Jeongah Lee, Sri Harsha Musunuri, Guan-Ming Su, Madeline Endres, Ravi Karkar, Phuc Nguyen. (2026). E3Sense: Head-Confined Multimodal Sensing of Learner Engagement. arXiv. https://arxiv.org/abs/2609.26569 [doi:10.48550/arxiv.2609.26569](https://doi.org/10.48550/arxiv.2609.26569)"
     author: Sidharth Anupkrishnan, Itir Sayar, Jeongah Lee, Sri Harsha Musunuri, Guan-Ming Su, Madeline Endres, Ravi Karkar, Phuc Nguyen
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 2
@@ -24,11 +24,11 @@ sources:
 # Learners define engagement through cognitive, behavioral, and emotional criteria that align with the tripartite framework but differ across individuals
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · qualitative `r2` · `q2`
+> **Evidence** · 1 study · qualitative `r2` · `q1`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person · recheck by 2031: baselines and conditions change
 
 ## Subclaims
-`q2 i?` Of 24 exit interviews, 18 contained an explicit definition; coded as Cognitive (seven participants), Behavioral (five), and Emotional (eight), aligning with the tripartite framework while showing participants relied on different rating criteria. [→ Sidharth Anupkrishnan 2026](#sidharth-anupkrishnan-2026)
+`q1 i?` Of 24 exit interviews, 18 contained an explicit definition; coded as Cognitive (seven participants), Behavioral (five), and Emotional (eight), aligning with the tripartite framework while showing participants relied on different rating criteria. [→ Sidharth Anupkrishnan 2026](#sidharth-anupkrishnan-2026)
 
 ## Evidence
 
@@ -36,7 +36,7 @@ sources:
 
 Sidharth Anupkrishnan, Itir Sayar, Jeongah Lee, Sri Harsha Musunuri, Guan-Ming Su, Madeline Endres, Ravi Karkar, Phuc Nguyen. (2026). E3Sense: Head-Confined Multimodal Sensing of Learner Engagement. arXiv. https://arxiv.org/abs/2609.26569 [doi:10.48550/arxiv.2609.26569](https://doi.org/10.48550/arxiv.2609.26569)
 
-`q2 · i?` · `qualitative · r2`
+`q1 · i?` · `qualitative · r2`
 
 Reflexive thematic analysis of semi-structured exit interviews conducted after video watching. Eighteen of 24 interviews contained an explicit engagement definition coded into three overlapping indicators; the analysis is qualitative, so no effect size applies.
 

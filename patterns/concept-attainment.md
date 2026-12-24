@@ -15,7 +15,7 @@ grain_size: lesson, unit
 # Concept Attainment
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 12 claims (9 for, 3 mixed) · 23 studies (12 causal, 8 quant-synthesis, 2 review, 1 theoretical), `q1`–`q4` · 10 of 23 report an effect size · 6 claims rest on one study
+> **Evidence** · 12 claims (8 for, 4 mixed) · 26 studies (15 causal, 8 quant-synthesis, 2 review, 1 theoretical), `q1`–`q4` · 12 of 26 report an effect size · 5 claims rest on one study
 
 ## Description and scope
 
@@ -107,8 +107,8 @@ Do not rank concept attainment against definition-first teaching from these clai
 <!-- Restored 2026-10-02: claims this page cited before the 2026-10-02 rewrite which are not used as core evidence above. Each marker keeps its old direction, capped by the claim's recorded evidence (strength_cap); each label says how far the claim's own entries have been checked against their sources by check_load_bearing.py. None has been re-read for the conditional model above, so treat them as candidates for it, not as part of it. -->
 Claims this page cited before the 2026-10-02 rewrite. They are evidence about the relationship, but none has yet been re-read against the model above; each says how far its own sources have been checked.
 
-- [Cognitive disequilibrium motivates conceptual change.](../claims/cognitive-disequilibrium-motivates-conceptual-change.md) [+M] — not settled: the text available could not confirm the entries (abstract); 1 judge failure(s) reviewed and dismissed
-- [Activation improves learning.](../claims/activation-improves-learning.md) [+M] — partly checked: 2 of 3 entries pass, the rest could not be confirmed (abstract)
+- [Conflict-based instruction improves science conceptual learning, though no study isolates disequilibrium as the mechanism.](../claims/cognitive-disequilibrium-motivates-conceptual-change.md) [+M] — most studies were quasi-experiments, and the 33 true experiments gave a smaller effect (g = 0.64, across all conceptual change strategies)
+- [Advance organizers aided learning in a 1980 meta-analysis, but activating topic knowledge did not improve primary pupils' comprehension in one experiment.](../claims/activation-improves-learning.md) [~M] — partly checked: 2 of 3 entries pass, the rest could not be confirmed (abstract)
 - [Cognitive overload degrades learning.](../claims/cognitive-overload-degrades-learning.md) [+S] — not settled: the text available could not confirm the entries (abstract)
 - [Advance organizers improve learning.](../claims/advance-organizers-improve-learning.md) [+M] — partly checked: 1 of 3 entries pass, the rest could not be confirmed (abstract)
 - [Classifying provided examples is more effective for learning relational categories than reading or generating examples](../claims/classifying-examples-beats-reading-generating-relational-categories.md) [+M] — attached 2026-10-18 from Tim M. Steininger et al. (2022), which proposed "Use classification tasks rather than example generation in early phases of relational-category learning"; tests this page's relationship.

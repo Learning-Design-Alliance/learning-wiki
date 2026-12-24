@@ -51,7 +51,7 @@ The review enumerates crucial considerations for maximizing CBL's potential: "en
 - [The CBL exam-score advantage is robust to subgroup and leave-one-out sensitivity analyses but shows potential publication bias](../claims/cbl-exam-effect-robustness-publication-bias.md) [+W]
 - [Students report higher class satisfaction with CBL than with LBL (RR = 1.63)](../claims/cbl-higher-class-satisfaction-than-lbl.md) [+W]
 - [CBL produces significantly higher exam scores than LBL in pharmacy education (SMD = 0.58)](../claims/cbl-higher-exam-scores-than-lbl-pharmacy.md) [+W]
-- [CBL significantly improves problem-solving abilities compared with LBL (RR = 2.19)](../claims/cbl-improves-problem-solving-abilities.md) [+W]
+- [Pharmacy students taught with case-based learning were about twice as likely as lecture-taught students to report improved problem-solving abilities (RR = 2.19, two trials)](../claims/cbl-improves-problem-solving-abilities.md) [+W]
 
 ## Related Strategies
 

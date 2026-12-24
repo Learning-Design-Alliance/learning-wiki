@@ -43,7 +43,7 @@ The article organizes the evaluation of student performance prediction around gr
 
 - [Cpp Postprocessing Accuracy Fairness Tradeoff](../claims/cpp-postprocessing-accuracy-fairness-tradeoff.md) [+M]
 - [Preprocessing Mitigation Reduces Disparities Oulad](../claims/preprocessing-mitigation-reduces-disparities-oulad.md) [+M]
-- [Standard ML models predicting student pass/fail from VLE data exhibit biased true-positive rates across demographic subgroups](../claims/baseline-ml-models-biased-tpr-oulad.md) [+W]
+- [A baseline logistic-regression model predicting student pass/fail from virtual learning environment data had unequal true-positive rates across demographic subgroups](../claims/baseline-ml-models-biased-tpr-oulad.md) [+W]
 - [Post-processing mitigation with ThresholdOptimizer reduced bias on most fairness metrics while maintaining accuracy reasonably well, with a slight performance drop](../claims/thresholdoptimizer-reduces-bias-accuracy-tradeoff.md) [+W]
 - [Balancing the dataset significantly improved model predictive performance but increased bias under demographic parity](../claims/data-balancing-improves-accuracy-increases-bias.md) [+W]
 

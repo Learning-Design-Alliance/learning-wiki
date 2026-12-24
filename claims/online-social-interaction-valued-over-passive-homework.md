@@ -46,5 +46,4 @@ Open-ended questionnaire responses in the evaluation of the blended modules; all
 
 ## Related Claims
 - [Replacing passive homework with interactive online preparation did not diminish the need for face-to-face meetings, contrary to expectations](face-to-face-need-not-diminished-by-blended-preparation.md) — related
-- [Interns in the flipped classroom group report high acceptance of online pre-class videos and offline interactive sessions](fc-questionnaire-high-acceptance-interns.md) — related
 - [Participants reported mostly positive mental wellbeing online, with social isolation and lost peer contact as key barriers](mental-wellbeing-online-term-positive-with-isolation-barrier.md) — related

@@ -46,9 +46,9 @@ Exploratory subgroup analyses in the same 80-nurse pilot, reported in Table 2 by
 
 ## Related Claims
 - [In a pilot pre–post study, completing a delirium e-learning program increased nurses' delirium-specific knowledge from a median of 32 to 40 correct answers (r = 0.86)](elearning-delirium-knowledge-gain-nurses.md) — related
-- [Knowledge gains from web-based learning with peer-facilitated discussion hold across both bachelor-degree and associate-degree nursing students](web-peer-discussion-knowledge-gains-across-education-levels.md) — related
-- [Hybrid training produces a larger effect on nurses' skills than onsite training](hybrid-training-larger-skill-effects-than-onsite.md) — related
-- [Behavioral effects of web-based learning with peer-facilitated discussion are mostly consistent across education levels but show some subgroup differences](web-peer-discussion-behavior-subgroup-differences.md) — related
+- [Both bachelor-degree and associate-degree nursing interns taught by web-based learning with peer-facilitated discussion scored higher on a biological-exposure knowledge test than a lecture cohort](web-peer-discussion-knowledge-gains-across-education-levels.md) — related
+- [Across trials of community nurse training, hybrid programmes show a larger effect on nurses' skills than onsite programmes, each compared with its own control group](hybrid-training-larger-skill-effects-than-onsite.md) — related
+- [Nursing interns taught by web-based learning with peer-facilitated discussion reported safer sharps and glove behaviors than a lecture cohort, with one exception among associate-degree students](web-peer-discussion-behavior-subgroup-differences.md) — related
 - [Web-based learning with peer-facilitated discussion improves nursing students' knowledge of work-related biological exposure compared to traditional lectures](web-peer-discussion-improves-biological-exposure-knowledge.md) — related
 - [In the pilot study, nurses' subjective confidence in recognizing delirium increased from a median of 5 to 7 on a 10-point scale (r = 0.92)](elearning-delirium-recognition-confidence-gain.md) — related
 - [Among lower-baseline nurses (exposure A), the training program yielded the largest gains in the science (MD=29.93) and assess (MD=25.04) domains](exposure-a-largest-gains-science-assess.md) — related

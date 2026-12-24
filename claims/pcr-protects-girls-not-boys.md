@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Improvement in parent-child relationships during suspension is associated with girls' greater emotional regulation and self-efficacy and less digital entertainment use, but shows no significant associations for boys"
-description: "Improvement in parent-child relationships during suspension is associated with girls' greater emotional regulation and self-efficacy and less digital entertainment use, but shows no significant associations for boys"
+title: "Improvement in parent-child relationships during school suspension is associated with girls' greater emotional regulation and online learning self-efficacy and less leisure digital activity, but shows no significant associations for boys"
+description: "Improvement in parent-child relationships during school suspension is associated with girls' greater emotional regulation and online learning self-efficacy and less leisure digital activity, but shows no significant associations for boys"
 id: pcr-protects-girls-not-boys
 status: review
 generated:
@@ -28,15 +28,15 @@ sources:
     rigour: 2
 ---
 
-# Improvement in parent-child relationships during suspension is associated with girls' greater emotional regulation and self-efficacy and less digital entertainment use, but shows no significant associations for boys
+# Improvement in parent-child relationships during school suspension is associated with girls' greater emotional regulation and online learning self-efficacy and less leisure digital activity, but shows no significant associations for boys
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · associational `r2` · `q2` · `i1` small
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i1` Girls' PCR was positively associated with CER (β = .11, p < .05) and OSE (β = 0.18, p < 0.01) and negatively with DSE (β = −0.15, p < 0.01), but not significantly with CyI (β = −0.05, p = 0.29). [→ Lan 2022](#lan-2022)
-`q2 i?` For boys, neither PCR nor PM was significantly associated with any of the four factors; girls' PM was also not significant. [→ Lan 2022 (2)](#lan-2022-2)
+`q2 i1` For girls, parent-reported improvement in the parent-child relationship was positively associated with cognitive-emotional regulation (β = .11, p < .05) and online learning self-efficacy (β = 0.18, p < 0.01) and negatively with digital activity for socialising and entertainment (β = −0.15, p < 0.01), but not significantly with cyberbullying involvement (β = −0.05, p = 0.29). [→ Lan 2022](#lan-2022)
+`q2 i?` For boys, neither improvement in the parent-child relationship nor parental monitoring was significantly associated with any of the four factors; for girls, parental monitoring was also not significant. [→ Lan 2022 (2)](#lan-2022-2)
 
 ## Evidence
 
@@ -46,7 +46,7 @@ Lan, M., Pan, Q., Tan, C. Y., & Law, N. W. Y. (2022). Understanding protective a
 
 `q2 · i1` · `associational · r2`
 
-Multiple-group SEM female-group paths from parent-reported measures. The article reports girls' parent-child relationship improvement "positively associated with their use of CER" and OSE and "negatively associated with their DSE", with the printed coefficients and p-values.
+Paths for girls in a multiple-group structural equation model of surveys from 932 Hong Kong secondary students and their parents. Parents reported the relationship; students reported their own regulation, self-efficacy and digital activity. The article reports girls' parent-child relationship improvement "positively associated with their use of CER" and OSE and "negatively associated with their DSE", with the printed coefficients and p-values.
 
 > "girls ’ relationship with their parents (PCR) was positively associated with their use of CER ( β = .11, p <. 0 5 )a n d O S E (β = 0.18, p < 0.01) and negatively associated with their DSE ( β = −0.15, p <0 . 0 1 )"
 

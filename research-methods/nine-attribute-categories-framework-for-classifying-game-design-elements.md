@@ -12,7 +12,7 @@ generated:
 # Nine attribute categories framework for classifying game design elements
 
 > **Research Method** · [All research methods](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 review), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 review), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 A proposed framework categorizes game design elements into nine attribute categories, aiming to consolidate research and facilitate comparisons between studies. The article notes that "A revised definition of gamification are suggested replacing game design elements with the attributes categories". The framework is recommended to improve health professions education and is used in this review to characterize interventions across included studies.

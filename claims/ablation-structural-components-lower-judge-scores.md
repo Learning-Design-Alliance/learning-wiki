@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Ablating expert-informed structural components lowered LLM-judge scores on all dimensions, with largest drops in challenge quality, intent alignment, and domain grounding
-description: Ablating expert-informed structural components lowered LLM-judge scores on all dimensions, with largest drops in challenge quality, intent alignment, and domain grounding
+title: "Transcripts from a tutoring-agent system without its competency map and ontology constraints scored lower with an LLM judge than transcripts from the full system, most of all on challenge quality, intent alignment and domain grounding"
+description: "Transcripts from a tutoring-agent system without its competency map and ontology constraints scored lower with an LLM judge than transcripts from the full system, most of all on challenge quality, intent alignment and domain grounding"
 id: ablation-structural-components-lower-judge-scores
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-10-10
 evidence_strength: weak
 newest_evidence: 2026
-source_checked: 2026-12-05
 sources:
   - id: hornung-2026
     resource: "https://doi.org/10.48550/arxiv.2608.07965"
@@ -21,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Ablating expert-informed structural components lowered LLM-judge scores on all dimensions, with largest drops in challenge quality, intent alignment, and domain grounding
+# Transcripts from a tutoring-agent system without its competency map and ontology constraints scored lower with an LLM judge than transcripts from the full system, most of all on challenge quality, intent alignment and domain grounding
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q1`
-> **Currency** · newest study 2026 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q1 i?` Removing the competency map and ontology-based constraints yielded lower scores on all reported LLM-judge dimensions, with the largest degradations in challenge quality, learner intent alignment, and domain grounding. [→ Hornung 2026](#hornung-2026)
+`q1 i?` The version without the competency map and ontology-based constraints scored lower on all reported LLM-judge dimensions, with the largest degradations in challenge quality, learner intent alignment, and domain grounding. [→ Hornung 2026](#hornung-2026)
 
 ## Evidence
 
@@ -38,7 +37,7 @@ Hornung, I., Marasinghe Arachchige, D., Kumarage, T., Agrawal, G., Deng, Y., Che
 
 `q1 · i?` · `design · r2`
 
-Preliminary ablation comparing the full CyberAGENTS framework (n=74 interactions) against an ablated version (n=26 interactions) without the competency map and ontology-based constraints, scored by the LLM-as-judge. Table 3 shows e.g. Challenge Quality 4.20 vs 3.46 and Domain Relevance 4.46 vs 3.77.
+Preliminary ablation comparing the full CyberAGENTS framework (n=74 interactions) against an ablated version (n=26 interactions) without the competency map and ontology-based constraints, scored by the LLM-as-judge. Table 3 shows e.g. Challenge Quality 4.20 vs 3.46 and Domain Relevance 4.46 vs 3.77. The transcripts were not paired and no significance test is reported; the authors interpret the difference descriptively.
 
 > "Compared with the full system, the ablation yields lower scores on all reported dimensions and the largest degradations appear in challenge quality, learner intent alignment, and domain grounding"
 

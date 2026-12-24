@@ -48,4 +48,4 @@ The authors' discussion-section assertion about their XR systems, offered withou
 ## Related Claims
 - [Physiological measures have limited validity for effort, especially for distinguishing data-driven from goal-driven effort](physiological-effort-measures-limited-validity.md) — reports the opposite
 - [Fluent Illusions Mislead Self Assessment](fluent-illusions-mislead-self-assessment.md) — related
-- [Emotion Labeling Improves Regulation](emotion-labeling-improves-regulation.md) — related
+- [Putting fear into words during exposure reduces later physiological fear more than reappraisal, distraction or exposure alone, but not reported fear](emotion-labeling-improves-regulation.md) — related

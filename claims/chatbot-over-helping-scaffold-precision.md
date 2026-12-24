@@ -47,7 +47,7 @@ Hyoungwook Jin, Weirui Peng, Jieun Han, Q. Vera Liao, and Xu Wang. (2026). HelpC
 
 `q2 · i?` · `causal · r2`
 
-Technical evaluation of help-response alignment (coverage and precision) of the GPT-5.4-mini chatbot used in Study 1, using a human-annotated benchmark of 201, 142, and 165 chatbot responses across tasks. Total scaffold precision was .310 versus coverage .733.
+Technical evaluation of help-response alignment (coverage and precision) of the GPT-5.4-mini chatbot used in Study 1, using an LLM classifier of chatbot responses that was checked against 201, 142 and 165 human-annotated responses. Total scaffold precision was .310 versus coverage .733.
 
 > "In particular, scaffold pre- cision was low: in approximately two-thirds of cases, the chatbot provided more scaffold types than were asked."
 
@@ -66,8 +66,8 @@ For Study 2, the chatbot was supplied with the classified knowledge component an
 
 ## Related Claims
 - [Students rarely formulated questions specifying both knowledge component and scaffold type during chatbot problem-solving](students-rarely-ask-specific-questions.md) — related
-- [Students' questions shift from broad to specific during Socratic AI tutoring, from about 10–15% specific in the first turn to all students asking specific questions by the final turn](question-specificity-rises-over-socratic-ai-dialogue.md) — related
+- [During one Socratic AI tutoring session, the share of students asking specific rather than broad questions rose from about 10–15% in the first turn to about 58% by the fourth](question-specificity-rises-over-socratic-ai-dialogue.md) — related
 - [Teachers sought to preserve student thinking and authorship by bounding chatbot answer-giving and maintaining teacher control over scope](teachers-preserve-student-thinking-bound-answer-giving.md) — a broader claim this one bears on
-- [Direct student requests for answers significantly increased the AI's provision of direct answers (26.1% vs. 12.5% baseline; r = 0.14), though the AI maintained scaffolding in most cases](student-pressure-shifts-ai-toward-answers.md) — related
+- [When K-12 students directly asked for answers, the AI gave a direct answer more often (26.1% vs. 12.5% baseline; r = 0.14), though it kept scaffolding in most cases](student-pressure-shifts-ai-toward-answers.md) — related
 - [Middle school teachers envisioned AI chatbots as adaptive instructional scaffolds providing differentiated support responsive to students' varying needs](teachers-envision-chatbots-adaptive-scaffolds-differentiated-support.md) — related
 - [Withholding direct answers frustrated some pre-service teachers, while an updated tutor with adaptive scaffolding received an overwhelmingly positive reception from approximately 95 in-service teachers](socratic-tutor-motivation-frustration-reception.md) — related

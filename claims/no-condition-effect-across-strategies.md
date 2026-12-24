@@ -46,6 +46,6 @@ MLM analysis of the between-groups PharmaSim experiment (pretest as fixed effect
 
 ## Related Claims
 - [In a two-lecture user study, linear mixed models find no statistically significant effect of GPT-generated output on student MCQ performance, with a tendency toward a group-by-attempt interaction for IVDA](no-significant-lmm-effect-of-gpt-output-on-student-scores.md) — related
-- [Problem-solving before instruction (PS-I) maintains diagnostic performance in a complex far-transfer scenario where instruction-first (I-PS) students decline](ps-i-maintains-far-transfer-diagnostic-performance.md) — related
+- [Instruction-first (I-PS) students scored lower on the hardest far-transfer client than on other clients while problem-solving-first (PS-I) students showed no such drop, but the two groups did not differ significantly on that client](ps-i-maintains-far-transfer-diagnostic-performance.md) — related
 - [Both one-model and two-model productive failure groups significantly improved weather and climate declarative knowledge, with no difference between conditions](pf-climate-declarative-knowledge-gains-no-condition-effect.md) — related
 - [Both treatment groups significantly improved climate explanatory knowledge, with no reliable condition or teacher-expertise differences](pf-climate-explanatory-knowledge-gains-spurious-interaction.md) — related

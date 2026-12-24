@@ -19,7 +19,7 @@ sources:
 # Guided Discovery
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 14 claims (9 for, 5 mixed) · 14 studies (5 quant-synthesis, 4 causal, 2 review, 2 design, 1 theoretical), `q2`–`q4` · 5 of 14 report an effect size · 10 claims rest on one study
+> **Evidence** · 14 claims (9 for, 5 mixed) · 17 studies (6 causal, 6 quant-synthesis, 2 review, 2 design, 1 theoretical), `q1`–`q4` · 7 of 17 report an effect size · 9 claims rest on one study
 
 ## Description
 Guided discovery is the element in which learners investigate, infer, or notice patterns for themselves, but with prompts, constraints, examples, or feedback that keep the exploration productive. It is useful when the goal is active sensemaking without leaving learners entirely unguided.
@@ -58,7 +58,7 @@ Guided discovery is the element in which learners investigate, infer, or notice 
 - [Minimally guided or unguided inquiry is less effective than explicit instruction, while adequately guided inquiry outperforms expository instruction (review attribution to Alfieri et al., 2011)](../claims/minimal-guidance-inquiry-inferior-explicit-instruction.md) [~W]
 - [One review reports that more teacher guidance within inquiry is associated with larger advantages over traditional instruction, though the two meta-analyses it cites differ in magnitude](../claims/teacher-guided-inquiry-larger-effects.md) [+M]
 - [High teaching guidance in concept mapping yields larger effects than low guidance, though marginal after excluding influential studies](../claims/high-teaching-guidance-larger-concept-map-effects.md) [~W]
-- [Teacher Feedback Led to Increased TU Duration by 50 Percent and Two Guidance Levels](../claims/teacher-feedback-tu-improvements.md) [+W]
+- [Teachers' feedback from piloting a high school AI curriculum led its designers to lengthen the teaching units by about 50 percent and add two levels of student guidance](../claims/teacher-feedback-tu-improvements.md) [+W]
 - [Desktop VR showed no significant declarative-knowledge advantage over traditional instruction after unguided exploration (d = 0.24), and a marginal, non-significant one after scaffolded guidance (d = 0.63, p = .06)](../claims/desktop-vr-scaffolded-guidance-declarative-knowledge-statics.md) [+W]
 - [GeoGebra instruction with guided discovery worksheets produced significantly higher quadratic functions achievement than textbook-based instruction in a randomized pretest-posttest experiment](../claims/geogebra-guided-discovery-quadratic-achievement-gain.md) [+M] — attached 2026-11-02 from Filiz Tuba Dikkartin Övez (2018), which proposed "GeoGebra guided discovery worksheet sequence for quadratic functions"; tests this page's relationship.
 

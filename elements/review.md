@@ -13,7 +13,7 @@ generated:
 # Review
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 7 claims (4 for, 3 mixed) · 10 studies (3 quant-synthesis, 3 associational, 2 causal, 1 review, 1 theoretical), `q2`–`q4` · 2 of 10 report an effect size · 4 claims rest on one study
+> **Evidence** · 7 claims (4 for, 3 mixed) · 13 studies (4 causal, 4 quant-synthesis, 3 associational, 1 review, 1 theoretical), `q2`–`q4` · 3 of 13 report an effect size · 3 claims rest on one study
 
 ## Description
 Review places learners in the role of evaluator: they examine their own or peers' work against criteria before a final version is produced. The act of judging work — identifying strengths, diagnosing weaknesses, and articulating improvements — converts evaluation from an instructor-only function into a learning activity in its own right.
@@ -59,7 +59,7 @@ Review supports learning because evaluating work requires comparing it against a
 
 ## The evidence by question
 - *Should learners assess each other's work, and does it need a rubric or script?* [Peer assessment improves academic performance by a small average amount relative to no assessment or to teacher assessment](../claims/peer-assessment-improves-performance.md) [+M]
-- *How accurately do learners judge work, and what does the accuracy of their judgments depend on?* [In two secondary-school writing studies, peer reviewers' own performance predicted how helpful their feedback was but not how accurately it identified problems](../claims/peer-feedback-accuracy-depends-on-expertise.md) [~M]
+- *How accurately do learners judge work, and what does the accuracy of their judgments depend on?* [In one secondary-school study, peer reviewers' own writing performance predicted how helpful their feedback was but not how accurately it identified problems; in another, peer ratings were about as reliable in lower- as in higher-performing schools](../claims/peer-feedback-accuracy-depends-on-expertise.md) [~M]
 
 ## Related Elements
 - Peer Review — the social form of review; peers exchange work and apply criteria to each other's drafts

@@ -38,7 +38,7 @@ For instructors devoting more time to orbital dynamics, the article lists advanc
 
 ## Claims
 
-- [Students completing the KSP Mün-landing project express satisfaction, frustration at physics restrictions, and demonstrate deep understanding of their orbital maneuvers in reflections](../claims/ksp-project-student-reflections.md) [+W]
+- [An astronomy instructor reports that students' reflections on a Kerbal Space Program Mün-landing project showed satisfaction, frustration at the restrictions of physics, and a deep understanding of their orbital maneuvers](../claims/ksp-project-student-reflections.md) [+W]
 - [KSP lets students see orbital mechanics happen in real time, experiment with complex missions independently, and learn from mistakes in a low-stakes environment](../claims/ksp-real-time-sandbox-conclusion.md) [+W]
 - [Playing in KSP's accurate orbital sandbox enables intuitive, real-time discovery of Kepler's laws with more direct control than traditional applets](../claims/ksp-sandbox-intuitive-kepler-discovery.md) [+W]
 

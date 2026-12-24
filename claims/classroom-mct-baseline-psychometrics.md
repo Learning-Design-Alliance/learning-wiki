@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Classroom multiple-choice tests average 62 items with a mean test score of 65% and a length-adjusted reliability of 0.77, establishing a baseline for as-deployed classroom MCT psychometrics."
-description: "Classroom multiple-choice tests average 62 items with a mean test score of 65% and a length-adjusted reliability of 0.77, establishing a baseline for as-deployed classroom MCT psychometrics."
+title: "At one Canadian university, 182 classroom multiple-choice tests averaged 62 items, a mean score of 65% and a reliability of 0.77 when adjusted to 50 items"
+description: "At one Canadian university, 182 classroom multiple-choice tests averaged 62 items, a mean score of 65% and a reliability of 0.77 when adjusted to 50 items"
 id: classroom-mct-baseline-psychometrics
 status: review
 generated:
@@ -37,7 +37,7 @@ sources:
     rigour: 2
 ---
 
-# Classroom multiple-choice tests average 62 items with a mean test score of 65% and a length-adjusted reliability of 0.77, establishing a baseline for as-deployed classroom MCT psychometrics.
+# At one Canadian university, 182 classroom multiple-choice tests averaged 62 items, a mean score of 65% and a reliability of 0.77 when adjusted to 50 items
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · associational `r2` · `q2`
@@ -46,7 +46,7 @@ sources:
 ## Subclaims
 `q2 i?` The mean number of items per test is 62 ± 22, with a range from 17 to 106 items across 182 classroom tests. [→ Slepkov 2021](#slepkov-2021)
 `q2 i?` The mean test score is 65% ± 8%, with a range from 42% to 89% across 182 classroom tests. [→ Slepkov 2021 (2)](#slepkov-2021-2)
-`q2 i?` The mean length-adjusted reliability is 0.77 ± 0.12, spanning values from 0.20 to 0.92. [→ Slepkov 2021 (3)](#slepkov-2021-3)
+`q2 i?` The mean reliability, adjusted to a 50-item test, is 0.77 ± 0.12, spanning values from 0.20 to 0.92. [→ Slepkov 2021 (3)](#slepkov-2021-3)
 
 ## Evidence
 
@@ -81,7 +81,7 @@ Length-adjusted Cronbach's alpha (normalized to 50 items via the Spearman-Brown 
 > "When adjusted to a normalized length of 50 items, the mean reliability value observed is 〈𝛼/+〉 = 0.77 ± 0.12, and spans values from 0.20 to 0.92."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 1 gives the mean number of items as 62 ± 26; the text gives 62 ± 22.
 
 ## Related Claims
 - [CCMI Cronbach's alpha of 0.77 falls just below the 0.80 low-stakes cutoff, but is argued to underestimate true internal consistency](ccmi-cronbach-alpha-internal-consistency.md) — related

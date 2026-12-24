@@ -17,7 +17,7 @@ sources:
 # Design adaptive LLM tutors that detect help-seeking situation and state and select response strategies accordingly
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 8 claims (8 for) · 3 studies (3 associational), `q2` · 0 of 3 report an effect size · 8 claims rest on one study
+> **Evidence** · 8 claims (8 for) · 4 studies (4 associational), `q2` · 0 of 4 report an effect size · 7 claims rest on one study
 
 ## Description
 The article's forward-looking recommendation is to move beyond a single global tutoring style: tutors should "detect student help-seeking situations and state in real time and select response strategies accordingly". Because the same response pattern was followed by different outcomes depending on cognitive, affective, and task demands, response selection should be conditioned on the student's context, for example favoring stepwise guidance under high cognitive load and avoiding direct answers in high-confusion debugging.

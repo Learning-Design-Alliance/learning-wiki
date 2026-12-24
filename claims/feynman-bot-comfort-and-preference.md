@@ -46,7 +46,7 @@ Five-item Likert self-efficacy survey given only to the Feynman Bot Learners gro
 
 
 ## Related Claims
-- [Self-regulated learners who discussed lecture material with the Feynman Bot achieved higher mean learning gains than passive learners studying the same material for the same time](feynman-bot-higher-learning-gain.md) — related
+- [In a small trial with 14 working adults, those who discussed lectures with the Feynman Bot had a higher mean learning gain than passive learners, with no significance test reported](feynman-bot-higher-learning-gain.md) — related
 - [Learning gains were more consistent (lower standard deviation) among Feynman Bot learners than passive learners, including a negative gain in the control group](feynman-bot-consistent-gains.md) — related
 - [Feynman Bot learners elaborated open-ended answers with scenario or case-study evidence, while every passive learner gave short answers without explanations](feynman-bot-open-ended-elaboration.md) — related
 - [Participants preferred typing over speech as input modality when conversing with the Feynman Bot, contrary to the authors' hypothesis](feynman-bot-typing-preference.md) — related

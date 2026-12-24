@@ -45,5 +45,5 @@ Descriptive analysis of a reliable (Cronbach's alpha = .778) nine-item helpfulne
 
 
 ## Related Claims
-- [Embedded questions focused on recognizing feelings and appearing at the end of videos were ranked significantly less helpful](non-focalised-feelings-questions-ranked-lower.md) — related
+- [Test-takers rated an embedded question about feelings, shown at the end of the video, less helpful than two questions synchronized with the relevant scene](non-focalised-feelings-questions-ranked-lower.md) — related
 - [Embedded questions in video as synchronized subtitles do not affect SFL audiovisual comprehension test performance](embedded-subtitled-questions-no-test-performance-effect.md) — related

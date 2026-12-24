@@ -46,7 +46,7 @@ Qualitative interview study of 16 lecturers; the article reports that "only two 
 
 
 ## Related Claims
-- [Group work, the most common physically activating method, often produces only minimal movement](group-work-minimal-physical-activation.md) — related
+- [Lecturers say group work, the physically activating method they mention most, often leads to hardly any movement](group-work-minimal-physical-activation.md) — related
 - [University lecturers are largely unfamiliar with and rarely use physically activating teaching methods and measures](lecturers-unfamiliar-with-physically-activating-strategies.md) — a broader claim this one bears on
 - [Lecturers perceive students as reluctant to move during courses, whether from general unwillingness or a habituated sitting habit](students-perceived-unwillingness-to-move.md) — related
 - [University students walk or stand more in classes with movement breaks or sit-stand desks than in classes without them](cmb-increases-class-physical-activity.md) — related

@@ -47,4 +47,4 @@ Program-design observation from the authors' 13 years running NITARP, stated in 
 ## Related Claims
 - [Teamwork and collaboration emerge as a powerful, previously unanticipated outcome of the NITARP research experience](nitarp-teamwork-powerful-motivator.md) — related
 - [Lack of regular, open communication is the most common reason NITARP teams break](nitarp-team-break-communication.md) — related
-- [The stepwise ramp let critical team skills be taught and reinforced in a manageable way, with leadership skills easier in smaller team structures before commanding larger teams in later cycles.](stepwise-complexity-eases-leadership-skill-teaching.md) — related
+- [The authors of a stepwise trauma simulation programme judged that leadership skills were easier to teach in small teams first, before learners commanded larger teams in later cycles](stepwise-complexity-eases-leadership-skill-teaching.md) — related

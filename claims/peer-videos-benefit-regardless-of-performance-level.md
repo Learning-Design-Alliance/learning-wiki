@@ -46,6 +46,6 @@ Thematic interview analysis; students realised mistakes were not unique to thems
 
 ## Related Claims
 - [The outside perspective of video-assisted debriefing helped participants observe teammates and see how individual actions related to team performance, though most participants focused mainly on themselves](vad-outside-view-observational-learning.md) — related
-- [Peer review helped students notice their own mistakes through reviewing others' work](peer-review-reveals-own-mistakes.md) — related
+- [One student reported that reviewing other groups' work showed how groups miss mistakes in their own work that they notice in others'](peer-review-reveals-own-mistakes.md) — related
 - [Participants performed equally well regardless of whether demonstrators were described as high or low in ability, failing to replicate a prior performance advantage](no-performance-benefit-described-demonstrator-ability.md) — related
 - [Reinforcement learning modeling revealed avoidance of choices made by demonstrators described as Worst, with description affecting copying rather than observational outcome learning](rl-avoidance-of-worst-demonstrators.md) — related

@@ -38,7 +38,7 @@ The article recommends incorporating task completion time into proficiency-based
 
 ## Claims
 
-- [Expert-derived time- and score-based training benchmarks discriminate between novice learners and expert surgeons on all six FRS VR tasks](../claims/frs-vr-benchmarks-discriminate-novice-expert.md) [+W]
+- [Novices' first attempts fell short of expert-derived time and score benchmarks on all six FRS VR tasks, although scores overlapped on some tasks](../claims/frs-vr-benchmarks-discriminate-novice-expert.md) [+W]
 - [Novice first-attempt total scores were significantly lower than expert median scores on all six FRS VR tasks](../claims/frs-vr-novice-scores-lower-than-experts.md) [+W]
 - [Novice first-attempt completion times were significantly longer than expert times on all six FRS VR tasks](../claims/frs-vr-novice-times-longer-than-experts.md) [+W]
 

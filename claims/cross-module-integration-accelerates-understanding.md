@@ -45,6 +45,6 @@ Integration-test evaluation drawing on student and staff reflections and the IOP
 
 
 ## Related Claims
-- [A substantial fraction of students reported increased interest in physics and ability to connect physics to their life science majors and careers](life-science-examples-increase-interest-and-relevance.md) — related
+- [After a physics course built around life science examples, 9 of 15 interviewed students could give specific, physically correct examples linking physics to their interests](life-science-examples-increase-interest-and-relevance.md) — related
 - [Designing a physics course for life-science majors shifted content selection away from mathematically derivable canonical topics and toward phenomenologically introduced topics such as diffusion.](physics-content-selection-for-life-sciences.md) — related
 - [The redesigned programme was fully validated by IOP accreditation in 2023, with the panel highlighting the redesign as good practice](iop-accreditation-validated-redesign.md) — related

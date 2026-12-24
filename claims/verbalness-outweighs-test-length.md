@@ -71,7 +71,7 @@ Regression and partial-correlation analysis of test length (minutes) and rated v
 
 - [With verbalness equal, longer tests correlate more highly with achievement, with a partial correlation of 0.21 for time](test-length-predicts-achievement.md) — related
 - [Non-verbal test materials add little to predicting achievement beyond verbal tests and mental age](non-verbal-tests-add-little.md) — related
-- [Adding the verbal group test to Stanford MA raises the multiple correlation with achievement from 0.54 to 0.605](group-test-adds-to-stanford-ma-prediction.md) — related
+- [Adding a verbal group test to Stanford mental age raises the multiple correlation with achievement from 0.54 to 0.605 in grades IV to VI](group-test-adds-to-stanford-ma-prediction.md) — related
 - [The more verbal the test material, the higher its correlation with school achievement, with a partial correlation of 0.69 for verbalness alone](verbalness-predicts-school-achievement.md) — related
 - [The wholly non-verbal Myers test shows low inter-correlations with verbal tests and low achievement correlations in grades IV-VIII](myers-nonverbal-test-low-achievement-correlations.md) — related
 - [More verbal intelligence-test material yields higher correlations with mental age and with verbal school subjects in grades IV-VIII](verbalness-raises-correlation-with-achievement.md) — related

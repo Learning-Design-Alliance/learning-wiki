@@ -12,8 +12,8 @@ newest_evidence: 2012
 recheck_by: 2015
 sources:
   - id: morris-marie-c-2012
-    resource: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3427596/"
-    title: "Morris Marie C., Gallagher Tom K., Ridgway Paul F. (2012). Tools used to assess medical students competence in procedural skills at the end of a primary medical degree: a systematic review. Medical Education Online. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3427596/"
+    resource: "https://doi.org/10.3402/meo.v17i0.18398"
+    title: "Morris Marie C., Gallagher Tom K., Ridgway Paul F. (2012). Tools used to assess medical students competence in procedural skills at the end of a primary medical degree: a systematic review. Medical Education Online. https://doi.org/10.3402/meo.v17i0.18398"
     author: Morris Marie C., Gallagher Tom K., Ridgway Paul F.
     q: 3
     i: "?"
@@ -34,7 +34,7 @@ sources:
 
 ### Morris Marie C. 2012
 
-Morris Marie C., Gallagher Tom K., Ridgway Paul F. (2012). Tools used to assess medical students competence in procedural skills at the end of a primary medical degree: a systematic review. Medical Education Online. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3427596/
+Morris Marie C., Gallagher Tom K., Ridgway Paul F. (2012). Tools used to assess medical students competence in procedural skills at the end of a primary medical degree: a systematic review. Medical Education Online. https://doi.org/10.3402/meo.v17i0.18398
 
 `q3 · i?` · `review · r2`
 
@@ -43,7 +43,7 @@ Systematic review synthesis across the 12 tools. The review states that "Constru
 > "Construct validity was not established in any of the checklists or global assessment tools utilised in the pre-practice setting, yet Reznick (19) reports the importance of ensuring construct validity of a tool in surgical skills assessment where there is an expectation of increasing levels of competence with increasing years of training to identify and instigate remediation of students at the earliest opportunity."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The review counts its material inconsistently: 11 studies and 12 tools in the abstract, seven studies in its summary table and eight tools in the practice points.
 
 ## Related Claims
 - [Most identified assessment tools demonstrate construct or concurrent validity, but predictive validity is absent across tool categories](construct-validity-common-predictive-absent.md) — reports the opposite

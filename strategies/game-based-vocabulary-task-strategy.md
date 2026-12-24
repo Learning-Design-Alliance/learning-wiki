@@ -39,7 +39,7 @@ The article recommends an implicit, task-based approach to vocabulary teaching c
 
 ## Claims
 
-- [Game-based vocabulary tasks improve young elementary-level EFL learners' vocabulary achievement compared with traditional instruction](../claims/game-based-tasks-improve-young-learner-vocabulary-achievement.md) [+W]
+- [Young elementary-level EFL learners who practised new words with games scored higher on a vocabulary post-test than a comparison group taught without games](../claims/game-based-tasks-improve-young-learner-vocabulary-achievement.md) [+W]
 - [No significant difference in vocabulary achievement between male and female young learners learning vocabulary through games](../claims/no-gender-difference-game-based-vocabulary-learning.md) [+W]
 
 ## Related Strategies

@@ -47,5 +47,5 @@ Fluency outcome assessed in the intervention group of the pragmatic RCT. The art
 ## Related Claims
 - [SAFMEDS plus usual teaching produces significantly greater ECG interpretation accuracy than usual teaching alone in final-year medical students](safmeds-improves-ecg-interpretation-accuracy.md) — related
 - [A pilot study of SAFMEDS for ECG interpretation found percentage-correct scores rose from baseline to post-test in one uncontrolled pre-post study (Cohen's d = 2.05)](safmeds-pilot-large-effect-ecg.md) — related
-- [Repeated 5-minute reversed-classroom workshops produced significantly greater ECG interpretation score gains than a single 2-hour lecture course over 5 weeks](reversed-classroom-workshops-beat-lecture-ecg.md) — related
+- [Students at a hospital using repeated 5-minute reversed-classroom ECG workshops gained more in ECG interpretation scores over 5 weeks than students at two hospitals giving a single 2-hour lecture course](reversed-classroom-workshops-beat-lecture-ecg.md) — related
 - [Participants who achieved fluency completed more SAFMEDS trials on average than those who did not, suggesting trial volume relates to criterion attainment](trial-volume-relates-to-fluency-attainment.md) — related

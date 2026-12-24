@@ -45,5 +45,5 @@ Demonstration paper (type d/e): the author works through three experiments from 
 
 
 ## Related Claims
-- [Manual graph production is time-consuming, error-prone, and does not significantly contribute to understanding the studied problem](manual-graphing-time-consuming-error-prone.md) — related
+- [One physics laboratory instructor argues that when a graph is meant for data analysis, plotting it by hand is slow and error-prone and adds little to understanding, so the time is better spent discussing its meaning](manual-graphing-time-consuming-error-prone.md) — related
 - [Spreadsheets are harder to debug than comparable programs and lead less skilled users toward chartjunk](spreadsheet-drawbacks-debugging-chartjunk.md) — related

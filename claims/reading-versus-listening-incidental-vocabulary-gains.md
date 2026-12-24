@@ -74,7 +74,7 @@ This meta-analysis (open-access full text read) pooled 24 studies of second-lang
 | [Webb et al. 2023](https://doi.org/10.1017/s0261444822000507) | q3 · quant-synthesis · r3 | i3 · large effect, g = 1.14 on first posttests | this claim |
 | [de Vos 2018](https://doi.org/10.1111/lang.12296) | q3 · quant-synthesis · r3 | i3 | [Meaning-focused exposure to spoken L2 input yields large vocabulary gains (g = 1.05) in in](spoken-input-incidental-l2-word-learning-large-gains.md) (supports) |
 | [Adesope 2012](https://doi.org/10.1037/a0026147) | q3 · quant-synthesis · r3 | i1 | [Spoken–written presentations do not outperform written-only presentations but do outperfor](spoken-written-beats-spoken-only-not-written-only.md) (qualifies) |
-| Salarvand 2022 | q2 · review · r1 | i? | [Repeated listening improves oral reading fluency in second-grade students, with Listening ](repeated-listening-improves-oral-reading-fluency.md) (qualifies) |
+| Salarvand 2022 | q2 · review · r1 | i? | [In one seven-week study of 75 second graders, the Listening Only group gained more in oral reading fluency than the Reading Only and Reading While Listening groups](repeated-listening-improves-oral-reading-fluency.md) (qualifies) |
 <!-- synthesis:end -->
 
 ## Discussion
@@ -90,8 +90,8 @@ This meta-analysis (open-access full text read) pooled 24 studies of second-lang
 - [Intentional vocabulary learning yields higher, faster gains and better retention than incidental learning through reading](intentional-beats-incidental-vocabulary-gains.md) — related
 - [Incidental vocabulary exposure produces reliable learning, but learners pick up only a small share of the unknown words they meet](incidental-vocabulary-exposure-limited.md) — related
 - [L2 proficiency positively predicts L2 incidental vocabulary acquisition through reading](l2-proficiency-predicts-incidental-vocabulary-acquisition.md) — related
-- [ESL students using a spaced L2 vocabulary acquisition strategy with monthly incidental listening outperformed comparison students on the End-of-Experiment test](svas-spaced-listening-outperforms-comparison-end-of-experiment.md) — related
-- [Incidental vocabulary acquisition through comprehensible input is more powerful than intentional vocabulary learning](incidental-vocabulary-acquisition-more-powerful-than-intentional.md) — related
+- [ESL students who replayed audio vocabulary lessons once a month scored higher on an end-of-experiment vocabulary test than students who rarely met the words again](svas-spaced-listening-outperforms-comparison-end-of-experiment.md) — related
+- [One narrative review argues that vocabulary picked up from comprehensible input is learned more efficiently and lasts better than words studied intentionally, although studies it cites found larger gains from intentional study](incidental-vocabulary-acquisition-more-powerful-than-intentional.md) — related
 - [Meaning-focused exposure to spoken L2 input yields large vocabulary gains (g = 1.05) in incidental word learning](spoken-input-incidental-l2-word-learning-large-gains.md) — related
 - [L2 learners pick up vocabulary incidentally from meaning-focused input, with reading the most-studied mode and listening yielding similar proportions of words learned](incidental-vocabulary-learning-through-reading-for-meaning.md) — possibly the same claim (merge candidate)
 - [Second-semester French learners who received four weeks of daily audiovisual-media listening activities scored 14.18% higher than the control group on an immediate listening posttest, a medium-to-large effect (d = −0.68) that did not reach statistical significance](audiovisual-listening-instruction-immediate-posttest-advantage.md) — related

@@ -12,8 +12,8 @@ newest_evidence: 2022
 sources:
   - id: sailer-2022
     resource: "https://doi.org/10.1016/j.learninstruc.2022.101620"
-    title: "Sailer, Michael; Bauer, Elisabeth; Hofmann, Riikka; Kiesewetter, Jan; Glas, Julia. (2022). Adaptive Feedback from Artificial Neural Networks Facilitates Pre-Service Teachers' Diagnostic Reasoning in Simulation-based Learning. Learning and Instruction. https://doi.org/10.1016/j.learninstruc.2022.101620"
-    author: Sailer, Michael; Bauer, Elisabeth; Hofmann, Riikka; Kiesewetter, Jan; Glas, Julia
+    title: "Sailer, Michael; Bauer, Elisabeth; Hofmann, Riikka; Kiesewetter, Jan; Glas, Julia; Gurevych, Iryna; Fischer, Frank. (2022). Adaptive Feedback from Artificial Neural Networks Facilitates Pre-Service Teachers' Diagnostic Reasoning in Simulation-based Learning. Learning and Instruction. https://doi.org/10.1016/j.learninstruc.2022.101620"
+    author: Sailer, Michael; Bauer, Elisabeth; Hofmann, Riikka; Kiesewetter, Jan; Glas, Julia; Gurevych, Iryna; Fischer, Frank
     q: 3
     i: "?"
     kind: causal
@@ -33,7 +33,7 @@ sources:
 
 ### Sailer 2022
 
-Sailer, Michael; Bauer, Elisabeth; Hofmann, Riikka; Kiesewetter, Jan; Glas, Julia. (2022). Adaptive Feedback from Artificial Neural Networks Facilitates Pre-Service Teachers' Diagnostic Reasoning in Simulation-based Learning. Learning and Instruction. https://doi.org/10.1016/j.learninstruc.2022.101620
+Sailer, Michael; Bauer, Elisabeth; Hofmann, Riikka; Kiesewetter, Jan; Glas, Julia; Gurevych, Iryna; Fischer, Frank. (2022). Adaptive Feedback from Artificial Neural Networks Facilitates Pre-Service Teachers' Diagnostic Reasoning in Simulation-based Learning. Learning and Instruction. https://doi.org/10.1016/j.learninstruc.2022.101620
 
 `q3 · i?` · `causal · r?`
 
@@ -46,7 +46,7 @@ Within the N = 178 experiment, which manipulated whether learners worked individ
 
 ## Related Claims
 - [Automatic adaptive feedback based on artificial neural networks facilitates pre-service teachers' quality of justifications in written assignments in simulation-based learning](adaptive-feedback-improves-diagnosis-justification.md) — related
-- [Collaboration format (individual vs. dyad) was experimentally manipulated alongside feedback format in simulation-based teacher learning](individual-versus-dyad-simulation-collaboration.md) — related
+- [Pre-service teachers who worked in dyads with static expert-solution feedback diagnosed less accurately than those working alone or in dyads with adaptive feedback](individual-versus-dyad-simulation-collaboration.md) — related
 - [Collaborative learning is beneficial or detrimental depending on individual and situational factors](collaborative-learning-conditionally-beneficial.md) — a broader claim this one bears on
 - [Adaptive feedback does not improve pre-service teachers' diagnostic accuracy in simulation-based learning](ann-adaptive-feedback-no-diagnostic-accuracy-effect.md) — related
 - [Collaboration facilitates learning only under specific knowledge and experience conditions; with advanced learners it can be detrimental via the expertise reversal effect](collaboration-beneficial-conditions-expertise-reversal.md) — a broader claim this one bears on

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "High internal behavioral engagement without classroom talk does not guarantee achievement: the diligent profile ranked fourth"
-description: "High internal behavioral engagement without classroom talk does not guarantee achievement: the diligent profile ranked fourth"
+title: "Students with high internal engagement but little classroom talk ranked fourth of five participation profiles in reading literacy, though their scores did not differ significantly from the other profiles"
+description: "Students with high internal engagement but little classroom talk ranked fourth of five participation profiles in reading literacy, though their scores did not differ significantly from the other profiles"
 id: engagement-without-talk-no-guarantee
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# High internal behavioral engagement without classroom talk does not guarantee achievement: the diligent profile ranked fourth
+# Students with high internal engagement but little classroom talk ranked fourth of five participation profiles in reading literacy, though their scores did not differ significantly from the other profiles
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q2`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Diligent students (high engagement, low talk) placed fourth of five profiles in reading literacy, indicating internal engagement unaccompanied by talk does not guarantee high achievement. [→ Sedova 2023](#sedova-2023)
+`q2 i?` Diligent students (high engagement, low talk) placed fourth of five profiles in reading literacy, which the authors read as a sign that engagement without talk does not guarantee high achievement; the only significant difference was between the eager and disconnected profiles. [→ Sedova 2023](#sedova-2023)
 
 ## Evidence
 

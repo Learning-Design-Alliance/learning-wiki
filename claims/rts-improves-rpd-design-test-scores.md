@@ -47,5 +47,5 @@ Randomized comparison of 26 newly enrolled stomatology master's students (13 per
 ## Related Claims
 - [RTS-trained students completed the RPD drawing test significantly faster than controls, with no significant difference in theoretical test completion time](rts-reduces-drawing-test-time.md) — related
 - [CCS training produces higher theoretical examination scores than traditional didactic training across all four classes of non-dentistry medical undergraduates](ccs-higher-theoretical-exam-scores-stomatology.md) — related
-- [Repeated practice in a case-based VR suture simulation significantly improved stomatology undergraduates' item and total scores from formative to final test](vr-facial-wound-suture-score-improvement.md) — related
+- [Stomatology undergraduates' scores in a case-based VR facial wound suture simulation rose from formative to final test over five days of daily practice, in a study with no comparison group](vr-facial-wound-suture-score-improvement.md) — related
 - [VR-based acupuncture training was associated with higher theoretical knowledge posttest scores than conventional instruction](vr-acupuncture-higher-theoretical-knowledge.md) — related

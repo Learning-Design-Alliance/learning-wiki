@@ -17,7 +17,7 @@ sources:
 # DAAT structured ETI education programme: supervised-intubation competency threshold, theatre placements, video laryngoscopy case-review debriefs, and cadaveric training
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The Devon Air Ambulance Trust programme is a bundle of educational and organisational interventions listed in Table 1 across 2018–2024. CCPs "require 60 supervised intubations before being deemed competent, of which at least 25 must be undertaken in a controlled setting", with an ongoing airway management logbook. Theatre placements expanded to a designated three-week placement, video laryngoscope attempts were recorded in a database and reviewed in formal team sessions, and cadaveric surgical skills training was delivered twice. CCPs are also trained to use '30-second drills' to optimise laryngoscopy views after a failed attempt.
@@ -40,7 +40,7 @@ The Devon Air Ambulance Trust programme is a bundle of educational and organisat
 - optimising laryngoscopy view after an unsuccessful attempt
 
 ### Claims
-- [Ccp Eti Two Attempt Success Improved After Education Programme](../claims/ccp-eti-two-attempt-success-improved-after-education-programme.md) [+M]
+- [Ccp Eti Two Attempt Success Improved After Education Programme](../claims/ccp-eti-two-attempt-success-improved-after-education-programme.md) [+W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

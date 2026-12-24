@@ -41,7 +41,7 @@ The article names competency bias as "the inherent tendency of preference-tuned 
 - [Human evaluators rate the framework's simulated solutions higher than the second-best setting across all model settings](../claims/human-evaluation-prefers-prototype-refine-simulations.md) [+W]
 - [Beam search-based self-refinement improves simulated solution alignment with predicted student behavior](../claims/beam-search-self-refinement-improves-solution-simulation.md) [~W]
 - [GRPO training shifts profiles from broad summaries toward diagnostic, behaviorally grounded representations that better support simulation](../claims/grpo-refines-profiles-toward-diagnostic-representations.md) [~W]
-- [The competence paradox: broadly capable LLMs cannot genuinely unknow expert knowledge when simulating novices](../claims/competence-paradox-llm-student-simulation.md) [+W]
+- [The authors argue that broadly capable LLMs cannot genuinely unknow expert knowledge when simulating novices (the competence paradox)](../claims/competence-paradox-llm-student-simulation.md) [+W]
 - [LLM-generated errors received significantly higher plausibility ratings than authentic student errors, explained by a narrower, cleaner error-type distribution](../claims/llm-errors-score-higher-plausibility-than-authentic-student-errors.md) [~W]
 - [Off-the-shelf LLMs are systematically misaligned with human item-difficulty judgments and struggle to simulate lower-proficiency states](../claims/off-the-shelf-llms-misaligned-human-difficulty-judgments.md) [+W]
 - [High self-consistency between a simulator's reasoning and its own generated code does not imply alignment with real student reasoning or behavior](../claims/self-consistency-does-not-imply-student-alignment.md) [~W]

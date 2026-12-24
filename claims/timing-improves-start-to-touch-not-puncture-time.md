@@ -48,7 +48,7 @@ Video-verified timing of each US-FNA trial for 15 residents over three training 
 - [Tutor-rated OSAUS scores improved significantly for image recognition and both in-plane and out-of-plane US-FNA after model training](osaus-scores-improve-after-liver-model-training.md) — related
 - [Both educational groups had significantly lower exercise time and probe movement distance in later than in earlier simulator exercises, in within-group pre-post comparisons](simulator-training-efficiency-gains-both-groups.md) — related
 - [Clinical diagnostic yield of participants' US-FNA rose from 71% to 85% after training](diagnostic-yield-71-to-85-after-training.md) — related
-- [Checklist scores correlated positively with GRS but not with total procedure time](checklist-grs-correlation-afio.md) — related
+- [After an awake fiberoptic intubation course, global ratings rose but checklist scores did not, although the two measures were positively correlated](checklist-grs-correlation-afio.md) — related
 - [Procedure duration and number of successful punctures are similar between standard- and reversed-orientation groups in both attempts](reversed-screen-time-and-success-similar.md) — related
 - [Productive failure plus debriefing training improves one-time PICC puncture success rate; complication reductions are not consistently significant](productive-failure-debriefing-puncture-success-complications.md) — related
 - [Puncture accuracy improved for needle tip distance but not for needle shaft distance after training with the modular system](needle-tip-accuracy-improved-shaft-not.md) — related

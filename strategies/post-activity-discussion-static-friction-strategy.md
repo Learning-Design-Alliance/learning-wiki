@@ -39,7 +39,7 @@ The article recommends that after students complete the analogical reasoning qui
 
 ## Claims
 
-- [Scaffolding supports for analogical problem solving help calculus-based introductory physics students solve a static friction problem correctly](../claims/analogical-scaffolding-improves-friction-problem-solving.md) [+W]
+- [Introductory physics students given a solved analogous problem with guiding questions used Newton's second law correctly on a static friction problem more often than classmates who worked without support](../claims/analogical-scaffolding-improves-friction-problem-solving.md) [+W]
 - [Providing the solved problem only after students attempt the quiz problem on their own was the most beneficial scaffolding in both course types](../claims/solved-example-after-self-attempt-most-beneficial.md) [+W]
 - [The qualitative-prediction-and-consistency-check scaffold worked as intended for some students but not all](../claims/prediction-consistency-check-partial-success.md) [~W]
 - [Only intervention 1 in the algebra-based course produced a statistically significant decrease in students using the fs = μsN misconception](../claims/misconception-decrease-significant-only-algebra-intervention1.md) [~W]

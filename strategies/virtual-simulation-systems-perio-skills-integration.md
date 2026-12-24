@@ -17,7 +17,7 @@ sources:
 # Introduce virtual simulation systems in Periodontics to support integration of theoretical and practical skills
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (1 for, 2 against) · 3 studies (1 review, 1 associational, 1 theoretical), `q1`–`q2` · 0 of 3 report an effect size · 3 claims rest on one study
+> **Evidence** · 3 claims (1 for, 2 against) · 3 studies (1 review, 1 associational, 1 theoretical), `q1`–`q3` · 0 of 3 report an effect size · 3 claims rest on one study
 
 ## Description
 In the discussion, the authors propose that "the acquisition of technical skills on simulated teeth in Perio may benefit from the introduction of virtual simulation systems, which could assist students in integrating theoretical and practical skills". They suggest this could enable a smoother transition from pre‐clinical training to clinical practice and potentially enhance clinical performance, offered as an interpretation of the null simulation–clinic correlation found in Periodontics.

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Qualitative interviews with 23 students support the survey results, indicating the digital tutor supported students' learning processes"
-description: "Qualitative interviews with 23 students support the survey results, indicating the digital tutor supported students' learning processes"
+title: "In 23 interviews, students generally said the digital tutor supported their learning"
+description: "In 23 interviews, students generally said the digital tutor supported their learning"
 id: qualitative-interviews-support-learning-support
 status: review
 generated:
@@ -28,14 +28,14 @@ sources:
     rigour: 2
 ---
 
-# Qualitative interviews with 23 students support the survey results, indicating the digital tutor supported students' learning processes
+# In 23 interviews, students generally said the digital tutor supported their learning
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · design `r2` · `q2`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` In 23 face-to-face qualitative interviews, students stated the digital tutor supported their learning, particularly highlighting the formative assessments, asking for specific terms, and 24-hour availability. [→ Sebastian Hobert 2023](#sebastian-hobert-2023)
+`q2 i?` In 23 face-to-face qualitative interviews, students stated the digital tutor supported their learning, particularly highlighting the formative assessments, asking for specific terms, and 24-hour availability; some were more sceptical and a few had hardly used it. [→ Sebastian Hobert 2023](#sebastian-hobert-2023)
 `q2 i?` Students evaluated the audience response functionality as useful because it let them give lecturers and teaching assistants instant feedback during lectures and tutorials. [→ Sebastian Hobert 2023 (2)](#sebastian-hobert-2023-2)
 
 ## Evidence
@@ -46,7 +46,7 @@ Sebastian Hobert, Florian Berens. (2023). Developing a digital tutor as an inter
 
 `q2 · i?` · `design · r2`
 
-Qualitative interview study with 23 students, conducted face-to-face, recorded, transcribed, coded, and translated. Students reported the tutor "supports my learning, as the digital tutor offers me good guidance" and highlighted practicing exercises and looking up specific terms.
+Qualitative interview study with 23 students, conducted face-to-face, recorded, transcribed, coded, and translated. Students reported the tutor "supports my learning, as the digital tutor offers me good guidance" and highlighted practicing exercises and looking up specific terms. These are students' own reports; learning was not tested in the interviews.
 
 > "Overall, the qualitative interviews with the students support the quantitative results. Students stated, for instance, that the digital tutor "supports my learning, as the digital tutor offers me good guidance"  (Studentfinal23)"
 

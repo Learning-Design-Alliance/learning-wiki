@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Experimental group achieved superior theoretical and practical assessment scores compared to control group
-description: Experimental group achieved superior theoretical and practical assessment scores compared to control group
+title: "Surgical trainees taught with a flipped classroom plus BOPPPS earned higher theoretical and practical grades than an earlier cohort given traditional rotation training"
+description: "Surgical trainees taught with a flipped classroom plus BOPPPS earned higher theoretical and practical grades than an earlier cohort given traditional rotation training"
 id: flipped-boppps-superior-final-assessment-scores
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 1
 ---
 
-# Experimental group achieved superior theoretical and practical assessment scores compared to control group
+# Surgical trainees taught with a flipped classroom plus BOPPPS earned higher theoretical and practical grades than an earlier cohort given traditional rotation training
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Both theoretical and practical assessment scores of the flipped classroom + BOPPPS group were superior to the traditional rotation-based training group. [→ Luo Bin 2025](#luo-bin-2025)
+`q2 i?` Both theoretical and practical assessment scores of the flipped classroom + BOPPPS group were higher than those of an earlier cohort given traditional rotation-based training. [→ Luo Bin 2025](#luo-bin-2025)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Luo Bin, Zhou Fangyao, Zheng Jiabin, Hu Weixian, Lv Zejian, Yang Zifeng, Feng Xi
 
 `q2 · i?` · `causal · r1`
 
-End-of-rotation assessment of 68 trainees (control n = 35, experimental n = 33) graded into five levels; in the theoretical assessment "16 individuals of the experimental group achieved an A + grade" versus 5 in the control group.
+End-of-rotation assessment of 68 trainees (control n = 35, experimental n = 33) graded into five levels. The groups were consecutive admission cohorts, not randomised, and the experimental group had more trainees from non-surgical bases (39.4% vs. 5.7%) and fewer with a practice license (42.4% vs. 74.3%); in the theoretical assessment "16 individuals of the experimental group achieved an A + grade" versus 5 in the control group.
 
 > "Overall, both the theoretical and practical assessment scores of the experimental group were superior to those of the control group (Table 2)."
 

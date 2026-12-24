@@ -1,7 +1,7 @@
 ---
 type: claim
-title: HFS added to frontal lessons improves knowledge of ALS algorithms and of team working/early warning scores/communication, but not technical skills
-description: HFS added to frontal lessons improves knowledge of ALS algorithms and of team working/early warning scores/communication, but not technical skills
+title: "Adding high-fidelity simulation to lectures improves knowledge of ALS algorithms and of teamwork, early warning scores and communication, with no detectable gain in knowledge of technical skills"
+description: "Adding high-fidelity simulation to lectures improves knowledge of ALS algorithms and of teamwork, early warning scores and communication, with no detectable gain in knowledge of technical skills"
 id: hfs-improves-algorithms-and-teamwork-not-technical-skills
 status: review
 generated:
@@ -36,7 +36,7 @@ sources:
     rigour: 2
 ---
 
-# HFS added to frontal lessons improves knowledge of ALS algorithms and of team working/early warning scores/communication, but not technical skills
+# Adding high-fidelity simulation to lectures improves knowledge of ALS algorithms and of teamwork, early warning scores and communication, with no detectable gain in knowledge of technical skills
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · causal `r2` · `q3`
@@ -45,7 +45,7 @@ sources:
 ## Subclaims
 `q3 i?` The HFS group answered significantly more algorithms questions correctly (p < 0.0001, 95% CI of difference 2.22 to 5.99). [→ Cortegiani A 2015](#cortegiani-a-2015)
 `q3 i?` The HFS group answered significantly more team working/early warning scores/communication questions correctly (p = 0.0060, 95% CI 1.13 to 6.53). [→ Cortegiani A 2015 (2)](#cortegiani-a-2015-2)
-`q3 i?` No significant difference between groups was found for technical skills questions (p = 0.67). [→ Cortegiani A 2015 (3)](#cortegiani-a-2015-3)
+`q3 i?` No significant difference between groups was found on true-false questions about technical skills (p = 0.67). [→ Cortegiani A 2015 (3)](#cortegiani-a-2015-3)
 
 ## Evidence
 

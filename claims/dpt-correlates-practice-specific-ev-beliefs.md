@@ -45,7 +45,7 @@ Partial correlations in Study 1 between DPT time focused and expectancy-value sc
 
 
 ## Related Claims
-- [The expanded intervention improved practice-specific beliefs and deliberate practice behavior, persisting to one-month follow-up](intervention-improves-beliefs-and-practice-behavior-one-month.md) — related
+- [In one trial with sixth graders, the expanded intervention improved self-reported practice beliefs and deliberate practice behavior up to one month later, but a second trial did not reproduce the lasting effects](intervention-improves-beliefs-and-practice-behavior-one-month.md) — related
 - [Supported techniques show higher associations with self-efficacy, growth mindset, control beliefs and learning goals than unsupported techniques, but low elaboration relates to more exam anxiety](supported-techniques-beliefs-associations.md) — related
 - [The operationalization of mindset measures may moderate the mindset–SRL association: separate growth/fixed measurement and domain-specific (SRL-focused) mindset beliefs show different association patterns](mindset-operationalization-moderates-srl-association.md) — related
 - [Growth mindset and control beliefs show no significant association with examination anxiety, contrary to theoretical expectations](mindset-control-no-anxiety-association.md) — related

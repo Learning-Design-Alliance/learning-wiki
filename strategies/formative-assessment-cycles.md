@@ -26,7 +26,7 @@ sources:
 # Formative Assessment Cycles
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 9 claims (4 for, 2 mixed, 3 against) · 18 studies (9 quant-synthesis, 6 causal, 2 review, 1 associational), `q2`–`q4` · 9 of 18 report an effect size · 1 claim rests on one study
+> **Evidence** · 9 claims (4 for, 2 mixed, 3 against) · 22 studies (10 causal, 9 quant-synthesis, 2 review, 1 associational), `q2`–`q4` · 11 of 22 report an effect size
 
 ## Description
 A formative assessment cycle is a short instructional loop with four moves: elicit evidence of what students currently understand, interpret that evidence against where they need to get to, adjust the next stretch of teaching in response, and elicit again to check whether the adjustment worked. The cycle can run in ninety seconds, with a show-of-hands question mid-explanation, or across a fortnight, with a diagnostic task driving a re-teaching plan. What makes it a cycle rather than a check is the third move: if the evidence never changes what happens next, the assessment was monitoring, not formative.

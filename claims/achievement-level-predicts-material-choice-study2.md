@@ -42,7 +42,7 @@ Logistic regression in the 2×2 between-subject vignette study with 177 preservi
 > "This analysis showed that only achievement level, B = 3.42, SE(B) = 0.50, Exp(B) = 30.52), p < .001, and not ethnic background, B = 0.27, SE(B) = 0.43, Exp(B) = 1.31, p = .531, predicted the material choice (Nagelkerke R 2 = 0.51)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Study 1 prints χ2(1) = 101.32 for 108 participants, but 82% versus 11% in two groups of about 54 gives roughly 55; 101 is what results from treating the percentages as counts. The difference stays significant.
 
 ## Related Claims
 

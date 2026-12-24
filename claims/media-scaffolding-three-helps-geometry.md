@@ -67,7 +67,7 @@ Authors' discussion of observed attitudes and practical benefits: charts present
 - [Geometric Reasoning](../learner-variables/geometric-reasoning.md) — outcome: instruction changes it
 
 ## Related Claims
-- [Media scaffolding increases fifth-grade students' understanding of geometry concepts more effectively than no media scaffolding](media-scaffolding-effective-geometry-concepts.md) — related
+- [A fifth-grade class taught with media scaffolding gained more in understanding of geometry concepts than a class taught without it](media-scaffolding-effective-geometry-concepts.md) — related
 - [A systematic review argues that concrete materials aid mathematics and science learning when they are explicitly and gradually connected to the abstract symbols they represent](manipulatives-require-connection-to-concept.md) — a broader claim this one bears on
 - [Embodied collaborative construction can build shared geometric reasoning](embodied-collaborative-construction-can-build-shared-geometric-reasoning.md) — related
 - [Spatial Training Improves Math Performance](spatial-training-improves-math-performance.md) — a broader claim this one bears on

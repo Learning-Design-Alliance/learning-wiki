@@ -45,6 +45,6 @@ Program-level resource accounting from the clerkship implementation, not a contr
 
 
 ## Related Claims
-- [Peer-taught simulation leads to equivalent knowledge acquisition compared with physician-taught simulation in an emergency medicine clerkship](peer-taught-simulation-equivalent-knowledge-acquisition.md) — related
+- [Emergency medicine clerkship students taught simulation cases by peers, with one physician on hand, scored the same on a knowledge post-test as students taught by physicians (75% each)](peer-taught-simulation-equivalent-knowledge-acquisition.md) — related
 - [Dedicated chest tube insertion training was estimated to save attending consultants about 12 hours compared with conventional bedside ICU teaching](dedicated-skill-training-time-saving-chest-tube.md) — related
 - [In a one-year PBL deployment, the AI-assisted pipeline was associated with instructor preparation time falling from an average of eight hours to two hours per instruction (an estimated 75% reduction).](ai-pipeline-75-percent-prep-time-reduction.md) — related

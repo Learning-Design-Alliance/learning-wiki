@@ -40,7 +40,7 @@ The article recommends that training requirements distinguish core competence ex
 
 - [Trainee first-operator exposure in isolated mitral surgery declined from 18.0% in 1996 to 10.6% in 2019, while AVR exposure remained relatively stable](../claims/mitral-trainee-exposure-temporal-decline.md) [+W]
 - [In the UK national cohort, trainees performed 18.7% of isolated AVR and 9.8% of isolated mitral operations, with mitral repair lowest at 8.1%](../claims/trainee-exposure-avr-mitral-national-proportions.md) [+W]
-- [A 3-week high-fidelity mitral valve repair simulation program improved residents' scores on all 11 OSATS assessment points and reduced completion time](../claims/joyce-mvr-osats-improvement.md) [+W]
+- [Residents scored higher on all 11 points of a surgical skills assessment and worked faster after a 3-week mitral valve repair simulation program than before it](../claims/joyce-mvr-osats-improvement.md) [+W]
 - [Three months of bovine-heart mitral valve repair simulation improved coaptation depth and regurgitation scores in junior and senior residents](../claims/tavlasoglu-coaptation-regurgitation-gains.md) [+W]
 - [Four weeks of minimally invasive mitral valve simulation training reduced task completion time and raised skills scores for both students and residents](../claims/jebran-mimv-simulator-time-and-skills-gains.md) [+W]
 - [In the matched all-mitral cohort, in-hospital mortality, return to theatre and postoperative dialysis were higher in consultant-performed cases than trainee cases](../claims/mitral-matched-outcomes-consultant-higher-adverse.md) [~W]

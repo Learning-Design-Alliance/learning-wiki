@@ -38,7 +38,7 @@ Dietzel, C. S.; Abeles, Norman. (1974). Client-Therapist Complementarity and The
 
 `q2 · i?` · `associational · r1`
 
-Stage-wise comparison of Complementarity Index values for the two outcome groups (10 dyads each) from rated early, middle, and later session segments. The middle-stage contrast reached significance at "t = 3.026, p < .005", with successful therapists' mean of 42.00 versus unsuccessful therapists' 53.39 as printed in Table 4.
+Stage-wise comparison of Complementarity Index values for the two outcome groups (10 dyads each) from rated early, middle, and later session segments. The middle-stage contrast reached significance at "t = 3.026, p < .005", with successful therapists' mean of 42.00 versus unsuccessful therapists' 56.78 as printed in Table 4.
 
 > "During the middle stage of therapy, successful therapists responded at a significantly lower level of complementarity when compared to unsuccessful therapists (see Table 4 and Figure 2; t = 3.026, p < .005)."
 

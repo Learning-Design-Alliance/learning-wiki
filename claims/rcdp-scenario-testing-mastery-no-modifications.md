@@ -9,13 +9,12 @@ generated:
   at: 2026-11-04
 evidence_strength: weak
 newest_evidence: 2026
-source_checked: 2026-12-05
 sources:
   - id: da-silva-ruana-luiz-ferreira-oliveira-kumakura-ana-railka-de-souza-2026
     resource: "https://doi.org/10.1590/0034-7167-2024-0253"
     title: "da Silva Ruana Luiz Ferreira; Oliveira-Kumakura Ana Railka de Souza. (2026). External ventricular drainage management in pediatrics: a simulated scenario for rapid-cycle deliberate practice. Revista Brasileira de Enfermagem. https://doi.org/10.1590/0034-7167-2024-0253"
     author: da Silva Ruana Luiz Ferreira; Oliveira-Kumakura Ana Railka de Souza
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 2
@@ -24,11 +23,11 @@ sources:
 # Testing a pediatric EVD simulation scenario with five nursing students needed no setup modifications, using three brief feedback pauses with repetition cycles of no more than five minutes
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2026 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Evidence** · 1 study · design `r2` · `q1`
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` In testing with five sixth-semester nursing students, the 15-minute scenario used three brief pauses for immediate directive feedback in cycles not exceeding five minutes, and no modifications to the setup were needed afterward; the one suggestion was to improve the device securing the EVD assembly to the IV stand, or replace the stand. The authors state that the format "provided a significant improvement in participant performance, ensuring mastery", but report no quantitative performance data or separately measured mastery outcome; the 23-action checklist was used during the scenario to stop and repeat scenes. [→ da Silva Ruana Luiz Ferreira; Oliveira-Kumakura Ana Railka de Souza 2026](#da-silva-ruana-luiz-ferreira-oliveira-kumakura-ana-railka-de-souza-2026)
+`q1 i?` In testing with five sixth-semester nursing students, the 15-minute scenario used three brief pauses for immediate directive feedback in cycles not exceeding five minutes, and no modifications to the setup were needed afterward; the one suggestion was to improve the device securing the EVD assembly to the IV stand, or replace the stand. The authors state that the format "provided a significant improvement in participant performance, ensuring mastery", but report no quantitative performance data or separately measured mastery outcome; the 23-action checklist was used during the scenario to stop and repeat scenes. [→ da Silva Ruana Luiz Ferreira; Oliveira-Kumakura Ana Railka de Souza 2026](#da-silva-ruana-luiz-ferreira-oliveira-kumakura-ana-railka-de-souza-2026)
 
 ## Evidence
 
@@ -36,7 +35,7 @@ sources:
 
 da Silva Ruana Luiz Ferreira; Oliveira-Kumakura Ana Railka de Souza. (2026). External ventricular drainage management in pediatrics: a simulated scenario for rapid-cycle deliberate practice. Revista Brasileira de Enfermagem. https://doi.org/10.1590/0034-7167-2024-0253
 
-`q2 · i?` · `design · r2`
+`q1 · i?` · `design · r2`
 
 Scenario testing with five sixth-semester nursing students in a Skills and Simulation Laboratory, using a 23-action checklist to interrupt scenes and give feedback until excellence was achieved. The article reports "No modifications were needed to the setup after testing"; the only suggestion was to improve the device securing the EVD assembly to the IV stand or replace the stand. This was a methodological test of the scenario: the checklist was used live to check each expected action, interrupting the scene until it was performed correctly, and the authors write that, with the 18-minute debriefing, the format "provided a significant improvement in participant performance, ensuring mastery of the skills proposed by the simulated scenario". This is an unquantified author-reported improvement: the article gives no performance data, test of significance or separately measured mastery outcome, so it is their judgement rather than a measured finding.
 

@@ -67,7 +67,7 @@ Generalizability analysis of the January scan-sheet-only control exam compared w
 ## Related Claims
 - [Internal consistency of OSCE station scores remained high (alpha and omega above 0.8) regardless of paper or tablet rating modality](internal-consistency-stable-across-modality.md) — related
 - [More OSCE stations are needed to reach a target reliability with the extended scale than with the generic scale](decision-study-stations-to-target-reliability.md) — related
-- [The assessment showed high inter-station reliability and acceptable inter-rater reliability, but 14 stations would be required for absolute (Phi ≥ 0.8) reliability](sim-assessment-reliability-alpha-icc-generalizability.md) — related
+- [In a pilot with 13 surgical trainees, an eight-station simulation assessment had good internal consistency (alpha 0.81), but an estimated 14 stations would be needed to judge reliably whether a trainee is competent](sim-assessment-reliability-alpha-icc-generalizability.md) — related
 - [Rasch analysis showed no relationship between rating modality and station difficulty, undermining the May exam's modality effect](rasch-no-modality-station-difficulty-relationship.md) — related
 - [In a between-candidates OSCE study, tablet-based ratings produced higher average total scores than scan-sheet ratings](tablet-higher-scores-between-candidates-osce.md) — related
 - [Tablet-based electronic data capture reduced OSCE preparation time, eliminated missing scores, and enabled immediate score availability](tablet-osce-administrative-efficiency-gains.md) — related

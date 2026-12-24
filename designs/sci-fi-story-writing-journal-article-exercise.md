@@ -16,7 +16,7 @@ sources:
 # Science-fiction story-writing exercise with checkpoint discussions, peer critique, and a five-criterion rubric
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 A semester-long activity in which each student selects a peer-reviewed journal article related to course topics and writes a science-fiction story based on its science. Four discussion-group meetings serve as checkpoints with points lost for missing work, anonymized drafts from other groups are critiqued twice, and "approximately 15% of the homework points for the course were devoted to the final story grade and successful completion of the checkpoints." A rubric grades science understanding, integration of the science, clarity, plot, and characters, in that order of importance.
@@ -37,7 +37,7 @@ A semester-long activity in which each student selects a peer-reviewed journal a
 
 ### Claims
 - [Story Writing High Effort Em](../claims/story-writing-high-effort-em.md) [+M]
-- [Story Writing Negative Feedback](../claims/story-writing-negative-feedback.md) [+M]
+- [Story Writing Negative Feedback](../claims/story-writing-negative-feedback.md) [+W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

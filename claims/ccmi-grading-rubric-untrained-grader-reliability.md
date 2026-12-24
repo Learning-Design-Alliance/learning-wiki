@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "A mastery-based grading rubric produces consistent scores when used by untrained graders, with Cohen's kappa of 0.95"
-description: "A mastery-based grading rubric produces consistent scores when used by untrained graders, with Cohen's kappa of 0.95"
+title: "A mastery-based grading rubric for one open-ended mechanics question gave consistent scores with untrained graders, with Cohen's kappa of 0.95"
+description: "A mastery-based grading rubric for one open-ended mechanics question gave consistent scores with untrained graders, with Cohen's kappa of 0.95"
 id: ccmi-grading-rubric-untrained-grader-reliability
 status: review
 generated:
@@ -21,14 +21,14 @@ sources:
     rigour: 2
 ---
 
-# A mastery-based grading rubric produces consistent scores when used by untrained graders, with Cohen's kappa of 0.95
+# A mastery-based grading rubric for one open-ended mechanics question gave consistent scores with untrained graders, with Cohen's kappa of 0.95
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
 > **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2017**: tool and model accuracy changes quickly
 
 ## Subclaims
-`q2 i?` Three independent untrained graders scored a random sample of 25 student answers and agreed on 24 of 25, with Cohen's kappa of 0.95 indicating almost perfect agreement. [→ Leanne Doughty and Marcos D. Caballero 2014](#leanne-doughty-and-marcos-d-caballero-2014)
+`q2 i?` Three independent untrained graders scored a random sample of 25 student answers to one differential-equation question and agreed on 24 of 25, with Cohen's kappa of 0.95 indicating almost perfect agreement. [→ Leanne Doughty and Marcos D. Caballero 2014](#leanne-doughty-and-marcos-d-caballero-2014)
 
 ## Evidence
 
@@ -46,9 +46,7 @@ Inter-rater reliability check of the CCMI differential-equation question grading
 
 
 ## Related Claims
-- [Human inter-rater agreement for FRISCO essay scoring was reliable, with mean kappa 0.78–0.84 and percentage of agreement above 75% in all six dimensions](frisco-rater-agreement-reliable.md) — related
 - [Human Graders of Open-Ended Work Agree With Each Other Less Than Treating One Grade as Ground Truth Implies](human-graders-agree-less-than-single-grade-ground-truth-implies.md) — related
 - [A fine-tuned BERT model achieves almost perfect agreement with human coders when classifying student self-affirmation essays, matching human-human reliability](fine-tuned-bert-matches-human-coders-self-affirmation-essays.md) — related
-- [Three independent expert instructors reached exceptionally high inter-rater reliability when grading 1200 bash exam responses, establishing a reliable human reference standard](expert-triad-high-inter-rater-reliability-bash-grading.md) — related
-- [An untrained grader using the CCMI grading rubric scores student responses reliably](ccmi-untrained-grader-reliability.md) — related
-- [Raters using the rubric agree on at least 80% of grading decisions, with consistent reliability across about 200 students](rubric-inter-rater-reliability-above-80-percent.md) — a narrower finding that bears on this claim
+- [Three instructors grading 1200 short bash exam responses independently with a shared question-specific rubric agreed almost perfectly (ICC = 0.949)](expert-triad-high-inter-rater-reliability-bash-grading.md) — related
+- [One untrained grader using the CCMI rubric gave total scores within 5% of a trained grader's on 79% of exams](ccmi-untrained-grader-reliability.md) — related

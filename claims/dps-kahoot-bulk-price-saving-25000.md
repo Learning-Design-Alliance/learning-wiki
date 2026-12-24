@@ -48,4 +48,4 @@ Case-study reporting of one cohort purchasing agreement during the 2024-2025 sch
 ## Related Claims
 - [Cohort purchasing through consolidated edtech procurement produced savings of nearly $200,000 and roughly 50 percent per-license discounts in Denver Public Schools](dps-cohort-purchasing-savings-200000.md) — a broader claim this one bears on
 - [Denver Public Schools' cross-functional AI-edtech review cut its edtech portfolio from over 1,000 tools to fewer than 350 while saving millions of dollars](denver-cross-functional-review-shrunk-edtech-portfolio.md) — a broader claim this one bears on
-- [Per-participant implementation costs fall substantially in leaner implementation models without a warm-up year or local coach](assistments-sensitivity-lower-cost-scenarios.md) — related
+- [The estimated cost per student of ASSISTments falls substantially in projected implementations without a warm-up year or local coach](assistments-sensitivity-lower-cost-scenarios.md) — related

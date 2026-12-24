@@ -43,7 +43,7 @@ In the conclusion the article recommends, citing Chamot and O'Malley (1987), tha
 
 ## Claims
 
-- [Explicit instruction of metacognitive reading strategies produced significantly higher post-test reading comprehension scores than traditional instruction among low-proficiency Jordanian EFL university students](../claims/metacognitive-strategy-instruction-raises-efl-reading-posttest.md) [+M]
+- [Low-proficiency Jordanian EFL university students in a class taught metacognitive reading strategies explicitly scored higher on a reading post-test than a class taught traditionally](../claims/metacognitive-strategy-instruction-raises-efl-reading-posttest.md) [+M]
 
 ## Related Strategies
 

@@ -13,7 +13,7 @@ generated:
 # Pre-Seminar Preparation
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 5 claims (4 for, 1 against) · 15 studies (7 causal, 5 quant-synthesis, 2 review, 1 associational), `q2`–`q4` · 3 of 15 report an effect size · 2 claims rest on one study
+> **Evidence** · 5 claims (4 for, 1 against) · 15 studies (7 causal, 5 quant-synthesis, 2 review, 1 associational), `q1`–`q4` · 3 of 15 report an effect size · 2 claims rest on one study
 
 ## Description
 Pre-seminar preparation asks learners to engage with source material — readings, videos, or problem sets — before a discussion-based session, so that class time is spent applying, questioning, and debating rather than receiving first exposure. It functions as the first-exposure phase of a flipped or seminar design, shifting transmission of foundational knowledge outside the group setting.
@@ -53,7 +53,7 @@ Preparation before discussion raises the quality of seminar talk because learner
 
 ### Claims
 <!-- Claims bearing on this element, each a link to a claim page followed by its evidence tag, e.g. [+M] -->
-- [Students generally resisted learning topics on their own outside the classroom and preferred instructor-led learning in class](../claims/fc-student-resistance-self-learning.md) [-W]
+- [Some students in a flipped computer course said they would rather learn topics from the instructor in class than on their own outside it](../claims/fc-student-resistance-self-learning.md) [-W]
 - [Modified directed self-learning with pre-SGD worksheets produced significantly higher median theme assessment scores than traditional directed self-learning in second-year medical students](../claims/mdsl-median-theme-assessment-higher-than-tdsl.md) [+W] — attached 2026-12-11 from Yousaf Ammara et al. (2023), which proposed "Pre–small group discussion worksheets used within modified directed self-learning"; tests this page's relationship.
 
 ## Related Elements

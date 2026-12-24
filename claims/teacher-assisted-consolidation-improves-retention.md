@@ -68,6 +68,6 @@ Oblivion rate (K3–K2 difference) compared across treatments; the CALT group sh
 
 ## Related Claims
 - [The absence of a teacher-guided consolidation phase was disadvantageous notably for girls, who yielded lower retention scores in CALC than in CALT or TAL.](lack-of-teacher-guidance-disadvantages-girls.md) — related
-- [Textbook-based learning with teacher-assisted consolidation (TAL) produced significantly higher immediate post-test knowledge scores than computer-aided learning with teacher-assisted consolidation (CALT).](tal-higher-immediate-post-test-than-calt.md) — related
+- [Eighth graders who learned from a textbook scored higher on an immediate knowledge test than those who learned from a hypertext with the same teacher-led review, but not six weeks later](tal-higher-immediate-post-test-than-calt.md) — related
 - [Girls outperformed boys on knowledge tests in the teacher-assisted conditions, and this gender advantage persisted at retention.](girls-outperform-boys-teacher-assisted-conditions.md) — related
 - [The intervention affected girls' intrinsic motivation but not boys'; girls reported significantly lower interest with computer-aided consolidation (CALC) than with teacher-assisted consolidation (CALT).](girls-intrinsic-motivation-affected-by-treatment.md) — related

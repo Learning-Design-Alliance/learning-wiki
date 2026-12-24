@@ -45,7 +45,7 @@ Paired t-test analysis of pre- and post-training preparations in the RCT. The re
 
 
 ## Related Claims
-- [Rubric-based assessment yields significantly higher total crown preparation scores than conventional evaluation in preclinical dental training](rubric-assessment-higher-crown-preparation-total-scores.md) — related
+- [Dental students given a structured rubric scored much higher on a crown preparation marked against that rubric than students evaluated conventionally](rubric-assessment-higher-crown-preparation-total-scores.md) — related
 - [In the same RCT, the experimental group showed greater score gains than the control group in both written examination (22.24 ± 5.20 vs. 10.64 ± 5.96) and practical operation (21.80 ± 4.71 vs. 12.12 ± 4.79) outcomes](pbl-virtual-simulation-greater-score-gains-trauma-orthopedics.md) — related
 - [The experimental group's RCT mean-score increment exceeded the control group's increment (53.26 to 59.63 versus 54.14 to 55.34)](elbrcs-larger-mean-increment-than-control.md) — related
 - [Within-group pre-to-post gains were much larger for the direct instruction group than for the traditionally taught control group](direct-instruction-larger-pre-post-gains.md) — related

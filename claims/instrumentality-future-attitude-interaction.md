@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Perceived instrumentality enhances student motivation only for students with a positive attitude toward their personal future; for students with a negative future outlook, high utility has the opposite effect
-description: Perceived instrumentality enhances student motivation only for students with a positive attitude toward their personal future; for students with a negative future outlook, high utility has the opposite effect
+title: "In one study of Grade 11 and 12 students, seeing schoolwork as important for the future went with higher motivation only among those with a positive attitude toward their personal future, and with lower motivation among those with a negative outlook"
+description: "In one study of Grade 11 and 12 students, seeing schoolwork as important for the future went with higher motivation only among those with a positive attitude toward their personal future, and with lower motivation among those with a negative outlook"
 id: instrumentality-future-attitude-interaction
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 3
 ---
 
-# Perceived instrumentality enhances student motivation only for students with a positive attitude toward their personal future; for students with a negative future outlook, high utility has the opposite effect
+# In one study of Grade 11 and 12 students, seeing schoolwork as important for the future went with higher motivation only among those with a positive attitude toward their personal future, and with lower motivation among those with a negative outlook
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r3` · `q2`
 > **Currency** · newest study 2004 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Perceived instrumentality interacts with affective attitudes toward one's individual future: it enhances motivation only under a positive personal future attitude and reverses under a negative outlook. [→ Phalet 2004](#phalet-2004)
+`q2 i?` Perceived instrumentality interacted with affective attitudes toward one's individual future: it was linked to higher motivation only under a positive personal future attitude, and the link reversed under a negative outlook. [→ Phalet 2004](#phalet-2004)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Phalet, K., Andriessen, I., & Lens, W. (2004). How Future Goals Enhance Motivati
 
 `q2 · i?` · `review · r3`
 
-The review reports, citing Van Calster et al. (1991), a study of Grade 11 and 12 students in which high-instrumentality students were more motivated than low-instrumentality students, and an interaction effect with affective attitudes toward one's individual future was found. No effect size is printed.
+The review reports, citing Van Calster et al. (1991), a study of Grade 11 and 12 students in which high-instrumentality students were more motivated than low-instrumentality students, and an interaction effect with affective attitudes toward one's individual future was found. The review describes the studies in this section as correlational. No effect size is printed.
 
 > "Perceived instrumentality does enhance student motivation but only for students with a positive attitude toward their personal future. For students with a negative outlook on their future, attaching high utility to school results had the opposite effect on their motivation to study."
 

@@ -336,7 +336,7 @@ actions:
       quote: Add an individual task after the event; do not rely on self-report or the demo
     evidence:
     - claim: hackathon-self-reported-gains-and-adoption
-      marker: +M
+      marker: +W
       anchor: Fitting the design to a situation
       contrast: descriptive
       scope:
@@ -373,14 +373,6 @@ actions:
     evidence:
     - claim: game-jam-challenges-4c-affected
       marker: -M
-      anchor: Fitting the design to a situation
-      contrast: descriptive
-      scope:
-        slot: competition
-        in:
-        - competitive
-    - claim: quantum-hackathon-enjoyment-motivation-ratings
-      marker: ~M
       anchor: Fitting the design to a situation
       contrast: descriptive
       scope:

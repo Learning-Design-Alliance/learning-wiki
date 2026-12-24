@@ -48,6 +48,6 @@ One-way repeated-measures ANOVA of the three learning-experience questions found
 - [VR produces significantly higher flow than 2D, audio, and text environments in child avatar interview training](vr-higher-flow-all-environments.md) — related
 - [VR creates significantly higher presence than 2D and audio environments, but not than text, in child avatar interview training](vr-higher-presence-than-2d-audio.md) — related
 - [No significant difference in overall quality of experience ratings across VR, 2D, audio, and text environments](no-qoe-difference-across-environments.md) — related
-- [Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (d = -0.10 across 9 tests)](immersion-principle-no-vr-benefit.md) — related
+- [Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (effect size -0.10 across 9 tests)](immersion-principle-no-vr-benefit.md) — related
 - [Immersion in virtual reality adds extraneous load yet can boost transfer, enjoyment, and motivation, with no significant effect on retention](immersion-cost-benefit-transfer-motivation.md) — related
 - [Test accuracy of constellation recognition does not differ significantly across 2D, 3D planetarium, and VR learning environments](vr-no-accuracy-advantage-constellation-test.md) — related

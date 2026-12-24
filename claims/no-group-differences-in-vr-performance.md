@@ -65,7 +65,7 @@ Linear mixed model comparison of task completion time between groups; Table 3 sh
 
 ## Related Claims
 - [Expert surgeons identified landmarks with fewer errors and worked faster than novices in cross-sectional viewing](experts-outperform-novices-pacs.md) — related
-- [Novices made fewer total errors in VR than in cross-sectional viewing, with a trend approaching significance](novices-fewer-errors-vr-trend.md) — related
+- [Novices' total errors were not significantly lower in VR than in cross-sectional viewing of temporal bones, although their fiducial measurement errors were](novices-fewer-errors-vr-trend.md) — related
 - [Novice surgeons completed temporal bone anatomy tasks significantly faster in VR than in cross-sectional PACS viewing](novices-faster-tb-anatomy-tasks-vr-than-pacs.md) — related
 - [Both novice and expert surgeons rated the VR environment significantly higher than cross-sectional viewing on overall user experience](vr-higher-user-experience-ratings.md) — related
 - [Novices' task performance in VR approached expert level after five temporal bone sessions, suggesting a shorter learning curve](vr-shorter-learning-curve-novices.md) — related

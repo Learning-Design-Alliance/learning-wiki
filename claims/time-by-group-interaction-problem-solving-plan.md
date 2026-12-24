@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Repeated measures ANOVA shows significant time-of-testing effect and significant time-by-group interaction on word-problem scores
-description: Repeated measures ANOVA shows significant time-of-testing effect and significant time-by-group interaction on word-problem scores
+title: "In six sixth-grade classes, how word-problem scores changed from a first to a second test depended on gender combined with whether the test with a printed problem-solving plan came first or second"
+description: "In six sixth-grade classes, how word-problem scores changed from a first to a second test depended on gender combined with whether the test with a printed problem-solving plan came first or second"
 id: time-by-group-interaction-problem-solving-plan
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 1
 ---
 
-# Repeated measures ANOVA shows significant time-of-testing effect and significant time-by-group interaction on word-problem scores
+# In six sixth-grade classes, how word-problem scores changed from a first to a second test depended on gender combined with whether the test with a printed problem-solving plan came first or second
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
@@ -36,7 +36,7 @@ sources:
 
 ## Subclaims
 `q2 i?` A one-way repeated measures ANOVA found a significant effect of time of testing (p = .001). [→ Zambo 1994](#zambo-1994)
-`q2 i?` The Time-of-test by Group interaction was significant (p = .006), with group defined by gender and test sequence. [→ Zambo 1994 (2)](#zambo-1994-2)
+`q2 i?` The Time-of-test by Group interaction was significant (p = .006), with group defined by gender and by whether the test with the printed problem-solving plan came first or second. [→ Zambo 1994 (2)](#zambo-1994-2)
 
 ## Evidence
 
@@ -72,7 +72,7 @@ The interaction is described as disordinal and strongest for females who receive
 - [Evaluation accuracy differed by problem type, with a significant time-by-problem-type interaction: confounded designs remained hardest after instruction](problem-type-interaction-evaluation.md) — related
 - [Learning timing produces Group X Time interactions in both memory systems: declarative consolidation time courses differ between afternoon and evening groups, and finger-tapping speed and accuracy show highly significant Group X Time interactions](group-time-interactions-both-memory-systems.md) — related
 - [The training group outperforms controls on social problem resolution, with a significant group effect and a marginal interaction](social-problem-resolution-group-effect-marginal-interaction.md) — related
-- [Video-based treatment produces significant macrostructure gains over five weeks, with a significant Group x Test interaction](video-treatment-significant-macs-pre-post-gain.md) — related
+- [A class that read with video, narration and on-screen text gained in macrostructure comprehension after five weeks, while text-only and narrated-text classes did not gain significantly](video-treatment-significant-macs-pre-post-gain.md) — related
 - [Training restructuring strategies improves grade-2 students' word problem solving skills at four-week follow-up relative to a control group](restructuring-training-improves-word-problem-solving.md) — related
 - [Descriptively, the experimental group's strongest word problem solving gains from pretest to follow-up appeared for compare problems](strongest-descriptive-gains-compare-problems.md) — related
 - [Six weeks of adaptive training produced a significant improvement in subtraction relative to a waiting control group](calcularis-training-significant-subtraction-gains.md) — related

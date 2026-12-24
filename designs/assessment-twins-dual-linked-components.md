@@ -38,7 +38,7 @@ The article names and substantively describes assessment twins as a redesign app
 
 ### Claims
 
-- [The article argues that pairing GenAI-vulnerable assessment formats as twins mitigates validity threats by triangulating evidence](../claims/assessment-twins-triangulate-evidence-mitigate-threats.md) [+W]
+- [The article argues that pairing a GenAI-vulnerable assessment with a less vulnerable twin on the same outcomes mitigates validity threats by triangulating evidence](../claims/assessment-twins-triangulate-evidence-mitigate-threats.md) [+W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

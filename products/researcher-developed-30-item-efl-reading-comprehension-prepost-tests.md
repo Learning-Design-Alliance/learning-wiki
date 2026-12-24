@@ -23,7 +23,7 @@ A researcher-developed pair of 30-item multiple-choice reading-comprehension tes
 - **Researcher-developed parallel-form multi-level reading comprehension test**: Because no standardized test suited first-year Ethiopian EFL learners was available, the researchers developed two parallel forms, each with three thematically appropriate passages and 30 multiple-choice items split equally across literal, inferential, and critical sections. Parallel-forms reliability was r = .704; subscale Cronbach's alphas ranged from .685 to .759. Readability was controlled via Flesch Reading Ease (52–62) and Flesch–Kincaid (Grade 10.5–12.5), with pretest passages totaling 882 words and posttest 867 words. (Wordofa Yohannes Joressa (2026))
 
 ### Claims
-- [Explicit reading strategy instruction produced a statistically significant pre-to-post gain in reading comprehension for Ethiopian EFL university students](../claims/strategy-instruction-significant-prepost-gain-efl.md) [+M]
+- [Ethiopian EFL university students taught reading strategies gained significantly from pre-test to post-test but did not significantly outscore a class taught conventionally](../claims/strategy-instruction-significant-prepost-gain-efl.md) [+M]
 
 ## Related Products and Programmes
 

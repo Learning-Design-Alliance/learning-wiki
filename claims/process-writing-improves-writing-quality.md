@@ -4,12 +4,11 @@ title: Process Writing Improves Writing Quality
 status: review
 generated:
   by: claude/unspecified
-  at: 2026-09-25
+  at: 2026-12-24
 id: process-writing-improves-writing-quality
 aliases: [process-writing-instruction-improves-writing-quality]
 evidence_strength: low
-newest_evidence: 2011
-source_checked: 2026-12-04
+newest_evidence: 2019
 sources:
   - id: graham-and-sandmel-2011
     resource: "https://doi.org/10.1080/00220671.2010.488703"
@@ -20,19 +19,39 @@ sources:
     n: 29 studies (grades 1-12)
     kind: quant-synthesis
     rigour: "?"
+  - id: slavin-et-al-2019
+    resource: "https://eric.ed.gov/?id=ED612219"
+    title: "Slavin, R. E., Lake, C., Inns, A., Baye, A., Dachet, D., & Haslam, J. (2019). *Writing approaches in Years 3 to 13: Evidence review*. Education Endowment Foundation. [https://eric.ed.gov/?id=ED612219](https://eric.ed.gov/?id=ED612219)"
+    author: "Slavin, R. E., Lake, C., Inns, A., Baye, A., Dachet, D., & Haslam, J."
+    q: 3
+    i: 0
+    n: four studies of two programmes
+    kind: quant-synthesis
+    rigour: 1
+  - id: ngo-trinh-2011
+    resource: "https://eric.ed.gov/?id=EJ1071038"
+    title: "Ngo, C. M., & Trinh, L. Q. (2011). Lagging behind writing pedagogical developments: The impact of implementing process-based approach on learners' writing in a Vietnamese secondary education context. *i-manager's Journal of English Language Teaching, 1*(3). [https://eric.ed.gov/?id=EJ1071038](https://eric.ed.gov/?id=EJ1071038)"
+    author: "Ngo, C. M., & Trinh, L. Q."
+    q: 2
+    i: "?"
+    n: 57 tenth graders in two classes
+    kind: causal
+    rigour: 2
 ---
 
 # Process Writing Improves Writing Quality
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · quant-synthesis `r?` · `q4` · `i1` small · n=29 studies (grades 1-12)
-> **Currency** · newest study 2011 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person
+> **Evidence** · 3 studies · 2 quant-synthesis `r1`, 1 causal `r2` · `q2`–`q4` · `i0`–`i1`
+> **Currency** · newest study 2019 · 1 of 3 entries checked against their sources (automated) · not reviewed by a person
 
 Teaching writing as a recursive process — planning, drafting, revising, and editing with explicit strategy instruction and peer/teacher feedback — produces stronger written compositions than traditional focus on grammar and product alone.
 
 ## Subclaims
 
 `q4 i1` A meta-analysis of 29 experimental/quasi-experimental studies (grades 1–12) finds process writing instruction produces a statistically significant but modest improvement in overall writing quality for general-education students (weighted ES = 0.34), with no significant gain for struggling writers or for writing motivation. [→ Graham & Sandmel 2011](#graham-and-sandmel-2011)
+`q3 i0` Across four studies with independent writing measures, process writing programmes had a small average effect on writing that was not significant (ES = +0.17). [→ Slavin et al. 2019](#slavin-et-al-2019)
+`q2 i?` In one quasi-experiment, a grade 10 class learning English as a foreign language wrote better after a semester of process-based lessons than a class taught with a product approach. [→ Ngo & Trinh 2011](#ngo-trinh-2011)
 
 ## Evidence
 
@@ -44,16 +63,38 @@ Graham, S., & Sandmel, K. (2011). The Process Writing Approach: A Meta-analysis.
 
 The authors meta-analyzed 29 experimental and quasi-experimental studies of students in grades 1–12 to test whether process writing instruction improves writing quality and motivation to write. For students in general education classes, process instruction produced a statistically significant but relatively modest gain in overall writing quality (average weighted effect size = 0.34), unrelated to grade, measure reliability, professional development, genre assessed, or study quality. It did **not** significantly improve students' motivation to write, nor did it enhance the quality of struggling writers' compositions — a boundary condition directly relevant to this claim's scope.
 
+### Slavin et al. 2019
+
+Slavin, R. E., Lake, C., Inns, A., Baye, A., Dachet, D., & Haslam, J. (2019). *Writing approaches in Years 3 to 13: Evidence review*. Education Endowment Foundation. [https://eric.ed.gov/?id=ED612219](https://eric.ed.gov/?id=ED612219)
+
+`q3 · systematic review with pooled effects` · `i0 · negligible and not significant, ES = +0.17` · `n=four studies of two programmes` · `quant-synthesis · r1`
+
+A review of writing programmes in grades 2 to 12 accepted only studies that had a randomised or well-matched control group, lasted at least 12 weeks and used writing measures not made by the programme's developers. Four studies of two programmes taught writing as a process of planning, drafting, revising and editing. Their weighted mean effect on writing was +0.17 and not significant. Results varied: one trial in English schools found +0.74, a larger follow-up found -0.09 and +0.11 in its two cohorts, and studies of a trait-based programme found 0.08 and +0.04. Three of the four studies (2011, 2014 and 2018) are too late to be in Graham and Sandmel 2011. The fourth (Kozlow & Bellamy 2004) was not checked.
+
+> "Four studies of two programmes emphasised writing process (see Table 1). The weighted mean effect size for writing measures in these studies was +0.17 (n.s.)."
+
+### Ngo & Trinh 2011
+
+Ngo, C. M., & Trinh, L. Q. (2011). Lagging behind writing pedagogical developments: The impact of implementing process-based approach on learners' writing in a Vietnamese secondary education context. *i-manager's Journal of English Language Teaching, 1*(3). [https://eric.ed.gov/?id=EJ1071038](https://eric.ed.gov/?id=EJ1071038)
+
+`q2 · quasi-experiment with two intact classes` · `i? · no effect size reported` · `n=57 tenth graders in two classes` · `causal · r2`
+
+Two grade 10 classes in Vietnam (57 students), equal in English writing at the start, were assigned to process-based or product-oriented writing lessons for one semester. The process class planned, drafted, revised and edited; two raters scored the writing. At the end the process class scored higher than the product class (means 7.66 and 6.06, F (1, 55) = 29.62). There was one class per condition, one of the raters was the researcher, and the students were learning English as a foreign language.
+
+> "The post level of participants' writing performance in the experimental condition is significantly higher than that in the control condition (F (1, 55) = 29.62"
+
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does teaching writing as a staged process with feedback on drafts raise writing quality, and what has to be inside it for the gain to appear?* This table gathers the studies behind this claim and the 13 narrower claims that bear on it: **14 distinct studies** (6 causal, 4 quant-synthesis, 2 theoretical, 1 qualitative, 1 design), `q1`–`q4`, 5 of 14 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does teaching writing as a staged process with feedback on drafts raise writing quality, and what has to be inside it for the gain to appear?* This table gathers the studies behind this claim and the 13 narrower claims that bear on it: **21 distinct studies** (11 causal, 6 quant-synthesis, 2 theoretical, 1 qualitative, 1 design), `q1`–`q4`, 8 of 21 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [Graham and Sandmel 2011](https://doi.org/10.1080/00220671.2010.488703) | q4 · quant-synthesis · r? | i1 · small-to-modest effect, ES=0.34 | this claim |
+| Slavin et al. 2019 | q3 · quant-synthesis · r1 | i0 · negligible and not significant, ES = +0.17; i? | this claim; [Strategy Instruction Improves Writing Quality](strategy-instruction-improves-writing-quality.md) (supports) |
+| Ngo & Trinh 2011 | q2 · causal · r2 | i? | this claim |
 | [Graham & Perin 2007](https://doi.org/10.1037/0022-0663.99.3.445) | q3 · quant-synthesis · r? | i3 · large effect, weighted mean d=0.82 (95% CI 0.69–0.95); i2 · medium effect, weighted mean ES = 0.75 (95% CI 0.54–0.97) | [Strategy Instruction Improves Writing Quality](strategy-instruction-improves-writing-quality.md) (supports); [Collaborative Writing Improves Text Quality](collaborative-writing-improves-text-quality.md) (supports) |
-| [Huisman et al. 2019](https://doi.org/10.1080/02602938.2018.1545896) | q4 · quant-synthesis · r? | i3 · large effect vs. no-feedback control, g=0.91 | [Peer Feedback Improves Writing](peer-feedback-improves-writing.md) (supports) |
+| [Huisman et al. 2019](https://doi.org/10.1080/02602938.2018.1545896) | q4 · quant-synthesis · r? | i3 · large effect vs. no-feedback control, g=0.91 | [Peer feedback improves university students' writing compared with no feedback; adding it to teacher feedback has given mixed results](peer-feedback-improves-writing.md) (supports) |
 | [Yarrow and Topping 2001](https://doi.org/10.1348/000709901158514) | q3 · causal · r2 | i? | [Collaborative Writing Improves Text Quality](collaborative-writing-improves-text-quality.md) (supports) |
 | What Works Clearinghouse 2007 | q3 · quant-synthesis · r1 | i2; i? | [Peer response groups increase the number of idea units in English learners' writing but sh](peer-response-groups-writing-idea-units.md) (qualifies) |
 | [Andrade et al. 2010](https://doi.org/10.1080/09695941003696172) | q2 · causal · r? | i? | [Self-assessing against a rubric improved the quality of student work in two non-randomised](rubrics-improve-student-work.md) (supports) |
@@ -61,9 +102,9 @@ The authors meta-analyzed 29 experimental and quasi-experimental studies of stud
 | [Zimmerman & Kitsantas 1999](https://doi.org/10.1037/0022-0663.91.2.241) | q3 · causal · r? | i? | [Process goals lead to better skill acquisition for novices than outcome goals.](process-goals-outperform-outcome-goals-for-novices.md) (qualifies) |
 | [Zimmerman 2000](https://doi.org/10.1016/b978-012109890-2/50031-7) | q3 · theoretical · r? | i? | [Process goals lead to better skill acquisition for novices than outcome goals.](process-goals-outperform-outcome-goals-for-novices.md) (qualifies) |
 | [Farrokhnia 2026](https://doi.org/10.1186/s41239-026-00579-9) | q3 · causal · r2 | i3; i1; i? | [Students' argumentative essay quality improves substantially from initial to revised draft](essay-quality-improves-from-initial-to-revised.md) (supports); [Feedback source does not significantly affect revised essay quality once initial draft qua](feedback-source-no-effect-on-revision-outcomes.md) (qualifies); [In one study, feedback quality significantly predicts revised essay quality under teacher ](feedback-quality-predicts-revision-only-in-teacher-condition.md) (qualifies) |
-| Barnawi 2010 | q2 · theoretical · r3 | i? | [Review reports that asking students to notice particular errors decreased errors in a subs](noticing-errors-decreases-errors-preserves-quality.md) (supports) |
+| Barnawi 2010 | q2 · theoretical · r3 | i? | [When students were asked to notice particular errors in their writing, errors fell in the next draft without lower overall quality, in one study (Chandler, 2003) as reported by Barnawi](noticing-errors-decreases-errors-preserves-quality.md) (supports) |
 | [Baaijen & Galbraith 2018](https://doi.org/10.1080/07370008.2018.1456431) | q3 · causal · r2 | i? | [In one keystroke-logging study, spontaneous sentence production under minimal planning is ](spontaneous-sentence-production-in-synthetic-planning-increases-understanding.md) (qualifies) |
-| [Raigul Zheldibayeva 2025](https://doi.org/10.48550/arxiv.2605.17055) | q2 · qualitative · r3 | i? | [Students reported recognizing writing improvements after revising in response to AI feedba](students-recognize-writing-improvement-ai-feedback.md) (supports) |
+| [Raigul Zheldibayeva 2025](https://doi.org/10.48550/arxiv.2605.17055) | q2 · qualitative · r3 | i? | [Students across five schools reported that rubric-based AI feedback helped them see where to improve their writing, and some saw higher rubric scores after revising](students-recognize-writing-improvement-ai-feedback.md) (supports) |
 | [Janis 2025](https://doi.org/10.69772/jes.8.3.1) | q1 · design · r3 | i? | [In a case analysis, probing instructor feedback with required revise-and-resubmit moved on](probing-feedback-revise-resubmit-evidence.md) (qualifies) |
 <!-- synthesis:end -->
 
@@ -86,6 +127,8 @@ The authors meta-analyzed 29 experimental and quasi-experimental studies of stud
 **Constraints on effectiveness.** Process writing underperforms or fails under identifiable conditions: (a) when revision is treated as surface copy-editing with no explicit criteria or modeling, students show minimal quality gains (unsourced on this page); (b) when peer response is unstructured, feedback is frequently vague or socially softened and can consume instructional time without improving drafts (unsourced on this page); (c) for the youngest or least fluent writers, heavy demands on transcription and working memory can crowd out the higher-order planning and revision the approach targets, favoring more explicit, tightly scaffolded formats (unsourced on this page); and (d) brief, one-off "write a second draft" interventions without strategy instruction show little advantage over traditional instruction (unsourced on this page).
 
 **Open questions.** Most supporting studies measure essay quality with researcher-designed rubrics over relatively short horizons; evidence on long-term retention of writing skill and transfer to unstudied genres is thinner. The relative contribution of individual components (peer response vs. teacher conferencing vs. explicit strategy instruction) remains unsettled.
+
+Graham and Sandmel (2011) and Slavin et al. (2019) report averages in the same direction, 0.34 and +0.17, but only the first is reliable. The later review excluded short studies and measures made by programme developers, which it says inflate effects, and it kept only four studies, so it has little power and does not show that the approach fails. The small Vietnamese study found a clear gain among learners of English as a foreign language, a group outside both reviews. What counts as process writing also differs: two of the four studies in the later review tested a form of strategy instruction. Another study on this question was found but could not be read in full, so it is not weighed here: Bayat (2014).
 
 ## Learner Variables
 - [Writing Skills](../learner-variables/writing-skills.md) — outcome: instruction changes it
@@ -116,10 +159,14 @@ The authors meta-analyzed 29 experimental and quasi-experimental studies of stud
 - [Writing instruction produces a statistically significant positive overall effect on the writing performance of K-12 English language learners in the United States (g = 0.33)](writing-instruction-positive-overall-effect-us-ell.md) — related
 - [Writing instruction effects on quality were descriptively larger for weak writers (0.47) than typical writers (0.08), but not statistically significant without considering instructional focus](weak-writers-larger-quality-effects-descriptive.md) — related
 - [Pre-task planning, whether individual or collaborative, with or without teacher feedback, improves structural organization and clarity of argumentative essays relative to no planning](pre-task-planning-improves-essay-organization.md) — a narrower finding that bears on this claim
-- [Writer's Workshop with sharing shifted first-grade ELL students' writing attitudes from mechanics-focused to strategies-focused](writers-workshop-writing-attitudes-ell.md) — a narrower finding that bears on this claim
+- [In one teacher's action research, first graders came to describe good writing by strategies rather than mechanics during a Writer's Workshop programme](writers-workshop-writing-attitudes-ell.md) — a narrower finding that bears on this claim
 - [Participants experienced instructional design and materials as supporting engagement with outlining, drafting, editing, and revising persuasive essays](experienced-materials-support-essay-engagement.md) — a narrower finding that bears on this claim
 - [Participants reported movement from fragmented prior understanding toward more organized understanding of essay writing processes](fragmented-to-organized-understanding-shift.md) — a narrower finding that bears on this claim
 - [Essay quality (AP rubric) did not significantly differ across conditions despite Script&Shift having the highest mean](no-essay-quality-difference-across-conditions.md) — related
 - [Students did not show evidence of self-revising when asked to write short first drafts without a forced paired revision assignment](no-self-revision-without-forced-paired-assignment.md) — a narrower finding that bears on this claim
 - [NAEP 1992: planning-page use was rare and linked to significantly higher writing performance, and frequent revisers outperformed infrequent revisers](naep-planning-revision-writing-performance.md) — related
 - [Meta-analyses identify effective writing and mathematics instructional practices with moderate effect sizes](writing-mathematics-effective-practices-effect-sizes.md) — related
+- [A sixteen-week process-based writing intervention produced significantly higher writing performance than product-based instruction in Vietnamese grade-10 EFL classes](process-approach-improves-efl-writing-vietnamese-secondary.md) — narrower: Ngo and Trinh 2011, English as a foreign language
+- [The process writing approach significantly improved academic writing success among first-year preschool teaching students relative to traditional instruction](process-writing-improves-academic-writing-success.md) — narrower: first-year university students in Turkey, gain on academic essays
+- [Process Approach instruction produced significantly better overall essay-writing performance than the Product Approach in Nigerian ESL senior secondary students](process-approach-better-essay-performance-esl.md) — narrower: English as a second language, weak design
+- [Six of the 10 writing treatments tested in four or more independent comparisons improved students' writing performance](six-of-ten-writing-treatments-effective-grades-6-12.md) — wider; reports 0.75 for the process approach in grades 6 to 12, but shares an author (Graham) with the study on this page

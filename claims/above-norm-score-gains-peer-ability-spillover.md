@@ -10,13 +10,12 @@ generated:
   at: 2026-10-08
 evidence_strength: moderate
 newest_evidence: 2013
-source_checked: 2026-10-16
 sources:
   - id: takako-nomi-2010
     resource: "https://consortium.uchicago.edu/publications/effects-tracking-supports-instructional-climate-and-student-outcomes-high-school"
     title: "Takako Nomi, Elaine M. Allensworth. (2010). The Effects of Tracking with Supports on Instructional Climate and Student Outcomes in High School Algebra. Consortium on Chicago School Research, University of Chicago. https://consortium.uchicago.edu/publications/effects-tracking-supports-instructional-climate-and-student-outcomes-high-school"
     author: Takako Nomi, Elaine M. Allensworth
-    q: 3
+    q: 2
     i: "?"
     kind: causal
     rigour: 2
@@ -24,7 +23,7 @@ sources:
     resource: "https://consortium.uchicago.edu/publications/effects-tracking-supports-instructional-climate-and-student-outcomes-high-school"
     title: "Takako Nomi, Elaine M. Allensworth. (2010). The Effects of Tracking with Supports on Instructional Climate and Student Outcomes in High School Algebra. Consortium on Chicago School Research, University of Chicago. https://consortium.uchicago.edu/publications/effects-tracking-supports-instructional-climate-and-student-outcomes-high-school"
     author: Takako Nomi, Elaine M. Allensworth
-    q: 3
+    q: 2
     i: "?"
     kind: causal
     rigour: 2
@@ -41,15 +40,15 @@ sources:
 # In one Chicago study, above-norm students' post-policy algebra test gains were partly explained by higher peer ability and by having classmates who took support algebra
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 2 studies (3 entries) · 2 causal `r2` · `q3`
-> **Currency** · newest study 2013 · checked against its sources 2026-10-16 (automated, 3 of 3 entries) · not reviewed by a person
+> **Evidence** · 2 studies (3 entries) · 2 causal `r2` · `q2`–`q3`
+> **Currency** · newest study 2013 · not yet checked against its sources · not reviewed by a person
 
 <!-- title before 2026-10-15: Above-norm students' post-policy test score gains (.56 points) were partly explained by peer ability and by spillover from classmates taking support algebra (~0.6 points, p<.01) -->
 
 ## Subclaims
 
-`q3 i?` Above-norm students had higher test scores by about 0.6 points when their algebra classes included students enrolled in support courses, controlling for incoming peer ability (p<.01). [→ Takako Nomi 2010](#takako-nomi-2010)
-`q3 i?` Adding peer ability to the model reduced above-norm post-policy improvement by an additional 23 percent, to 0.38 points. [→ Takako Nomi 2010 (2)](#takako-nomi-2010-2)
+`q2 i?` Above-norm students had higher test scores by about 0.6 points when their algebra classes included students enrolled in support courses, controlling for incoming peer ability (p<.01). [→ Takako Nomi 2010](#takako-nomi-2010)
+`q2 i?` Adding peer ability to the model reduced above-norm post-policy improvement by an additional 23 percent, to 0.38 points. [→ Takako Nomi 2010 (2)](#takako-nomi-2010-2)
 
 `q3 i?` Post-policy test score improvements were greater by .4 points for above-norm students who had classmates taking support courses, compared to those without such classmates (p < .01), controlling for initial classroom average skills. [→ Takako Nomi and Elaine M. Allensworth 2013](#takako-nomi-and-elaine-m-allensworth-2013)
 
@@ -61,9 +60,9 @@ sources:
 
 Takako Nomi, Elaine M. Allensworth. (2010). The Effects of Tracking with Supports on Instructional Climate and Student Outcomes in High School Algebra. Consortium on Chicago School Research, University of Chicago. https://consortium.uchicago.edu/publications/effects-tracking-supports-instructional-climate-and-student-outcomes-high-school
 
-`q3 · i?` · `causal · r2`
+`q2 · i?` · `causal · r2`
 
-Sequential regression models predicting PLAN algebra scores for the two cohorts. Adding the support-classmate variable made the above-norm post-policy improvement no longer significant, indicating spillover benefits from classmates' extra instruction.
+Sequential regression models predicting PLAN algebra scores for a pre-policy and a post-policy cohort; students were not randomly assigned to cohorts or classrooms. Adding the support-classmate variable made the above-norm post-policy improvement no longer significant, indicating spillover benefits from classmates' extra instruction.
 
 > "Model 5 shows that above-norm students did have higher test score gains of by about 0.6 points when their algebra classes had students who enrolled in support courses than above-norm students who did not have any such classmates (p<.01)."
 
@@ -71,7 +70,7 @@ Sequential regression models predicting PLAN algebra scores for the two cohorts.
 
 Takako Nomi, Elaine M. Allensworth. (2010). The Effects of Tracking with Supports on Instructional Climate and Student Outcomes in High School Algebra. Consortium on Chicago School Research, University of Chicago. https://consortium.uchicago.edu/publications/effects-tracking-supports-instructional-climate-and-student-outcomes-high-school
 
-`q3 · i?` · `causal · r2`
+`q2 · i?` · `causal · r2`
 
 In the same sequential models, classroom instructional climate variables explained about 5 to 10 percent of test score improvements, and peer ability explained an additional 23 percent for above-norm students.
 

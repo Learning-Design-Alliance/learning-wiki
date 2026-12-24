@@ -47,5 +47,5 @@ The author reports informal correlational checks in his own classes, finding onl
 
 ## Related Claims
 
-- [Stanford Adult test results correlate .44 with college grades when Juniors and Sophomores are re-ranked as one group](caldwell-1919-iq-grades-correlation-44.md) — related
+- [Stanford Adult test results correlated .44 with college grades across 48 students in a 1919 study, but .69 among Juniors and only .17 among Sophomores](caldwell-1919-iq-grades-correlation-44.md) — related
 - [In Pyle's experiments women made better records than men](women-better-records-pyle-memory-experiments.md)

@@ -83,7 +83,7 @@ Review-reported pathology study during COVID-19 (Mukhopadhyay et al.): "a sizabl
 
 
 ## Related Claims
-- [Students most often rated collaboration opportunities, content interest, and class belonging as worse online](collaboration-interest-belonging-worse-online.md) — possibly the same claim (merge candidate)
+- [After STEM courses moved online in spring 2020, undergraduates most often rated collaboration opportunities, content interest, and class belonging as worse than before](collaboration-interest-belonging-worse-online.md) — possibly the same claim (merge candidate)
 - [Technical issues (login scanning, internet connectivity, projector setup, and glitches) frustrated students and created a significant barrier to playlist implementation](technical-issues-barrier-playlist-implementation.md) — related
 - [Facilitators report CBL carries a heavy time commitment relative to didactic teaching, with concerns about excessive workload](cbl-facilitator-time-commitment-concerns.md) — related
 - [Most dental students were satisfied with and showed a positive attitude toward technology-based learning during the COVID-19 lockdown](dental-students-satisfied-positive-attitude-tbl.md) — reports the opposite

@@ -66,9 +66,9 @@ Dunn's post-hoc analysis of the same conceptual-question scores reported adjuste
 
 
 ## Related Claims
-- [AI-generated and prebuilt simulations produced higher immediate conceptual-assessment scores than physical laboratory work, but the advantage did not persist in later examinations](simulation-advantage-immediate-not-sustained.md) — possibly the same claim (merge candidate)
+- [Students in AI-generated and prebuilt simulation labs scored higher on immediate conceptual questions than students in a physical lab, but the difference did not persist in later examinations](simulation-advantage-immediate-not-sustained.md) — possibly the same claim (merge candidate)
 - [Students who took a stand-alone introductory electricity and magnetism lab course showed no measurable difference from non-takers in normalized final exam performance on lab-related questions in physics 2](physics2-lab-no-exam-effect.md) — related
 - [In a large-scale college introductory physics course, simulated equipment (PhET) improved students' mastery of physics concepts better than assembling real circuits](phet-simulation-better-than-real-circuits.md) — related
 - [Question-by-question analysis of the conceptual questions was mostly consistent with the omnibus result, except that prebuilt-simulation students were more likely to answer CQ4 correctly than AI-group students.](question-by-question-conceptual-analysis-consistent-with-omnibus.md) — a narrower finding that bears on this claim
 - [Students in both simulation conditions reported more favorable attitudes toward their lab than students using physical equipment; between the two simulation groups only lab-liking (AQ1) favored the prebuilt simulation.](simulation-conditions-more-favorable-attitudes-than-physical-lab.md) — related
-- [Students in both conditions trusted simulated pendulums more than physical ones, and simulation users reported a somewhat better lab experience and wanted more simulations in future](student-trust-and-experience-survey-findings.md) — related
+- [Most students in both conditions trusted simulated pendulums more than physical ones, and simulation users found the lab less difficult and wanted slightly more simulations in future](student-trust-and-experience-survey-findings.md) — related

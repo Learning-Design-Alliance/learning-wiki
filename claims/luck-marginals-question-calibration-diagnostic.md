@@ -47,7 +47,7 @@ Group-level marginal inference on the luck variables of the CAT causal model, re
 
 ## Related Claims
 - [Group-level marginal inferences identify population propensity and autonomy but are nearly vacuous for higher algorithmic skill levels](group-marginal-inferences-cat-skills-propensity.md) — related
-- [Counterfactual probabilities of necessity and sufficiency quantify the causal effect of hints and skills on task performance](pn-ps-counterfactuals-help-and-skill-effects.md) — related
+- [A causal model of an assessment can estimate how likely a hint or a skill level is to be necessary or sufficient for solving a task, though its estimates are not yet validated](pn-ps-counterfactuals-help-and-skill-effects.md) — related
 - [Individualised counterfactual inferences estimate whether a specific student would have performed differently under different help conditions](individual-counterfactuals-student-help-conditions.md) — related
 - [The game rules combine knowledge and memory skills with a realistic element of luck](card-game-combines-knowledge-memory-luck.md) — related
 - [Designing pretests for cybersecurity games poses three challenges: calibrating questions to game-relevant skills, keeping the test short while informative, and embedding it in the game](three-challenges-prerequisite-testing-cybersecurity-games.md) — a broader claim this one bears on

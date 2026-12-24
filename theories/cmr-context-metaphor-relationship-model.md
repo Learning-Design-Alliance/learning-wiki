@@ -17,7 +17,7 @@ sources:
 # Context Metaphor Relationship (CMR) model for easing youths' transitions into residential treatment
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 The CMR model is the article's solution to procedural admissions: it organizes admissions around three emphases. As the abstract states, "In CMR, an emphasis on social contexts, transitional metaphors, and relationships were used to ease youths' transitions into residential treatment." The model integrates constructivist therapies and youth care work into a contextually relevant rite of passage, incorporating admission standards into short-term emergency and long-term expected admissions, and pursues a shift toward gradual, empathic concern for individuals.
@@ -39,8 +39,8 @@ The CMR model is the article's solution to procedural admissions: it organizes a
 - developing new meanings about oneself and one's problems
 
 ### Claims
-- [Workers Treat Admissions As Sudden Procedural Event](../claims/workers-treat-admissions-as-sudden-procedural-event.md) [+M]
-- [Cmr Model Viewed As Comfortable Transition](../claims/cmr-model-viewed-as-comfortable-transition.md) [+M]
+- [Workers Treat Admissions As Sudden Procedural Event](../claims/workers-treat-admissions-as-sudden-procedural-event.md) [+W]
+- [Cmr Model Viewed As Comfortable Transition](../claims/cmr-model-viewed-as-comfortable-transition.md) [+W]
 
 ## Related Theories
 - 

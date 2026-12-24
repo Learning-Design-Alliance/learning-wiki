@@ -22,7 +22,7 @@ A 20-item timed picture-naming assessment developed by Asiyaban et al. to measur
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [L1 translation instruction produced higher free active vocabulary scores than L2 definitions](../claims/l1-translation-boosts-free-active-vocabulary.md) [+M]
+- [Intermediate English learners taught 20 nouns through L1 translations named more of them on a timed picture test than learners given L2 definitions (9.23 vs 5.95)](../claims/l1-translation-boosts-free-active-vocabulary.md) [+M]
 
 ## Related Products and Programmes
 -

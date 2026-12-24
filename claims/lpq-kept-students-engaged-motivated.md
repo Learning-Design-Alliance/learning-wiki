@@ -64,7 +64,6 @@ Descriptive result for motivation question Q8 in the same survey. The article re
 
 
 ## Related Claims
-- [Approximately 93% of surveyed students reported that LPQs helped them better understand the lecture](lpq-aided-lecture-comprehension.md) — related
 - [LPQs may have encouraged lecture attendance, but most students were neutral and other factors likely contributed more](lpq-attendance-other-factors-dominant.md) — related
 - [Students' use of LPQs to understand learning material positively correlated with their confidence in succeeding and their sense of connection with others](lpq-comprehension-use-correlated-confidence-connection.md) — related
 - [Students were mixed on whether LPQs should be used more frequently in lectures](lpq-frequency-increase-mixed-overuse-risk.md) — related

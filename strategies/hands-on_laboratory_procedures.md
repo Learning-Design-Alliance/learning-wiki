@@ -12,7 +12,7 @@ generated:
 # Hands-On Laboratory Procedures
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (2 for, 2 mixed) · 9 studies (3 quant-synthesis, 3 theoretical, 2 causal, 1 review), `q2`–`q4` · 4 of 9 report an effect size · 1 claim rests on one study
+> **Evidence** · 4 claims (2 for, 2 mixed) · 10 studies (3 causal, 3 quant-synthesis, 3 theoretical, 1 review), `q2`–`q4` · 4 of 10 report an effect size
 
 ## Description
 Hands-on laboratory procedures place learners in direct contact with the materials, instruments, and phenomena of a discipline — pipetting, wiring circuits, dissecting, titrating — under structured protocols. The strategy pairs physical execution with observation and interpretation, so that procedural actions and conceptual reasoning develop together rather than as separate tracks.

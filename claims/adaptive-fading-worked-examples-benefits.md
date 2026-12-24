@@ -9,13 +9,12 @@ generated:
   at: 2026-10-15
 evidence_strength: moderate
 newest_evidence: 2010
-source_checked: 2026-12-05
 sources:
   - id: slava-kalyuga-2010
     resource: "https://doi.org/10.1007/s11251-009-9102-0"
     title: "Slava Kalyuga, Alexander Renkl. (2010). Expertise reversal effect and its instructional implications: introduction to the special issue. Instructional Science. https://doi.org/10.1007/s11251-009-9102-0"
     author: Slava Kalyuga, Alexander Renkl
-    q: 3
+    q: 2
     i: "?"
     kind: review
     rigour: 1
@@ -24,11 +23,11 @@ sources:
 # Adaptive fading of worked examples based on current skill level produced better learning outcomes than fixed fading or tutored problem solving
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · review `r1` · `q3`
-> **Currency** · newest study 2010 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Evidence** · 1 study · review `r1` · `q2`
+> **Currency** · newest study 2010 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` In lab and classroom experiments with high school students in the Cognitive Tutor, adaptive fading of worked-out examples led to better performance than fixed fading or problem solving, with the classroom study replicating the delayed-posttest effect but not the immediate one. [→ Slava Kalyuga 2010](#slava-kalyuga-2010)
+`q2 i?` In lab and classroom experiments with high school students in the Cognitive Tutor, adaptive fading of worked-out examples led to better performance than fixed fading or problem solving, with the classroom study replicating the delayed-posttest effect but not the immediate one. [→ Slava Kalyuga 2010](#slava-kalyuga-2010)
 
 ## Evidence
 
@@ -36,7 +35,7 @@ sources:
 
 Slava Kalyuga, Alexander Renkl. (2010). Expertise reversal effect and its instructional implications: introduction to the special issue. Instructional Science. https://doi.org/10.1007/s11251-009-9102-0
 
-`q3 · i?` · `review · r1`
+`q2 · i?` · `review · r1`
 
 One laboratory and one classroom experiment compared individualized (adaptive) fading, fixed fading, and standard tutored problem solving with high school students studying geometry in the Cognitive Tutor. The classroom study replicated the effect on the delayed posttest but not on the immediate posttest.
 

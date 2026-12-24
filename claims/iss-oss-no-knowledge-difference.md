@@ -50,6 +50,6 @@ Randomised educational trial of 100 participants in teams of 10; ANCOVA with GEE
 - [Both simulation settings produced a similar knowledge gain of approximately 13 percentage points from pre to post training](sim-knowledge-gain-13-percent-both-settings.md) — related
 - [Safety attitudes (SAQ) one month after training do not differ between in situ and off-site simulation groups](iss-oss-saq-no-difference.md) — related
 - [In situ participants rate simulation authenticity significantly higher than off-site participants, yet this perception did not influence individual or team outcomes](iss-higher-authenticity-rating-no-outcome-effect.md) — related
-- [Stress responses during simulation (salivary cortisol, STAI, cognitive appraisal) do not differ between in situ and off-site settings, though simulation itself raised cortisol and STAI in both](iss-oss-stress-no-difference.md) — related
+- [Stress responses during simulation (salivary cortisol, STAI, cognitive appraisal) do not differ between in situ and off-site settings, though cortisol and STAI rose from baseline to peak in both](iss-oss-stress-no-difference.md) — related
 - [Intrinsic motivation one week after training does not differ between in situ and off-site simulation participants](iss-oss-motivation-no-difference.md) — related
 - [In situ simulation participants generate more suggestions for organisational changes than off-site participants](iss-more-organisational-change-suggestions.md) — related

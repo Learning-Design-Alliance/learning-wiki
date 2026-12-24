@@ -45,7 +45,7 @@ Discussion-section interpretation of Table 2 implementation outcomes in this qua
 
 
 ## Related Claims
-- [Participatory action research with active learning methods led final-term dental students to identify clinical practice challenges concentrated in the work process, productivity, and infrastructure.](action-research-dental-students-identify-work-process-productivity-infrastructure-challenges.md) — related
+- [In participatory action research using active learning methods, final-term dental students identified clinical practice challenges concerning the work process, productivity, and infrastructure](action-research-dental-students-identify-work-process-productivity-infrastructure-challenges.md) — related
 - [Ethical, financial, and infrastructural barriers significantly constrain the long-term sustainability of AI-driven educational transformation in higher education](ethical-financial-infrastructural-barriers-constrain-ai-sustainability.md) — a broader claim this one bears on
 - [Equity commitments in technology adoption face ongoing constraints from infrastructure, funding, and organizational capacity](equity-commitments-constrained-infrastructure-capacity.md) — a broader claim this one bears on
 - [GenAI implementation in Global South higher education faces significant barriers including infrastructure, human capital, ethical, policy and contextual challenges](genai-global-south-implementation-barriers.md) — related

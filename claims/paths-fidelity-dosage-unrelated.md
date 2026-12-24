@@ -45,4 +45,4 @@ Observational implementation analysis from the trial's IPE using four-level hier
 
 
 ## Related Claims
-- [Personalized Learning Effects Vary With Fidelity](personalized-learning-effects-vary-with-fidelity.md) — a broader claim this one bears on
+- [One evaluation suggests personalized learning works better where schools implement it more fully; another found no clear relationship](personalized-learning-effects-vary-with-fidelity.md) — a broader claim this one bears on

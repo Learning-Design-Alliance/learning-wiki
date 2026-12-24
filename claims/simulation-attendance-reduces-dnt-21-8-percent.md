@@ -46,9 +46,9 @@ Second mixed effects linear regression on all 532 patients (36 registrars), allo
 
 ## Related Claims
 - [Patients treated by inexperienced registrars had longer door-to-needle times than patients treated by experienced registrars](inexperienced-registrars-longer-dnt.md) — related
-- [Clinical experience does not significantly moderate the benefit of team simulation training on door-to-needle time](no-experience-simulation-interaction-on-dnt.md) — related
+- [The association between team simulation training and shorter door-to-needle time did not differ significantly by registrars' clinical experience](no-experience-simulation-interaction-on-dnt.md) — related
 - [Each additional prior intravenous thrombolysis administration is associated with a small significant decrease in door-to-needle time among neurology registrars](prior-ivt-cases-reduce-dnt-1-percent-per-case.md) — related
-- [Experienced and inexperienced registrars showed similar DNT improvements after attending team simulation training](similar-simulation-gains-across-experience.md) — a narrower finding that bears on this claim
+- [Door-to-needle times were about 5 minutes shorter for registrars who had attended team simulation training than for those who had not, among both experienced and inexperienced registrars](similar-simulation-gains-across-experience.md) — a narrower finding that bears on this claim
 - [Clinical outcomes of IVT-treated patients did not differ before and after implementation of simulation-based team-training](clinical-outcome-unchanged-after-simulation-training.md) — related
 - [Stroke centres that completed simulation-based team training improved their door-to-needle time by 30 min from 2015 to 2018, versus 20 min in centres without the training (p=0.01)](simulation-training-improved-dnt-change-versus-control.md) — related
 - [Shortened door-to-needle time after simulation training did not compromise safety: parenchymal haemorrhage occurred in 3.5% of trained-centre patients versus 5.4% in untrained centres (p=0.054)](simulation-training-no-safety-compromise-parenchymal-haemorrhage.md) — related

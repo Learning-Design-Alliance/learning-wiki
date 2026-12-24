@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Students' first graphs from camcorder data had only three experimental points with no errors, improving later to about seven points with 15-20% uncertainties"
-description: "Students' first graphs from camcorder data had only three experimental points with no errors, improving later to about seven points with 15-20% uncertainties"
+title: "Talented high school students' first wave graphs from their own videos had only three points, and their next had about seven with 15-20% uncertainty because the videos lacked a usable time and length calibration"
+description: "Talented high school students' first wave graphs from their own videos had only three points, and their next had about seven with 15-20% uncertainty because the videos lacked a usable time and length calibration"
 id: student-graphs-three-points-then-fifteen-percent-uncertainty
 status: review
 generated:
@@ -28,14 +28,14 @@ sources:
     rigour: 2
 ---
 
-# Students' first graphs from camcorder data had only three experimental points with no errors, improving later to about seven points with 15-20% uncertainties
+# Talented high school students' first wave graphs from their own videos had only three points, and their next had about seven with 15-20% uncertainty because the videos lacked a usable time and length calibration
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · design `r2` · `q1`
 > **Currency** · newest study 2012 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q1 i?` Students initially prepared graphs with 3 experimental points with no errors, measuring only maximum amplitude and period or wavelength, and later presented graphs with about seven points and uncertainties of about 15% or 20%. [→ Di Renzone S. 2012](#di-renzone-s-2012)
+`q1 i?` Students initially prepared graphs with 3 experimental points with no errors, measuring only maximum amplitude and period or wavelength, and next presented graphs with about seven points and uncertainties of about 15% or 20%, having filmed no usable clock or reference length although the instructors had stressed calibration. [→ Di Renzone S. 2012](#di-renzone-s-2012)
 
 ## Evidence
 
@@ -55,7 +55,7 @@ Di Renzone S., Frati S., Montalbano V. (2012). Disciplinary Knots and Learning P
 
 `q1 · i?` · `design · r2`
 
-Follow-up observation after discussion with the students: the second set of graphs had "about seven points and uncertainties of about 15% or 20%", which the authors contrast with the few-percent uncertainties a camcorder can provide.
+The second set of graphs had "about seven points and uncertainties of about 15% or 20%", which the authors contrast with the few-percent uncertainties a camcorder can provide. A discussion afterwards showed that the clock digits in the videos were too small to read and that no reference length had been measured, so students had measured lengths on the screen with a ruler and time with a chronometer.
 
 > "The next time students presented graphics with about seven points and uncertainties of about 15% or 20%"
 

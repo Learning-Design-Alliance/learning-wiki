@@ -47,7 +47,7 @@ Randomized controlled trial comparing parent-implemented dialogic reading with a
 
 
 ## Related Claims
-- [Dialogic reading favored significant gains on lexical diversity during play and total utterances during book reading, but not on four other measures (Dale et al., 1996)](dale-1996-significant-lexical-diversity-play-total-utterances-book-reading.md) — related
+- [Among children with language delays, mothers' dialogic reading led to greater lexical diversity in play and more utterances in book reading than conversational language training, with no difference on four other measures (Dale et al., 1996)](dale-1996-significant-lexical-diversity-play-total-utterances-book-reading.md) — related
 - [Parent Implemented Intervention Improves Outcomes](parent-implemented-intervention-improves-outcomes.md) — a broader claim this one bears on
 - [Dialogic Reading Improves Language Outcomes](dialogic-reading-improves-language-outcomes.md) — reports the opposite
 - [Dialogic Reading shows no discernible effects on phonological processing](dialogic-reading-no-phonological-processing-effects.md) — related

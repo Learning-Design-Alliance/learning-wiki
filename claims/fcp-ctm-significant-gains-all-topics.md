@@ -49,4 +49,4 @@ Quasi-experiment with switching replication; two intact classes (n1 = 24, n2 = 3
 - [Algebraic Thinking](../learner-variables/algebraic-thinking.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [FCP produced significantly higher post-test scores than CTM for rational expressions, while CTM produced significantly higher scores for factorization](fcp-beats-ctm-rational-expressions-loses-factorization.md) — related
+- [In a two-class comparison in college algebra, the flipped class scored higher than the conventionally taught class on rational expressions but lower on factorization](fcp-beats-ctm-rational-expressions-loses-factorization.md) — related

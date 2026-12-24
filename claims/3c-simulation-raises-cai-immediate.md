@@ -47,4 +47,4 @@ Cluster randomized trial with seven intact classes (n = 350) analyzed by baselin
 ## Related Claims
 - [First-year nursing students in 3C-guided scenario simulation classes scored modestly higher on an immediate 10-item knowledge test than those in traditional theoretical instruction](3c-simulation-knowledge-test-modest-gain.md) — related
 - [Students did not engage with the intervention uniformly: some reported initial difficulty with structured reflection and persistent hesitation despite the simulated environment](uneven-engagement-3c-reflection.md) — related
-- [HFS/curriculum-integrated sessions produce significantly higher total knowledge scores than traditional curriculum in third-year nursing students](hfs-curriculum-integration-higher-total-knowledge.md) — related
+- [Third-year nursing students who attended integrated high-fidelity simulation sessions had higher total knowledge scores than a non-randomised group taught the traditional curriculum](hfs-curriculum-integration-higher-total-knowledge.md) — related

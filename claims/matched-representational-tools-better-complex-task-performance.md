@@ -16,7 +16,7 @@ sources:
     title: "B. Slof, G. Erkens, P. A. Kirschner, J. Janssen, J. G. M. Jaspers. (2012). Successfully carrying out complex learning-tasks through guiding teams' qualitative and quantitative reasoning. Instr Sci 40:623–643. https://doi.org/10.1007/s11251-011-9185-2"
     author: B. Slof, G. Erkens, P. A. Kirschner, J. Janssen, J. G. M. Jaspers
     q: 3
-    i: "?"
+    i: 3
     kind: causal
     rigour: 2
 ---
@@ -24,11 +24,11 @@ sources:
 # Teams receiving part-task congruent representational tools (causal then simulation) outperformed teams with partly matched or mismatched tools on a complex business-economics learning task
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3`
+> **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
 > **Currency** · newest study 2012 · checked against its sources 2026-10-20 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Condition significantly affected team learning-task performance, with the matched causal-simulation condition scoring highest. [→ B. Slof 2012](#b-slof-2012)
+`q3 i3` Condition significantly affected team learning-task performance; the matched causal-simulation condition scored highest and significantly outperformed the mismatched condition (r = 0.88). [→ B. Slof 2012](#b-slof-2012)
 
 ## Evidence
 
@@ -36,9 +36,9 @@ sources:
 
 B. Slof, G. Erkens, P. A. Kirschner, J. Janssen, J. G. M. Jaspers. (2012). Successfully carrying out complex learning-tasks through guiding teams' qualitative and quantitative reasoning. Instr Sci 40:623–643. https://doi.org/10.1007/s11251-011-9185-2
 
-`q3 · i?` · `causal · r2`
+`q3 · i3` · `causal · r2`
 
-One-way ANOVA (Brown-Forsythe) on total team performance scores across four conditions (34 teams); matched teams scored M = 39.14 (SD = 1.22) versus 28.00–31.56 in other conditions. The condition effect was significant, F(3, 21.50) = 7.00, p < .01, with a printed variance-explained effect size of 0.33 (its symbol is garbled in the extracted text); impact is left uncoded because no d-type effect size is printed for the matched-versus-other comparisons.
+One-way ANOVA (Brown-Forsythe) on total team performance scores across four conditions (34 teams); matched teams scored M = 39.14 (SD = 1.22) versus 28.00–31.56 in other conditions. The condition effect was significant, F(3, 21.50) = 7.00, p < .01, omega squared = 0.33. In planned contrasts, matched teams outperformed mismatched teams, t(15.40) = 7.24, p < .01, r = 0.88, and teams with two tools outperformed teams with one, t(21.61) = 3.97, p < .01, r = 0.65. Mismatched teams did not differ from single-tool teams.
 
 > "One-way ANOVA revealed a signiﬁcant effect of condition on learning-task performance, F(3, 21.50) = 7.00, P\ 0.01, x2 = 0.33 (Brown-Forsythe because homogeneity of variance assumption was violated)."
 

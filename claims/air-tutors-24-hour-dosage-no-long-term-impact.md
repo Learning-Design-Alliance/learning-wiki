@@ -45,7 +45,7 @@ Fong, A., Chen-Gaddini, M., & Huang, M. (2026). An Evaluation of the Air Tutors 
 
 
 ## Related Claims
-- [Among students receiving at least 24 hours of Air Tutors tutoring, the program showed no significant impact on statewide summative assessments but a positive, statistically significant impact on district benchmark assessments in both districts (effect sizes 0.13 and 0.33)](air-tutors-24-hour-dosage-benchmark-gains.md) — related
+- [Students who received at least 24 hours of Air Tutors tutoring grew more on district benchmark tests than matched untutored students (effect sizes 0.13 and 0.33) but did not differ significantly on state tests](air-tutors-24-hour-dosage-benchmark-gains.md) — related
 - [In the prior 2025 evaluation, Air Tutors showed positive short-term benchmark gains at sufficient dosage but negative short-term statewide effects in the full sample](air-tutors-short-term-effects-varied-by-measure.md) — related
 - [One year after tutoring, full-sample Air Tutors participation shows no statistically significant impact on statewide math assessment scores](air-tutors-full-sample-no-long-term-impact.md) — related
 - [Short-term gains from Air Tutors tutoring on district benchmark assessments did not persist to statewide math assessments 1 year later](air-tutors-short-term-gains-did-not-persist.md) — possibly the same claim (merge candidate)

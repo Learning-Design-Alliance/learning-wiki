@@ -64,7 +64,7 @@ The brief reports impacts from the district's randomized controlled trial of LLI
 ## Related Claims
 
 - [LLI had a negative impact on secondary students' mastery of English language arts/literacy standards](lli-negative-impact-ela-standards-mastery.md) — related
-- [Secondary students who received more LLI or were pulled out of other classes were particularly negatively affected, possibly from missing grade-level content](lli-more-dosage-pullout-negatively-affected.md) — related
+- [Secondary students who received more LLI did worse on ELA/literacy standards, and those taught in pullout groups did worse on both reading tests, possibly from missing grade-level content](lli-more-dosage-pullout-negatively-affected.md) — related
 - [Secondary schools faced implementation challenges producing variation in LLI duration, intensity, and fidelity](lli-secondary-implementation-challenges-variation.md) — related
 - [Most Oakland secondary students receiving LLI fell short of the recommended minimum number of sessions](lli-students-fell-short-recommended-sessions.md) — related
 - [Leveled Literacy Intervention has positive effects on general reading achievement, potentially positive effects on reading fluency, and no discernible effects on alphabetics for beginning readers in grades K–2](lli-positive-effects-general-reading-achievement-k-2.md) — related

@@ -17,7 +17,7 @@ sources:
 # Entanglement extension of QTris via the Controlled-X card and triangular-tile Bell states
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 qualitative), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 qualitative), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 Entanglement is introduced into QTris by the Controlled-X card (C X), "analogous to the CNOT gate of quantum computers"; it is the only card acting on two cells at once, with control and target roles. Applying C X to certain control-target combinations generates four new two-cell entangled states represented by couples of signed triangular tiles, characterized by global properties of Alignment and Sign, whose color is completely unpredictable. Measurement rules give each possible result with probability 1/2, and X and Z operations change Alignment and Sign respectively.
@@ -38,8 +38,8 @@ Entanglement is introduced into QTris by the Controlled-X card (C X), "analogous
 
 ### Claims
 
-- [Nearly all interviewed students correctly determined that two adjacent same-orientation CNOT gates cancel in the three-CNOT circuit](../claims/all-but-one-correct-three-cnot-cancellation.md) [+W]
-- [Twelve students invoked the idea that CNOT does not change the control qubit in a superposition context, leading to incorrect conclusions that some maintained even against measurement correlation](../claims/resource-c-overrides-conflicting-information.md) [+W]
+- [Interviewed students nearly all saw that two adjacent same-orientation CNOT gates cancel (28 of 29), but only 16 of 29 answered correctly on whether an entangling circuit affects the control qubit](../claims/all-but-one-correct-three-cnot-cancellation.md) [+W]
+- [Twelve of 29 interviewed students reasoned that a CNOT gate never changes the control qubit and first answered an entanglement question wrongly; the six who went on to a correct answer, some after prompting, had all activated measurement correlation](../claims/resource-c-overrides-conflicting-information.md) [+W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

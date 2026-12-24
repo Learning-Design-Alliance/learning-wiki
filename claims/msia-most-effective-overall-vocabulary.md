@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The Multisensory Instructional Approach was the most effective of the four approaches for overall vocabulary achievement
-description: The Multisensory Instructional Approach was the most effective of the four approaches for overall vocabulary achievement
+title: "Underachieving Nigerian secondary students taught with a Multisensory Instructional Approach had the highest overall vocabulary scores of four groups, each from a different school"
+description: "Underachieving Nigerian secondary students taught with a Multisensory Instructional Approach had the highest overall vocabulary scores of four groups, each from a different school"
 id: msia-most-effective-overall-vocabulary
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 1
 ---
 
-# The Multisensory Instructional Approach was the most effective of the four approaches for overall vocabulary achievement
+# Underachieving Nigerian secondary students taught with a Multisensory Instructional Approach had the highest overall vocabulary scores of four groups, each from a different school
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2012 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Duncan Multiple Range Test mean scores ranked MSIA highest (55.20), followed by MCIA and MSIA+MCIA (grouped B), with conventional instruction lowest (39.23, group C). [→ Folakemi.O. Adeniyi; R. Adebayo Lawal 2012](#folakemio-adeniyi-r-adebayo-lawal-2012)
+`q2 i?` After six weeks the Multisensory Instructional Approach (MSIA) group scored highest (55.20), followed by the metacognitive (MCIA, 45.73) and combined (MSIA+MCIA) groups, which did not differ from each other, with conventional instruction lowest (39.23). [→ Folakemi.O. Adeniyi; R. Adebayo Lawal 2012](#folakemio-adeniyi-r-adebayo-lawal-2012)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Folakemi.O. Adeniyi; R. Adebayo Lawal. (2012). Comparative Effects of Multisenso
 
 `q2 · i?` · `causal · r1`
 
-Duncan Multiple Range Test follow-up on the same 120-student quasi-experiment (30 cases per group). Table 2 prints mean scores of MSIA 55.20, MCIA 45.73, MSIA+MCIA 463.7, CIA 39.23, with "MSIA is the most effective".
+Duncan Multiple Range Test follow-up to an analysis of covariance on pretest scores, in a quasi-experiment with 120 students from four schools, one school per approach (30 students per group). Table 2 prints mean scores of MSIA 55.20, MCIA 45.73, MSIA+MCIA 463.7 (a misprint in the article, since the test has 100 questions), and conventional instruction (CIA) 39.23, with "MSIA is the most effective".
 
 > "The result indicates that MSIA is the most effective, followed by MCIA and MSIA+MCIA. This means that the three ap proaches are more effective than the Conventional approach which is labeled ‘C’."
 

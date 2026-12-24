@@ -46,6 +46,6 @@ Subgroup comparison of 43 EOP and 202 non-EOP students in the same course cohort
 
 ## Related Claims
 - [The first-generation student score gap shows a small, statistically non-significant reduction on the student-created problem assessment](problem-project-first-gen-gap-not-significant.md) — related
-- [The score gap between URG and non-URG students is significantly reduced on the student-created problem assessment, with near-equal performance between the groups](problem-project-reduces-urg-score-gap.md) — related
+- [In one physics course, the score gap between URG and non-URG students was near zero on a student-created problem assignment, graded non-blind, but not on exams](problem-project-reduces-urg-score-gap.md) — related
 - [The gender gap in scores between female and male students is significantly reduced on a student-created problem assessment compared to traditional exams](problem-project-reduces-gender-score-gap.md) — related
 - [As the Bloom's level of introductory biology exams increases, low-SES students' performance declines more rapidly than middle/high-SES students' of equal prior academic ability, creating an SES-based achievement gap](higher-blooms-exams-widen-ses-gap-intro-biology.md) — related

@@ -13,7 +13,7 @@ generated:
 # Experimentation
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 21 claims (10 for, 8 mixed, 3 against) · 30 studies (12 causal, 9 quant-synthesis, 3 theoretical, 2 review, 2 associational, 2 qualitative), `q1`–`q4` · 12 of 30 report an effect size · 15 claims rest on one study
+> **Evidence** · 21 claims (10 for, 8 mixed, 3 against) · 33 studies (14 causal, 10 quant-synthesis, 3 theoretical, 2 review, 2 associational, 2 qualitative), `q1`–`q4` · 15 of 33 report an effect size · 14 claims rest on one study
 
 ## Description
 Experimentation asks learners to pose a question or prediction, systematically vary conditions, observe outcomes, and revise their understanding based on evidence. It functions as both a learning activity and a model of scientific reasoning: the learner generates a hypothesis, gathers data, and confronts discrepancies between expectation and result.

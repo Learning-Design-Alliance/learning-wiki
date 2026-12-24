@@ -48,4 +48,4 @@ The review reports that "many commercial recorded simulations featuring young, p
 ## Related Claims
 - [Lack of diversity in computing stems from social and structural barriers, not ability or interest](structural-barriers-not-ability-limit-computing-diversity.md) — related
 - [Black women and participants with intersecting identities report being overlooked, facing microaggressions, and experiencing imposter syndrome in tech spaces](intersectional-identity-impact-black-women-tech.md) — related
-- [VP patient representation lacks personalization: many patients unnamed, unimaged, and lacking social context](vp-patient-representation-depersonalization.md) — related
+- [In one collection of 66 virtual patients, about four in ten had no image or video, more than a third had no social context, and one in ten had no name](vp-patient-representation-depersonalization.md) — related

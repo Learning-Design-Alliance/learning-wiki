@@ -47,7 +47,7 @@ fMRI GLM in the same study localized activation for the difficulty × group inte
 ## Related Claims
 
 - [Functional connectivity among six task-difficulty-sensitive ROIs classifies HMA versus LMA individuals at 70.49% accuracy, with PI–MCC, HPC–precuneus and TPJ–NAc edges most diagnostic](functional-connectivity-classifies-math-anxiety.md) — related
-- [Under high task difficulty, HMA individuals accept significantly fewer math problem challenges than LMA individuals, with no group difference under low difficulty](hma-avoid-high-difficulty-math-acceptance.md) — related
+- [When math problems were hard, people with high math anxiety accepted significantly fewer of them than people with low math anxiety; when problems were easy, the groups did not differ significantly](hma-avoid-high-difficulty-math-acceptance.md) — related
 - [HMA individuals show heightened sensitivity to task difficulty but not reward in drift-diffusion modeling of math decisions](hma-task-difficulty-sensitivity-ddm.md) — related
 - [Hippocampal, posterior insula and mid-cingulate activation mediate the math anxiety–avoidance relationship via reduced activation discrepancy between difficulties](hpc-pi-mcc-activation-mediation-avoidance.md) — related
 - [Task difficulty sensitivity mediates the relationship between math anxiety and math avoidance tendency](difficulty-sensitivity-mediation-math-avoidance.md)

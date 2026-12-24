@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Completion of the full training program was higher in the DGT+ arm (11 of those starting, 79%) than in the DGT arm (8, 57%) and F2F arm (8, 57%). [→ Shital S. Muke 2020](#shital-s-muke-2020)
+`q3 i?` Completion of the full training program was higher in the DGT+ arm (11 of the 14 randomized, 79%) than in the DGT arm (8 of 14, 57%) and F2F arm (8 of 14, 57%). [→ Shital S. Muke 2020](#shital-s-muke-2020)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Shital S. Muke, Deepak Tugnawat, Udita Joshi, Aditya Anand, Azaz Khan, Ritu Shri
 
 `q3 · i?` · `causal · r2`
 
-Process-indicator results in Results §3.1 of the pilot RCT (42 randomized, 36 started training). Completion percentages are descriptive; no statistical test of the between-arm completion difference is printed.
+Process-indicator results in Results §3.1 of the pilot RCT (42 randomized, 36 started training). Completion percentages are of the 14 people randomized to each arm and are descriptive; 10 started in F2F, 12 in DGT and 14 in DGT+; no statistical test of the between-arm completion difference is printed.
 
 > "Thus, 27 (64%) participants completed the full training program, with 8 (57%) in F2F, 8 (57%) in DGT, and 11 (79%) in DGT+."
 

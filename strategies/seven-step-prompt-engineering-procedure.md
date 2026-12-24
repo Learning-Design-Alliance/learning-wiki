@@ -41,7 +41,7 @@ The review synthesises the common elements of the frameworks it examined into a 
 
 ## Claims
 
-- [Structured CRISPE-framework prompts elicited more complete and in-depth ChatGPT answers than free-style unstructured prompts](../claims/crispe-prompts-beat-freestyle.md) [+W]
+- [Structured CRISPE-framework prompts can elicit more complete and in-depth ChatGPT answers than free-style unstructured prompts, one case study reports](../claims/crispe-prompts-beat-freestyle.md) [+W]
 - [Prompt engineering is widely framed in the higher education literature as a learnable, and therefore teachable, skill](../claims/prompt-engineering-learnable-skill-review.md) [+W]
 - [Assigning explicit roles, active-voice verb sentences and stacked synonyms strongly increased chatbot response alignment with goal fidelity, cognitive guidance and social-emotional support indicators](../claims/role-personification-prompts-improve-alignment.md) [+W]
 

@@ -46,6 +46,6 @@ Postsurvey results from the apologizing workshop, which the article calls "The m
 
 ## Related Claims
 - [After PCR instruction, apology WDCT scores improved significantly on some criteria but not on politeness in either scenario](pcr-apology-gains-mixed-by-criterion.md) — related
-- [Explicit instruction of the apology speech act significantly improves Iranian EFL learners' appropriate use of apology strategies at both intermediate and advanced proficiency levels](explicit-apology-instruction-improves-pragmatic-appropriateness.md) — related
+- [Iranian EFL classes given extra explicit instruction in apologies wrote more appropriate apologies than classes without it, at both intermediate and advanced levels](explicit-apology-instruction-improves-pragmatic-appropriateness.md) — related
 - [Explicit comparison of L1 and L2 complaints and apologies through the interview project was followed by more appropriate strategies in the posttest](l1-l2-comparison-improves-strategy-use.md) — related
 - [Before instruction, control and experimental groups showed no significant difference in apology speech act performance at either proficiency level](pretest-equivalence-apology-groups.md) — related

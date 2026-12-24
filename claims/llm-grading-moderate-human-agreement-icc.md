@@ -42,6 +42,7 @@ Comparison of each model's grades with human teachers' grades using ICC(2,1) ove
 > "The highest level of agreement was obtained by claude-haiku-3.5, with an ICC value of 0.470, corresponding to a moderate level of agreement. This is the highest score among the compared models."
 
 ## Discussion
+Problems in the article itself, found on checking this page against it: The article contradicts itself: the text calls gpt-4o-mini a high scorer and the clustering section says the gpt-5 and Gemini models mainly give 1.0 with few zeros, but Table 3 shows 0 as the most frequent grade for the gpt-5 models and most Gemini models.
 
 ## Related Claims
 

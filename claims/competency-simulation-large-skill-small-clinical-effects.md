@@ -55,7 +55,7 @@ Pooled analysis by Kirkpatrick outcome level across the 12 competency-versus-non
 - [Most LMIC simulation-based education studies testing significance demonstrate at least partial improvement in patient-level (Kirkpatrick Level 4) outcomes](sbe-lmic-most-studies-partial-improvement-level4.md) — related
 - [Simulation training reached Kirkpatrick level 3 (behavioral change) in five studies, but no study assessed patient outcomes](simulation-kirkpatrick-level3-behavior-no-patient-outcomes.md) — related
 - [Simulation-based training does not significantly improve success rate of procedure completion on patients compared with non-simulation based training](sbt-no-patient-success-benefit-airway.md) — related
-- [Evaluating patient learning is the weakest patient-education competency and the one most responsive to simulation training](evaluating-patient-learning-weakest-simulation-responsive.md) — related
-- [The HUSP simulator enabled students to reach Kirkpatrick level 2 (acquisition of knowledge and skills)](husp-kirkpatrick-level-2.md) — related
+- [Checking what the patient has learned was the weakest patient-education skill among medical students, and simulation-trained students scored far higher on it than the other groups](evaluating-patient-learning-weakest-simulation-responsive.md) — related
+- [Medical students trained on the HUSP ultrasound simulator did not differ significantly from traditionally taught students in success at locating nerves](husp-kirkpatrick-level-2.md) — related
 - [Greater clinical variation among simulated cases is associated with improved patient outcomes (pooled effect size 0.46)](clinical-variation-improves-patient-outcomes.md) — related
 - [Simulation versus non-simulation instruction shows a small, non-significant pooled patient benefit (g = 0.36)](simulation-vs-nonsimulation-patient-outcomes-g036.md) — related

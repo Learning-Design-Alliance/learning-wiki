@@ -59,7 +59,7 @@ In a 2 x 2 x 2 factorial design with college students solving simultaneous equat
 - [Cognitive load when studying depended on instructional method (highest in the worked-out examples condition), but no prior knowledge or test-phase effects emerged](cognitive-load-method-effect-studying.md) — related
 - [Coping versus mastery model benefits depend on task difficulty and observers' prior success](coping-versus-mastery-models-task-difficulty.md) — related
 - [Equation memory shows a strong validity effect (valid > invalid recall) that interacts with equation length](equation-memory-validity-effect-length-interaction.md) — related
-- [Giftedness interacts significantly with instruction type on the learning and recall outcomes in the 2×2×2 study](giftedness-instruction-interaction-significant.md) — related
+- [Inventing before instruction led to better far transfer and calculation than studying an example first for gifted seventh graders, but not for non-gifted students](giftedness-instruction-interaction-significant.md) — related
 - [The worked example effect is explained by reduced element interactivity relative to problem solving, and reverses with expertise](worked-example-effect-element-interactivity-explanation.md) — related
 - [Cognitive load did not clearly increase during group work under high coercion; a three-way interaction of session time, cognitive load and coercion emerged, with a marginal main effect of coercion](cognitive-load-coercion-interaction.md) — related
 - [Instructional method and prior knowledge interact on conceptual understanding of statistics (expertise reversal effect)](expertise-reversal-conceptual-understanding-statistics.md) — related

@@ -65,7 +65,7 @@ The study found that self-diagnosis activities with grade incentives reduced the
 
 ## Related Claims
 - [Advanced physics students do not automatically learn from their mistakes even when provided correct solutions and their own graded exams](advanced-students-do-not-automatically-learn-from-mistakes.md) — related
-- [Students given explicit grade incentives to correct midterm exam mistakes significantly outperform comparison students on identical problems repeated on the final exam](grade-incentives-to-correct-mistakes-improve-final-exam-performance.md) — a broader claim this one bears on
+- [Quantum mechanics classes given grade incentives to correct midterm exam mistakes scored higher than classes without the incentive on the same problems repeated on the final exam](grade-incentives-to-correct-mistakes-improve-final-exam-performance.md) — a broader claim this one bears on
 - [The incentive to correct mistakes had the greatest impact on students who performed poorly on the midterm exam, shrinking the low-high performance gap](mistake-correction-incentive-greatest-benefit-low-performers.md) — possibly the same claim (merge candidate)
 - [Performance on problems administered a second time is widely distributed: some advanced students improved or performed equally well while a comparable number performed less well](wide-distribution-repeat-problem-performance.md) — related
 - [Students using personalized automatic quiz generation corrected previous mistakes more frequently than students with traditional computer-aided question generation](personalized-quiz-generation-improves-mistake-correction.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Collaboration format (individual vs. dyad) was experimentally manipulated alongside feedback format in simulation-based teacher learning
-description: Collaboration format (individual vs.
+title: "Pre-service teachers who worked in dyads with static expert-solution feedback diagnosed less accurately than those working alone or in dyads with adaptive feedback"
+description: "Pre-service teachers who worked in dyads with static expert-solution feedback diagnosed less accurately than those working alone or in dyads with adaptive feedback"
 id: individual-versus-dyad-simulation-collaboration
 status: review
 generated:
@@ -12,38 +12,36 @@ newest_evidence: 2022
 sources:
   - id: sailer-2022
     resource: "https://doi.org/10.1016/j.learninstruc.2022.101620"
-    title: "Sailer, Michael; Bauer, Elisabeth; Hofmann, Riikka; Kiesewetter, Jan; Glas, Julia. (2022). Adaptive Feedback from Artificial Neural Networks Facilitates Pre-Service Teachers' Diagnostic Reasoning in Simulation-based Learning. Learning and Instruction. https://doi.org/10.1016/j.learninstruc.2022.101620"
-    author: Sailer, Michael; Bauer, Elisabeth; Hofmann, Riikka; Kiesewetter, Jan; Glas, Julia
+    title: "Sailer, Michael; Bauer, Elisabeth; Hofmann, Riikka; Kiesewetter, Jan; Glas, Julia; Gurevych, Iryna; Fischer, Frank. (2022). Adaptive Feedback from Artificial Neural Networks Facilitates Pre-Service Teachers' Diagnostic Reasoning in Simulation-based Learning. Learning and Instruction. https://doi.org/10.1016/j.learninstruc.2022.101620"
+    author: Sailer, Michael; Bauer, Elisabeth; Hofmann, Riikka; Kiesewetter, Jan; Glas, Julia; Gurevych, Iryna; Fischer, Frank
     q: 3
-    i: "?"
+    i: 2
     kind: causal
     rigour: "?"
 ---
 
-# Collaboration format (individual vs. dyad) was experimentally manipulated alongside feedback format in simulation-based teacher learning
+# Pre-service teachers who worked in dyads with static expert-solution feedback diagnosed less accurately than those working alone or in dyads with adaptive feedback
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r?` · `q3`
+> **Evidence** · 1 study · causal `r?` · `q3` · `i2` medium
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` The study experimentally manipulated whether learners worked individually or in dyads on the computer lab-based simulations, crossing this with feedback type. [→ Sailer 2022](#sailer-2022)
+`q3 i2` Working in dyads lowered diagnostic accuracy only when the feedback was a static expert solution; with adaptive feedback, dyads and individuals did not differ. Justification quality did not depend on working alone or together. [→ Sailer 2022](#sailer-2022)
 
 ## Evidence
 
 ### Sailer 2022
 
-Sailer, Michael; Bauer, Elisabeth; Hofmann, Riikka; Kiesewetter, Jan; Glas, Julia. (2022). Adaptive Feedback from Artificial Neural Networks Facilitates Pre-Service Teachers' Diagnostic Reasoning in Simulation-based Learning. Learning and Instruction. https://doi.org/10.1016/j.learninstruc.2022.101620
+Sailer, Michael; Bauer, Elisabeth; Hofmann, Riikka; Kiesewetter, Jan; Glas, Julia; Gurevych, Iryna; Fischer, Frank. (2022). Adaptive Feedback from Artificial Neural Networks Facilitates Pre-Service Teachers' Diagnostic Reasoning in Simulation-based Learning. Learning and Instruction. https://doi.org/10.1016/j.learninstruc.2022.101620
 
-`q3 · i?` · `causal · r?`
+`q3 · i2` · `causal · r?`
 
-Design statement for the N = 178 experimental study: the collaboration factor ("individually or in dyads") was manipulated on computer lab-based simulations, crossed with the adaptive-versus-static feedback factor. No cell sizes are printed in the available text.
+In a 2×2 experiment, 178 pre-service teachers (analysed as 60 individuals and 58 dyads) were randomly assigned to work alone or in dyads and to receive adaptive or static feedback on six simulated cases. On an individual post-test without feedback, feedback type and social form interacted for diagnostic accuracy (F(1,112) = 7.96, p = .006, partial η² = 0.066): dyads given static feedback scored .32, against .71 for dyads given adaptive feedback and .74 and .80 for individuals. The same pattern appeared during learning (partial η² = 0.106). Social form had no significant effect on the quality of justifications.
 
 > "Further, we experimentally manipulated whether the learners worked individually or in dyads on the computer lab-based simulations."
 
 ## Discussion
-
-
 ## Related Claims
 - [Automatic adaptive feedback based on artificial neural networks facilitates pre-service teachers' quality of justifications in written assignments in simulation-based learning](adaptive-feedback-improves-diagnosis-justification.md) — related
 - [Adaptive feedback does not improve pre-service teachers' diagnostic accuracy in simulation-based learning](ann-adaptive-feedback-no-diagnostic-accuracy-effect.md) — related

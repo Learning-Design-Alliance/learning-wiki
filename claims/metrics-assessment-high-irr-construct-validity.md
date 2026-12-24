@@ -66,7 +66,7 @@ Same validation phase comparing metrics, task-specific checklist and global rati
 
 ## Related Claims
 - [Validated intraoperative CRT performance metrics reliably distinguish novice from experienced implanters and differentiate performance within similar-experience groups](pbp-metrics-distinguish-novice-expert-crt.md) — related
-- [Task-specific metrics show excellent inter-rater reliability for simulated laparoscopic crural repair assessment](tsm-excellent-inter-rater-reliability-crural-repair.md) — related
+- [Three trained graders agreed well when scoring simulated laparoscopic crural repair with task-specific metrics (ICC = 0.85)](tsm-excellent-inter-rater-reliability-crural-repair.md) — related
 - [PBP-trained trainees show a lower clinical learning-curve failure rate than simulation-only trainees across their first 10 epidurals](pbp-learning-curve-failure-rate-lower.md) — related
 - [Proficiency-based progression training reduces labour epidural failure rate compared with simulation-only training in novice anaesthetic trainees](pbp-training-reduces-labour-epidural-failure-rate.md) — related
 - [HFPS assessment scores showed moderate-to-strong concurrent criteria validity distinguishing early trainees from faculty, but predictive validity was low and discrimination between training levels was inconsistent](hfps-concurrent-validity-predictive-low.md) — related

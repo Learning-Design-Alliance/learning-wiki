@@ -46,4 +46,4 @@ Qualitative analysis of LA teaching reflections across Fall 2012 and Winter 2013
 
 ## Related Claims
 - [The shift toward intellectual valuing co-occurred with more detailed attention to student thinking](valuing-shift-co-occurs-attention-student-thinking.md) — related
-- [STEM PLC participation increases teachers' deliberation about students' mathematics or science thinking and shifts instruction toward attention to student reasoning and diverse problem-solving modes](stem-plc-instructional-practice-shifts.md) — related
+- [Studies in a 2010 synthesis reported that teachers in STEM PLCs deliberated more about students' mathematics or science thinking and gave more instructional attention to student reasoning and diverse problem-solving modes](stem-plc-instructional-practice-shifts.md) — related

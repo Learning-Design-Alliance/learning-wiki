@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Astrobites-based reading assignments significantly improved the perceived ability of undergraduates in astronomy-related courses to parse jargon in research literature"
-description: "Astrobites-based reading assignments significantly improved the perceived ability of undergraduates in astronomy-related courses to parse jargon in research literature"
+title: "Undergraduates in astronomy-related courses rated their ability to parse jargon in research literature higher after an Astrobites-based reading assignment than before it"
+description: "Undergraduates in astronomy-related courses rated their ability to parse jargon in research literature higher after an Astrobites-based reading assignment than before it"
 id: astrobites-reading-jargon-perception-improved
 status: review
 generated:
@@ -9,26 +9,25 @@ generated:
   at: 2026-11-19
 evidence_strength: moderate
 newest_evidence: 2025
-source_checked: 2026-12-05
 sources:
   - id: briley-l-lewis-2025
     resource: "https://doi.org/10.1103/physrevphyseducres.21.010124"
     title: "Briley L. Lewis, Abygail R. Waggoner, Emma Clarke, Alison L. Crisp, Mark Dodici, Graham M. Doskoch, Michael M. Foley, Ryan Golant, Skylar Grayson, Sahil Hegde, Nathalie Korhonen Cuestas, Charles J. Law, R.R. Lefever, Ishan Mishra, Mark Popinchalk, Sabina Sagynbayeva, Samantha L. Wong, Wei Yan (Astrobites Collaboration), Kaitlyn L. Ingraham Dixie, K. Supriya. (2025). Improving Undergraduate Astronomy Students' Skills with Research Literature via Accessible Summaries: An Exploratory Case Study with Astrobites-based Reading Assignments. [doi:10.1103/physrevphyseducres.21.010124](https://doi.org/10.1103/physrevphyseducres.21.010124)"
     author: Briley L. Lewis, Abygail R. Waggoner, Emma Clarke, Alison L. Crisp, Mark Dodici, Graham M. Doskoch, Michael M. Foley, Ryan Golant, Skylar Grayson, Sahil Hegde, Nathalie Korhonen Cuestas, Charles J. Law, R.R. Lefever, Ishan Mishra, Mark Popinchalk, Sabina Sagynbayeva, Samantha L. Wong, Wei Yan (Astrobites Collaboration), Kaitlyn L. Ingraham Dixie, K. Supriya
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 2
 ---
 
-# Astrobites-based reading assignments significantly improved the perceived ability of undergraduates in astronomy-related courses to parse jargon in research literature
+# Undergraduates in astronomy-related courses rated their ability to parse jargon in research literature higher after an Astrobites-based reading assignment than before it
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2025 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Evidence** · 1 study · design `r2` · `q1`
+> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Students' perceived ability with jargon significantly improved after the reading assignment (p < 0.001, BF10 = 15.1, strong evidence). [→ Briley L. Lewis 2025](#briley-l-lewis-2025)
+`q1 i?` Students' self-rated ability with jargon was significantly higher after the reading assignment than before it (p < 0.001, BF10 = 15.1, strong evidence). [→ Briley L. Lewis 2025](#briley-l-lewis-2025)
 
 ## Evidence
 
@@ -36,9 +35,9 @@ sources:
 
 Briley L. Lewis, Abygail R. Waggoner, Emma Clarke, Alison L. Crisp, Mark Dodici, Graham M. Doskoch, Michael M. Foley, Ryan Golant, Skylar Grayson, Sahil Hegde, Nathalie Korhonen Cuestas, Charles J. Law, R.R. Lefever, Ishan Mishra, Mark Popinchalk, Sabina Sagynbayeva, Samantha L. Wong, Wei Yan (Astrobites Collaboration), Kaitlyn L. Ingraham Dixie, K. Supriya. (2025). Improving Undergraduate Astronomy Students' Skills with Research Literature via Accessible Summaries: An Exploratory Case Study with Astrobites-based Reading Assignments. [doi:10.1103/physrevphyseducres.21.010124](https://doi.org/10.1103/physrevphyseducres.21.010124)
 
-`q2 · i?` · `design · r2`
+`q1 · i?` · `design · r2`
 
-Paired pre/post Likert survey analysis of 52 undergraduates enrolled in astronomy-related courses (majors and students intending related subjects or careers) across seven courses at six institutions during 2022-2023; paired t-tests with Bayes factors. Table II reports Jargon p-value < 0.001, CI95% [0.10 0.39], BF10 15.1 (strong), power 0.70203. The article states there is "strong evidence in change in perceived ability with jargon".
+Paired pre/post Likert survey analysis of 52 undergraduates enrolled in astronomy-related courses (majors and students intending related subjects or careers) across seven courses at six institutions during 2022-2023; paired t-tests with Bayes factors. There was no comparison group, and the survey measured perceived ability, not tested skill. Table II reports Jargon p-value < 0.001, CI95% [0.10 0.39], BF10 15.1 (strong), power 0.70203. The article states there is "strong evidence in change in perceived ability with jargon".
 
 > "There is strong evidence in change in perceived ability with jargon and moderate evidence for change in perceived ability with conceptual understanding/intuition."
 

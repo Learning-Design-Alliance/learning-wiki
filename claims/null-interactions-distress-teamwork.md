@@ -67,7 +67,7 @@ Outcome-specific two-way ANOVAs (Table 3) showed no statistically significant gr
 - [Academic Anxiety](../learner-variables/academic-anxiety.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [The omnibus multivariate effect of the digital game delivery method on the two achievement outcomes was non-significant with a small printed effect size (Partial η² = .04)](manova-omnibus-dgbl-effect-negligible.md) — related
+- [A 10-day digital game on swine diseases gave no significant difference from lecture and discussion in students' animal science or mathematics scores](manova-omnibus-dgbl-effect-negligible.md) — related
 - [Victim age (adult vs. child) did not significantly affect public perceptions in this vignette experiment, contrary to prior findings](victim-age-no-effect-perceptions-vignette.md) — related
 - [The interpersonal trust group-by-wave interaction across partnered Latin dance, conventional Latin dance, and football was statistically significant after Holm adjustment, with a small effect size](partnered-dance-its-interaction-significant.md) — related
 - [Within the partnered Latin dance group, between-wave group-level means changed significantly on all five outcomes, whereas neither comparison group showed significant between-wave change](partnered-dance-within-group-wave-changes.md) — reports the opposite

@@ -38,7 +38,7 @@ The article's peer tutor preparation involved selecting six phase 2 MBBS student
 
 ## Claims
 
-- [Peer tutors using Peyton's four-step method taught basic suturing skills to undergraduates as effectively as faculty, with no significant OSCE score difference between PAL and FAL groups](../claims/pal-fal-equivalent-suturing-osce.md) [+W]
+- [Undergraduates taught basic suturing with Peyton's four-step method by peer tutors or by faculty did not differ significantly in OSCE scores](../claims/pal-fal-equivalent-suturing-osce.md) [+W]
 - [Students trained by peer tutors reported significantly higher confidence in performing suturing in the skill lab and on real patients than faculty-trained students](../claims/pal-higher-confidence-suturing.md) [+W]
 
 ## Related Patterns

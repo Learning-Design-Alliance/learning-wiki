@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "LoU Interview ratings correlated .65 with readers' ratings of written ethnographic protocols, which the author read as support for the interview's validity tempered by second-hand information"
-description: "LoU Interview ratings correlated .65 with readers' ratings of written ethnographic protocols, which the author read as support for the interview's validity tempered by second-hand information"
+title: "LoU Interview ratings correlated .98 with ratings by ethnographers who observed the teacher for a day, and .65 with ratings by readers of the written protocols"
+description: "LoU Interview ratings correlated .98 with ratings by ethnographers who observed the teacher for a day, and .65 with ratings by readers of the written protocols"
 id: lou-interview-validated-against-ethnography
 status: review
 generated:
@@ -22,7 +22,7 @@ sources:
     rigour: 2
 ---
 
-# LoU Interview ratings correlated .65 with readers' ratings of written ethnographic protocols, which the author read as support for the interview's validity tempered by second-hand information
+# LoU Interview ratings correlated .98 with ratings by ethnographers who observed the teacher for a day, and .65 with ratings by readers of the written protocols
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
@@ -31,7 +31,7 @@ sources:
 <!-- deprecated title (2026-10-05, overstated its evidence): LoU Interview ratings correlate strongly with ethnographers' full-day observations, supporting interview validity -->
 
 ## Subclaims
-`q2 i?` The correlation between the consensus reader rating (based on written protocols) and the consensus interview rating was .65, which the authors read as support tempered by the difficulty of conveying information second hand. [→ Loucks 1977](#loucks-1977)
+`q2 i?` The interview rating correlated .98 with the rating of an ethnographer who had observed the teacher for a day. The correlation between the consensus reader rating (based on written protocols) and the consensus interview rating was .65, which the authors read as support tempered by the difficulty of conveying information second hand. [→ Loucks 1977](#loucks-1977)
 
 ## Evidence
 
@@ -41,7 +41,7 @@ Loucks, Susan F. (1977). Levels of Use of the Innovation: The Conceptualization 
 
 `q2 · validity comparison within an ethnographic study` · `i? · r = .65, an agreement coefficient, not an effect size` · `design · r2`
 
-Second validity comparison in the same ethnographic study, between consensus ratings by two readers of the written ethnographic protocols and the consensus interview rating, showing weaker agreement than the ethnographer comparison.
+Second validity comparison in the same ethnographic study, between consensus ratings by two readers of the written ethnographic protocols and the consensus interview rating, showing weaker agreement than the first and more important comparison, with the ethnographer's own rating (.98). The study covered 17 junior high school teachers using one science curriculum.
 
 > "The coefficient for the second comparison was .65, which lent support to the validity of the interview, although at the same time revealing the difficulty involved in conveying sufficient information second hand"
 

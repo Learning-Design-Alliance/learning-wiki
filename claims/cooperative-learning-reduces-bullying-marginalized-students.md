@@ -48,7 +48,7 @@ Cluster randomized trial of 15 rural middle schools (N = 1,460 7th graders) usin
 - [Safety](../learner-variables/safety.md) — outcome: instruction changes it
 
 ## Related Claims
-- [Cooperative learning reduced emotional problems and increased peer relatedness for all students, not only marginalized students](cooperative-learning-main-effects-emotional-problems-relatedness.md) — related
+- [Cooperative learning reduced students' self-reported emotional problems and raised peer relatedness across the whole sample, not mainly among marginalized students](cooperative-learning-main-effects-emotional-problems-relatedness.md) — related
 - [Cooperative learning showed no significant main effect on bullying across the full sample](cooperative-learning-no-main-effect-bullying.md) — related
 - [Cooperative learning significantly reduced victimization among marginalized middle school students](cooperative-learning-reduces-victimization-marginalized.md) — related
 - [Cooperative learning significantly reduced perceived stress among marginalized middle school students](cooperative-learning-reduces-perceived-stress-marginalized.md) — related

@@ -46,5 +46,5 @@ The article's narrative summary of earlier experiments, some by its own authors,
 
 ## Related Claims
 - [Several weeks of home doll play improves 4- to 8-year-olds' false belief reasoning more than creative tablet play](home-doll-play-improves-false-belief-reasoning-over-tablet.md) — related
-- [False-belief training improves preschoolers' theory of mind scores but the review reports it has no effect on language skills](false-belief-training-no-language-effect.md) — related
+- [False-belief training improved preschoolers' theory of mind scores but not their language skills, according to one study cited in the article](false-belief-training-no-language-effect.md) — related
 - [DCCS training in preschoolers transfers to false-belief understanding](dccs-training-transfers-false-belief.md) — related

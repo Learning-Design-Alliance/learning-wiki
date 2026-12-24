@@ -43,7 +43,7 @@ The study draws on what the authors call "rich assessment data from three states
 ## Claims
 
 - [Kindergarten entry-age effects do not differ by gender or race](../claims/entry-age-effects-no-gender-race-differences.md) [+W]
-- [Older entrants show higher kindergarten growth rates but lower growth rates in 1st and 2nd grades](../claims/entry-age-growth-rate-tradeoff.md) [+W]
+- [Children who enter kindergarten a year older start ahead and grow faster in kindergarten, but grow more slowly in 1st and 2nd grades, so their lead narrows](../claims/entry-age-growth-rate-tradeoff.md) [+W]
 - [Being a year older at kindergarten entry leads to higher initial achievement](../claims/older-entry-higher-initial-achievement.md) [+W]
 
 ## Related Elements

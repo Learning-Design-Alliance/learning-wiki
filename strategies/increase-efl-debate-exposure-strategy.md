@@ -42,7 +42,7 @@ In its implications the article recommends that "the students should be given mo
 - [Debate contributed 96.1% to speaking skill achievement, with fluency the largest contributing aspect (67.4%)](../claims/debate-contribution-speaking-aspects.md) [+W]
 - [Students taught with WSDC debate significantly outperformed control students on both critical thinking and speaking posttests](../claims/debate-outperforms-control-ct-and-speaking.md) [+W]
 - [WSDC debate instruction significantly improved tenth-grade EFL students' critical thinking achievement within the experimental group](../claims/wsdc-debate-improves-efl-critical-thinking.md) [+W]
-- [WSDC debate instruction significantly improved tenth-grade EFL students' speaking skill achievement within the experimental group](../claims/wsdc-debate-improves-efl-speaking-skill.md) [+W]
+- [Tenth-grade EFL students taught with WSDC debate had higher rated speaking skill at posttest than a comparison group given no treatment](../claims/wsdc-debate-improves-efl-speaking-skill.md) [+W]
 
 ## Related Patterns
 - [Debate](../patterns/debate.md): carries out the whole pattern

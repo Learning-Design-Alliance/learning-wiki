@@ -40,7 +40,7 @@ The article recommends organizing YouTube integration into three phases, stating
 
 ## Claims
 
-- [Integrating YouTube videos into EFL instruction produced significantly higher post-test content learning than lecture-based instruction](../claims/youtube-integration-higher-efl-posttest-scores.md) [+W]
+- [EFL student teachers taught a course with YouTube videos, discussion and slides scored higher on a content test than a group taught by lecture](../claims/youtube-integration-higher-efl-posttest-scores.md) [+W]
 - [The article's conclusion reports that the YouTube group outperformed the control group on post-test means and that the effect was more profound at the easy and advanced proficiency levels](../claims/youtube-efl-experimental-group-posttest-advantage-reported.md) [+W]
 - [The article's discussion reports an improvement of at least 60% in usage of new words and 50% in listening skills](../claims/youtube-efl-discussion-reported-60-vocab-50-listening-gains.md) [+W]
 - [Teachers of the YouTube-integrated classes reported strong exposure to natural language use and boosted student morale and motivation](../claims/youtube-efl-teacher-reported-authentic-exposure-motivation.md) [+W]

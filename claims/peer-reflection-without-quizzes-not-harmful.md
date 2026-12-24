@@ -45,8 +45,8 @@ Table 1 t-test comparison of daytime vs evening classes before (Fall 2006) and d
 
 
 ## Related Claims
-- [Improvement from midterm to final exam was larger for the peer-reflection group, while final exam scores showed essentially no difference between groups](peer-reflection-larger-midterm-to-final-gain.md) — related
+- [In one physics course, exam averages fell less from midterm to final in peer-reflection recitations than in traditional ones, and final exam averages were essentially equal](peer-reflection-larger-midterm-to-final-gain.md) — related
 - [Students who received peer-reflection recitations drew diagrams on more final-exam problems than traditional-recitation students even though no credit was given for diagrams](peer-reflection-group-more-diagrams-final-exam.md) — related
 - [Course outcomes between the daytime and evening sections showed a significant midterm difference only in the peer-reflection year, with no significant final-exam difference in either year](pr-versus-traditional-section-exam-outcomes-mixed.md) — possibly the same claim (merge candidate)
-- [Students in tutorial sections performed much better on quantitative exam problems than students in traditional problem-solving recitations](tutorials-improve-quantitative-problem-performance.md) — related
+- [A class with conceptual tutorials did better than a recitation class on a quantitative optics exam problem, but about the same on a heat transfer problem its tutorials had not covered](tutorials-improve-quantitative-problem-performance.md) — related
 - [Secondary classes with weekly quizzes scored better on final exams than classes with only one or two quizzes](rosenshine-weekly-quizzes-better-final-exams.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "The survey reports, citing Lee and Brunskill, that individualized BKT in an intelligent tutoring system reduced by about half the questions required for 20% of students to achieve mastery."
-description: "The survey reports, citing Lee and Brunskill, that individualized BKT in an intelligent tutoring system reduced by about half the questions required for 20% of students to achieve mastery."
+title: "The survey reports, citing Lee and Brunskill, that individualized BKT in an intelligent tutoring system could cut by about half the questions required for 20% of students to achieve mastery."
+description: "The survey reports, citing Lee and Brunskill, that individualized BKT in an intelligent tutoring system could cut by about half the questions required for 20% of students to achieve mastery."
 id: individualized-bkt-reduces-questions-needed-for-mastery
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# The survey reports, citing Lee and Brunskill, that individualized BKT in an intelligent tutoring system reduced by about half the questions required for 20% of students to achieve mastery.
+# The survey reports, citing Lee and Brunskill, that individualized BKT in an intelligent tutoring system could cut by about half the questions required for 20% of students to achieve mastery.
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`

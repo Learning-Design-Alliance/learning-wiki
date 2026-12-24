@@ -47,7 +47,7 @@ Problems in the article itself, found on checking this page against it: abstract
 ## Related Claims
 - [Metaverse immersive teaching produced higher scores than traditional simulation-based teaching at all four OSCE stations, with statistically significant differences](metaverse-osce-outperforms-traditional-simulation.md) — possibly the same claim (merge candidate)
 - [The bronchoscopic lung segment recognition station showed the largest group gap, with the metaverse group scoring 75.00 ± 13.04 versus the control group's 52.33 ± 14.07 (t = 6.221, P < 0.001)](bronchoscopy-station-largest-metaverse-advantage.md) — a narrower finding that bears on this claim
-- [Simulation training across medical and surgical scenarios yields significantly higher OSCE scores than didactic lectures across two year groups](simulation-higher-osce-scores-zhang.md) — related
+- [Medical students at sites with simulation training scored higher on OSCE stations than those at sites with didactic lectures, in two year groups](simulation-higher-osce-scores-zhang.md) — related
 - [AI-assisted CBL+FC residents achieve higher OSCE total scores than lecture controls, driven by history collection and physical examination stations](ai-assisted-cbl-fc-osce-total-scores.md) — related
 - [Modified Peyton’s four-step approach yields higher immediate post-training OSCE scores than traditional Peyton in resident clinical skills training](modified-peyton-higher-immediate-osce.md) — related
 - [OBE-PBL teaching improves total practical assessment scores, with no difference at the neurological examination station](obe-pbl-practical-assessment-station-pattern.md) — related

@@ -68,6 +68,6 @@ Log-data analysis of problems completed during tutoring: no difference (F < 1). 
 - [Diagram interaction improves posttest transfer on diagram application items, especially when diagram application explanations were not practiced](diagram-interaction-posttest-diagram-application-transfer.md) — related
 - [Diagram interaction tends to improve solvability-decision transfer at posttest and delayed posttest, but not significantly](diagram-interaction-solvability-decisions-marginal.md) — related
 - [Learners working with tree diagrams performed fewer manipulations in the simulations than learners in other conditions](diagram-condition-fewer-simulation-manipulations.md) — related
-- [Adding equations to tree diagrams reduced cognitive load but did not improve learning outcomes](adding-equations-to-diagrams-reduced-load-not-outcomes.md) — related
+- [Learners given tree diagrams with equations rated their cognitive load lower than learners given tree diagrams alone, but did not learn more](adding-equations-to-diagrams-reduced-load-not-outcomes.md) — related
 - [Adding diagram application explanations to practice showed no additive learning benefits over diagram interaction alone](diagram-application-explanations-no-additive-benefit.md) — related
 - [No condition differences at posttest on problem-solving skills practiced in the tutor](no-condition-differences-practiced-skills-posttest.md) — related

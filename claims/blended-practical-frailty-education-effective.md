@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Frailty education is most effective when it combines practical strategies with online and face-to-face demonstrations or mentoring
-description: Frailty education is most effective when it combines practical strategies with online and face-to-face demonstrations or mentoring
+title: "Frailty education can improve health professionals' knowledge and recognition of frailty, especially when it includes practical strategies and mixes online with face-to-face demonstrations or mentoring"
+description: "Frailty education can improve health professionals' knowledge and recognition of frailty, especially when it includes practical strategies and mixes online with face-to-face demonstrations or mentoring"
 id: blended-practical-frailty-education-effective
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Frailty education is most effective when it combines practical strategies with online and face-to-face demonstrations or mentoring
+# Frailty education can improve health professionals' knowledge and recognition of frailty, especially when it includes practical strategies and mixes online with face-to-face demonstrations or mentoring
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Education improves knowledge and recognition of frailty, especially when it includes practical strategies and a combination of online and face-to-face demonstrations or mentoring. [→ Bregar Branko 2026](#bregar-branko-2026)
+`q2 i?` Education can improve health professionals' knowledge and recognition of frailty, especially when it includes practical strategies and a combination of online and face-to-face demonstrations or mentoring. [→ Bregar Branko 2026](#bregar-branko-2026)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Bregar Branko, Vatovec Katarina, Ferlan Istinič Marjeta, Mikolič Brence Petra,
 
 `q2 · i?` · `review · r2`
 
-The review's synthesis statement, citing Avgerinou et al. and Kotsani et al., both qualitative/quantitative studies of primary-level professionals' views and educational needs. The review attributes the finding; no effect size is printed.
+The review's synthesis statement, citing Avgerinou et al. and Kotsani et al., one a qualitative study of primary care professionals' training needs and the other an evaluation of a short frailty course. The review reports no comparison of training formats and prints no effect size.
 
 > "Research shows that education can be effective in improving knowledge and recognition of frailty, especially when it includes practical strategies and a combination of online and face-to-face demonstrations or mentoring [60, 66]."
 

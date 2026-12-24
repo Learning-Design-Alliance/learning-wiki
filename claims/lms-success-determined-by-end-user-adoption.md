@@ -46,4 +46,4 @@ The article's concluding assertion, stated without new data or cited measurement
 
 ## Related Claims
 - [Students are typically excluded from LMS implementation decision-making despite being major stakeholders](students-excluded-lms-decision-making.md) — related
-- [LMS process indicators documented adaptive engagement during the eight-week intervention, with most experimental students reaching mastery by unit end](lms-process-indicators-pilot.md) — related
+- [In an adaptive sixth-grade science unit with an 80% mastery threshold, students needed 2–4 remediation cycles each; 60% reached mastery without repeated remediation and all reached it by the end of the unit](lms-process-indicators-pilot.md) — related

@@ -53,5 +53,4 @@ Interpretation of physics competition participation changes across the decade, p
 - [The association between development index and competition participation strengthened over the decade: differences among counties were less striking in 2001–2003 than in 2007–2009](social-differentiation-recent-trend-physics-math.md) — related
 - [Croatian counties with the highest development index (Zagreb, Varaždin, Međimurje) show the highest science-competition participation in almost all disciplines](high-development-counties-highest-competition-participation.md) — related
 - [Leader Teachers’ practice changed dramatically over three years of intensive professional development, but spread of the reform to colleagues was uneven](leader-teacher-diffusion-uneven.md) — related
-- [The authors' mentored projects show high competition placement rates and frequent publication](mentored-science-project-outcome-rates.md) — related
 - [Twelve first-year high school students developed physics curriculum knowledge and practical competencies through the metarecycling project, winning science-fair recognition](estudantes-aprendizagem-fisica-metareciclagem-reconhecimento.md) — related
