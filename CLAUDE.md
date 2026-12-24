@@ -230,7 +230,7 @@ reasons and the numbers (moved there 2026-10-09, when this file had reached 272 
   `assets/javascripts/lt-page.js`); Pagefind indexes the full pages first, so search is unchanged. Measured
   745 MB -> 481 MB. A reader without JavaScript, and a crawler that runs none, sees only the stub. The repo is
   untouched by it: the rule above (shrink by rendering, never by removing) still holds.
-- **Deploys replace the published tree** (`keep_files: false`), carrying open PR previews over,
+- **Deploys replace the published tree** (`scripts/publish_site.sh`, never an action that checks gh-pages out: it took 80 minutes, 2026-12-24), carrying open PR previews over,
   so renamed and deleted pages do not accumulate. Measured in bytes on 2026-10-27, the site was 625 MB
   at 44,700 pages (long tail 371 MB, Pagefind 113 MB; about 12 KB a long-tail page), so the 1 GB
   Pages limit is roughly 30,000 pages away. The 2026-10-12 figure (21 KB a page, 48,000 pages) read
