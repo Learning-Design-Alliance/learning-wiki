@@ -1,0 +1,1505 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Teach learners to produce any genre of text or product by first building the relevant context knowledge, then analyzing and modeling expert examples, then jointly constructing an example with the teacher, and finally having learners construct their own with support progressively withdrawn.">
+      
+      
+      
+        <link rel="canonical" href="https://wiki.learningdesignalliance.org/patterns/teaching-learning-cycle/">
+      
+      
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../branding/lda-monogram-dawn.svg">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
+    
+    
+      
+        <title>Teaching-Learning Cycle (Model–Joint Construction–Independent Construction) - Learning Design Wiki</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+    
+    
+      <link rel="stylesheet" href="../../branding/lda-theme.css">
+    
+      <link rel="stylesheet" href="../../branding/lda-bar.css">
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  <script src="../../branding/lda-bar.js" data-palette="../../"></script></head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#teaching-learning-cycle-modeljoint-constructionindependent-construction" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="lda-bar is-wiki has-search" data-md-component="header"><label class="lda-menu" for="__drawer" aria-label="Menu" title="Menu"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6.5h18M3 12h18M3 17.5h18"/></svg></label><a class="mark" href="https://www.learningdesignalliance.org" aria-label="Learning Design Alliance"><svg aria-hidden="true" focusable="false" width="157" height="68" viewBox="35 40 157 68" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M156.697 100C157.088 100 157.444 100.228 157.606 100.584L160.353 106.584C160.655 107.246 160.171 108 159.442 108H139.303C138.912 108 138.556 107.772 138.394 107.416L135.648 101.416C135.345 100.754 135.829 100 136.558 100H156.697ZM53.4473 40C54.4823 40.0001 54.9531 40.3765 54.9531 41.0352C54.9531 41.694 54.6705 41.9767 54.0117 42.4473L51.0938 44.6113C50.0585 45.3643 49.9648 45.6474 49.9648 47.1533V97.7881H69.0703C73.8702 97.7881 75.2818 96.9407 77.1641 93.835L79.7998 89.5996C80.1365 89.0104 80.3981 88.6483 80.9883 88.5781V47.1533C80.9883 45.6474 80.8937 45.3643 79.8584 44.6113L76.9414 42.4473C76.2826 41.9767 76 41.694 76 41.0352C76.0001 40.3764 76.4706 40 77.5059 40H103.671C122.871 40.0002 136.235 53.0826 136.235 72C136.235 90.9174 122.871 104 103.671 104H36.5059C35.4708 104 35.0002 103.623 35 102.965C35 102.306 35.2826 102.023 35.9414 101.553L38.8584 99.3877C39.8937 98.6348 39.9883 98.3526 39.9883 96.8467V47.1533C39.9883 45.6474 39.8937 45.3643 38.8584 44.6113L35.9414 42.4473C35.2826 41.9767 35 41.694 35 41.0352C35.0001 40.3764 35.4707 40 36.5059 40H53.4473ZM145.312 40C146.169 40 146.456 40.2792 146.885 41.1855L176.27 102.536C176.77 103.512 176.127 104 175.197 104H167.619C166.69 104 166.475 103.651 166.046 102.814L136.589 41.4639C136.16 40.5577 136.733 40 137.662 40H145.312ZM160.867 40C161.725 40 162.011 40.2792 162.44 41.1855L191.825 102.536C192.326 103.512 191.682 104 190.753 104H183.175C182.245 104 182.031 103.651 181.602 102.814L152.145 41.4639C151.716 40.5577 152.288 40 153.218 40H160.867ZM90.9648 97.9766H100.847C115.058 97.9766 125.694 90.0704 125.694 72C125.694 53.9295 115.058 46.0234 100.847 46.0234H90.9648V97.9766Z" fill="currentColor"/>
+</svg></a><a class="name" href="../../">Learning Design Wiki</a><form class="lt-header-search" action="../../search/" role="search"><input name="q" type="search" placeholder="Search" aria-label="Search the wiki" ></form><nav class="sites" aria-label="Learning Design Alliance sites"><a href="https://reports.learningdesignalliance.org">Reports</a><a href="https://sim.learningdesignalliance.org">Simulator</a><a href="../../" aria-current="true">Wiki</a></nav><span class="tools"><a href="https://github.com/Learning-Design-Alliance/learning-wiki" aria-label="Learning Design Wiki on GitHub" title="GitHub"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="currentColor"><path d="M12,2A10,10 0 0,0 2,12C2,16.42 4.87,20.17 8.84,21.5C9.34,21.58 9.5,21.27 9.5,21C9.5,20.77 9.5,20.14 9.5,19.31C6.73,19.91 6.14,17.97 6.14,17.97C5.68,16.81 5.03,16.5 5.03,16.5C4.12,15.88 5.1,15.9 5.1,15.9C6.1,15.97 6.63,16.93 6.63,16.93C7.5,18.45 8.97,18 9.54,17.76C9.63,17.11 9.89,16.67 10.17,16.42C7.95,16.17 5.62,15.31 5.62,11.5C5.62,10.39 6,9.5 6.65,8.79C6.55,8.54 6.2,7.5 6.75,6.15C6.75,6.15 7.59,5.88 9.5,7.17C10.29,6.95 11.15,6.84 12,6.84C12.85,6.84 13.71,6.95 14.5,7.17C16.41,5.88 17.25,6.15 17.25,6.15C17.8,7.5 17.45,8.54 17.35,8.79C18,9.5 18.38,10.39 18.38,11.5C18.38,15.32 16.04,16.16 13.81,16.41C14.17,16.72 14.5,17.33 14.5,18.26C14.5,19.6 14.5,20.68 14.5,21C14.5,21.27 14.66,21.59 15.17,21.5C19.14,20.16 22,16.42 22,12A10,10 0 0,0 12,2Z"/></svg></a><button type="button" class="lda-theme" hidden><svg class="system" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4.5" width="18" height="12" rx="1.5"/><path d="M8.5 20h7M12 16.5V20"/></svg><svg class="sun" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.5M12 19v2.5M2.5 12H5M19 12h2.5M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></svg><svg class="moon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a7 7 0 0 0 10.5 10.5z"/></svg></button></span></header><div hidden><form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme)" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 16H3V4h18m0-2H3c-1.11 0-2 .89-2 2v12a2 2 0 0 0 2 2h7v2H8v2h8v-2h-2v-2h7a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_2" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_2">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script></div>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="Learning Design Wiki" class="md-nav__button md-logo" aria-label="Learning Design Wiki" data-md-component="logo">
+      
+  <img src="../../branding/lda-monogram-lapis.svg" alt="logo">
+
+    </a>
+    Learning Design Wiki
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/Learning-Design-Alliance/learning-wiki" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
+  </div>
+  <div class="md-source__repository">
+    Learning-Design-Alliance/learning-wiki
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../questions/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Common Questions
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../situations/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Design for a Situation
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+      
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Application
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Application
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../principles/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Principles
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Patterns
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../elements/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Elements
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../strategies/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Strategies
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../designs/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Designs
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../products/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Products & Programmes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+      
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Research
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Research
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../claims/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Claims
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../theories/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Theories
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../learner-variables/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Learner Variables
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+      
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6" >
+        
+          
+          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Methods
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Methods
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../processes/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Design Processes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../methods/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Design Methods
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../research-methods/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Research Methods
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+      
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_7" >
+        
+          
+          <label class="md-nav__link" for="__nav_7" id="__nav_7_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    About
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_7">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    About
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../evidence/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    State of the Evidence
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../disagreements/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Where Studies Disagree
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../pooled-estimates/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Published Pooled Estimates
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../checks/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    How Claims Are Checked
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../CLAUDE/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Schema & Guide
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#description-and-scope" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Description and scope
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#inputs-establish-the-design-brief" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Inputs: establish the design brief
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#sequence-and-conditional-policy" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Sequence and conditional policy
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#choosing-configurations-from-evidence" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Choosing configurations from evidence
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#fitting-the-design-to-a-situation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Fitting the design to a situation
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#the-evidence-by-question" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The evidence by question
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#elements-and-limits" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Elements and limits
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#phases-and-elements" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Phases and elements
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#further-evidence-not-yet-read-against-this-model" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Further evidence, not yet read against this model
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#claims" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Claims
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#related-patterns" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Related Patterns
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#examples" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Examples
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#key-sources" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Key Sources
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+                
+
+
+
+  
+
+
+              
+              <article class="md-content__inner md-typeset" data-pagefind-body data-pagefind-filter="kind:Pattern"><span data-pagefind-filter="tier:canonical"></span>
+                
+                  
+
+
+
+<h1 id="teaching-learning-cycle-modeljoint-constructionindependent-construction">Teaching-Learning Cycle (Model–Joint Construction–Independent Construction)<a class="headerlink" href="#teaching-learning-cycle-modeljoint-constructionindependent-construction" title="Permanent link">&para;</a></h1>
+<blockquote>
+<p><strong>Pattern</strong> · <a href="../">All patterns</a><br />
+<strong>Evidence</strong> · 21 claims (13 for, 8 mixed) · 17 studies (11 causal, 4 quant-synthesis, 1 qualitative, 1 design), <code>q1</code>–<code>q3</code> · 10 of 17 report an effect size · 19 claims rest on one study</p>
+</blockquote>
+<h2 id="description-and-scope">Description and scope<a class="headerlink" href="#description-and-scope" title="Permanent link">&para;</a></h2>
+<p>A reusable policy for a unit that teaches learners to produce a type of text or product (a genre) through four phases: <strong>build the field → model and deconstruct mentor examples → joint construction with the teacher → independent construction with support faded</strong>. The teacher's decisions are shown first, then shared, then handed over. It draws on the <a href="../../principles/modeling/">Modeling</a>, <a href="../../principles/scaffolding/">Scaffolding</a> and <a href="../../principles/worked-examples/">Worked Examples</a> principles, and it is close to the <a href="../../elements/gradual-release/">Gradual Release</a> element. It is used where the target has a recognisable purpose, structure and language choices, such as a report, an application, a classified ad or an argument. It also fits a product with a conventional form.</p>
+<p>The wiki holds several designs that use it. The Concentrated Language Encounter approach is organised as staged lesson sequences that produce target texts through scaffolding, routines and teacher-student negotiation. An ESP writing course uses a five-stage version of the cycle as its core instructional design.</p>
+<p><strong>No claim in this wiki tests the cycle as a whole, or any single phase of it, against a comparison condition.</strong> The claims below bear on parts: explicit genre instruction, examples after explanation, direct instruction against modeling, and teacher views of one phase. They also bear on packages that include the cycle's ideas. The phase dosing and fading schedule below are an <strong>untested design proposal</strong>. Use them to gather observations of what learners can produce alone, not to certify that a genre has been learned because a joint text came out well.</p>
+<h2 id="inputs-establish-the-design-brief">Inputs: establish the design brief<a class="headerlink" href="#inputs-establish-the-design-brief" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Record or elicit</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Learner and starting observation</td>
+<td>A short unsupported attempt at the target text before teaching is the cheapest observation. Also record what learners already know about the topic and the audience, their language of instruction, and prior exposure to the genre. Preserve unknowns rather than labelling learners <code>novice</code> or <code>advanced</code>.</td>
+</tr>
+<tr>
+<td>Context and activities</td>
+<td>Setting (<code>classroom</code>, <code>online-instructor-led</code>, <code>online-self-paced</code>, <code>workplace</code>), class size, hours per phase, the mentor texts available, whether texts are written, spoken or multimodal, and how joint construction is run (whole class, shared document, board).</td>
+</tr>
+<tr>
+<td>Learner-valued goal</td>
+<td>Ask why learners want to write this text (a course grade, a job application, a community purpose). Record where this differs from the designer's objective.</td>
+</tr>
+<tr>
+<td>Designer objective</td>
+<td>The <code>skill</code> or <code>procedure</code> to be acquired: a genre's structure, its language features, or its register for a purpose and audience. These are different targets with different instruments. Also record whether the aim is reproducing a conventional form or adapting it.</td>
+</tr>
+<tr>
+<td>Outcome</td>
+<td>The observation that will show it: an unsupported text written after the unit, scored against criteria drawn from the modeled examples, and the horizon (<code>immediate</code> at the unit's end or <code>delayed</code>, on a new topic or purpose).</td>
+</tr>
+</tbody>
+</table>
+<p>A request to "teach students to write reports" does not specify these inputs. Ask for them before prescribing phase lengths or fading steps. Check that the genre has a real purpose and reader, because without one there is no field to build and no criteria to compare against.</p>
+<h2 id="sequence-and-conditional-policy">Sequence and conditional policy<a class="headerlink" href="#sequence-and-conditional-policy" title="Permanent link">&para;</a></h2>
+<p>The numbers below are an untested proposal for a unit of roughly four to eight lessons per genre. They depend on genre length and learner starting point.</p>
+<ol>
+<li><strong>Build the field (<a href="../../elements/contextualization/">Contextualization</a>).</strong> Develop what learners know about the social setting, purpose, audience and content before any text is shown. Use discussion, experience, reading, images or visits, and record what learners can say about who reads this text and why. Proposed dose: one to two lessons, longer when the topic is unfamiliar. Support is highest here: the teacher supplies content and vocabulary, and learners mainly talk.</li>
+<li><strong>Model and deconstruct (<a href="../../elements/modeling/">Modeling</a>).</strong> Present two or more mentor texts of the genre, with at least one contrasting or weaker example if available. Analyse together how the stages of the text serve its purpose and which language choices recur. Name these features explicitly and build a shared checklist of criteria, which later phases reuse. Proposed dose: one to two lessons. The teacher leads the analysis and learners point out features.</li>
+<li><strong>Joint construction (<a href="../../elements/guided-practice/">Guided Practice</a>).</strong> Teacher and learners build a new text on a new topic together. Learners propose wording, the teacher steers decisions, asks why a choice fits the purpose, and scribes or edits on a visible surface. Proposed dose: one to two lessons, repeated once with a variant if the first joint text goes mainly through the teacher's hands. Support is still high but shifts: learners supply more of the content and wording than in phase 2.</li>
+<li><strong>Independent construction.</strong> No element page yet exists for this phase. Learners produce their own text for a defined purpose and reader, and compare it against the criteria from phase 2. Proposed fading: first a plan or partly filled frame, then sentence starters on request only, then none. Proposed dose: one to two lessons, with revision after the comparison. Learners work alone, or in pairs for a first draft with an individual final text so that each learner's own writing can be observed.</li>
+</ol>
+<p>After the unit, reobserve with a new unsupported text on a new topic or purpose, scored against the same criteria, at a stated horizon.</p>
+<table>
+<thead>
+<tr>
+<th>Observation</th>
+<th>Discriminating probe</th>
+<th>Proposed action, with its uncertainty</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Learners cannot say who reads the text or why</td>
+<td>Ask a few learners privately to state the purpose and reader in their own words.</td>
+<td>Extend phase 1 with more content and examples of the text in use. Untested proposal.</td>
+</tr>
+<tr>
+<td>Learners discuss the mentor texts but cannot name features</td>
+<td>Ask each to mark and label two features on a model, alone.</td>
+<td>Slow the analysis, name features explicitly and reuse the shared checklist. Mentor texts without explanation may not be enough; see the direct-instruction claim below, whose condition differs from this cycle.</td>
+</tr>
+<tr>
+<td>Joint text is produced mostly by the teacher or a few voices</td>
+<td>Ask every learner to draft one sentence alone before it is negotiated, and compare.</td>
+<td>Hand over more sentence-level decisions and ask for reasons. Untested proposal.</td>
+</tr>
+<tr>
+<td>Independent texts copy a model's wording or structure</td>
+<td>Change the purpose or audience and ask for a short new text.</td>
+<td>Vary topics and purposes in phase 3, and show contrasting models. Copying may be sound for a fixed conventional form; check against the objective.</td>
+</tr>
+<tr>
+<td>Structure is right but language features are weak</td>
+<td>Score the text feature by feature against the checklist.</td>
+<td>Add targeted explicit teaching on the weak feature and return to the joint stage for that part only. Untested proposal.</td>
+</tr>
+<tr>
+<td>Texts are good with scaffolds, poor once withdrawn</td>
+<td>Compare drafts written with and without the frame or starters.</td>
+<td>Fade more slowly, or repeat joint construction with a new topic. No claim here tests the pace of fading.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="choosing-configurations-from-evidence">Choosing configurations from evidence<a class="headerlink" href="#choosing-configurations-from-evidence" title="Permanent link">&para;</a></h2>
+<ul>
+<li>For explicit instruction in the modeling phase, <a href="../../claims/explicit-task-based-outperform-implicit-self-study-classified-ads/">explicit and task-based genre instruction</a> [+W] records a 72-student EFL study with four groups of 18, in which the explicit and task-based groups made fewer lexical and discourse errors in classified ads than the implicit and self-study groups. The printed tests are omnibus across the four groups, with direction given by lower post-test error means and no pairwise tests, and a separate before-after comparison across all four groups together showed fewer errors in all five categories. This supports naming genre features explicitly. It does not say which phases of a cycle produced the gain.</li>
+<li>A related <a href="../../claims/implicit-better-than-self-study-move-structure/">implicit genre teaching result</a> [+W] is a discussion-section interpretation in the same study: about three abbreviation errors per post-test paper for the implicit group against about seven for self-study, a difference that was not tested directly. It was found for classified ads only, and it compares implicit genre teaching with self-study, not with the full cycle.</li>
+<li>For the limit of modeling alone, <a href="../../claims/coherence-devices-direct-instruction-advantage/">Direct Instruction against Modeling</a> [~M] records that in upper-primary writing Direct Instruction outperformed strategy Modeling on sophisticated coherence devices in a collaborative task, and beat control in the individual task, where Modeling did not differ from control and the two instructed conditions did not differ significantly. That study's modeling condition is not this cycle's analysis of mentor texts, so the safe use is narrow: do not rely on showing examples alone to teach language devices, and say them aloud.</li>
+<li>For examples after explanation, <a href="../../claims/examples-after-instruction-beat-instruction-only-retention-transfer/">instruction followed by examples</a> [+M] records a randomized experiment with student teachers (N = 105) in which instruction followed by self-generated or provided examples outperformed instruction only on retention and transfer. The content was pedagogical knowledge, not text production, and no claim here tests it for writing.</li>
+<li>For the criteria comparison in phase 4, <a href="../../claims/canonical-criteria-application-mediates-transfer-advantage/">worked-example preparation</a> [~W] records that, in pre-service teachers, worked-example preparation led to more application of canonical criteria during later learning, which mediated higher transfer. It is a distant analogue to checking one's own text against modeled criteria and is not evidence for that step.</li>
+<li>For tool support in joint construction, <a href="../../claims/ai-mediated-feedback-valued-joint-construction-tlc/">teacher interviews on AI-mediated feedback</a> [+W] records that EFL teachers valued such feedback particularly during the joint-construction phase, describing AI as a supportive co-pilot rather than a replacement for teacher expertise. It records what teachers valued, not learner outcomes.</li>
+<li>For a genre-based approach and reading, <a href="../../claims/genre-based-approach-reading-comprehension-thai-grade7/">reading comprehension in Thai seventh graders</a> [+M] and <a href="../../claims/genre-based-approach-reading-motivation-thai-grade7/">reading motivation in the same study</a> [+M] record significantly higher scores for the genre-based group than for a teacher's manual group, with 30 students per group. Outcomes were reading comprehension and motivation to read English, not written production, and the claims do not separate the phases.</li>
+<li>For the Concentrated Language Encounter approach as a package, the <a href="../../claims/cle-meta-analysis-large-effects-thai-english/">CLE meta-analysis</a> [+M] records printed effect sizes from d = 0.60 to d = 8.55 across 76 studies, and the <a href="../../claims/cle-thailand-large-scale-experiment-73-74-percent/">large-scale Thai project</a> [+M] records 73% and 74% of control students scoring below the experimental mean in two regions (2,945 experimental against 2,397 control students, no standardized effect size printed). They report outcomes for the approach as a whole, not for this cycle's phases or sequence.</li>
+</ul>
+<p>Do not read the range of effect sizes as a forecast for a new unit, rank these claims by marker, or infer a phase length from them. A precise abstention names the missing comparison: no claim here contrasts the cycle with the same teaching minus one phase, or compares fading schedules.</p>
+<h2 id="fitting-the-design-to-a-situation">Fitting the design to a situation<a class="headerlink" href="#fitting-the-design-to-a-situation" title="Permanent link">&para;</a></h2>
+<p>Ask for three facts when the brief omits them: <strong>what the target text is and who reads it</strong>, <strong>what learners can write before instruction</strong>, and <strong>how many lessons and what teacher presence the unit has</strong>.</p>
+<table>
+<thead>
+<tr>
+<th>If the brief says…</th>
+<th>Then change…</th>
+<th>Basis</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>novice</code> learners in a second language, <code>classroom</code>, <code>skill</code> of writing a conventional text</td>
+<td>Name lexical and discourse features explicitly in phase 2 and keep a shared checklist</td>
+<td><a href="../../claims/explicit-task-based-outperform-implicit-self-study-classified-ads/">Explicit and task-based genre instruction</a> [+W]</td>
+</tr>
+<tr>
+<td>Upper-primary learners, <code>skill</code> that includes cohesion devices</td>
+<td>Add direct explanation of those devices; do not rely on showing models alone</td>
+<td><a href="../../claims/coherence-devices-direct-instruction-advantage/">Direct Instruction against Modeling</a> [~M]</td>
+</tr>
+<tr>
+<td><code>advanced</code> learners already control the genre's basic form</td>
+<td>Shorten phases 1 and 2, and spend joint construction on a harder variant or a new purpose</td>
+<td>untested proposal</td>
+</tr>
+<tr>
+<td>Learners lack content knowledge of the topic</td>
+<td>Lengthen phase 1 before any text analysis, with reading, talk or experience</td>
+<td>untested proposal</td>
+</tr>
+<tr>
+<td><code>online-instructor-led</code>, learners have a shared document</td>
+<td>Run joint construction live in the document with the teacher steering; consider AI feedback as a co-pilot, not a replacement</td>
+<td><a href="../../claims/ai-mediated-feedback-valued-joint-construction-tlc/">Teachers valued AI feedback in joint construction</a> [+W]</td>
+</tr>
+<tr>
+<td><code>online-self-paced</code>, no live teacher</td>
+<td>Replace joint construction with an annotated, jointly built example and a checklist for self-comparison; check independent texts with some form of feedback</td>
+<td>untested proposal</td>
+</tr>
+<tr>
+<td>The goal is reading comprehension or motivation to read in a genre, not production</td>
+<td>A genre-based approach was reported with both outcomes in one school setting; do not transfer it to writing outcomes</td>
+<td><a href="../../claims/genre-based-approach-reading-comprehension-thai-grade7/">Genre-based approach, reading comprehension</a> [+M]</td>
+</tr>
+<tr>
+<td>Only one or two lessons are available</td>
+<td>Teach one genre feature or stage, and run a short joint text then an independent attempt; skip full analysis of several models</td>
+<td>untested proposal</td>
+</tr>
+<tr>
+<td>High-stakes <code>workplace</code> or assessed <code>procedure</code> document</td>
+<td>Write the criteria from the models in advance, use them for independent-text review, and keep a draft stage with feedback before submission</td>
+<td>untested proposal</td>
+</tr>
+<tr>
+<td>Large class</td>
+<td>Run joint construction as a whole-class text with random contributors, and use paired first drafts with individual final texts</td>
+<td>untested proposal</td>
+</tr>
+</tbody>
+</table>
+<h2 id="the-evidence-by-question">The evidence by question<a class="headerlink" href="#the-evidence-by-question" title="Permanent link">&para;</a></h2>
+<p>Each question links a general claim whose page gathers the studies behind it in one table, a row per distinct study, with those that count against it. No effect is averaged.</p>
+<ul>
+<li><em>Does teaching how a type of text works, with models and guided writing, improve what learners write?</em> <a href="../../claims/genre-based-instruction-improves-efl-writing-posttest/">Genre-based instruction produces significantly better post-test writing performance than traditional instruction for Iranian EFL learners</a> [+W]</li>
+<li><em>Does teaching reading through text genres improve reading comprehension over usual instruction?</em> <a href="../../claims/prior-gbi-reading-studies-positive-findings/">Prior studies report positive relationships between genre awareness or genre-based instruction and reading comprehension</a> [+W]</li>
+<li><em>Does writing together with others improve learners' writing more than writing alone?</em> <a href="../../claims/collaborative-writing-improves-text-quality/">Collaborative Writing Improves Text Quality</a> [+M]</li>
+<li><em>Does teaching writing strategies explicitly, or modelling them, improve what learners write over usual lessons?</em> <a href="../../claims/strategy-instruction-improves-writing-quality/">Strategy Instruction Improves Writing Quality</a> [+M]</li>
+</ul>
+<h2 id="elements-and-limits">Elements and limits<a class="headerlink" href="#elements-and-limits" title="Permanent link">&para;</a></h2>
+<p><a href="../../elements/contextualization/">Contextualization</a>, <a href="../../elements/modeling/">Modeling</a> and <a href="../../elements/guided-practice/">Guided Practice</a> name phases 1 to 3. Phase 4 has no element page yet; <a href="../../elements/practice/">Practice</a> and <a href="../../elements/gradual-release/">Gradual Release</a> are the nearest. Related elements are <a href="../../elements/explicit-teaching/">Explicit Teaching</a>, <a href="../../elements/direct-instruction/">Direct instruction</a>, <a href="../../elements/provide-guidance/">Provide guidance</a> and <a href="../../elements/application/">Application</a>. Principles the cycle draws on: <a href="../../principles/modeling/">Modeling</a>, <a href="../../principles/scaffolding/">Scaffolding</a>, <a href="../../principles/worked-examples/">Worked Examples</a>, <a href="../../principles/process-based-writing/">Process-based Writing</a> and <a href="../../principles/direct-instruction/">Direct Instruction</a>.</p>
+<p>This pattern is scoped to a unit teaching one genre or product type with a known form. It is not a substitute for open-ended inquiry, and where the aim is a new, unconventional form the modeling phase may narrow learners' choices. The policy supports observation and design reasoning. No claim in this wiki tests the whole cycle, the order of its phases, any phase length, or the speed of fading support, and these remain untested proposals to check with learners' own unsupported texts.</p>
+<h2 id="phases-and-elements">Phases and elements<a class="headerlink" href="#phases-and-elements" title="Permanent link">&para;</a></h2>
+<!-- One line per phase: the element it uses. learning-design-spec resolves an element to the packs and components that realise it; a phase whose element the wiki lacks says so. -->
+<ol>
+<li><strong>Build the field</strong> (contextualize): <a href="../../elements/contextualization/">Contextualization</a>. Activates and develops learners' knowledge of the social context, purpose, and content the target text operates in.</li>
+<li><strong>Model and deconstruct</strong> (demonstrate): <a href="../../elements/modeling/">Modeling</a>. Teacher presents and analyzes mentor examples, making the genre's structure and language choices explicit.</li>
+<li><strong>Joint construction</strong> (scaffold): <a href="../../elements/guided-practice/">Guided Practice</a>. Teacher and learners negotiate and build a new example together, with the teacher steering decisions.</li>
+<li><strong>Independent construction</strong> (transfer): <a href="../../elements/transfer-tasks/">Transfer Tasks</a>. Learners produce their own examples with support faded, then compare them against the modeled criteria.</li>
+</ol>
+<h2 id="further-evidence-not-yet-read-against-this-model">Further evidence, not yet read against this model<a class="headerlink" href="#further-evidence-not-yet-read-against-this-model" title="Permanent link">&para;</a></h2>
+<p>Claims that bear on this pattern and that the model above does not yet use. Each marker's direction is the writer's reading and its strength is capped by the claim's recorded evidence.
+- <a href="../../claims/edi-group-reciprocal-teaching-dropped/">Formative reflection led to dropping the group reciprocal-teaching stage from the EDI structure</a> [~W]
+- <a href="../../claims/teach-component-strengthens-ppck-effect/">Pre-service biology teachers who taught in a school as part of the Plan–Teach–Reflect Cycle gained more pPCK than a self-selected group that gave oral presentations of lesson plans instead</a> [~M]
+- <a href="../../claims/teach-component-strengthens-motivational-effect/">Pre-service biology teachers who taught in a school as part of the Plan–Teach–Reflect Cycle gained more in self-reported motivational orientations than a self-selected group that gave oral presentations of lesson plans instead</a> [~M]
+- <a href="../../claims/ptr-cycle-training-enhances-motivational-orientations/">Pre-service biology teachers' self-reported motivational orientations to implement language-sensitive biology instruction rose strongly from before to after a seminar training the Plan–Teach–Reflect Cycle of ePCK</a> [~M]
+- <a href="../../claims/learning-actions-follow-predicted-order-two-parts/">Expansive learning actions in the meeting followed by and large the theory-predicted order, forming a mini-cycle of two main parts with iterations</a> [~M]
+- <a href="../../claims/single-meeting-almost-complete-expansive-mini-cycle/">A single meeting of self-regulating pre-service teachers contained an almost complete expansive mini-cycle of learning actions, with all expansive actions except consolidating the new practice</a> [~M]</p>
+<h2 id="claims">Claims<a class="headerlink" href="#claims" title="Permanent link">&para;</a></h2>
+<ul>
+<li><a href="../../claims/di-and-modeling-improve-individual-writing-quality-vs-control/">Both Direct Instruction and Modeling conditions improved reader-based text quality relative to control on the individual writing task, with large effect sizes</a> [+W]</li>
+</ul>
+<h2 id="related-patterns">Related Patterns<a class="headerlink" href="#related-patterns" title="Permanent link">&para;</a></h2>
+<ul>
+<li><a href="../cognitive-apprenticeship/">Cognitive Apprenticeship</a>: a broader modeling, coaching and fading design for any expert practice; this pattern fixes the sequence for producing a text and adds explicit field-building and genre analysis.</li>
+<li><a href="../worked-examples/">Worked Examples</a>: studies solved examples before practice; here the examples are mentor texts that are analysed and then jointly rebuilt.</li>
+<li><a href="../workshop-model/">Workshop Model</a>: organises a lesson around a mini-lesson, work time and sharing; this cycle organises a unit around the handover from teacher to learner.</li>
+<li><a href="../direct-instruction/">Direct Instruction</a>: the teacher explains and practice follows; here the explanation is spread across analysis and joint construction, and learners produce a whole text in the last phase.</li>
+</ul>
+<h2 id="examples">Examples<a class="headerlink" href="#examples" title="Permanent link">&para;</a></h2>
+<ul>
+<li><a href="../../designs/cle-concentrated-language-encounter-theory/">Concentrated Language Encounter (CLE) approach: staged lesson sequences producing target texts through scaffolding, routines, and teacher-student negotiation</a></li>
+<li><a href="../../designs/feez-five-stage-teaching-learning-cycle-esp-writing/">Genre-based teaching-learning cycle of five stages as the core instructional design of the ESP writing course</a></li>
+<li><a href="../../designs/genre-based-approach-teaching-learning-cycle/">The genre-based approach derived from systemic functional linguistics, operationalized as the teaching-learning cycle of modeling, joint negotiation of text, and independent construction</a></li>
+<li><a href="../../strategies/component-specific-ai-task-design-strategy/">Design AI-mediated language tasks as component-specific multi-stage actions with multilingual critical comparison</a></li>
+<li><a href="../../designs/sts-genre-based-strategy-instruction-framework/">Genre-based strategy instruction (Strategy for Teaching Strategies, STS) as an organizing framework for yearlong writing curricula</a></li>
+</ul>
+<h2 id="key-sources">Key Sources<a class="headerlink" href="#key-sources" title="Permanent link">&para;</a></h2>
+<ul>
+<li>Inga Glogger-Frey, Anne-Katrin Treier, Alexander Renkl. (2022). How preparation-for-learning with a worked versus an open inventing problem affect subsequent learning processes in pre-service teachers. Instructional Science. https://doi.org/10.1007/s11251-022-09577-6</li>
+<li>Krause-Wichmann, T., Klopp, E., Stark, L., &amp; Stark, R. (2025). Promoting future teachers' pedagogical knowledge: The role of self-generated vs. provided illustrative examples after instruction. Instructional Science. https://doi.org/10.1007/s11251-024-09694-4</li>
+<li>Paula López, Mark Torrance, Gert Rijlaarsdam and Raquel Fidalgo (2017). Effects of Direct Instruction and Strategy Modeling on Upper-Primary Students' Writing Development. Front. Psychol. 8:1054. https://doi.org/10.3389/fpsyg.2017.01054</li>
+<li>Khodabandeh, F. (2016). Comparing the Effects of Four Instructional Treatments on EFL Students’ Achievement in Writing Classified Ads. English Language Teaching, 9(3), 139-. https://doi.org/10.5539/elt.v9n3p139</li>
+<li>Rattanavich, S. (2015). Concentrated Language Encounter Approach in Practice for Global Teaching of Literacy: Lighthouse Strategy Implementation. International Education Studies, 8(7), 21. https://doi.org/10.5539/ies.v8n7p21</li>
+<li>Yuan Zhang and Mohd Ali Samsudin. (2026). From Familiarity to Criticality: Cultivating EFL Teachers' AI Literacy Through an AI-Integrated Genre-Based Pedagogy. Educ. Sci. 2026, 16(1), 150. https://doi.org/10.3390/educsci16010150</li>
+<li>Yutthasak Sawangsamutchai &amp; Saowalak Rattanavich. (2016). A Comparison of Seventh Grade Thai Students' Reading Comprehension and Motivation to Read English through Applied Instruction Based on the Genre-Based Approach and the Teacher's Manual. English Language Teaching, 9(4). https://doi.org/10.5539/elt.v9n4p54</li>
+</ul>
+<details class="info">
+<summary>Page metadata</summary>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>type</code></td>
+<td><code>pattern</code></td>
+</tr>
+<tr>
+<td><code>id</code></td>
+<td><code>teaching-learning-cycle</code></td>
+</tr>
+<tr>
+<td><code>title</code></td>
+<td><code>Teaching-Learning Cycle (Model–Joint Construction–Independent Construction)</code></td>
+</tr>
+<tr>
+<td><code>description</code></td>
+<td><code>Teach learners to produce any genre of text or product by first building the relevant context knowledge, then analyzing and modeling expert examples, then jointly constructing an example with the teacher, and finally having learners construct their own with support progressively withdrawn.</code></td>
+</tr>
+<tr>
+<td><code>status</code></td>
+<td><code>review</code></td>
+</tr>
+<tr>
+<td><code>grain_size</code></td>
+<td><code>unit</code></td>
+</tr>
+<tr>
+<td><code>canonical</code></td>
+<td><code>True</code></td>
+</tr>
+<tr>
+<td><code>generated</code></td>
+<td>by <code>claude/unspecified</code> on <code>2026-12-15</code></td>
+</tr>
+<tr>
+<td><code>trust</code></td>
+<td>unverified — no one has confirmed this page's content</td>
+</tr>
+</tbody>
+</table>
+<p>Frontmatter is the page's machine-readable record — see the <a href="../../CLAUDE/">Schema &amp; Guide</a>.</p>
+</details>
+
+
+
+
+
+
+
+  
+  
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      &copy; Learning Design Alliance — content licensed CC BY-SA 4.0 where copyright applies; pages are written largely by AI (<a href="https://wiki.learningdesignalliance.org/checks/#who-wrote-this-and-the-license">who wrote this, and the license</a>)
+    </div>
+  
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.sections", "navigation.top", "navigation.tracking", "navigation.path", "navigation.prune", "toc.follow", "content.code.copy", "content.tooltips"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+    
+  <footer class="lda-foot is-wiki"><nav aria-label="Learning Design Alliance"><a class="mark" href="https://www.learningdesignalliance.org" aria-label="Learning Design Alliance"><svg aria-hidden="true" focusable="false" width="157" height="68" viewBox="35 40 157 68" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M156.697 100C157.088 100 157.444 100.228 157.606 100.584L160.353 106.584C160.655 107.246 160.171 108 159.442 108H139.303C138.912 108 138.556 107.772 138.394 107.416L135.648 101.416C135.345 100.754 135.829 100 136.558 100H156.697ZM53.4473 40C54.4823 40.0001 54.9531 40.3765 54.9531 41.0352C54.9531 41.694 54.6705 41.9767 54.0117 42.4473L51.0938 44.6113C50.0585 45.3643 49.9648 45.6474 49.9648 47.1533V97.7881H69.0703C73.8702 97.7881 75.2818 96.9407 77.1641 93.835L79.7998 89.5996C80.1365 89.0104 80.3981 88.6483 80.9883 88.5781V47.1533C80.9883 45.6474 80.8937 45.3643 79.8584 44.6113L76.9414 42.4473C76.2826 41.9767 76 41.694 76 41.0352C76.0001 40.3764 76.4706 40 77.5059 40H103.671C122.871 40.0002 136.235 53.0826 136.235 72C136.235 90.9174 122.871 104 103.671 104H36.5059C35.4708 104 35.0002 103.623 35 102.965C35 102.306 35.2826 102.023 35.9414 101.553L38.8584 99.3877C39.8937 98.6348 39.9883 98.3526 39.9883 96.8467V47.1533C39.9883 45.6474 39.8937 45.3643 38.8584 44.6113L35.9414 42.4473C35.2826 41.9767 35 41.694 35 41.0352C35.0001 40.3764 35.4707 40 36.5059 40H53.4473ZM145.312 40C146.169 40 146.456 40.2792 146.885 41.1855L176.27 102.536C176.77 103.512 176.127 104 175.197 104H167.619C166.69 104 166.475 103.651 166.046 102.814L136.589 41.4639C136.16 40.5577 136.733 40 137.662 40H145.312ZM160.867 40C161.725 40 162.011 40.2792 162.44 41.1855L191.825 102.536C192.326 103.512 191.682 104 190.753 104H183.175C182.245 104 182.031 103.651 181.602 102.814L152.145 41.4639C151.716 40.5577 152.288 40 153.218 40H160.867ZM90.9648 97.9766H100.847C115.058 97.9766 125.694 90.0704 125.694 72C125.694 53.9295 115.058 46.0234 100.847 46.0234H90.9648V97.9766Z" fill="currentColor"/>
+</svg></a><a class="lda" href="https://www.learningdesignalliance.org">Learning Design Alliance</a><a href="https://reports.learningdesignalliance.org">Research reports</a><a href="https://sim.learningdesignalliance.org">Simulator</a><a href="../../" aria-current="true">Wiki</a><a href="https://lazuli.design">Lazuli</a></nav></footer></body>
+</html>
