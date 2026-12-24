@@ -108,8 +108,8 @@ slots:
     - delayed
     source:
       anchor: Default design, while the dose is untested
-      quote: Plan at least one delayed, mixed check (a week or more later; that classroom study found the advantage larger
-        at 30 days than at 1)
+      quote: Plan at least one delayed, mixed check (a week or more later; that classroom study still found the advantage
+        at 30 days)
   practice_order:
     dimension: design-variable
     premise: choice

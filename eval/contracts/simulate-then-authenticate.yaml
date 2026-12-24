@@ -234,7 +234,7 @@ actions:
         - skill-performance
     next_observation: A rated real-task assessment at the end.
   add-live-briefing:
-    status: evidence-supported
+    status: untested
     roles:
     - instructional
     - informational
@@ -251,15 +251,6 @@ actions:
     source:
       anchor: Fitting the design to a situation
       quote: Add a short live briefing before the real-lab phase
-    evidence:
-    - claim: onlabs-skype-satisfaction-arcs-positive
-      marker: +W
-      anchor: Fitting the design to a situation
-      contrast: descriptive
-      scope:
-        slot: setting
-        in:
-        - online-instructor-led
     next_observation: Ask learners what the real experiment should show before the real-lab phase.
   offer-labelled-backup-data:
     status: evidence-supported
@@ -387,7 +378,7 @@ briefs:
     sequence-four-phases: untested-default
     keep-real-phase-after-immediate-gain: excluded
     count-simulation-practice: evidence-supported-in-scope
-    add-live-briefing: evidence-supported-in-scope
+    add-live-briefing: untested-default
     offer-labelled-backup-data: excluded
 - id: immediate-real-access-brief
   label: 'Invented test brief: a classroom experiment with an immediate outcome and real equipment available.'

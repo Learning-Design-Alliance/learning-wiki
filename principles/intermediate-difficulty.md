@@ -55,10 +55,10 @@ Ask for three facts when the brief omits them: **how will the learner's current 
 A proposal. The wiki's claims compare adaptive against fixed difficulty and describe desirable difficulties; none tests a target success rate or a number of tasks, so those steps are labelled untested.
 
 1. **Find the current level before practice.** A short pretest or the first few tasks at varied difficulty. Untested as a procedure; the adaptive-difficulty experiments start from prior performance.
-2. **Choose the next task from recent performance:** step up after consistent success, step down after repeated failure. Evidence for adapting at all: the adaptive-difficulty claims [+M]/[-M] above, which disagree by population.
-3. **Make each step large enough to change the task.** Evidence: the adaptation-strength claims [~M].
+2. **Choose the next task from recent performance:** step up after consistent success, step down after repeated failure. Evidence for adapting at all: the adaptive-difficulty claims in the table above, which disagree by population. The stepping rule itself is an untested default.
+3. **Make each step large enough to change the task.** Evidence: the adaptation-strength claims in the table above.
 4. **Target success rate: untested.** The claims here give no rate; a designer choosing one (a majority of tasks correct, with some errors) is making a proposal to check against the learners' delayed results.
-5. **Keep desirable difficulties in, once the learner can respond.** Space practice and use retrieval after initial success; do not raise difficulty by removing support from learners who cannot yet answer. Evidence: the desirable-difficulty claims [+S]/[~W].
+5. **Keep desirable difficulties in, once the learner can respond.** Space practice and use retrieval after initial success; do not raise difficulty by removing support from learners who cannot yet answer. Evidence: the desirable-difficulty claims in the table above.
 6. **Progression across sessions:** early sessions closer to what the learner can already do, with models and support; later sessions with less support, retrieval and spacing, and some choice of difficulty handed to the learner. Untested as a schedule; it combines the expertise-reversal and transfer claims above.
 
 ## Observation, state and explanation

@@ -117,7 +117,7 @@ Claims this page cited before it was rewritten as a conditional model. They are 
 
 - [Contingent scaffolding improves learning more than fixed or absent support.](../claims/contingent-scaffolding-improves-learning.md) [+M] — not settled: the abstract available could not confirm the entries
 - [Process goals lead to better skill acquisition for novices than outcome goals.](../claims/process-goals-outperform-outcome-goals-for-novices.md) [+M] — not settled: the abstract available could not confirm the entries
-- [High-confidence errors are more likely than low-confidence errors to be corrected on a later test after feedback.](../claims/high-confidence-errors-improve-retention.md) [+S] — not settled: the abstract available could not confirm the entries
+- [High-confidence errors are more likely than low-confidence errors to be corrected on a later test after feedback.](../claims/high-confidence-errors-improve-retention.md) [+M] — a narrative review and one memory experiment; the difference is much smaller in older adults
 - [Llmkt Outperforms Existing Kt Methods On Tutoring Dialogues](../claims/llmkt-outperforms-existing-kt-methods-on-tutoring-dialogues.md) [~W]
 - [Introductory French students rated their pronunciation higher relative to peers after a semester of interpersonal audio discussions with feedback and self-assessment](../claims/audio-discussions-increase-perceived-pronunciation-ability.md) [+W]
 - [Decreased Perceived Pronunciation Difficulty](../claims/decreased-perceived-pronunciation-difficulty.md) [+W]

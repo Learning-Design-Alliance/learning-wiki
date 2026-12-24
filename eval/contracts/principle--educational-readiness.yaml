@@ -288,7 +288,7 @@ actions:
         in:
         - pre-k-12
     - claim: delayed-entrants-behind-in-math-first-grade
-      marker: +M
+      marker: +W
       anchor: Fitting the design to a situation
       contrast: descriptive
       scope:

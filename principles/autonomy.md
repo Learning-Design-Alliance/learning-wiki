@@ -203,7 +203,6 @@ Motivation during a task, free-choice engagement afterwards, immediate learning,
 - [Robot adaptiveness effects on human autonomy are mixed: autonomy-supportive behaviours and as-needed assistance help, but mere choice or high interactivity may not](../claims/robot-adaptiveness-mixed-autonomy-effects.md) [~W]
 - [Students had little meaningful choice about participation in the student success information system, as they could not remove themselves from the system as a whole](../claims/limited-student-choice-opt-out-system.md) [-W]
 - [Students perceived AIvaluate assessments as reducing social pressure and offering flexible pacing and ease of use, but noted technical challenges and lack of dynamic human interaction](../claims/aivaluate-thematic-advantages-and-limitations.md) [+W]
-- Constrained Authoring Improves Puzzle Quality [+M]
 - [Meaningful choice about learning tasks can increase interest, though the effect may be limited to students who already have good interest and enough prior knowledge about the choices](../claims/meaningful-choice-increases-interest-limited.md) [~W]
 - [Student choice about learning content and path was limited: most teachers did not report high levels of student choice, and two-thirds to three-quarters of students reported sometimes, rarely, or never choosing](../claims/pl-student-choice-limited-teacher-driven.md) [-W]
 - [People offered a reward generally choose the easiest possible task, whereas children without rewards pick tasks just beyond their current ability](../claims/rewards-easiest-task-choice.md) [+W]

@@ -108,7 +108,7 @@ This pattern is scoped to a whole course or a long unit with at least two discip
 
 ## Further evidence, not yet read against this model
 Claims that bear on this pattern and that the model above does not yet use. Each marker's direction is the writer's reading and its strength is capped by the claim's recorded evidence.
-- [In South Korea's 2022 curriculum, the achievement standards for Integrated Science connect weakly or not at all with those of earlier Science and high school physics subjects, so the subject may not bridge them as intended](../claims/integrated-science-weak-connectivity-bridging.md) [~M]
+- [In South Korea's 2022 curriculum, the achievement standards for Integrated Science connect weakly or not at all with those of earlier Science and high school physics subjects, so the subject may not bridge them as intended](../claims/integrated-science-weak-connectivity-bridging.md) [~W]
 - [Teachers made connections between AI and core subjects in three main ways: relating AI to the subject, relating subject content to AI, and noticing overlapping concepts](../claims/three-ways-connecting-ai-core-subjects.md) [+M]
 - [Fourth-grade students using a thematic textbook based on character education scored higher on a thematic-learning test than students at another school using a conventional textbook](../claims/character-education-textbook-higher-thematic-learning-outcomes.md) [+W]
 - [Engineering students were rated higher on research competency after a system of specialized courses built around a single problem than at the start, in one group with no scores reported](../claims/research-competency-higher-after-single-problem-course-system.md) [~W]

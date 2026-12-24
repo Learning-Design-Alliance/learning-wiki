@@ -305,7 +305,7 @@ actions:
       quote: Add a second context before the transfer task and make the shared structure explicit.
     evidence:
     - claim: transfer-depends-on-context-closeness
-      marker: ~M
+      marker: ~W
       anchor: Sequence and conditional policy
       contrast: causal
       scope:

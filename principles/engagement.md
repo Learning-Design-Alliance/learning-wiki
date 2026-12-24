@@ -26,7 +26,7 @@ sources:
 
 ## Conditional relationship
 
-"Engagement" names three different things, and this page keeps them apart because they are observed differently and move independently: **behavioural engagement** (is the learner on task, starting, finishing, coming back), **emotional engagement** (interest, enjoyment, willingness to stay with the work) and **cognitive engagement** (what the learner is thinking with). Only the first can be observed directly. The last is the least well defined of the three and is usually measured by self-report (Cognitive engagement is the least well-defined engagement perspective and conflates with motivational constructs [~M]).
+"Engagement" names three different things, and this page keeps them apart because they are observed differently and move independently: **behavioural engagement** (is the learner on task, starting, finishing, coming back), **emotional engagement** (interest, enjoyment, willingness to stay with the work) and **cognitive engagement** (what the learner is thinking with). Only the first can be observed directly. The last has to be inferred, so say what the learner would do or say that would show it.
 
 The relationship this page states has two links, and they are tested separately:
 

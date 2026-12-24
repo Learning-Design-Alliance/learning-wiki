@@ -28,11 +28,11 @@ sources:
 > **Currency** · newest study 2024 · checked against its sources 2026-10-19 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` High dosage tutoring has produced large test-score gains in experimental settings and can help at-risk students when its design principles are followed closely, but evidence on its effects at district scale is limited and mixed. [→ Davison 2024](#davison-2024)
+`q2 i?` High dosage tutoring has produced large test-score gains in experimental settings and can help at-risk students when its design principles are followed closely, but evidence on its effects at district scale is limited and mixed. [→ Hashim 2024](#hashim-2024)
 
 ## Evidence
 
-### Davison 2024
+### Hashim 2024
 
 Hashim, A. K., Davison, M., Postell, S., & Isaacs, J. (2024). High dosage tutoring for academically at-risk students. Research brief. https://eric.ed.gov/?id=ED645334
 

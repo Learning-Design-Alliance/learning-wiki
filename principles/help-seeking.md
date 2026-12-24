@@ -55,11 +55,11 @@ Ask for three facts when the brief omits them: **what help will be available, an
 A proposal. The wiki's claims test feedback on help seeking and describe who seeks help; none tests a hint structure or a schedule directly, so those steps are labelled.
 
 1. **Offer graded help on demand:** a first hint that points at the relevant principle, a second that names the step, a last that gives it. Untested as a structure in the claims here; on-demand hints in tutors carry a positive average effect in one meta-analysis ([on-demand features showed significant effects](../claims/its-on-demand-features-significant-effects.md) [+M]).
-2. **Make the answer cost a moment:** require the learner to read each hint level before the next opens. The Help Tutor feedback that lengthened hint reading is the nearest evidence ([+M] above).
-3. **Give feedback on help-seeking errors** during the first weeks: on asking before trying a familiar step, on skipping hint text, and on persisting without help after repeated errors. Evidence: the Help Tutor claims [+M]; no domain gain was found, so pair it with domain instruction rather than replacing any.
+2. **Make the answer cost a moment:** require the learner to read each hint level before the next opens. The Help Tutor feedback that lengthened hint reading is the nearest evidence (linked in the table above).
+3. **Give feedback on help-seeking errors** during the first weeks: on asking before trying a familiar step, on skipping hint text, and on persisting without help after repeated errors. Evidence: the Help Tutor claims linked in the table above; no domain gain was found, so pair it with domain instruction rather than replacing any.
 4. **Watch for the two extremes in the logs:** learners who click through to the answer and learners who never ask while failing. Untested as a policy; the claims above describe both patterns.
 5. **Progression across sessions: feedback on, then off.** Run feedback for a unit or a month, then remove it and check whether hint reading and help-seeking errors hold. Untested as a schedule; the Roll studies supported months 1 and 3 and tested transfer in month 4.
-6. **Frame asking as expected.** Say at the start that using help well is part of the task, and keep the teacher visible as a helper. Evidence: the goal and teacher-help claims [~M]/[+M], all associational.
+6. **Frame asking as expected.** Say at the start that using help well is part of the task, and keep the teacher visible as a helper. Evidence: the goal and teacher-help claims linked in the table above, all associational.
 
 ## Observation, state and explanation
 

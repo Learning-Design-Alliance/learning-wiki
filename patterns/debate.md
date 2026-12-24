@@ -141,7 +141,6 @@ This pattern is scoped to structured adversarial argument on a question that adm
 ## Claims
 
 - [AI-coder debates that were longer and less often resolved went with higher discussion-prompted coding accuracy, while compromising and collaborating discussions went with lower accuracy](../claims/claim-controversial-debates-improve-discussion-prompted-accuracy.md) [~W]
-- Defending Consistent Positions Improves Advocacy [+W]
 - [A class that added reflective activities to dialogic argumentation showed greater content-knowledge gains on the intervention topic than a class that only practised argumentation](../claims/reflection-boosts-topic-knowledge-gains.md) [~W]
 - [Effects of pedagogical debate on students' viewpoints differ between scientific and socio-scientific domains](../claims/debate-viewpoint-change-domain-differentiated.md) [~W]
 - [Debating freely before re-analysing the debate as a diagram was more beneficial than concurrent discussion and diagram co-creation](../claims/debate-then-diagram-sequencing-beneficial.md) [~W]

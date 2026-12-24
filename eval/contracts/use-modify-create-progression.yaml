@@ -284,7 +284,7 @@ actions:
         rather than a blank start
     evidence:
     - claim: computational-homework-novel-situation-modeling
-      marker: +M
+      marker: +W
       anchor: Fitting the design to a situation
       contrast: descriptive
       scope:

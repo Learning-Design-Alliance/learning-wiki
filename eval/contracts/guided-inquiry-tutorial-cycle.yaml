@@ -260,7 +260,7 @@ actions:
         in:
         - concept
     - claim: tutorials-improve-quantitative-problem-performance
-      marker: +W
+      marker: ~W
       anchor: Choosing configurations from evidence
       contrast: causal
       scope:

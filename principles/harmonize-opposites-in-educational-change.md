@@ -190,7 +190,7 @@ Combining two methods, the share of time each gets, the order of the two, and th
 - [Perception activities helped undergraduates learn chemistry only when combined with understanding activities; without them, they lowered scores below the control condition](../claims/combined-condition-only-outperformed-control-chemistry.md) [+W]
 - [Component-level retention shows the same pattern: LTM superior except knowledge, where the traditional method is superior](../claims/ltm-component-retention-pattern.md) [+W]
 - [LTM outperforms the traditional method on comprehension, application and skills achievement, but the traditional method is superior on the knowledge component](../claims/ltm-component-achievement-pattern.md) [+W]
-- [Students taught pronunciation by teacher plus software reported a larger average gain in attitude than those taught by either alone, but the overall difference between the three modes was not significant](../claims/combined-instruction-best-for-attitudes.md) [+W]
+- [Students taught pronunciation by teacher plus software reported a larger average gain in attitude than those taught by either alone, but the overall difference between the three modes was not significant](../claims/combined-instruction-best-for-attitudes.md) [~W]
 - [The balanced knowledge acquisition policy achieved more even task distribution across learning goals than free collaboration](../claims/balanced-knowledge-policy-task-distribution.md) [+W]
 - [In a fractions tutoring study, students who mixed collaborative and individual work had higher learning gains than students who did only one, mainly in 4th grade](../claims/mixed-condition-higher-learning-gains-than-either-alone.md) [+W]
 

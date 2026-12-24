@@ -104,7 +104,7 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Instructional changes from automated feedback emerge with delay, peaking in week 3 of the five-week course](../claims/feedback-effects-emerge-by-week-three.md) [~M]
 - [In 23 interviews, students generally said the digital tutor supported their learning](../claims/qualitative-interviews-support-learning-support.md) [+W]
 - [In one optional extra-credit physics assignment, students used iterative feedback (Evaluate My Work) far more than solution-revealing tools, and participation fell across the problems](../claims/evaluate-my-work-dominant-formative-usage.md) [~M]
-- [In a survey of 12 advanced quantum mechanics students, 10 found interactive tutorials (QuILTs) more useful in class than as homework, and all rated them 3 or higher out of 5 for effectiveness](../claims/quilt-student-survey-effectiveness.md) [~M]
+- [In a survey of 12 advanced quantum mechanics students, 10 found interactive tutorials (QuILTs) more useful in class than as homework, and all rated them 3 or higher out of 5 for effectiveness](../claims/quilt-student-survey-effectiveness.md) [~W]
 
 ## Related Patterns
 - [Peer Instruction](../patterns/peer-instruction.md): centres on committed votes on in-class conceptual questions with a revote. It can serve as the in-class activity here, but it has no pre-class phase and no instructor review of responses to decide what to teach.

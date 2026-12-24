@@ -236,7 +236,7 @@ actions:
         in:
         - withhold-answers
     - claim: leakage-reduces-next-turn-independence-all-bases
-      marker: -M
+      marker: -W
       anchor: Choosing configurations from evidence
       contrast: causal
       scope:
