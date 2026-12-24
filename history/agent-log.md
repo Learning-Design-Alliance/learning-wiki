@@ -5,6 +5,16 @@ a session changed across the wiki, why, and the numbers that justified it. `CLAU
 standing rules these entries produced; read the entry before changing one of them. New entries go
 at the top, under this paragraph.
 
+## 2026-12-23 · One header and footer across the wiki, the reports and the simulator
+
+- **The three sites share three files, byte for byte** (`scripts/lda_bar.py`, `branding/lda-bar.css`, `branding/lda-bar.js` here):
+  the mark and the site's name, then Reports, Simulator and Wiki, a GitHub icon and one theme button (system, light, dark), and the same footer bar
+  (maintainer: the sites should be "in alignment", with different treatments of the brand's colours "so they don't all feel like
+  the same page"). The wiki is lapis on lavender. Change them in all three repositories together.
+- Curated pages get the header in place of Material's (`docs_hooks/two_tier.py`, `_header`); long-tail pages, which had no
+  GitHub link or theme switch, get it from one cached script. The wiki now follows the reader's system unless they choose; a
+  reader who had chosen dark keeps it. The footer bar links Lazuli.
+
 ## 2026-12-23 (later) · Pooled estimates page folded up; a preview no longer blocks the deploy
 
 - **`pooled-estimates.md` is a list of 45 closed rows under seven themes** (maintainer: "hard to navigate with the ultra long
