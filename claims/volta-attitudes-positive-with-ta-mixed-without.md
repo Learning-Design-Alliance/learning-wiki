@@ -33,7 +33,7 @@ sources:
 
 ### Saleheen 2018
 
-Saleheen, F., Wang, Z., Picone, J., Butz, B. P., and Won, C.-H. (2018). Efficacy of a Virtual Teaching Assistant in an Open Laboratory Environment for Electric Circuits. Advances in Engineering Education. http://www.temple.edu/csnap/volta.html
+Saleheen, F., Wang, Z., Picone, J., Butz, B. P., and Won, C.-H. (2018). Efficacy of a Virtual Teaching Assistant in an Open Laboratory Environment for Electric Circuits. Advances in Engineering Education. https://eric.ed.gov/?id=EJ1181502
 
 `q2 · i?` · `causal · r1`
 

@@ -34,7 +34,7 @@ sources:
 
 ### Li 2022
 
-Li, L., Hayakawa, M., Freese, J., Daniels, B., Weiser, G., Luttgen, K., Lor, M. C., Schneider, M., Huang, C.-W., & Jensen, E. (2022). Pivoting an in-person transmedia science program to a virtual program during a pandemic: Lessons learned. Children, Youth and Environments, 32(3), 53-81. http://www.jstor.org/action/showPublication?journalCode=chilyoutenvi
+Li, L., Hayakawa, M., Freese, J., Daniels, B., Weiser, G., Luttgen, K., Lor, M. C., Schneider, M., Huang, C.-W., & Jensen, E. (2022). Pivoting an in-person transmedia science program to a virtual program during a pandemic: Lessons learned. Children, Youth and Environments, 32(3), 53-81. https://eric.ed.gov/?id=ED625476
 
 `q2 · i?` · `design · r2`
 

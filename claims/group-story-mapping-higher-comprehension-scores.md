@@ -34,7 +34,7 @@ sources:
 
 ### Alturki 2017
 
-Nada Alturki. (2017). The effectiveness of using group story-mapping strategy to improve reading comprehension of students with learning disabilities. Educational Research and Reviews. https://www.academicjournals.org/ERR
+Nada Alturki. (2017). The effectiveness of using group story-mapping strategy to improve reading comprehension of students with learning disabilities. Educational Research and Reviews. https://eric.ed.gov/?id=EJ1156276
 
 `q2 · i?` · `causal · r1`
 

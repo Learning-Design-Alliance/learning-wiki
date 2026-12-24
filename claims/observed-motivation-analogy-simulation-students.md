@@ -34,7 +34,7 @@ sources:
 
 ### Zeynep Koyunlu Ünlü & İbilge Dökme 2011
 
-Zeynep Koyunlu Ünlü & İbilge Dökme. (2011). The effect of combining analogy-based simulation and laboratory activities on Turkish elementary school students' understanding of simple electric circuits. TOJET: The Turkish Online Journal of Educational Technology, 10(4). https://dergipark.org.tr/en/pub/tojet
+Zeynep Koyunlu Ünlü & İbilge Dökme. (2011). The effect of combining analogy-based simulation and laboratory activities on Turkish elementary school students' understanding of simple electric circuits. TOJET: The Turkish Online Journal of Educational Technology, 10(4). https://eric.ed.gov/?id=EJ946640
 
 `q1 · i?` · `causal · r2`
 

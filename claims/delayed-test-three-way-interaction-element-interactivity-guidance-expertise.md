@@ -36,14 +36,14 @@ sources:
 > **Currency** · newest study 2016 · checked against its sources 2026-12-05 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
-`q3 i2` The delayed test yielded a significant three-way interaction of element interactivity, guidance and expertise (ηp² = .076). [→ Relations Between the Worked Example and Generation Effects on Immediate and Delayed Tests 2016](#relations-between-the-worked-example-and-generation-effects-on-immediate-and-delayed-tests-2016)
-`q3 i2` For Year 10 novices, high guidance (worked examples) gave higher scores on high element interactivity material, but the difference did not reach significance (d = 0.65, p = .06). [→ Relations Between the Worked Example and Generation Effects on Immediate and Delayed Tests 2016 (2)](#relations-between-the-worked-example-and-generation-effects-on-immediate-and-delayed-tests-2016-2)
+`q3 i2` The delayed test yielded a significant three-way interaction of element interactivity, guidance and expertise (ηp² = .076). [→ Chen 2016](#chen-2016)
+`q3 i2` For Year 10 novices, high guidance (worked examples) gave higher scores on high element interactivity material, but the difference did not reach significance (d = 0.65, p = .06). [→ Chen 2016 (2)](#chen-2016-2)
 
 ## Evidence
 
-### Relations Between the Worked Example and Generation Effects on Immediate and Delayed Tests 2016
+### Chen 2016
 
-Relations Between the Worked Example and Generation Effects on Immediate and Delayed Tests. (2016). Submitted 29/01/2016. https://doi.org/10.1016/j.learninstruc.2016.06.007
+Chen, O., Kalyuga, S., & Sweller, J. (2016). Relations between the worked example and generation effects on immediate and delayed tests. Learning and Instruction, 45, 20-30. https://doi.org/10.1016/j.learninstruc.2016.06.007
 
 `q3 · i2` · `causal · r2`
 
@@ -51,9 +51,9 @@ Omnibus repeated-measures ANOVA on one-week delayed test scores in this school e
 
 > "The 3-way interaction of element interactivity, guidance and expertise was significant, F(1, 76) = 6.254, MSe = 349.45, p = .015, Wilks' Lambda = .924, ηр²  = .076."
 
-### Relations Between the Worked Example and Generation Effects on Immediate and Delayed Tests 2016 (2)
+### Chen 2016 (2)
 
-Relations Between the Worked Example and Generation Effects on Immediate and Delayed Tests. (2016). Submitted 29/01/2016. https://doi.org/10.1016/j.learninstruc.2016.06.007
+Chen, O., Kalyuga, S., & Sweller, J. (2016). Relations between the worked example and generation effects on immediate and delayed tests. Learning and Instruction, 45, 20-30. https://doi.org/10.1016/j.learninstruc.2016.06.007
 
 `q3 · i2` · `causal · r2`
 

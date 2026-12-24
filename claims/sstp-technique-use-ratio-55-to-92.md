@@ -33,7 +33,7 @@ sources:
 
 ### Elif SAZAK PINAR 2013
 
-Elif SAZAK PINAR, Bülbin SUCUOGLU. (2013). The Outcomes of a Social Skills Teaching Program for Inclusive Classroom Teachers. Educational Sciences: Theory & Practice, 13(4), 2247-2261. https://www.edam.com.tr/kuyeb
+Elif SAZAK PINAR, Bülbin SUCUOGLU. (2013). The Outcomes of a Social Skills Teaching Program for Inclusive Classroom Teachers. Educational Sciences: Theory & Practice, 13(4), 2247-2261. https://eric.ed.gov/?id=EJ1027720
 
 `q2 · i?` · `causal · r1`
 

@@ -13,7 +13,7 @@ source_checked: 2026-10-20
 sources:
   - id: listening-deeply-and-responding-accordingly-r15cc-facilitates-a-community-of-practice-rooted-in-the-perspectives-of-american-indian-education-directors-2024
     resource: "https://www.wested.org/resources/working-respectfully-with-indigenous-communities-around-data-and-evidence-a-resource-for-state-education-agencies/"
-    title: "Listening Deeply and Responding Accordingly: R15CC Facilitates a Community of Practice Rooted in the Perspectives of American Indian Education Directors. (2024). Region 15 Comprehensive Center at WestEd. https://www.wested.org/resources/working-respectfully-with-indigenous-communities-around-data-and-evidence-a-resource-for-state-education-agencies/"
+    title: "Listening Deeply and Responding Accordingly: R15CC Facilitates a Community of Practice Rooted in the Perspectives of American Indian Education Directors. (2024). Region 15 Comprehensive Center at WestEd. https://eric.ed.gov/?id=ED662029"
     author: "Listening Deeply and Responding Accordingly: R15CC Facilitates a Community of Practice Rooted in the Perspectives of American Indian Education Directors"
     q: 2
     i: "?"
@@ -34,7 +34,7 @@ sources:
 
 ### Listening Deeply and Responding Accordingly: R15CC Facilitates a Community of Practice Rooted in the Perspectives of American Indian Education Directors 2024
 
-Listening Deeply and Responding Accordingly: R15CC Facilitates a Community of Practice Rooted in the Perspectives of American Indian Education Directors. (2024). Region 15 Comprehensive Center at WestEd. https://www.wested.org/resources/working-respectfully-with-indigenous-communities-around-data-and-evidence-a-resource-for-state-education-agencies/
+Listening Deeply and Responding Accordingly: R15CC Facilitates a Community of Practice Rooted in the Perspectives of American Indian Education Directors. (2024). Region 15 Comprehensive Center at WestEd. https://eric.ed.gov/?id=ED662029
 
 `q2 · i?` · `qualitative · r?`
 

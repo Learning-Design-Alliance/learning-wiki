@@ -34,7 +34,7 @@ sources:
 
 ### Comprehensive Early Literacy Policy: Fundamental Principles 2024
 
-Comprehensive Early Literacy Policy: Fundamental Principles. (2024). ExcelinEd Policy Toolkit. https://www.excelined.org
+Comprehensive Early Literacy Policy: Fundamental Principles. (2024). ExcelinEd Policy Toolkit. https://eric.ed.gov/?id=ED672777
 
 `q2 · i?` · `theoretical · r1`
 

@@ -33,7 +33,7 @@ sources:
 
 ### El-Senousy 2017
 
-El-Senousy, H. & Alquda, J. (2017). The effect of Flipped Classroom Strategy using Blackboard Mash-Up Tools in enhancing achievement and Self–Regulated Learning skills of university students. World Journal on Educational Technology: Current Issues, 9(3), 144-157. https://sproc.org/ojs/index.php/wjet
+El-Senousy, H. & Alquda, J. (2017). The effect of Flipped Classroom Strategy using Blackboard Mash-Up Tools in enhancing achievement and Self–Regulated Learning skills of university students. World Journal on Educational Technology: Current Issues, 9(3), 144-157. https://eric.ed.gov/?id=EJ1161608
 
 `q2 · i?` · `causal · r1`
 

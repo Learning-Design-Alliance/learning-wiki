@@ -33,7 +33,7 @@ sources:
 
 ### Coşkun 2013
 
-Coşkun, H. (2013). The importance of educational marble games in teaching German. Egitim Arastirmalari – Eurasian Journal of Educational Research, 53, 151-174. https://dergipark.org.tr/en/pub/ejer
+Coşkun, H. (2013). The importance of educational marble games in teaching German. Egitim Arastirmalari – Eurasian Journal of Educational Research, 53, 151-174. https://eric.ed.gov/?id=EJ1060389
 
 `q1 · i?` · `causal · r1`
 

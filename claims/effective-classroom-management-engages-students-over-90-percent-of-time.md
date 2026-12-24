@@ -34,7 +34,7 @@ sources:
 
 ### Walker 2000
 
-Walker, K. (2000). Classroom Management for New Teachers. Education Partnerships, Inc. http://www.educationpartnerships.org/
+Walker, K. (2000). Classroom Management for New Teachers. Education Partnerships, Inc. https://eric.ed.gov/?id=ED538323
 
 `q2 · i?` · `review · r1`
 

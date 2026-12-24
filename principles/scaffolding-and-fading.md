@@ -40,7 +40,7 @@ sources:
     author: Carder, Linda; Pracht, Carl; Willingham, J. Robert
   - id: obikwelu-2013
     resource: "https://www.ejel.org"
-    title: "Obikwelu, C, Read, J, and Sim, G. (2013). Children’s Problem-Solving in Serious Games: The “Fine-Tuning System (FTS)” Elaborated. The Electronic Journal of e-Learning Volume 11 Issue 1. https://www.ejel.org"
+    title: "Obikwelu, C, Read, J, and Sim, G. (2013). Children’s Problem-Solving in Serious Games: The “Fine-Tuning System (FTS)” Elaborated. The Electronic Journal of e-Learning Volume 11 Issue 1. https://eric.ed.gov/?id=EJ1012872"
     author: Obikwelu, C, Read, J, and Sim, G
 ---
 
@@ -213,7 +213,7 @@ Assisted performance, unassisted immediate performance, delayed retention, trans
 - Collins, A., Brown, J. S., & Holum, A. (1991). Cognitive apprenticeship: Making thinking visible. *American Educator, 15*(3), 6–11, 38–46.
 - Costley, K. C. (2012). An Overview of the Life, Central Concepts, Including Classroom Applications of Lev Vygotsky. https://eric.ed.gov/?id=ED529565
 - Carder, Linda; Pracht, Carl; Willingham, J. Robert. (1996). Using Situational Leadership to Reach the Whole Population. https://eric.ed.gov/?id=ED406998
-- Obikwelu, C, Read, J, and Sim, G. (2013). Children’s Problem-Solving in Serious Games: The “Fine-Tuning System (FTS)” Elaborated. The Electronic Journal of e-Learning Volume 11 Issue 1. https://www.ejel.org
+- Obikwelu, C, Read, J, and Sim, G. (2013). Children’s Problem-Solving in Serious Games: The “Fine-Tuning System (FTS)” Elaborated. The Electronic Journal of e-Learning Volume 11 Issue 1. https://eric.ed.gov/?id=EJ1012872
 
 <!-- deprecated 2026-10-01: superseded by the conditional model above. The former body, kept verbatim:
 
@@ -518,7 +518,7 @@ The paper enumerates three scaffolding approaches based on fading, drawn from Ja
 - [Regulate fading rate per learner, distinguishing perceived fading rate (teacher-set) from actual fading rate (child-set)](../strategies/perceived-versus-actual-fading-rate-strategy.md)
 
 ## Key Sources
-- Obikwelu, C, Read, J, and Sim, G. (2013). Children’s Problem-Solving in Serious Games: The “Fine-Tuning System (FTS)” Elaborated. The Electronic Journal of e-Learning Volume 11 Issue 1. https://www.ejel.org
+- Obikwelu, C, Read, J, and Sim, G. (2013). Children’s Problem-Solving in Serious Games: The “Fine-Tuning System (FTS)” Elaborated. The Electronic Journal of e-Learning Volume 11 Issue 1. https://eric.ed.gov/?id=EJ1012872
 -->
 
 <!-- merged 2026-10-15 from principles/balance-challenge-and-support-library-instruction ("Balance challenge and support when instructing inexperienced library users"), a fragment of this page: a non-canonical page folded into its canonical parent, chosen by two models agreeing or a third settling (2026-10-15): its body as it stood. Its bullets this page lacked were added above.

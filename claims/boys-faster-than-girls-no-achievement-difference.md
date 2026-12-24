@@ -43,7 +43,7 @@ sources:
 
 ### Srdjan Verbić & Boris Tomić 2008
 
-Srdjan Verbić & Boris Tomić. (2008). Test item response time and the response likelihood. Institute for Education Quality and Evaluation. http://sepp.ceo.edu.rs/moodle/mod/resource/view.php?id=25
+Srdjan Verbić & Boris Tomić. (2008). Test item response time and the response likelihood. Institute for Education Quality and Evaluation. https://doi.org/10.48550/arXiv.0901.4356
 
 `q2 · i? · the article prints no effect size for this finding` · `associational · r1`
 
@@ -53,7 +53,7 @@ Group comparison of response times in the physics trial test (164 boys, 188 girl
 
 ### Srdjan Verbić & Boris Tomić 2008 (2)
 
-Srdjan Verbić & Boris Tomić. (2008). Test item response time and the response likelihood. Institute for Education Quality and Evaluation. http://sepp.ceo.edu.rs/moodle/mod/resource/view.php?id=25
+Srdjan Verbić & Boris Tomić. (2008). Test item response time and the response likelihood. Institute for Education Quality and Evaluation. https://doi.org/10.48550/arXiv.0901.4356
 
 `q2 · i?` · `associational · r1`
 

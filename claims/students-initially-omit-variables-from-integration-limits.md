@@ -35,7 +35,7 @@ sources:
 
 ### Black 2009
 
-Black, K.E. and Wittmann, M.C. (2009). Understanding the use of two integration methods on separable first order differential equations. https://perlnet.umaine.edu/imt/
+Black, K.E. and Wittmann, M.C. (2009). Understanding the use of two integration methods on separable first order differential equations. https://doi.org/10.48550/arXiv.0902.0748
 
 `q2 · i? · the article prints no effect size for this finding` · `qualitative · r3`
 

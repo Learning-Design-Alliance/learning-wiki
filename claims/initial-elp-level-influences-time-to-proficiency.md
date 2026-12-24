@@ -34,7 +34,7 @@ sources:
 
 ### Cook 2012
 
-Cook, G., Linquanti, R., Chinen, M., & Jung, H. (2012). National Evaluation of Title III Implementation Supplemental Report—Exploring Approaches to Setting English Language Proficiency Performance Criteria and Monitoring English Learner Progress. American Institutes for Research, Washington, DC. http://www.ed.gov/about/offices/list/opepd/ppss/index.html
+Cook, G., Linquanti, R., Chinen, M., & Jung, H. (2012). National Evaluation of Title III Implementation Supplemental Report—Exploring Approaches to Setting English Language Proficiency Performance Criteria and Monitoring English Learner Progress. American Institutes for Research, Washington, DC. https://eric.ed.gov/?id=ED531979
 
 `q2 · i?` · `associational · r2`
 

@@ -42,7 +42,7 @@ sources:
 
 ### Jabbour 2014
 
-Khayrazad Kari Jabbour. (2014). An Analysis of the Effect of Mobile Learning on Lebanese Higher Education. Informatics in Education, 13(1), 1–15. https://informatica.vu.lt/journal/informatics-in-education [doi:10.15388/infedu.2014.01](https://doi.org/10.15388/infedu.2014.01)
+Khayrazad Kari Jabbour. (2014). An Analysis of the Effect of Mobile Learning on Lebanese Higher Education. Informatics in Education, 13(1), 1–15. https://eric.ed.gov/?id=EJ1064345 [doi:10.15388/infedu.2014.01](https://doi.org/10.15388/infedu.2014.01)
 
 `q2 · i?` · `causal · r1`
 
@@ -52,7 +52,7 @@ Pre-post matched attitude surveys of the experimental section analysed with the 
 
 ### Jabbour 2014 (2)
 
-Khayrazad Kari Jabbour. (2014). An Analysis of the Effect of Mobile Learning on Lebanese Higher Education. Informatics in Education, 13(1), 1–15. https://informatica.vu.lt/journal/informatics-in-education
+Khayrazad Kari Jabbour. (2014). An Analysis of the Effect of Mobile Learning on Lebanese Higher Education. Informatics in Education, 13(1), 1–15. https://eric.ed.gov/?id=EJ1064345
 
 `q2 · i?` · `causal · r1`
 

@@ -33,7 +33,7 @@ sources:
 
 ### Neitzel 2026
 
-Neitzel, A.J., Storey, N., & Wang, X. (2026). Air Reading: A randomized evaluation of a virtual tutoring model in Louisiana and Texas schools. Center for Research and Reform in Education, Johns Hopkins University. https://education.jhu.edu/crre
+Neitzel, A.J., Storey, N., & Wang, X. (2026). Air Reading: A randomized evaluation of a virtual tutoring model in Louisiana and Texas schools. Center for Research and Reform in Education, Johns Hopkins University. https://eric.ed.gov/?id=ED679064
 
 `q3 · i1` · `causal · r3`
 

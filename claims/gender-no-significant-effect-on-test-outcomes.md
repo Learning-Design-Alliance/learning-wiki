@@ -12,7 +12,7 @@ newest_evidence: 2020
 sources:
   - id: expósito-2020
     resource: "https://doi.org/10.1016/j.compedu.2019.103709"
-    title: "Expósito, A., Sánchez-Rivas, J., Gómez-Calero, M. P., & Pablo-Romero, M. P. (2020). Examining the use of instructional video clips for teaching macroeconomics. Computers & Education, 143, 103705. https://doi.org/10.1016/j.compedu.2019.103709"
+    title: "Expósito, A., Sánchez-Rivas, J., Gómez-Calero, M. P., & Pablo-Romero, M. P. (2020). Examining the use of instructional video clips for teaching macroeconomics. Computers & Education, 144, 103709. https://doi.org/10.1016/j.compedu.2019.103709"
     author: "Expósito, A., Sánchez-Rivas, J., Gómez-Calero, M. P., & Pablo-Romero, M. P."
     q: 3
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Expósito 2020
 
-Expósito, A., Sánchez-Rivas, J., Gómez-Calero, M. P., & Pablo-Romero, M. P. (2020). Examining the use of instructional video clips for teaching macroeconomics. Computers & Education, 143, 103705. https://doi.org/10.1016/j.compedu.2019.103709
+Expósito, A., Sánchez-Rivas, J., Gómez-Calero, M. P., & Pablo-Romero, M. P. (2020). Examining the use of instructional video clips for teaching macroeconomics. Computers & Education, 144, 103709. https://doi.org/10.1016/j.compedu.2019.103709
 
 `q3 · i?` · `causal · r2`
 

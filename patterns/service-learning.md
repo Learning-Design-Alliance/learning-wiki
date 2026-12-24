@@ -153,7 +153,7 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - Santos Rego MA 2021
 - Santos Rego MA 2021 (2)
 - Santos Rego MA 2021 (3)
-- Stokamer, S. (2013). Pedagogical Catalysts of Civic Competence: The Development of a Critical Epistemological Model for Community-Based Learning. Journal of Higher Education Outreach and Engagement, 17(1). https://www.proquest.com/docview/3468983
+- Stokamer, S. (2013). Pedagogical Catalysts of Civic Competence: The Development of a Critical Epistemological Model for Community-Based Learning. Journal of Higher Education Outreach and Engagement, 17(1). https://eric.ed.gov/?id=EJ1005302
 - Sturgill, A., & Motley, P. (2014). Methods of Reflection about Service Learning: Guided vs. Free, Dialogic vs. Expressive, and Public vs. Private. *Teaching & Learning Inquiry, 2*(1), 81–93. [doi:10.20343/teachlearninqu.2.1.81](https://doi.org/10.20343/teachlearninqu.2.1.81)
 - Sun Ting, Xu Xuejie, Zhu Ningning, Zhang Jing, Ma Zuchang, Xie Hui. (2023). A Service-Learning Project Based on a Community-Oriented Intelligent Health Promotion System for Postgraduate Nursing Students: Mixed Methods Study. JMIR Medical Education. https://doi.org/10.2196/52279
 - Addison, J., Mangnus, E., Cunanan, D. J., Downward, G. S., de Jong, L., van de Kamp, J., Llamas, C. A., Guinto, R. R., & Browne, J. L. (2025). Advancing Societally Engaged and International Planetary Health Education: Innovations, Lessons, and Recommendations for Educators. Journal of Higher Education Outreach and Engagement, 29(2). https://openjournals.uga.edu/jheoe

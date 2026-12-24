@@ -34,7 +34,7 @@ sources:
 
 ### Riveros 2012
 
-Riveros, A., Newton, P., & Burgess, D. (2012). A Situated Account of Teacher Agency and Learning: Critical Reflections on Professional Learning Communities. Canadian Journal of Education, 35(1). https://journals.sfu.ca/cje/index.php/cje
+Riveros, A., Newton, P., & Burgess, D. (2012). A Situated Account of Teacher Agency and Learning: Critical Reflections on Professional Learning Communities. Canadian Journal of Education, 35(1). https://eric.ed.gov/?id=EJ968812
 
 `q1 · i?` · `theoretical · r3`
 

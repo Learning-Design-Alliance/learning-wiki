@@ -33,7 +33,7 @@ sources:
 
 ### Rouhi 2014
 
-Rouhi, A., Nabavi, S.-M., & Mohebbi, H. (2014). The effects of previewing questions, repetition of input, and topic preparation on listening comprehension of Iranian EFL learners. Iranian Journal of Language Teaching Research, 2(2), 73-85. https://www.urmia.ac.ir/ijltr
+Rouhi, A., Nabavi, S.-M., & Mohebbi, H. (2014). The effects of previewing questions, repetition of input, and topic preparation on listening comprehension of Iranian EFL learners. Iranian Journal of Language Teaching Research, 2(2), 73-85. https://eric.ed.gov/?id=EJ1127402
 
 `q3 · i?` · `causal · r2`
 

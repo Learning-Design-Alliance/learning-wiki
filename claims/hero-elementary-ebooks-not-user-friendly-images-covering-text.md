@@ -13,7 +13,7 @@ source_checked: 2026-10-20
 sources:
   - id: li-2020
     resource: "https://www.cde.ca.gov/ds/dd/index.asp"
-    title: "Li, L., Luttgen, K., Huang, K., Weiser, G., Cornfield, O., Hess, H., Chow, E., & Schneider, M. (2020). Hero Elementary Playlist RCT Study in Formal School and Distance Learning Contexts. WestEd. https://www.cde.ca.gov/ds/dd/index.asp"
+    title: "Li, L., Luttgen, K., Huang, K., Weiser, G., Cornfield, O., Hess, H., Chow, E., & Schneider, M. (2020). Hero Elementary Playlist RCT Study in Formal School and Distance Learning Contexts. WestEd. https://eric.ed.gov/?id=ED618170"
     author: "Li, L., Luttgen, K., Huang, K., Weiser, G., Cornfield, O., Hess, H., Chow, E., & Schneider, M."
     q: 1
     i: "?"
@@ -35,7 +35,7 @@ sources:
 
 ### Li 2020
 
-Li, L., Luttgen, K., Huang, K., Weiser, G., Cornfield, O., Hess, H., Chow, E., & Schneider, M. (2020). Hero Elementary Playlist RCT Study in Formal School and Distance Learning Contexts. WestEd. https://www.cde.ca.gov/ds/dd/index.asp
+Li, L., Luttgen, K., Huang, K., Weiser, G., Cornfield, O., Hess, H., Chow, E., & Schneider, M. (2020). Hero Elementary Playlist RCT Study in Formal School and Distance Learning Contexts. WestEd. https://eric.ed.gov/?id=ED618170
 
 `q1 · i?` · `causal · r2`
 

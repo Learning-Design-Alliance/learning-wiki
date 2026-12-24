@@ -34,7 +34,7 @@ sources:
 
 ### Bush 2011
 
-Bush, H. F., & Walsh, V. K. (2011). Today‟s Program Is Brought To You By The Letters – Debit And Credit And By The Number Income. American Journal of Business Education, 4(5). https://clutejournals.com/index.php/AJBE
+Bush, H. F., & Walsh, V. K. (2011). Today‟s Program Is Brought To You By The Letters – Debit And Credit And By The Number Income. American Journal of Business Education, 4(5). https://eric.ed.gov/?id=EJ1056590
 
 `q2 · i?` · `causal · r1`
 

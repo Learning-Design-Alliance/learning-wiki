@@ -34,7 +34,7 @@ sources:
 
 ### Park 2015
 
-Park, Y. (2015). Understanding Synchronous Computer-Mediated Classroom Discussion through Cultural-Historical Activity Theory. The Turkish Online Journal of Educational Technology, 14(2). https://www.tojet.net/
+Park, Y. (2015). Understanding Synchronous Computer-Mediated Classroom Discussion through Cultural-Historical Activity Theory. The Turkish Online Journal of Educational Technology, 14(2). https://eric.ed.gov/?id=EJ1057358
 
 `q2 · i? · the article prints no effect size for this finding` · `qualitative · r3`
 

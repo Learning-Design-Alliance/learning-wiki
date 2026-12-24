@@ -35,7 +35,7 @@ sources:
 
 ### Srdjan Verbić & Boris Tomić 2008
 
-Srdjan Verbić & Boris Tomić. (2008). Test item response time and the response likelihood. Institute for Education Quality and Evaluation. http://sepp.ceo.edu.rs/moodle/mod/resource/view.php?id=25
+Srdjan Verbić & Boris Tomić. (2008). Test item response time and the response likelihood. Institute for Education Quality and Evaluation. https://doi.org/10.48550/arXiv.0901.4356
 
 `q2 · i?` · `associational · r1`
 

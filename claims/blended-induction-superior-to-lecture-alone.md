@@ -27,13 +27,13 @@ sources:
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` In one psychiatry on-call simulation programme, junior doctors' self-rated confidence was significantly higher after a 2-hour virtual simulation than just before it, when they had only had the didactic lecture. [→ Sebastian P 2024](#sebastian-p-2024)
+`q2 i?` In one psychiatry on-call simulation programme, junior doctors' self-rated confidence was significantly higher after a 2-hour virtual simulation than just before it, when they had only had the didactic lecture. [→ Priest 2024](#priest-2024)
 
 ## Evidence
 
-### Sebastian P 2024
+### Priest 2024
 
-Sebastian P, Wells L, Huszka H, Tovell N, Okorie M. (2024). Preparing clinicians for practice: effectiveness and design of on-call simulation. BMC Medical Education. https://doi.org/10.1186/s12909-024-05495-y
+Priest, S., Wells, L., Huszka, H., Tovell, N., & Okorie, M. (2024). Preparing clinicians for practice: effectiveness and design of on-call simulation. BMC Medical Education, 24, 623. https://doi.org/10.1186/s12909-024-05495-y
 
 `q2 · i?` · `review · r2`
 

@@ -10,7 +10,7 @@ generated:
 sources:
   - id: stokamer-2013
     resource: "https://www.proquest.com/docview/3468983"
-    title: "Stokamer, S. (2013). Pedagogical Catalysts of Civic Competence: The Development of a Critical Epistemological Model for Community-Based Learning. Journal of Higher Education Outreach and Engagement, 17(1). https://www.proquest.com/docview/3468983"
+    title: "Stokamer, S. (2013). Pedagogical Catalysts of Civic Competence: The Development of a Critical Epistemological Model for Community-Based Learning. Journal of Higher Education Outreach and Engagement, 17(1). https://eric.ed.gov/?id=EJ1005302"
     author: Stokamer, S
 ---
 
@@ -47,4 +47,4 @@ A practical rubric adapted from Kitano (1997) for revising syllabi to catalyze c
 -
 
 ## Key Sources
-- Stokamer, S. (2013). Pedagogical Catalysts of Civic Competence: The Development of a Critical Epistemological Model for Community-Based Learning. Journal of Higher Education Outreach and Engagement, 17(1). https://www.proquest.com/docview/3468983
+- Stokamer, S. (2013). Pedagogical Catalysts of Civic Competence: The Development of a Critical Epistemological Model for Community-Based Learning. Journal of Higher Education Outreach and Engagement, 17(1). https://eric.ed.gov/?id=EJ1005302

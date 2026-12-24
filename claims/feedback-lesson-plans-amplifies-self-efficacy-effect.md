@@ -12,7 +12,7 @@ newest_evidence: 2022
 sources:
   - id: mok-2022
     resource: "https://doi.org/10.1016/j.edurev.2023.100552"
-    title: "Mok, S. Y., Rupp, D., & Holzberger, D. (2022). What kind of individual support activities in interventions foster pre-service and beginning teachers' self-efficacy? A meta-analysis. Preprint submitted for peer-review. https://doi.org/10.1016/j.edurev.2023.100552"
+    title: "Mok, S. Y., Rupp, D., & Holzberger, D. (2022). What kind of individual support activities in interventions foster pre-service and beginning teachers' self-efficacy? A meta-analysis. Educational Research Review, 40, 100552. https://doi.org/10.1016/j.edurev.2023.100552"
     author: "Mok, S. Y., Rupp, D., & Holzberger, D."
     q: 3
     i: 3
@@ -20,7 +20,7 @@ sources:
     rigour: "?"
   - id: mok-2022-2
     resource: "https://doi.org/10.1016/j.edurev.2023.100552"
-    title: "Mok, S. Y., Rupp, D., & Holzberger, D. (2022). What kind of individual support activities in interventions foster pre-service and beginning teachers' self-efficacy? A meta-analysis. Preprint submitted for peer-review. https://doi.org/10.1016/j.edurev.2023.100552"
+    title: "Mok, S. Y., Rupp, D., & Holzberger, D. (2022). What kind of individual support activities in interventions foster pre-service and beginning teachers' self-efficacy? A meta-analysis. Educational Research Review, 40, 100552. https://doi.org/10.1016/j.edurev.2023.100552"
     author: "Mok, S. Y., Rupp, D., & Holzberger, D."
     q: 3
     i: 3
@@ -42,7 +42,7 @@ sources:
 
 ### Mok 2022
 
-Mok, S. Y., Rupp, D., & Holzberger, D. (2022). What kind of individual support activities in interventions foster pre-service and beginning teachers' self-efficacy? A meta-analysis. Preprint submitted for peer-review. https://doi.org/10.1016/j.edurev.2023.100552
+Mok, S. Y., Rupp, D., & Holzberger, D. (2022). What kind of individual support activities in interventions foster pre-service and beginning teachers' self-efficacy? A meta-analysis. Educational Research Review, 40, 100552. https://doi.org/10.1016/j.edurev.2023.100552
 
 `q3 · i3` · `quant-synthesis · r?`
 
@@ -52,7 +52,7 @@ Meta-regression model 1, controlling for mastery experience, across the meta-ana
 
 ### Mok 2022 (2)
 
-Mok, S. Y., Rupp, D., & Holzberger, D. (2022). What kind of individual support activities in interventions foster pre-service and beginning teachers' self-efficacy? A meta-analysis. Preprint submitted for peer-review. https://doi.org/10.1016/j.edurev.2023.100552
+Mok, S. Y., Rupp, D., & Holzberger, D. (2022). What kind of individual support activities in interventions foster pre-service and beginning teachers' self-efficacy? A meta-analysis. Educational Research Review, 40, 100552. https://doi.org/10.1016/j.edurev.2023.100552
 
 `q3 · i3` · `quant-synthesis · r?`
 

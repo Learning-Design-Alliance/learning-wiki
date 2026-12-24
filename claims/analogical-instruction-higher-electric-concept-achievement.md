@@ -13,7 +13,7 @@ source_checked: 2026-11-05
 sources:
   - id: ugur-et-al-2012
     resource: "http://www.akademikplus.com/eujer/index.html"
-    title: "Gokhan Ugur, Refik Dilber, Yasemin Senpolat, Bahattin Duzgun. (2012). The Effects of Analogy on Students' Understanding of Direct Current Circuits and Attitudes towards Physics Lessons. European Journal of Educational Research, 1(3), 211-223. http://www.akademikplus.com/eujer/index.html"
+    title: "Gokhan Ugur, Refik Dilber, Yasemin Senpolat, Bahattin Duzgun. (2012). The Effects of Analogy on Students' Understanding of Direct Current Circuits and Attitudes towards Physics Lessons. European Journal of Educational Research, 1(3), 211-223. https://eric.ed.gov/?id=EJ1086344"
     author: Gokhan Ugur, Refik Dilber, Yasemin Senpolat, Bahattin Duzgun
     q: 2
     i: "?"
@@ -34,7 +34,7 @@ sources:
 
 ### Ugur et al. 2012
 
-Gokhan Ugur, Refik Dilber, Yasemin Senpolat, Bahattin Duzgun. (2012). The Effects of Analogy on Students' Understanding of Direct Current Circuits and Attitudes towards Physics Lessons. European Journal of Educational Research, 1(3), 211-223. http://www.akademikplus.com/eujer/index.html
+Gokhan Ugur, Refik Dilber, Yasemin Senpolat, Bahattin Duzgun. (2012). The Effects of Analogy on Students' Understanding of Direct Current Circuits and Attitudes towards Physics Lessons. European Journal of Educational Research, 1(3), 211-223. https://eric.ed.gov/?id=EJ1086344
 
 `q2 · i?` · `causal · r1`
 

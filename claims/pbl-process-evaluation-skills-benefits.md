@@ -13,7 +13,7 @@ source_checked: 2026-11-05
 sources:
   - id: menzies-2016
     resource: "https://educationendowmentfoundation.org.uk/public/files/Projects/EEF_Project_Protocol_ProjectBasedLearning.pdf"
-    title: "Menzies, V., Hewitt, C., Kokotsaki, D., Collyer, C. and Wiggins, A. (2016). Project Based Learning: Evaluation report and executive summary. Education Endowment Foundation. https://educationendowmentfoundation.org.uk/public/files/Projects/EEF_Project_Protocol_ProjectBasedLearning.pdf"
+    title: "Menzies, V., Hewitt, C., Kokotsaki, D., Collyer, C. and Wiggins, A. (2016). Project Based Learning: Evaluation report and executive summary. Education Endowment Foundation. https://eric.ed.gov/?id=ED581257"
     author: Menzies, V., Hewitt, C., Kokotsaki, D., Collyer, C. and Wiggins, A.
     q: 2
     i: "?"
@@ -34,7 +34,7 @@ sources:
 
 ### Menzies 2016
 
-Menzies, V., Hewitt, C., Kokotsaki, D., Collyer, C. and Wiggins, A. (2016). Project Based Learning: Evaluation report and executive summary. Education Endowment Foundation. https://educationendowmentfoundation.org.uk/public/files/Projects/EEF_Project_Protocol_ProjectBasedLearning.pdf
+Menzies, V., Hewitt, C., Kokotsaki, D., Collyer, C. and Wiggins, A. (2016). Project Based Learning: Evaluation report and executive summary. Education Endowment Foundation. https://eric.ed.gov/?id=ED581257
 
 `q2 · i?` · `causal · r2`
 

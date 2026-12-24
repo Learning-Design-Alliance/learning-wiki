@@ -27,13 +27,13 @@ sources:
 > **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Coding 66 activities from 11 research-based curricula and clustering code frequencies with k-means produced three clusters reflecting diverse design goals. [→ Amin Bayat Barooni 2018](#amin-bayat-barooni-2018)
+`q2 i?` Coding 66 activities from 11 research-based curricula and clustering code frequencies with k-means produced three clusters reflecting diverse design goals. [→ Amin Bayat Barooni 2020](#amin-bayat-barooni-2020)
 
 ## Evidence
 
-### Amin Bayat Barooni 2018
+### Amin Bayat Barooni 2020
 
-Amin Bayat Barooni, Joshua Von Korff, Brian D. Thoms, Zeynep Topdemir, Jacquelyn J. Chini. (2018). Three research-based approaches to the design of physics activities. [doi:10.1119/perc.2017.pr.098](https://doi.org/10.1119/perc.2017.pr.098)
+Amin Bayat Barooni, Joshua Von Korff, Brian D. Thoms, Zeynep Topdemir, Jacquelyn J. Chini. (2020). Three research-based approaches to the design of physics activities. arXiv. https://doi.org/10.48550/arXiv.2009.04020
 
 `q2 · i?` · `qualitative · r3`
 

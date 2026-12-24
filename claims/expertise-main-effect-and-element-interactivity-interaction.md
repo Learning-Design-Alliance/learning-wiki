@@ -35,14 +35,14 @@ sources:
 > **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` The main effect of expertise was significant on both immediate and delayed tests, with Year 11 outperforming Year 10. [→ Relations Between the Worked Example and Generation Effects on Immediate and Delayed Tests 2016](#relations-between-the-worked-example-and-generation-effects-on-immediate-and-delayed-tests-2016)
-`q2 i3` Expertise interacted with element interactivity on the immediate test; Year 11 outperformed Year 10 with d = 1.71 for high and d = .86 for low element interactivity material. [→ Relations Between the Worked Example and Generation Effects on Immediate and Delayed Tests 2016 (2)](#relations-between-the-worked-example-and-generation-effects-on-immediate-and-delayed-tests-2016-2)
+`q2 i?` The main effect of expertise was significant on both immediate and delayed tests, with Year 11 outperforming Year 10. [→ Chen 2016](#chen-2016)
+`q2 i3` Expertise interacted with element interactivity on the immediate test; Year 11 outperformed Year 10 with d = 1.71 for high and d = .86 for low element interactivity material. [→ Chen 2016 (2)](#chen-2016-2)
 
 ## Evidence
 
-### Relations Between the Worked Example and Generation Effects on Immediate and Delayed Tests 2016
+### Chen 2016
 
-Relations Between the Worked Example and Generation Effects on Immediate and Delayed Tests. (2016). Submitted 29/01/2016. https://doi.org/10.1016/j.learninstruc.2016.06.007
+Chen, O., Kalyuga, S., & Sweller, J. (2016). Relations between the worked example and generation effects on immediate and delayed tests. Learning and Instruction, 45, 20-30. https://doi.org/10.1016/j.learninstruc.2016.06.007
 
 `q2 · i?` · `causal · r2`
 
@@ -50,9 +50,9 @@ Immediate-test ANOVA main effect: "The main effect of expertise was significant"
 
 > "The main effect of expertise was significant, F(1, 90) = 190.82, MSe = 437.78, p < .001, ηр²  = .680."
 
-### Relations Between the Worked Example and Generation Effects on Immediate and Delayed Tests 2016 (2)
+### Chen 2016 (2)
 
-Relations Between the Worked Example and Generation Effects on Immediate and Delayed Tests. (2016). Submitted 29/01/2016. https://doi.org/10.1016/j.learninstruc.2016.06.007
+Chen, O., Kalyuga, S., & Sweller, J. (2016). Relations between the worked example and generation effects on immediate and delayed tests. Learning and Instruction, 45, 20-30. https://doi.org/10.1016/j.learninstruc.2016.06.007
 
 `q2 · i3` · `causal · r2`
 

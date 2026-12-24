@@ -34,7 +34,7 @@ sources:
 
 ### Yenen 2019
 
-Yenen, E. T., & Dursun, F. (2019). The Effect of Active Learning Approach on Student Achievement in Secondary School 5th Grade English Course. Novitas-ROYAL (Research on Youth and Language), 13(2), 175-186. https://dergipark.org.tr/en/pub/novitas
+Yenen, E. T., & Dursun, F. (2019). The Effect of Active Learning Approach on Student Achievement in Secondary School 5th Grade English Course. Novitas-ROYAL (Research on Youth and Language), 13(2), 175-186. https://eric.ed.gov/?id=EJ1232003
 
 `q3 · i?` · `causal · r2`
 

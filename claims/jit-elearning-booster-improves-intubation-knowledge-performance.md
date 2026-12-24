@@ -12,16 +12,16 @@ newest_evidence: 2022
 sources:
   - id: spénard-sarah-2022
     resource: "https://doi.org/10.1038/s41372-022-01411-8"
-    title: "Spénard Sarah, Postlow Fabiana, Curran Vernon. (2022). E-learning use in the review of neonatal resuscitation program in physicians: a scoping review. Journal of Perinatology. https://doi.org/10.1038/s41372-022-01411-8"
-    author: Spénard Sarah, Postlow Fabiana, Curran Vernon
+    title: "Spénard Sarah, Postolow Fabiana, Curran Vernon. (2022). E-learning use in the review of neonatal resuscitation program in physicians: a scoping review. Journal of Perinatology. https://doi.org/10.1038/s41372-022-01411-8"
+    author: Spénard Sarah, Postolow Fabiana, Curran Vernon
     q: 2
     i: "?"
     kind: review
     rigour: 2
   - id: spénard-sarah-2022-2
     resource: "https://doi.org/10.1038/s41372-022-01411-8"
-    title: "Spénard Sarah, Postlow Fabiana, Curran Vernon. (2022). E-learning use in the review of neonatal resuscitation program in physicians: a scoping review. Journal of Perinatology. https://doi.org/10.1038/s41372-022-01411-8"
-    author: Spénard Sarah, Postlow Fabiana, Curran Vernon
+    title: "Spénard Sarah, Postolow Fabiana, Curran Vernon. (2022). E-learning use in the review of neonatal resuscitation program in physicians: a scoping review. Journal of Perinatology. https://doi.org/10.1038/s41372-022-01411-8"
+    author: Spénard Sarah, Postolow Fabiana, Curran Vernon
     q: 2
     i: "?"
     kind: review
@@ -42,7 +42,7 @@ sources:
 
 ### Spénard Sarah 2022
 
-Spénard Sarah, Postlow Fabiana, Curran Vernon. (2022). E-learning use in the review of neonatal resuscitation program in physicians: a scoping review. Journal of Perinatology. https://doi.org/10.1038/s41372-022-01411-8
+Spénard Sarah, Postolow Fabiana, Curran Vernon. (2022). E-learning use in the review of neonatal resuscitation program in physicians: a scoping review. Journal of Perinatology. https://doi.org/10.1038/s41372-022-01411-8
 
 `q2 · i?` · `review · r2`
 
@@ -52,7 +52,7 @@ Pre-post study of the NeoTube smartphone application (N = 20 pediatric and neona
 
 ### Spénard Sarah 2022 (2)
 
-Spénard Sarah, Postlow Fabiana, Curran Vernon. (2022). E-learning use in the review of neonatal resuscitation program in physicians: a scoping review. Journal of Perinatology. https://doi.org/10.1038/s41372-022-01411-8
+Spénard Sarah, Postolow Fabiana, Curran Vernon. (2022). E-learning use in the review of neonatal resuscitation program in physicians: a scoping review. Journal of Perinatology. https://doi.org/10.1038/s41372-022-01411-8
 
 `q2 · i?` · `review · r2`
 

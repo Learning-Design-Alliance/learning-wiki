@@ -10,7 +10,7 @@ generated:
 sources:
   - id: sailer-2022
     resource: "https://doi.org/10.1016/j.learninstruc.2022.101620"
-    title: "Sailer, Michael; Bauer, Elisabeth; Hofmann, Riikka; Kiesewetter, Jan; Glas, Julia. (2022). Adaptive Feedback from Artificial Neural Networks Facilitates Pre-Service Teachers' Diagnostic Reasoning in Simulation-based Learning. Learning and Instruction. https://doi.org/10.1016/j.learninstruc.2022.101620"
+    title: "Sailer, Michael; Bauer, Elisabeth; Hofmann, Riikka; Kiesewetter, Jan; Glas, Julia; Gurevych, Iryna; Fischer, Frank. (2022). Adaptive Feedback from Artificial Neural Networks Facilitates Pre-Service Teachers' Diagnostic Reasoning in Simulation-based Learning. Learning and Instruction. https://doi.org/10.1016/j.learninstruc.2022.101620"
     author: Sailer, Michael; Bauer, Elisabeth; Hofmann, Riikka; Kiesewetter, Jan; Glas, Julia
 ---
 
@@ -57,4 +57,4 @@ The article recommends automatic adaptive feedback in simulations as a way to gi
 -
 
 ## Key Sources
-- Sailer, Michael; Bauer, Elisabeth; Hofmann, Riikka; Kiesewetter, Jan; Glas, Julia. (2022). Adaptive Feedback from Artificial Neural Networks Facilitates Pre-Service Teachers' Diagnostic Reasoning in Simulation-based Learning. Learning and Instruction. https://doi.org/10.1016/j.learninstruc.2022.101620
+- Sailer, Michael; Bauer, Elisabeth; Hofmann, Riikka; Kiesewetter, Jan; Glas, Julia; Gurevych, Iryna; Fischer, Frank. (2022). Adaptive Feedback from Artificial Neural Networks Facilitates Pre-Service Teachers' Diagnostic Reasoning in Simulation-based Learning. Learning and Instruction. https://doi.org/10.1016/j.learninstruc.2022.101620

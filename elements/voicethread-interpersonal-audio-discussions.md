@@ -10,7 +10,7 @@ generated:
 sources:
   - id: lepore-2014
     resource: "http://www.voicethread.com"
-    title: "Lepore, C. E. (2014). Influencing Students' Pronunciation and Willingness to Communicate through Interpersonal Audio Discussions. Dimension 2014. http://www.voicethread.com"
+    title: "Lepore, C. E. (2014). Influencing Students' Pronunciation and Willingness to Communicate through Interpersonal Audio Discussions. Dimension 2014. https://eric.ed.gov/?id=EJ1080228"
     author: Lepore, C. E
 ---
 
@@ -52,4 +52,4 @@ VoiceThread is a web-based multimedia tool used in this study to deliver three c
 - [Asynchronous Voice](../strategies/asynchronous_voice.md)
 
 ## Key Sources
-- Lepore, C. E. (2014). Influencing Students' Pronunciation and Willingness to Communicate through Interpersonal Audio Discussions. Dimension 2014. http://www.voicethread.com
+- Lepore, C. E. (2014). Influencing Students' Pronunciation and Willingness to Communicate through Interpersonal Audio Discussions. Dimension 2014. https://eric.ed.gov/?id=EJ1080228

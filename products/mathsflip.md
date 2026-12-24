@@ -31,4 +31,4 @@ MathsFlip is an online mathematics learning environment built on Microsoft Offic
 -
 
 ## Key Sources
-- Rudd, P., Villaneuva Aguilera, A. B., Elliott, L., & Chambers, B. (2017). MathsFlip: Flipped Learning — Evaluation report and executive summary. Education Endowment Foundation. https://www.isrctn.com/search?q=&filters=intervention%3AMathsFlip%2CfunderName%3AEducation+Endowment+Foundation&searchType=advanced-search
+- Rudd, P., Villaneuva Aguilera, A. B., Elliott, L., & Chambers, B. (2017). MathsFlip: Flipped Learning — Evaluation report and executive summary. Education Endowment Foundation. https://eric.ed.gov/?id=ED581151

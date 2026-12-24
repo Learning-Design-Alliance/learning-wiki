@@ -33,7 +33,7 @@ sources:
 
 ### Craig F. Santicola 2015
 
-Craig F. Santicola. (2015). Academic Controversy In Macroeconomics: An Active And Collaborative Method To Increase Student Learning. American Journal Of Business Education – Third Quarter 2015 Volume 8, Number 3. https://www.clutejournals.com/index.php/AJBE
+Craig F. Santicola. (2015). Academic Controversy In Macroeconomics: An Active And Collaborative Method To Increase Student Learning. American Journal Of Business Education – Third Quarter 2015 Volume 8, Number 3. https://eric.ed.gov/?id=EJ1069013
 
 `q2 · i?` · `causal · r1`
 

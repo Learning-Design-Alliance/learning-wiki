@@ -33,7 +33,7 @@ sources:
 
 ### Jabbour 2014
 
-Khayrazad Kari Jabbour. (2014). An Analysis of the Effect of Mobile Learning on Lebanese Higher Education. Informatics in Education, 13(1), 1–15. https://informatica.vu.lt/journal/informatics-in-education
+Khayrazad Kari Jabbour. (2014). An Analysis of the Effect of Mobile Learning on Lebanese Higher Education. Informatics in Education, 13(1), 1–15. https://eric.ed.gov/?id=EJ1064345
 
 `q1 · i?` · `causal · r1`
 

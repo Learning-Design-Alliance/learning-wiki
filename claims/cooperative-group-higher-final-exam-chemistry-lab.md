@@ -33,7 +33,7 @@ sources:
 
 ### Tawfik A. Saleh 2011
 
-Tawfik A. Saleh. (2011). Statistical Analysis of Cooperative Strategy Compared with Individualistic Strategy: An Application Study. The Journal of Effective Teaching, 11(1), 19-27. https://www.uncw.edu/jet/
+Tawfik A. Saleh. (2011). Statistical Analysis of Cooperative Strategy Compared with Individualistic Strategy: An Application Study. The Journal of Effective Teaching, 11(1), 19-27. https://eric.ed.gov/?id=EJ1092161
 
 `q2 · i?` · `causal · r1`
 

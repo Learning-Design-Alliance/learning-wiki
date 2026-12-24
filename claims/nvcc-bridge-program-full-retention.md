@@ -34,7 +34,7 @@ sources:
 
 ### Hyslop 2008
 
-Hyslop, A. (2008). Develop, Link, Foster, and Encourage. Techniques. https://www.acteonline.org
+Hyslop, A. (2008). Develop, Link, Foster, and Encourage. Techniques. https://eric.ed.gov/?id=EJ782564
 
 `q2 · i2` · `design · r2`
 

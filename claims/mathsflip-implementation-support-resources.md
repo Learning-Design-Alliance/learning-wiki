@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 2017
 sources:
   - id: rudd-2017
-    resource: "https://www.isrctn.com/search?q=&filters=intervention%3AMathsFlip%2CfunderName%3AEducation+Endowment+Foundation&searchType=advanced-search"
-    title: "Rudd, P., Villaneuva Aguilera, A. B., Elliott, L., & Chambers, B. (2017). MathsFlip: Flipped Learning — Evaluation report and executive summary. Education Endowment Foundation. https://www.isrctn.com/search?q=&filters=intervention%3AMathsFlip%2CfunderName%3AEducation+Endowment+Foundation&searchType=advanced-search"
+    resource: "https://eric.ed.gov/?id=ED581151"
+    title: "Rudd, P., Villaneuva Aguilera, A. B., Elliott, L., & Chambers, B. (2017). MathsFlip: Flipped Learning — Evaluation report and executive summary. Education Endowment Foundation. https://eric.ed.gov/?id=ED581151"
     author: "Rudd, P., Villaneuva Aguilera, A. B., Elliott, L., & Chambers, B."
     q: 1
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Rudd 2017
 
-Rudd, P., Villaneuva Aguilera, A. B., Elliott, L., & Chambers, B. (2017). MathsFlip: Flipped Learning — Evaluation report and executive summary. Education Endowment Foundation. https://www.isrctn.com/search?q=&filters=intervention%3AMathsFlip%2CfunderName%3AEducation+Endowment+Foundation&searchType=advanced-search
+Rudd, P., Villaneuva Aguilera, A. B., Elliott, L., & Chambers, B. (2017). MathsFlip: Flipped Learning — Evaluation report and executive summary. Education Endowment Foundation. https://eric.ed.gov/?id=ED581151
 
 `q1 · i?` · `causal · r2`
 

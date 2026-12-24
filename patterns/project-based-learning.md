@@ -164,6 +164,6 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - Lassen, I. C., Arielle-Evans, A. A., Ríos, L., Lewandowski, H. J., & Dounas-Frazer, D. R. (2021). Student ownership and understanding of multi-week final projects. [doi:10.1119/perc.2021.pr.lassen](https://doi.org/10.1119/perc.2021.pr.lassen)
 - Menard J 2024
 - Menard J 2024 (2)
-- Menzies, V., Hewitt, C., Kokotsaki, D., Collyer, C. and Wiggins, A. (2016). Project Based Learning: Evaluation report and executive summary. Education Endowment Foundation. https://educationendowmentfoundation.org.uk/public/files/Projects/EEF_Project_Protocol_ProjectBasedLearning.pdf
+- Menzies, V., Hewitt, C., Kokotsaki, D., Collyer, C. and Wiggins, A. (2016). Project Based Learning: Evaluation report and executive summary. Education Endowment Foundation. https://eric.ed.gov/?id=ED581257
 - Miller, E. A., & Li, T. (2026). Manufacturing authenticity as part of written PBL curriculum: Contrived versus spontaneous events. *Journal of the Learning Sciences, 35*(2), 319-366. [https://doi.org/10.1080/10508406.2025.2557896](https://doi.org/10.1080/10508406.2025.2557896)
 - Pengyue Guo, Nadira Saab, Lysanne S. Post, Wilfried Admiraal. (2020). A review of project-based learning in higher education: Student outcomes and measures. International Journal of Educational Research. https://doi.org/10.1016/j.ijer.2020.101586

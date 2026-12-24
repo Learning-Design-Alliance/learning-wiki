@@ -35,7 +35,7 @@ sources:
 
 ### Sankaranarayanan Paleeri 2014
 
-Sankaranarayanan Paleeri. (2014). Setting Objectives of Value Education in Constructivist Approach in the Light of Revised Blooms Taxonomy (RBT). i-manager's Journal of School Educational Technology. https://www.imanagerpublications.com
+Sankaranarayanan Paleeri. (2014). Setting Objectives of Value Education in Constructivist Approach in the Light of Revised Blooms Taxonomy (RBT). i-manager's Journal of School Educational Technology. https://eric.ed.gov/?id=EJ1097398
 
 `q1 · i?` · `theoretical · r2`
 

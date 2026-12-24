@@ -27,13 +27,13 @@ sources:
 > **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i2` For Year 11 learners, the worked example effect reversed, with problem solving superior to worked examples; the article explains this via the redundancy effect. [→ Relations Between the Worked Example and Generation Effects on Immediate and Delayed Tests 2016](#relations-between-the-worked-example-and-generation-effects-on-immediate-and-delayed-tests-2016)
+`q3 i2` For Year 11 learners, the worked example effect reversed, with problem solving superior to worked examples; the article explains this via the redundancy effect. [→ Chen 2016](#chen-2016)
 
 ## Evidence
 
-### Relations Between the Worked Example and Generation Effects on Immediate and Delayed Tests 2016
+### Chen 2016
 
-Relations Between the Worked Example and Generation Effects on Immediate and Delayed Tests. (2016). Submitted 29/01/2016. https://doi.org/10.1016/j.learninstruc.2016.06.007
+Chen, O., Kalyuga, S., & Sweller, J. (2016). Relations between the worked example and generation effects on immediate and delayed tests. Learning and Instruction, 45, 20-30. https://doi.org/10.1016/j.learninstruc.2016.06.007
 
 `q3 · i2` · `causal · r2`
 

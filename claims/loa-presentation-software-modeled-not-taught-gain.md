@@ -34,7 +34,7 @@ sources:
 
 ### Orr 2009
 
-Orr, D., & Mrazek, R. (2009). Developing the level of adoption survey to inform collaborative discussion regarding educational innovation. Canadian Journal of Learning and Technology, V35(2). https://www.cjlt.ca
+Orr, D., & Mrazek, R. (2009). Developing the level of adoption survey to inform collaborative discussion regarding educational innovation. Canadian Journal of Learning and Technology, V35(2). https://eric.ed.gov/?id=EJ896568
 
 `q1 · i?` · `design · r2`
 

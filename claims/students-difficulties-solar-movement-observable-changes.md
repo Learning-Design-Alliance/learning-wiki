@@ -35,7 +35,7 @@ sources:
 
 ### Gangui 2009
 
-Gangui, Alejandro; Iglesias, María C.; Quinteros, Cynthia P. (2009). El movimiento de las sombras: Una propuesta de trabajo para la escuela secundaria. Ciencia Hoy. https://cms.iafe.uba.ar/gangui
+Gangui, Alejandro; Iglesias, María C.; Quinteros, Cynthia P. (2009). El movimiento de las sombras: Una propuesta de trabajo para la escuela secundaria. Ciencia Hoy. https://doi.org/10.48550/arXiv.0910.5892
 
 `q2 · i?` · `review · r?`
 

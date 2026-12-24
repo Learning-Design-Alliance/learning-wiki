@@ -33,7 +33,7 @@ sources:
 
 ### Permatasari and Gunarhadi 2019
 
-Berti Dyah Permatasari, Gunarhadi, & Riyadi. (2019). The influence of problem based learning towards social science learning outcomes viewed from learning interest. International Journal of Evaluation and Research in Education (IJERE), 8(1), 39-46. https://iaescore.com/journals/index.php/IJERE
+Berti Dyah Permatasari, Gunarhadi, & Riyadi. (2019). The influence of problem based learning towards social science learning outcomes viewed from learning interest. International Journal of Evaluation and Research in Education (IJERE), 8(1), 39-46. https://eric.ed.gov/?id=EJ1211318
 
 `q3 · i?` · `causal · r2`
 

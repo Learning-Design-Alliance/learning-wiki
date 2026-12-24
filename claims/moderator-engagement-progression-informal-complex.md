@@ -27,13 +27,13 @@ sources:
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Across weeks and cycles, moderators diversified and personalized their input, reduced formality, and introduced increasingly complex, case-specific clinical questions, with participants taking a more active role in shaping discussions. [→ Stone Alicia 2026](#stone-alicia-2026)
+`q2 i?` Across weeks and cycles, moderators diversified and personalized their input, reduced formality, and introduced increasingly complex, case-specific clinical questions, with participants taking a more active role in shaping discussions. [→ Fathalla 2026](#fathalla-2026)
 
 ## Evidence
 
-### Stone Alicia 2026
+### Fathalla 2026
 
-Stone Alicia, Enaworu Oghenetanure, Wilson Iseult, Fathalla Ahmed M, Chang Shanton, Audehm Ralph, Chiang Cherie, Gorelik Alexandra, Yates Christopher J, Snow Steve, Barmanray Rahul D, Price Sarah, Collins Lucy, Wark John D. (2026). Moderators' Role in Fostering Health Practitioner Engagement Within an Online Active Learning Program (The Community Fracture Capture Learning Hub): Qualitative Relational Content Thematic Analysis. Journal of Medical Internet Research. https://doi.org/10.2196/83764
+Fathalla Ahmed M, Chang Shanton, Audehm Ralph, Chiang Cherie, Gorelik Alexandra, Yates Christopher J, Snow Steve, Barmanray Rahul D, Price Sarah, Collins Lucy, Wark John D. (2026). Moderators' Role in Fostering Health Practitioner Engagement Within an Online Active Learning Program (The Community Fracture Capture Learning Hub): Qualitative Relational Content Thematic Analysis. Journal of Medical Internet Research. https://doi.org/10.2196/83764
 
 `q2 · i?` · `qualitative · r3`
 

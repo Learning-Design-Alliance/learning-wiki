@@ -27,13 +27,13 @@ sources:
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` DSSQ-worry and DSSQ-distress scores decreased in all groups, but the decreases were not statistically significant. [→ Lesselroth Blake 2025](#lesselroth-blake-2025)
+`q3 i?` DSSQ-worry and DSSQ-distress scores decreased in all groups, but the decreases were not statistically significant. [→ Srikasem 2025](#srikasem-2025)
 
 ## Evidence
 
-### Lesselroth Blake 2025
+### Srikasem 2025
 
-Lesselroth Blake, Nooripour Roghieh, Srikasem Sirikanyawan MSc, Seephom Sunisa PhD, Viriyopase Atthaphon PhD, Phutrakool Phanupong PhD, Khowinthaseth Sirhavich MD, Narajeenron Khuansiri MD, MSc, CHSE, MHPE, ER-VIPE Study Group. (2025). Comparing the Effectiveness of Multimodal Learning Using Computer-Based and Immersive Virtual Reality Simulation–Based Interprofessional Education With Co-Debriefing, Medical Movies, and Massive Online Open Courses for Mitigating Stress and Long-Term Burnout in Medical Training: Quasi-Experimental Study. JMIR Medical Education. https://doi.org/10.2196/70726
+Srikasem, S., Seephom, S., Viriyopase, A., Phutrakool, P., Khowinthaseth, S., Narajeenron, K., & ER-VIPE Study Group. (2025). Comparing the Effectiveness of Multimodal Learning Using Computer-Based and Immersive Virtual Reality Simulation–Based Interprofessional Education With Co-Debriefing, Medical Movies, and Massive Online Open Courses for Mitigating Stress and Long-Term Burnout in Medical Training: Quasi-Experimental Study. JMIR Medical Education, 11, e70726. https://doi.org/10.2196/70726
 
 `q3 · i?` · `causal · r2`
 
