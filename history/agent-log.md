@@ -14,6 +14,27 @@ at the top, under this paragraph.
 - Curated pages get the header in place of Material's (`docs_hooks/two_tier.py`, `_header`); long-tail pages, which had no
   GitHub link or theme switch, get it from one cached script. The wiki now follows the reader's system unless they choose; a
   reader who had chosen dark keeps it. The footer bar links Lazuli.
+## 2026-12-24 · Independent studies looked for behind 224 single-study claims
+
+- **What was done.** The claims principle and pattern pages lean on most rested on one study each. For 224 of them (the replicable ones among
+  the first 470 or so by principle and pattern citations) agents searched OpenAlex, Crossref, ERIC and the wiki for independent studies,
+  with at least one search aimed at null or opposite results, and read the full text before proposing anything. Every entry's quotation and
+  numbers were matched to the text, and its DOI to the registry's title, first author and year.
+- **What came of it.** 200 of the 224 gained at least one entry (440 entries), and 200 now rest on two or more distinct studies. By claim, not entry:
+  79 gained an independent study finding the same thing, 113 gained one that detected no difference or found the opposite (47 of these are among
+  the 79), 15 are nulls that later studies are consistent with, 6 gained only a synthesis that shares studies with the one already there, 34 only
+  related evidence, and 24 nothing. 131 title changes were proposed and 34 made. Of 38 pairs proposed as the same finding, two models agreed on 5,
+  which were merged.
+- **What the balance does not mean.** Only openly readable studies could be used, and several studies whose abstracts report a benefit could
+  not be opened. The pages name them. A result of no reliable difference is written as that, never as proof of no effect.
+- **Rules applied throughout.** One rule each for: statistics that cannot be reconciled (the study is not used, and the page says so where it
+  matters: Zeng 2015, Kim 2023, Aldalalah & Fong 2010); sources without a DOI (used only when read in full from ERIC, cited by their ERIC
+  address); a claim that is itself a null (a matching null is "consistent with it", not support). A title was changed only where it said more than all
+  its evidence supports, not because one or two small studies found nothing against a meta-analysis.
+- **Header lines corrected.** On 23 pages the line saying no study behind the claim has a DOI was no longer true and now says what the claim was
+  first written from. On 123 pages `source_checked` was removed and the line counts only the entries the load-bearing judge had read.
+- **Not done.** The new entries have no evidence cells yet, so `claim-index/` has no scope rows for them, and the paid judges (load-bearing,
+  study validity) have not read them. The `[+M]` markers on pages citing a claim that gained contrary evidence were not re-read.
 
 ## 2026-12-23 (later) · Pooled estimates page folded up; a preview no longer blocks the deploy
 

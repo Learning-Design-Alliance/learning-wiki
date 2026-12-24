@@ -6,10 +6,10 @@ id: universal-classroom-management-reduces-problem-behavior
 aliases: [treatment-classrooms-less-disruptive-than-control]
 status: review
 generated:
-  by: "process:wiki-ingest"
-  at: 2026-09-25
+  by: claude/unspecified
+  at: 2026-12-24
 evidence_strength: moderate
-newest_evidence: 2011
+newest_evidence: 2022
 sources:
   - id: oliver-2011
     resource: "https://doi.org/10.4073/csr.2011.4"
@@ -19,19 +19,49 @@ sources:
     i: 3
     kind: quant-synthesis
     rigour: 2
+  - id: veenman-et-al-2018
+    resource: "https://doi.org/10.1371/journal.pone.0201779"
+    title: "Veenman, B., Luman, M., & Oosterlaan, J. (2018). Efficacy of behavioral classroom programs in primary school. A meta-analysis focusing on randomized controlled trials. *PLOS ONE, 13*(10), e0201779. [https://doi.org/10.1371/journal.pone.0201779](https://doi.org/10.1371/journal.pone.0201779)"
+    author: "Veenman, B., Luman, M., & Oosterlaan, J."
+    q: 4
+    i: 1
+    n: 19 trials, 18,074 children
+    kind: quant-synthesis
+    rigour: 3
+  - id: humphrey-et-al-2022
+    resource: "https://doi.org/10.3310/vkof7695"
+    title: "Humphrey, N., Hennessey, A., Troncoso, P., Panayiotou, M., Black, L., Petersen, K., Wo, L., Mason, C., Ashworth, E., Frearson, K., Boehnke, J. R., Pockett, R. D., Lowin, J., Foxcroft, D., Wigelsworth, M., & Lendrum, A. (2022). The Good Behaviour Game intervention to improve behavioural and other outcomes for children aged 7–8 years: a cluster RCT. *Public Health Research, 10*(7), 1-100. [https://doi.org/10.3310/vkof7695](https://doi.org/10.3310/vkof7695)"
+    author: "Humphrey, N., Hennessey, A., Troncoso, P., Panayiotou, M., Black, L., Petersen, K., Wo, L., Mason, C., Ashworth, E., Frearson, K., Boehnke, J. R., Pockett, R. D., Lowin, J., Foxcroft, D., Wigelsworth, M., & Lendrum, A."
+    q: 4
+    i: 0
+    n: 3,084 children in 77 schools
+    kind: causal
+    rigour: 3
+  - id: ford-et-al-2018
+    resource: "https://doi.org/10.1017/s0033291718001484"
+    title: "Ford, T., Hayes, R., Byford, S., Edwards, V., Fletcher, M., Logan, S., Norwich, B., Pritchard, W., Allen, K., Allwood, M., Ganguli, P., Grimes, K., Hansford, L., Longdon, B., Norman, S., Price, A., & Ukoumunne, O. C. (2018). The effectiveness and cost-effectiveness of the Incredible Years® Teacher Classroom Management programme in primary school children: results of the STARS cluster randomised controlled trial. *Psychological Medicine, 49*(5), 828-842. [https://doi.org/10.1017/s0033291718001484](https://doi.org/10.1017/s0033291718001484)"
+    author: "Ford, T., Hayes, R., Byford, S., Edwards, V., Fletcher, M., Logan, S., Norwich, B., Pritchard, W., Allen, K., Allwood, M., Ganguli, P., Grimes, K., Hansford, L., Longdon, B., Norman, S., Price, A., & Ukoumunne, O. C."
+    q: 4
+    i: "?"
+    n: 2,075 children in 80 schools
+    kind: causal
+    rigour: 3
 ---
 
 # Teachers' universal classroom management practices significantly reduce problem classroom behavior (mean classroom ES = 0.80, ICC=.05)
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · quant-synthesis `r2` · `q3` · `i3` large
-> **Currency** · newest study 2011 · not yet checked against its sources · not reviewed by a person
+> **Evidence** · 4 studies · 2 causal `r3`, 2 quant-synthesis `r2`–`r3` · `q3`–`q4` · `i0`–`i3`
+> **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 
 `q3 i3` Participants in classroom management intervention conditions exhibited significantly less problem classroom behavior after intervention, with a random-effects mean classroom effect size of 0.80 (SE = 0.15, z = 5.44, p = .000) using ICC=.05 and .71 (SE = .13, z = 5.53, p = 0.00) using ICC=.10. [→ Oliver 2011](#oliver-2011)
 
 `q3 i3` Students in treatment classrooms generally showed less disruptive, inappropriate, and aggressive behavior than untreated students in control classrooms with treatment as usual; the review says this held in all 12 studies, but its effect sizes range from −0.05 to 1.74. [→ Oliver 2011](#oliver-2011)
+`q4 i1` Across 19 randomised trials in primary schools, behavioural classroom programmes reduced teacher-rated disruptive behaviour by a small amount, with no reliable effect in classroom observations. [→ Veenman et al. 2018](#veenman-et-al-2018)
+`q4 i0` Two years of the Good Behaviour Game had no reliable effect on conduct problems, or on disruptive behaviour a year later, in 77 English primary schools. [→ Humphrey et al. 2022](#humphrey-et-al-2022)
+`q4 i?` Training primary teachers in classroom management gave a very small reduction in teacher-rated low-level disruption over 30 months and no reliable change in more serious behaviour problems. [→ Ford et al. 2018](#ford-et-al-2018)
 
 ## Evidence
 
@@ -57,20 +87,56 @@ The review's conclusion over the 12 included studies, most of which were randomi
 > "Students in the treatment classrooms in all 12 studies showed less disruptive, inappropriate, and aggressive behavior in the classroom compared to untreated students in the control classrooms where "treatment as usual" or typical classroom management practices were occurring."
 -->
 
+### Veenman et al. 2018
+
+Veenman, B., Luman, M., & Oosterlaan, J. (2018). Efficacy of behavioral classroom programs in primary school. A meta-analysis focusing on randomized controlled trials. *PLOS ONE, 13*(10), e0201779. [https://doi.org/10.1371/journal.pone.0201779](https://doi.org/10.1371/journal.pone.0201779)
+
+`q4 · meta-analysis of 19 randomised trials` · `i1 · small effect, d = -0.20` · `n=19 trials, 18,074 children` · `quant-synthesis · r3`
+
+This meta-analysis pooled 19 randomised trials of behavioural classroom programmes in primary schools, with 18,074 children. By teachers' ratings, disruptive behaviour fell a little (d = −0.20, 95% CI −0.29 to −0.10, 17 studies). By classroom observation the reduction was not reliable (d = −0.48, p = 0.13, 4 studies). In ordinary, unselected classes the effect was −0.15. Some trials involved only children with behaviour problems or added parent or social skills training, so it is not a test of whole-class management alone. Some of its trials may also be in the 2011 review; the full review could not be read to check, so the two are not fully separate evidence.
+
+> "The meta-analytic results showed that behavioral classroom programs had significant beneficial effects on teacher-rated disruptive behavior with a small effect size (d = −0.20, p < 0.001)"
+
+### Humphrey et al. 2022
+
+Humphrey, N., Hennessey, A., Troncoso, P., Panayiotou, M., Black, L., Petersen, K., Wo, L., Mason, C., Ashworth, E., Frearson, K., Boehnke, J. R., Pockett, R. D., Lowin, J., Foxcroft, D., Wigelsworth, M., & Lendrum, A. (2022). The Good Behaviour Game intervention to improve behavioural and other outcomes for children aged 7–8 years: a cluster RCT. *Public Health Research, 10*(7), 1-100. [https://doi.org/10.3310/vkof7695](https://doi.org/10.3310/vkof7695)
+
+`q4 · registered cluster randomised trial` · `i0 · negligible, ES = -0.091 for disruptive behaviour after 12 months` · `n=3,084 children in 77 schools` · `causal · r3`
+
+In England, 77 primary schools with 3,084 children aged 7 to 8 were randomly assigned to play the Good Behaviour Game, a whole-class management programme, for two years or to carry on as usual. At the end of the two years there was no evidence of an effect on conduct problems (p = 0.903). Teacher-rated disruptive behaviour was not reliably different 12 months later either (p = 0.428). Teachers reported difficulty with some of the game's rules.
+
+> "In relation to the primary trial outcome, conduct problems, there is no evidence of the impact of the GBG (standardised coefficient –0.039, SE 0.323; p = 0.903)."
+
+### Ford et al. 2018
+
+Ford, T., Hayes, R., Byford, S., Edwards, V., Fletcher, M., Logan, S., Norwich, B., Pritchard, W., Allen, K., Allwood, M., Ganguli, P., Grimes, K., Hansford, L., Longdon, B., Norman, S., Price, A., & Ukoumunne, O. C. (2018). The effectiveness and cost-effectiveness of the Incredible Years® Teacher Classroom Management programme in primary school children: results of the STARS cluster randomised controlled trial. *Psychological Medicine, 49*(5), 828-842. [https://doi.org/10.1017/s0033291718001484](https://doi.org/10.1017/s0033291718001484)
+
+`q4 · cluster randomised trial with a set analysis plan` · `i? · no effect size reported` · `n=2,075 children in 80 schools` · `causal · r3`
+
+In England, 80 primary schools with 2,075 children were randomly assigned to have a teacher take the Incredible Years classroom management course or to carry on as usual, and children were followed for 30 months. Teacher-rated disruptive behaviour was slightly lower in trained teachers' classes across the follow-ups (0.3 points on a 12-point scale, p = 0.04). A separate rating of more serious behaviour problems did not differ reliably at any time. Scores for overall difficulties were lower at 9 months but not at 18 or 30 months.
+
+> "There was evidence, based on the PBQ score, of reduced disruptive behaviour across all three follow-ups (p = 0.04)."
+
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does a planned, whole-class management approach reduce disruptive behavior and raise engaged time compared with usual practice?* This table gathers the studies behind this claim and the 4 narrower claims that bear on it: **3 distinct studies** (2 quant-synthesis, 1 review), `q2`–`q4`, 2 of 3 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does a planned, whole-class management approach reduce disruptive behavior and raise engaged time compared with usual practice?* This table gathers the studies behind this claim and the 4 narrower claims that bear on it: **6 distinct studies** (3 quant-synthesis, 2 causal, 1 review), `q2`–`q4`, 4 of 6 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [Oliver 2011](https://doi.org/10.4073/csr.2011.4) | q3 · quant-synthesis · r2 | i3 · large effect, mean classroom ES = 0.80 (ICC=.05); 0.71 (ICC=.10); i? | this claim; [Effect sizes across classroom management studies are homogeneous, with no significant mode](homogeneous-effect-sizes-classroom-management.md) (qualifies); [Manualized COMP programs and other classroom management approaches do not differ significa](comp-no-different-from-other-classroom-management.md) (qualifies) |
+| [Veenman et al. 2018](https://doi.org/10.1371/journal.pone.0201779) | q4 · quant-synthesis · r3 | i1 · small effect, d = -0.20 | this claim |
+| [Humphrey et al. 2022](https://doi.org/10.3310/vkof7695) | q4 · causal · r3 | i0 · negligible, ES = -0.091 for disruptive behaviour after 12 months | this claim |
+| [Ford et al. 2018](https://doi.org/10.1017/s0033291718001484) | q4 · causal · r3 | i? | this claim |
 | [Korpershoek 2016](https://doi.org/10.3102/0034654315626799) | q4 · quant-synthesis · r2 | i1 | [Classroom management interventions in primary education show small but significant average](classroom-management-small-significant-effects-g022.md) (qualifies) |
 | Walker 2000 | q2 · review · r1 | i? | [Teachers who effectively implement classroom management can engage students in learning ac](effective-classroom-management-engages-students-over-90-percent-of-time.md) (supports) |
 <!-- synthesis:end -->
 
 ## Discussion
+
 Problems in the article itself, found on checking this page against it: The conclusion that all 12 studies favoured treatment contradicts the printed effect-size range (-0.05 to 1.74). Qbetween = .07 (df 1) is printed with p = .54, the same p as for Q = .38; it would be about .79. In Table 2 the 'Other' SE (.29) does not match its z (6.36).
+
+The 0.80 is an effect on classrooms, so it is larger by construction than an effect on individual children and cannot be set directly beside d = −0.20. Even so, later randomised evidence is weaker. Gains are small and appear in teachers' own ratings, a pooled estimate from observers was not reliable, and one large English trial found nothing. The programmes also differ: a team game with rewards, a training course for teachers, and mixed behavioural programmes.
 
 ## Related Claims
 
@@ -87,3 +153,5 @@ Problems in the article itself, found on checking this page against it: The conc
 - [A prior meta-analysis suggested primary school classroom management programs had a small, statistically significant effect on most outcomes, with stronger effects for interventions focused on social-emotional development and teacher development](korpershoek-2016-classroom-management-programs-small-effects.md) — related
 - [Ignoring ceiling effects in bounded-scale outcomes can mask intervention effects in a standard average-treatment-effect approach](endpoint-inflation-masks-intervention-effects.md) — related
 - [Professional development for classroom organization and management (e.g., cooperative learning) shows positive outcomes in elementary mathematics (ES=+0.19)](pd-classroom-organization-elementary-math-es-019.md) — related
+- [The IY TCM program showed no significant effects on disruptive behavior or concentration problems in schools already implementing PBIS](iy-tcm-no-effect-disruptive-concentration.md) — the same teacher course in United States schools, no effect on disruption
+- [Good Behavior Game improves student behavior, with a pooled effect size of 0.91 across 10 studies meeting WWC standards](gbg-improves-student-behavior.md) — single-case studies of the same game, a large effect

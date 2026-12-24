@@ -43,7 +43,7 @@ sources:
 # Strengths-based Approach
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 27 claims (16 for, 9 mixed, 2 against) · 31 studies (10 review, 7 qualitative, 5 causal, 4 theoretical, 2 quant-synthesis, 2 design, 1 associational), `q1`–`q4` · 2 of 31 report an effect size · 21 claims rest on one study
+> **Evidence** · 3 claims (2 for, 1 mixed) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 3 claims rest on one study
 
 ## Conditional relationship
 
@@ -280,7 +280,7 @@ A strengths-based approach improves learning when instructors make existing capa
 # Find each teacher's strengths and entry point before asking for instructional change
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · no claims cited
+> **Evidence** · 3 claims (2 for, 1 mixed) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 3 claims rest on one study
 
 ## Description
 The author recommends beginning professional development sessions with celebrations of teaching and student learning and locating each teacher's accessible entry point for change, because change requires risk-taking. Entry points named include more detailed book introductions, mentor texts during writer's workshop, and a range of paper choices. The author warns against deficit-driven theorizing and notes that some teachers "will toe in, some will dive in, and some will observe other teachers" before committing.
@@ -322,7 +322,7 @@ The author recommends beginning professional development sessions with celebrati
 # Remedial reading instruction should build on strengths and support integration of information sources rather than concentrating on deficits
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 theoretical), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 3 claims (2 for, 1 mixed) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 3 claims rest on one study
 
 ## Description
 The paper recommends that remedial programs focus on strengths and consciously support them, instead of the deficit-focused skills approach in which "the whole thrust is to identify weaknesses and concentrate on problems." Instruction should show readers how to integrate information sources, provide texts they can read fluently so they can elaborate content and strategies, and redefine reading as a strategic process rather than a fixed ability. This follows from the model's account of how compensatory overreliance becomes disabling.

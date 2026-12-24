@@ -50,7 +50,7 @@ sources:
 # Concreteness Fading
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 30 claims (15 for, 13 mixed, 2 against) · 36 studies (19 causal, 6 theoretical, 4 quant-synthesis, 4 review, 2 qualitative, 1 associational), `q1`–`q4` · 10 of 36 report an effect size · 25 claims rest on one study
+> **Evidence** · 30 claims (15 for, 13 mixed, 2 against) · 46 studies (25 causal, 7 quant-synthesis, 6 theoretical, 5 review, 2 qualitative, 1 associational), `q1`–`q4` · 15 of 46 report an effect size · 22 claims rest on one study
 
 ## Conditional relationship
 

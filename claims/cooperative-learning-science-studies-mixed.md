@@ -5,11 +5,10 @@ description: Science-classroom studies of cooperative learning show mixed result
 id: cooperative-learning-science-studies-mixed
 status: review
 generated:
-  by: "process:wiki-ingest"
-  at: 2026-09-25
+  by: claude/unspecified
+  at: 2026-12-24
 evidence_strength: mixed
-newest_evidence: 1993
-source_checked: 2026-12-23
+newest_evidence: 2009
 sources:
   - id: blosser-1993
     resource: "https://eric.ed.gov/?id=ED351207"
@@ -35,19 +34,29 @@ sources:
     i: "?"
     kind: review
     rigour: 2
+  - id: romero-2009
+    resource: "https://doi.org/10.25675/3.022543"
+    title: "Romero, C. C. (2009). *Cooperative learning instruction and science achievement for secondary and early post-secondary students: a systematic review* [Doctoral dissertation, Colorado State University]. [https://doi.org/10.25675/3.022543](https://doi.org/10.25675/3.022543)"
+    author: Romero, C. C.
+    q: 3
+    i: 1
+    n: 30 studies
+    kind: quant-synthesis
+    rigour: 2
 ---
 
 # Science-classroom studies of cooperative learning show mixed results, with several null or negative comparisons
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (3 entries) · causal `r1` · `q2`
-> **Currency** · newest study 1993 · checked against its sources 2026-12-23 (automated, 3 of 3 entries) · not reviewed by a person
-> **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on an ERIC document (a report, conference paper or thesis). It is kept because 4 design pages cite it; treat it as a lead to check, not an established finding.
+> **Evidence** · 2 studies (4 entries) · 1 causal `r1`, 1 quant-synthesis `r2` · `q2`–`q3` · `i1` small · n=30 studies
+> **Currency** · newest study 2009 · 3 of 4 entries checked against their sources (automated) · not reviewed by a person
+> **Evidence quality** · The claim was first written from an ERIC document (a report, conference paper or thesis). Studies with a DOI have since been added beside it; read what each one tested before relying on the claim.
 
 ## Subclaims
 `q2 i?` In Jones's grades 3-5 study on temperature misconceptions, the cooperative learning approach was no more effective than the control despite conflict training changing students' concepts. [→ Blosser 1993](#blosser-1993)
 `q2 i?` In Rice and Gabel's preservice elementary teacher chemistry course, control classes outperformed experimental cooperative classes on all 60 comparisons. [→ Blosser 1993 (2)](#blosser-1993-2)
 `q2 i?` In Sherman's seven-week high school biology study, Group Investigation and individual work both raised posttest scores with no significant differences between treatment groups. [→ Blosser 1993 (3)](#blosser-1993-3)
+`q3 i1` Across 30 later studies in secondary and early college science, the effects of cooperative learning ranged from clear losses to large gains, with a small positive average. [→ Romero 2009](#romero-2009)
 
 ## Evidence
 
@@ -81,7 +90,19 @@ Sherman (1989) compared Group Investigation with individual work in two approxim
 
 > "While posttest scores were significantly higher for both groups, there were no significant differences on pre or posttest scores between treatment groups."
 
+### Romero 2009
+
+Romero, C. C. (2009). *Cooperative learning instruction and science achievement for secondary and early post-secondary students: a systematic review* [Doctoral dissertation, Colorado State University]. [https://doi.org/10.25675/3.022543](https://doi.org/10.25675/3.022543)
+
+`q3 · meta-analysis of 30 studies (doctoral dissertation)` · `i1 · small effect by the wiki's bands, g = .308` · `n=30 studies` · `quant-synthesis · r2`
+
+This dissertation pooled 30 studies from 1995 to 2007 that compared cooperative learning with traditional teaching in secondary and early college science classes. Results differed widely, from -.533 to 1.593, and one study found a reliable loss (-.363). The average was a small gain (g = .308, 95% CI .184 to .433). Studies that matched students on earlier attainment showed no reliable effect (.187, p = .280). It does not cover elementary classes, which one of Blosser's studies did.
+
+> "The overall mean effect size was .308, a medium effect (Cohen, 1988)."
+
 ## Discussion
+
+The early studies on this page and the later meta-analysis agree that results differ a great deal from study to study. They differ in the overall picture: the three studies Blosser describes were null or negative, while 30 later studies averaged a small gain. The later review gives an average because it searched systematically; the three studies here were picked out of a narrative review.
 
 ## Related Claims
 
@@ -100,3 +121,7 @@ Sherman (1989) compared Group Investigation with individual work in two approxim
 - [Regression predicts Cooperators score 6.7 points lower on the in-class exam, a negative but unemphasized relationship](cooperation-predicts-lower-exam-score.md) — related
 - [Relationship conflict predicts lower achievement while task and process conflict predict higher achievement in team-based science courses](conflict-type-differential-achievement.md) — related
 - [In a two-class comparison experiment, groups using the MBCL platform earned statistically higher cooperative learning grades than groups using the conventional hand-raising interaction method](mbcl-groups-outperform-conventional-method-cooperative-learning.md) — related
+- [Interdependent cooperative-learning modules did not raise weekly quiz achievement once between-classroom variance was controlled](interdependent-cooperative-learning-no-quiz-gain.md) — another null result, in college biology laboratories
+- [Small-group learning improves undergraduate STEM achievement](small-group-learning-improves-stem-achievement.md) — the average gain at college level
+- [Cooperative learning produced higher General Science posttest achievement than traditional teaching among 9th-grade students](cooperative-learning-higher-general-science-achievement.md) — one positive school study
+- [In a semester-long crossover experiment with a real teacher, learning scores under jigsaw were not higher than under teaching-as-usual in physics and chemistry](jigsaw-vs-tau-null-semester-e3a.md) — a null result in physics and chemistry over a semester

@@ -41,7 +41,7 @@ Multimedia instruction is the element in which teaching combines spoken or writt
 - [Presenting words as spoken narration rather than on-screen text alongside graphics improves learning](../claims/modality-effect-narration-over-text.md) [+M]
 - [Split Attention Effect Degrades Learning](../claims/split-attention-effect-degrades-learning.md) [+M]
 - [Instructional guidance that helps novices can become redundant or counterproductive as expertise grows.](../claims/expertise-reversal-effect.md) [~M]
-- [In one 37-student classroom experiment, learning scores differ across media combinations in the direction Dual Coding Theory predicts](../claims/media-combinations-affect-recall-and-retention.md) [+W]
+- [Learners score higher when words come with pictures than with words alone, as Dual Coding Theory predicts, though one experiment found no gain for older adults](../claims/media-combinations-affect-recall-and-retention.md) [+W]
 - [Audio narration with finger-tracking animation directs bilingual preschoolers' attention to the target-language print in dual-language e-books, including the nondominant language](../claims/enhancing-features-direct-attention-dual-language-e-books.md) [+W]
 - [Adding on-screen text that repeats the narration of a visualization can impair learning, though results are mixed, while written text added to narration alone helped in most studies](../claims/redundancy-principle.md) [+M]
 - [On-screen text that duplicates the narration of a diagram can hurt learning, but spoken–written redundancy is not harmful on average and helps over spoken-only presentation in some conditions](../claims/redundancy-hurts-learning.md) [+M]

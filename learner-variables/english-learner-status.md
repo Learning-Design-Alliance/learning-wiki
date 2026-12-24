@@ -13,7 +13,7 @@ generated:
 # English-Learner Status
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 131 claims (72 show a difference, 32 mixed, 27 no difference) · 94 studies (33 associational, 29 causal, 13 review, 8 quant-synthesis, 4 qualitative, 4 design, 3 theoretical), `q1`–`q4` · 16 of 94 report an effect size · 130 claims rest on one study
+> **Evidence** · 131 claims (72 show a difference, 32 mixed, 27 no difference) · 99 studies (33 causal, 33 associational, 13 review, 9 quant-synthesis, 4 qualitative, 4 design, 3 theoretical), `q1`–`q4` · 19 of 99 report an effect size · 128 claims rest on one study
 
 ## Description
 English-learner (EL) status marks a learner who is acquiring the language of instruction while learning content in it. Schools classify learners on a proficiency test and reclassify them once they reach a threshold, so the EL group changes composition over time: the learners who succeed leave it. In the research the status appears as a predictor of outcomes, as a moderator of instructional effects (language supports that help ELs more), and as the target of programmes such as bilingual and dual-language models. It is narrower than [reading and language](reading-and-language.md), which covers reading and language skill in every learner.

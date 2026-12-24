@@ -18,7 +18,7 @@ sources:
 # Information Processing Theory
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 186 claims (116 for, 68 mixed, 2 against) · 125 studies (65 causal, 30 associational, 18 review, 6 quant-synthesis, 4 theoretical, 2 design), `q1`–`q4` · 29 of 125 report an effect size · 179 claims rest on one study
+> **Evidence** · 186 claims (116 for, 68 mixed, 2 against) · 127 studies (67 causal, 30 associational, 18 review, 6 quant-synthesis, 4 theoretical, 2 design), `q1`–`q4` · 29 of 127 report an effect size · 178 claims rest on one study
 
 ## Description
 Information Processing Theory treats learning as the movement and transformation of information through attention, working memory, encoding, storage, and retrieval. In broad terms, the theory asks what learners notice, how much they can actively process at once, how they organize new information, and how it becomes retrievable later.

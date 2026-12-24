@@ -18,7 +18,7 @@ sources:
 # Peer Assessment
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 29 claims (15 for, 13 mixed, 1 against) · 26 studies (9 causal, 7 associational, 3 quant-synthesis, 3 design, 2 qualitative, 1 review, 1 theoretical), `q1`–`q4` · 6 of 26 report an effect size · 25 claims rest on one study
+> **Evidence** · 29 claims (15 for, 13 mixed, 1 against) · 31 studies (13 causal, 7 associational, 4 quant-synthesis, 3 design, 2 qualitative, 1 review, 1 theoretical), `q1`–`q4` · 7 of 31 report an effect size · 23 claims rest on one study
 
 ## Description
 Peer assessment is the element in which learners evaluate the work or reasoning of peers against shared criteria. It is useful when the goal is both better feedback for the work and stronger learner judgment about quality.

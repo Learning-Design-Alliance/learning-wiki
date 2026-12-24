@@ -65,4 +65,4 @@ Same correlation analysis. The article prints ρ = −0.71 with includes-solutio
 
 ## Related Claims
 - [For radio-button problems, cognitive-demand metrics (Bloom level, difficulty, distinct misconceptions) are the strongest random-forest predictors of student choice](radio-choice-predictors-cognitive-demand.md) — related
-- [On-demand ITS features (worked-out examples, on-demand hints) show significant effects, suggesting student choice enhances learning](its-on-demand-features-significant-effects.md) — related
+- [In one meta-analysis of U.S. K-12 studies, tutoring systems that offer worked examples or on-demand hints outperform classroom instruction](its-on-demand-features-significant-effects.md) — related

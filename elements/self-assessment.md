@@ -22,7 +22,7 @@ sources:
 # Self-Assessment
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 79 claims (17 for, 43 mixed, 19 against) · 67 studies (33 causal, 15 associational, 8 review, 5 theoretical, 3 quant-synthesis, 2 design, 1 qualitative), `q1`–`q4` · 21 of 67 report an effect size · 75 claims rest on one study
+> **Evidence** · 79 claims (17 for, 43 mixed, 19 against) · 71 studies (37 causal, 15 associational, 8 review, 5 theoretical, 3 quant-synthesis, 2 design, 1 qualitative), `q1`–`q4` · 22 of 71 report an effect size · 74 claims rest on one study
 
 ## Description
 Self-assessment is the element in which learners judge their own work, understanding, or progress against explicit criteria. It is useful when the goal is not only better immediate performance, but stronger self-monitoring and more accurate judgments about what to improve next.

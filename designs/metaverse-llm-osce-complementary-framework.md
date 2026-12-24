@@ -17,7 +17,7 @@ sources:
 # Metaverse-based clinical assessment platforms augmented by LLMs offer a promising complementary approach to conventional OSCEs
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 5 claims (4 for, 1 mixed) · 3 studies (2 review, 1 design), `q2` · 0 of 3 report an effect size · 5 claims rest on one study
+> **Evidence** · 5 claims (4 for, 1 mixed) · 6 studies (3 causal, 2 review, 1 design), `q2`–`q3` · 1 of 6 report an effect size · 4 claims rest on one study
 
 ## Description
 The article proposes a framework in which metaverse environments with LLM-driven virtual patients serve as a complementary assessment tool rather than a replacement for OSCEs. It is grounded in expert consensus that conventional OSCEs face structural constraints including examiner variability, resource demands, and limited scenario diversity. The framework positions metaverse simulation as addressing standardization, scalability, and reproducibility gaps while retaining in-person formats for tactile and affective competencies.

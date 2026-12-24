@@ -74,9 +74,8 @@ A cognitive-science column by Daniel T. Willingham introducing the question of w
 ## Related Claims
 
 - [Spaced Practice Improves Retention](spaced-practice-improves-retention.md) — a narrower finding that bears on this claim
-- [Spacing out retrieval practice produces better long-term retention than massing it](spaced-retrieval-outperforms-restudy.md) — related
+- [Spacing out retrieval practice produces better long-term retention than massing it](spaced-retrieval-improves-retention.md) — related
 - [Learners Misjudge Spacing Benefits](learners-misjudge-spacing-benefits.md) — related
-- [Spaced Retrieval Improves Retention](spaced-retrieval-improves-retention.md) — related
 - [Spaced retrieval practice produces better final retention than massed retrieval even though spacing lowers initial retrieval success, and more absolute spacing enhances long-term retention](spaced-retrieval-outperforms-massed-retrieval-despite-lower-initial-recall.md) — related
 - [Performance on final tests of learning is improved when multiple study sessions are spaced apart in time rather than massed in immediate succession](spacing-improves-final-test-performance.md) — possibly the same claim (merge candidate)
 - [Distributed practice outperforms massed practice for long-term learning, with a possible foreign-language exception](distributed-practice-beats-massed-with-exception.md) — possibly the same claim (merge candidate)

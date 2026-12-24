@@ -17,7 +17,7 @@ sources:
 # Three complementary cognitive-science learning principles implemented as spaced retrieval practice with elaborative feedback
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 5 claims (3 for, 2 mixed) · 2 studies (1 causal, 1 review), `q2`–`q3` · 1 of 2 report an effect size · 5 claims rest on one study
+> **Evidence** · 5 claims (3 for, 2 mixed) · 5 studies (4 causal, 1 review), `q2`–`q3` · 3 of 5 report an effect size · 4 claims rest on one study
 
 ## Description
 The article organizes its intervention around three robust and complementary learning principles: retrieval practice (testing enhances retention and transfer), feedback containing correct answers with elaboration on why an answer is correct, and spacing review over time rather than massing it. The article states these "can be implemented simultaneously in a practicable manner in the form of spaced retrieval practice with elaborative feedback," which is exactly the design of the smartphone-app intervention tested after the credit workshop.

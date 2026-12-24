@@ -13,7 +13,7 @@ generated:
 # General Cognitive Ability
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 293 claims (183 show a difference, 62 mixed, 48 no difference) · 197 studies (73 causal, 72 associational, 23 quant-synthesis, 20 review, 5 theoretical, 4 design), `q1`–`q4` · 45 of 197 report an effect size · 290 claims rest on one study
+> **Evidence** · 293 claims (183 show a difference, 62 mixed, 48 no difference) · 202 studies (78 causal, 72 associational, 23 quant-synthesis, 20 review, 5 theoretical, 4 design), `q1`–`q4` · 46 of 202 report an effect size · 288 claims rest on one study
 
 ## Description
 General cognitive ability is what intelligence and reasoning tests measure: fluid reasoning, crystallised knowledge and processing speed. It is a strong predictor of achievement, and research uses it as a covariate and as a moderator: some designs, such as highly structured instruction, help lower-ability learners more, while discovery-based designs can favour higher-ability learners (aptitude-treatment interactions). It overlaps with [prior knowledge](prior-knowledge.md) and [working memory](working-memory.md), and studies often cannot separate them.
@@ -61,7 +61,7 @@ General cognitive ability is what intelligence and reasoning tests measure: flui
 - [In the Bramlett quasi-experiment, no comprehension subtest or ability-level subgroup showed a statistically significant CIRC effect after WWC adjustments](../claims/circ-qed-subgroups-null.md) [-W] — an instructional effect differs with it
 - [In the few studies that split by ability, learning techniques helped low-ability students and not high-ability students](../claims/learning-techniques-benefit-low-ability-not-high-ability-students.md) [~M] — an instructional effect differs with it
 - [Long-term outcomes showed few benefits: slight increases in upper-level math credits for low-ability students but slightly lower final GPAs and reduced 4-year college enrollment for others](../claims/long-term-outcomes-few-benefits.md) [~W] — an instructional effect differs with it
-- [Mastery learning effects are larger for lower-aptitude students, narrowing the spread of achievement in a class](../claims/mastery-learning-effects-larger-for-lower-aptitude-students.md) [+M] — an instructional effect differs with it
+- [Lower-aptitude students gained more than higher-aptitude students from mastery learning on average in one meta-analysis, but not significantly, and score spread was usually narrower in mastery classes](../claims/mastery-learning-effects-larger-for-lower-aptitude-students.md) [+M] — an instructional effect differs with it
 - [Neither cognitive ability, curiosity, nor epistemic behavior significantly predicts tertiary academic performance in the heterogeneous sample](../claims/no-significant-predictors-tertiary-gpa.md) [-M] — learners who differ on it differ in outcomes
 - [Pre-instruction LCTSR scores correlate with normalized learning gains, most strongly for theoretical content (TUG-K r=0.59) and more weakly for descriptive content (DIRECT r=0.50)](../claims/lctsr-prescore-correlates-content-gains-theoretical-strongest.md) [+W] — learners who differ on it differ in outcomes
 - [Pre-policy, classroom average ability related positively to test scores but positively to failure, with effects strongest for high-ability students](../claims/pre-policy-composition-test-scores-failure-opposite.md) [~W] — learners who differ on it differ in outcomes

@@ -5,10 +5,10 @@ description: Split-attention worked examples lose their advantage over conventio
 id: split-attention-effect-in-worked-examples
 status: review
 generated:
-  by: "process:wiki-ingest"
-  at: 2026-10-13
+  by: claude/unspecified
+  at: 2026-12-24
 evidence_strength: weak
-newest_evidence: 2000
+newest_evidence: 2024
 sources:
   - id: atkinson-2000
     resource: "https://doi.org/10.3102/00346543070002181"
@@ -26,17 +26,27 @@ sources:
     i: "?"
     kind: review
     rigour: 3
+  - id: guzmán-zambrano-2024
+    resource: "https://doi.org/10.3390/educsci14091035"
+    title: "Guzmán, J., & Zambrano R., J. (2024). Effects of Split-Attention and Task Complexity on Individual and Collaborative Learning. *Education Sciences, 14*(9), 1035. [https://doi.org/10.3390/educsci14091035](https://doi.org/10.3390/educsci14091035)"
+    author: "Guzmán, J., & Zambrano R., J."
+    q: 3
+    i: 1
+    n: 192 high school students (64 alone, 128 in pairs)
+    kind: causal
+    rigour: 2
 ---
 
 # Split-attention worked examples lose their advantage over conventional practice, while integrated formats restore it
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · review `r3` · `q2`
-> **Currency** · newest study 2000 · not yet checked against its sources · not reviewed by a person
+> **Evidence** · 2 studies (3 entries) · 1 causal `r2`, 1 review `r3` · `q2`–`q3` · `i1` small · n=192 high school students (64 alone, 128 in pairs)
+> **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Geometry worked examples requiring learners to mentally integrate separate diagram and text sources showed no advantage over conventional problem solving, and conventional practice was faster on posttest time-to-solution. [→ Atkinson 2000](#atkinson-2000)
 `q2 i?` Restructuring worked examples by integrating verbal explanations into the diagram enhanced learning relative to both conventional problem solving and split-source worked examples. [→ Atkinson 2000 (2)](#atkinson-2000-2)
+`q3 i1` For complex-number problems, integrating the steps of partly worked examples helped on a test eight days later but had no significant main effect a day after learning. [→ Guzmán & Zambrano 2024](#guzman-zambrano-2024)
 
 ## Evidence
 
@@ -60,18 +70,32 @@ The review reports, citing Tarmizi and Sweller, that Experiments 4 and 5 with an
 
 > "the authors found that simply restructuring the worked example by integrating verbal explanations into a diagram enhanced learning in comparison to conventional problem solving and split-source worked examples."
 
+### Guzmán & Zambrano 2024
+
+Guzmán, J., & Zambrano R., J. (2024). Effects of Split-Attention and Task Complexity on Individual and Collaborative Learning. *Education Sciences, 14*(9), 1035. [https://doi.org/10.3390/educsci14091035](https://doi.org/10.3390/educsci14091035)
+
+`q3 · randomised classroom experiment` · `i1 · small effect of integrated format for partly worked examples on the delayed test, partial eta squared 0.05` · `n=192 high school students (64 alone, 128 in pairs)` · `causal · r2`
+
+In Ecuador, 192 high school students new to complex numbers were randomly assigned to practise by completing partly worked examples or by solving conventional problems, with the solution steps either integrated with or separated from their descriptions, and alone or in pairs. All groups also saw one worked example for each operation. One day later the partly worked examples led to higher scores than conventional problems (means 9.92 and 7.5), and format had no significant main effect. Eight days later the integrated format was better than the separated one for the partly worked examples (means 7.91 and 5.70, partial eta squared 0.05), made no difference for conventional problems (p = 0.52), and partly worked examples no longer had a significant overall advantage.
+
+> "for low element interactivity, integrated information ( M = 7.91, SD = 0.51) is more effective than separate information ("
+
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*How should a worked example be presented?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **2 distinct studies** (2 review), `q2`, 0 of 2 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*How should a worked example be presented?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **4 distinct studies** (2 review, 2 causal), `q2`–`q3`, 1 of 4 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [Atkinson 2000](https://doi.org/10.3102/00346543070002181) | q2 · review · r3 | i? | this claim; [Dual-mode (auditory plus visual) presentation of worked examples enhances subsequent probl](dual-mode-worked-example-presentation.md) (qualifies); [Lesson variability benefits transfer only in combination with worked-example instruction, ](example-variability-interaction-with-cognitive-load.md) (qualifies) |
+| [Guzmán & Zambrano 2024](https://doi.org/10.3390/educsci14091035) | q3 · causal · r2 | i1 · small effect of integrated format for partly worked examples on the delayed test, partial eta squared 0.05 | this claim |
+| [Opfermann et al. 2006](https://doi.org/10.65106/apubs.2006.2948) | q2 · causal · r1 | i? | [Dual-mode (auditory plus visual) presentation of worked examples enhances subsequent probl](dual-mode-worked-example-presentation.md) (qualifies) |
 | [Sweller 2019](https://doi.org/10.1007/s10648-019-09465-5) | q2 · review · r2 | i? | [Variability of practice interacts with problem format: high variability aids learning from](variability-effect-format-interaction.md) (qualifies) |
 <!-- synthesis:end -->
 
 ## Discussion
+
+The review describes one series of geometry experiments in which split-source examples lost their advantage over conventional practice and integrated ones regained it. The later study differs: it used complex numbers and partly worked examples, every group also saw a full worked example, and many students worked in pairs. There, partly worked examples beat conventional problems a day later with no significant main effect of format, and integration helped them only on the test after eight days. It supports integrating the parts of an example, but not the idea that a split format always removes the benefit. Other studies on this question were found but could not be read in full, so they are not weighed here: Schroeder & Cenkci (2018); Tindall‐Ford et al. (2015); Zhang et al. (2023); Zhang et al. (2022).
 
 ## Related Claims
 
@@ -95,3 +119,4 @@ The review reports, citing Tarmizi and Sweller, that Experiments 4 and 5 with an
 - [Integrated worked examples elicited more correct inferences and more solution-linked rereads than split-source examples](integrated-examples-inference-making-rereads.md) — a narrower finding that bears on this claim
 - [Inexperienced trainees benefit more from studying worked examples than from solving equivalent problems, performing better with lower mental load](worked-examples-superior-for-inexperienced-learners.md) — related
 - [In an industrial training setting, integrated instructions produced superior written test performance to conventional split-source instructions over a 3-month period when material required mental integration to be understood](integrated-instructions-superior-written-tests-exp1.md) — related
+- [Split-attention and redundancy effects occur for high element interactivity material but disappear for low element interactivity material](load-effects-vanish-low-element-interactivity.md) — a boundary: split-attention effects disappear for simple material

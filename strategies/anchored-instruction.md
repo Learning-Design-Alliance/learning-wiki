@@ -12,7 +12,7 @@ generated:
 # Anchored Instruction
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (2 for, 1 mixed) · 11 studies (5 causal, 4 review, 1 quant-synthesis, 1 theoretical), `q1`–`q3` · 1 of 11 report an effect size
+> **Evidence** · 3 claims (2 for, 1 mixed) · 14 studies (6 causal, 5 review, 2 quant-synthesis, 1 theoretical), `q1`–`q4` · 2 of 14 report an effect size
 
 ## Description
 Anchored instruction situates learning in a rich, realistic problem context — the "anchor" — typically a detailed narrative, video case, or simulation that contains embedded data and multiple solvable problems. Learners explore the anchor, generate their own questions, and acquire knowledge as a tool for solving the problem rather than as an end in itself. The approach was developed by the Cognition and Technology Group at Vanderbilt, whose Jasper Woodbury series used extended video adventures as anchors for mathematical problem solving.

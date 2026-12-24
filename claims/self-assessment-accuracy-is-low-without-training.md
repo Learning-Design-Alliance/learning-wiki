@@ -64,7 +64,7 @@ A meta-analysis of 51 quantitative studies comparing students' self-assessed mar
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Can learners' own monitoring be trusted, and can it be trained?* This table gathers the studies behind this claim and the 25 narrower claims that bear on it: **25 distinct studies** (14 causal, 4 review, 3 quant-synthesis, 3 associational, 1 theoretical), `q1`–`q4`, 8 of 25 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Can learners' own monitoring be trusted, and can it be trained?* This table gathers the studies behind this claim and the 25 narrower claims that bear on it: **29 distinct studies** (18 causal, 4 review, 3 quant-synthesis, 3 associational, 1 theoretical), `q1`–`q4`, 9 of 29 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|

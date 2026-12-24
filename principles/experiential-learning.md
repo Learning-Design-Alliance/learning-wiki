@@ -35,7 +35,7 @@ sources:
 # Experiential Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 63 claims (46 for, 17 mixed) · 64 studies (20 causal, 12 review, 11 quant-synthesis, 11 qualitative, 5 theoretical, 3 associational, 2 design), `q1`–`q4` · 10 of 64 report an effect size · 56 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 theoretical), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Conditional relationship
 
@@ -125,7 +125,7 @@ How far each may be carried: the reflection evidence is school writing and one e
 <!-- Restored 2026-10-02 (maintainer's decision): claims this page cited before the 2026-10-02 rewrite which are not used as core evidence above. Each marker keeps its old direction, capped by the claim's recorded evidence (strength_cap); each label says how far the claim's own entries have been checked against their sources by check_load_bearing.py. None has been re-read for the conditional model above, so treat them as candidates for it, not as part of it. -->
 Claims this page cited before the 2026-10-02 rewrite. They are evidence about the relationship, but none has yet been re-read against the model above; each says how far its own sources have been checked.
 
-- [A training-design argument, not tested by any study recorded here, holds that practising whole complex tasks improves transfer of complex skills](../claims/whole-task-performance-improves-transfer.md) [+M] — checked by the judge: all 1 entries pass (abstract)
+- [Courses built around whole tasks with the 4C/ID model raised performance on average in one meta-analysis, but no study recorded here isolates whole-task practice as the cause of better transfer](../claims/whole-task-performance-improves-transfer.md) [+M] — checked by the judge: all 1 entries pass (abstract)
 - [Prompting learners to self-explain improves understanding and problem solving on immediate tests by a moderate average amount, with little evidence yet on delayed or classroom gains.](../claims/self-explanation-improves-conceptual-understanding.md) [+S] — not settled: the text available could not confirm the entries (abstract)
 - [Contingent scaffolding improves learning more than fixed or absent support.](../claims/contingent-scaffolding-improves-learning.md) [+M] — not settled: the text available could not confirm the entries (abstract)
 - [Process goals lead to better skill acquisition for novices than outcome goals.](../claims/process-goals-outperform-outcome-goals-for-novices.md) [+M] — not settled: the text available could not confirm the entries (abstract)
@@ -305,7 +305,7 @@ Experiential learning works because it puts learners in situations where concept
 # Design experiential training courses with practice at the centre, beginning diagnostically rather than with theory
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 theoretical), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 theoretical), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 The paper closes with concrete guidance for trainers designing their own experiential courses: they "should decide that practice will be the focus of the training, begin with a diagnostic approach, avoid beginning courses with theory, use analysis of practice as the basis of the group training session, encourage peer support". It further advises spending time with trainees in their practice situation, being sensitive to cultural and traditional practices, developing materials and activities, and reviewing assessment methods. The rationale is that theory should illuminate practice rather than precede it.
@@ -347,7 +347,7 @@ The paper closes with concrete guidance for trainers designing their own experie
 # Guide experiential curriculum design with Kolb-derived principles: connect to existing knowledge, honour each learner's experiential base, cycle through experience and reflection, and shift power to the learner
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 3 claims (3 for) · 2 studies (1 qualitative, 1 design), `q2` · 0 of 2 report an effect size · 3 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 theoretical), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 The article enumerates four guidelines, based on Kolb (1984) and Lee and Caffarella (1994), that determined curriculum development. Experiential learning "allow s learners to connect with 'the existing knowledge, beliefs and affective characteristics'"; "Each learne r brings a unique experiential base to the instructional situation"; learning is multi-dimensional, moving from concrete experience through observation, reflection and abstract conceptualisation to application; and "The power b ase shifts from the teacher to the learner", with teachers acting as facilitators. These principles underpin the University Model's case-based activities.
@@ -396,7 +396,7 @@ The article enumerates four guidelines, based on Kolb (1984) and Lee and Caffare
 # Implement experiential learning as a program-level teaching philosophy rather than as isolated activities
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 theoretical), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 The article argues that experiential learning should be adopted as an overarching curriculum philosophy spanning a whole degree program, not merely as discrete activities within units. Citing Itin (1999), it warns that when implemented "as a series of activities or strategies the experience for students can be disjointed and confusing", and concludes "experiential learning is best approached as a teaching philosophy and implemented as larger curriculum change". The Federation University model is presented as an instance of this program-level approach.
@@ -439,7 +439,7 @@ The article argues that experiential learning should be adopted as an overarchin
 # Appropriating Disciplinary Tools to Challenge Restrictive Narratives
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 1 claim (1 mixed) · 1 study (1 qualitative), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 theoretical), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 Disciplinary tools taught to teachers as fixed procedures (e.g., a linear six-step engineering design process) can themselves carry restrictive, exclusionary assumptions about the discipline — who counts as a practitioner, what kinds of work count as "real" engineering. When a teacher personally experiences authentic, ill-structured disciplinary work (rather than only teaching a scripted version of the tool), they can appropriate the tool's language to describe their own lived, messier experience — and then redeploy that appropriated, expanded understanding to challenge the restrictive narrative in their own teaching and beyond the classroom.
@@ -485,7 +485,7 @@ Disciplinary tools taught to teachers as fixed procedures (e.g., a linear six-st
 # Mediate culturally established choices in mathematics education with preservice teachers' personal meanings to create a powerful context for examining mathematical philosophies
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 qualitative), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 theoretical), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 The article concludes that neither acknowledging choices among culturally established pedagogical perspectives nor experiencing alternative pedagogical practices alone suffices for preservice teachers to examine their mathematical philosophies. Instead, the mediation of both the culturally established choices in mathematics education and the personal meanings attributed to alternative perspectives through experience provides a powerful context for instructing preservice teachers. This follows Green's (1971) idea that instruction, unlike indoctrination, provides opportunities to radically examine belief systems through self-examination and reflection.

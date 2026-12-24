@@ -49,5 +49,6 @@ The review's synthesis states "effects tend to diminish or reverse under functio
 - [A systematic review argues that concrete materials aid mathematics and science learning when they are explicitly and gradually connected to the abstract symbols they represent](manipulatives-require-connection-to-concept.md) — related
 - [Adding on-screen text that repeats the narration of a visualization can impair learning, though results are mixed, while written text added to narration alone helped in most studies](redundancy-principle.md) — related
 - [Expertise reversal: cognitive load effects for novices decrease, disappear, and can reverse as expertise increases](expertise-reversal-effect-compound.md) — related
+- [Expertise reversal: cognitive load effects for novices decrease, disappear, and can reverse as expertise increases](expertise-reversal-effect.md) — related
 - [Key moderators of embodied learning effects include age, domain, embodiment type, engagement degree, and functional alignment](moderators-embodied-learning-effects.md) — related
 - [Dual-task conditions increase cognitive demand and reveal impairments in gait, balance, and decision-making in older adults, especially in complex or realistic scenarios](dual-task-conditions-reveal-gait-balance-decision-deficits.md) — related

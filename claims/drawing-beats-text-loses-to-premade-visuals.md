@@ -64,7 +64,7 @@ In its summary section, the review cites studies including Ploetzner and Fillisc
 
 
 ## Related Claims
-- [In one experiment, students who generated their own underlining did not score significantly higher on tests than students given experimenter-generated underlining](experimenter-underlining-effective-as-student-underlining.md) — related
+- [Evidence on whether underlining a text yourself beats reading a pre-underlined one is mixed: one college experiment found no significant difference, and one high school study found an advantage on an immediate test only](experimenter-underlining-effective-as-student-underlining.md) — related
 - [Sketching during reading yielded the most accurate comprehension monitoring, with significantly less absolute error than photograph, no-image, and animation conditions](sketching-most-accurate-monitoring-absolute-error.md) — related
 - [Among students who reported using visual cues for draw judgments, text-only students cited internal mental images while image-condition students cited remembered external visuals](internal-vs-external-visual-cue-use-draw-judgments.md) — related
 - [Generating drawings is effective for university students but largely ineffective for elementary-school children unless instructional support is extremely high](drawing-ineffective-elementary.md) — related

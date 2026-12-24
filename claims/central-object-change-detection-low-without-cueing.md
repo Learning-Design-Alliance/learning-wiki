@@ -46,7 +46,7 @@ Eye-tracking findings for the central-object scene: five of 12 participants (41.
 
 ## Related Claims
 
-- [Relevancy of emphasized text directs attention and influences test performance](relevancy-of-emphasis-directs-attention.md) — the general claim this finding bears on, with the studies behind it
+- [Test scores follow whether relevant or irrelevant text is underlined, though in one of two experiments irrelevant underlining hurt only when students did it themselves](relevancy-of-emphasis-directs-attention.md) — the general claim this finding bears on, with the studies behind it
 
 - [Clear Structure Improves Learning](clear-structure-improves-learning.md) — the general claim this finding bears on, with the studies behind it
 - [The change on the object being verbally described was the most detected change, seen by 10 of 12 participants (83.33%)](signalled-and-cued-object-change-most-detected.md) — related

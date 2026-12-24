@@ -14,7 +14,7 @@ grain_size: lesson
 # Direct Problem-Based Learning (DPBL)
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 14 claims (7 for, 7 mixed) · 12 studies (8 causal, 1 review, 1 associational, 1 theoretical), `q1`–`q3` · 1 of 12 report an effect size · 14 claims rest on one study
+> **Evidence** · 16 claims (9 for, 7 mixed) · 16 studies (10 causal, 2 associational, 1 quant-synthesis, 1 review, 1 theoretical), `q1`–`q3` · 2 of 16 report an effect size · 15 claims rest on one study
 
 ## Description and scope
 

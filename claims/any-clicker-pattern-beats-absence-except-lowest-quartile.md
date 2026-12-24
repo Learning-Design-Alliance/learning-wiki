@@ -5,10 +5,10 @@ description: "Overall, students with any clicker vote pattern scored higher on r
 id: any-clicker-pattern-beats-absence-except-lowest-quartile
 status: review
 generated:
-  by: "process:wiki-ingest"
-  at: 2026-10-02
+  by: claude/unspecified
+  at: 2026-12-24
 evidence_strength: moderate
-newest_evidence: 2022
+newest_evidence: 2024
 sources:
   - id: dana-l-kirkwood-watts-2022
     resource: "https://doi.org/10.1128/jmbe.00038-22"
@@ -26,17 +26,27 @@ sources:
     i: "?"
     kind: associational
     rigour: 2
+  - id: rosa-tavares-rodrigues-2024
+    resource: "https://doi.org/10.17918/00010620"
+    title: "Rosa Tavares Rodrigues, R. (2024). Impact of clicker usage in general chemistry. Doctoral dissertation, Drexel University. [https://doi.org/10.17918/00010620](https://doi.org/10.17918/00010620)"
+    author: Rosa Tavares Rodrigues, R.
+    q: 2
+    i: "?"
+    n: 417 general chemistry students, 44 matched exam questions
+    kind: associational
+    rigour: 2
 ---
 
 # Overall, students with any clicker vote pattern scored higher on related exam questions than absent students, but by quartile only answering both votes correctly was significantly better, and only for the second and fourth quartiles
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · associational `r2` · `q3`
-> **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Evidence** · 2 studies (3 entries) · 2 associational `r2` · `q2`–`q3` · n=417 general chemistry students, 44 matched exam questions
+> **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Students with any clicker vote pattern scored significantly higher on exam questions than absent students, with correct-correct students scoring highest. [→ Dana L. Kirkwood-Watts 2022](#dana-l-kirkwood-watts-2022)
 `q3 i?` Compared to being absent, the lowest quartile saw no significant benefit of either answering correctly on both votes or having any other clicker pattern; in the other quartiles only answering both votes correctly was significantly better than absence, for Q2 and Q4. [→ Dana L. Kirkwood-Watts 2022 (2)](#dana-l-kirkwood-watts-2022-2)
+`q2 i?` In general chemistry, students who answered a clicker question correctly did better on matched exam questions than students who did not answer it, but students who answered incorrectly did not differ reliably from either group. [→ Rosa Tavares Rodrigues 2024](#rosa-tavares-rodrigues-2024)
 
 ## Evidence
 
@@ -60,7 +70,19 @@ Exploratory quartile analysis of the same comparison; the lowest-quartile studen
 
 > "Compared to being absent, the lowest quartile saw no signiﬁcant beneﬁts of either answering correctly on both votes or having any other clicker pattern."
 
+### Rosa Tavares Rodrigues 2024
+
+Rosa Tavares Rodrigues, R. (2024). Impact of clicker usage in general chemistry. Doctoral dissertation, Drexel University. [https://doi.org/10.17918/00010620](https://doi.org/10.17918/00010620)
+
+`q2 · observational study within a doctoral dissertation` · `i? · no effect size reported` · `n=417 general chemistry students, 44 matched exam questions` · `associational · r2`
+
+In two sections of a large general chemistry course (417 students), exam questions were matched by topic to 44 clicker questions. Students were grouped for each question as having answered the clicker question correctly, incorrectly or not at all. Scores averaged 77.7 for correct answers, 69.9 for incorrect answers and 67.9 for no answer. Only the gap between correct answers and no answer was reliable (p = 0.019). Not answering could mean being absent or being present and silent, and students who answered correctly also began with higher placement scores.
+
+> "the clicker-correct group performed better (M = 77.7, SD = 15.6) than the non-user group (M = 67.9, SD = 16.7, p-value = 0.019), and that there is no statistically significant difference between either group and the incorrect group (M = 69.9, SD = 16.8)."
+
 ## Discussion
+
+Both studies find that correct clicker answers go with better scores on related exam questions. They differ on everyone else: in the biology course any vote pattern beat absence overall, while in general chemistry students who answered wrongly did no better than those who did not answer. The comparison groups are not the same, since the chemistry study could not separate absent students from silent ones. Neither study assigned students to answer, so ability and motivation may explain much of the difference.
 
 ## Related Claims
 
@@ -79,3 +101,5 @@ Exploratory quartile analysis of the same comparison; the lowest-quartile studen
 - [Descriptive patterns trend toward the Clicker Group, with higher score variability suggesting clickers may benefit some learners more than others](clicker-group-descriptive-trend-individual-differences.md) — related
 - [PeerWise answering benefits were significant only for students in the higher two Stage 3 ability quartiles](peerwise-benefit-limited-to-upper-ability-quartiles.md) — related
 - [Students whose clicker questions were graded for right/wrong answers did better on those questions than students graded for participation, but no better on written exams](right-wrong-grading-clicker-questions-no-exam-carryover.md) — related
+- [Clicker participation correlates positively with final course grade, with A students participating at about twice the rate of D/F students](clicker-participation-correlates-with-grade.md) — clicker participation and course grade in another course
+- [Attendance was higher in a section with graded clicker questions than in one with ungraded cards, and attendance predicted final course grade](graded-clickers-attendance-predicts-grade.md) — attendance itself predicts the grade

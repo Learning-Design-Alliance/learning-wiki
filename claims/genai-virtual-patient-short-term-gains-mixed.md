@@ -5,11 +5,10 @@ description: Controlled GenAI virtual-patient and communication studies reported
 id: genai-virtual-patient-short-term-gains-mixed
 status: review
 generated:
-  by: "process:wiki-ingest"
-  at: 2026-10-10
+  by: claude/unspecified
+  at: 2026-12-24
 evidence_strength: mixed
 newest_evidence: 2026
-source_checked: 2026-12-04
 sources:
   - id: zhao-j-2026
     resource: "https://doi.org/10.3389/feduc.2026.1907589"
@@ -27,17 +26,47 @@ sources:
     i: "?"
     kind: review
     rigour: 3
+  - id: haut-et-al-2026
+    resource: "https://doi.org/10.2196/93034"
+    title: "Haut, K. G., Hasan, M., Carroll, T., Epstein, R. M., Sen, T., & Hoque, E. (2026). Effects of a generative AI virtual patient on serious illness communication skills: Randomized controlled trial. *JMIR Medical Education, 12*, e93034. [https://doi.org/10.2196/93034](https://doi.org/10.2196/93034)"
+    author: "Haut, K. G., Hasan, M., Carroll, T., Epstein, R. M., Sen, T., & Hoque, E."
+    q: 3
+    i: "?"
+    n: 51 health care students and clinicians
+    kind: causal
+    rigour: 2
+  - id: dang-et-al-2026
+    resource: "https://doi.org/10.1186/s12909-026-09305-5"
+    title: "Dang, H. N. N., Luong, T. V., Vo, H. T. H., Nguyen, L. T. K., Tran, T. N., Pham, H. T. A., Truong, H. T., Tran, H., Tran, T. T., Hoang, T. A., Doan, T. C., Huynh, Q., & Marwick, T. H. (2026). Artificial intelligence–powered virtual standardized patients in teaching history-taking skills to medical students: a randomized controlled trial. *BMC Medical Education, 26*(1), 984. [https://doi.org/10.1186/s12909-026-09305-5](https://doi.org/10.1186/s12909-026-09305-5)"
+    author: "Dang, H. N. N., Luong, T. V., Vo, H. T. H., Nguyen, L. T. K., Tran, T. N., Pham, H. T. A., Truong, H. T., Tran, H., Tran, T. T., Hoang, T. A., Doan, T. C., Huynh, Q., & Marwick, T. H."
+    q: 3
+    i: "?"
+    n: 67 third-year medical students
+    kind: causal
+    rigour: 2
+  - id: wu-et-al-2026
+    resource: "https://doi.org/10.1038/s41746-026-03372-0"
+    title: "Wu, P., Han, Y., Zhang, J., Li, Y., Jiang, M., Lu, X., Zhang, H., Xu, D., Ming, H., Wang, L., & Wen, Q. (2026). From simulation to pedagogy: multi-model and randomized evaluation of structured AI standardized patients. *npj Digital Medicine*. [https://doi.org/10.1038/s41746-026-03372-0](https://doi.org/10.1038/s41746-026-03372-0)"
+    author: "Wu, P., Han, Y., Zhang, J., Li, Y., Jiang, M., Lu, X., Zhang, H., Xu, D., Ming, H., Wang, L., & Wen, Q."
+    q: 3
+    i: 1
+    n: 58 medical students analysed (21 AI patient, 18 human patient, 19 control)
+    kind: causal
+    rigour: 2
 ---
 
 # Controlled GenAI virtual-patient and communication studies reported short-term skill gains, but positive findings were not universal
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · review `r3` · `q2`
-> **Currency** · newest study 2026 · checked against its sources 2026-12-04 (automated, 2 of 2 entries) · not reviewed by a person
+> **Evidence** · 4 studies (5 entries) · 3 causal `r2`, 1 review `r3` · `q2`–`q3` · `i1` small
+> **Currency** · newest study 2026 · 2 of 5 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Several controlled studies reported short-term objective gains for history taking, communication, and OSCE practice with GenAI patients. [→ Zhao J 2026](#zhao-j-2026)
 `q2 i?` Human or conventional cases were sometimes rated as more educational or authentic than AI cases, and automated scoring agreed less well for communication than information-gathering domains. [→ Zhao J 2026 (2)](#zhao-j-2026-2)
+`q3 i?` In a randomised trial, 30 minutes with a generative AI virtual patient improved same-day communication skills more than reading about the same skills. [→ Haut et al. 2026](#haut-et-al-2026)
+`q3 i?` In a class-randomised trial, history-taking exam scores after practice with AI virtual patients did not differ reliably from scores after practice with human standardised patients. [→ Dang et al. 2026](#dang-et-al-2026)
+`q3 i1` In a small three-arm pilot trial, clinical examination gains after AI patient practice did not differ reliably from gains after human patient practice or no extra practice. [→ Wu et al. 2026](#wu-et-al-2026)
 
 ## Evidence
 
@@ -61,7 +90,39 @@ The review reports countervailing findings in the same category, including that 
 
 > "However, positive findings were not universal. Some single-arm implementations measured confidence or usability without objective change. Human or conventional cases were sometimes rated as more educational or authentic than AI cases (Fąferek et al., 2025; Karampinis et al., 2025; Sheth et al., 2025)."
 
+### Haut et al. 2026
+
+Haut, K. G., Hasan, M., Carroll, T., Epstein, R. M., Sen, T., & Hoque, E. (2026). Effects of a generative AI virtual patient on serious illness communication skills: Randomized controlled trial. *JMIR Medical Education, 12*, e93034. [https://doi.org/10.2196/93034](https://doi.org/10.2196/93034)
+
+`q3 · single-blind randomised controlled trial` · `i? · no effect size reported` · `n=51 health care students and clinicians` · `causal · r2`
+
+In this single-blind trial, 51 medical, nursing and physician assistant students and practising clinicians were randomised to 30 minutes with a generative AI virtual patient that gave automated feedback, or to 30 minutes of reading on the same communication framework. Each person talked with a trained actor before and after training, and the actor and four blinded raters scored the conversation. The AI patient group improved more on the overall communication score (β = .09, 95% CI .04-.14, P = .001) and on all three skills. Everything took place in one session, and the comparison was reading, so the trial shows a short-term gain over passive study and not over practice with a person.
+
+> "The SOPHIE arm showed greater pre-to-post improvement than the control arm for Empower"
+
+### Dang et al. 2026
+
+Dang, H. N. N., Luong, T. V., Vo, H. T. H., Nguyen, L. T. K., Tran, T. N., Pham, H. T. A., Truong, H. T., Tran, H., Tran, T. T., Hoang, T. A., Doan, T. C., Huynh, Q., & Marwick, T. H. (2026). Artificial intelligence–powered virtual standardized patients in teaching history-taking skills to medical students: a randomized controlled trial. *BMC Medical Education, 26*(1), 984. [https://doi.org/10.1186/s12909-026-09305-5](https://doi.org/10.1186/s12909-026-09305-5)
+
+`q3 · class-randomised controlled trial` · `i? · no effect size reported` · `n=67 third-year medical students` · `causal · r2`
+
+Four existing classes at one Vietnamese medical school, 67 third-year students in all, were randomised to practise history taking with AI-powered virtual patients or with trained human standardised patients. Both groups improved from pre-test to post-test. At the end of the course, scores on a history-taking station marked by blinded examiners did not differ reliably (6.5 ± 1.5 with AI patients, 6.3 ± 1.7 with human patients, p = 0.543). The comparison is an active one, so it shows no added gain over human patients, not that AI patients have no effect.
+
+> "The mean OSCE scores were 6.5 ± 1.5 for the AI-VSP group and 6.3 ± 1.7 for the SP group (p = 0.543)."
+
+### Wu et al. 2026
+
+Wu, P., Han, Y., Zhang, J., Li, Y., Jiang, M., Lu, X., Zhang, H., Xu, D., Ming, H., Wang, L., & Wen, Q. (2026). From simulation to pedagogy: multi-model and randomized evaluation of structured AI standardized patients. *npj Digital Medicine*. [https://doi.org/10.1038/s41746-026-03372-0](https://doi.org/10.1038/s41746-026-03372-0)
+
+`q3 · pilot randomised trial, three arms` · `i1 · small and not significant, d = 0.38 for AI against human patients` · `n=58 medical students analysed (21 AI patient, 18 human patient, 19 control)` · `causal · r2`
+
+In this three-arm pilot trial, medical students practised with structured AI standardised patients, practised with human standardised patients, or had no extra practice. Blinded examiners scored a clinical examination before training and right after it. Checklist gains did not differ reliably among the 58 students (+1.4 with AI patients, +0.9 with human patients, +1.0 with no extra practice, p = 0.483). The authors say the trial had under 25 per cent power for an effect of this size, so it cannot show that the options are equal.
+
+> "all three groups (AI-SP, human SP, and untrained controls) achieved comparable OSCE skill gains"
+
 ## Discussion
+
+The trials below are not among the studies the scoping review cites. They fit its mixed picture, and the comparison matters. A virtual patient beat reading about the same skills on the same day, but AI patients did not reliably beat human standardised patients in two trials, and in one small pilot they did not reliably beat having no extra practice. None of these results shows that AI and human patients are equally good, and none measures skills with real patients or beyond the end of the course.
 
 ## Learner Variables
 - [Communication Skills](../learner-variables/communication-skills.md) — outcome: instruction changes it
@@ -193,3 +254,4 @@ The review reports countervailing findings in the same category, including that 
 - [Evidence for diagnostic accuracy is variable: only 1 of 3 studies (33%) favored AI, and one crossover study found no significant difference between ChatGPT-based simulation and real-patient interaction](ai-vp-diagnostic-accuracy-variable.md) — related
 - [AI-assisted platform training was followed by a substantial pre-to-post diagnostic score gain in the experimental resident group (P = 0.002, Cohen’s d=-1.44)](ai-platform-breast-ultrasound-experimental-gain.md) — related
 - [A scoping review of 21 included studies identified five training modes for virtual consultation training: simulation with standardised participants, avatar simulation, peer simulation, in situ training and Objective Structured Clinical Examination](five-training-modes-virtual-consultation-training.md) — related
+- [OSCE performance did not differ significantly between AI-VSP and SP groups](ai-vsp-sp-osce-scores-similar.md) — the Vietnamese trial's exam result, no reliable difference from human patients

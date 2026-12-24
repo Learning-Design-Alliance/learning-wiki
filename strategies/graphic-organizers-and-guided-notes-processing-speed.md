@@ -13,7 +13,7 @@ generated:
 # Graphic Organizers and Guided Notes (Processing Speed)
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 10 claims (5 for, 3 mixed, 2 against) · 29 studies (13 causal, 8 quant-synthesis, 7 review, 1 theoretical), `q1`–`q4` · 9 of 29 report an effect size · 1 claim rests on one study
+> **Evidence** · 3 claims (2 for, 1 mixed) · 7 studies (3 causal, 3 review, 1 theoretical), `q1`–`q3` · 1 of 7 report an effect size · 1 claim rests on one study
 
 ## Description
 This strategy provides students with pre-structured supports — graphic organizers (visual maps of relationships among ideas) or guided notes (lecture outlines with deliberate blanks, cues, and headings) — during direct instruction. The structure externalizes the organizational demands of note-taking so students can devote working memory to comprehending content rather than deciding what to record and how to format it.
@@ -159,7 +159,7 @@ Guided notes and organizers reduce the real-time processing burden of lectures b
 # Graphic Organizers / Guided Notes (for Processing Speed)
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (4 for, 1 mixed) · 13 studies (4 causal, 4 quant-synthesis, 4 review, 1 theoretical), `q1`–`q4` · 4 of 13 report an effect size
+> **Evidence** · 3 claims (2 for, 1 mixed) · 7 studies (3 causal, 3 review, 1 theoretical), `q1`–`q3` · 1 of 7 report an effect size · 1 claim rests on one study
 
 ## Description
 During lecture, learners are provided with graphic organizers or guided notes to help pull out the important points. These tools structure the information being presented, making it easier to process and retain. Guided notes prompt learners to fill in key information — blanks, prompts, or diagram nodes — promoting active engagement during the lecture rather than verbatim transcription.
@@ -244,7 +244,7 @@ By externalizing the lecture's structure, these tools reduce the working-memory 
 # Graphic Organizers/Guided Notes
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (4 for) · 10 studies (5 quant-synthesis, 4 causal, 1 review), `q2`–`q4` · 4 of 10 report an effect size
+> **Evidence** · 3 claims (2 for, 1 mixed) · 7 studies (3 causal, 3 review, 1 theoretical), `q1`–`q3` · 1 of 7 report an effect size · 1 claim rests on one study
 
 ## Description
 Graphic organizers are visual frameworks — concept maps, timelines, comparison matrices, flowcharts — that structure the relationships among ideas in a lesson. Guided notes are instructor-prepared lecture notes with key information removed (blanks, prompts, incomplete diagrams) that students complete during instruction. Both externalize the structure of the content so that learners spend limited working memory on comprehension rather than on deciding what to record.

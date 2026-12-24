@@ -14,7 +14,7 @@ grain_size: course
 # Systematic Instructional Design
 
 > **Design Process** · [All design processes](index.md)
-> **Evidence** · 6 claims (3 for, 1 mixed, 2 against) · 9 studies (5 quant-synthesis, 1 review, 1 qualitative, 1 design, 1 theoretical), `q1`–`q4` · 5 of 9 report an effect size · 3 claims rest on one study
+> **Evidence** · 6 claims (3 for, 1 mixed, 2 against) · 10 studies (6 quant-synthesis, 1 review, 1 qualitative, 1 design, 1 theoretical), `q2`–`q4` · 6 of 10 report an effect size · 2 claims rest on one study
 
 ## Description
 Systematic instructional design treats a course as a system whose parts must be derived from a stated goal and checked against it. The lineage runs from Gagné's analysis of learning conditions through the military and industrial training models of the 1970s to ADDIE — Analysis, Design, Development, Implementation, Evaluation — and to Dick & Carey's *systematic design of instruction*, which is the fullest published expression of it.
@@ -37,7 +37,7 @@ Its defining commitment is **derivation**: nothing enters the course that cannot
 - **Objectives crowd out what cannot be operationalised.** Dispositions, judgement and taste are hard to write as performance objectives and so tend to be dropped rather than taught
 - **Analysis paralysis.** A full hierarchical task analysis of a large domain can outlast the need it was commissioned for
 - **Weak on ill-defined problems.** Where nobody yet knows what the course should achieve, the process has nothing to derive from; [Design Thinking](design-thinking.md) starts there instead
-- **Over-decomposition risks losing the whole task.** Splitting a complex skill into separately-taught subskills can leave learners able to do each part and unable to do the job — the argument [A training-design argument, not tested by any study recorded here, holds that practising whole complex tasks improves transfer of complex skills](../claims/whole-task-performance-improves-transfer.md) [-M] makes against fragmenting practice
+- **Over-decomposition risks losing the whole task.** Splitting a complex skill into separately-taught subskills can leave learners able to do each part and unable to do the job — the argument [Courses built around whole tasks with the 4C/ID model raised performance on average in one meta-analysis, but no study recorded here isolates whole-task practice as the cause of better transfer](../claims/whole-task-performance-improves-transfer.md) [-M] makes against fragmenting practice
 
 #### Grain Size
 - Course
@@ -73,7 +73,7 @@ Its defining commitment is **derivation**: nothing enters the course that cannot
 - [Learners who know more beforehand tend to know more afterwards, but on average prior knowledge barely predicts how much they gain, and this varies widely](../claims/prior-knowledge-determines-new-learning.md) [+M] — the premise of entry-behaviour analysis
 
 #### Contradicting
-- [A training-design argument, not tested by any study recorded here, holds that practising whole complex tasks improves transfer of complex skills](../claims/whole-task-performance-improves-transfer.md) [-M] — a constraint on part-task decomposition, not on the process as a whole
+- [Courses built around whole tasks with the 4C/ID model raised performance on average in one meta-analysis, but no study recorded here isolates whole-task practice as the cause of better transfer](../claims/whole-task-performance-improves-transfer.md) [-M] — a constraint on part-task decomposition, not on the process as a whole
 
 ## Design
 

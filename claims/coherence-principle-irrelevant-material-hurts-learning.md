@@ -101,7 +101,7 @@ Program of controlled experiments in the author's lab comparing concise versus e
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Should interesting but unneeded material be cut?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **11 distinct studies** (7 causal, 2 quant-synthesis, 1 theoretical, 1 design), `q1`–`q4`, 3 of 11 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Should interesting but unneeded material be cut?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **12 distinct studies** (8 causal, 2 quant-synthesis, 1 theoretical, 1 design), `q1`–`q4`, 4 of 12 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -115,7 +115,8 @@ Program of controlled experiments in the author's lab comparing concise versus e
 | Garner et al. 1992 | q2 · causal · r? | i? | [Interesting but irrelevant details can impair comprehension and transfer, with effects tha](seductive-details-effect.md) (qualifies) |
 | [Sanchez and Wiley 2006](https://doi.org/10.3758/bf03193412) | q3 · causal · r? | i? | [Interesting but irrelevant details can impair comprehension and transfer, with effects tha](seductive-details-effect.md) (qualifies) |
 | Merging Cognitive Science and Curriculum to Strengthen Middle School Math 2014 | q1 · design · r1 | i? | [A WestEd research bulletin reports a curriculum revision that replaced a decorative photog](decorative-images-distract-from-math-problems.md) (supports) |
-| Nist 1985 | q3 · causal · r? | i3 · large effect, η² = .21; i2 · medium effect, η² = .12 | [Relevancy of emphasized text directs attention and influences test performance](relevancy-of-emphasis-directs-attention.md) (supports) |
+| Nist 1985 | q3 · causal · r? | i3 · large effect, η² = .21; i2 · medium effect, η² = .12 | [Test scores follow whether relevant or irrelevant text is underlined, though in one of two](relevancy-of-emphasis-directs-attention.md) (supports) |
+| Smart & Bruning 1973 | q3 · causal · r2 | i2 · medium effect, eta = .462 for relevance (a correlation-type measure) | [Test scores follow whether relevant or irrelevant text is underlined, though in one of two](relevancy-of-emphasis-directs-attention.md) (supports) |
 <!-- synthesis:end -->
 
 ## Discussion
@@ -144,7 +145,7 @@ Program of controlled experiments in the author's lab comparing concise versus e
 - [A separation prompt does not improve learning with seductive details, and higher integration avoidance predicts worse transfer, disfavouring the disruption explanation](separation-prompt-fails-disruption-disfavored.md) — a narrower finding that bears on this claim
 - [The voluntary/involuntary attention distinction in the embedded-processes model maps onto signaling, coherence, and split-attention principles](voluntary-involuntary-attention-distinction-explains-multimedia-principles.md) — related
 - [A WestEd research bulletin reports a curriculum revision that replaced a decorative photograph in a math problem with a problem-relevant sketch, on the developers' view that such photographs distract students](decorative-images-distract-from-math-problems.md) — related
-- [Relevancy of emphasized text directs attention and influences test performance](relevancy-of-emphasis-directs-attention.md) — related
+- [Test scores follow whether relevant or irrelevant text is underlined, though in one of two experiments irrelevant underlining hurt only when students did it themselves](relevancy-of-emphasis-directs-attention.md) — related
 - [No seductive details effect on transfer was observed, and no definitive conclusions about comprehension effects can be drawn from the multiple-choice transfer data](no-transfer-effect-seductive-details.md) — reports the opposite
 - [Adding seductive details to multimedia instruction significantly worsens recall of pertinent content compared with instruction without seductive details](seductive-details-worsen-recall-versus-control.md) — related
 - [The relevance and level of students' knowledge moderates activation effectiveness: mobilizing irrelevant information impaired comprehension, while open-ended mobilization benefited students with lower topic knowledge more](knowledge-relevance-and-level-moderate-activation-effects.md) — related

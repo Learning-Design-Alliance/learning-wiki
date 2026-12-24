@@ -13,7 +13,7 @@ generated:
 # Concrete Examples
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 7 claims (5 for, 2 against) · 18 studies (11 causal, 3 quant-synthesis, 3 review, 1 theoretical), `q2`–`q4` · 5 of 18 report an effect size · 1 claim rests on one study
+> **Evidence** · 7 claims (5 for, 2 against) · 19 studies (12 causal, 3 quant-synthesis, 3 review, 1 theoretical), `q2`–`q4` · 5 of 19 report an effect size
 
 ## Description
 Concrete examples anchor abstract ideas in specific, tangible instances — a worked physics problem for the principle of conservation, a real negotiation transcript for game theory, a particular poem for the concept of meter. The strategy is carried out by presenting one or more instances first (or alongside the abstraction), then helping learners map features of the example onto the general principle.

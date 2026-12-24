@@ -17,7 +17,7 @@ sources:
 # Replace few long homework assignments with many short auto-graded randomized quizzes
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 2 studies (1 review, 1 design), `q2` · 0 of 2 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 5 studies (3 causal, 1 review, 1 design), `q2`–`q3` · 1 of 5 report an effect size · 1 claim rests on one study
 
 ## Description
 Once automatic grading removed the grading burden, the author switched from about 10 homework assignments per semester to about 40 quizzes, each doable in under 10 minutes by a student who understands the material, closing 3-4 days after the class discussion, with generally 3 attempts and the chance to ask questions first. The author reports "the students appear to have a better retention of the material" and that in his impression this helped learning.

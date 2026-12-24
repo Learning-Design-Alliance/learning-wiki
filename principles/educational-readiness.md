@@ -13,7 +13,7 @@ generated:
 # Educational Readiness
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 24 claims (16 for, 8 mixed) · 27 studies (9 associational, 7 review, 4 causal, 2 qualitative, 2 design, 2 theoretical, 1 quant-synthesis), `q1`–`q4` · 1 of 27 report an effect size · 22 claims rest on one study
+> **Evidence** · 25 claims (16 for, 9 mixed) · 31 studies (9 associational, 8 review, 6 causal, 2 quant-synthesis, 2 qualitative, 2 design, 2 theoretical), `q1`–`q4` · 2 of 31 report an effect size · 23 claims rest on one study
 
 ## Conditional relationship
 

@@ -13,7 +13,7 @@ generated:
 # Jigsaw
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 9 claims (5 for, 3 mixed, 1 against) · 8 studies (6 causal, 1 review, 1 associational), `q1`–`q3` · 1 of 8 report an effect size · 9 claims rest on one study
+> **Evidence** · 9 claims (5 for, 3 mixed, 1 against) · 11 studies (7 causal, 2 quant-synthesis, 1 review, 1 associational), `q1`–`q4` · 3 of 11 report an effect size · 8 claims rest on one study
 
 ## Description
 Jigsaw is the element in which parts of a topic are distributed across learners who then teach one another to assemble the whole.

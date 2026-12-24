@@ -12,7 +12,7 @@ generated:
 # Rubric Based Assessment
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (2 for, 1 mixed) · 10 studies (4 review, 3 causal, 2 quant-synthesis, 1 theoretical), `q1`–`q4` · 2 of 10 report an effect size
+> **Evidence** · 3 claims (2 for, 1 mixed) · 13 studies (5 review, 4 causal, 3 quant-synthesis, 1 theoretical), `q1`–`q4` · 3 of 13 report an effect size
 
 ## Description
 Rubric based assessment evaluates work against explicit, task-specific criteria that describe what quality looks like at several performance levels, rather than relying on holistic judgment. The rubric is shared with learners in advance so it functions simultaneously as an evaluation tool and a description of the target performance.

@@ -48,5 +48,5 @@ Qualitative analysis using surveys, interviews, focus groups, and classroom obse
 ## Related Claims
 - [Qualitative evidence indicates the Kauffman School's hallmarks were implemented faithfully and stakeholders believed its methods positively influenced students' attitudes and performance](kauffman-school-qualitative-mechanisms-faithful-implementation.md) — possibly the same claim (merge candidate)
 - [Key stakeholders believe the Kauffman School's methods positively influence students' behavior, attitudes, and performance](kauffman-stakeholders-believe-methods-improve-behavior-attitudes-performance.md) — related
-- [Personalized Learning Effects Vary With Fidelity](personalized-learning-effects-vary-with-fidelity.md) — a broader claim this one bears on
+- [One evaluation suggests personalized learning works better where schools implement it more fully; another found no clear relationship](personalized-learning-effects-vary-with-fidelity.md) — a broader claim this one bears on
 - [Research in the teaching-method-centered paradigm does not support its premises that using more named methods, or implementing them faithfully, is more effective](method-centered-paradigm-premises-lack-research-support.md) — related

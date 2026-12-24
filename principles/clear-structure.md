@@ -31,7 +31,7 @@ sources:
 # Clear Structure
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 41 claims (27 for, 13 mixed, 1 against) · 44 studies (15 causal, 9 quant-synthesis, 7 review, 6 qualitative, 4 theoretical, 2 associational, 1 design), `q1`–`q4` · 10 of 44 report an effect size · 32 claims rest on one study
+> **Evidence** · 7 claims (6 for, 1 mixed) · 2 studies (1 causal, 1 qualitative), `q2`–`q3` · 1 of 2 report an effect size · 7 claims rest on one study
 
 ## Conditional relationship
 
@@ -249,7 +249,7 @@ Clear structure matters when learners need to orient themselves quickly, underst
 # Clear Structure & Presentation
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 4 claims (4 for) · 11 studies (4 causal, 4 review, 1 quant-synthesis, 1 qualitative, 1 theoretical), `q2`–`q4` · 0 of 11 report an effect size · 1 claim rests on one study
+> **Evidence** · 7 claims (6 for, 1 mixed) · 2 studies (1 causal, 1 qualitative), `q2`–`q3` · 1 of 2 report an effect size · 7 claims rest on one study
 
 ## Description
 Instruction should make its structure visible. Learners need to know what they are learning, why it matters, how the content is organized, and what successful performance looks like. Clear structure and presentation reduce avoidable confusion, support attention, and let learners spend effort on the idea or task itself rather than on guessing the lesson's logic.
@@ -324,7 +324,7 @@ Clear structure and presentation matter because learners often waste effort tryi
 # Use signalling and visual cueing together in multimedia learning materials so changes are recognised more easily
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 5 claims (5 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 5 claims rest on one study
+> **Evidence** · 7 claims (6 for, 1 mixed) · 2 studies (1 causal, 1 qualitative), `q2`–`q3` · 1 of 2 report an effect size · 7 claims rest on one study
 
 ## Description
 The authors recommend that multimedia materials designed according to multimedia learning principles use signalling and cueing techniques together to emphasise changes, because their case study showed changes in signalled and visually cued areas were the most detected. They state it is "recommended to use signalling and cueing at the same time in learning environments" so change can be recognised more easily. They also warn that the redundancy principle and split-attention effect may cause more change blindness.
@@ -366,7 +366,7 @@ The authors recommend that multimedia materials designed according to multimedia
 # Teach a simple, clear, memorable design cycle without treating it as a rigid checklist
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 qualitative), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 7 claims (6 for, 1 mixed) · 2 studies (1 causal, 1 qualitative), `q2`–`q3` · 1 of 2 report an effect size · 7 claims rest on one study
 
 ## Description
 The paper recommends that maker education programs teach students an engineering design process. Because research is unclear whether one design cycle model is better than others, the chosen cycle should be "simple, clear, and memorable," and teachers should guard against treating the process like a checklist, since cycles are meant to suggest the iterative, forward-progress nature of the work and a tinkering mindset.

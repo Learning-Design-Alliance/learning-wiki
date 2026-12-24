@@ -50,9 +50,8 @@ The chapter's synthesis of the distributed-practice literature describes the spa
 ## Related Claims
 - [Spacing study opportunities impairs short-term performance but enhances long-term retention of verbal material, including complex materials](spacing-effect-learning-performance-dissociation.md) — a narrower finding that bears on this claim
 - [Spaced Practice Improves Retention](spaced-practice-improves-retention.md) — a narrower finding that bears on this claim
-- [Spacing out retrieval practice produces better long-term retention than massing it](spaced-retrieval-outperforms-restudy.md) — related
+- [Spacing out retrieval practice produces better long-term retention than massing it](spaced-retrieval-improves-retention.md) — related
 - [Massed practice supports quicker acquisition but distributed practice yields better long-term retention of motor skills](distributed-practice-motor-learning-performance-dissociation.md) — related
 - [Spaced (distributed) practice sessions produced better retention of technical skills than massed practice for novice learners](spaced-practice-better-retention-than-massed.md) — related
 - [Distributed (spaced) practice retains surgical skills better than massed practice, though no optimal gap has been identified](distributed-practice-retains-surgical-skills-better-than-massed.md) — related
-- [Spaced Retrieval Improves Retention](spaced-retrieval-improves-retention.md) — related
 - [Relearning-to-criterion designs confound distribution of practice with amount of second-session practice](relearning-confound-distributed-practice-designs.md) — related

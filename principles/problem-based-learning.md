@@ -32,7 +32,7 @@ sources:
 # Problem-based Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 146 claims (68 for, 68 mixed, 10 against) · 92 studies (32 quant-synthesis, 24 causal, 13 review, 8 qualitative, 7 associational, 6 theoretical, 2 design), `q1`–`q4` · 24 of 92 report an effect size · 141 claims rest on one study
+> **Evidence** · 145 claims (68 for, 67 mixed, 10 against) · 116 studies (39 causal, 37 quant-synthesis, 13 review, 11 associational, 8 qualitative, 6 theoretical, 2 design), `q1`–`q4` · 31 of 116 report an effect size · 124 claims rest on one study
 
 ## Conditional relationship
 
@@ -106,7 +106,7 @@ Retain learner age and starting knowledge, the exact comparator (instruction-fir
 Each question below links a general claim that gathers the studies behind it into one table, one row per distinct study, with each study's design and effect as recorded and no averaged verdict (`eval/synthesis/problem-based-learning.json`, `scripts/synthesize_claim.py`). The count is of distinct studies across the claim and the narrower claims that bear on it.
 
 - Does PBL as a curriculum format raise achievement over conventional instruction, and how reliably? [The overall effect of PBL in the tutor-background meta-analysis is modest (g = 0.27) with large, statistically significant heterogeneity](../claims/pbl-overall-effect-modest-large-heterogeneity.md) [~M]: 4 distinct studies.
-- For which outcomes: basic knowledge, application and transfer, or professional skills? [Problem-based learning shows null or negative effects on basic knowledge acquisition but positive effects on conceptual understanding and transfer relative to direct instruction](../claims/pbl-null-basic-knowledge-positive-transfer.md) [~M]: 3 distinct studies.
+- For which outcomes: basic knowledge, application and transfer, or professional skills? [Problem-based learning tends to help students apply and explain knowledge more than lectures do, while its effect on basic knowledge ranges from none or negative to positive across studies](../claims/pbl-null-basic-knowledge-positive-transfer.md) [~M]: 3 distinct studies.
 - How much guidance do novices need inside a problem-centred design? [Minimal guidance is less effective for novices than explicit instruction](../claims/minimal-guidance-less-effective-for-novices.md) [-S]: 13 distinct studies.
 - What do learners say they learn about collaboration from PBL? [Teacher education students in PBL identified valuing others' perspectives, interdependence, and learning about self as attitudes necessary for collaborative learning](../claims/pbl-attitudes-valuing-interdependence-self.md) [~M]: 2 distinct studies.
 - Where is the research on PBL thin? [A review found considerable research on flexible knowledge, problem solving and self-directed learning, little on collaboration and motivation, and minimal outside medical and gifted education](../claims/pbl-evidence-uneven-across-goals.md) [~W].
@@ -214,9 +214,8 @@ At the curriculum level, the expectation of a small and variable average should 
 - [Included RCT evidence is of generally low methodologic quality with high heterogeneity, limiting confidence in the PBL advantage](../claims/pbl-pediatric-rct-evidence-low-quality-heterogeneous.md) [-W]
 - [Questionnaire surveys in most included studies indicate positive PBL effects on learning interest, scope of knowledge, team spirit, and oral expression](../claims/pbl-questionnaire-positive-outcomes-radiology.md) [+W]
 - [PBL significantly increases case analysis scores compared with LBL in Chinese pediatric medical education (SMD 1.54)](../claims/pbl-increases-case-analysis-scores-pediatric-china.md) [-W]
-- [PBL+LBL significantly increases comprehensive ability scores compared with LBL alone](../claims/pbl-lbl-increases-comprehensive-ability-scores.md) [~W]
+- [PBL+LBL significantly increases comprehensive ability scores compared with LBL alone](../claims/pbl-lbl-hybrid-better-comprehensive-ability.md) [~W]
 - [PBL is associated with higher student ratings of the medical educational environment (DREEM) than LBL across six Chinese trials, three of them not properly randomised](../claims/pbl-higher-dreem-than-lbl.md) [+W]
-- [Hybrid PBL+LBL pedagogy yields significantly higher comprehensive ability scores than LBL alone](../claims/pbl-lbl-hybrid-better-comprehensive-ability.md) [~W]
 - [PBL yields higher course examination pass rates than LBL in introductory Chinese undergraduate medical courses](../claims/pbl-higher-pass-rates-chinese-medical-courses.md) [+W]
 - [PBL improves knowledge scores in Chinese physical diagnostics education compared with traditional teaching (SMD = 0.76)](../claims/pbl-knowledge-scores-chinese-physical-diagnostics-meta-analysis.md) [~W]
 - [PBL yields higher course examination excellence rates than LBL in introductory Chinese undergraduate medical courses](../claims/pbl-higher-excellence-rates-chinese-medical-courses.md) [+W]
@@ -224,7 +223,7 @@ At the curriculum level, the expectation of a small and variable average should 
 - [PBL improves skill scores in Chinese physical diagnostics education compared with traditional teaching (SMD = 1.46)](../claims/pbl-skill-scores-chinese-physical-diagnostics-meta-analysis.md) [+W]
 - [PBL advantage on knowledge scores holds in the five-year school-system subgroup (SMD = 0.90)](../claims/pbl-knowledge-five-year-system-subgroup.md) [~W]
 - [PBL advantage on skill scores holds in the five-year school-system subgroup (SMD = 1.08)](../claims/pbl-skill-five-year-system-subgroup.md) [+W]
-- [Combining PBL with LBL does not produce superior teaching effectiveness compared with exclusive PBL application](../claims/pbl-lbl-combination-not-superior-to-exclusive-pbl.md) [~W]
+- [Combining PBL with lectures has not been shown to work better than PBL alone for medical and nursing students](../claims/pbl-lbl-combination-not-superior-to-exclusive-pbl.md) [~W]
 - [Virtual problem-based learning was equally as effective as text-based PBL for enhancing student learning and learning environment](../claims/vpbl-equally-effective-as-text-based-pbl.md) [~W]
 - [The PBL advantage over the conventional method held for modules with more adjectives but not for the noun-heavy modules 3 and 5 on recall](../claims/pbl-recall-advantage-moderated-by-word-class.md) [~W]
 - [Both the VM-enriched ePBL group and the traditional PBL group showed statistically significant achievement gains from pre-test to post-test](../claims/both-pbl-groups-significant-achievement-gains.md) [+W]

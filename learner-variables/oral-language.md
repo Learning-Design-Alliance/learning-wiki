@@ -13,7 +13,7 @@ generated:
 # Oral Language
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 270 claims (175 show a difference, 50 mixed, 45 no difference) · 189 studies (98 causal, 32 associational, 30 review, 24 quant-synthesis, 3 theoretical, 2 design), `q1`–`q4` · 64 of 189 report an effect size · 264 claims rest on one study
+> **Evidence** · 270 claims (175 show a difference, 50 mixed, 45 no difference) · 193 studies (100 causal, 32 associational, 30 review, 26 quant-synthesis, 3 theoretical, 2 design), `q1`–`q4` · 67 of 193 report an effect size · 262 claims rest on one study
 
 ## Description
 Oral language covers the spoken side of language: understanding what is said, using vocabulary and grammar to express ideas, and organising sentences into a coherent account or story. The Learner Variability Navigator includes two factors here: narrative skills, the ability to tell and understand stories, and the broader language skills that support early mathematics as well as reading. Narrative skill is often assessed by asking a child to tell a story from a wordless picture book or sequencing cards and scoring its overall structure and its sentence-level detail; early literacy batteries assess related skills such as vocabulary and phonological awareness.

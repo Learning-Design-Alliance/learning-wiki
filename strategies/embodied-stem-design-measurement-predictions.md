@@ -17,7 +17,7 @@ sources:
 # Derive design principles, measurement recommendations, and testable predictions for embodied STEM instruction from the cognitive load account
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 4 studies (2 causal, 1 quant-synthesis, 1 review), `q2`–`q4` · 0 of 4 report an effect size · 2 claims rest on one study
+> **Evidence** · 3 claims (3 for) · 9 studies (6 causal, 2 quant-synthesis, 1 review), `q2`–`q4` · 4 of 9 report an effect size
 
 ## Description
 The commentary positions its account as generative for research and design, stating: "This account yields concrete design principles, measurement recommendations, and testable predictions for embodied instruction in STEM." Designers and researchers should use embodied guidance fading to derive design principles, choose cognitive load measurements, and formulate testable predictions for embodied STEM instruction.

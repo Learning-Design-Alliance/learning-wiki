@@ -12,7 +12,7 @@ generated:
 # Developing a Critical Lens for Multimodal Analysis
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 6 claims (4 for, 1 mixed, 1 against) · 22 studies (13 causal, 4 quant-synthesis, 4 review, 1 theoretical), `q1`–`q4` · 5 of 22 report an effect size
+> **Evidence** · 6 claims (4 for, 1 mixed, 1 against) · 25 studies (14 causal, 5 quant-synthesis, 5 review, 1 theoretical), `q1`–`q4` · 5 of 25 report an effect size
 
 ## Description
 Students develop a critical lens for multimodal analysis by examining how different modes — image, written text, layout, color, sound — carry meaning individually and in combination. Instruction typically begins with simple media (e.g., a picture book) and structured discussion of how images and words convey, complement, or contradict each other's meanings, then expands across genres and media. The goal is to build a repertoire of exemplar structures that students can draw on in their own multimodal composition.

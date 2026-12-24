@@ -27,7 +27,7 @@ sources:
 # Standardized Test Fairness and Bias
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 83 claims (31 for, 47 mixed, 5 against) · 58 studies (21 associational, 17 causal, 9 review, 5 design, 4 theoretical, 1 quant-synthesis, 1 qualitative), `q1`–`q3` · 5 of 58 report an effect size · 82 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 review), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Conditional relationship
 
@@ -309,7 +309,7 @@ Whether standardized tests are biased against particular social class, racial, o
 # Position the same items in similar locations across different test booklets to avoid position-related DIF
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 associational), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 review), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 This test-assembly principle holds that when multiple booklets are formed from the same items, the items should occupy similar positions in each booklet. The article's DIF analysis of TEOG booklets found that items flagged as DIF were "generally positioned at considerably different places between booklets", and on this basis recommends that "the same items be positioned in similar locations in the different booklets" to avoid DIF resulting from item position effects.
@@ -346,7 +346,7 @@ This test-assembly principle holds that when multiple booklets are formed from t
 # Use multiple, culturally responsive assessment criteria rather than a single test cutoff to identify gifted students
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 3 claims (3 for) · 2 studies (1 review, 1 theoretical), `q2` · 0 of 2 report an effect size · 3 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 review), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 The brief advocates identifying gifted students from culturally and linguistically diverse groups through comprehensive, culturally responsive definitions and multiple assessment measures rather than intelligence or achievement tests alone, which "often ignore the strengths of students who are culturally diverse, are linguistically diverse, live in poverty, or are poor test takers." Castellano's multiple criteria include teacher observation, behavioral checklists, parent interviews, portfolios, dynamic and ethnographic assessment, and nonverbal intelligence tests.

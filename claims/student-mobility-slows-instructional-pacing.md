@@ -46,6 +46,6 @@ The agenda reports prior research (citing Kerbow) showing mobility harms schools
 
 ## Related Claims
 - [School closings, new school openings, CHA demolitions, and NCLB transfers each affected fewer than 1 percent of CPS students per year, though receiving schools saw summer in-mobility rise by almost 13 percentage points](policy-initiatives-small-system-level-effect.md) — related
-- [Teachers trained in mastery learning reported covering as much material as in prior years, contradicting the Robin Hood contention](mastery-learning-did-not-slow-pace-or-scope.md) — related
+- [Teachers trained in mastery learning reported covering as much material as in prior years, though other studies found mastery classes took longer or spent more days on tests](mastery-learning-did-not-slow-pace-or-scope.md) — related
 - [Elementary student mobility in CPS is predominantly a within-district phenomenon, with CPS-to-CPS transfers accounting for 50-60 percent of school-year transfers and two-thirds of summer transfers](elementary-mobility-within-district.md) — related
 - [Students value knowing class routines and report that rushed pacing, especially in Advanced Placement courses, is a barrier to mastering content](students-report-routines-help-and-rushed-pacing-hurts.md) — related

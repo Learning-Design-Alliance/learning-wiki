@@ -65,7 +65,7 @@ Pajares reviews the empirical literature on academic self-efficacy, documenting 
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does a learner's belief that they can succeed at a task predict whether they start and persist, and which goals and feedback raise it?* This table gathers the studies behind this claim and the 21 narrower claims that bear on it: **21 distinct studies** (8 associational, 7 review, 4 causal, 2 theoretical), `q1`–`q3`, 0 of 21 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does a learner's belief that they can succeed at a task predict whether they start and persist, and which goals and feedback raise it?* This table gathers the studies behind this claim and the 21 narrower claims that bear on it: **22 distinct studies** (8 associational, 7 review, 5 causal, 2 theoretical), `q1`–`q3`, 0 of 22 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -90,6 +90,7 @@ Pajares reviews the empirical literature on academic self-efficacy, documenting 
 | [Zimmerman & Kitsantas 1999](https://doi.org/10.1037/0022-0663.91.2.241) | q3 · causal · r? | i? | [Process goals lead to better skill acquisition for novices than outcome goals.](process-goals-outperform-outcome-goals-for-novices.md) (supports) |
 | [Zimmerman 2000](https://doi.org/10.1016/b978-012109890-2/50031-7) | q3 · theoretical · r? | i? | [Process goals lead to better skill acquisition for novices than outcome goals.](process-goals-outperform-outcome-goals-for-novices.md) (supports) |
 | Schunk 1996 | q2 · review · r2 | i? | [Proximal goals and ability attributional feedback for early learning raise self-efficacy m](proximal-goals-feedback-peer-models-build-learning-efficacy.md) (supports); [Self-efficacy judgments correspond less well to behavior in learning settings than in perf](self-efficacy-accuracy-lower-in-learning-settings.md) (qualifies) |
+| Jain et al. 2007 | q3 · causal · r2 | i? | [Proximal goals and ability attributional feedback for early learning raise self-efficacy m](proximal-goals-feedback-peer-models-build-learning-efficacy.md) (supports) |
 <!-- synthesis:end -->
 
 ## Discussion

@@ -36,7 +36,7 @@ sources:
 # Communities of Practice
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 37 claims (26 for, 10 mixed, 1 against) · 34 studies (9 qualitative, 8 review, 6 causal, 3 quant-synthesis, 3 associational, 3 theoretical, 2 design), `q1`–`q4` · 2 of 34 report an effect size · 34 claims rest on one study
+> **Evidence** · 4 claims (4 for) · 2 studies (1 review, 1 qualitative), `q2` · 0 of 2 report an effect size · 4 claims rest on one study
 
 ## Conditional relationship
 
@@ -126,7 +126,7 @@ Re-read 2026-10-19 against the model above. The community-specific claims listed
 
 - [Prompting learners to self-explain improves understanding and problem solving on immediate tests by a moderate average amount, with little evidence yet on delayed or classroom gains.](../claims/self-explanation-improves-conceptual-understanding.md) [+S] — not settled: the text available could not confirm the entries (abstract). Individual learners prompted while studying (meta-analysis g = .55, immediate tests); supports asking members for reasoning (step 5) only by transport.
 - [Fading support promotes the transfer of responsibility from instructor to learner.](../claims/fading-support-promotes-transfer-of-responsibility.md) [~S] — not settled: the text available could not confirm the entries (abstract). Faded worked examples and a scaffolding review; the community analogue (facilitator handing over to members, step 2) is untested.
-- [A training-design argument, not tested by any study recorded here, holds that practising whole complex tasks improves transfer of complex skills](../claims/whole-task-performance-improves-transfer.md) [+M] — checked by the judge: all 1 entries pass (abstract). A design argument about training, not about communities.
+- [Courses built around whole tasks with the 4C/ID model raised performance on average in one meta-analysis, but no study recorded here isolates whole-task practice as the cause of better transfer](../claims/whole-task-performance-improves-transfer.md) [+M] — checked by the judge: all 1 entries pass (abstract). A design argument about training, not about communities.
 - [Contingent scaffolding improves learning more than fixed or absent support.](../claims/contingent-scaffolding-improves-learning.md) [+M] — not settled: the text available could not confirm the entries (abstract). One-to-one tutoring studies; bears on coaching newcomers responsively (step 4) by transport.
 - [Moderators of an online health practitioner community sought to encourage participation through personalized prompts, affirming language, a welcoming tone and a balanced frequency of encouragement](../claims/moderator-participation-encouragement-techniques.md) [+W] — attached 2026-11-05 from Stone Alicia et al. (2026), which proposed "Invest in competency-based moderator training emphasizing empathetic communication and collaborative techniques to structure effective virtual communities of practice".
 - [Teachers' participation and leadership in the professional community increased over time, shown in email volume, thread origination, and agenda setting](../claims/teacher-participation-leadership-increased.md) [+W] — attached 2026-11-17 from Ben Van Dusen et al. (2011), which proposed "Design professional development as communities where change emerges from teachers' own contexts rather than delivering external expertise".
@@ -250,7 +250,7 @@ Communities of practice support learning because people often learn complex work
 # Engage teachers in literacy events learner-to-learner to build trusting coaching relationships
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · no claims cited
+> **Evidence** · 4 claims (4 for) · 2 studies (1 review, 1 qualitative), `q2` · 0 of 2 report an effect size · 4 claims rest on one study
 
 ## Description
 The author argues that coaching relationships begin when coaches join teachers as fellow readers and writers rather than experts. Sharing literacy artifacts, discussing mentor texts, and reading texts from multiple perspectives let coaches find a teacher's zone of proximal development, since "When coaches change the discourse to strengths first, we support teachers to look at students from a lens of strengths." The article treats this as the foundation for all later coaching work.
@@ -293,7 +293,7 @@ The author argues that coaching relationships begin when coaches join teachers a
 # Design professional learning communities around situated teacher agency and practice, not attitude change
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 theoretical), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 4 claims (4 for) · 2 studies (1 review, 1 qualitative), `q2` · 0 of 2 report an effect size · 4 claims rest on one study
 
 ## Description
 The paper proposes a practice-based focus for PLCs: "professional learning in schools is situated in the context of educational practices," so designs must acknowledge the contextual, dynamic, and relational nature of teaching practices and prioritize teachers' agency and learning. This contrasts with conventional formulations that appeal to psychological notions like commitment and willingness, treating change as a shift in teachers' attitudes toward organizational goals.
@@ -333,7 +333,7 @@ The paper proposes a practice-based focus for PLCs: "professional learning in sc
 # Mediating artifacts in mathematics PLC are selected according to the PLC's object
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 review), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 4 claims (4 for) · 2 studies (1 review, 1 qualitative), `q2` · 0 of 2 report an effect size · 4 claims rest on one study
 
 ## Description
 Across the reviewed studies, PLC used infrastructural frameworks (most commonly lesson studies and video clubs) plus operative-level artifacts such as video clips, classroom data, and mathematical problems. The review found "the artifacts used were selected depending on the object": artifacts for collaboration norms create safety, trust and participation; artifacts for understanding highlight mathematical concepts and strategies; artifacts for repertoire highlight aspects of mathematics teaching such as lesson plans, observations and student data. The same artifact type, e.g. video clips, can serve different objects depending on its content.

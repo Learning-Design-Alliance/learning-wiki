@@ -27,7 +27,7 @@ sources:
 # Rhetorical Skill Development
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 19 claims (15 for, 4 mixed) · 24 studies (8 causal, 6 quant-synthesis, 5 theoretical, 3 review, 1 associational, 1 qualitative), `q1`–`q4` · 6 of 24 report an effect size · 14 claims rest on one study
+> **Evidence** · 19 claims (15 for, 4 mixed) · 31 studies (13 causal, 8 quant-synthesis, 5 theoretical, 3 review, 1 associational, 1 qualitative), `q1`–`q4` · 9 of 31 report an effect size · 11 claims rest on one study
 
 ## Conditional relationship
 

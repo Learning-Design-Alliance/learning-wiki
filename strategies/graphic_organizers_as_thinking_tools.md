@@ -13,7 +13,7 @@ generated:
 # Graphic Organizers as Thinking Tools
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 9 claims (8 for, 1 mixed) · 29 studies (14 causal, 7 quant-synthesis, 6 review, 1 associational, 1 theoretical), `q1`–`q4` · 10 of 29 report an effect size
+> **Evidence** · 5 claims (4 for, 1 mixed) · 14 studies (6 causal, 3 quant-synthesis, 3 review, 1 associational, 1 theoretical), `q1`–`q4` · 2 of 14 report an effect size · 1 claim rests on one study
 
 ## Description
 Students interact with content by organizing chunks of it into graphic organizers — concept maps, matrices, Venn diagrams, flowcharts, hierarchical taxonomies — in groups, pairs, or individually, then comparing their results. The organizer is not a handout to fill in passively; it is a thinking tool that forces learners to select, relate, and structure ideas, making their mental models visible and discussable. Comparing organizers across learners surfaces alternative interpretations and drives productive discussion about similarities and differences in the content.

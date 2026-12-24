@@ -5,11 +5,10 @@ description: Cooperative learning with Think-Pair-Share and RoundTable was follo
 id: tps-roundtable-cooperative-learning-critical-thinking-gains
 status: review
 generated:
-  by: "process:wiki-ingest"
-  at: 2026-10-16
+  by: claude/unspecified
+  at: 2026-12-24
 evidence_strength: moderate
-newest_evidence: 2022
-source_checked: 2026-12-05
+newest_evidence: 2026
 sources:
   - id: silva-2022
     resource: "https://doi.org/10.26822/iejee.2022.274"
@@ -19,17 +18,37 @@ sources:
     i: 3
     kind: causal
     rigour: 2
+  - id: aslan-2026
+    resource: "https://doi.org/10.14812/cuefd.1736673"
+    title: "Aslan, S. (2026). Enhancing Science Motivation, Critical Thinking, and Academic Achievement: The Impact of Cooperative Learning-Based STEM Activities on Primary School Students. *Cukurova University Faculty of Education Journal, 55*(1), 467–517. [https://doi.org/10.14812/cuefd.1736673](https://doi.org/10.14812/cuefd.1736673)"
+    author: Aslan, S.
+    q: 2
+    i: 2
+    n: 71 fourth graders
+    kind: causal
+    rigour: 2
+  - id: kaddoura-2013
+    resource: "https://eric.ed.gov/?id=EJ1061947"
+    title: "Kaddoura, M. (2013). Think Pair Share: A Teaching Learning Strategy to Enhance Students' Critical Thinking. *Educational Research Quarterly, 36*(4). https://eric.ed.gov/?id=EJ1061947 [https://eric.ed.gov/?id=EJ1061947](https://eric.ed.gov/?id=EJ1061947)"
+    author: Kaddoura, M.
+    q: 2
+    i: "?"
+    n: 91 nursing students
+    kind: causal
+    rigour: 2
 ---
 
 # Cooperative learning with Think-Pair-Share and RoundTable was followed by larger critical thinking gains than traditional teaching in 4th graders, in a two-class quasi-experiment
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q2` · `i3` large
-> **Currency** · newest study 2022 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Evidence** · 3 studies · 3 causal `r2` · `q2` · `i2`–`i3`
+> **Currency** · newest study 2026 · 1 of 3 entries checked against their sources (automated) · not reviewed by a person
 > **Design limits** · Silva 2022: groups were assigned but students were analysed as independent (read from the study by two models, 2026-10-25)
 
 ## Subclaims
 `q2 i3` Over four months, the cooperative learning group showed a significant pretest-to-posttest gain in total CTTBE critical thinking score (+7.60 points) while the control group's small gain (+0.62) was not significant; the difference in gains was large (d = 1.36), though no significance test of the between-group difference is reported. [→ Silva 2022](#silva-2022)
+`q2 i2` In fourth-grade science, a class doing STEM activities in cooperative groups ended with higher critical thinking scores than a class taught with the 5E model, though both improved. [→ Aslan 2026](#aslan-2026)
+`q2 i?` In two sections of a nursing course, critical thinking scores rose more in the section that used Think-Pair-Share. [→ Kaddoura 2013](#kaddoura-2013)
 
 ## Evidence
 
@@ -43,10 +62,31 @@ Quasi-experimental pretest-posttest study of two 4th-grade classes (experimental
 
 > "the experimental group had a significant gain in the CTTBE posttest score compared to the pretest score, while the control group had no significant gain. The observed effect size is large (d = 1.36)."
 
+### Aslan 2026
+
+Aslan, S. (2026). Enhancing Science Motivation, Critical Thinking, and Academic Achievement: The Impact of Cooperative Learning-Based STEM Activities on Primary School Students. *Cukurova University Faculty of Education Journal, 55*(1), 467–517. [https://doi.org/10.14812/cuefd.1736673](https://doi.org/10.14812/cuefd.1736673)
+
+`q2 · quasi-experiment, two intact classes` · `i2 · medium effect, η² = .09` · `n=71 fourth graders` · `causal · r2`
+
+Two fourth-grade classes in different Turkish schools learned science for seven weeks, one with STEM activities in cooperative groups (37 pupils) and one with the 5E inquiry model (34 pupils). On a 25-question critical thinking test the cooperative class rose from 10.85 to 14.91 and the comparison class from 9.91 to 12.85, a reliable difference after the lessons (F = 7.28, η² = .09). Both classes improved. The cooperative lessons were combined with STEM activities and did not use Think-Pair-Share or RoundTable, and the comparison was not traditional teaching, so the study tests a neighbouring question.
+
+> "STEM activities enriched with cooperative learning components had a significantly greater impact compared to the 5E instructional model"
+
+### Kaddoura 2013
+
+Kaddoura, M. (2013). Think Pair Share: A Teaching Learning Strategy to Enhance Students' Critical Thinking. *Educational Research Quarterly, 36*(4). https://eric.ed.gov/?id=EJ1061947 [https://eric.ed.gov/?id=EJ1061947](https://eric.ed.gov/?id=EJ1061947)
+
+`q2 · quasi-experiment, two class sections` · `i? · no effect size reported` · `n=91 nursing students` · `causal · r2`
+
+Two sections of a nursing course, 91 students in all, had the same instructor and content for 17 weeks; one section, chosen by a coin flip, also used Think-Pair-Share. Scores on a standardised critical thinking test for nurses rose by 42.9 points with Think-Pair-Share and 12.43 without it, a reliable difference (t = 4.327, p < 0.001). The learners were young adults and not 4th graders, RoundTable was not used, and there was only one class per condition.
+
+> "The t test establishes that the difference in the score increase, 30.5, is significant (t = 4.327, df = 78, p < 0.001)."
+
 ## Discussion
 
 Critical thinking was measured with the researcher-built [CTTBE: Critical Thinking Test for Basic Education](../products/cttbe-critical-thinking-test-for-basic-education.md) (48 items, α = 0.72), so the gains are on an instrument without external norms.
 
+Two studies by other authors point the same way but test neighbouring questions. A Turkish fourth-grade study combined cooperative groups with STEM activities and compared them with inquiry lessons; a nursing study used Think-Pair-Share with young adults. All three have one class per condition, so a better class or teacher could explain any of the differences. The search for studies with no effect found none that could be used, and small studies with no effect are often not published.
 
 ## Related Claims
 - [Cooperative learning gains were large for observation and interpretation but small for analysis in 4th graders](cooperative-learning-skill-specific-ct-gains.md) — related
@@ -68,3 +108,4 @@ Critical thinking was measured with the researcher-built [CTTBE: Critical Thinki
 - [ACBL participants increased critical thinking test scores significantly more than controls over five-year follow-up](acbl-critical-thinking-gains.md) — related
 - [In the experimental group, critical thinking scores did not significantly change from posttest to follow-up](ctss-gains-sustained-at-follow-up.md) — related
 - [A fifth-grade class taught scientific thinking skills explicitly gained more than a class taught as usual mainly in questioning, with very small extra gains in hypothesis, experimentation and conclusions and none in observation](sct-gains-largest-questioning-hypothesis-conclusions.md) — related
+- [Nursing students taught with Think-Pair-Show gained significantly more critical thinking over a 17-week course than students taught without it](tps-greater-ct-gain-nursing-students.md) — the nursing study, Think-Pair-Share alone

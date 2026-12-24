@@ -31,7 +31,7 @@ sources:
 # Chunking
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 20 claims (14 for, 6 mixed) · 19 studies (8 causal, 5 review, 3 quant-synthesis, 1 qualitative, 1 design, 1 theoretical), `q1`–`q3` · 2 of 19 report an effect size · 16 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 1 claim rests on one study
 
 ## Conditional relationship
 

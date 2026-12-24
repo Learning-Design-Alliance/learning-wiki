@@ -25,7 +25,7 @@ sources:
 # Direct Instruction
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 58 claims (30 for, 24 mixed, 4 against) · 60 studies (27 causal, 14 quant-synthesis, 12 review, 5 theoretical, 1 associational, 1 qualitative), `q1`–`q4` · 16 of 60 report an effect size · 51 claims rest on one study
+> **Evidence** · 3 claims (3 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
 
 ## Description and scope
 
@@ -88,7 +88,7 @@ Ask for four facts when the brief omits them: **the learners' unaided attempt at
 | A second-language grammar target, simple or complex | State and model the rule explicitly whatever its complexity, then reuse it in later communicative tasks and check it on a delayed test with new items, because durability is not established | [Explicit grammar teaching outperforms implicit, for simple rules too](../claims/explicit-teaching-complex-rules-only-advantage.md) [+S]; [Instructed learners outperform others on simple rules](../claims/instructed-learners-outperform-others-simple-rules.md) [+M]; [Explicit teaching effective but not durable](../claims/explicit-teaching-effective-but-not-durable.md) [~M] |
 | Undergraduate lecture course, possibly large | Keep the explanation short and give a large share of class time to guided practice with checks (problems, questions, discussion); a light sprinkling of activity is not what narrowed gaps | [Active learning improves exam performance](../claims/active-learning-improves-exam-performance.md) [+S] |
 | Struggling early readers in a small-group intervention | Keep it explicit and practice-rich; a teacher able to adapt to diagnostic data can use a flexible programme, since a flexible and a fully scripted programme both beat typical practice. Script where teacher expertise is thin | [Flexible and scripted first-grade interventions both effective](../claims/flexible-and-scripted-first-grade-interventions-both-effective.md) [+M] (one experiment, reported in a review; no difference between the two programmes is reported) |
-| Learners may move on only after showing mastery | Add a mastery check before each new unit and plan for extra time; in self-paced college courses, watch completion | [Mastery learning improves outcomes](../claims/mastery-learning-improves-outcomes.md) [+M]; [Self-paced mastery reduces course completion](../claims/self-paced-mastery-programs-reduce-college-course-completion.md) [~M] |
+| Learners may move on only after showing mastery | Add a mastery check before each new unit and plan for extra time; in self-paced college courses, watch completion | [Mastery learning improves achievement on average, with larger effects on tests made for the course than on standardized tests](../claims/mastery-learning-improves-outcomes.md) [+M]; [Self-paced mastery reduces course completion](../claims/self-paced-mastery-programs-reduce-college-course-completion.md) [~M] |
 | The outcome is checked at the end of term, not the end of the lesson | Schedule later practice and a delayed check with new items; do not judge the lesson on the immediate check | [Instruction effect peaks then diminishes](../claims/instruction-positive-effect-peaks-then-diminishes.md) [~M] |
 | Many teachers will deliver the lesson from a script | Expect the responsive parts (prompting, adjusting support) to be delivered less faithfully than the scripted parts; train and observe those parts | [Lower adherence to scaffolding than to scripted components](../claims/scaffolding-lower-adherence-than-scripted-components.md) [~W] |
 | A school is adopting a scripted Direct Instruction programme | Budget for training and coaching; in Milwaukee, ratings rose at schools with a fully supported programme and not at the other Direct Instruction schools, though support was not randomly assigned | [Direct Instruction gains depend on implementation support](../claims/direct-instruction-gains-depend-on-implementation-support.md) [~M] |
@@ -175,8 +175,8 @@ This pattern is scoped to structured targets with a definable correct performanc
 - **Not settled:** none of the syntheses' abstracts prints an effect size, so how large the advantage is is not recorded; durability rests on one study.
 
 ### Advance on a fixed schedule, or on demonstrated mastery?
-- **Default:** check for mastery before moving on. In 108 controlled evaluations, mastery learning improved examination performance in college, high school and upper elementary, apparently more for weaker students — [Mastery Learning Improves Outcomes](../claims/mastery-learning-improves-outcomes.md) [+M]
-- **Changes when:** the course is self-paced in college → self-paced mastery programs often reduced completion rates, and mastery programs may increase time on instructional tasks — [Mastery Learning Improves Outcomes](../claims/mastery-learning-improves-outcomes.md) [~M]
+- **Default:** check for mastery before moving on. In 108 controlled evaluations, mastery learning improved examination performance in college, high school and upper elementary, apparently more for weaker students — [Mastery learning improves achievement on average, with larger effects on tests made for the course than on standardized tests](../claims/mastery-learning-improves-outcomes.md) [+M]
+- **Changes when:** the course is self-paced in college → self-paced mastery programs often reduced completion rates, and mastery programs may increase time on instructional tasks — [Mastery learning improves achievement on average, with larger effects on tests made for the course than on standardized tests](../claims/mastery-learning-improves-outcomes.md) [~M]
 - **Tested with:** one meta-analysis ([Kulik et al. 1990](https://doi.org/10.3102/00346543060002265)), read from its abstract.
 - **Not settled:** no pooled effect size is recorded. The Stockard meta-analysis reports that Direct Instruction effects grew with more program exposure — [Engelmann's Direct Instruction curricula improve academic outcomes across reading, mathematics, language and spelling](../claims/direct-instruction-improves-outcomes.md) [+M] — but gives no dose that a lesson designer could use.
 
@@ -274,7 +274,7 @@ Direct instruction is the short-form canonical pattern for explicit explanation,
 - [Explicit L2 grammar instruction leads to larger learning effects than implicit instruction, as reported in the reviewed synthesis literature](../claims/explicit-l2-grammar-instruction-superior-to-implicit.md) [+S]
 - [Explicit grammar teaching outperforms implicit teaching; one review found the advantage only for complex rules, but a meta-analysis found it for simple rules too](../claims/explicit-teaching-complex-rules-only-advantage.md) [+S]
 - [In three intact EFL classes, the class taught the copular be explicitly outperformed the implicitly taught and untaught classes, but the advantage did not last](../claims/explicit-teaching-effective-but-not-durable.md) [~M]
-- [Mastery Learning Improves Outcomes](../claims/mastery-learning-improves-outcomes.md) [~M]
+- [Mastery learning improves achievement on average, with larger effects on tests made for the course than on standardized tests](../claims/mastery-learning-improves-outcomes.md) [~M]
 - [Teachers adhered less to scaffolding than to fully scripted curriculum components in two of three studies](../claims/scaffolding-lower-adherence-than-scripted-components.md) [~W]
 -->
 

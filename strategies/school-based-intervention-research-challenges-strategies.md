@@ -17,7 +17,7 @@ sources:
 # Plan school-based intervention research around recruitment, scheduling, dosage, and fidelity challenges
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 2 studies (1 causal, 1 qualitative), `q2` · 1 of 2 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 4 studies (2 causal, 1 associational, 1 qualitative), `q2` · 3 of 4 report an effect size · 1 claim rests on one study
 
 ## Description
 The article's discussion of challenges yields implementable guidance for classroom-based efficacy research: expect teacher preferences about random assignment and apprehension about control-group participation during recruitment; anticipate diverse middle-school intervention schedules and mid-year student movement that limit intervention time; add a dosage variable to control for differing completion times and absences; use audio recordings transcribed with software as evidence of implementation fidelity; and analyze control teachers' instructional approaches when their curricula differ, which becomes especially valuable when there are no discernable performance differences.
@@ -39,7 +39,7 @@ The article's discussion of challenges yields implementable guidance for classro
 ## Claims
 
 - [Fidelity of implementation of early language curricula varies widely across teachers and studies](../claims/wide-variability-foi-early-language-curricula.md) [+W]
-- [Personalized Learning Effects Vary With Fidelity](../claims/personalized-learning-effects-vary-with-fidelity.md) [+W]
+- [One evaluation suggests personalized learning works better where schools implement it more fully; another found no clear relationship](../claims/personalized-learning-effects-vary-with-fidelity.md) [+W]
 
 ## Related Strategies
 

@@ -50,7 +50,7 @@ sources:
 # Redundancy Principle
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 24 claims (8 for, 16 mixed) · 24 studies (9 causal, 7 review, 5 quant-synthesis, 3 theoretical), `q1`–`q4` · 8 of 24 report an effect size · 19 claims rest on one study
+> **Evidence** · 24 claims (8 for, 16 mixed) · 44 studies (26 causal, 7 quant-synthesis, 7 review, 3 theoretical, 1 associational), `q1`–`q4` · 18 of 44 report an effect size · 6 claims rest on one study
 
 ## Conditional relationship
 
@@ -154,7 +154,7 @@ Each question links a general claim that gathers the studies behind it (this pag
 - [Cognitive load effects including integration benefits may reverse for more experienced learners](../claims/expertise-reversal-split-attention-redundancy-review.md) [~M]: Ginns (2006) restating Kalyuga et al. (1998).
 - [Bimodal captioned input improved L2 listening skills](../claims/bimodal-captioned-input-improves-segmentation.md) [+W]: a pronunciation article reporting Charles & Trenkic (2015).
 - [Avoiding double load on the visual channel improves visual knowledge](../claims/voice-media-outperform-picture-text-overall.md) [+W]: picture plus text against picture plus audio; a modality comparison that bears on why text over a picture costs.
-- [Spoken text modality does not significantly differ from signaled written text modality, or from signaled written plus spoken text](../claims/spoken-versus-signaled-written-null.md) [~M]: Kutbay & Akpınar (2020); signalling the written text did not change written-plus-spoken results.
+- [In one middle-school quasi-experiment, spoken text did not differ reliably from signaled written text, or from signaled written plus spoken text, with either abstract or concrete animation](../claims/spoken-versus-signaled-written-null.md) [~M]: Kutbay & Akpınar (2020); signalling the written text did not change written-plus-spoken results.
 - [Presenting words as spoken narration rather than on-screen text alongside graphics improves learning](../claims/modality-effect-narration-over-text.md) [~M]: the modality neighbour.
 - [Redundancy effect on comprehension: TP and TO conditions outperformed the TPO condition in a mobile learning experiment](../claims/redundancy-effect-comprehension-mobile-learning.md) [+M] — attached 2026-10-29 from Liu et al. (2011), which proposed "Provide complementary rather than similar information when combining media in mobile learning environments"; tests this page's relationship.
 - [Narration with identical on-screen text lowered scores on logic-pattern construction tasks, and adding images offset the loss; recall scores did not differ significantly](../claims/modal-codal-redundancy-opposing-effects-construction-learning.md) [+W] — attached 2026-12-01 from Trypke et al. (2024), which proposed "Strategically combine modal and codal redundancy to optimize learning outcomes and cognitive load"; tests this page's relationship.

@@ -13,7 +13,7 @@ generated:
 # Inquiry and Research
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 8 claims (5 for, 2 mixed, 1 against) · 16 studies (6 review, 5 quant-synthesis, 2 causal, 1 associational, 1 design, 1 theoretical), `q2`–`q4` · 4 of 16 report an effect size · 4 claims rest on one study
+> **Evidence** · 8 claims (5 for, 2 mixed, 1 against) · 19 studies (6 quant-synthesis, 6 review, 4 causal, 1 associational, 1 design, 1 theoretical), `q2`–`q4` · 7 of 19 report an effect size · 3 claims rest on one study
 
 ## Description
 Inquiry and research place learners in the role of investigator: they pose or refine questions, gather and evaluate evidence, and build explanations from what they find. The element shifts the locus of knowledge construction from instructor to learner, with the instructor designing the question space, providing tools and [Scaffolding](scaffolding.md), and [Coaching](coaching.md) during the investigation.

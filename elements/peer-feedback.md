@@ -13,7 +13,7 @@ generated:
 # Peer Feedback
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 6 claims (6 for) · 5 studies (3 quant-synthesis, 2 causal), `q3`–`q4` · 3 of 5 report an effect size · 6 claims rest on one study
+> **Evidence** · 6 claims (6 for) · 10 studies (6 causal, 4 quant-synthesis), `q2`–`q4` · 4 of 10 report an effect size · 4 claims rest on one study
 
 ## Description
 Peer feedback is the element in which learners respond to one another's work with comments intended to improve revision or performance.

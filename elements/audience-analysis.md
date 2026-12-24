@@ -13,7 +13,7 @@ generated:
 # Audience Analysis
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 48 claims (24 for, 23 mixed, 1 against) · 57 studies (18 causal, 17 associational, 9 review, 5 theoretical, 3 quant-synthesis, 3 qualitative, 2 design), `q1`–`q4` · 5 of 57 report an effect size · 43 claims rest on one study
+> **Evidence** · 48 claims (24 for, 23 mixed, 1 against) · 60 studies (19 causal, 17 associational, 10 review, 5 theoretical, 4 quant-synthesis, 3 qualitative, 2 design), `q1`–`q4` · 6 of 60 report an effect size · 43 claims rest on one study
 
 ## Description
 Audience analysis (often called learner analysis) is the systematic investigation of who the learners are — their prior knowledge, skills, motivations, language proficiency, demographics, and learning context — conducted before designing instruction. It functions as the evidence base for decisions about sequencing, vocabulary, examples, pacing, and support, replacing designer assumptions with data about the actual audience.

@@ -13,7 +13,7 @@ generated:
 # Distributed Cognition
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 55 claims (30 for, 24 mixed, 1 against) · 50 studies (13 theoretical, 12 review, 11 causal, 7 qualitative, 4 design, 2 associational, 1 quant-synthesis), `q1`–`q4` · 6 of 50 report an effect size · 49 claims rest on one study
+> **Evidence** · 55 claims (30 for, 24 mixed, 1 against) · 54 studies (14 causal, 13 theoretical, 12 review, 7 qualitative, 4 design, 3 associational, 1 quant-synthesis), `q1`–`q4` · 8 of 54 report an effect size · 47 claims rest on one study
 
 ## Conditional relationship
 

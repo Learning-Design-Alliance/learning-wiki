@@ -72,7 +72,7 @@ Prior-knowledge check: the three conditions were statistically comparable at pre
 - [Students in all three conditions learned significantly from the CSCL environment, with significant pretest-to-posttest gains in each condition](all-conditions-learned-from-cscl-environment.md) — possibly the same claim (merge candidate)
 - [The Timeline condition's advantage was concentrated in time-related test items and disappeared in the long run](timeline-advantage-driven-by-time-related-items.md) — related
 - [Domain-specific knowledge gains from the learning session were large but comparable across the three experimental conditions](knowledge-gains-comparable-across-prompt-conditions.md) — related
-- [Revisions to visuals had no effect on post-lesson test scores, though prior knowledge predicted performance](revised-visuals-no-learning-effect.md) — related
+- [Revising the visuals in an algebra lesson on several design principles made no statistically significant difference to middle-school students’ post-lesson test scores, though prior knowledge predicted performance](revised-visuals-no-learning-effect.md) — related
 - [Every group of college freshmen learned significantly from each educational film as measured by pre-test to post-test gains](every-group-learned-significantly-from-each-film.md) — related
 - [All conditions achieved significant knowledge gains with no condition, gender, or interaction effects](knowledge-gains-identical-across-conditions.md) — related
 - [Across four versions of representational scripting, students' overall knowledge post-test scores did not exceed their pre-test scores](no-individual-learning-gains.md) — reports the opposite

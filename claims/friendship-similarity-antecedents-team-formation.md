@@ -45,4 +45,4 @@ The article's keyword list, as printed in the repository record, names "Group co
 
 
 ## Related Claims
-- [Heterogeneously grouped teams show more benefits than homogeneously formed teams](heterogeneous-teams-more-benefits-than-homogeneous.md) — related
+- [A review reports more benefits for heterogeneously than for homogeneously formed teams, but two controlled studies in college biology detected no overall difference in learning](heterogeneous-teams-more-benefits-than-homogeneous.md) — related

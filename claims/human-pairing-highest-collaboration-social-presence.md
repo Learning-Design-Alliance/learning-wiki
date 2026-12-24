@@ -5,11 +5,10 @@ description: "Students in human–human pairs reported more collaboration and so
 id: human-pairing-highest-collaboration-social-presence
 status: review
 generated:
-  by: "process:wiki-ingest"
-  at: 2026-10-15
+  by: claude/unspecified
+  at: 2026-12-24
 evidence_strength: moderate
-newest_evidence: 2025
-source_checked: 2026-12-10
+newest_evidence: 2026
 sources:
   - id: fan-2025
     resource: "https://doi.org/10.1186/s40594-025-00537-3"
@@ -17,6 +16,15 @@ sources:
     author: "Fan, G., Liu, D., Zhang, R., & Pan, L."
     q: 2
     i: 1
+    kind: causal
+    rigour: 2
+  - id: daryanto-et-al-2026
+    resource: "https://doi.org/10.1145/3772318.3791773"
+    title: "Daryanto, T., Ding, X., Ping, K., Wilhelm, L. T., Chen, Y., Brown, C., & Rho, E. H. (2026). Human-Human-AI Triadic Programming: Uncovering the Role of AI Agent and the Value of Human Partner in Collaborative Learning. *Proceedings of the 2026 CHI Conference on Human Factors in Computing Systems*, 1-21. [https://doi.org/10.1145/3772318.3791773](https://doi.org/10.1145/3772318.3791773)"
+    author: "Daryanto, T., Ding, X., Ping, K., Wilhelm, L. T., Chen, Y., Brown, C., & Rho, E. H."
+    q: 3
+    i: "?"
+    n: 20 computer science students in 10 pairs
     kind: causal
     rigour: 2
 ---
@@ -42,11 +50,23 @@ MANOVA on CLS and SPQ at T3 in the 234-student quasi-experiment showed a signifi
 
 > "Post hoc comparisons using the Tukey HSD test revealed that for CLS, the Human–Human Pair group scored significantly higher than both AI-Assisted groups (pGPT-3.5 = 0.031, pClaude 3 = 0.047), which in turn scored significantly higher than the Individual group (all ps < 0.001)."
 
+### Daryanto et al. 2026
+
+Daryanto, T., Ding, X., Ping, K., Wilhelm, L. T., Chen, Y., Brown, C., & Rho, E. H. (2026). Human-Human-AI Triadic Programming: Uncovering the Role of AI Agent and the Value of Human Partner in Collaborative Learning. *Proceedings of the 2026 CHI Conference on Human Factors in Computing Systems*, 1-21. [https://doi.org/10.1145/3772318.3791773](https://doi.org/10.1145/3772318.3791773)
+
+`q3 · within-subjects experiment, order counterbalanced` · `i? · no effect size reported` · `n=20 computer science students in 10 pairs` · `causal · r2`
+
+20 computer science students, in pairs who already knew each other, solved programming problems in three ways: two people sharing one AI helper, two people each with their own AI helper, and one person alone with an AI helper. Order was counterbalanced, and after each task they filled in the same two questionnaires as the original study. Ratings of collaborative learning (F(2, 37) = 7.31, p < .01) and social presence (F(2, 37) = 9.45, p < .001) were higher in both conditions with a human partner than with AI alone. Every condition included AI and there was no group of two people without it, so the study shows the value of adding a person, not that human pairs without AI rate highest.
+
+> "participants in both HHAI conditions reported significantly higher social presence"
+
 ## Discussion
 
+A second, much smaller experiment used the same questionnaires and also found that people felt more collaboration and social presence with a human partner than with AI alone. Its human pairs always had an AI helper, so it does not test the ranking of human pairs without AI. It suggests that the human partner matters, and that adding AI to a pair need not remove the benefit. Both studies rely on self-ratings straight after the work, and neither shows that a stronger sense of presence led to more learning.
 
 ## Related Claims
 - [AI-assisted pair programming significantly increased undergraduate intrinsic motivation compared to individual programming, with outcomes comparable to human–human pair programming](ai-assisted-pair-programming-increases-intrinsic-motivation.md) — related
 - [AI-assisted pair programming groups outperformed both individual and human–human pair groups on programming performance](ai-assisted-pair-programming-outperforms-on-performance.md) — related
 - [Perceived usefulness of the AI assistant significantly and partially mediated the relationship between AI-assisted programming and collaborative outcomes and performance](perceived-usefulness-mediation-ai-programming-outcomes.md) — related
 - [AI-assisted pair programming significantly reduced programming anxiety compared to individual programming](ai-assisted-pair-programming-reduces-programming-anxiety.md) — related
+- [Students on AI-inclusive teams showed lower participation, responsivity, and social impact in discourse than students on all-human teams](ai-presence-lowers-human-gca-relational-integration.md) — a study of teams in which adding AI went with less participation and social impact

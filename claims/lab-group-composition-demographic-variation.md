@@ -47,4 +47,4 @@ Qualitative analysis of strongly connected groups in sections 2 and 5 during wee
 ## Related Claims
 - [In an introductory physics laboratory course, participation and strongly connected group membership are strikingly similar across gender, major and year of study](lab-network-demographics-equal-participation.md) — related
 - [Participation in the PLC learning community is equitably distributed across gender and ethnicity](plc-participation-equitably-distributed.md) — related
-- [Heterogeneously grouped teams show more benefits than homogeneously formed teams](heterogeneous-teams-more-benefits-than-homogeneous.md) — related
+- [A review reports more benefits for heterogeneously than for homogeneously formed teams, but two controlled studies in college biology detected no overall difference in learning](heterogeneous-teams-more-benefits-than-homogeneous.md) — related

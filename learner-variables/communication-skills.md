@@ -13,7 +13,7 @@ generated:
 # Communication Skills
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 243 claims (166 show a difference, 46 mixed, 31 no difference) · 192 studies (81 causal, 33 review, 26 associational, 20 quant-synthesis, 15 design, 10 qualitative, 7 theoretical), `q1`–`q4` · 34 of 192 report an effect size · 239 claims rest on one study
+> **Evidence** · 243 claims (166 show a difference, 46 mixed, 31 no difference) · 198 studies (84 causal, 32 review, 26 associational, 24 quant-synthesis, 15 design, 10 qualitative, 7 theoretical), `q1`–`q4` · 37 of 198 report an effect size · 237 claims rest on one study
 
 ## Description
 Communication is expressing one's thoughts, ideas and emotions and understanding those of others. Language is its main medium (spoken and signed language, reading and writing, listening), but it also includes gesture, drawing, numbers and technology, and the use of more than one language. Using several modes, and mixing languages when a learner's vocabularies do not overlap, is described as extending thinking and making ideas easier for others to engage with. It is measured through vocabulary and language tests, self-assessments of oral competence, and, in mathematics, by coding the detail and soundness of students' spoken explanations and their participation in discussion.

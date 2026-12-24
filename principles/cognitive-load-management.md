@@ -39,7 +39,7 @@ sources:
 # Cognitive Load Management
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 114 claims (54 for, 57 mixed, 3 against) · 96 studies (46 causal, 21 review, 10 quant-synthesis, 10 theoretical, 6 design, 2 associational, 1 qualitative), `q1`–`q4` · 27 of 96 report an effect size · 104 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 3 studies (2 review, 1 causal), `q2`–`q3` · 0 of 3 report an effect size
 
 ## Conditional relationship
 
@@ -275,7 +275,7 @@ Cognitive load management matters when instruction risks overwhelming working me
 # Apply instructional design principles with attention to learners' prior knowledge, since effects on cognition depend on proficiency level
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 6 claims (5 for, 1 mixed) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 6 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 3 studies (2 review, 1 causal), `q2`–`q3` · 0 of 3 report an effect size
 
 ## Description
 The article concludes that although many instructional design principles are framed as "one size fits all," their effects on student cognition may depend on students' level of prior knowledge. Revisions based on signaling, contiguity, and coherence principles reduced cognitive load and processing for low prior knowledge students but increased them for middle prior knowledge students. Curriculum developers should therefore consider prior knowledge when applying such principles, and the authors caution it "may be premature to apply these principles to curriculum development on a large scale."
@@ -319,7 +319,7 @@ The article concludes that although many instructional design principles are fra
 # Teachers should determine a topic's element interactivity level and develop an instructional design appropriate to it
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 5 claims (4 for, 1 mixed) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 5 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 3 studies (2 review, 1 causal), `q2`–`q3` · 0 of 3 report an effect size
 
 ## Description
 The article concludes that "Teachers are responsible for determining a topic's level of element interactivity and developing an appropriate instructional design." Because complexity within CLT arises from element interactivity, teachers should first classify the topics they teach (e.g. with expert judgement into low, high, very high) and then design instruction — such as CLT-based materials — that manages working memory load accordingly. The study's evidence that scores, mental effort and study time track interactivity level grounds this recommendation.
@@ -362,7 +362,7 @@ The article concludes that "Teachers are responsible for determining a topic's l
 # For child beginner language learners, keep task complexity low or moderate so attention remains available for noticing recasts
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 2 claims (1 for, 1 mixed) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 3 studies (2 review, 1 causal), `q2`–`q3` · 0 of 3 report an effect size
 
 ## Description
 The article recommends that when designing tasks for young foreign language beginners, cognitive demands should match learners' cognitive development level: "it is better to set a moderate or low task complexity level to allow the learners to have more attention available for the development of the target-like language." Otherwise learners become cognitively overloaded and have little attention left to notice recasts and process the target language.
@@ -400,7 +400,7 @@ The article recommends that when designing tasks for young foreign language begi
 # Teach older language learners at a measured pace, one new skill or concept at a time, with extra review and wait time
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 4 claims (2 for, 2 mixed) · 3 studies (2 review, 1 design), `q1`–`q2` · 0 of 3 report an effect size · 4 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 3 studies (2 review, 1 causal), `q2`–`q3` · 0 of 3 report an effect size
 
 ## Description
 Because older adults tend to process information more slowly and may have declining working memory, the author delivers instruction in careful stages, provides more repetition and review than a typical ESL class, and lets students demonstrate comprehension (yes/no, "or", and "show me" tasks) before producing new language from memory. She reports that "A few extra seconds of "wait time" can make a big difference in students' willingness to take risks, their ability to produce responses, and to develop confidence in speaking English." She also found combining several new concepts in one activity caused lessons to fail to connect.
@@ -450,7 +450,7 @@ Because older adults tend to process information more slowly and may have declin
 # Manage the three load types: reduce extraneous load, optimize intrinsic load, and increase germane load
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 1 claim (1 for) · 2 studies (2 quant-synthesis), `q4` · 1 of 2 report an effect size
+> **Evidence** · 1 claim (1 for) · 3 studies (2 review, 1 causal), `q2`–`q3` · 0 of 3 report an effect size
 
 ## Description
 The article states that instructional material is most effective when no load type overburdens working memory capacity, and that educators must manage the three loads differentially. It attributes to Van Merrienboer and Sweller the directive that "Educators must seek to reduce extraneous load, optimize intrinsic load, and increase germane load". Reducing extraneous load frees working-memory capacity that can then be allocated to germane processing, supporting schema construction in long-term memory.

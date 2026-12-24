@@ -13,7 +13,7 @@ generated:
 # Learning Tasks
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 8 claims (6 for, 2 mixed) · 21 studies (8 causal, 5 review, 4 quant-synthesis, 2 qualitative, 2 theoretical), `q1`–`q4` · 3 of 21 report an effect size · 2 claims rest on one study
+> **Evidence** · 8 claims (6 for, 2 mixed) · 25 studies (9 causal, 6 quant-synthesis, 6 review, 2 qualitative, 2 theoretical), `q1`–`q4` · 5 of 25 report an effect size · 1 claim rests on one study
 
 ## Description
 A learning task is the integrated unit of work around which instruction is organized: a problem to solve, a case to analyze, a project to complete, or a performance to produce. Rather than decomposing content into isolated topics presented before application, task-centered design places learners in a meaningful, whole task from the start, with supporting information and part-task practice organized around it Merrill's first principles identify task-centeredness as the core condition for effective instruction..
@@ -57,7 +57,7 @@ Learning tasks drive learning because they force learners to *use* knowledge rat
 - [Major student-driven creative projects are widely used in complex systems coursework and were reported as successful and popular with students](../claims/student-led-creative-projects-widespread-successful.md) [~W] — attached 2026-11-18 from Joseph T. Lizier et al. (2018), which proposed "Staged student-driven major project assessment in complex systems coursework".
 
 ## The evidence by question
-- *Does organising training around whole tasks (4C/ID) produce better learning and transfer than lectures or part- and topic-centred instruction?* [A training-design argument, not tested by any study recorded here, holds that practising whole complex tasks improves transfer of complex skills](../claims/whole-task-performance-improves-transfer.md) [+W]
+- *Does organising training around whole tasks (4C/ID) produce better learning and transfer than lectures or part- and topic-centred instruction?* [Courses built around whole tasks with the 4C/ID model raised performance on average in one meta-analysis, but no study recorded here isolates whole-task practice as the cause of better transfer](../claims/whole-task-performance-improves-transfer.md) [+W]
 - *How much guidance do novices need inside a problem-centred design?* [Minimal guidance is less effective for novices than explicit instruction](../claims/minimal-guidance-less-effective-for-novices.md) [+S]
 
 ## Related Elements

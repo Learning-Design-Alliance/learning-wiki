@@ -26,7 +26,7 @@ sources:
 # Dual Coding
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 41 claims (20 for, 14 mixed, 7 against) · 50 studies (21 causal, 15 review, 10 quant-synthesis, 2 qualitative, 1 associational, 1 theoretical), `q1`–`q4` · 16 of 50 report an effect size · 32 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 7 studies (2 causal, 2 quant-synthesis, 2 review, 1 associational), `q2`–`q4` · 1 of 7 report an effect size
 
 ## Conditional relationship
 
@@ -126,7 +126,7 @@ Claims the earlier page cited or that bear on this page but have not been used i
 
 - [In a study of faculty and student perspectives on gateway math, multiple representations and explanations were seen as aiding understanding, but faculty lack time to source or develop them](../claims/multiple-representations-aid-understanding-faculty-time.md) [+W] — read 2026-10-19: faculty and students' views in a WestEd report on gateway mathematics courses, with no comparison of representations; it echoes the time constraint in the third fact above and does not change the model.
 - [Chunking reduces working memory load by grouping information into fewer, more meaningful units.](../claims/chunking-reduces-working-memory-load.md) [~S] — cited by the earlier page for the idea that a visual reduces the burden of inferring structure. It is about working-memory capacity and chunking, with no visual condition, so it does not test dual coding; its sources are reviews and one experiment, read from abstracts.
-- [In one 37-student classroom experiment, learning scores differ across media combinations in the direction Dual Coding Theory predicts](../claims/media-combinations-affect-recall-and-retention.md) [+W] — one in-class conference experiment (n=37) reporting mean learning scores in the direction dual coding theory predicts, with no significance test or effect size.
+- [Learners score higher when words come with pictures than with words alone, as Dual Coding Theory predicts, though one experiment found no gain for older adults](../claims/media-combinations-affect-recall-and-retention.md) [+W] — one in-class conference experiment (n=37) reporting mean learning scores in the direction dual coding theory predicts, with no significance test or effect size.
 - [A practice article reports that the studies it cites found better post-test outcomes from words with relevant pictures than from words alone, especially with spoken words](../claims/multimedia-principle-words-and-pictures-outcomes.md) [+W] — a practice-to-theory article reporting others' findings second-hand, no effect sizes; it belongs with [Multimedia Learning](multimedia-learning.md).
 - [Drawing support that facilitates integration significantly increases comprehension, while support not expected to facilitate integration does not](../claims/integration-facilitation-significant-moderator.md) [+W] — attached 2026-10-21 from Detlev Leutner · Johanna Biele (2025), which proposed "Design drawing support to facilitate integration of verbal and pictorial models, not merely to reduce load or increase generative activity".
 - [In Experiment 2, labeled illustrations raised explanative recall above both control groups, and labels alone beat pictures alone](../claims/labeled-illustrations-versus-labels-or-pictures-recall-exp2.md) [+W] — attached 2026-12-12 from Mayer (1989), which proposed "Add labeled systematic illustrations to explanative system text for learners who lack prior knowledge"; tests this page's relationship.

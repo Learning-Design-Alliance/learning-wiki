@@ -13,7 +13,7 @@ generated:
 # Authentic Audiences & Purposes
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 24 claims (19 for, 5 mixed) · 33 studies (10 causal, 6 quant-synthesis, 6 qualitative, 4 review, 4 theoretical, 3 design), `q1`–`q4` · 6 of 33 report an effect size · 17 claims rest on one study
+> **Evidence** · 24 claims (19 for, 5 mixed) · 41 studies (16 causal, 8 quant-synthesis, 6 qualitative, 4 review, 4 theoretical, 3 design), `q1`–`q4` · 10 of 41 report an effect size · 13 claims rest on one study
 
 ## Conditional relationship
 
@@ -76,7 +76,7 @@ Each question below links a general claim that gathers the studies behind it int
 <!-- Restored 2026-10-02: claims this page cited before the 2026-10-02 rewrite that are not used as core evidence above. Each marker keeps its old direction, capped by the claim's recorded evidence (strength_cap); each label says how far the claim's own entries have been checked against their sources by check_load_bearing.py. None has been re-read for the conditional model above, so treat them as candidates for it, not as part of it. -->
 Claims this page cited before it was rewritten as a conditional model. They are evidence about neighbouring relationships (whole tasks, goals, scaffolding), but none has yet been re-read against the model above; each says how far its own sources have been checked.
 
-- [A training-design argument, not tested by any study recorded here, holds that practising whole complex tasks improves transfer of complex skills](../claims/whole-task-performance-improves-transfer.md) [+M] — checked by the judge: all 1 entries pass (abstract)
+- [Courses built around whole tasks with the 4C/ID model raised performance on average in one meta-analysis, but no study recorded here isolates whole-task practice as the cause of better transfer](../claims/whole-task-performance-improves-transfer.md) [+M] — checked by the judge: all 1 entries pass (abstract)
 - [Specific, difficult goals lead to higher performance than easy or vague "do your best" goals.](../claims/specific-difficult-goals-lead-to-higher-performance.md) [+M] — not yet checked against its sources
 - [Process goals lead to better skill acquisition for novices than outcome goals.](../claims/process-goals-outperform-outcome-goals-for-novices.md) [+M] — not settled: the text available could not confirm the entries (abstract)
 - [Contingent scaffolding improves learning more than fixed or absent support.](../claims/contingent-scaffolding-improves-learning.md) [+M] — not settled: the text available could not confirm the entries (abstract)

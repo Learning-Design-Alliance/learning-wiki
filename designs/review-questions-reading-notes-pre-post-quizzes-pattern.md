@@ -17,7 +17,7 @@ sources:
 # Flipped-course design embedding identical review questions across reading notes, pre-quizzes, and post-quizzes
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 5 claims (4 for, 1 mixed) · 4 studies (2 causal, 1 review, 1 design), `q1`–`q2` · 1 of 4 report an effect size · 5 claims rest on one study
+> **Evidence** · 5 claims (4 for, 1 mixed) · 7 studies (5 causal, 1 review, 1 design), `q2`–`q3` · 2 of 7 report an effect size · 4 claims rest on one study
 
 ## Description
 This course-level design delivers repeated review identically to all students through three channels: "open-ended review questions in the reading notes, 2) true-false questions in pre-quizzes, and 3) multiple-choice questions in post-quizzes." Pre-quizzes contained 6-12 true/false items to encourage class preparation; post-quizzes contained 6-12 multiple-choice items completed within 24 hours after each lecture. Review questions spanned difficulty from basic knowledge to higher-level application, and in fall 2020 the design was scaled up with additional review questions and longer post-quizzes.

@@ -15,7 +15,7 @@ grain_size: unit
 # Learning-for-Use (LfU) Model
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 17 claims (8 for, 9 mixed) · 27 studies (7 causal, 7 quant-synthesis, 6 review, 3 theoretical, 2 associational, 1 qualitative, 1 design), `q1`–`q4` · 6 of 27 report an effect size · 12 claims rest on one study
+> **Evidence** · 17 claims (8 for, 9 mixed) · 41 studies (18 causal, 10 quant-synthesis, 6 review, 3 theoretical, 2 associational, 1 qualitative, 1 design), `q1`–`q4` · 16 of 41 report an effect size · 6 claims rest on one study
 
 ## Description and scope
 
@@ -207,7 +207,7 @@ LfU is especially useful when designers want inquiry to remain conceptually grou
 
 ### Claims
 #### Supporting
-- [A training-design argument, not tested by any study recorded here, holds that practising whole complex tasks improves transfer of complex skills](../claims/whole-task-performance-improves-transfer.md) [+M]
+- [Courses built around whole tasks with the 4C/ID model raised performance on average in one meta-analysis, but no study recorded here isolates whole-task practice as the cause of better transfer](../claims/whole-task-performance-improves-transfer.md) [+M]
 - [Contingent scaffolding improves learning more than fixed or absent support.](../claims/contingent-scaffolding-improves-learning.md) [~M]
 - [Prompting learners to self-explain improves understanding and problem solving on immediate tests by a moderate average amount, with little evidence yet on delayed or classroom gains.](../claims/self-explanation-improves-conceptual-understanding.md) [~S]
 #### Contradicting

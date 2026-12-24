@@ -52,8 +52,7 @@ Replication of Experiment 3's materials and procedure with more experienced appr
 - [Isolated-interacting elements instruction yielded higher instructional efficiency for novices (Experiment 1)](exp1-instructional-efficiency-advantage.md) — related
 - [Novices in the isolated-interacting elements condition rated mental load lower across both phases (Experiment 1)](exp1-reduced-mental-load-novices.md) — related
 - [With conceptual material, the isolated-interacting elements condition was superior only at phase 2 for novices (Experiment 3)](exp3-conceptual-material-phase2-superiority.md) — a narrower finding that bears on this claim
-- [Expertise reversal: cognitive load effects for novices decrease, disappear, and can reverse as expertise increases](expertise-reversal-effect-compound.md) — a broader claim this one bears on
-- [Instructional guidance that helps novices can become redundant or counterproductive as expertise grows.](expertise-reversal-effect.md) — a broader claim this one bears on
+- [Expertise reversal: cognitive load effects for novices decrease, disappear, and can reverse as expertise increases](expertise-reversal-effect.md) — a broader claim this one bears on
 - [Reviews report that the split-attention benefit for novices reverses into a redundancy effect for more experienced learners: Kalyuga et al. (2003) cite Kalyuga et al. (1998) and Yeung et al. (1998), and Ginns (2006) cites Kalyuga et al. (1998)](expertise-reversal-split-attention-redundancy-review.md) — related
 - [The review reports that the isolated-elements mixed instructional method benefits novices but the benefit disappears for experienced learners, and that the imagination effect reverses with expertise](expertise-reversal-isolated-elements-and-imagination-review.md) — related
 - [Segmentation Benefits Shrink With Expertise](segmentation-benefits-shrink-with-expertise.md) — related

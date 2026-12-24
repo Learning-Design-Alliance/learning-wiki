@@ -27,7 +27,7 @@ sources:
 # Multimedia Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 142 claims (66 for, 72 mixed, 4 against) · 112 studies (66 causal, 18 review, 15 quant-synthesis, 5 associational, 5 theoretical, 2 design, 1 qualitative), `q1`–`q4` · 33 of 112 report an effect size · 132 claims rest on one study
+> **Evidence** · 12 claims (7 for, 5 mixed) · 7 studies (3 review, 2 associational, 1 causal, 1 design), `q2`–`q3` · 1 of 7 report an effect size · 12 claims rest on one study
 
 ## Conditional relationship
 
@@ -318,7 +318,7 @@ Multimedia learning is strongest when multiple representations clarify a concept
 # Incorporate relevant visual representations in lessons, but consider the resource demands of working with them
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 12 claims (7 for, 5 mixed) · 7 studies (3 review, 2 associational, 1 causal, 1 design), `q2`–`q3` · 1 of 7 report an effect size · 12 claims rest on one study
 
 ## Description
 The article concludes that relevant visual information such as diagrams in texts can improve learning, though not under all instructional conditions: "diagrams fostered students' application of the lesson content relative to text alone only if students read the lesson twice, and not if they answered questions while reading". Visual representations may be beneficial only if students have adequate resources available to process them, so teachers should consider the resource demands of working with visuals.

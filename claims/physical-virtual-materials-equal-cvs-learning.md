@@ -1,14 +1,14 @@
 ---
 type: claim
-title: Physical and virtual instructional materials are equally effective for teaching fourth- and fifth-graders to design unconfounded experiments when instructional method is controlled
-description: Physical and virtual instructional materials are equally effective for teaching fourth- and fifth-graders to design unconfounded experiments when instructional method is controlled
+title: "Fourth- and fifth-graders taught to design unconfounded experiments with physical or virtual materials did not differ reliably when the instruction was the same"
+description: "Fourth- and fifth-graders taught to design unconfounded experiments with physical or virtual materials did not differ reliably when the instruction was the same"
 id: physical-virtual-materials-equal-cvs-learning
 status: review
 generated:
-  by: "process:wiki-ingest"
-  at: 2026-10-18
+  by: claude/unspecified
+  at: 2026-12-24
 evidence_strength: moderate
-newest_evidence: 2003
+newest_evidence: 2026
 sources:
   - id: triona-2003
     resource: "https://doi.org/10.1207/s1532690xci2102_02"
@@ -26,17 +26,27 @@ sources:
     i: "?"
     kind: causal
     rigour: 2
+  - id: wu-zhang-2026
+    resource: "https://doi.org/10.1186/s40359-026-05568-1"
+    title: "Wu, H., & Zhang, Z. (2026). The impact of virtual experiments on students’ scientific inquiry skills: evidence from a three-level meta-analysis. *BMC Psychology, 14*(1), 1963. [https://doi.org/10.1186/s40359-026-05568-1](https://doi.org/10.1186/s40359-026-05568-1)"
+    author: "Wu, H., & Zhang, Z."
+    q: 3
+    i: 0
+    n: 21 studies, 3,931 students; 4 studies on designing controlled experiments
+    kind: quant-synthesis
+    rigour: 2
 ---
 
-# Physical and virtual instructional materials are equally effective for teaching fourth- and fifth-graders to design unconfounded experiments when instructional method is controlled
+# Fourth- and fifth-graders taught to design unconfounded experiments with physical or virtual materials did not differ reliably when the instruction was the same
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
-> **Currency** · newest study 2003 · not yet checked against its sources · not reviewed by a person
+> **Evidence** · 2 studies (3 entries) · 1 causal `r2`, 1 quant-synthesis `r2` · `q3` · `i0` negligible · n=21 studies, 3,931 students; 4 studies on designing controlled experiments
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Children taught CVS with virtual materials designed unconfounded experiments at the same rate as children taught with physical materials, with both improving from pretest to posttest. [→ Triona 2003](#triona-2003)
 `q3 i?` Children trained with virtual materials transferred CVS to physical ramp materials as well as children trained with physical materials throughout. [→ Triona 2003 (2)](#triona-2003-2)
+`q3 i0` Across four studies at several school levels, virtual and physical experiments did not differ reliably for learning to design controlled experiments, with a very wide margin of error. [→ Wu & Zhang 2026](#wu-zhang-2026)
 
 ## Evidence
 
@@ -60,8 +70,19 @@ In the transfer phase one week after training, all children worked with physical
 
 > "Moreover, children trained with virtual materials designed as many unconfounded experiments with the physical materials during the transfer phase as children who used physical materials for all phases."
 
+### Wu & Zhang 2026
+
+Wu, H., & Zhang, Z. (2026). The impact of virtual experiments on students’ scientific inquiry skills: evidence from a three-level meta-analysis. *BMC Psychology, 14*(1), 1963. [https://doi.org/10.1186/s40359-026-05568-1](https://doi.org/10.1186/s40359-026-05568-1)
+
+`q3 · meta-analysis` · `i0 · negligible and very imprecise for designing controlled experiments, g = 0.052` · `n=21 studies, 3,931 students; 4 studies on designing controlled experiments` · `quant-synthesis · r2`
+
+This meta-analysis pooled 21 studies, from primary school to university, that compared screen-based virtual experiments with physical ones. For designing controlled experiments, four studies gave a pooled difference close to zero, g = 0.052, 95% CI [-0.941, 1.045], p = 0.879. The interval is so wide that it cannot show the two are equal. Across all inquiry skills virtual experiments came out ahead, g = 0.454, 95% CI [0.081, 0.827], but results varied greatly between studies, and the primary school result was not significant (p = 0.386). It pools Triona and Klahr (2003), the study already on this page, in its overall estimate, so that estimate is not independent confirmation. That study was coded as overall inquiry skill and is not among the four results on designing controlled experiments.
+
+> "Numerically, the formulating testable hypotheses dimension had the largest effect size (Hedges’ g = 0.497), while the designing controlled experiments dimension had the smallest (Hedges’ g = 0.052)."
+
 ## Discussion
 
+The original experiment and the four pooled studies on experiment design agree in finding no reliable difference between physical and virtual materials. Neither establishes that the two are equal: the pooled interval runs from a large advantage for physical experiments to a large advantage for virtual ones. For inquiry skills in general the same meta-analysis favours virtual experiments, with results that vary widely between studies and an estimate that includes the original experiment.
 
 ## Related Claims
 - [Children's confidence in experimental conclusions increased after training and was higher for unconfounded than confounded experiments, with no training-condition differences](confidence-increases-unconfounded-experiments.md) — related
@@ -76,3 +97,6 @@ In the transfer phase one week after training, all children worked with physical
 - [Learning the CVS with self-generated, vicarious, combined, or no errors during PS-I does not differentially affect CVS posttest performance when controlling for prior knowledge](cvs-error-type-no-posttest-differences.md) — related
 - [Older elementary school children outperformed younger children in using the control of variables strategy.](cvs-use-increases-with-grade.md) — related
 - [Concept-only instruction produced the greatest procedural transfer in a laboratory equivalence study](concept-only-instruction-greatest-procedural-transfer.md) — related
+- [Virtual laboratories match physical laboratories on conceptual mastery, with domain-specific advantages and disadvantages](virtual-matches-physical-conceptual-mastery.md) — broader: conceptual knowledge instead of experiment design
+- [Empirical studies show online labs produce equal or greater content-knowledge gains than hands-on labs, with no meaningful difference in inquiry skills](online-labs-equal-or-greater-gains-brinson.md) — broader: online and hands-on laboratories, content knowledge and inquiry
+- [No statistically significant difference in posttest achievement between the real laboratory and virtual laboratory groups](vlabs-real-vs-virtual-null.md) — a null comparison of real and virtual laboratories on achievement

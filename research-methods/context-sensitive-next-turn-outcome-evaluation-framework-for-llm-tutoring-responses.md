@@ -12,7 +12,7 @@ generated:
 # Context-sensitive next-turn outcome evaluation framework for LLM tutoring responses
 
 > **Research Method** · [All research methods](index.md)
-> **Evidence** · 5 claims (5 for) · 4 studies (4 associational), `q2`–`q3` · 0 of 4 report an effect size · 5 claims rest on one study
+> **Evidence** · 5 claims (5 for) · 5 studies (5 associational), `q2`–`q3` · 0 of 5 report an effect size · 4 claims rest on one study
 
 ## Description
 The article proposes evaluating LLM tutoring responses relative to the student's help-seeking context rather than globally. It defines an effectiveness score as "𝐸𝑆=𝑃𝐶𝑅−𝑈𝐶𝑅", balancing productive continuation against unresolved continuation, and computes a per-context score range to locate where response style matters most. The framework treats student situation and state (confusion, cognitive load) as moderators of which response pattern works, supporting "context-aware evaluation and design of AI tutoring responses".

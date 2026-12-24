@@ -17,7 +17,7 @@ sources:
 # Use expanding-interval retrieval schedules for long-term retention
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 8 studies (4 quant-synthesis, 3 causal, 1 review), `q2`–`q4` · 3 of 8 report an effect size · 2 claims rest on one study
+> **Evidence** · 3 claims (3 for) · 10 studies (5 causal, 4 quant-synthesis, 1 review), `q2`–`q4` · 4 of 10 report an effect size · 1 claim rests on one study
 
 ## Description
 The reminding view implies that because reminding both enhances memory and retards forgetting, retrieval schedules with expanding intervals should support better long-term retention than constant-interval schedules. The authors state this implication appears to be true, citing Landauer and Bjork (1978), while noting recent research has questioned its generality.

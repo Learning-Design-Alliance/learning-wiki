@@ -13,7 +13,7 @@ generated:
 # Review
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 7 claims (4 for, 3 mixed) · 10 studies (3 quant-synthesis, 3 associational, 2 causal, 1 review, 1 theoretical), `q2`–`q4` · 2 of 10 report an effect size · 4 claims rest on one study
+> **Evidence** · 7 claims (4 for, 3 mixed) · 13 studies (4 causal, 4 quant-synthesis, 3 associational, 1 review, 1 theoretical), `q2`–`q4` · 3 of 13 report an effect size · 3 claims rest on one study
 
 ## Description
 Review places learners in the role of evaluator: they examine their own or peers' work against criteria before a final version is produced. The act of judging work — identifying strengths, diagnosing weaknesses, and articulating improvements — converts evaluation from an instructor-only function into a learning activity in its own right.

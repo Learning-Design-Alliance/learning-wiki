@@ -24,7 +24,7 @@ sources:
 # Procedural Information
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 10 claims (9 for, 1 mixed) · 12 studies (7 causal, 4 review, 1 theoretical), `q2`–`q3` · 0 of 12 report an effect size · 6 claims rest on one study
+> **Evidence** · 10 claims (9 for, 1 mixed) · 15 studies (10 causal, 4 review, 1 theoretical), `q2`–`q3` · 0 of 15 report an effect size · 4 claims rest on one study
 
 ## Description
 Procedural information provides step-by-step instructions — "how-to" guidance — that supports learners in performing the recurrent, algorithmic components of a task. In [Four-Component Instructional Design](../patterns/4cid-four-component-instructional-design.md) it is one of two forms of supportive information, presented *just in time* during task performance rather than up front, so that learners can act while consulting the steps rather than memorizing them first.

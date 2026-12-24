@@ -29,7 +29,7 @@ grain_size: unit
 # Problem-Based Learning
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 205 claims (100 for, 90 mixed, 15 against) · 121 studies (52 causal, 33 quant-synthesis, 12 review, 8 qualitative, 8 theoretical, 6 design, 2 associational), `q1`–`q4` · 32 of 121 report an effect size · 200 claims rest on one study
+> **Evidence** · 6 claims (4 for, 2 mixed) · 2 studies (1 qualitative, 1 design), `q2` · 0 of 2 report an effect size · 6 claims rest on one study
 
 ## Description and scope
 
@@ -113,7 +113,7 @@ Ask for four facts when the brief omits them: **can learners generate partial so
 - *Should learners attempt a problem before the idea is taught, and what must the teaching afterwards do?* [Productive Failure Improves Conceptual Learning](../claims/productive-failure-improves-conceptual-learning.md) [~S]
 - *Do learners need relevant prior knowledge before they discuss the problem?* [Elaboration interacts with relevant prior knowledge on immediate recall](../claims/elaboration-prior-knowledge-interaction-immediate-recall.md) [~M]
 - *Does PBL group work produce collaborative learning, or only divided work?* [About half of students' analysed texts showed co-regulation and co-construction](../claims/half-of-texts-showed-collaborative-learning.md) [~W]
-- *For which outcomes: basic knowledge, application and transfer, or professional skills?* [Problem-based learning shows null or negative effects on basic knowledge acquisition but positive effects on conceptual understanding and transfer relative to direct instruction](../claims/pbl-null-basic-knowledge-positive-transfer.md) [~M]; a meta-synthesis adds [skill development and student and teacher satisfaction](../claims/pbl-superior-skill-development-satisfaction.md) [+W]
+- *For which outcomes: basic knowledge, application and transfer, or professional skills?* [Problem-based learning tends to help students apply and explain knowledge more than lectures do, while its effect on basic knowledge ranges from none or negative to positive across studies](../claims/pbl-null-basic-knowledge-positive-transfer.md) [~M]; a meta-synthesis adds [skill development and student and teacher satisfaction](../claims/pbl-superior-skill-development-satisfaction.md) [+W]
 - *Where is the research on PBL thin?* [A review found considerable research on flexible knowledge, problem solving and self-directed learning, little on collaboration and motivation, and minimal outside medical and gifted education](../claims/pbl-evidence-uneven-across-goals.md) [~W]
 
 ## Phases and elements
@@ -278,7 +278,7 @@ This pattern is scoped to problem-centred units in which an explicit consolidati
 - [PBL yields higher course examination pass rates than LBL in introductory Chinese undergraduate medical courses](../claims/pbl-higher-pass-rates-chinese-medical-courses.md) [+W]
 - [PBL improves skill scores in Chinese physical diagnostics education compared with traditional teaching (SMD = 1.46)](../claims/pbl-skill-scores-chinese-physical-diagnostics-meta-analysis.md) [+W]
 - [PBL+LBL combination does not produce a significantly higher pass rate than LBL alone](../claims/pbl-lbl-combination-no-significant-pass-rate-gain.md) [-W]
-- [Combining PBL with LBL does not produce superior teaching effectiveness compared with exclusive PBL application](../claims/pbl-lbl-combination-not-superior-to-exclusive-pbl.md) [~W]
+- [Combining PBL with lectures has not been shown to work better than PBL alone for medical and nursing students](../claims/pbl-lbl-combination-not-superior-to-exclusive-pbl.md) [~W]
 - [Virtual problem-based learning was equally as effective as text-based PBL for enhancing student learning and learning environment](../claims/vpbl-equally-effective-as-text-based-pbl.md) [~W]
 - [Excellence rates exceeded lecture-based learning by more with PBL alone (RR = 2.02) than with PBL+LBL (RR = 1.57) in Chinese medical courses, but the difference was not significant](../claims/pbl-alone-higher-excellence-than-pbl-lbl-combination.md) [~W]
 - [The authors interpret the PBL group's better retention of later-module (harder) items as evidence that authentic learning environments aid difficult vocabulary](../claims/pbl-authentic-environment-difficult-words-interpretation.md) [+W]

@@ -77,7 +77,7 @@ The article reports that the meta-analysis by Macnamara et al. (2014), echoed by
 | [Joshua Wedlock & Christopher Binnie 2025](https://doi.org/10.55593/ej.29115a5) | q2 · theoretical · r3 | i? | this claim |
 | Ericsson 2005 | q2 · review · r2 | i? | [Amount of accumulated deliberate practice distinguishes more from less accomplished musici](deliberate-practice-hours-differentiate-musicians.md) (supports) |
 | [Williams 2017](https://doi.org/10.14786/flr.v5i3.267) | q2 · review · r2 | i? | [Deliberate practice research is largely correlational with large unexplained variability i](deliberate-practice-correlational-limits.md) (qualifies) |
-| Do 2024 | q2 · causal · r1 | i? | [Real estate students who chose a deliberate-practice review course passed a sample licensing exam more often than those who chose the usual lecture review (71% vs 50%)](deliberate-practice-raises-licensing-pass-rate.md) (supports) |
+| Do 2024 | q2 · causal · r1 | i? | [Real estate students who chose a deliberate-practice review course passed a sample licensi](deliberate-practice-raises-licensing-pass-rate.md) (supports) |
 <!-- synthesis:end -->
 
 ## Discussion

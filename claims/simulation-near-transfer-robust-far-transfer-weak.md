@@ -5,8 +5,8 @@ description: The review reports that simulation games support near transfer of k
 id: simulation-near-transfer-robust-far-transfer-weak
 status: review
 generated:
-  by: "process:wiki-ingest"
-  at: 2026-10-09
+  by: claude/unspecified
+  at: 2026-12-24
 evidence_strength: weak
 newest_evidence: 2026
 sources:
@@ -18,16 +18,46 @@ sources:
     i: "?"
     kind: review
     rigour: 2
+  - id: riopel-et-al-2019
+    resource: "https://doi.org/10.1080/03057267.2019.1722420"
+    title: "Riopel, M., Nenciovici, L., Potvin, P., Chastenay, P., Charland, P., Sarrasin, J. B., & Masson, S. (2019). Impact of serious games on science learning achievement compared with more conventional instruction: An overview and a meta-analysis. *Studies in Science Education, 55*(2), 169-214. [https://doi.org/10.1080/03057267.2019.1722420](https://doi.org/10.1080/03057267.2019.1722420)"
+    author: "Riopel, M., Nenciovici, L., Potvin, P., Chastenay, P., Charland, P., Sarrasin, J. B., & Masson, S."
+    q: 3
+    i: 1
+    n: 8 studies with a delayed test, 79 in all
+    kind: quant-synthesis
+    rigour: 2
+  - id: van-der-linden-et-al-2024
+    resource: "https://doi.org/10.1111/jcal.12966"
+    title: "van der Linden, A., Meulenbroeks, R. F. G., & van Joolingen, W. R. (2024). Learning Newtonian mechanics with an intrinsically integrated educational game. *Journal of Computer Assisted Learning, 40*(4), 1500-1510. [https://doi.org/10.1111/jcal.12966](https://doi.org/10.1111/jcal.12966)"
+    author: "van der Linden, A., Meulenbroeks, R. F. G., & van Joolingen, W. R."
+    q: 1
+    i: 2
+    n: 223 children aged 10 to 15
+    kind: causal
+    rigour: 1
+  - id: rondon-et-al-2013
+    resource: "https://doi.org/10.1186/1472-6920-13-30"
+    title: "Rondon, S., Sassi, F. C., & Furquim de Andrade, C. R. (2013). Computer game-based and traditional learning method: A comparison regarding students’ knowledge retention. *BMC Medical Education, 13*(1), 30. [https://doi.org/10.1186/1472-6920-13-30](https://doi.org/10.1186/1472-6920-13-30)"
+    author: "Rondon, S., Sassi, F. C., & Furquim de Andrade, C. R."
+    q: 3
+    i: "?"
+    n: 25 undergraduates analysed
+    kind: causal
+    rigour: 2
 ---
 
 # The review reports that simulation games support near transfer of knowledge but evidence for long-term or far transfer is less robust
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · review `r2` · `q2`
+> **Evidence** · 4 studies · 2 causal `r1`–`r2`, 1 quant-synthesis `r2`, 1 review `r2` · `q1`–`q3` · `i1`–`i2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Games are generally effective for near transfer, but evidence of long-term or far transfer is less robust, per meta-analyses the review cites. [→ Kelly McNeil 2026](#kelly-mcneil-2026)
+`q3 i1` In science, serious games had a small advantage over conventional teaching on delayed knowledge tests, based on few studies. [→ Riopel et al. 2019](#riopel-et-al-2019)
+`q1 i2` After a short physics game, children did better on questions like the game than on questions about other situations. [→ van der Linden et al. 2024](#van-der-linden-et-al-2024)
+`q3 i?` A quiz game showed no reliable advantage over reading short texts on a knowledge test six months later, in a very small trial. [→ Rondon et al. 2013](#rondon-et-al-2013)
 
 ## Evidence
 
@@ -41,7 +71,39 @@ The review reports, citing Clark et al. (2016), that transfer evidence is mixed:
 
 > "Meta-analyses suggest that games are generally effective for near-transfer of knowledge (applying learned content to similar problems), but evidence of long-term or far transfer is less robust (Clark et al., 2016)."
 
+### Riopel et al. 2019
+
+Riopel, M., Nenciovici, L., Potvin, P., Chastenay, P., Charland, P., Sarrasin, J. B., & Masson, S. (2019). Impact of serious games on science learning achievement compared with more conventional instruction: An overview and a meta-analysis. *Studies in Science Education, 55*(2), 169-214. [https://doi.org/10.1080/03057267.2019.1722420](https://doi.org/10.1080/03057267.2019.1722420)
+
+`q3 · meta-analysis of experiments and quasi-experiments` · `i1 · small effect on delayed tests, d = 0.31` · `n=8 studies with a delayed test, 79 in all` · `quant-synthesis · r2`
+
+This meta-analysis pooled 79 studies that compared serious games with more conventional teaching in the natural sciences. On delayed tests of knowledge, games had a small reliable advantage (d = 0.31, 95% interval 0.10 to 0.52), much like the advantage on immediate tests of factual knowledge (d = 0.34). Only 8 studies included a delayed test, against 65 for immediate knowledge. Transfer was not analysed. It searched the reference list of an earlier version of the meta-analysis by Clark et al. that the Digital Promise review cites, so some of the same primary studies are likely to be in both.
+
+> "it was found that retention of knowledge was higher for learners subjected to serious games instruction than for learners subjected to more conventional instruction"
+
+### van der Linden et al. 2024
+
+van der Linden, A., Meulenbroeks, R. F. G., & van Joolingen, W. R. (2024). Learning Newtonian mechanics with an intrinsically integrated educational game. *Journal of Computer Assisted Learning, 40*(4), 1500-1510. [https://doi.org/10.1111/jcal.12966](https://doi.org/10.1111/jcal.12966)
+
+`q1 · one group tested before and after play, no comparison group` · `i2 · medium gap between question types, d = .523` · `n=223 children aged 10 to 15` · `causal · r1`
+
+223 children aged 10 to 15 at a science museum in the Netherlands played a game about motion and friction for fifteen minutes. Their scores on physics questions set in situations like the game rose slightly (d = .201). Afterwards they scored lower on two questions set in different situations than on matched questions set in the game (d = .523). There was no comparison group, no pretest of the transfer questions and no delayed test, so the gap may partly reflect harder questions.
+
+> "The results show that players scored significantly less on questions outside the game context in comparison with questions closely related to the game."
+
+### Rondon et al. 2013
+
+Rondon, S., Sassi, F. C., & Furquim de Andrade, C. R. (2013). Computer game-based and traditional learning method: A comparison regarding students’ knowledge retention. *BMC Medical Education, 13*(1), 30. [https://doi.org/10.1186/1472-6920-13-30](https://doi.org/10.1186/1472-6920-13-30)
+
+`q3 · small randomised experiment` · `i? · no effect size reported` · `n=25 undergraduates analysed` · `causal · r2`
+
+29 speech and hearing undergraduates in Brazil were randomly assigned to review anatomy and physiology once a week for nine weeks with a computer quiz game or with short texts, and 25 were analysed. The groups did not differ reliably overall or across the three tests, the last of them six months later (p = .176 and p = .699). Only the text group was still reliably above its own pretest at six months. The game was a quiz, not a simulation, and the study is too small to show that the methods are equal.
+
+> "However, there were no significant differences between the groups related to the learning methods (p = .176), neither in terms of the mean scores obtained in the knowledge questionnaire, nor when considering the three points of assessment (p = .699)"
+
 ## Discussion
+
+Long-term retention and far transfer should be kept apart. Riopel et al. (2019) find a small advantage for games on delayed tests of the same knowledge, though from few studies, and a very small trial with a six-month test found none. For transfer, van der Linden et al. (2024) saw weaker results on questions set outside the game, without a comparison group. None of the three studies is limited to simulation games, and none compares near and far transfer against other teaching.
 
 ## Related Claims
 
@@ -54,3 +116,7 @@ The review reports, citing Clark et al. (2016), that transfer evidence is mixed:
 - [A 2017 cyberlearning community report states that students learn more from games when bridging activities connect game learning to classroom instruction, and that learning analytics can strengthen the connection](bridging-activities-connect-game-learning-to-instruction.md) — related
 - [The review reports that participants in simulation-game conditions had significantly higher skill-based knowledge outcomes than those in non-game conditions](simulation-games-higher-skill-based-knowledge.md) — related
 - [A serious game simulation complementing CPR instruction improved theoretical knowledge but not CPR skills](serious-game-improves-cpr-knowledge-not-skills.md) — a narrower finding that bears on this claim
+- [Students across all conditions demonstrated significant pre-post learning gains on near-transfer physics questions, but not on far-transfer questions](significant-near-transfer-learning-gains-all-conditions.md) — one physics game study with near transfer gains and no reliable far transfer gain
+- [Competitive sandbox gaming marginally outperformed non-game instruction on performance-assessed collaboration in the far transfer task (d = 0.24)](csg-far-collaboration-performance-transfer.md) — a small far transfer advantage for collaboration after gaming
+- [Competitive sandbox gaming produced significantly higher performance-assessed collaboration in the near transfer task than non-game instruction (d = 0.59)](csg-near-collaboration-performance-transfer.md) — the larger near transfer result from the same trial
+- [Simulation Group students retained knowledge significantly better than Lecture Group students on a delayed retention test three weeks after the intervention](simulation-better-delayed-retention.md) — a simulation group ahead of a lecture group on a delayed test

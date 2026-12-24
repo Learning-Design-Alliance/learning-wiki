@@ -21,7 +21,7 @@ sources:
 # Traditional Lecture-Based Instruction
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 110 claims (26 for, 39 mixed, 45 against) · 101 studies (43 causal, 25 quant-synthesis, 16 review, 8 theoretical, 5 qualitative, 2 associational, 2 design), `q1`–`q4` · 21 of 101 report an effect size · 101 claims rest on one study
+> **Evidence** · 7 claims (6 mixed, 1 against) · 15 studies (6 review, 3 causal, 3 theoretical, 2 qualitative, 1 quant-synthesis), `q1`–`q4` · 0 of 15 report an effect size · 3 claims rest on one study
 
 ## Description and scope
 

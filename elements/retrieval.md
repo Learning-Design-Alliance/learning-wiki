@@ -13,7 +13,7 @@ generated:
 # Retrieval
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 25 claims (11 for, 12 mixed, 2 against) · 25 studies (16 causal, 4 quant-synthesis, 4 review, 1 theoretical), `q2`–`q4` · 13 of 25 report an effect size · 23 claims rest on one study
+> **Evidence** · 25 claims (11 for, 12 mixed, 2 against) · 30 studies (21 causal, 4 quant-synthesis, 4 review, 1 theoretical), `q2`–`q4` · 13 of 30 report an effect size · 21 claims rest on one study
 
 ## Description
 Retrieval practice (the "testing effect") requires learners to pull information out of memory — via free recall, short-answer questions, quizzes, or self-explanation — instead of passively reviewing it. The act of successful retrieval itself modifies memory, making the retrieved knowledge more accessible later than equivalent time spent re-reading.

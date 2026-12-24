@@ -13,7 +13,7 @@ generated:
 # Functional Behavior Assessment
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 16 claims (11 for, 5 mixed) · 23 studies (8 quant-synthesis, 7 causal, 7 review, 1 theoretical), `q1`–`q4` · 3 of 23 report an effect size · 11 claims rest on one study
+> **Evidence** · 16 claims (11 for, 5 mixed) · 26 studies (9 causal, 9 quant-synthesis, 7 review, 1 theoretical), `q1`–`q4` · 5 of 26 report an effect size · 10 claims rest on one study
 
 ## Conditional relationship
 

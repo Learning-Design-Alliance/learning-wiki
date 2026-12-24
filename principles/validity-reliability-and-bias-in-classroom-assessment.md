@@ -36,7 +36,7 @@ sources:
 # Validity, Reliability, and Bias in Classroom Assessment
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 527 claims (285 for, 212 mixed, 30 against) · 389 studies (124 associational, 94 design, 57 causal, 54 review, 37 theoretical, 17 quant-synthesis, 6 qualitative), `q1`–`q4` · 40 of 389 report an effect size · 515 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Conditional relationship
 
@@ -697,7 +697,7 @@ Validity and reliability apply beyond classroom assessment to measurement genera
 # Developers of locus of control instruments should account for the balance of situations and sources of control items, which affects obtained scores
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 associational), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The article concludes that instrument developers must attend to how situations and sources of control are represented in their items, because "the balance of situations and sources of control items will affect the scores obtained from the instrument." Since respondents' expectancies for control vary by situation and by external source (fate, luck, chance, or others), item composition shifts measured internality-externality and thus the instrument's relationship with other locus of control instruments.
@@ -734,7 +734,7 @@ The article concludes that instrument developers must attend to how situations a
 # Target a decision consistency estimate of at least 0.85 for high stakes exams while interpreting lower values in light of cut score location, reliability, and population heterogeneity
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 6 claims (6 for) · 2 studies (1 review, 1 design), `q2` · 0 of 2 report an effect size · 6 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The article endorses Subkoviak's (1988) guidance that tests used for serious decisions should achieve an agreement coefficient exceeding 0.85, while arguing the acceptable value should be a programmatic policy decision informed by exam data. The authors state: "The authors support the recommendation of having a DC estimate of at least 0.85 for high stakes exams, but also believe there are reasonable explanations as to why the DC estimate may be lower." Lower values may be justifiable when the score distribution peaks at the cut score or when reliability is reduced by a homogeneous population.
@@ -779,7 +779,7 @@ The article endorses Subkoviak's (1988) guidance that tests used for serious dec
 # Conduct assessments side by side with teachers rather than as the sole administrator
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · no claims cited
+> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The coach conducts and analyzes assessments together with teachers, looking for consistency and talking through discrepancies, which builds teachers' confidence in analysis and leads to changes in assessment questions, formats, and tests used. The article warns that when coaches are sole administrators of testing, it signals that assessment lies beyond the classroom teacher's responsibility and costs teachers information about how children process texts.
@@ -818,7 +818,7 @@ The coach conducts and analyzes assessments together with teachers, looking for 
 # Use a structured, multiple-item, complete LOA instrument such as the OAS for research and vocational counseling on occupational aspiration
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 associational), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The article recommends its easily administered, structured-response, multiple-item scale as the practical instrument for measuring level of occupational aspiration. The abstract concludes that "THE OCCUPATIONAL ASPIRATION SCALE IS A SATISFACTORY INSTRUMENT FOR RESEARCH ON LOA AND MAY BE ESPECIALLY USEFUL TO VOCATIONAL COUNSELORS." Structured response techniques overcome the coding and non-response difficulties of free-response questions, and multiple-item designs permit tests of internal consistency.

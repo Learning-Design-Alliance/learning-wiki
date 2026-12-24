@@ -17,7 +17,7 @@ sources:
 # Use cooperative learning as an alternative to lecture method in biology, supported by teacher training and policy guidelines
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (5 for) · 2 studies (1 causal, 1 review), `q2` · 0 of 2 report an effect size · 5 claims rest on one study
+> **Evidence** · 5 claims (5 for) · 4 studies (1 causal, 1 quant-synthesis, 1 review, 1 associational), `q2`–`q4` · 1 of 4 report an effect size · 4 claims rest on one study
 
 ## Description
 The article recommends that "biology and science teachers in general are encouraged to use CL approach as an alternative to traditional lecture method", backed by its finding of higher achievement and improved attitudes in the experimental group. It further recommends rigorous in-service and pre-service teacher training on CL, the formulation of policy guidelines for implementation, and curriculum support materials, noting teachers "would require training and reference materials on how to implement CL approach". It also calls for more studies in other subjects and education levels to confirm effectiveness in the Bhutanese context.

@@ -45,4 +45,4 @@ The chapter reports, citing Pulgar, Candia, and Leonardi (2020), that the tie-pe
 
 
 ## Related Claims
-- [Type of interdependence shifts the nature of interactions: no-structure groups show the most cognitive interactions, role groups the most group processing, and reward groups the most off-task behavior](interdependence-type-shifts-interaction-nature.md) — related
+- [In one online experiment, groups without structured interdependence had the most cognitive interactions, role groups the most group processing and reward groups the most off-task behavior](interdependence-type-shifts-interaction-nature.md) — related

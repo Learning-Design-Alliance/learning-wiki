@@ -4,11 +4,11 @@ title: "Prompting learners to self-explain, one generative strategy, improves le
 status: review
 generated:
   by: claude/unspecified
-  at: 2026-09-25
+  at: 2026-12-24
 id: generative-processing-improves-learning
 aliases: [generative-learning-improves-retention, generative-learning-improves-comprehension, self-explanation-prompts-meta-analysis-g-055, elaborative-encoding-improves-retention]
 evidence_strength:
-newest_evidence: 2018
+newest_evidence: 2025
 sources:
   - id: bisra-et-al-2018
     resource: "https://doi.org/10.1007/s10648-018-9434-x"
@@ -19,13 +19,40 @@ sources:
     n: 69 effect sizes (64 research reports)
     kind: quant-synthesis
     rigour: "?"
+  - id: fuchs-et-al-2016
+    resource: "https://doi.org/10.1037/edu0000073"
+    title: "Fuchs, L. S., Malone, A. S., Schumacher, R. F., Namkung, J., Hamlett, C. L., Jordan, N. C., Siegler, R. S., Gersten, R., & Changas, P. (2016). Supported self-explaining during fraction intervention. *Journal of Educational Psychology, 108*(4), 493–508. [https://doi.org/10.1037/edu0000073](https://doi.org/10.1037/edu0000073)"
+    author: "Fuchs, L. S., Malone, A. S., Schumacher, R. F., Namkung, J., Hamlett, C. L., Jordan, N. C., Siegler, R. S., Gersten, R., & Changas, P."
+    q: 3
+    i: 2
+    n: 212 at-risk fourth graders
+    kind: causal
+    rigour: 2
+  - id: beege-ploetzner-2025
+    resource: "https://doi.org/10.1007/s11251-024-09693-5"
+    title: "Beege, M., & Ploetzner, R. (2025). Learning from interactive video: the influence of self-explanations, navigation, and cognitive load. *Instructional Science, 53*(1), 99–119. [https://doi.org/10.1007/s11251-024-09693-5](https://doi.org/10.1007/s11251-024-09693-5)"
+    author: "Beege, M., & Ploetzner, R."
+    q: 3
+    i: "?"
+    n: 128 university students
+    kind: causal
+    rigour: 2
+  - id: van-peppen-et-al-2018
+    resource: "https://doi.org/10.3389/feduc.2018.00100"
+    title: "van Peppen, L. M., Verkoeijen, P. P. J. L., Heijltjes, A. E. G., Janssen, E. M., Koopmans, D., & van Gog, T. (2018). Effects of Self-Explaining on Learning and Transfer of Critical Thinking Skills. *Frontiers in Education, 3*, 100. [https://doi.org/10.3389/feduc.2018.00100](https://doi.org/10.3389/feduc.2018.00100)"
+    author: "van Peppen, L. M., Verkoeijen, P. P. J. L., Heijltjes, A. E. G., Janssen, E. M., Koopmans, D., & van Gog, T."
+    q: 3
+    i: 1
+    n: 79 first-year students at a university of applied sciences
+    kind: causal
+    rigour: 2
 ---
 
 # Prompting learners to self-explain, one generative strategy, improves learning by a moderate average amount; other generative activities are not tested by the evidence recorded here
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · quant-synthesis `r?` · `q4` · `i2` medium · n=69 effect sizes (64 research reports)
-> **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
+> **Evidence** · 4 studies · 3 causal `r2`, 1 quant-synthesis `r?` · `q3`–`q4` · `i1`–`i2`
+> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 <!-- deprecated title (2026-10-05, overstated its evidence): Generative processing improves learning -->
 
 Generative processing means learners actively construct connections between new material and their prior knowledge, by summarizing, self-explaining, mapping or generating answers. The one entry recorded, a meta-analysis of 64 reports (Bisra et al. 2018), tests self-explanation prompts only, and finds a moderate average benefit (g = 0.55) over conditions without them; whether summarizing, mapping or generating answers do the same is not shown here. <!-- deprecated (2026-10-05, overstated its evidence): Learners who actively construct connections between new material and their prior knowledge — by summarizing, self-explaining, mapping, or generating answers — learn more than learners who passively receive the same material. --> The claim concerns the *act of generation itself*; comparisons must control for study time, since generative activities typically take longer than passive study.
@@ -37,6 +64,9 @@ Generative processing means learners actively construct connections between new 
 `q4 i2` Across 69 effect sizes from 64 research reports meeting inclusion criteria, participants who received self-explanation prompts while studying or solving problems showed better learning outcomes, with a random-effects weighted mean g = .55. [→ Bisra 2018](#bisra-et-al-2018)
 
 `q4 i2` Prompting learners to self-explain — a core elaborative-encoding operationalization — produces a medium-sized average improvement in learning outcomes across a wide range of instructional conditions, tasks, and educational levels. [→ Bisra et al. 2018](#bisra-2018)
+`q3 i2` Teaching at-risk fourth graders to explain fraction comparisons improved those comparisons more than equal time on word problems, which in turn helped word problems far more. [→ Fuchs et al. 2016](#fuchs-et-al-2016)
+`q3 i?` With learning time held equal, self-explanation prompts in a short science video did not improve university students' immediate retention or comprehension. [→ Beege & Ploetzner 2025](#beege-ploetzner-2025)
+`q3 i1` Self-explanation prompts during critical-thinking practice did not improve learning or transfer, immediately or two weeks later. [→ van Peppen et al. 2018](#van-peppen-et-al-2018)
 
 ## Evidence
 
@@ -70,16 +100,49 @@ Bisra, K., Liu, Q., Nesbit, J. C., Salimi, F., & Winne, P. H. (2018). Inducing s
 A systematic search of bibliographic databases identified 69 effect sizes from 64 research reports comparing learning outcomes for participants who received self-explanation prompts against comparison conditions while studying or solving problems. A random-effects model gave an overall weighted mean effect size of Hedges' g = 0.55, and the authors coded 20 moderator variables (task type — solving problems, studying worked examples, studying text — subject area, education level, type of inducement, and treatment duration), concluding self-explanation prompts are a potentially powerful intervention across a range of instructional conditions.
 -->
 
+### Fuchs et al. 2016
+
+Fuchs, L. S., Malone, A. S., Schumacher, R. F., Namkung, J., Hamlett, C. L., Jordan, N. C., Siegler, R. S., Gersten, R., & Changas, P. (2016). Supported self-explaining during fraction intervention. *Journal of Educational Psychology, 108*(4), 493–508. [https://doi.org/10.1037/edu0000073](https://doi.org/10.1037/edu0000073)
+
+`q3 · randomised controlled trial` · `i2 · medium effect on fraction comparison accuracy against word-problem practice, ES = 0.43` · `n=212 at-risk fourth graders` · `causal · r2`
+
+At-risk fourth graders (212 analysed) were randomly assigned to a 36-session fraction programme with a 7-minute segment of taught and supported explaining, the same programme with 7 minutes of word-problem practice instead, or usual teaching. At posttest the explaining group was more accurate than the word-problem group at comparing fractions, the content it had explained (ES = 0.43). The word-problem group was far better at word problems (ES = 1.48). The gain from explaining was therefore specific to the explained content when it replaced other practice of equal length. The text read is the authors' accepted manuscript. (Read in the version hosted by ERIC, ED557580.)
+
+> "On comparison accuracy, EXP outscored WP (ES = 0.43)"
+
+### Beege & Ploetzner 2025
+
+Beege, M., & Ploetzner, R. (2025). Learning from interactive video: the influence of self-explanations, navigation, and cognitive load. *Instructional Science, 53*(1), 99–119. [https://doi.org/10.1007/s11251-024-09693-5](https://doi.org/10.1007/s11251-024-09693-5)
+
+`q3 · randomised experiment` · `i? · no effect size reported` · `n=128 university students` · `causal · r2`
+
+At a German university, 128 students were randomly assigned to watch a four-minute video on thunderstorms with or without six self-explanation prompts, and with or without navigation controls. Learning time was the same in all groups. Prompts made no reliable difference to retention or comprehension on a multiple-choice test straight after learning (F(2, 123) = 0.08, p = .926; BF10 = 0.20 for each), and students given prompts reported higher intrinsic and extraneous load. The registry dates online publication to November 2024 and the issue to 2025.
+
+> "Bayes factors indicated support for the null-hypothesis regarding retention (BF10 = 0.20) and comprehension (BF10 = 0.20)."
+
+### van Peppen et al. 2018
+
+van Peppen, L. M., Verkoeijen, P. P. J. L., Heijltjes, A. E. G., Janssen, E. M., Koopmans, D., & van Gog, T. (2018). Effects of Self-Explaining on Learning and Transfer of Critical Thinking Skills. *Frontiers in Education, 3*, 100. [https://doi.org/10.3389/feduc.2018.00100](https://doi.org/10.3389/feduc.2018.00100)
+
+`q3 · randomised classroom experiment with a two-week delayed test` · `i1 · small and not significant for learning gains, partial eta squared 0.020` · `n=79 first-year students at a university of applied sciences` · `causal · r2`
+
+In a Dutch critical-thinking course, 79 first-year students were taught to avoid biased reasoning and then randomly assigned to practise with or without prompts to explain their answers. Time on practice did not differ. On tests straight after and two weeks later, prompts made no reliable difference to gains on practised tasks (partial eta squared 0.020, p = 0.212) or on new types of task (0.012, p = 0.399). When students also had to justify their answers, the prompted group scored lower on practised tasks (54.87 against 64.36, p = 0.044), an effect found in only one of the two versions of the materials.
+
+> "performance was higher in the no self- explaining condition (M = 64.36, SE = 3.26), compared to the self-explaining condition (M = 54.87, SE = 3.30)."
+
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does having learners generate their own elaborations improve learning, compared with no elaboration or with elaborations supplied to them?* This table gathers the studies behind this claim and the 15 narrower claims that bear on it: **15 distinct studies** (5 causal, 4 quant-synthesis, 3 review, 1 theoretical, 1 associational, 1 design), `q1`–`q4`, 5 of 15 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does having learners generate their own elaborations improve learning, compared with no elaboration or with elaborations supplied to them?* This table gathers the studies behind this claim and the 15 narrower claims that bear on it: **18 distinct studies** (8 causal, 4 quant-synthesis, 3 review, 1 theoretical, 1 associational, 1 design), `q1`–`q4`, 7 of 18 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [Bisra et al. 2018](https://doi.org/10.1007/s10648-018-9434-x) | q4 · quant-synthesis · r? | i2 · medium effect, g=0.55 | this claim |
+| [Fuchs et al. 2016](https://doi.org/10.1037/edu0000073) | q3 · causal · r2 | i2 · medium effect on fraction comparison accuracy against word-problem practice, ES = 0.43 | this claim |
+| [Beege & Ploetzner 2025](https://doi.org/10.1007/s11251-024-09693-5) | q3 · causal · r2 | i? | this claim |
+| [van Peppen et al. 2018](https://doi.org/10.3389/feduc.2018.00100) | q3 · causal · r2 | i1 · small and not significant for learning gains, partial eta squared 0.020 | this claim |
 | [Xiong 2014](https://doi.org/10.5539/jel.v3n4p1) | q2 · causal · r2 | i? | [In one introductory accounting experiment, self-generated elaboration scored above instruc](self-generated-elaboration-improves-procedural-knowledge-accounting.md) (supports); [In one accounting classroom experiment, self-generated elaboration scored marginally above](self-generated-elaboration-improves-intellectual-skills.md) (supports); [Cognitive elaboration strategy significantly affects overall posttest performance, with se](elaboration-strategy-affects-posttest-performance.md) (supports); [Elaboration strategy does not significantly affect students' attitudes toward the learning](elaboration-strategy-no-attitude-effect.md) (qualifies); [GPA, pretest score, and self-generated elaboration jointly predict intellectual skills but](gpa-pretest-elaboration-interaction-intellectual-skills.md) (qualifies) |
-| Gagne 1981 | q2 · causal · r? | i2; i? | [With original learning equated, students better recalled passages that drew on more prior knowledge a month later, which the author attributes to elaborative processing](elaborative-processing-enhances-retrieval.md) (supports); [Training seventh graders to elaborate produced better long-term recall than questions stim](trained-elaboration-beats-question-stimulated-elaboration.md) (supports) |
+| Gagne 1981 | q2 · causal · r? | i3; i? | [With original learning equated, students better recalled passages that drew on more prior ](elaborative-processing-enhances-retrieval.md) (supports); [Training seventh graders to elaborate produced better long-term recall than questions stim](trained-elaboration-beats-question-stimulated-elaboration.md) (supports) |
 | [Karpicke 2017](https://doi.org/10.1016/b978-0-12-809324-5.21055-9) | q2 · review · r3 | i? | [Whether prompting students to construct explanations during retrieval adds benefit beyond ](adding-explanation-prompts-to-free-recall-retrieval-has-mixed-effects.md) (qualifies) |
 | [Zhang et al. 2021](https://doi.org/10.1109/eitt53287.2021.00025) | q3 · quant-synthesis · r? | i1 · small effect vs. not drawing, g=0.362 | [Drawing improves STEM learning by a small-to-moderate amount over not drawing and over oth](drawing-improves-learning.md) (supports) |
 | [Dunlosky et al. 2013](https://doi.org/10.1177/1529100612453266) | q3 · review · r? | i? | [Elaborative Interrogation Improves Learning](elaborative-interrogation-improves-learning.md) (supports) |
@@ -127,6 +190,8 @@ A systematic search of bibliographic databases identified 69 effect sizes from 6
 **Moderators to expect.** When evidence is populated, likely moderators include prior knowledge (elaboration should benefit learners who have relevant knowledge to connect to), accuracy of self-generated elaborations (errors encoded during elaboration are later retrieved as errors), and outcome type — elaboration plausibly supports retention and comprehension more than it supports transfer, where [analogical reasoning](comparing-contrasting-cases-improves-learning.md) across cases does more work. Time pressure is a further moderator: elaborative strategies are slower than restudy, so under fixed study time the benefit can shrink or reverse.
 
 **Open questions.** The evidence base for this claim still needs to be populated — studies comparing elaborative interrogation and self-explanation against restudy, and work on when elaboration helps retention versus transfer, should be added before this page is treated as authoritative.
+
+The meta-analysis gives an average benefit over many studies; the three trials added here show how often that benefit can be missing. Two found none: one held learning time equal and tested straight after a short video, and the other tested critical thinking up to two weeks later. In the third, taught and supported explaining helped children with the fraction comparisons they had explained, while equal time on word problems helped word problems far more. The trials were chosen because their full texts could be read, not as a systematic sample, so they do not overturn the average. Other studies on this question were found but could not be read in full, so they are not weighed here: Thomann & Deutscher (2025); Tan et al. (2025); Rittle‐Johnson et al. (2017); Harders & Ebersbach (2026).
 
 ## Related Claims
 
@@ -189,7 +254,7 @@ A systematic search of bibliographic databases identified 69 effect sizes from 6
 - [The authors hypothesize that use of good strategies when building science models is linked to better learning outcomes on science and CT concepts](good-strategies-linked-to-better-outcomes-hypothesis.md) — related
 - [Integrative reading prompts improve the quantity of multiple document integration compared to detailed prompts](integrative-prompts-improve-quantity-of-integration.md) — a narrower finding that bears on this claim
 - [Applying CTML to authentic online instruction exposes gaps concerning working memory duration, retrieval, organization, and affective outcomes](ctml-research-gaps-from-practice.md) — related
-- [Self-explanation prompts placed before instruction are more effective than those embedded during or placed after instruction](self-explanation-prompts-before-instruction-most-effective.md) — related
+- [One review reports, second-hand from a meta-analysis, that self-explanation prompts work best when placed before instruction](self-explanation-prompts-before-instruction-most-effective.md) — related
 - [iSTART training showed no effect on posttest comprehension when participants were prompted to self-explain](istart-no-effect-posttest-comprehension.md) — a narrower finding that bears on this claim
 - [General teaching strategies show an effect size of ES = 0.60, with modeling, questioning, and demonstrations as successful components](general-teaching-strategies-effect-size.md) — related
 - [Greater use of low-impact encoding strategies (summarizing, listening, flashcards, rewriting notes) is associated with slightly lower exam scores](encoding-strategies-lower-exam-scores.md) — related
@@ -209,3 +274,7 @@ A systematic search of bibliographic databases identified 69 effect sizes from 6
 - [Prompted students typed more self-explanations than unprompted students in a separate experiment, and both prompted groups scored higher on vocabulary after the session than before](prompting-increases-typed-self-explanation-and-learning.md) — a narrower finding that bears on this claim
 - [The amount of self-explanation correlated with deep (Integration) learning, most strongly for the upper quartile of explainers](self-explanation-amount-correlates-with-integration-learning.md) — a narrower finding that bears on this claim
 - [Structured testing of hypotheses increased verbal understanding but gave active integrators no additional benefit on retention and visual understanding](structured-hypothesis-testing-verbal-understanding.md) — related
+- [Supported self-explaining improves accuracy of fraction magnitude comparisons more than a word-problem intervention component in at-risk fourth graders](supported-self-explaining-improves-magnitude-comparison-accuracy.md) — the finding from Fuchs et al. 2016 on its own page
+- [Schema-based word-problem intervention improves multiplicative fraction word-problem solving, with no advantage of the explaining component on that outcome](word-problem-intervention-improves-fraction-word-problems.md) — the opposite side of the Fuchs et al. 2016 comparison
+- [Self-explanation prompts did not improve learning more than solving additional practice problems at equal time on task](self-explanation-no-benefit-over-extra-practice.md) — another null result when time is equal
+- [Worked examples with self-explanation prompts did not significantly outperform business-as-usual problem solving on posttest scores](we-self-explanation-no-advantage-over-bau.md) — a null result against usual problem solving

@@ -18,7 +18,7 @@ sources:
 # Process Model of Self-Regulated Learning (Schmitz and Wiese)
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 2 claims (2 for) · 2 studies (1 causal, 1 associational), `q3` · 0 of 2 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 3 studies (2 causal, 1 associational), `q2`–`q3` · 1 of 3 report an effect size · 1 claim rests on one study
 
 ## Description
 The study is built on the process model of self-regulated learning by Schmitz and Wiese, an adaptation of Zimmerman's conception. "According to this model, learning is a process that can be divided into three phases: pre-action, action, and post-action." Phases recur cyclically across learning episodes through a feedback loop, and each phase needs different strategies; the web-based training devotes one lesson to each phase.

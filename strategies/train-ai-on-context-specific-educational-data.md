@@ -17,7 +17,7 @@ sources:
 # Train AI feedback models on context-specific educational data including student, course and instructor data
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (1 for, 3 mixed) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · 4 claims (1 for, 3 mixed) · 4 studies (4 causal), `q2`–`q3` · 2 of 4 report an effect size · 3 claims rest on one study
 
 ## Description
 The authors recommend moving beyond generic language models by developing AI systems that "can ingest and understand the unique characteristics of a course, students and course instructors." They specify that training data should include student strengths, weaknesses and progress, course content such as syllabus and assessment rubrics, and examples of the instructor's feedback and teaching methods so the AI can emulate the instructor's voice.

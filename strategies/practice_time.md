@@ -28,7 +28,7 @@ sources:
 # Practice Time
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 3 studies (3 causal), `q3` · 0 of 3 report an effect size · 1 claim rests on one study
+> **Evidence** · 2 claims (2 for) · 5 studies (5 causal), `q2`–`q3` · 0 of 5 report an effect size
 
 ## Description
 Practice time is scheduled, low-stakes opportunity for learners to apply a skill or concept immediately after instruction, without grading or evaluative consequences. The instructor's role shifts from presenting to circulating, monitoring, and giving [feedback](../elements/assessment.md) while learners attempt the task themselves.

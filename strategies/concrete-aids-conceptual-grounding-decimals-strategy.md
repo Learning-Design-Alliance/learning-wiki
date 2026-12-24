@@ -17,7 +17,7 @@ sources:
 # Teach decimal numbers with concrete and visual aids and ground computation in mastered basic concepts, monitoring understanding throughout
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 7 claims (3 for, 4 mixed) · 2 studies (1 review, 1 associational), `q2`–`q3` · 1 of 2 report an effect size · 7 claims rest on one study
+> **Evidence** · 7 claims (3 for, 4 mixed) · 5 studies (3 causal, 1 review, 1 associational), `q2`–`q3` · 4 of 5 report an effect size · 6 claims rest on one study
 
 ## Description
 The article recommends that for effective teaching and learning of decimal numbers "it is beneficial to provide students with a variety of educational aids, such as the representation of decimal numbers on a set of beads or the representation of decimal numbers by folding paper". Aids act as cognitive tools supporting visualisation of concepts and relationships. Because memorising procedures is not sufficient to develop understanding, teachers should focus on basic and conceptual knowledge and continually monitor and assess students' level of understanding.

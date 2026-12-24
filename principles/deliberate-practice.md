@@ -23,7 +23,7 @@ sources:
 # Deliberate Practice
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 24 claims (15 for, 9 mixed) · 40 studies (14 quant-synthesis, 9 causal, 8 review, 6 theoretical, 2 associational, 1 design), `q1`–`q4` · 11 of 40 report an effect size · 15 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Conditional relationship
 

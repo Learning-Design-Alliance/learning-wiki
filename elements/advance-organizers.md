@@ -24,7 +24,7 @@ sources:
 # Advance Organizers
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 8 claims (6 for, 1 mixed, 1 against) · 8 studies (6 causal, 1 quant-synthesis, 1 review), `q1`–`q4` · 4 of 8 report an effect size · 8 claims rest on one study
+> **Evidence** · 8 claims (6 for, 1 mixed, 1 against) · 11 studies (9 causal, 1 quant-synthesis, 1 review), `q1`–`q3` · 6 of 11 report an effect size · 6 claims rest on one study
 
 ## Description
 An advance organizer is introductory material — a concept map, outline, analogy, or brief prose passage — presented *before* instruction to provide an anchoring framework into which new content can be assimilated. Introduced by Ausubel (1968), the organizer works by making relevant existing knowledge active and by pre-structuring the relationships among ideas the learner is about to encounter — for example, "Listen to this story and think of the three things the duckling did" primes a listener to organize what follows around a specific retrieval structure before hearing it.

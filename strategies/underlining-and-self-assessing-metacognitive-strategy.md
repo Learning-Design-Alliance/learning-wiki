@@ -17,7 +17,7 @@ sources:
 # Add underlining during reading and self-assessing at the end of lessons as metacognitive strategies
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 against) · 1 study (1 review), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 against) · 2 studies (1 causal, 1 review), `q3` · 0 of 2 report an effect size
 
 ## Description
 The article's specific recipe: underlining is used "in the phase of search" as a monitoring strategy to select important ideas from reading passages, and self-assessing is added "at the end of share phase" as a self-evaluation strategy in which students reflect on and evaluate the quality of their work, identify strengths and weaknesses, and revise. The authors judge both strategies especially effective for low academic ability students.

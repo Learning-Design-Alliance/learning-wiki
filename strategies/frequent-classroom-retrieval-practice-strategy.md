@@ -17,7 +17,7 @@ sources:
 # Use frequent low-stakes retrieval practice in the classroom: effortful, spaced, repeated, with feedback
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 8 claims (8 for) · 7 studies (3 quant-synthesis, 3 review, 1 causal), `q2`–`q4` · 5 of 7 report an effect size · 7 claims rest on one study
+> **Evidence** · 8 claims (8 for) · 9 studies (3 causal, 3 quant-synthesis, 3 review), `q2`–`q4` · 6 of 9 report an effect size · 6 claims rest on one study
 
 ## Description
 The review recommends integrating retrieval practice into educational practice, arguing that more frequent retrieval in the classroom would increase long-term retention and transfer. It specifies that practicing retrieval is beneficial "when it requires effortful processing (e.g. production rather than recognition tests), it occurs multiple times with relatively long intervals between retrieval attempts, and it is followed by feedback after each attempt". Frequent quizzing also forces students to stay current with the course, and retrieval practice can be implemented through self-testing such as flash cards.

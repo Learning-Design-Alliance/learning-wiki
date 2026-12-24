@@ -23,7 +23,7 @@ sources:
 # Peer Review
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 12 claims (9 for, 2 mixed, 1 against) · 12 studies (5 associational, 3 causal, 3 quant-synthesis, 1 design), `q1`–`q4` · 3 of 12 report an effect size · 10 claims rest on one study
+> **Evidence** · 12 claims (9 for, 2 mixed, 1 against) · 17 studies (7 causal, 5 associational, 4 quant-synthesis, 1 design), `q1`–`q4` · 4 of 17 report an effect size · 8 claims rest on one study
 
 ## Description
 Peer review is the element in which learners examine and respond to one another's work using shared criteria, prompts, or examples. It can improve drafts directly, but it is also valuable because evaluating peer work often sharpens learners' own judgment about quality.

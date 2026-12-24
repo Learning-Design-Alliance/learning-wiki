@@ -24,7 +24,7 @@ grain_size: lesson
 # Collaborative Evaluation
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 22 claims (8 for, 14 mixed) · 42 studies (15 causal, 7 quant-synthesis, 7 associational, 5 theoretical, 3 review, 3 qualitative, 2 design), `q1`–`q4` · 5 of 42 report an effect size · 8 claims rest on one study
+> **Evidence** · 22 claims (8 for, 14 mixed) · 46 studies (18 causal, 8 quant-synthesis, 7 associational, 5 theoretical, 3 review, 3 qualitative, 2 design), `q1`–`q4` · 6 of 46 report an effect size · 6 claims rest on one study
 
 ## Description and scope
 

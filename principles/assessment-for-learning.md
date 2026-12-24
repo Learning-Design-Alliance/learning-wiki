@@ -31,7 +31,7 @@ sources:
 # Assessment for Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 33 claims (17 for, 15 mixed, 1 against) · 40 studies (14 causal, 8 quant-synthesis, 6 review, 5 theoretical, 4 associational, 2 qualitative, 1 design), `q1`–`q4` · 9 of 40 report an effect size · 26 claims rest on one study
+> **Evidence** · 1 claim (1 against) · 1 study (1 qualitative), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Conditional relationship
 
@@ -201,7 +201,7 @@ Assessment for learning works when evidence changes what happens next for the le
 # Embed formative assessment within explicit-reflective NOS instruction by having prospective teachers design activities and revise them from feedback
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 5 claims (3 for, 2 mixed) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 5 claims rest on one study
+> **Evidence** · 1 claim (1 against) · 1 study (1 qualitative), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 This principle holds that explicit-reflective teaching of the nature of science becomes more effective and durable when formative assessment is embedded in it. In the study, after each NOS activity the experimental group designed their own activities, presented them, and received feedback: "the academician provided feedback on whether the activities reflected the nature of scien ce" and then "rearranged their activities according to this feedback." The article reports this combination "caused more positive changes in pre -school prospective teachers' thoughts about the NOS and SK than explicit -reflective teaching instruction."

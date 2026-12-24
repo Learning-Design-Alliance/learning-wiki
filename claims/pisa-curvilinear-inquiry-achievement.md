@@ -5,11 +5,10 @@ description: The relation between frequency of inquiry activities and science ac
 id: pisa-curvilinear-inquiry-achievement
 status: review
 generated:
-  by: "process:wiki-ingest"
-  at: 2026-10-21
+  by: claude/unspecified
+  at: 2026-12-24
 evidence_strength: weak
 newest_evidence: 2023
-source_checked: 2026-12-06
 sources:
   - id: de-jong-2023
     resource: "https://doi.org/10.1016/j.edurev.2023.100536"
@@ -27,17 +26,27 @@ sources:
     i: "?"
     kind: review
     rigour: 2
+  - id: oliver-et-al-2019
+    resource: "https://doi.org/10.1007/s11165-019-09901-0"
+    title: "Oliver, M., McConney, A., & Woods-McConney, A. (2019). The Efficacy of Inquiry-Based Instruction in Science: a Comparative Analysis of Six Countries Using PISA 2015. *Research in Science Education, 51*(S2), 595-616. [https://doi.org/10.1007/s11165-019-09901-0](https://doi.org/10.1007/s11165-019-09901-0)"
+    author: "Oliver, M., McConney, A., & Woods-McConney, A."
+    q: 2
+    i: "?"
+    n: 4,520 to 20,058 students in each of six countries
+    kind: associational
+    rigour: 2
 ---
 
 # The relation between frequency of inquiry activities and science achievement is curvilinear, with the highest gains where inquiry combines with direct teacher-based instruction
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · review `r2`–`r3` · `q2`
-> **Currency** · newest study 2023 · checked against its sources 2026-12-06 (automated, 2 of 2 entries) · not reviewed by a person
+> **Evidence** · 2 studies (3 entries) · 1 review `r2`–`r3`, 1 associational `r2` · `q2` · n=4,520 to 20,058 students in each of six countries
+> **Currency** · newest study 2023 · 2 of 3 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` PISA 2015 data show a curvilinear relation between inquiry activity frequency and science achievement, positive up to a certain level. [→ de Jong 2023](#de-jong-2023)
 `q2 i?` The highest average score increase was associated with inquiry learning combined with direct, teacher-based instruction, called the sweet spot. [→ de Jong 2023 (2)](#de-jong-2023-2)
+`q2 i?` In six English-speaking countries the overall inquiry index was negatively related to science scores, and a curved pattern appeared only for some activities, such as practical experiments. [→ Oliver et al. 2019](#oliver-et-al-2019)
 
 ## Evidence
 
@@ -61,8 +70,19 @@ The review reports Chen et al. (2017) found from PISA 2015 data that "the highes
 
 > "Chen et al. (2017), who found on the basis of PISA 2015 data that the highest average score increase was associated with inquiry learning in combination with forms of direct, teacher-based instruction."
 
+### Oliver et al. 2019
+
+Oliver, M., McConney, A., & Woods-McConney, A. (2019). The Efficacy of Inquiry-Based Instruction in Science: a Comparative Analysis of Six Countries Using PISA 2015. *Research in Science Education, 51*(S2), 595-616. [https://doi.org/10.1007/s11165-019-09901-0](https://doi.org/10.1007/s11165-019-09901-0)
+
+`q2 · secondary analysis of survey data with statistical controls` · `i? · no effect size reported` · `n=4,520 to 20,058 students in each of six countries` · `associational · r2`
+
+This study analysed PISA 2015 data from Australia, Canada, Ireland, New Zealand, the UK and the USA. Taken as a whole, more frequent inquiry went with lower science scores in all six countries, by 13.44 to 25.68 points for each unit of the inquiry index, after allowing for socioeconomic status, teacher-directed teaching and adaptive teaching. More teacher-directed teaching went with higher scores. A curved pattern appeared for two of the nine inquiry items, doing practical experiments and drawing conclusions from them, where scores were highest when these happened in some or most lessons. Other items, such as class debates, showed a steady decline. The curves were described from graphs, and no test of curvature was reported. The review on this page already cites this study, so it is not a separate confirmation.
+
+> "In the first case (Fig. 4, top right), for each country, the highest level of students’ scientific literacy is associated with spending time doing practical experiments in some lessons, rather than in most or all lessons."
+
 ## Discussion
 
+Oliver et al. (2019), working with PISA 2015 data from six English-speaking countries, found a negative relation for the inquiry index as a whole and a curved pattern only for some activities. The shape of the relation therefore differs by country and by activity. Student reports of how often something happens say nothing about how well it was done, and none of these analyses can show that inquiry caused the difference in scores.
 
 ## Related Claims
 - [Guided inquiry was positively associated with science achievement in all 16 PISA 2015 regions where it was applied](guided-inquiry-positive-all-regions.md) — related
@@ -70,3 +90,4 @@ The review reports Chen et al. (2017) found from PISA 2015 data that "the highes
 - [Teacher Guided Inquiry Outperforms Student Led](teacher-guided-inquiry-outperforms-student-led.md) — related
 - [In an analysis of PISA 2015, highly student-driven inquiry, especially investigation activities, was the dimension of inquiry least often associated with high science achievement](student-led-inquiry-least-effective-instructional-element.md) — related
 - [No non-linear effects of confidence bias were observed, suggesting no 'sweet spot' in online confidence for the outcomes studied](no-sweet-spot-online-confidence.md) — related
+- [Correlational studies using large international datasets find negative associations between inquiry-based investigation involvement and science achievement](correlational-studies-negative-inquiry-achievement-association.md) — the opposite reading of the same surveys: a negative association

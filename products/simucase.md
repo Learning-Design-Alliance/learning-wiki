@@ -19,7 +19,7 @@ sources:
 # Simucase
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 6 claims (4 for, 2 against) · 2 studies (1 quant-synthesis, 1 qualitative), `q2`–`q4` · 1 of 2 report an effect size · 6 claims rest on one study
+> **Evidence** · 6 claims (4 for, 2 against) · 4 studies (3 quant-synthesis, 1 qualitative), `q2`–`q4` · 3 of 4 report an effect size · 5 claims rest on one study
 
 ## Description
 Simucase is a clinical simulation platform developed and operated by Simucase for speech-language pathology, audiology, and occupational therapy education.

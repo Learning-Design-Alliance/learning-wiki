@@ -4,11 +4,11 @@ title: Strategy Instruction Improves Writing Quality
 status: review
 generated:
   by: claude/unspecified
-  at: 2026-09-25
+  at: 2026-12-24
 id: strategy-instruction-improves-writing-quality
 aliases: [explicit-writing-strategy-instruction-improves-writing, writing-strategy-instruction-improves-writing-quality, self-regulated-learning-strategies-improve-writing]
 evidence_strength:
-newest_evidence: 2007
+newest_evidence: 2022
 sources:
   - id: graham-perin-2007
     resource: "https://doi.org/10.1037/0022-0663.99.3.445"
@@ -19,19 +19,49 @@ sources:
     n: 20 studies (154 total effect sizes across the review; Grades 4–10)
     kind: quant-synthesis
     rigour: "?"
+  - id: macarthur-et-al-2022
+    resource: "https://doi.org/10.1037/edu0000705"
+    title: "MacArthur, C. A., Traga Philippakos, Z. A., May, H., & Compello, J. (2022). Strategy instruction with self-regulation in college developmental writing courses: Results from a randomized experiment. *Journal of Educational Psychology, 114*(4), 815–832. [https://doi.org/10.1037/edu0000705](https://doi.org/10.1037/edu0000705)"
+    author: "MacArthur, C. A., Traga Philippakos, Z. A., May, H., & Compello, J."
+    q: 3
+    i: 3
+    n: 207 community college students of 19 instructors
+    kind: causal
+    rigour: 3
+  - id: kim-et-al-2021
+    resource: "https://doi.org/10.1016/j.edurev.2021.100408"
+    title: "Kim, Y.-S. G., Yang, D., Reyes, M., & Connor, C. (2021). Writing instruction improves students’ writing skills differentially depending on focal instruction and children: A meta-analysis for primary grade students. *Educational Research Review, 34*, 100408. [https://doi.org/10.1016/j.edurev.2021.100408](https://doi.org/10.1016/j.edurev.2021.100408)"
+    author: "Kim, Y.-S. G., Yang, D., Reyes, M., & Connor, C."
+    q: 3
+    i: 3
+    n: 42 effect sizes for writing quality, from a review of 24 studies
+    kind: quant-synthesis
+    rigour: 3
+  - id: slavin-et-al-2019
+    resource: "https://eric.ed.gov/?id=ED612219"
+    title: "Slavin, R. E., Lake, C., Inns, A., Baye, A., Dachet, D., & Haslam, J. (2019). *Writing approaches in Years 3 to 13: Evidence review*. Education Endowment Foundation. [https://eric.ed.gov/?id=ED612219](https://eric.ed.gov/?id=ED612219)"
+    author: "Slavin, R. E., Lake, C., Inns, A., Baye, A., Dachet, D., & Haslam, J."
+    q: 3
+    i: "?"
+    n: two randomised trials (23 and 84 primary schools)
+    kind: quant-synthesis
+    rigour: 1
 ---
 
 # Strategy Instruction Improves Writing Quality
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · quant-synthesis `r?` · `q3` · `i3` large · n=20 studies (154 total effect sizes across the review; Grades 4–10)
-> **Currency** · newest study 2007 · not yet checked against its sources · not reviewed by a person
+> **Evidence** · 4 studies · 3 quant-synthesis `r1`–`r3`, 1 causal `r3` · `q3` · `i3` large
+> **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
 
 Explicit instruction in planning, revising, and editing strategies — including self-regulation of the writing process — improves the quality of students' written compositions.
 
 ## Subclaims
 
 `q3 i3` A meta-analysis of 20 experimental/quasi-experimental studies (Grades 4–10) finds explicit strategy instruction for planning, revising, and/or editing produces a large average weighted effect on writing quality, with the self-regulated strategy development (SRSD) variant outperforming other strategy-instruction approaches and struggling writers benefiting more than typically achieving peers. [→ Graham & Perin 2007](#graham-perin-2007)
+`q3 i3` In a randomised experiment with 207 community college students, strategy instruction with self-regulation improved essay quality (Glass's Δ = 1.18) and scores on a separate writing test (0.67). [→ MacArthur et al. 2022](#macarthur-et-al-2022)
+`q3 i3` In kindergarten to grade 3, self-regulated strategy development had a large average effect on writing quality (ES = 1.04, 42 effect sizes), mostly from small studies. [→ Kim et al. 2021](#kim-et-al-2021)
+`q3 i?` An English adaptation of self-regulated strategy development raised weaker writers' scores in one trial (+0.74) but had almost no average effect in a much larger one (+0.01). [→ Slavin et al. 2019](#slavin-et-al-2019)
 
 ## Evidence
 
@@ -42,6 +72,36 @@ Graham, S., & Perin, D. (2007). A meta-analysis of writing instruction for adole
 `q3 · meta-analysis of experimental/quasi-experimental studies (no preregistration stated)` · `i3 · large effect, weighted mean d=0.82 (95% CI 0.69–0.95)` · `n=20 studies (154 total effect sizes across the review; Grades 4–10)` · `quant-synthesis · r?`
 
 This meta-analysis of the adolescent (Grades 4–12) writing-intervention literature located 123 documents yielding 154 effect sizes across 11 treatment categories. Twenty of those effect sizes came from studies that taught students strategies for planning, revising, and/or editing text, all with explicit modeling, at least three days of instruction, and progression toward independent use. The weighted mean effect on writing quality was large (0.82) and every one of the 20 effect sizes was positive. The self-regulated strategy development (SRSD) model — which adds explicit self-regulation components (goal setting, self-monitoring, self-instruction, self-reinforcement) to the strategy teaching — produced a larger effect (1.14) than non-SRSD strategy instruction (0.62), and struggling writers showed larger gains (1.02) than the full range of classroom writers (0.70). Effects held across genres, grade bands, and several different control conditions (process writing, text-structure instruction, traditional instruction, unspecified controls), though the authors caution that no studies in this treatment involved students above 10th grade.
+
+### MacArthur et al. 2022
+
+MacArthur, C. A., Traga Philippakos, Z. A., May, H., & Compello, J. (2022). Strategy instruction with self-regulation in college developmental writing courses: Results from a randomized experiment. *Journal of Educational Psychology, 114*(4), 815–832. [https://doi.org/10.1037/edu0000705](https://doi.org/10.1037/edu0000705)
+
+`q3 · randomised experiment (instructors randomised)` · `i3 · large effect on the course essay, Glass's Δ = 1.18; medium on a standardised writing test, 0.67` · `n=207 community college students of 19 instructors` · `causal · r3`
+
+In a randomised experiment at two US community colleges, 19 instructors of developmental writing courses were assigned to teach a strategy curriculum or their usual course; 207 students completed. Students in the strategy courses learned to plan and revise by genre and to set goals, manage tasks and evaluate their own work. At the end of the course their argumentative essays were better (Glass's Δ = 1.18), and so was their writing on a separate standardised assessment (Glass's Δ = 0.67). Grammar and essay length did not improve reliably. The researchers also developed the curriculum. (Read in the version hosted by ERIC, ED614889.)
+
+> "For quality, the analysis found a statistically significant effect of condition, F(1,16) = 29.75, p < .0001, with a very large effect size, Glass’s Δ = 1.18, favoring the treatment group."
+
+### Kim et al. 2021
+
+Kim, Y.-S. G., Yang, D., Reyes, M., & Connor, C. (2021). Writing instruction improves students’ writing skills differentially depending on focal instruction and children: A meta-analysis for primary grade students. *Educational Research Review, 34*, 100408. [https://doi.org/10.1016/j.edurev.2021.100408](https://doi.org/10.1016/j.edurev.2021.100408)
+
+`q3 · meta-analysis of experiments and quasi-experiments` · `i3 · large effect on writing quality, ES = 1.04` · `n=42 effect sizes for writing quality, from a review of 24 studies` · `quant-synthesis · r3`
+
+A meta-analysis of 24 studies of writing instruction in kindergarten to grade 3 looked separately at self-regulated strategy development, which teaches children planning, goal setting and text structure explicitly. Its average effect on writing quality was large (ES = 1.04, 42 effect sizes). Teaching spelling and handwriting had no reliable average effect. The authors warn that most of the studies were small, with 10 to 62 students, and that results varied widely between studies. Different grades from Graham and Perin 2007 (kindergarten to grade 3 against grades 4 to 12), so little or no overlap in studies.
+
+> "SRSD had consistent positive effect sizes, specifically 1.04 in writing quality (p < .001, k = 42)"
+
+### Slavin et al. 2019
+
+Slavin, R. E., Lake, C., Inns, A., Baye, A., Dachet, D., & Haslam, J. (2019). *Writing approaches in Years 3 to 13: Evidence review*. Education Endowment Foundation. [https://eric.ed.gov/?id=ED612219](https://eric.ed.gov/?id=ED612219)
+
+`q3 · systematic review with pooled effects` · `i? · no effect size reported` · `n=two randomised trials (23 and 84 primary schools)` · `quant-synthesis · r1`
+
+A review of writing programmes that accepted only longer studies with independent measures describes two randomised trials of an English adaptation of self-regulated strategy development. In the first, in 23 primary schools, pupils expected to be weaker writers gained strongly (+0.74). In a much larger second trial, in 84 schools with 2,682 students and trainers who were not experts in the method, the average effect was +0.01. The weighted mean across the trials was +0.22 (p = .06). In the second trial's two-year cohort, low achievers did somewhat better (+0.26, p<.10) than high achievers (+0.06). The two trials date from 2014 and 2018, after Graham and Perin 2007.
+
+> "The average effect size across the two cohorts was +0.01."
 
 ## Discussion
 
@@ -79,6 +139,8 @@ Open questions for future evidence entries include the durability of effects aft
 
 **Open questions.** Most evidence comes from K–12 settings and structured genres (narrative, persuasive, expository); less is known about effects in higher education and open-ended or digital composing contexts. The meta-analysis recorded above covers explicit strategy instruction for planning, revising and editing in grades 4–10.
 
+Two newer sources agree with Graham and Perin (2007) and widen the range beyond grades 4 to 10: a meta-analysis for kindergarten to grade 3, built mostly on small studies, and a randomised experiment in college developmental courses, run by the curriculum's developers. The review by Slavin et al. (2019) shows a limit: an English version of self-regulated strategy development worked for weaker writers with expert trainers and had almost no average effect when teachers trained other teachers across many schools. The two trials also differed in pupils, length and test, so scale alone cannot be blamed.
+
 ## Learner Variables
 - [Writing Skills](../learner-variables/writing-skills.md) — outcome: instruction changes it
 
@@ -104,7 +166,7 @@ Open questions for future evidence entries include the durability of effects aft
 - [Most interviewees attributed writing improvement to explicit instruction, scaffolding and collaborative learning, and self-regulated writing, though some felt uncomfortable in pair work](gbsri-interview-attributions-and-pair-work-discomfort.md) — a narrower finding that bears on this claim
 - [In higher education, peer feedback improves writing more than no feedback or self-assessment, on evidence from only a few controlled studies](peer-feedback-improves-writing.md) — related
 - [In one keystroke-logging study, spontaneous sentence production under minimal planning is associated with gains in writers' self-rated understanding and with lower initial text quality](spontaneous-sentence-production-in-synthetic-planning-increases-understanding.md) — related
-- [In one graduate service-learning course, guided written reflection contained more analytic and integrative paragraphs than free reflection](guided-reflection-yields-more-higher-order-paragraphs-than-free.md) — a narrower finding that bears on this claim
+- [In small studies, reflection guided by specific questions tended to reach higher levels than free or loosely prompted reflection, though the results are not uniform](guided-reflection-yields-more-higher-order-paragraphs-than-free.md) — a narrower finding that bears on this claim
 - [Metacognitive prompts improve learning](metacognitive-prompts-improve-learning.md) — prompts are a common delivery mechanism for SRL strategy instruction
 - [All types of regulation can be explicitly taught and improved with time, effort, and effective feedback](regulation-skills-can-be-taught.md) — related
 - [Two writing teachers report that contract grading yields more total work from students, especially skilled writers who used to skip learning tasks](contract-yields-more-student-work.md) — related
@@ -136,3 +198,5 @@ Open questions for future evidence entries include the durability of effects aft
 - [The Self-Regulated Strategy Development model for teaching writing strategies yielded ES 0.84, exceeding the ES of 0.51 for other approaches to teaching writing strategies](srsd-writing-es-084-vs-other-strategies-051.md) — possibly the same claim (merge candidate)
 - [Meta-analyses identify effective writing and mathematics instructional practices with moderate effect sizes](writing-mathematics-effective-practices-effect-sizes.md) — a broader claim this one bears on
 - [Whether debating comes before or after SRSD writing lessons makes no significant difference to ninth graders' argumentative text quality](debate-before-or-after-srsd-no-difference-in-text-quality.md) — related
+- [Tekster, a strategy-focused writing instruction program, statistically significantly improves the writing quality of upper-elementary students, with an overall effect size of 0.32](tekster-improves-writing-quality-es-032.md) — narrower: a Dutch strategy programme for upper elementary pupils, small effect (0.32), independent authors
+- [Six of the 10 writing treatments tested in four or more independent comparisons improved students' writing performance](six-of-ten-writing-treatments-effective-grades-6-12.md) — wider; reports 0.59 for strategy instruction, shares an author with the study on this page

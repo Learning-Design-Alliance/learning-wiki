@@ -15,7 +15,7 @@ grain_size: unit
 # Project Space and Instructional Space
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 18 claims (12 for, 5 mixed, 1 against) · 24 studies (9 quant-synthesis, 4 causal, 4 qualitative, 4 theoretical, 3 review), `q1`–`q4` · 10 of 24 report an effect size · 12 claims rest on one study
+> **Evidence** · 18 claims (12 for, 5 mixed, 1 against) · 43 studies (18 causal, 14 quant-synthesis, 4 qualitative, 4 theoretical, 3 review), `q1`–`q4` · 19 of 43 report an effect size · 3 claims rest on one study
 
 ## Description and scope
 
@@ -109,7 +109,7 @@ Do not rank this design against an unmodified project unit or against direct ins
 ## The evidence by question
 
 - *Should learners working on a project find what they need by unguided search, or receive targeted instruction when they hit a gap?* [Minimal guidance is less effective for novices than explicit instruction](../claims/minimal-guidance-less-effective-for-novices.md) [+S]
-- *Does gating progress on each learner's mastery of a criterion raise achievement, and how do the standard and the pacing matter?* [Mastery Learning Improves Outcomes](../claims/mastery-learning-improves-outcomes.md) [+M]
+- *Does gating progress on each learner's mastery of a criterion raise achievement, and how do the standard and the pacing matter?* [Mastery learning improves achievement on average, with larger effects on tests made for the course than on standardized tests](../claims/mastery-learning-improves-outcomes.md) [+M]
 
 ## Phases and elements
 <!-- One line per phase: the element it uses. learning-design-spec resolves an element to the packs and components that realise it. Written by sequence_designs.py --patterns where two models agreed on the element; each phase is quoted from this page's sequence. -->

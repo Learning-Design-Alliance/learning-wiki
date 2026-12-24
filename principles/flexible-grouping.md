@@ -31,7 +31,7 @@ sources:
 # Flexible Grouping
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 47 claims (23 for, 21 mixed, 3 against) · 51 studies (18 causal, 11 quant-synthesis, 9 review, 4 qualitative, 3 associational, 3 design, 3 theoretical), `q1`–`q4` · 10 of 51 report an effect size · 36 claims rest on one study
+> **Evidence** · 4 claims (3 for, 1 mixed) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 4 claims rest on one study
 
 ## Conditional relationship
 
@@ -143,7 +143,7 @@ Outside that programme the wiki holds only second-hand statements: [A practice-f
 
 **Limiting and qualifying claims, all weak.** On composition and labelling the wiki holds only opinion and observation, and they point in different directions:
 
-- [Heterogeneously grouped teams show more benefits than homogeneously formed teams](../claims/heterogeneous-teams-more-benefits-than-homogeneous.md) [+W]: one sentence in an introductory chapter citing earlier research; no study details (`q1`).
+- [A review reports more benefits for heterogeneously than for homogeneously formed teams, but two controlled studies in college biology detected no overall difference in learning](../claims/heterogeneous-teams-more-benefits-than-homogeneous.md) [+W]: one sentence in an introductory chapter citing earlier research; no study details (`q1`).
 - [Homogeneous grouping for reading instruction and heterogeneous grouping for discussion groups each serve distinct purposes](../claims/mixed-homogeneous-heterogeneous-grouping.md) [~W]: an essay arguing from experience for both plans, against all-day heterogeneous grouping (`q1`). It matches this page's split between similar-need and mixed groups, and is no evidence for it.
 - [Cooperative learning has drawbacks including slow learners depending on fast achievers, so teachers should stress both cooperative and individual work](../claims/cooperative-learning-versus-individual-endeavors.md) [~W]: the same essay; the reason the default design ends every cycle with individual work.
 - [Students segregated into language cliques whenever allowed to choose peer interactions, despite the 50-50 enrollment design](../claims/language-clique-segregation-peer-choice.md) [~W]: observations in one dual-language school (`q2`, qualitative). It limits learner-chosen grouping when mixing is the goal.
@@ -312,7 +312,7 @@ Flexible grouping is most useful when learner need changes across tasks and over
 # Flexibly Vary Grouping Arrangements in Science Based on Objectives, Learners, and Activity
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · no claims cited
+> **Evidence** · 4 claims (3 for, 1 mixed) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 4 claims rest on one study
 
 ## Description
 The digest argues that teaching is far too complex for any one grouping type to be universally correct in science. Teachers should match grouping format to the learning purpose, drawing on experiments, audiovisual viewing, committees, discussion groups, interest groups, cross-grade groups, and learning centers. The digest states that 'teaching is far too complex' for one grouping type to fit every situation.

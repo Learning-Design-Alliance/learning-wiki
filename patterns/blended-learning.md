@@ -15,7 +15,7 @@ grain_size: course
 # Blended Learning
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 160 claims (108 for, 49 mixed, 3 against) · 111 studies (65 causal, 17 quant-synthesis, 12 associational, 7 review, 4 qualitative, 3 design, 3 theoretical), `q1`–`q4` · 29 of 111 report an effect size · 153 claims rest on one study
+> **Evidence** · 164 claims (115 for, 46 mixed, 3 against) · 121 studies (73 causal, 18 quant-synthesis, 12 associational, 7 review, 4 qualitative, 4 design, 3 theoretical), `q1`–`q4` · 36 of 121 report an effect size · 154 claims rest on one study
 
 ## Description and scope
 

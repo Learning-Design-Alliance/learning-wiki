@@ -17,7 +17,7 @@ sources:
 # Integrated clinical skills program alternating lectures, simulator training, bedside practice and case-based integration
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 2 studies (1 causal, 1 quant-synthesis), `q1`–`q4` · 1 of 2 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 4 studies (3 quant-synthesis, 1 causal), `q1`–`q4` · 3 of 4 report an effect size · 1 claim rests on one study
 
 ## Description
 The article's program arranges each teaching section across four components: classroom lectures, repeated simulator training before patient contact, practice on real patients to strengthen and verify clinical ideas, and "Multidisciplinary integration of clinical information and basic medical science, and clinical skills based on the cases in the ward or the scenarios". Table 1 allocates hours to these components for PE, four internal punctures, diagnostics, internal medicine and internship.

@@ -47,7 +47,7 @@ sources:
 # Scaffolding and Fading
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 52 claims (24 for, 26 mixed, 2 against) · 52 studies (20 causal, 11 review, 8 theoretical, 5 qualitative, 4 associational, 3 quant-synthesis, 1 design), `q1`–`q4` · 8 of 52 report an effect size · 44 claims rest on one study
+> **Evidence** · 3 claims (2 for, 1 mixed) · 3 studies (1 causal, 1 review, 1 theoretical), `q1`–`q2` · 0 of 3 report an effect size · 3 claims rest on one study
 
 ## Conditional relationship
 
@@ -264,7 +264,7 @@ Scaffolding and fading work because novices often need temporary support to perf
 # Scaffolding & Fading
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 3 claims (3 unmarked) · 8 studies (3 causal, 2 review, 1 quant-synthesis, 1 qualitative, 1 theoretical), `q3`–`q4` · 0 of 8 report an effect size · 1 claim rests on one study
+> **Evidence** · 3 claims (2 for, 1 mixed) · 3 studies (1 causal, 1 review, 1 theoretical), `q1`–`q2` · 0 of 3 report an effect size · 3 claims rest on one study
 
 ## Description
 Scaffolding & Fading is the short-form canonical target for designs that provide temporary support and then reduce it as learner independence grows.
@@ -331,7 +331,7 @@ Scaffolding and fading matter when learners are expected to perform work they ca
 # Cognitive Apprenticeship
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 3 claims (2 for, 1 mixed) · 8 studies (3 causal, 2 review, 1 quant-synthesis, 1 qualitative, 1 theoretical), `q3`–`q4` · 0 of 8 report an effect size · 1 claim rests on one study
+> **Evidence** · 3 claims (2 for, 1 mixed) · 3 studies (1 causal, 1 review, 1 theoretical), `q1`–`q2` · 0 of 3 report an effect size · 3 claims rest on one study
 
 ## Description
 Cognitive apprenticeship is the principle of making expert thinking visible through modeling, coaching, scaffolding, and gradual participation in authentic tasks.
@@ -401,7 +401,7 @@ Cognitive apprenticeship is most valuable where the important knowledge is embed
 # Adult help should promote children as active agents of their own learning, not only subject-matter assimilation
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · no claims cited
+> **Evidence** · 3 claims (2 for, 1 mixed) · 3 studies (1 causal, 1 review, 1 theoretical), `q1`–`q2` · 0 of 3 report an effect size · 3 claims rest on one study
 
 ## Description
 Citing Zaretskii (2009), the article states that adult help given to a child working on learning difficulties, whether from a teacher, psychologist, or parent, serves a dual purpose. It can support assimilation of a particular academic subject and also "promote other processes essential to developing children as active agents of their own learning." This frames adult assistance as building learner agency alongside immediate academic gains.
@@ -442,7 +442,7 @@ Citing Zaretskii (2009), the article states that adult help given to a child wor
 # Four-quadrant progression from unready learner to independent library user with matching instructor behavior
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 2 claims (1 for, 1 against) · 2 studies (2 theoretical), `q1` · 0 of 2 report an effect size · 2 claims rest on one study
+> **Evidence** · 3 claims (2 for, 1 mixed) · 3 studies (1 causal, 1 review, 1 theoretical), `q1`–`q2` · 0 of 3 report an effect size · 3 claims rest on one study
 
 ## Description
 The paper organizes library learners into four developmental quadrants, each calling for a different instructor stance. Quadrant one students are unready and unable and receive high support and high direction, often more telling than teaching; quadrant two students, the "average freshman", receive high direction and support with more teaching and critical-thinking assignments; quadrant three students receive low direction and medium support as the librarian shifts to consultant; quadrant four independent users receive low direction and support, mainly through signage. The charted pattern pairs student characteristics with supportive instructor behavior at each level.
@@ -482,7 +482,7 @@ The paper organizes library learners into four developmental quadrants, each cal
 # Three fading-based scaffolding approaches: supportive, intrinsic and reflective scaffolding
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 3 claims (1 for, 2 mixed) · 5 studies (3 review, 2 causal), `q1`–`q3` · 0 of 5 report an effect size · 1 claim rests on one study
+> **Evidence** · 3 claims (2 for, 1 mixed) · 3 studies (1 causal, 1 review, 1 theoretical), `q1`–`q2` · 0 of 3 report an effect size · 3 claims rest on one study
 
 ## Description
 The paper enumerates three scaffolding approaches based on fading, drawn from Jackson et al. (1998). "As supportive scaffolding fades, the task is the same as it was before, but the goal is for the learner to have internalized the procedures and concepts which had been scaffolded". In intrinsic scaffolding the task changes as the scaffold fades, gradually introducing underlying complexity. Reflective scaffolding makes reflection explicit by eliciting articulation, for example player-character conversation with an NPC, faded by gradually disabling conversations from most to least helpful.

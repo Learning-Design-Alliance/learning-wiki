@@ -13,7 +13,7 @@ generated:
 # Epitome (Elaboration Theory)
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 3 claims (2 for, 1 mixed) · 6 studies (3 review, 2 theoretical, 1 causal), `q2`–`q3` · 0 of 6 report an effect size · 1 claim rests on one study
+> **Evidence** · 3 claims (2 for, 1 mixed) · 7 studies (3 review, 2 theoretical, 1 causal, 1 quant-synthesis), `q2`–`q3` · 1 of 7 report an effect size
 
 ## Description
 An epitome is a deliberately simplified, holistic version of the full content — the most fundamental ideas and a representative whole task — presented before any detailed elaboration. In [Elaboration Theory](../patterns/elaboration-theory.md), successive passes then add complexity layer by layer, so learners always hold a complete (if coarse) picture of the subject rather than accumulating isolated parts.

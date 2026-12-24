@@ -31,7 +31,7 @@ sources:
 # Phonics
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 39 claims (24 for, 9 mixed, 6 against) · 54 studies (16 causal, 14 quant-synthesis, 12 review, 6 theoretical, 5 associational, 1 qualitative), `q1`–`q4` · 16 of 54 report an effect size · 27 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Conditional relationship
 
@@ -324,7 +324,7 @@ Phonics works because skilled reading depends on building automatic orthographic
 # Explicit Instruction: Phonics
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 4 claims (3 for, 1 mixed) · 11 studies (5 causal, 3 review, 1 quant-synthesis, 1 qualitative, 1 theoretical), `q2`–`q4` · 0 of 11 report an effect size
+> **Evidence** · no claims cited
 
 ## Description
 Adult learners who struggle with foundational reading skills, including decoding and phonemic awareness, can benefit from explicit phonics instruction. Phonics instruction specifically addresses word-level reading by connecting letters to sounds, aiding learners in reading and comprehending text. Direct instruction that resembles early reading instruction assists adult literacy learning, particularly as adult readers may need to unlearn ineffective reading and writing habits. This process requires explicit teaching and sufficient practice to ensure retention of skills for transfer into long-term memory.
@@ -400,7 +400,7 @@ Explicit phonics instruction is appropriate when word-level reading is the bottl
 # Devote class time in L2 reading instruction to bottom-up phonological practice rather than relying solely on top-down or translation-based approaches
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 Based on the finding that pronunciation practice outperformed traditional translation-based reading instruction, the article recommends that reading instruction include explicit work on lower-level phonological processing. As the article states, "it is suggested that some time must be devoted in reading classes to development of relatively bottom-up concerns such as practice on pronunciation." This principle challenges the common assumption that higher-level processes reduce the contribution of lower-level processes in L2 reading.

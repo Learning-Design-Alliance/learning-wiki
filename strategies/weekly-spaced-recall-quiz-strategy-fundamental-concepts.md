@@ -17,7 +17,7 @@ sources:
 # Implement weekly low-stakes spaced recall quizzes cycling fundamental concepts monthly, with a plan to address student frustration
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · 3 claims (3 for) · 2 studies (2 causal), `q3` · 0 of 2 report an effect size · 2 claims rest on one study
 
 ## Description
 A classroom strategy in which a small portion of weekly class time is used for short timed quizzes on previously taught fundamental concepts, with concepts cycling roughly monthly. The article found that "identifying essential knowledge such as fundamental concepts and then providing students weekly spaced quizzes where the identified concepts cycle monthly, positively effects students' ability to recall those concepts at the end of the academic year." Quizzes were worth only 4% of the grade to keep them low stakes.

@@ -45,7 +45,7 @@ The review reports that "Variability in DP adherence across studies influenced o
 Problems in the article itself, found on checking this page against it: The abstract says the most structured programs gave the greatest benefits; the results and discussion say skill gains did not track the number of deliberate-practice elements used.
 
 ## Related Claims
-- [Personalized Learning Effects Vary With Fidelity](personalized-learning-effects-vary-with-fidelity.md) — a broader claim this one bears on
+- [One evaluation suggests personalized learning works better where schools implement it more fully; another found no clear relationship](personalized-learning-effects-vary-with-fidelity.md) — a broader claim this one bears on
 - [Fidelity of implementation of early language curricula varies widely across teachers and studies](wide-variability-foi-early-language-curricula.md) — a broader claim this one bears on
 - [Teachers adhered less to scaffolding than to fully scripted curriculum components in two of three studies](scaffolding-lower-adherence-than-scripted-components.md) — a broader claim this one bears on
 - [DP-informed simulation-based surgical training is associated with improved psychomotor skill acquisition in laparoscopic surgery](dp-informed-sbst-improves-laparoscopic-psychomotor-skills.md) — related

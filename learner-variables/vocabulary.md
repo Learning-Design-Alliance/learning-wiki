@@ -13,7 +13,7 @@ generated:
 # Vocabulary
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 269 claims (191 show a difference, 40 mixed, 38 no difference) · 186 studies (119 causal, 34 associational, 15 quant-synthesis, 13 review, 3 theoretical, 1 qualitative, 1 design), `q1`–`q4` · 57 of 186 report an effect size · 261 claims rest on one study
+> **Evidence** · 269 claims (191 show a difference, 40 mixed, 38 no difference) · 193 studies (125 causal, 34 associational, 16 quant-synthesis, 13 review, 3 theoretical, 1 qualitative, 1 design), `q1`–`q4` · 58 of 193 report an effect size · 258 claims rest on one study
 
 ## Description
 Vocabulary is the store of words a learner understands (receptive vocabulary) and uses (expressive or productive vocabulary), together with the strategies they use to work out unfamiliar words. It is measured with picture-vocabulary tests, in which a learner picks the picture matching a spoken word, with language samples that count the number and variety of words used, and, for older students, with measures of academic language features in writing.
@@ -76,7 +76,7 @@ The page sits within the wiki's broader [reading and language](reading-and-langu
 - [Reading Apprenticeship® showed no statistically significant effects on most GRADE outcomes: Cohort 1 comprehension and vocabulary, and Cohort 2 vocabulary](../claims/reading-apprenticeship-null-grade-outcomes.md) [-M] — instruction changes it
 - [Single exposures yield partial word knowledge, and repeated encounters in varied contexts build complete word meaning (fast mapping then full mapping)](../claims/fast-mapping-full-mapping-word-learning.md) [+M] — instruction changes it
 - [Stevens and Slavin (1995) found statistically significant positive effects of CIRC on CAT Reading Comprehension and Vocabulary subtests, while Jewell (1994) found no statistically significant effects](../claims/circ-comprehension-findings-mixed-across-two-quasi-experiments.md) [~M] — instruction changes it
-- [Supplemental computer-based spaced repetition activities nearly triple long-term vocabulary retention in EFL students compared with conventional instruction alone](../claims/spaced-repetition-supplement-triples-vocabulary-retention.md) [+M] — instruction changes it
+- [Adding computer-based spaced repetition practice improves vocabulary over usual English classes, with long-term retention nearly tripled in one study](../claims/spaced-repetition-supplement-triples-vocabulary-retention.md) [+M] — instruction changes it
 - [Task-essentialness and productive use of new words in goal-directed activity may positively affect vocabulary learning and retention](../claims/task-essentialness-goal-directed-vocabulary-retention.md) [+W] — instruction changes it
 - [Technology-enhanced stories show no significant additional effect on receptive vocabulary compared with traditional storybook reading](../claims/technology-stories-no-receptive-vocabulary-effect.md) [-M] — instruction changes it
 - [Technology-enhanced stories yield a small but significant additional benefit over traditional story presentations for story comprehension and expressive vocabulary in young children](../claims/technology-enhanced-stories-small-benefit-comprehension-expressive-vocabulary.md) [+M] — instruction changes it

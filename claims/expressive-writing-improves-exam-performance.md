@@ -66,7 +66,7 @@ A meta-analysis of the single-session expressive-writing literature (the paradig
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does a brief regulation exercise before an evaluation (writing about worries, relabelling the feeling) protect anxious learners' performance?* This table gathers the studies behind this claim and the 4 narrower claims that bear on it: **6 distinct studies** (2 causal, 2 quant-synthesis, 1 associational, 1 theoretical), `q1`–`q4`, 4 of 6 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does a brief regulation exercise before an evaluation (writing about worries, relabelling the feeling) protect anxious learners' performance?* This table gathers the studies behind this claim and the 4 narrower claims that bear on it: **9 distinct studies** (3 quant-synthesis, 3 associational, 2 causal, 1 theoretical), `q1`–`q4`, 6 of 9 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|

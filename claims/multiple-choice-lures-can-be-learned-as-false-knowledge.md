@@ -6,9 +6,9 @@ id: multiple-choice-lures-can-be-learned-as-false-knowledge
 status: review
 generated:
   by: claude/unspecified
-  at: 2026-09-24
+  at: 2026-12-24
 evidence_strength: weak
-newest_evidence: 2017
+newest_evidence: 2025
 sources:
   - id: karpicke-2017
     resource: "https://doi.org/10.1016/B978-0-12-809324-5.21055-9"
@@ -26,17 +26,47 @@ sources:
     i: "?"
     kind: review
     rigour: 2
+  - id: fazio-et-al-2010
+    resource: "https://doi.org/10.3758/mc.38.4.407"
+    title: "Fazio, L. K., Agarwal, P. K., Marsh, E. J., & Roediger, H. L. (2010). Memorial consequences of multiple-choice testing on immediate and delayed tests. *Memory & Cognition, 38*(4), 407-418. [https://doi.org/10.3758/mc.38.4.407](https://doi.org/10.3758/mc.38.4.407)"
+    author: "Fazio, L. K., Agarwal, P. K., Marsh, E. J., & Roediger, H. L."
+    q: 3
+    i: 3
+    n: 72 undergraduates
+    kind: causal
+    rigour: 2
+  - id: marsh-et-al-2012
+    resource: "https://doi.org/10.1080/09658211.2012.708757"
+    title: "Marsh, E. J., Fazio, L. K., & Goswick, A. E. (2012). Memorial consequences of testing school-aged children. *Memory, 20*(8), 899-906. [https://doi.org/10.1080/09658211.2012.708757](https://doi.org/10.1080/09658211.2012.708757)"
+    author: "Marsh, E. J., Fazio, L. K., & Goswick, A. E."
+    q: 3
+    i: 3
+    n: 14 second graders in the no-feedback group (36 in all)
+    kind: causal
+    rigour: 2
+  - id: james-storm-2025
+    resource: "https://doi.org/10.3390/bs15081060"
+    title: "James, K. K., & Storm, B. C. (2025). Sorry, Am I Intruding? Comparing Performance and Intrusion Rates for Pretested and Posttested Information. *Behavioral Sciences, 15*(8), 1060. [https://doi.org/10.3390/bs15081060](https://doi.org/10.3390/bs15081060)"
+    author: "James, K. K., & Storm, B. C."
+    q: 3
+    i: 2
+    n: 128 undergraduates
+    kind: causal
+    rigour: 2
 ---
 
 # Taking initial multiple-choice tests without feedback can lead students to later produce the incorrect lure answers they selected, even when an overall retrieval practice benefit occurs
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · review `r2`–`r3` · `q2`
-> **Currency** · newest study 2017 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
+> **Evidence** · 4 studies (5 entries) · 3 causal `r2`, 1 review `r2`–`r3` · `q2`–`q3` · `i2`–`i3`
+> **Currency** · newest study 2025 · 1 of 5 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The chapter reports, citing Roediger and Marsh (2005), that on a later cued recall test students tended to produce incorrect responses they had selected on the initial multiple-choice test. [→ Karpicke 2017](#karpicke-2017)
 `q2 i?` The chapter reports, citing Marsh et al. (2009), that initial multiple-choice SAT II questions increased intrusions of incorrect items on a final short-answer test relative to no test. [→ Karpicke 2017 (2)](#karpicke-2017-2)
+`q3 i3` Multiple-choice questions without feedback raised both correct answers and lure answers on a later recall test, and the rise in lure answers shrank but did not vanish after a week. [→ Fazio et al. 2010](#fazio-et-al-2010)
+`q3 i3` Second graders tested without feedback later gave multiple-choice lures as answers, and on hard questions this cost outweighed the benefit. [→ Marsh et al. 2012](#marsh-et-al-2012)
+`q3 i2` False statements on a true/false test without feedback also came back as wrong answers on a recall test minutes later. [→ James & Storm 2025](#james-storm-2025)
 
 ## Evidence
 
@@ -60,19 +90,55 @@ The chapter reports Marsh et al. (2009), with college students answering SAT II 
 
 > "However, taking the initial multiple-choice tests increased the likelihood that students would intrude incorrect items on the ﬁnal short-answer test, relative to the no-test control condition."
 
+### Fazio et al. 2010
+
+Fazio, L. K., Agarwal, P. K., Marsh, E. J., & Roediger, H. L. (2010). Memorial consequences of multiple-choice testing on immediate and delayed tests. *Memory & Cognition, 38*(4), 407-418. [https://doi.org/10.3758/mc.38.4.407](https://doi.org/10.3758/mc.38.4.407)
+
+`q3 · within-student experiment, fully counterbalanced` · `i3 · large effect on the immediate test, partial eta squared = .25 for number of answer choices` · `n=72 undergraduates` · `causal · r2`
+
+Undergraduates read 18 of 36 short passages and answered multiple-choice questions with 2, 4 or 6 choices and no feedback, then cued-recall questions the same day and a week later. The multiple-choice test raised correct recall the same day (57% against 35% for untested questions). It also raised lure answers, from 16% for untested questions to 30% after six-choice questions. A week later lure answers were 18% and 22%, a smaller but still reliable difference.
+
+> "Lure production increased from .16 with zero alternatives (not-tested items) to .30 with six alternatives on the immediate test, a difference of 14%, t(71) = 6.64, SEM = .02. On the delayed test, lure production increased from .18 with zero alternatives to .22 with six alternatives, a difference of only 4%, but this difference was still significant t(71) = 2.17, SEM = .02."
+
+### Marsh et al. 2012
+
+Marsh, E. J., Fazio, L. K., & Goswick, A. E. (2012). Memorial consequences of testing school-aged children. *Memory, 20*(8), 899-906. [https://doi.org/10.1080/09658211.2012.708757](https://doi.org/10.1080/09658211.2012.708757)
+
+`q3 · experiment, tested and untested questions compared within children` · `i3 · large effect, d = 1.59 without feedback` · `n=14 second graders in the no-feedback group (36 in all)` · `causal · r2`
+
+Fourteen second graders answered a multiple-choice general knowledge test aloud with no feedback, then a short-answer test a few minutes later that warned against guessing. They gave multiple-choice lures on 18% of questions that had been on the first test and 3% of new questions. Across the 36 children in the study, including those given feedback, the first test also raised correct answers (59% against 25%). For hard questions without feedback, the rise in lure answers was larger than the rise in correct answers.
+
+> "However, for hard questions prior multiple-choice testing yielded a larger increase in multiple-choice lure answers (+23%) than in correct answers (+16%)."
+
+### James & Storm 2025
+
+James, K. K., & Storm, B. C. (2025). Sorry, Am I Intruding? Comparing Performance and Intrusion Rates for Pretested and Posttested Information. *Behavioral Sciences, 15*(8), 1060. [https://doi.org/10.3390/bs15081060](https://doi.org/10.3390/bs15081060)
+
+`q3 · within-student experiment with counterbalanced items (Experiment 1)` · `i2 · medium effect, d = 0.75 against untested items` · `n=128 undergraduates` · `causal · r2`
+
+In Experiment 1, undergraduates read two passages and took a true/false test, with no feedback, before one passage and after the other. On a cued-recall test five minutes later, the false detail came back on 19% of answers for facts shown as false statements after reading, against 3% for untested facts. Recall of those facts was not harmed overall. The test was true/false, so students saw one false statement and did not choose among several lures.
+
+> "the intrusion rate was significantly higher for False-Tested items (M = 0.19, SD = 0.21) than both Untested items (M = 0.03, SD = 0.06), t(127) = 8.45, p < 0.001, d = 0.75, 95% CI [0.55, 0.94]"
+
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Can taking a multiple-choice test teach learners the wrong answers it shows them, and does feedback prevent that?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **2 distinct studies** (1 review, 1 causal), `q2`–`q3`, 1 of 2 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Can taking a multiple-choice test teach learners the wrong answers it shows them, and does feedback prevent that?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **5 distinct studies** (4 causal, 1 review), `q2`–`q3`, 4 of 5 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [Karpicke 2017](https://doi.org/10.1016/b978-0-12-809324-5.21055-9) | q2 · review · r3 | i? | this claim; [Providing feedback after initial multiple-choice tests cut lure intrusions on final short-](feedback-after-multiple-choice-tests-halves-lure-intrusions.md) (qualifies) |
+| [Fazio et al. 2010](https://doi.org/10.3758/mc.38.4.407) | q3 · causal · r2 | i3 · large effect on the immediate test, partial eta squared = .25 for number of answer choices | this claim |
+| [Marsh et al. 2012](https://doi.org/10.1080/09658211.2012.708757) | q3 · causal · r2 | i3 · large effect, d = 1.59 without feedback; i3 · large effect, partial eta squared = .37 for the feedback by testing interaction | this claim; [Providing feedback after initial multiple-choice tests cut lure intrusions on final short-](feedback-after-multiple-choice-tests-halves-lure-intrusions.md) (qualifies) |
+| [James & Storm 2025](https://doi.org/10.3390/bs15081060) | q3 · causal · r2 | i2 · medium effect, d = 0.75 against untested items; i? | this claim; [Providing feedback after initial multiple-choice tests cut lure intrusions on final short-](feedback-after-multiple-choice-tests-halves-lure-intrusions.md) (qualifies) |
 | [Andrew C. Butler and Henry L. Roediger III 2008](https://doi.org/10.3758/mc.36.3.604) | q3 · causal · r2 | i3; i?; i2 | [Taking a multiple-choice test produces a testing effect on later cued recall, but testing ](mc-testing-effect-and-net-harm-boundary.md) (supports); [Feedback on a multiple-choice test sharply reduces lure intrusions on a later cued recall ](feedback-reduces-lure-intrusions.md) (qualifies) |
 <!-- synthesis:end -->
 
 ## Discussion
+
 Problems in the article itself, found on checking this page against it: src_001.txt is cut off at about 120,000 characters, partway through section 2.27.6.2, so the sections behind classroom-quizzing-improves-exam-performance-across-grades-and-content, students-report-classroom-retrieval-practice-helps-learning-and-reduces-exam-nervousness, whether-element-interactivity-limits-retrieval-practice-effects-is-contested and two entries of retrieval-practice-benefits-extend-to-nonverbal-spatial-and-differently-structured-text-materials could not be read; those were checked only against the sentences the pages quote.
+
+The added studies point the same way as the chapter: tests without feedback raised both correct answers and answers copied from the wrong options. Fazio et al. 2010 and Marsh et al. 2012 come from the group whose earlier experiments the chapter describes; James & Storm 2025 is from other laboratories but used true/false tests. Two of the three final tests came within minutes, and in the one with a week of delay the effect was much smaller.
 
 ## Related Claims
 

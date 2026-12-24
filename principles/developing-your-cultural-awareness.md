@@ -26,7 +26,7 @@ sources:
 # Developing Your Cultural Awareness
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 20 claims (12 for, 8 mixed) · 26 studies (8 causal, 8 review, 3 quant-synthesis, 3 associational, 3 qualitative, 1 theoretical), `q1`–`q4` · 2 of 26 report an effect size · 15 claims rest on one study
+> **Evidence** · 20 claims (12 for, 8 mixed) · 28 studies (8 causal, 8 review, 5 associational, 3 quant-synthesis, 3 qualitative, 1 theoretical), `q1`–`q4` · 1 of 28 report an effect size · 14 claims rest on one study
 
 ## Conditional relationship
 

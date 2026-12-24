@@ -65,7 +65,7 @@ Participants used a web-based programme to learn GRE-type vocabulary word pairs,
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Will learners space their study on their own?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **7 distinct studies** (2 causal, 2 review, 2 design, 1 associational), `q2`–`q3`, 0 of 7 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Will learners space their study on their own?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **10 distinct studies** (4 associational, 2 causal, 2 review, 2 design), `q1`–`q3`, 0 of 10 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -76,6 +76,9 @@ Participants used a web-based programme to learn GRE-type vocabulary word pairs,
 | [transfer-funnel](https://doi.org/10.48550/arxiv.2607.01692) | q2 · design · r2 | i? | [Students rarely open transfer-practice cards immediately after solving; some want such problems organized into delayed, spaced wrong-book review instead](transfer-practice-timing-mismatch-delayed-review.md) (qualifies) |
 | transfer-funnel (2) | q2 · design · r3 | i? | [Students rarely open transfer-practice cards immediately after solving; some want such problems organized into delayed, spaced wrong-book review instead](transfer-practice-timing-mismatch-delayed-review.md) (qualifies) |
 | [Carpenter 2022](https://doi.org/10.1038/s44159-022-00089-1) | q2 · review · r2 | i? | [Learners underuse effective learning strategies such as spacing and retrieval practice](learners-underuse-effective-learning-strategies.md) (supports) |
+| [Hartwig & Dunlosky 2012](https://doi.org/10.3758/s13423-011-0181-y) | q2 · associational · r1 | i? | [Learners underuse effective learning strategies such as spacing and retrieval practice](learners-underuse-effective-learning-strategies.md) (supports) |
+| [Fergus 2022](https://doi.org/10.53761/1.19.2.8) | q1 · associational · r1 | i? | [Learners underuse effective learning strategies such as spacing and retrieval practice](learners-underuse-effective-learning-strategies.md) (supports) |
+| [Feenstra et al. 2024](https://doi.org/10.1007/s44217-024-00312-6) | q1 · associational · r1 | i? | [Learners underuse effective learning strategies such as spacing and retrieval practice](learners-underuse-effective-learning-strategies.md) (supports) |
 <!-- synthesis:end -->
 
 ## Discussion
@@ -129,7 +132,6 @@ Participants used a web-based programme to learn GRE-type vocabulary word pairs,
 - [Students rarely open transfer-practice cards immediately after solving; some want such problems organized into delayed, spaced wrong-book review instead](transfer-practice-timing-mismatch-delayed-review.md) — related
 - [Good learners do not always adhere to established practice principles; low contextual interference can still produce good learning](good-learners-violate-practice-principles.md) — related
 - [Spaced retrieval practice outperformed both massed retrieval practice and no-practice control on delayed financial knowledge, while massed and control did not differ](spaced-beats-massed-and-control-financial-knowledge.md) — related
-- [Spacing out retrieval practice produces better long-term retention than massing it](spaced-retrieval-outperforms-restudy.md) — related
 - [Strategies that reduce fluency and increase perceived difficulty (e.g., self-testing, spaced practice) often yield superior long-term learning, contrary to student beliefs](fluency-misleads-judgments-of-learning.md) — related
 - [In Experiment 1, personalized feedback after the test made students significantly more positive about interleaved studying, yet they still did not consider it more effective or desirable than blocked studying](feedback-improves-interleaved-considerations-exp1.md) — a narrower finding that bears on this claim
 - [In Experiment 1, students' prospective judgments of learning were higher for blocked studying even though actual test performance was higher for interleaved studying](jol-outcome-dissociation-interleaved-exp1.md) — a narrower finding that bears on this claim

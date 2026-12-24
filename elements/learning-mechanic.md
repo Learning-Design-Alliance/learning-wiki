@@ -34,7 +34,7 @@ sources:
 # Learning Mechanic
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 2 claims (1 for, 1 mixed) · 2 studies (1 causal, 1 theoretical), `q2`–`q3` · 0 of 2 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (1 for, 1 mixed) · 3 studies (1 causal, 1 quant-synthesis, 1 theoretical), `q2`–`q3` · 1 of 3 report an effect size · 1 claim rests on one study
 
 ## Description
 A **game mechanic** is what a game lets you do — "the various actions, behaviors and control mechanisms afforded to the player within a game context" (Hunicke, LeBlanc, & Zubek, 2004, p. 3), or more narrowly the *core* mechanic, "the essential play activity players perform again and again and again" (Salen & Zimmerman, 2003, p. 316). A **learning mechanic** is the same idea asked of the learning, and Plass and colleagues define it in deliberate parallel:
@@ -69,7 +69,7 @@ The worked example in the source is *Noobs vs. Leets*, a middle-school geometry 
 - Learners who can be given genuine choice within the rule system without the goal being lost
 
 ### Target Learning Goals
-- Concept and rule application, at the conceptual level rather than the level of computing the answer [A training-design argument, not tested by any study recorded here, holds that practising whole complex tasks improves transfer of complex skills](../claims/whole-task-performance-improves-transfer.md) [+M]
+- Concept and rule application, at the conceptual level rather than the level of computing the answer [Courses built around whole tasks with the 4C/ID model raised performance on average in one meta-analysis, but no study recorded here isolates whole-task practice as the cause of better transfer](../claims/whole-task-performance-improves-transfer.md) [+M]
 - Mental models of a system: through the representations and rules of the game, players form understandings of analogous real-world systems, including how the variables in them interact — what Bogost (2008) calls procedural rhetoric, arguments made "through the authorship of rules of behavior, the construction of dynamic models" (p. 125)
 - Strategy selection and revision, since games present series of choices and react to them with new challenges
 

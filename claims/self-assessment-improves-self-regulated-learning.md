@@ -4,11 +4,11 @@ title: Self Assessment Improves Self Regulated Learning
 status: review
 generated:
   by: claude/unspecified
-  at: 2026-09-25
+  at: 2026-12-24
 id: self-assessment-improves-self-regulated-learning
 aliases: [self-assessment-against-criteria-supports-self-regulated-learning]
 evidence_strength: unrated
-newest_evidence: 2017
+newest_evidence: 2026
 sources:
   - id: panadero-et-al-2017
     resource: "https://doi.org/10.1016/j.edurev.2017.08.004"
@@ -19,19 +19,59 @@ sources:
     n: 2,305 students across 19 studies
     kind: quant-synthesis
     rigour: "?"
+  - id: ebbes-et-al-2026
+    resource: "https://doi.org/10.1007/s11409-026-09485-x"
+    title: "Ebbes, R., Zee, M., Jansen, B. R. J., Koomen, H. M. Y., & Schuitema, J. A. (2026). The role of self-assessment in self-regulated learning in elementary education. *Metacognition and Learning, 21*(1), 36. [https://doi.org/10.1007/s11409-026-09485-x](https://doi.org/10.1007/s11409-026-09485-x)"
+    author: "Ebbes, R., Zee, M., Jansen, B. R. J., Koomen, H. M. Y., & Schuitema, J. A."
+    q: 3
+    i: "?"
+    n: 187 Dutch elementary school children
+    kind: causal
+    rigour: 2
+  - id: beekman-et-al-2021
+    resource: "https://doi.org/10.3389/feduc.2021.746819"
+    title: "Beekman, K., Joosten-Ten Brinke, D., & Boshuizen, E. (2021). Sustainability of developed self-regulation by means of formative assessment among young adolescents: A longitudinal study. *Frontiers in Education, 6*, 746819. [https://doi.org/10.3389/feduc.2021.746819](https://doi.org/10.3389/feduc.2021.746819)"
+    author: "Beekman, K., Joosten-Ten Brinke, D., & Boshuizen, E."
+    q: 3
+    i: "?"
+    n: 695 sixth graders in 17 schools
+    kind: causal
+    rigour: 2
+  - id: fathi-et-al-2017
+    resource: "https://doi.org/10.5296/jsr.v8i2.11252"
+    title: "Fathi, J., Mohammad Yousefi, L., & Sedighravesh, M. (2017). The impact of self-assessment and peer-assessment in writing on the self-regulated learning of Iranian EFL students. *Journal of Sociological Research, 8*(2), 1. [https://doi.org/10.5296/jsr.v8i2.11252](https://doi.org/10.5296/jsr.v8i2.11252)"
+    author: "Fathi, J., Mohammad Yousefi, L., & Sedighravesh, M."
+    q: 2
+    i: "?"
+    n: 69 university students in three classes
+    kind: causal
+    rigour: 1
+  - id: karaman-2024
+    resource: "https://doi.org/10.1007/s10212-024-00867-w"
+    title: "Karaman, P. (2024). Effects of using rubrics in self-assessment with instructor feedback on pre-service teachers' academic performance, self-regulated learning and perceptions of self-assessment. *European Journal of Psychology of Education, 39*(3), 2551-2574. [https://doi.org/10.1007/s10212-024-00867-w](https://doi.org/10.1007/s10212-024-00867-w)"
+    author: Karaman, P.
+    q: 2
+    i: 3
+    n: 79 pre-service teachers
+    kind: causal
+    rigour: 2
 ---
 
 # Self Assessment Improves Self Regulated Learning
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · quant-synthesis `r?` · `q4` · `i1` small · n=2,305 students across 19 studies
-> **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
+> **Evidence** · 5 studies · 4 causal `r1`–`r2`, 1 quant-synthesis `r?` · `q2`–`q4` · `i1`–`i3`
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 When learners appraise the quality of their own work against criteria, they gain the evaluative information needed to plan, monitor, and adjust their studying — the core operations of [self-regulated learning](../theories/self-regulated-learning.md).
 
 ## Subclaims
 
 `q4 i1` A meta-analysis of self-assessment interventions found a small but statistically significant positive effect on students' use of self-regulated-learning strategies (d=0.23, 12 effect sizes, 369 participants), with converging support from a reduction in maladaptive self-regulatory behaviors and a large effect on self-efficacy. [→ Panadero et al. 2017](#panadero-et-al-2017)
+`q3 i?` In a randomised experiment with 187 elementary school children, four weeks of self-assessment during maths exercises did not raise self-reported self-regulated learning. [→ Ebbes et al. 2026](#ebbes-et-al-2026)
+`q3 i?` In a school-randomised study of 695 sixth graders, self-assessment in writing lessons raised self-reported self-regulation, and peer assessment did so as well. [→ Beekman et al. 2021](#beekman-et-al-2021)
+`q2 i?` In one quasi-experiment, a university writing class that assessed its own paragraphs with a rubric reported more self-regulated learning than a class marked by the teacher. [→ Fathi et al. 2017](#fathi-et-al-2017)
+`q2 i3` Rubric-based self-assessment with instructor feedback raised self-reported self-regulated learning in one of two pre-service teacher classes. [→ Karaman 2024](#karaman-2024)
 
 ## Evidence
 
@@ -43,14 +83,58 @@ Panadero, E., Jonsson, A., & Botella, J. (2017). Effects of self-assessment on s
 
 Four random-effects meta-analyses (Hedges & Olkin method) pooled 19 experimental and quasi-experimental studies of self-assessment interventions in K-12 and higher-education classrooms. For the "Learning SRL" outcome — measures of strategy use such as planning, monitoring and self-regulatory strategy deployment — 12 effect sizes from 369 students produced a combined effect of d=0.23, 95% CI [0.08, 0.39], a small but statistically significant positive effect. A second meta-analysis on "Negative SRL" (self-regulatory behaviors detrimental to learning, e.g. procrastination) found d=−0.65 (k=6, n=347; CI crossed zero), meaning self-assessment reduced these behaviors; a third on SRL measured qualitatively found d=0.43 (k=3, n=338; CI crossed zero, underpowered). A separate meta-analysis of 27 effect sizes on self-efficacy found a larger effect, d=0.73, 95% CI [0.39, 1.08], moderated by gender (larger for girls) and by whether the self-assessment intervention included a monitoring component.
 
+### Ebbes et al. 2026
+
+Ebbes, R., Zee, M., Jansen, B. R. J., Koomen, H. M. Y., & Schuitema, J. A. (2026). The role of self-assessment in self-regulated learning in elementary education. *Metacognition and Learning, 21*(1), 36. [https://doi.org/10.1007/s11409-026-09485-x](https://doi.org/10.1007/s11409-026-09485-x)
+
+`q3 · randomised experiment` · `i? · no effect size reported` · `n=187 Dutch elementary school children` · `causal · r2`
+
+In a randomised experiment, 187 Dutch elementary school children did maths exercises online twice a week for four weeks. One group only did the exercises, one also judged whether each answer was correct, and one also described how they solved it and compared that with a given solution. A questionnaire completed after maths tasks, before and after the programme, measured planning, monitoring, two kinds of control, and reflecting. The three groups did not change differently on any of the five scales. Fuller self-assessment did make children's judgements of their own answers more accurate over time. Posttest questionnaire data were missing for 24% of the measures.
+
+> "Importantly, there were no significant Time*Condition interaction effects for any of the SRL constructs. This indicates that the intervention did not lead to different SRL scores between conditions over time"
+
+### Beekman et al. 2021
+
+Beekman, K., Joosten-Ten Brinke, D., & Boshuizen, E. (2021). Sustainability of developed self-regulation by means of formative assessment among young adolescents: A longitudinal study. *Frontiers in Education, 6*, 746819. [https://doi.org/10.3389/feduc.2021.746819](https://doi.org/10.3389/feduc.2021.746819)
+
+`q3 · cluster-randomised experiment` · `i? · no effect size reported` · `n=695 sixth graders in 17 schools` · `causal · r2`
+
+Seventeen Dutch primary schools (695 sixth graders) were randomly assigned to self-assessment, peer assessment or a control condition during writing lessons between January and June. Self-assessing students set criteria for their writing and used checklists and rubrics. Self-reported self-regulation rose in the self-assessment condition from 2.68 to 3.43 and changed from 2.81 to 2.67 in the control condition; the condition by time interaction was significant. It had not fallen again at a follow-up after the summer, in the first weeks of secondary school. Only four schools used self-assessment, and the peer-assessment schools gained as much.
+
+> "The multilevel analysis showed signiﬁcant main effects of the formative assessment intervention on self-regulation for condition, pretest scores self-regulation, and signiﬁcant interaction between condition and time (Table 6)."
+
+### Fathi et al. 2017
+
+Fathi, J., Mohammad Yousefi, L., & Sedighravesh, M. (2017). The impact of self-assessment and peer-assessment in writing on the self-regulated learning of Iranian EFL students. *Journal of Sociological Research, 8*(2), 1. [https://doi.org/10.5296/jsr.v8i2.11252](https://doi.org/10.5296/jsr.v8i2.11252)
+
+`q2 · quasi-experiment with three intact classes` · `i? · no effect size reported` · `n=69 university students in three classes` · `causal · r1`
+
+Three intact classes of Iranian students in a university English writing course (69 students) were assigned to self-assessment with a rubric, peer assessment, or teacher marking for 12 weeks. A questionnaire on self-regulated language learning was given before and after. Adjusting for the pretest, the classes differed (F (2, 65) = 26.70), and the self-assessment class scored 12.09684 points above the control class (p < .01). Self-assessment and peer assessment did not differ. There was one class per condition, the outcome is self-report, and the article's abstract gives the sample as sixty three rather than 69.
+
+> "the mean differences between peer-assessment and self-assessment groups are not significant but the mean differences between peer-assessment and control groups and also between self-assessment and control groups are significant (p < .01)."
+
+### Karaman 2024
+
+Karaman, P. (2024). Effects of using rubrics in self-assessment with instructor feedback on pre-service teachers' academic performance, self-regulated learning and perceptions of self-assessment. *European Journal of Psychology of Education, 39*(3), 2551-2574. [https://doi.org/10.1007/s10212-024-00867-w](https://doi.org/10.1007/s10212-024-00867-w)
+
+`q2 · quasi-experiment, two existing classes assigned at random` · `i3 · large effect, partial eta squared = 0.144 for the three self-regulation scales together` · `n=79 pre-service teachers` · `causal · r2`
+
+Two existing classes of pre-service teachers in Turkey (79 students, one instructor) wrote essay assignments with or without a self-assessment rubric and instructor feedback on how they had used it. Adjusted for pretest scores, the self-assessment class reported more self-regulated learning (F(3,67) = 3.75, p = 0.015), on the scales for strategies during study and after study but not before study. Rehearsing and memorizing rose most, and self-monitoring did not differ. The outcome is self-reported, there was one class per condition, and the feedback came with the self-assessment, so the two cannot be separated.
+
+> "the experimental group significantly had a higher score than the control group on the during-study and after-study subscales"
+
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Should learners assess their own work, and can their self-ratings be trusted?* This table gathers the studies behind this claim and the 11 narrower claims that bear on it: **16 distinct studies** (7 causal, 3 quant-synthesis, 3 review, 1 associational, 1 theoretical, 1 qualitative), `q2`–`q4`, 3 of 16 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Should learners assess their own work, and can their self-ratings be trusted?* This table gathers the studies behind this claim and the 11 narrower claims that bear on it: **20 distinct studies** (11 causal, 3 quant-synthesis, 3 review, 1 associational, 1 theoretical, 1 qualitative), `q2`–`q4`, 4 of 20 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [Panadero et al. 2017](https://doi.org/10.1016/j.edurev.2017.08.004) | q4 · quant-synthesis · r? | i1 · small effect on Learning SRL, d=0.23; medium/non-significant on the other two SRL measures; large on self-efficacy, d=0.73 | this claim |
+| [Ebbes et al. 2026](https://doi.org/10.1007/s11409-026-09485-x) | q3 · causal · r2 | i? | this claim |
+| [Beekman et al. 2021](https://doi.org/10.3389/feduc.2021.746819) | q3 · causal · r2 | i? | this claim |
+| [Fathi et al. 2017](https://doi.org/10.5296/jsr.v8i2.11252) | q2 · causal · r1 | i? | this claim |
+| [Karaman 2024](https://doi.org/10.1007/s10212-024-00867-w) | q2 · causal · r2 | i3 · large effect, partial eta squared = 0.144 for the three self-regulation scales together | this claim |
 | [Kostons et al. 2012](https://doi.org/10.1016/j.learninstruc.2011.08.004) | q3 · causal · r? | i2 · medium effect, ηp²=.10 | [Self Assessment Accuracy Is Low Without Training](self-assessment-accuracy-is-low-without-training.md) (qualifies) |
 | [Falchikov & Boud 1989](https://doi.org/10.2307/1170205) | q4 · quant-synthesis · r? | i? | [Self Assessment Accuracy Is Low Without Training](self-assessment-accuracy-is-low-without-training.md) (qualifies) |
 | [Zell & Krizan 2014](https://doi.org/10.1177/1745691613518075) | q4 · quant-synthesis · r? | i2 · medium, mean r=.29 (SD=.11), individual meta-analytic effects .09–.63 | [Prior Knowledge Needed For Accurate Self Assessment](prior-knowledge-needed-for-accurate-self-assessment.md) (qualifies) |
@@ -85,6 +169,8 @@ Four random-effects meta-analyses (Hedges & Olkin method) pooled 19 experimental
 **Design implications.** To realize the self-regulatory benefit, criteria should be introduced early enough to guide forethought — not only consulted after work is complete — and the self-assessment step should ask learners to identify evidence in their own work against each criterion, not merely assign a score. Co-constructing criteria with students is a promising but under-documented variant. Where self assessment is used, pair it with a mechanism for acting on the judgment (revision, goal-setting) so that accurate monitoring translates into regulated effort.
 
 **Open questions.** Of the works cited in this merged paragraph, only Panadero's group is recorded under Evidence (as the 2017 meta-analyses); Zimmerman (2002), Andrade (2010), Andrade & Valtcheva (2009) and Panadero & Alonso-Tapia (2013) are not, so the bracketed tags above rest on no entry on this page. <!-- deprecated (2026-10-05, stale: an entry had been added): Most of the literature base for this claim still needs to be added (see Evidence). --> Key moderators to document include learner age and domain expertise, whether criteria are co-constructed with learners, and whether effects on self-regulation transfer beyond the assessed task.
+
+Independent studies disagree in a way that may reflect the programme. Gains appeared where self-assessment ran for months or a semester in writing courses with explicit criteria. None appeared after four weeks of judging one's own maths answers. In the writing studies peer assessment did as well as self-assessment, so the shared element, working with criteria, may matter more than judging one's own work; no study here tests that. All three rely on students' reports of their own self-regulation, not on observed behaviour. Another study on this question was found but could not be read in full, so it is not weighed here: Yan et al. (2020).
 
 ## Learner Variables
 - [Self-Regulation](../learner-variables/self-regulation.md) — outcome: instruction changes it
@@ -125,3 +211,7 @@ Four random-effects meta-analyses (Hedges & Olkin method) pooled 19 experimental
 - [Self-assessment using scripts or rubrics is associated with being more self-regulated, with very small to moderate statistically significant effects](rubric-script-self-assessment-srl.md) — a narrower finding that bears on this claim
 - [Coupling self-assessment with external feedback and explicit benchmarks improves learners' self-assessment accuracy and dialogue quality](sa-feedback-benchmarks-improve-accuracy.md) — related
 - [Qualitative evidence indicates reflective self-assessment, peer feedback, and practice-oriented tasks mediated the translation of theoretical knowledge into professional action](qualitative-mechanisms-reflective-self-assessment-peer-feedback.md) — a narrower finding that bears on this claim
+- [Sixth graders given formative self- or peer-assessment reported better self-regulation at posttest, and the gains persisted after the transition to secondary education](formative-assessment-self-regulation-gains-persist-transition.md) — narrower: the same study as Beekman et al. 2021, with the follow-up
+- [Self-assessment and peer-assessment interventions have positive effects on self-regulated learning strategies and affective outcomes (Hedges' g = 0.205 to 0.683)](sa-pa-positive-effects-srl-strategies-affective-outcomes.md) — wider; shares an author (Panadero) with the study on this page, so not independent
+- [Keeping a structured learning diary without further intervention did not improve university students' self-regulation](learning-diary-alone-no-self-regulation-gain.md) — neighbouring intervention with a null result
+- [Reviews report self-assessment promotes desirable psychological outcomes such as self-regulation and self-efficacy](self-assessment-promotes-self-regulation-self-efficacy.md) — the same proposition reported second-hand from reviews

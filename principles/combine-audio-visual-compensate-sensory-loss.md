@@ -18,7 +18,7 @@ sources:
 # Compensate for age-related sensory impairments by combining audio input with visual presentation
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 21 claims (9 for, 12 mixed) · 15 studies (5 review, 4 causal, 3 quant-synthesis, 2 theoretical, 1 associational), `q1`–`q3` · 3 of 15 report an effect size · 19 claims rest on one study
+> **Evidence** · 21 claims (9 for, 12 mixed) · 27 studies (15 causal, 5 review, 4 quant-synthesis, 2 theoretical, 1 associational), `q1`–`q4` · 11 of 27 report an effect size · 13 claims rest on one study
 
 ## Conditional relationship
 

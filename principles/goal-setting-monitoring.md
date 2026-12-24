@@ -26,7 +26,7 @@ sources:
 # Goal Setting & Monitoring
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 21 claims (14 for, 5 mixed, 2 against) · 23 studies (7 quant-synthesis, 6 causal, 5 review, 4 theoretical, 1 qualitative), `q1`–`q4` · 6 of 23 report an effect size · 15 claims rest on one study
+> **Evidence** · 21 claims (14 for, 5 mixed, 2 against) · 24 studies (7 causal, 7 quant-synthesis, 5 review, 4 theoretical, 1 qualitative), `q1`–`q4` · 6 of 24 report an effect size · 14 claims rest on one study
 
 ## Conditional relationship
 

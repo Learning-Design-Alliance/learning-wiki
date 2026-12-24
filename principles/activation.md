@@ -28,7 +28,7 @@ sources:
 # Activation
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 29 claims (13 for, 14 mixed, 2 against) · 33 studies (15 causal, 8 review, 6 quant-synthesis, 2 qualitative, 1 associational, 1 theoretical), `q1`–`q4` · 6 of 33 report an effect size · 21 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 3 studies (2 causal, 1 quant-synthesis), `q3` · 1 of 3 report an effect size
 
 ## Conditional relationship
 
@@ -205,7 +205,7 @@ Activation is most useful when new content will make more sense if learners firs
 # Take students' previous knowledge and experience as the growth point of new knowledge
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 3 claims (2 for, 1 mixed) · 3 studies (2 qualitative, 1 theoretical), `q1`–`q2` · 0 of 3 report an effect size · 3 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 3 studies (2 causal, 1 quant-synthesis), `q3` · 1 of 3 report an effect size
 
 ## Description
 The article recommends that teaching start from what learners already know: "teaching should take students’ previous knowledge and experience as the growth point of new knowledge". Teachers should prepare in two fields before class — analyzing curriculum standards and textbooks to confirm teaching targets, and analyzing students' previous knowledge and experiences — then guide students to produce new knowledge from original ones, connecting new and old knowledge. The article grounds this in Ausubel's meaning-study view that the only important factor affecting study is what learners have known.

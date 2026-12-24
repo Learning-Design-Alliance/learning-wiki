@@ -17,7 +17,7 @@ sources:
 # Use an invention task before instruction on canonical fitting procedures
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (1 for, 1 against) · 2 studies (2 causal), `q2`–`q3` · 1 of 2 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (1 for, 1 against) · 4 studies (4 causal), `q2`–`q3` · 3 of 4 report an effect size · 1 claim rests on one study
 
 ## Description
 To teach students about fitting, the authors use an invention task. "An invention task provides students with a problem to solve prior to receiving instruction on the canonical solution." Students do not need to invent the canonical solution, because they receive the necessary information in a follow-up class discussion. After the activity, students use the new tools in the analysis of their terminal-velocity data to compare the two possible models, connecting the strategy directly to the lab's quantitative model-comparison goals.

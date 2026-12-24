@@ -18,7 +18,7 @@ sources:
 # Social Interdependence
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 29 claims (11 for, 17 mixed, 1 against) · 25 studies (10 causal, 5 review, 4 quant-synthesis, 3 design, 2 theoretical, 1 associational), `q1`–`q4` · 6 of 25 report an effect size · 25 claims rest on one study
+> **Evidence** · 29 claims (11 for, 17 mixed, 1 against) · 36 studies (14 causal, 9 quant-synthesis, 5 review, 3 associational, 3 design, 2 theoretical), `q1`–`q4` · 14 of 36 report an effect size · 18 claims rest on one study
 
 ## Conditional relationship
 

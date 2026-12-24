@@ -43,7 +43,7 @@ sources:
 # Cognitive Flexibility
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 31 claims (16 for, 13 mixed, 2 against) · 37 studies (13 causal, 7 qualitative, 6 theoretical, 4 review, 3 quant-synthesis, 3 design, 1 associational), `q1`–`q4` · 6 of 37 report an effect size · 25 claims rest on one study
+> **Evidence** · 31 claims (16 for, 13 mixed, 2 against) · 40 studies (15 causal, 7 qualitative, 6 theoretical, 4 quant-synthesis, 4 review, 3 design, 1 associational), `q1`–`q4` · 7 of 40 report an effect size · 23 claims rest on one study
 
 ## Conditional relationship
 
@@ -135,7 +135,7 @@ How far each may be carried: the criss-crossing experiment supports steps 3 and 
 - *Does revisiting concepts across varied, compared cases improve transfer to a new case?* [Presenting multiple cases from different perspectives supports transfer in ill-structured domains](../claims/cognitive-flexibility-theory-multiple-cases.md) [+M]
 - *Does adding a second representation of the same idea help, and when?* [Multiple representations improve learning](../claims/multiple-representations-improve-learning.md) [~M]
 - *Does comparing cases build flexibility in understanding or only in choosing methods?* [Comparing cases side by side improves learning and transfer by a moderate average amount, though in one algebra study it raised procedural knowledge and flexibility but not conceptual knowledge](../claims/comparing-contrasting-cases-improves-learning.md) [~M]
-- *Should novices get varied cases from the start?* [Part-task practice reduces cognitive load for absolute novices during initial skill acquisition.](../claims/part-task-practice-reduces-load-for-novices.md) [~M]; [A training-design argument, not tested by any study recorded here, holds that practising whole complex tasks improves transfer of complex skills](../claims/whole-task-performance-improves-transfer.md) [~M]
+- *Should novices get varied cases from the start?* [Part-task practice reduces cognitive load for absolute novices during initial skill acquisition.](../claims/part-task-practice-reduces-load-for-novices.md) [~M]; [Courses built around whole tasks with the 4C/ID model raised performance on average in one meta-analysis, but no study recorded here isolates whole-task practice as the cause of better transfer](../claims/whole-task-performance-improves-transfer.md) [~M]
 - *Do explanation prompts help learners adapt knowledge?* [Prompting learners to self-explain improves understanding and problem solving on immediate tests by a moderate average amount, with little evidence yet on delayed or classroom gains.](../claims/self-explanation-improves-conceptual-understanding.md) [+M] (general effect, not during case comparison)
 - *What does rigid use of a familiar method look like, and does modelling an alternative dislodge it?* [Intermediate mechanics students start the semester more familiar with the integration constants (+C) method than with the limits method, and the +C method remains preferred by at least one student even after instruction modeling the limits method](../claims/students-start-semester-more-familiar-with-integration-constants-method-than-limits-method.md) [~W] (qualitative; not dislodged by one modelling)
 - *How does method flexibility develop in young children?* [Numerical routines individualize through a three-stage sequence of vertical and horizontal bonding](../claims/numerical-routines-individualize-through-bonding.md) [+W]

@@ -17,7 +17,7 @@ sources:
 # Add reinforcement activities such as reflective exercises, spaced repetition, and active recall after technology-supported tasks
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 quant-synthesis), `q4` · 1 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 3 studies (2 causal, 1 quant-synthesis), `q3`–`q4` · 2 of 3 report an effect size
 
 ## Description
 Because human memory is susceptible to natural forgetting, the article recommends that "additional reinforcement activities—such as reflective exercises [26], spaced repetition [27], and active recall techniques—may be necessary to solidify learning over time, regardless of the technology used." This strategy extends instruction beyond initial task completion to consolidate learning.
