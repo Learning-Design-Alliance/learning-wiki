@@ -202,7 +202,7 @@ actions:
       quote: Guide by questions on the learner's own idea, not by explanation.
     evidence:
     - claim: enhanced-discovery-beats-other-instruction
-      marker: +M
+      marker: ~M
       anchor: Default design, while the relationship is untested
       contrast: causal
       scope:

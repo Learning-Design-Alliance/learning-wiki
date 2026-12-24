@@ -288,7 +288,7 @@ actions:
         in:
         - high
     - claim: element-interactivity-moderates-contiguity-effect
-      marker: +M
+      marker: ~M
       anchor: Choosing configurations from evidence
       contrast: causal
       scope:
@@ -338,7 +338,7 @@ actions:
         - not-required
     source:
       anchor: Fitting the design to a situation
-      quote: Keep the words printed next to the picture; do not convert them to narration
+      quote: Keep the words printed next to the picture; do not count on a gain from converting them to narration
     evidence:
     - claim: modality-effect-moderated-by-pacing
       marker: ~M
@@ -404,7 +404,7 @@ actions:
       quote: Break it into meaningful segments with a pause or "next" between them
     evidence:
     - claim: segmenting-improves-multimedia-learning
-      marker: +M
+      marker: ~M
       anchor: Fitting the design to a situation
       contrast: causal
       scope:

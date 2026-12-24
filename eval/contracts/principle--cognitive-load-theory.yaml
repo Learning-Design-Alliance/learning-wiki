@@ -236,7 +236,7 @@ actions:
           in:
           - immediate-performance
     - claim: lower-prior-knowledge-learners-score-higher-with-full-than-completion-worked-examples
-      marker: +M
+      marker: ~M
       anchor: Fitting the design to a situation
       contrast: causal
       scope:

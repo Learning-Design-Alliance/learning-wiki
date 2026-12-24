@@ -92,7 +92,7 @@ actions:
         contrast: causal
         scope: {all: [{slot: expertise, in: [novice]}, {slot: timing, in: [immediate]}]}
       - claim: lower-prior-knowledge-learners-score-higher-with-full-than-completion-worked-examples
-        marker: "+M"
+        marker: "~M"
         anchor: "Fitting the design to a situation"
         contrast: causal
         scope: {slot: expertise, in: [novice]}

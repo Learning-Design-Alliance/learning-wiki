@@ -223,7 +223,7 @@ actions:
         - true
     source:
       anchor: Sequence and conditional policy
-      quote: So the account is only useful if the next steps use it and correct it.
+      quote: So do not count on a short account by itself; have the next steps use it and correct it.
     evidence:
     - claim: activation-improves-learning
       marker: ~S
