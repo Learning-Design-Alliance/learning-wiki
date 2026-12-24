@@ -35,4 +35,4 @@ A simulated Python tutoring environment developed by Oluseyi Olukolaa for testin
 - [AI-Tutor](ai-tutor.md)
 
 ## Key Sources
-- Oluseyi Olukolaa, Nick Rahimia. (2026). Pedagogical Safety in Educational Reinforcement Learning: Formalizing and Detecting Reward Hacking in AI Tutoring Systems. arXiv. https://arxiv.org/abs/2604.04237
+- Oluseyi Olukola, Nick Rahimi. (2026). Pedagogical Safety in Educational Reinforcement Learning: Formalizing and Detecting Reward Hacking in AI Tutoring Systems. arXiv. https://arxiv.org/abs/2604.04237

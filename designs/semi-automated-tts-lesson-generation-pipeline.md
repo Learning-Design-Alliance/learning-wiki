@@ -10,7 +10,7 @@ generated:
 sources:
   - id: gendo-kumoi-2026
     resource: "https://arxiv.org/abs/2607.12235"
-    title: "Gendo Kumoi, Fumie Watanabe, Tota Suko, Takashi Ishida, Yuko Kuma, Manabu Kobayashi, and Shigeichi Hirasawa. (2026). A Semi-Automated System for Generating Dialogue-Based TTS Lessons Using Large Language Models: An Exploratory Study of Educational Potential. Preprint, under review at IEEE Access. https://arxiv.org/abs/2607.12235"
+    title: "Gendo Kumoi, Fumie Watanabe, Tota Suko, Takashi Ishida, Yuko Kuma, Manabu Kobayashi, and Shigeichi Hirasawa. (2026). A Semi-Automated System for Generating Dialogue-Based TTS Lessons Using Large Language Models: An Exploratory Study of Educational Potential. IEEE Access, 14, 189125-189144. https://doi.org/10.1109/ACCESS.2026.3756639"
     author: Gendo Kumoi, Fumie Watanabe, Tota Suko, Takashi Ishida, Yuko Kuma, Manabu Kobayashi, and Shigeichi Hirasawa
 ---
 
@@ -48,4 +48,4 @@ A lesson-video generation workflow with three stages: LLM-based slide generation
 -
 
 ## Key Sources
-- Gendo Kumoi, Fumie Watanabe, Tota Suko, Takashi Ishida, Yuko Kuma, Manabu Kobayashi, and Shigeichi Hirasawa. (2026). A Semi-Automated System for Generating Dialogue-Based TTS Lessons Using Large Language Models: An Exploratory Study of Educational Potential. Preprint, under review at IEEE Access. https://arxiv.org/abs/2607.12235
+- Gendo Kumoi, Fumie Watanabe, Tota Suko, Takashi Ishida, Yuko Kuma, Manabu Kobayashi, and Shigeichi Hirasawa. (2026). A Semi-Automated System for Generating Dialogue-Based TTS Lessons Using Large Language Models: An Exploratory Study of Educational Potential. IEEE Access, 14, 189125-189144. https://doi.org/10.1109/ACCESS.2026.3756639

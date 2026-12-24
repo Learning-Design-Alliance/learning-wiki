@@ -10,7 +10,7 @@ generated:
 sources:
   - id: oluseyi-olukolaa-2026
     resource: "https://arxiv.org/abs/2604.04237"
-    title: "Oluseyi Olukolaa, Nick Rahimia. (2026). Pedagogical Safety in Educational Reinforcement Learning: Formalizing and Detecting Reward Hacking in AI Tutoring Systems. arXiv. https://arxiv.org/abs/2604.04237"
+    title: "Oluseyi Olukola, Nick Rahimi. (2026). Pedagogical Safety in Educational Reinforcement Learning: Formalizing and Detecting Reward Hacking in AI Tutoring Systems. arXiv. https://arxiv.org/abs/2604.04237"
     author: Oluseyi Olukolaa, Nick Rahimia
 ---
 
@@ -44,4 +44,4 @@ The article proposes a practitioner procedure for setting constraint thresholds 
 -
 
 ## Key Sources
-- Oluseyi Olukolaa, Nick Rahimia. (2026). Pedagogical Safety in Educational Reinforcement Learning: Formalizing and Detecting Reward Hacking in AI Tutoring Systems. arXiv. https://arxiv.org/abs/2604.04237
+- Oluseyi Olukola, Nick Rahimi. (2026). Pedagogical Safety in Educational Reinforcement Learning: Formalizing and Detecting Reward Hacking in AI Tutoring Systems. arXiv. https://arxiv.org/abs/2604.04237
