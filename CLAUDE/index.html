@@ -205,6 +205,33 @@
   
   
     <li class="md-nav__item">
+      <a href="../questions/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Common Questions
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../situations/" class="md-nav__link">
         
   
@@ -247,10 +274,10 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
         
           
-          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="">
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="">
             
   
   
@@ -268,8 +295,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_3">
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -476,10 +503,10 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
         
           
-          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="">
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="">
             
   
   
@@ -497,8 +524,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_4">
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -621,10 +648,10 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6" >
         
           
-          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="">
+          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="">
             
   
   
@@ -642,8 +669,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_5">
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -768,10 +795,10 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6" checked>
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_7" checked>
         
           
-          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="">
+          <label class="md-nav__link" for="__nav_7" id="__nav_7_label" tabindex="">
             
   
   
@@ -789,8 +816,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="true">
-          <label class="md-nav__title" for="__nav_6">
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_7">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -815,6 +842,34 @@
     
   
     State of the Evidence
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../disagreements/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Where Studies Disagree
   
 
     
@@ -2244,6 +2299,9 @@ reasons and the numbers (moved there 2026-10-09, when this file had reached 272 
   <code>scripts/build_site.sh</code> is the one build, used by all three workflows; <code>docs_hooks/two_tier.py</code>
   says which page is in which tier. PR previews run only for PRs that change the site build
   (or carry the <code>preview</code> label).</li>
+<li><strong><code>questions/</code> holds plain-language answers for people who are not researchers</strong> (2026-12-24): a way in, not a kind of evidence. No <code>type:</code>, no index entry, and nothing may cite one. <code>check_questions.py</code>
+  (in lint) holds the form: fixed sections, 420 words, no codes or research terms, a link behind every statement. <code>docs_hooks/questions.py</code> puts them on the site.</li>
+<li><strong>Page embeddings live in Lazuli, with their own scheduled update</strong> (maintainer, 2026-12-24). Do not store or refresh them here.</li>
 <li><strong>The search index is built in parts</strong> (<code>scripts/build_search_index.py</code>, 2026-12-16). One Pagefind
   run over the whole site passed 13.6 GB at 140,000 pages and was killed on GitHub's 16 GB runner, so
   every deploy from 2026-12-02 to 2026-12-16 failed and the site stayed on its 2026-12-01 build. Pages
@@ -2266,7 +2324,7 @@ reasons and the numbers (moved there 2026-10-09, when this file had reached 272 
   <code>assets/javascripts/lt-page.js</code>); Pagefind indexes the full pages first, so search is unchanged. Measured
   745 MB -&gt; 481 MB. A reader without JavaScript, and a crawler that runs none, sees only the stub. The repo is
   untouched by it: the rule above (shrink by rendering, never by removing) still holds.</li>
-<li><strong>Deploys replace the published tree</strong> (<code>keep_files: false</code>), carrying open PR previews over,
+<li><strong>Deploys replace the published tree</strong> (<code>scripts/publish_site.sh</code>, never an action that checks gh-pages out: it took 80 minutes, 2026-12-24), carrying open PR previews over,
   so renamed and deleted pages do not accumulate. Measured in bytes on 2026-10-27, the site was 625 MB
   at 44,700 pages (long tail 371 MB, Pagefind 113 MB; about 12 KB a long-tail page), so the 1 GB
   Pages limit is roughly 30,000 pages away. The 2026-10-12 figure (21 KB a page, 48,000 pages) read
@@ -2503,6 +2561,12 @@ reasons and the numbers (moved there 2026-10-09, when this file had reached 272 
   2026-12-23). <code>scripts/build_pooled_estimates.py</code> lists each meta-analysis's main results by teaching approach, as printed,
   never averaged or converted: the wiki's studies are not a systematic sample, and reviews overlap. Two models label which of a review's numbers are main results
   (<code>eval/pooled/labels.ndjson</code>, <code>--code</code> in every batch); the page is generated by <code>build_indexes.py</code>, <code>--check</code> in CI.</li>
+<li><strong>To place an unused claim, use the graph</strong> (<code>graph_links.py --out</code>, then <code>link_pages.py --orphan-claims --candidates</code>; 2026-12-24): links and text together find a claim's page far more often than text alone
+  (73% against 54% in the first three). It proposes only; two models must agree before a link is written. Search is a different question, and there following links did not help: do not re-run that.</li>
+<li><strong>A study table is judged blind before it is trusted</strong> (2026-12-24). One reader groups claims under a general claim (<code>install_synthesis_specs.py</code>); a second, not shown the title or the
+  directions, writes what the general claim's evidence shows and codes each member. Out goes a member the second says is off the question; a disagreement on direction is <code>~</code>. Titles that say more than
+  the evidence are changed. Records: <code>eval/readback/hubs.ndjson</code>, with a digest, so a claim edited since counts as not read back. <code>scripts/page_standard.py</code> works out which design pages meet the
+  checking standard; never declare one finished. <code>disagreements.md</code> is generated from the tables; its counts are not votes.</li>
 <li><strong>The load-bearing check</strong> (<code>check_load_bearing.py</code>, runbook <code>eval/load-bearing/README.md</code>)
   runs in every batch; read a judge's failure before acting on it, and <code>--dismiss</code> a checked one.</li>
 <li>Markers are capped by the claim's recorded evidence (<code>strength_cap</code>). <code>scripts/cap_evidence_markers.py --apply</code>
@@ -3764,6 +3828,8 @@ indexes with <code>python3 scripts/build_indexes.py</code>.</p>
   evidence-dimensions.json ← the shared dimensions of evidence and design (learner state, goal, outcome, ...)
   evidence.md        ← generated: the state of the wiki's evidence (build_evidence_report.py)
   checks.md          ← generated: how claims are checked, and how far (build_check_report.py)
+  disagreements.md   ← generated: the questions on which studies point different ways (build_disagreements.py)
+  questions/         ← plain-language answers to common questions, for the public site (check_questions.py)
   pooled-estimates.md ← generated: published meta-analyses' pooled effects, side by side (build_pooled_estimates.py)
   log.md             ← reserved OKF filename: append-only, date-grouped change log (current month)
   log/               ← earlier months of log.md, one file each (okf_lib.rotate_log)
