@@ -237,7 +237,7 @@ actions:
         - general-achievement
     source:
       anchor: Fitting the design to a situation
-      quote: Use structured small-group work in class sessions; expect a programme-level gain
+      quote: Use small-group work in class sessions, structured as this page describes
     evidence:
     - claim: small-group-learning-improves-stem-achievement
       marker: +M

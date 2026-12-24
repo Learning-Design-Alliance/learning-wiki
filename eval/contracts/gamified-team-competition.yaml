@@ -277,7 +277,7 @@ actions:
       quote: Update and display team scores between rounds.
     evidence:
     - claim: weekly-leaderboard-competition-engagement-peak
-      marker: +M
+      marker: +W
       anchor: Choosing configurations from evidence
       contrast: descriptive
       scope:

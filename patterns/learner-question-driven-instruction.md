@@ -100,7 +100,7 @@ This pattern is scoped to a unit with fixed required outcomes. It fits poorly wh
 
 ## Further evidence, not yet read against this model
 Claims that bear on this pattern and that the model above does not yet use. Each marker's direction is the writer's reading and its strength is capped by the claim's recorded evidence.
-- [Learners' tutoring dialogues with the curiosity-oriented CURIOBOT were rated more exploratory by LLM judges than dialogues with baseline LLM tutors, across three model families](../claims/curiosity-interventions-increase-exploratory-learner-behaviors.md) [+M]
+- [Learners' tutoring dialogues with the curiosity-oriented CURIOBOT were rated more exploratory by LLM judges than dialogues with baseline LLM tutors, across three model families](../claims/curiosity-interventions-increase-exploratory-learner-behaviors.md) [+W]
 - [Structured guidance strategies (G1, G3, G4) reduce unrelated student queries to an LLM tutor, while example-based instruction increases them](../claims/structured-guidance-reduces-unrelated-llm-queries.md) [~M]
 - [Question prompts improve learning](../claims/question-prompts-improve-learning.md) [~S]
 - [Vicarious learners hearing deep-level questions before every content sentence outperformed interactive AutoTutor learners and other vicarious conditions](../claims/full-questions-vicarious-outperforms-interactive-autotutor.md) [~S]

@@ -307,7 +307,7 @@ actions:
       quote: Redesign the task around the intended outcome first, then write the permitted functions for it
     evidence:
     - claim: aias-retrofit-validity-risk-compliance-layer
-      marker: ~M
+      marker: ~W
       anchor: Fitting the design to a situation
       contrast: descriptive
       scope:

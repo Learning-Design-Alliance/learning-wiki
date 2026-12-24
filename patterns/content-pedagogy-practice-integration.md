@@ -116,7 +116,7 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Teaching practice was the most prominent PCK element discussed at both the beginning and end of the study](../claims/teaching-practice-most-prominent-pck-element.md) [~W]
 - [Subtle teacher guidance, not imposition, enables interdisciplinary integration in small-group deliberation](../claims/subtle-teacher-guidance-not-imposition-enables-interdisciplinary-integration.md) [~M]
 - [A single meeting of self-regulating pre-service teachers contained an almost complete expansive mini-cycle of learning actions, with all expansive actions except consolidating the new practice](../claims/single-meeting-almost-complete-expansive-mini-cycle.md) [~M]
-- [A teacher focus group identified five areas characterizing intensive instruction courses: course characteristics, learning methods, assessment, teacher characteristics, and student characteristics](../claims/focus-group-five-iic-areas.md) [~M]
+- [A teacher focus group identified five areas characterizing intensive instruction courses: course characteristics, learning methods, assessment, teacher characteristics, and student characteristics](../claims/focus-group-five-iic-areas.md) [~W]
 
 ## Related Patterns
 - [Cognitive Apprenticeship](../patterns/cognitive-apprenticeship.md): models, coaches and fades support on authentic tasks. It does not by itself add a strand of research and theory on how the subject is learned and taught.

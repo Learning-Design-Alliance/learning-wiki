@@ -110,7 +110,7 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [PIA groups follow a strategic generate-options-to-implement cycle with fewer random idea attempts, while TFA groups loop through repeated metacognitive interactions and unproductive idea testing](../claims/pia-strategic-cycle-tfa-random-ideas.md) [~M]
 - [A multi-stakeholder design-thinking workshop identifies PAL implementation themes across design, practice, policy, and research](../claims/pal-multi-stakeholder-workshop-themes.md) [~W]
 - [Research priorities include strengthening the PAL evidence base and studying real-world implementation with context-specific tailoring](../claims/pal-research-priorities-evidence-implementation.md) [~W]
-- [In a five-year case study, one physics teacher's participation in a community of practice shifted from support-seeking to contributing membership recognized by peers](../claims/cop-participation-peripheral-to-central-shift.md) [+M]
+- [In a five-year case study, one physics teacher's participation in a community of practice shifted from support-seeking to contributing membership recognized by peers](../claims/cop-participation-peripheral-to-central-shift.md) [+W]
 - [In a six-session weaving workshop, twelve of thirteen middle schoolers tried more complex shapes or weaving sequences in their later designs](../claims/twelve-of-thirteen-youth-experimented-or-leveled-up.md) [~W]
 
 ## Related Patterns

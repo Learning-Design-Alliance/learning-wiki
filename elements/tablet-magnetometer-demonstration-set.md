@@ -38,7 +38,6 @@ A low-cost experimental kit for physics demonstrations in which a tablet's magne
 
 ### Claims
 <!-- Claims bearing on this element, each a link to a claim page followed by its evidence tag, e.g. [+M] -->
-- [The demonstration set yields a fair estimate of air permeability µair from coil data](../claims/tablet-demo-set-estimates-air-permeability.md) [+W]
 
 ## Related Elements
 - 

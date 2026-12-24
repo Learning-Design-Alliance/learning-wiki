@@ -102,7 +102,7 @@ This pattern is scoped to repeated one-to-one sessions with a fixed routine and 
 ## Further evidence, not yet read against this model
 Claims that bear on this pattern and that the model above does not yet use. Each marker's direction is the writer's reading and its strength is capped by the claim's recorded evidence.
 - [Senior tutors in a structured near-peer program enacted five major domains of tutoring practice spanning academic, behavioral, and emotional support](../claims/five-domains-peer-tutoring-practice.md) [~W]
-- [With LLM-simulated students, normalized learning gain from an LLM maths tutor rose from 4 to 20 dialogue rounds and levelled off thereafter](../claims/learning-gain-saturates-twenty-rounds.md) [~M]
+- [With LLM-simulated students, normalized learning gain from an LLM maths tutor rose from 4 to 20 dialogue rounds and levelled off thereafter](../claims/learning-gain-saturates-twenty-rounds.md) [~W]
 - [Tutoring activity mix shifts dynamically across a ten-session project, with rapport building highest early and artifact review rising over time](../claims/tutoring-activity-mix-shifts-across-project-sessions.md) [~M]
 
 ## Related Patterns
