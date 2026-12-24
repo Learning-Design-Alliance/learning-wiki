@@ -34,7 +34,7 @@ sources:
 
 ### Mery 2014
 
-Mery, Y., DeFrain, E., Kline, E., & Sult, L. (2014). Evaluating the Effectiveness of Tools for Online Database Instruction. Communications in Information Literacy, 8(1). https://journals.lib.pdx.edu/index.php/informationliteracy
+Mery, Y., DeFrain, E., Kline, E., & Sult, L. (2014). Evaluating the Effectiveness of Tools for Online Database Instruction. Communications in Information Literacy, 8(1). https://eric.ed.gov/?id=EJ1089063
 
 `q3 · i3` · `causal · r2`
 

@@ -33,7 +33,7 @@ sources:
 
 ### Andrzej Sokolowski 2015
 
-Andrzej Sokolowski. (2015). The Effects of Mathematical Modelling on Students’ Achievement-Meta-Analysis of Research. The IAFOR Journal of Education, Volume III - Issue I - Winter 2015. https://journals.iafor.org/index.php/joe
+Andrzej Sokolowski. (2015). The Effects of Mathematical Modelling on Students’ Achievement-Meta-Analysis of Research. The IAFOR Journal of Education, Volume III - Issue I - Winter 2015. https://eric.ed.gov/?id=EJ1100614
 
 `q3 · i?` · `quant-synthesis · r1`
 

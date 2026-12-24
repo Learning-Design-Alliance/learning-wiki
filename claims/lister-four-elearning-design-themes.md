@@ -33,7 +33,7 @@ sources:
 
 ### Evans 2015
 
-Evans, S., Steele, J., Robertson, S., & Dyer, T. (2015). Personalizing Post Titles in the Online Classroom: A Best Practice? Journal of Educators Online. https://www.thejeo.com
+Evans, S., Steele, J., Robertson, S., & Dyer, T. (2015). Personalizing Post Titles in the Online Classroom: A Best Practice? Journal of Educators Online. https://eric.ed.gov/?id=EJ1150704
 
 `q1 · i?` · `causal · r1`
 

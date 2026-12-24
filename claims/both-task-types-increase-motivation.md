@@ -33,7 +33,7 @@ sources:
 
 ### Marashi 2015
 
-Marashi, H., & Tahan-Shizari, P. (2015). Using convergent and divergent tasks to improve writing and language learning motivation. Iranian Journal of Language Teaching Research, 3(1), 99-117. https://www.urmia.ac.ir/ijltr
+Marashi, H., & Tahan-Shizari, P. (2015). Using convergent and divergent tasks to improve writing and language learning motivation. Iranian Journal of Language Teaching Research, 3(1), 99-117. https://eric.ed.gov/?id=EJ1127341
 
 `q3 · i?` · `causal · r2`
 

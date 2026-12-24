@@ -33,7 +33,7 @@ sources:
 
 ### Gahwaji 2016
 
-Gahwaji, N. (2016). The Effects Of Two Different Instructional Programmes On Literacy Skills Of Kindergarten Children. Journal of International Education Research, 12(1). https://journals.cluteonline.com/index.php/JIER
+Gahwaji, N. (2016). The Effects Of Two Different Instructional Programmes On Literacy Skills Of Kindergarten Children. Journal of International Education Research, 12(1). https://eric.ed.gov/?id=EJ1088614
 
 `q3 · i?` · `causal · r1`
 

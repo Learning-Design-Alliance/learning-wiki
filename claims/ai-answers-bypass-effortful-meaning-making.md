@@ -34,7 +34,7 @@ sources:
 
 ### Shan Li 2026
 
-Shan Li, Juan Zheng. (2026). Generativism: Toward a Learning Theory for the Age of Generative Artificial Intelligence. https://orcid/org/0000-0001-6001-1586
+Shan Li, Juan Zheng. (2026). Generativism: Toward a Learning Theory for the Age of Generative Artificial Intelligence. https://doi.org/10.48550/arXiv.2606.12441
 
 `q1 · i?` · `theoretical · r3`
 

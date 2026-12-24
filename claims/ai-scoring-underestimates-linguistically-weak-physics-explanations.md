@@ -35,7 +35,7 @@ sources:
 
 ### Markus S. Feser & Paul L. Tschisgale 2026
 
-Markus S. Feser & Paul L. Tschisgale. (2026). AI-based scoring systematically underestimates conceptual understanding of linguistically weak students' explanations in physics. Physics Education, Leibniz Institute for Science and Mathematics Education, Kiel. https://orcid.org/0000-0001-8503-0951
+Markus S. Feser & Paul L. Tschisgale. (2026). AI-based scoring systematically underestimates conceptual understanding of linguistically weak students' explanations in physics. Physics Education, Leibniz Institute for Science and Mathematics Education, Kiel. https://doi.org/10.48550/arXiv.2607.28210
 
 `q2 · i?` · `associational · r2`
 

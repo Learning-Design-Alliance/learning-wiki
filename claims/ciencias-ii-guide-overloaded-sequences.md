@@ -34,7 +34,7 @@ sources:
 
 ### Alfonso Cuervo 2008
 
-Alfonso Cuervo, César Mora y R. García-Salcedo. (2008). Analysis of the Educative Reform in the Secondary School Education in Mexico and its implications in Science II in the new curriculum. http://www.journal.lapen.org.mx
+Alfonso Cuervo, César Mora y R. García-Salcedo. (2008). Analysis of the Educative Reform in the Secondary School Education in Mexico and its implications in Science II in the new curriculum. https://doi.org/10.48550/arXiv.0906.0382
 
 `q2 · i?` · `theoretical · r1`
 

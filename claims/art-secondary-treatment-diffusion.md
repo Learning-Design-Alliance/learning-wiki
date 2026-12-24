@@ -33,7 +33,7 @@ sources:
 
 ### Koposov 2014
 
-Koposov, R., Gundersen, K. K. & Svartdal, F. (2014). Efficacy of Aggression Replacement Training among Children from North-West Russia. International Journal of Emotional Education, 6(1), 14-24. https://www.um.edu.mt/cres/ijee
+Koposov, R., Gundersen, K. K. & Svartdal, F. (2014). Efficacy of Aggression Replacement Training among Children from North-West Russia. International Journal of Emotional Education, 6(1), 14-24. https://eric.ed.gov/?id=EJ1085611
 
 `q1 · i?` · `causal · r2`
 

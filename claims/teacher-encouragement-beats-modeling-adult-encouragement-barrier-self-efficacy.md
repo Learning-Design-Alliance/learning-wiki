@@ -33,7 +33,7 @@ sources:
 
 ### Efrat 2017
 
-Merav W. Efrat. (2017). Exploring Strategies That Influence Children's Physical Activity Self-Efficacy. Contemporary Issues in Education Research, 10(2). https://clutejournals.com/index.php/cier
+Merav W. Efrat. (2017). Exploring Strategies That Influence Children's Physical Activity Self-Efficacy. Contemporary Issues in Education Research, 10(2). https://eric.ed.gov/?id=EJ1137696
 
 `q3 · i?` · `causal · r2`
 

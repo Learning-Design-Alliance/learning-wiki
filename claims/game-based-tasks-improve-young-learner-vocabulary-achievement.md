@@ -34,7 +34,7 @@ sources:
 
 ### Mehregan 2014
 
-Masoumeh Mehregan. (2014). Game-Based Tasks for Foreign Language Instruction: Perspectives on Young Learners' Vocabulary Acquisition. The IAFOR Journal of Language Learning. https://iafor.org/journal
+Masoumeh Mehregan. (2014). Game-Based Tasks for Foreign Language Instruction: Perspectives on Young Learners' Vocabulary Acquisition. The IAFOR Journal of Language Learning. https://eric.ed.gov/?id=EJ1167233
 
 `q2 · i?` · `causal · r1`
 

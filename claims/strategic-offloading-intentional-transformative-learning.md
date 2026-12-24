@@ -34,7 +34,7 @@ sources:
 
 ### Poudyal 2026
 
-Poudyal, B. (2026). Reclaiming Epistemic Agency: A Critical Framework for Human-Generative AI Co-Agency in Education. https://orcid.org/0000-0002-7210-5480
+Poudyal, B. (2026). Reclaiming Epistemic Agency: A Critical Framework for Human-Generative AI Co-Agency in Education. https://doi.org/10.48550/arXiv.2608.26937
 
 `q2 · i?` · `theoretical · r2`
 

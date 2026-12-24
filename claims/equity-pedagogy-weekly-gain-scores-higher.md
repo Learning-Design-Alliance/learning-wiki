@@ -33,7 +33,7 @@ sources:
 
 ### Phuong 2017
 
-Phuong, A. E., Nguyen, J., & Mariea, D. (2017). Evaluating an Adaptive Equity-Oriented Pedagogy: A Study of its Impacts in Higher Education. The Journal of Effective Teaching, 17(2), 5-44. https://uncw.edu/jet
+Phuong, A. E., Nguyen, J., & Mariea, D. (2017). Evaluating an Adaptive Equity-Oriented Pedagogy: A Study of its Impacts in Higher Education. The Journal of Effective Teaching, 17(2), 5-44. https://eric.ed.gov/?id=EJ1157447
 
 `q2 · i?` · `causal · r1`
 

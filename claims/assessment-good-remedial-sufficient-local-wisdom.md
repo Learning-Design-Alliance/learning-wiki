@@ -33,7 +33,7 @@ sources:
 
 ### Toharudin and Kurniawan 2017
 
-Uus Toharudin, Iwan Setia Kurniawan. (2017). Values of Local Wisdom: A Potential to Develop an Assessment and Remedial. International Journal of Evaluation and Research in Education (IJERE), Vol.6, No.1. http://iaesjournal.com/online/index.php/IJERE
+Uus Toharudin, Iwan Setia Kurniawan. (2017). Values of Local Wisdom: A Potential to Develop an Assessment and Remedial. International Journal of Evaluation and Research in Education (IJERE), Vol.6, No.1. https://eric.ed.gov/?id=EJ1139360
 
 `q2 · i?` · `design · r2`
 

@@ -33,7 +33,7 @@ sources:
 
 ### Tuan 2010
 
-Luu Trong Tuan. (2010). Infusing Cooperative Learning into An EFL Classroom. English Language Teaching. https://www.ccsenet.org/elt
+Luu Trong Tuan. (2010). Infusing Cooperative Learning into An EFL Classroom. English Language Teaching. https://eric.ed.gov/?id=EJ1081598
 
 `q2 · i?` · `causal · r1`
 

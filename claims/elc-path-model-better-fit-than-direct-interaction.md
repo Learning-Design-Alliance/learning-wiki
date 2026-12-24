@@ -33,7 +33,7 @@ sources:
 
 ### Saudah et al. 2015
 
-Noer Saudah, Nursalam, Meriana, Agus Sulistyono. (2015). Model of Independency Mother in Caring for Preterm Infant based on Experiential Learning Care (ELC). International Journal of Evaluation and Research in Education (IJERE). http://iaesjournal.com/online/index.php/IJERE
+Noer Saudah, Nursalam, Meriana, Agus Sulistyono. (2015). Model of Independency Mother in Caring for Preterm Infant based on Experiential Learning Care (ELC). International Journal of Evaluation and Research in Education (IJERE). https://eric.ed.gov/?id=EJ1091724
 
 `q2 · i?` · `associational · r1`
 
