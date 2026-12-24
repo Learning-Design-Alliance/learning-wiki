@@ -12,7 +12,7 @@ newest_evidence: 2018
 sources:
   - id: jamshed-memon-2018
     resource: "https://doi.org/10.48550/arXiv.1808.04724"
-    title: "Jamshed Memon, Mohd Zaidi Abd Rozan, Kamariah Ismail, Agha Jahanzeb. (2018). Mentor Protégé Matchmaking Framework for IT Entrepreneurs: A Qualitative Study. Originally published 2014. [doi:10.48550/arXiv.1808.04724](https://doi.org/10.48550/arXiv.1808.04724)"
+    title: "Jamshed Memon, Mohd Zaidi Abd Rozan, Kamariah Ismail, Agha Jahanzeb. (2018). Mentor Protégé Matchmaking Framework for IT Entrepreneurs: A Qualitative Study. [doi:10.48550/arXiv.1808.04724](https://doi.org/10.48550/arXiv.1808.04724)"
     author: Jamshed Memon, Mohd Zaidi Abd Rozan, Kamariah Ismail, Agha Jahanzeb
     q: 2
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Jamshed Memon 2018
 
-Jamshed Memon, Mohd Zaidi Abd Rozan, Kamariah Ismail, Agha Jahanzeb. (2018). Mentor Protégé Matchmaking Framework for IT Entrepreneurs: A Qualitative Study. Originally published 2014. [doi:10.48550/arXiv.1808.04724](https://doi.org/10.48550/arXiv.1808.04724)
+Jamshed Memon, Mohd Zaidi Abd Rozan, Kamariah Ismail, Agha Jahanzeb. (2018). Mentor Protégé Matchmaking Framework for IT Entrepreneurs: A Qualitative Study. [doi:10.48550/arXiv.1808.04724](https://doi.org/10.48550/arXiv.1808.04724)
 
 `q2 · i?` · `qualitative · r2`
 

@@ -13,8 +13,8 @@ newest_evidence: 2013
 sources:
   - id: r-brian-cobb-2013
     resource: "https://www.mathematica.org/publications/improving-posthigh-school-outcomes-for-transitionage-students-with-disabilities-an-evidence-review"
-    title: "R. Brian Cobb, Stephen Lipscomb, Jennifer Wolgemuth, Theresa Schulte, Abigail Veliquette, Morgen Alwell, Keriu Batchelder, Robert Bernard, Paul Hernandez, Helen Holmquist-Johnson, Rebecca Orsi, Laura Sample McMeeking, Jun Wang, Andrea Welnberg. (2013). Improving Post-High School Outcomes for Transition-Age Students with Disabilities: An Evidence Review. Washington, DC: National Center for Education Evaluation and Regional Assistance, Institute of Education Sciences, U.S. Department of Education. https://www.mathematica.org/publications/improving-posthigh-school-outcomes-for-transitionage-students-with-disabilities-an-evidence-review"
-    author: R. Brian Cobb, Stephen Lipscomb, Jennifer Wolgemuth, Theresa Schulte, Abigail Veliquette, Morgen Alwell, Keriu Batchelder, Robert Bernard, Paul Hernandez, Helen Holmquist-Johnson, Rebecca Orsi, Laura Sample McMeeking, Jun Wang, Andrea Welnberg
+    title: "R. Brian Cobb, Stephen Lipscomb, Jennifer Wolgemuth, Theresa Schulte, Abigail Veliquette, Morgen Alwell, Keri Batchelder, Robert Bernard, Paul Hernandez, Helen Holmquist-Johnson, Rebecca Orsi, Laura Sample McMeeking, Jun Wang, Andrea Weinberg. (2013). Improving Post-High School Outcomes for Transition-Age Students with Disabilities: An Evidence Review. Washington, DC: National Center for Education Evaluation and Regional Assistance, Institute of Education Sciences, U.S. Department of Education. https://www.mathematica.org/publications/improving-posthigh-school-outcomes-for-transitionage-students-with-disabilities-an-evidence-review"
+    author: R. Brian Cobb, Stephen Lipscomb, Jennifer Wolgemuth, Theresa Schulte, Abigail Veliquette, Morgen Alwell, Keri Batchelder, Robert Bernard, Paul Hernandez, Helen Holmquist-Johnson, Rebecca Orsi, Laura Sample McMeeking, Jun Wang, Andrea Weinberg
     q: 2
     i: "?"
     kind: review
@@ -45,7 +45,7 @@ sources:
 
 ### R. Brian Cobb 2013
 
-R. Brian Cobb, Stephen Lipscomb, Jennifer Wolgemuth, Theresa Schulte, Abigail Veliquette, Morgen Alwell, Keriu Batchelder, Robert Bernard, Paul Hernandez, Helen Holmquist-Johnson, Rebecca Orsi, Laura Sample McMeeking, Jun Wang, Andrea Welnberg. (2013). Improving Post-High School Outcomes for Transition-Age Students with Disabilities: An Evidence Review. Washington, DC: National Center for Education Evaluation and Regional Assistance, Institute of Education Sciences, U.S. Department of Education. https://www.mathematica.org/publications/improving-posthigh-school-outcomes-for-transitionage-students-with-disabilities-an-evidence-review
+R. Brian Cobb, Stephen Lipscomb, Jennifer Wolgemuth, Theresa Schulte, Abigail Veliquette, Morgen Alwell, Keri Batchelder, Robert Bernard, Paul Hernandez, Helen Holmquist-Johnson, Rebecca Orsi, Laura Sample McMeeking, Jun Wang, Andrea Weinberg. (2013). Improving Post-High School Outcomes for Transition-Age Students with Disabilities: An Evidence Review. Washington, DC: National Center for Education Evaluation and Regional Assistance, Institute of Education Sciences, U.S. Department of Education. https://www.mathematica.org/publications/improving-posthigh-school-outcomes-for-transitionage-students-with-disabilities-an-evidence-review
 
 `q2 · i?` · `review · r?`
 

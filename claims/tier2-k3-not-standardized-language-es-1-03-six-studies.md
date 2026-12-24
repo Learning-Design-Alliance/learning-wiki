@@ -13,7 +13,7 @@ newest_evidence: 2016
 sources:
   - id: wanzek-2016
     resource: "https://doi.org/10.1007/s10648-015-9321-7"
-    title: "Wanzek, J., Vaughn, S., Scammacca, N., Gatlin, B., Walker, M. A., & Capin, P. (2016). Meta-analyses of the effects of tier 2 type reading interventions in grades K-3. Educational Psychology Review, 28, 551-576. https://eric.ed.gov/?id=ED579894. [doi:10.1007/s10648-015-9321-7](https://doi.org/10.1007/s10648-015-9321-7)"
+    title: "Wanzek, J., Vaughn, S., Scammacca, N., Gatlin, B., Walker, M. A., & Capin, P. (2016). Meta-analyses of the effects of tier 2 type reading interventions in grades K-3. Educational Psychology Review, 28, 551-576. [doi:10.1007/s10648-015-9321-7](https://doi.org/10.1007/s10648-015-9321-7)"
     author: "Wanzek, J., Vaughn, S., Scammacca, N., Gatlin, B., Walker, M. A., & Capin, P."
     q: 4
     i: 3
@@ -21,7 +21,7 @@ sources:
     rigour: 2
   - id: wanzek-2015
     resource: "https://eric.ed.gov/?id=ED579894"
-    title: "Wanzek, J., Vaughn, S., Scammacca, N., Gatlin, B., Walker, M. A., & Capin, P. (2015). Meta-Analyses of the Effects of Tier 2 Type Reading Interventions in Grades K-3. Educational Psychology Review. https://eric.ed.gov/?id=ED579894"
+    title: "Wanzek, J., Vaughn, S., Scammacca, N., Gatlin, B., Walker, M. A., & Capin, P. (2015). Meta-Analyses of the Effects of Tier 2 Type Reading Interventions in Grades K-3. Educational Psychology Review. https://doi.org/10.1007/s10648-015-9321-7"
     author: "Wanzek, J., Vaughn, S., Scammacca, N., Gatlin, B., Walker, M. A., & Capin, P."
     q: 4
     i: 3
@@ -47,7 +47,7 @@ sources:
 
 ### Wanzek 2016
 
-Wanzek, J., Vaughn, S., Scammacca, N., Gatlin, B., Walker, M. A., & Capin, P. (2016). Meta-analyses of the effects of tier 2 type reading interventions in grades K-3. Educational Psychology Review, 28, 551-576. https://eric.ed.gov/?id=ED579894. [doi:10.1007/s10648-015-9321-7](https://doi.org/10.1007/s10648-015-9321-7)
+Wanzek, J., Vaughn, S., Scammacca, N., Gatlin, B., Walker, M. A., & Capin, P. (2016). Meta-analyses of the effects of tier 2 type reading interventions in grades K-3. Educational Psychology Review, 28, 551-576. [doi:10.1007/s10648-015-9321-7](https://doi.org/10.1007/s10648-015-9321-7)
 
 `q4 · i3` · `quant-synthesis · r2`
 
@@ -69,7 +69,7 @@ Random-effects meta-analysis of six studies with not-standardized language/compr
 
 ### Wanzek 2015
 
-Wanzek, J., Vaughn, S., Scammacca, N., Gatlin, B., Walker, M. A., & Capin, P. (2015). Meta-Analyses of the Effects of Tier 2 Type Reading Interventions in Grades K-3. Educational Psychology Review. https://eric.ed.gov/?id=ED579894
+Wanzek, J., Vaughn, S., Scammacca, N., Gatlin, B., Walker, M. A., & Capin, P. (2015). Meta-Analyses of the Effects of Tier 2 Type Reading Interventions in Grades K-3. Educational Psychology Review. https://doi.org/10.1007/s10648-015-9321-7
 
 `q4 · i3` · `quant-synthesis · r2`
 

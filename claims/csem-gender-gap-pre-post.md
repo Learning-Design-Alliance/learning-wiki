@@ -12,7 +12,7 @@ newest_evidence: 2016
 sources:
   - id: alexandru-maries-and-chandralekha-singh-2016
     resource: "https://doi.org/10.48550/arXiv.1602.07648"
-    title: "Alexandru Maries and Chandralekha Singh. (2016). Stereotype Threat?: Effects of Inquiring About Test Takers' Gender on Conceptual Test Performance in Physics. University of Pittsburgh. Originally published 2010. [doi:10.48550/arXiv.1602.07648](https://doi.org/10.48550/arXiv.1602.07648)"
+    title: "Alexandru Maries and Chandralekha Singh. (2016). Stereotype Threat?: Effects of Inquiring About Test Takers' Gender on Conceptual Test Performance in Physics. University of Pittsburgh. [doi:10.48550/arXiv.1602.07648](https://doi.org/10.48550/arXiv.1602.07648)"
     author: Alexandru Maries and Chandralekha Singh
     q: 3
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Alexandru Maries and Chandralekha Singh 2016
 
-Alexandru Maries and Chandralekha Singh. (2016). Stereotype Threat?: Effects of Inquiring About Test Takers' Gender on Conceptual Test Performance in Physics. University of Pittsburgh. Originally published 2010. [doi:10.48550/arXiv.1602.07648](https://doi.org/10.48550/arXiv.1602.07648)
+Alexandru Maries and Chandralekha Singh. (2016). Stereotype Threat?: Effects of Inquiring About Test Takers' Gender on Conceptual Test Performance in Physics. University of Pittsburgh. [doi:10.48550/arXiv.1602.07648](https://doi.org/10.48550/arXiv.1602.07648)
 
 `q3 · i?` · `causal · r2`
 
