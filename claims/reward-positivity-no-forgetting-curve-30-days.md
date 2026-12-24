@@ -23,7 +23,7 @@ sources:
 # After about 30 days without practice, response accuracy dropped but the reward positivity, a brain response to feedback, did not
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3`
+> **Evidence** · 1 study · causal `r2` · `q1`
 > **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

@@ -23,7 +23,7 @@ sources:
 # Two ninth-graders' covariational reasoning moved from gross coordination of values to chunky continuous covariation as they compared a curved height-time graph with a linear one
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · qualitative `r2` · `q2`
+> **Evidence** · 1 study · qualitative `r2` · `q1`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

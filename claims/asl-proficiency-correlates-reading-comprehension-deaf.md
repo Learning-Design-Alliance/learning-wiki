@@ -23,7 +23,7 @@ sources:
 # ASL proficiency correlates positively with English reading comprehension among deaf university students and graduates
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r1` · `q3` · `i3` large
+> **Evidence** · 1 study · associational `r1` · `q2` · `i3` large
 > **Currency** · newest study 2011 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

@@ -23,7 +23,7 @@ sources:
 # One hour of AI-assisted training did not change dental students' error in judging caries depth differently from conventional training
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3` · `i1` small
+> **Evidence** · 1 study · causal `r2` · `q3` · `i0` negligible
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

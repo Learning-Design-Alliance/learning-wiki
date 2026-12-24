@@ -24,7 +24,7 @@ sources:
 # In a sample of Kansas schools fully implementing MTSS, the share of students at benchmark on reading and math screening rose from fall to spring in 2013/2014, most in kindergarten, with no comparison schools
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r3` · `q2`
+> **Evidence** · 1 study · design `r3` · `q1`
 > **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2020**: baselines and conditions change
 
 ## Subclaims

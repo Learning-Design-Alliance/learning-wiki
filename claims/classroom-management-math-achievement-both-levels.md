@@ -23,7 +23,7 @@ sources:
 # Student-perceived classroom management is significantly associated with mathematics achievement at both student and classroom levels in Swedish grade 4 TIMSS 2019
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r3` · `q3`
+> **Evidence** · 1 study · associational `r3` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

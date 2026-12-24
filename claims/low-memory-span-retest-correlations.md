@@ -24,7 +24,7 @@ sources:
 # Test-retest correlations of memory span are low, questioning the validity of a single memory span test
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r1` · `q3`
+> **Evidence** · 1 study · associational `r1` · `q1`
 > **Currency** · newest study 1918 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 1921**: tool and model accuracy changes quickly
 
 ## Subclaims

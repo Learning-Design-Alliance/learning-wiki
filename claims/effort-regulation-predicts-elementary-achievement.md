@@ -31,7 +31,7 @@ sources:
 # Effort regulation positively predicts 6th-graders' literacy and math achievement both within and between schools
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · associational `r3` · `q3`
+> **Evidence** · 1 study (2 entries) · associational `r3` · `q2`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

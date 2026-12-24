@@ -31,7 +31,7 @@ sources:
 # When prospective teachers explained the lunar phases with styrofoam spheres and a light source, their answers moved from everyday experience toward relating the Sun, Earth and Moon in space, though often still incorrectly
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · design `r?` · `q2`
+> **Evidence** · 1 study (2 entries) · design `r?` · `q1`
 > **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

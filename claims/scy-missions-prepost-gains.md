@@ -23,7 +23,7 @@ sources:
 # Students learning with SCY missions made considerable pre-to-post-test progress in inquiry skills and domain knowledge
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r2` · `q2`
+> **Evidence** · 1 study · design `r2` · `q1`
 > **Currency** · newest study 2012 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

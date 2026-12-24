@@ -32,7 +32,7 @@ sources:
 # Nursing students report that virtual simulation helps them learn and deepens their understanding of nursing through repeated practice, safe trial and error, and corrective feedback
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · quant-synthesis `r2` · `q2`
+> **Evidence** · 1 study (2 entries) · review `r2`–`r3` · `q2`
 > **Currency** · newest study 2026 · checked against its sources 2026-12-22 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims

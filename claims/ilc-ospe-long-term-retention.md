@@ -31,7 +31,7 @@ sources:
 # First OSPE after ILC introduction showed significantly lower performance in the CSF infection station, but later ILC-related stations were not significantly different from non-integrated stations
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · design `r2` · `q2`
+> **Evidence** · 1 study (2 entries) · design `r2` · `q1`
 > **Currency** · newest study 2013 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

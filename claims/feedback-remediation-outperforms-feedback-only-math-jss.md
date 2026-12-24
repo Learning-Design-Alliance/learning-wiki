@@ -23,7 +23,7 @@ sources:
 # Junior secondary students given formative tests with feedback and remediation scored higher in mathematics than students at schools given feedback alone or tests only
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q3`
+> **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2012 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

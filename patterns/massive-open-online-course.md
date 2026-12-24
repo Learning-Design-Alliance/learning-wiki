@@ -13,7 +13,7 @@ generated:
 # Massive Open Online Course (MOOC)
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 47 claims (11 for, 29 mixed, 7 against) · 43 studies (10 review, 9 associational, 8 causal, 6 theoretical, 5 quant-synthesis, 4 design, 1 qualitative), `q1`–`q4` · 7 of 43 report an effect size · 43 claims rest on one study
+> **Evidence** · 46 claims (11 for, 28 mixed, 7 against) · 42 studies (10 review, 9 associational, 8 causal, 6 theoretical, 5 quant-synthesis, 3 design, 1 qualitative), `q1`–`q4` · 7 of 42 report an effect size · 42 claims rest on one study
 
 ## Description and scope
 

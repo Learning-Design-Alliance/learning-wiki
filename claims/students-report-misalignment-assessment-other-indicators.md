@@ -24,7 +24,7 @@ sources:
 # In a survey of 47 mostly low-income college students, over half said their high school statewide test results matched other college-readiness information not very well or very little
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · qualitative `r2` · `q2`
+> **Evidence** · 1 study · qualitative `r2` · `q1`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person · recheck by 2026: tool and model accuracy changes quickly
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on an ERIC document (a report, conference paper or thesis). It is kept because a design page cites it; treat it as a lead to check, not an established finding.
 

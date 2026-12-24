@@ -17,7 +17,7 @@ sources:
 # Entanglement extension of QTris via the Controlled-X card and triangular-tile Bell states
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 qualitative), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 qualitative), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 Entanglement is introduced into QTris by the Controlled-X card (C X), "analogous to the CNOT gate of quantum computers"; it is the only card acting on two cells at once, with control and target roles. Applying C X to certain control-target combinations generates four new two-cell entangled states represented by couples of signed triangular tiles, characterized by global properties of Alignment and Sign, whose color is completely unpredictable. Measurement rules give each possible result with probability 1/2, and X and Z operations change Alignment and Sign respectively.

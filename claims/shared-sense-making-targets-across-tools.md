@@ -23,7 +23,7 @@ sources:
 # Despite using ARS and guided inquiry worksheets differently, both courses' weekly active learning activities, taken as a whole, were intended to engage students in conceptual and quantitative reasoning
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · qualitative `r2` · `q2`
+> **Evidence** · 1 study · qualitative `r2` · `q1`
 > **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

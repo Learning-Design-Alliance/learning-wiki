@@ -23,7 +23,7 @@ sources:
 # In a single-group pre-post study, self-rated self-directed learning ability scores rose significantly among BA pragmatists and theorists, while no significant pre-post rise was reported among BA activists and reflectors
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q2`
+> **Evidence** · 1 study · causal `r1` · `q1`
 > **Currency** · newest study 2011 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

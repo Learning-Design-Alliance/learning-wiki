@@ -17,7 +17,7 @@ sources:
 # Practicing language should be face-to-face through touching, doing, and experiencing with manipulative rather than technological materials.
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 Despite being a digital-native, the teacher believed that practicing language should be face-to-face through touching, doing, and experiencing because she observed that the pupils were more interested in the games played with manipulative materials than computer games. She attributed learners' increased interests to the kinesthetic aspect of manipulative materials, emphasizing that learners spend less energy pressing the button or clicking the mouse.

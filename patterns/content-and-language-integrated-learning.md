@@ -14,7 +14,7 @@ grain_size: unit
 # Content and Language Integrated Learning (CLIL)
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 23 claims (10 for, 13 mixed) · 16 studies (7 causal, 5 review, 1 quant-synthesis, 1 associational, 1 qualitative, 1 theoretical), `q1`–`q3` · 2 of 16 report an effect size · 23 claims rest on one study
+> **Evidence** · 22 claims (9 for, 13 mixed) · 15 studies (7 causal, 4 review, 1 quant-synthesis, 1 associational, 1 qualitative, 1 theoretical), `q1`–`q3` · 2 of 15 report an effect size · 22 claims rest on one study
 
 ## Description and scope
 

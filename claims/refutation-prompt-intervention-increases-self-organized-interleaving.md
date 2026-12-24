@@ -31,7 +31,7 @@ sources:
 # A refutation-plus-metacognitive-prompt intervention significantly increases students' use of interleaved practice in self-organized study tasks, including after a delay
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r3` · `q3` · `i1` small
+> **Evidence** · 1 study (2 entries) · causal `r3` · `q3` · `i3` large
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

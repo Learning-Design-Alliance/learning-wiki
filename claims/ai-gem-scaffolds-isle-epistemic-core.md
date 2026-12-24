@@ -24,7 +24,7 @@ sources:
 # An AI assistant configured on the ISLE approach can scaffold the epistemic core of inquiry, at the level of feasibility
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r2` · `q2`
+> **Evidence** · 1 study · design `r2` · `q1`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person · recheck by 2029: tool and model accuracy changes quickly
 
 ## Subclaims

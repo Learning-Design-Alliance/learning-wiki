@@ -13,7 +13,7 @@ generated:
 # Exercise Breaks
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 40 claims (20 for, 17 mixed, 3 against) · 26 studies (9 causal, 8 quant-synthesis, 5 review, 2 design, 1 associational, 1 qualitative), `q1`–`q3` · 7 of 26 report an effect size · 37 claims rest on one study
+> **Evidence** · 39 claims (19 for, 17 mixed, 3 against) · 26 studies (9 causal, 8 quant-synthesis, 5 review, 2 design, 1 associational, 1 qualitative), `q1`–`q3` · 8 of 26 report an effect size · 36 claims rest on one study
 
 ## Description
 Exercise breaks are brief (typically 4–20 minute) episodes of moderate-to-vigorous physical activity — movement games, stretching, jumping, or walking — inserted between instructional segments. They function as attention-restoration and consolidation opportunities rather than as fitness interventions, though regular classroom physical activity also contributes to health outcomes.

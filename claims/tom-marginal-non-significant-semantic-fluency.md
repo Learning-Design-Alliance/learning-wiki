@@ -23,7 +23,7 @@ sources:
 # Preschoolers who passed a theory of mind test did not score significantly higher on semantic fluency than those who failed it (p=.06)
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r1` · `q3`
+> **Evidence** · 1 study · associational `r1` · `q2`
 > **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

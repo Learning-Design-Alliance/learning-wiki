@@ -24,7 +24,7 @@ sources:
 # In the first analyzed group, speaking-time distribution was rated semi-equitable with three instances of one member speaking at least twice as much as a group mate
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r2` · `q2`
+> **Evidence** · 1 study · design `r2` · `q1`
 > **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2021**: local conditions change quickly
 
 ## Subclaims

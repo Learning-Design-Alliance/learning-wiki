@@ -23,7 +23,7 @@ sources:
 # In a six-week trial with 48 secondary students, those taught mathematics by problem solving scored higher on the post-test than those taught by exposition
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q1`
+> **Evidence** · 1 study · causal `r1` · `q3`
 > **Currency** · newest study 2010 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

@@ -23,7 +23,7 @@ sources:
 # Twelve senior medical students scored higher on quiz items about slides they had annotated collaboratively than about slides they had annotated individually, while 119 junior students showed no difference
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q3` · `i3` large
+> **Evidence** · 1 study · causal `r1` · `q2` · `i3` large
 > **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

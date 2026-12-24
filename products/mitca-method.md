@@ -13,7 +13,7 @@ generated:
 # MITCA method
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 4 claims (3 for, 1 mixed) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · 4 claims (3 for, 1 mixed) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 4 claims rest on one study
 
 ## Description
 A homework-implementation framework developed by Vieites and colleagues that specifies five conditions—Varied, Specific, Worthwhile, Weekly, and Evaluated—for using primary-school homework to support self-regulated learning.

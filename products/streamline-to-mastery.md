@@ -25,7 +25,7 @@ A five-year, teacher-led professional-development programme for secondary physic
 ### Claims
 - [In the Streamline to Mastery community, teachers' share of group email traffic increased over the program year](../claims/streamline-teacher-email-participation-increased.md) [+M]
 - [Meeting agenda setting shifted from researchers providing all agenda items to teachers providing the majority](../claims/streamline-teacher-agenda-setting-shift.md) [+M]
-- [Four teachers sharing lessons moved through four phases in negotiating the meaning of "inquiry": ambiguous use, recognising gaps in their understanding, agreeing a shared definition, and using it to lead workshops](../claims/four-phases-inquiry-meaning-negotiation.md) [+M]
+- [Four teachers sharing lessons moved through four phases in negotiating the meaning of "inquiry": ambiguous use, recognising gaps in their understanding, agreeing a shared definition, and using it to lead workshops](../claims/four-phases-inquiry-meaning-negotiation.md) [+W]
 - [Teachers' formal sharing of knowledge generated in the community rose from zero presentations in 2010 to 27 presentations in 2013](../claims/knowledge-propagation-increased-to-27-presentations.md) [+M]
 
 ## Related Products and Programmes

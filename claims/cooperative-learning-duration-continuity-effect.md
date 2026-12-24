@@ -32,7 +32,7 @@ sources:
 # Students who worked cooperatively for a full academic year reported greater gains in teamwork social skills than students who did so for one semester, in a comparison confounded with degree programme
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r2` · `q3` · `i2`–`i3`
+> **Evidence** · 1 study (2 entries) · causal `r2` · `q2` · `i2`–`i3`
 > **Currency** · newest study 2018 · checked against its sources 2026-12-22 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims

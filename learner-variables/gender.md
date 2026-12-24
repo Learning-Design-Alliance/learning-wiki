@@ -13,7 +13,7 @@ generated:
 # Gender
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 787 claims (413 show a difference, 209 mixed, 165 no difference) · 565 studies (309 associational, 164 causal, 32 review, 23 quant-synthesis, 17 design, 12 theoretical, 8 qualitative), `q1`–`q4` · 80 of 565 report an effect size · 776 claims rest on one study
+> **Evidence** · 787 claims (413 show a difference, 209 mixed, 165 no difference) · 565 studies (309 associational, 164 causal, 32 review, 23 quant-synthesis, 17 design, 12 theoretical, 8 qualitative), `q1`–`q4` · 79 of 565 report an effect size · 776 claims rest on one study
 
 ## How to read this page
 

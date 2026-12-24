@@ -24,7 +24,7 @@ sources:
 # ChatGPT in thinking mode shows the strongest agreement with human examiners on essay-style exam grading (weighted kappa 0.718)
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r2` · `q3`
+> **Evidence** · 1 study · design `r2` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person · recheck by 2029: tool and model accuracy changes quickly
 
 ## Subclaims

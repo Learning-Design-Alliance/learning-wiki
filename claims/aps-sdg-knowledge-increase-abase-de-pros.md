@@ -24,7 +24,7 @@ sources:
 # Students' knowledge of the SDGs, around 50% beforehand, was higher after taking part in the A-BASE-DE-PROS service-learning project
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r?` · `q2`
+> **Evidence** · 1 study · causal `r?` · `q1`
 > **Currency** · newest study 2023 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

@@ -32,7 +32,7 @@ sources:
 # Alpha scores correlated with grades more strongly in Agriculture than in Arts or Engineering, but the gap over Arts nearly closed when all seniors were tested (.39 against .35)
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · associational `r2` · `q3` · `i3` large
+> **Evidence** · 1 study (2 entries) · associational `r2` · `q2` · `i2`–`i3`
 > **Currency** · newest study 1920 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 1923**: tool and model accuracy changes quickly
 
 ## Subclaims

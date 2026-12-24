@@ -24,7 +24,7 @@ sources:
 # Expert-derived benchmarks for 5 FAST arthroscopic skills modules are established as time-and-error thresholds from aggregated two-hand faculty performance
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r2` · `q2`
+> **Evidence** · 1 study · design `r2` · `q1`
 > **Currency** · newest study 2026 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

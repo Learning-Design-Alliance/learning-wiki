@@ -24,7 +24,7 @@ sources:
 # An expanding retrieval schedule (1-5-9) gave no better final recall of word pairs than a fixed schedule (5-5-5) with the same number of trials
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q2`
+> **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2007 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

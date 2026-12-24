@@ -17,7 +17,7 @@ sources:
 # Integrated PBL: a two-stage teaching model combining clinical cases as the clue with PBL teaching as the core, layered on lecture-based classroom teaching
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The integrated PBL model organizes undergraduate medical teaching into two stages: a basic-medicine stage (6th semester) focusing on linking organ structure, function and pathology to symptoms and signs, and a clinical-medicine stage (8th semester) focusing on case analysis and clinical skills. It integrates "basic and clinical medicine courses by using clinical cases as the clue and PBL teaching as the core", delivered in 48 credit hours per stage within small study groups of 8 or 9 students, alongside regular LBC courses. Students preview materials, discuss cases in groups led by an appointed group leader, set learning goals, self-study, report back, and receive instructor summaries.

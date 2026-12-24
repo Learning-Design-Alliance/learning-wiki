@@ -23,7 +23,7 @@ sources:
 # An editorial reports that students' communication with patients on radiotherapy placement improved after simulations using a virtual environment and simulated patients
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · theoretical `r2` · `q2`
+> **Evidence** · 1 study · theoretical `r2` · `q1`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

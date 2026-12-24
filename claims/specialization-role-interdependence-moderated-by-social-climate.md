@@ -24,7 +24,7 @@ sources:
 # In brokerage offices with low team harmony, more varied specialisation went with less role interdependence; in offices with high harmony the two were unrelated
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r1` · `q2` · `i1` small
+> **Evidence** · 1 study · associational `r1` · `q2`
 > **Currency** · newest study 1974 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 1979**: baselines and conditions change
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on an ERIC document (a report, conference paper or thesis). It is kept because a design page cites it; treat it as a lead to check, not an established finding.
 

@@ -23,7 +23,7 @@ sources:
 # Health providers in Tanzania named learning materials, mentorship, regular practice, repeated training, equipment and staying in the same unit as what helped them retain emergency birth-care skills
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · qualitative `r3` · `q2`
+> **Evidence** · 1 study · qualitative `r3` · `q1`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

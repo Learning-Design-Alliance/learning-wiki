@@ -24,7 +24,7 @@ sources:
 # After simulation-based training, board members rated their own communication skills and confidence slightly higher than a wait-list group, but the confidence interval included no effect (d=0.40)
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium
+> **Evidence** · 1 study · causal `r2` · `q4` · `i2` medium
 > **Currency** · newest study 2020 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

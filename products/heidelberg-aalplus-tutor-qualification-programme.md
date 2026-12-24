@@ -13,7 +13,7 @@ generated:
 # Heidelberg AalPlus tutor qualification programme
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 3 claims (3 for) · 2 studies (1 qualitative, 1 design), `q2` · 0 of 2 report an effect size · 3 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 2 studies (1 qualitative, 1 design), `q2` · 0 of 2 report an effect size · 2 claims rest on one study
 
 ## Description
 A four-module, approximately 40-hour qualification programme run by Heidelberg Medical Faculty to prepare medical student tutors in didactics, group leadership, subject-specific teaching, and reflective practice.

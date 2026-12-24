@@ -14,7 +14,7 @@ grain_size: unit
 # Season Format with Persisting Teams and Culminating Event
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 27 claims (10 for, 15 mixed, 2 against) · 26 studies (10 causal, 7 design, 3 associational, 3 qualitative, 2 quant-synthesis, 1 review), `q1`–`q3` · 5 of 26 report an effect size · 22 claims rest on one study
+> **Evidence** · 26 claims (10 for, 14 mixed, 2 against) · 25 studies (10 causal, 6 design, 3 associational, 3 qualitative, 2 quant-synthesis, 1 review), `q1`–`q3` · 5 of 25 report an effect size · 21 claims rest on one study
 
 ## Description and scope
 

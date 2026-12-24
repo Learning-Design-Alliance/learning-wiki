@@ -24,7 +24,7 @@ sources:
 # Students using an automated grading tool for formative practice rated its usability 5.2 to 5.5 out of 7, but most asked for feedback that better explains their mistakes
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r2` · `q3`
+> **Evidence** · 1 study · design `r2` · `q1`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2024**: tool and model accuracy changes quickly
 
 ## Subclaims

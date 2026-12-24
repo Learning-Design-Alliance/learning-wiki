@@ -24,7 +24,7 @@ sources:
 # Mixed proficiency dyads negotiate for meaning more than matched proficiency dyads overall, though a pairing-by-language interaction locates the difference in L2 interaction
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r2` · `q3`
+> **Evidence** · 1 study · associational `r2` · `q2`
 > **Currency** · newest study 2020 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

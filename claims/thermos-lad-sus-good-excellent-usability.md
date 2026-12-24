@@ -25,7 +25,7 @@ sources:
 # Students rated a study-behaviour dashboard good to excellent on usability but were neutral on average about wanting to use it frequently
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r3` · `q2`
+> **Evidence** · 1 study · design `r3` · `q1`
 > **Currency** · newest study 2024 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person · recheck by 2027: tool and model accuracy changes quickly
 
 ## Subclaims

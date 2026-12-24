@@ -24,7 +24,7 @@ sources:
 # Students report rarely reading their physics textbooks, with half claiming never to have used it in an entire semester
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q2` · `i1` small
+> **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2008 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2013**: baselines and conditions change
 > **Design limits** · Stelzer 2008: no comparison group (read from the study by two models, 2026-10-25)
 

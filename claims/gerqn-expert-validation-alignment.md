@@ -25,7 +25,7 @@ sources:
 # All five physics instructors interviewed to validate the GERQN, a test of quantitative reasoning in algebra-based physics, said its items represent learning outcomes they want
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r3` · `q2`
+> **Evidence** · 1 study · design `r3` · `q1`
 > **Currency** · newest study 2025 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person · recheck by 2028: tool and model accuracy changes quickly
 
 ## Subclaims

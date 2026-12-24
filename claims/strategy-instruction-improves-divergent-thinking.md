@@ -24,7 +24,7 @@ sources:
 # A 50-minute metacognitive strategy lesson raised secondary students' fluency, flexibility and originality of ideas more than a regular brainstorm lesson in both cohorts
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3`
+> **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium
 > **Currency** · newest study 2016 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

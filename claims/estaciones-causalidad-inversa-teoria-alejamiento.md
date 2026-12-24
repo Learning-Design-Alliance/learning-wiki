@@ -23,7 +23,7 @@ sources:
 # En una prueba piloto con 16 futuras docentes, muchas explicaron las estaciones del año por el clima (causalidad inversa) y otras por la distancia al Sol
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · qualitative `r?` · `q2`
+> **Evidence** · 1 study · qualitative `r?` · `q1`
 > **Currency** · newest study 2008 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

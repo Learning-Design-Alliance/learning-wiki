@@ -13,7 +13,7 @@ generated:
 # Vocabulary
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 269 claims (191 show a difference, 40 mixed, 38 no difference) · 186 studies (119 causal, 34 associational, 15 quant-synthesis, 13 review, 3 theoretical, 1 qualitative, 1 design), `q1`–`q4` · 54 of 186 report an effect size · 261 claims rest on one study
+> **Evidence** · 269 claims (191 show a difference, 40 mixed, 38 no difference) · 186 studies (119 causal, 34 associational, 15 quant-synthesis, 13 review, 3 theoretical, 1 qualitative, 1 design), `q1`–`q4` · 57 of 186 report an effect size · 261 claims rest on one study
 
 ## Description
 Vocabulary is the store of words a learner understands (receptive vocabulary) and uses (expressive or productive vocabulary), together with the strategies they use to work out unfamiliar words. It is measured with picture-vocabulary tests, in which a learner picks the picture matching a spoken word, with language samples that count the number and variety of words used, and, for older students, with measures of academic language features in writing.
@@ -196,7 +196,7 @@ The page sits within the wiki's broader [reading and language](reading-and-langu
 - [Dynamic task-type vocabulary instruction produces significantly better vocabulary gains than static task-type instruction among intermediate EFL learners](../claims/dynamic-task-type-better-vocabulary-gains.md) [+M] — instruction changes it
 - [Grammatical accuracy gains from written corrective feedback are retained at delayed post-test, but lexical accuracy gains are not](../claims/wcf-retention-grammar-lexical-split.md) [~M] — instruction changes it
 - [Incorporating the extensive reading approach into vocabulary instruction significantly improves high-intermediate EFL learners' lexical depth](../claims/er-vocabulary-instruction-improves-lexical-depth.md) [+M] — instruction changes it
-- [Third-grade Thai pupils scored higher on picture vocabulary tests after multimedia lessons than before them, in one group with no comparison](../claims/multimedia-improves-size-vocabulary-thai-third-grade.md) [+M] — instruction changes it
+- [Third-grade Thai pupils scored higher on picture vocabulary tests after multimedia lessons than before them, in one group with no comparison](../claims/multimedia-improves-size-vocabulary-thai-third-grade.md) [+W] — instruction changes it
 - [Students gained more productive than receptive vocabulary knowledge, a disparity the authors attribute to the design and format of the tests](../claims/productive-exceeds-receptive-test-format.md) [~W] — instruction changes it
 - [Teaching vocabulary through semantic mapping significantly improves EFL learners' awareness of the evaluative and potency dimensions of deep vocabulary knowledge](../claims/semantic-mapping-improves-affective-dimension-awareness.md) [+M] — instruction changes it
 - [Teaching vocabulary through semantic mapping significantly improves EFL learners' overall vocabulary achievement compared with usual vocabulary instruction](../claims/semantic-mapping-improves-vocabulary-achievement.md) [+M] — instruction changes it

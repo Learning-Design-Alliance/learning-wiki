@@ -23,7 +23,7 @@ sources:
 # The number of simulated fluoroscopic images fell significantly across three training runs for nail insertion and alignment, but was no longer significantly below the first run at retention
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r2` · `q3`
+> **Evidence** · 1 study · design `r2` · `q1`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

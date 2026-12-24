@@ -37,7 +37,7 @@ Kalyuga, S. (2007). Expertise Reversal Effect and Its Implications for Learner-T
 
 `q2 · i?` · `review · r?`
 
-The review's comparative framing: it reports that the effect's empirical patterns "fit well those in studies of Aptitude Treatment Interactions (ATI)", connecting a recent cognitive load research line to the older ATI tradition. No quantitative fit indices are printed.
+The review's comparative framing: it reports that the effect's empirical patterns "fit well those in studies of Aptitude Treatment Interactions (ATI)", connecting a recent cognitive load research line to the older ATI tradition. Its own comparison rests on earlier reviews by Tobias, which found that learners new to a subject needed more instructional support and structure than those who knew it. It notes that those studies defined support more narrowly, and that interactions with learner characteristics other than prior knowledge were less consistent. No quantitative fit indices are printed.
 
 > "Apart from their cognitive load theory-based prediction and explanation, patterns of empirical findings on the effect fit well those in studies of Aptitude Treatment Interactions (ATI) that were originally initiated in mid-60s."
 

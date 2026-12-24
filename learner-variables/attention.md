@@ -13,7 +13,7 @@ generated:
 # Attention
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 315 claims (202 show a difference, 66 mixed, 47 no difference) · 236 studies (104 causal, 47 associational, 39 review, 18 quant-synthesis, 11 qualitative, 11 design, 6 theoretical), `q1`–`q4` · 55 of 236 report an effect size · 302 claims rest on one study
+> **Evidence** · 315 claims (202 show a difference, 66 mixed, 47 no difference) · 236 studies (104 causal, 47 associational, 39 review, 18 quant-synthesis, 11 qualitative, 11 design, 6 theoretical), `q1`–`q4` · 56 of 236 report an effect size · 302 claims rest on one study
 
 ## Description
 How long a learner can sustain focus, and how readily something else takes it. Distinct from [working memory](working-memory.md): attention governs what *reaches* the store, capacity governs what it holds. It converts into segment length, distractor design, and how much a page may hold in one uninterrupted run. The design lever is mostly subtractive — the strongest findings here are about what to remove [-M].
@@ -46,7 +46,7 @@ How long a learner can sustain focus, and how readily something else takes it. D
 - [Self Monitoring Improves On Task Behavior](../claims/self-monitoring-improves-on-task-behavior.md) [+S] — instruction changes it
 - [Smartphone use during class is a distraction with potential to compromise grades (attributed to an earlier paper in a framework paper)](../claims/smartphone-class-distraction-grades.md) [+W] — instruction changes it
 - [Split Attention Effect Degrades Learning](../claims/split-attention-effect-degrades-learning.md) [+M] — learners who differ on it differ in outcomes
-- [The developer of a language-lab video tool reports that students attended more to the teacher's model when they heard their own recording first](../claims/student-recording-first-increases-attention-to-model.md) [+M] — instruction changes it
+- [The developer of a language-lab video tool reports that students attended more to the teacher's model when they heard their own recording first](../claims/student-recording-first-increases-attention-to-model.md) [+W] — instruction changes it
 - [Students in Playworks schools reported better behavior and attention in class after sports, games, and play](../claims/playworks-students-reported-better-behavior-attention-after-play.md) [+W] — instruction changes it
 - [The attention-guiding effect of narration-plus-animation is phase-dependent: children look more at the other language's text once the animation ends, though the target text still draws more looking](../claims/animation-phase-dependent-attention-to-print.md) [+W] — instruction changes it
 - [The physical stability of material artifacts such as stacked tickertape strips and worksheets stabilizes students' attention, action, and knowledge use](../claims/material-artifact-stability-stabilizes-thinking.md) [+M] — instruction changes it
@@ -68,7 +68,7 @@ How long a learner can sustain focus, and how readily something else takes it. D
 - [Videos experienced as higher attention difficulty were associated with lower normalized quiz learning gains, providing convergent evidence that the probe captures an educationally meaningful aspect of momentary engagement](../claims/attention-difficulty-inversely-related-quiz-gains.md) [+M] — learners who differ on it differ in outcomes
 - [Attention allocated to the secondary AOI remained limited and did not differ significantly between conditions in duration or time to first fixation](../claims/secondary-aoi-attention-limited-no-difference.md) [-M] — instruction changes it
 - [Gaze-based assistance supported a smoother attention transition between narrated regions, while baseline assistance elicited more abrupt reorientation](../claims/gaze-assistance-smaller-attention-transition.md) [+M] — instruction changes it
-- [Students using a geometry AI tutor valued diagrams that draw auxiliary lines step by step with the text, and one said this spared scrolling back and forth to the figure](../claims/step-linked-visualization-externalizes-reasoning.md) [+M] — instruction changes it
+- [Students using a geometry AI tutor valued diagrams that draw auxiliary lines step by step with the text, and one said this spared scrolling back and forth to the figure](../claims/step-linked-visualization-externalizes-reasoning.md) [+W] — instruction changes it
 - [Proactive feedback produces significant post-intervention increases in Joint Visual Attention of dyads](../claims/propact-feedback-increases-jva-post-intervention.md) [+M] — instruction changes it
 - [Synchronous autonomous AI suggestions increased perceived writing efficiency but also caused distraction and mental overload during writing](../claims/synchronous-suggestions-efficiency-and-distraction.md) [+M] — instruction changes it
 - [Humanlike AI co-writing (real-time suggestions and an agentic cursor) evoked feelings of surveillance, judgment and eeriness, and the moving cursor distracted writers](../claims/agentic-cursor-evokes-surveillance-and-eeriness.md) [+M] — instruction changes it

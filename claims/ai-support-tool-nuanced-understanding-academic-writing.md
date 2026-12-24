@@ -23,7 +23,7 @@ sources:
 # Student groups in an academic writing course reported treating AI output as material to verify and revise rather than accept as it stood
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r?` · `q2`
+> **Evidence** · 1 study · design `r?` · `q1`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

@@ -13,7 +13,7 @@ generated:
 # Virtual Patient (VP): Simulator of Clinical Cases
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 2 claims (2 for) · 2 studies (1 causal, 1 qualitative), `q2`–`q3` · 0 of 2 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 2 studies (1 causal, 1 qualitative), `q1`–`q2` · 0 of 2 report an effect size · 2 claims rest on one study
 
 ## Description
 A web-based low-fidelity virtual-patient simulator developed by Fundación Santa Fe de Bogotá and SENA that lets medical educators author clinical cases and lets students practice history taking, examination, diagnosis, and treatment decisions.
@@ -24,7 +24,7 @@ A web-based low-fidelity virtual-patient simulator developed by Fundación Santa
 - **Virtual patients as interactive computer simulations of real-life clinical scenarios for healthcare training, education, or assessment**: The article adopts the definition of virtual patients as "interactive computer simulation of real-life clinical scenarios for the purpose of healthcare and medical training, education or assessment." Within health professional education, virtual patients help students prepare for working with real patients, and the article cites evidence that they are significantly better than no intervention for teaching clinical reasoning and knowledge outcomes, with small effects compared to noncomputer-based cases. The article selects branched narrative as one design model among a variety of available virtual patient types. (Berman A.H. et al. (2017))
 
 ### Claims
-- [Preclinical medical students' history taking and clinical reasoning skills rose significantly from pre-test to post-test across all five assessed descriptors after a constructivist VP-based course, in one single-group pre-post study](../claims/vp-course-improves-history-taking-clinical-reasoning.md) [+M]
+- [Preclinical medical students' history taking and clinical reasoning skills rose significantly from pre-test to post-test across all five assessed descriptors after a constructivist VP-based course, in one single-group pre-post study](../claims/vp-course-improves-history-taking-clinical-reasoning.md) [+W]
 - [90% of MOOC exit survey respondents agreed or strongly agreed that the virtual patient exercise was helpful to their learning](../claims/vp-mooc-90-percent-helpful.md) [+M]
 
 ## Related Products and Programmes

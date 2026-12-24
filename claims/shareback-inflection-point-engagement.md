@@ -23,7 +23,7 @@ sources:
 # A facilitator of hands-on LLM workshops observed that energy rises once groups share the text their models generated, and that questions about LLMs are often more incisive afterwards
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r2` · `q2`
+> **Evidence** · 1 study · design `r2` · `q1`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

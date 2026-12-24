@@ -23,7 +23,7 @@ sources:
 # Narrative texts are better recalled and comprehended than expository texts, with an average advantage of just over half a standard deviation
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · quant-synthesis `r3` · `q3` · `i2` medium
+> **Evidence** · 1 study · quant-synthesis `r3` · `q4` · `i2` medium
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

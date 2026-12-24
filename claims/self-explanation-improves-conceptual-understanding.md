@@ -66,7 +66,7 @@ Generating explanations for oneself while studying worked examples or solving pr
 
 `q3 i?` In mathematics, prompted self-explanation gives a small-to-moderate immediate improvement in procedural knowledge, conceptual knowledge and procedural transfer, but evidence for gains in classroom settings or after a delay is much more limited. [→ Rittle-Johnson 2017](#rittle-johnson-2017)
 
-`q2 i?` Eighth-grade students prompted to self-explain each line of a text on the circulatory system gained more from pretest to posttest than students who read it twice, and those who explained most built the most accurate mental models. [→ Chi et al. 1994](#chi-et-al-1994)
+`q2 i?` Eighth-grade students prompted to self-explain each line of a text on the circulatory system gained more from pretest to posttest than students who read it twice (32 against 22 percentage points), most clearly on the harder inference questions. [→ Chi et al. 1994](#chi-et-al-1994)
 
 ## Evidence
 
@@ -110,9 +110,9 @@ A systematic search and meta-analysis of studies in which participants received 
 
 Chi, M. T. H., De Leeuw, N., Chiu, M.-H., & Lavancher, C. (1994). Eliciting Self-Explanations Improves Understanding. *Cognitive Science, 18*(3), 439–477. [doi:10.1207/s15516709cog1803_3](https://doi.org/10.1207/s15516709cog1803_3)
 
-`q2 · small controlled experiment, two groups` · `i? · no effect size in the abstract` · `n=24 students` · `causal · r1`
+`q2 · small controlled experiment, two groups; the article does not say how students were assigned` · `i? · the article prints no effect size` · `n=24 students` · `causal · r1`
 
-Fourteen eighth-grade students were asked, with no extensive training, to self-explain after reading each line of an expository passage on the human circulatory system; ten control students read the same text twice without prompts. All were tested before and after. The prompted group gained more from pretest to posttest, and within it the students who generated many self-explanations learned with greater understanding than those who generated few. All high explainers reached the correct mental model of the circulatory system, while many unprompted students and low explainers did not.
+Fourteen eighth-grade students were asked, with no extensive training, to self-explain after reading each line of an expository passage on the human circulatory system; ten control students read the same text twice without prompts. All were tested before and after. Reading twice took about as long as reading and explaining. Correct answers rose by 32 percentage points in the prompted group and 22 in the control group (p < .05), and by 22.6 against 12.5 on the harder questions (p < .01). The most accurate mental model of the circulatory system was reached by 8 of 14 prompted students and 2 of 9 unprompted ones. Within the prompted group, the four students who explained most gained more than the four who explained least on the harder questions; on all questions together that difference was not significant (p < .07).
 
 ## Studies bearing on this claim
 

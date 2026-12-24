@@ -23,7 +23,7 @@ sources:
 # Faculty-rated communication skills with standardized patients rose during a nine-month program in both the 2008 and 2009 cohorts, in a study with no comparison group
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q3`
+> **Evidence** · 1 study · causal `r1` · `q1`
 > **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

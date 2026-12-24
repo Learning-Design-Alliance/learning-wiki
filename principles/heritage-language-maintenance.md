@@ -19,7 +19,7 @@ sources:
 # Preserve Heritage Language While Acquiring an Additional Language
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 42 claims (36 for, 5 mixed, 1 against) · 31 studies (9 review, 6 associational, 5 theoretical, 4 causal, 4 quant-synthesis, 3 qualitative), `q1`–`q3` · 3 of 31 report an effect size · 40 claims rest on one study
+> **Evidence** · 42 claims (36 for, 5 mixed, 1 against) · 31 studies (9 review, 6 associational, 5 theoretical, 4 causal, 4 quant-synthesis, 3 qualitative), `q1`–`q3` · 4 of 31 report an effect size · 40 claims rest on one study
 
 ## Conditional relationship
 

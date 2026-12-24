@@ -23,7 +23,7 @@ sources:
 # English vocabulary test performance rose from pre-test to post-test among five-year-old Iranian kindergarten children in a one-group pre-test post-test study of storytelling instruction
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q2`
+> **Evidence** · 1 study · causal `r1` · `q1`
 > **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

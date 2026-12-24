@@ -24,7 +24,7 @@ sources:
 # The impact of AI on learning, motivation, and meaning may differ by life stage: the authors argue that AI can supplement those with established skills but risks letting younger learners bypass foundational experiences
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · theoretical `r3` · `q2`
+> **Evidence** · 1 study · theoretical `r3` · `q1`
 > **Currency** · newest study 2026 · checked against its sources 2026-10-20 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

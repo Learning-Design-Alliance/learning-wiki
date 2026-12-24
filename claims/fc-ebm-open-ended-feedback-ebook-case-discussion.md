@@ -31,7 +31,7 @@ sources:
 # Open-ended feedback attributed perceived gains to eBook self-study and in-class case discussion, though some students found self-study difficult
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r2` · `q2`
+> **Evidence** · 1 study (2 entries) · causal `r2` · `q1`
 > **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

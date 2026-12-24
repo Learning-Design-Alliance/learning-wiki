@@ -24,7 +24,7 @@ sources:
 # Flipped learning added to simulation training improved medical students' teamwork, leadership and team orientation more than an added lecture did, but not their planning and problem-solving
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
+> **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium
 > **Currency** · newest study 2021 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

@@ -23,7 +23,7 @@ sources:
 # Fewer students held the alternative idea that plants get their food from the soil at post-test than at pre-test after the Go-LAB inquiry intervention, in one uncontrolled pre-post study
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q2`
+> **Evidence** · 1 study · causal `r1` · `q1`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

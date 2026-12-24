@@ -31,7 +31,7 @@ sources:
 # Explicit reduced-forms instruction increases the number of reduced forms EFL learners produce in a short recorded speaking task, while regular instruction alone does not
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r2` · `q2`
+> **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
 > **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

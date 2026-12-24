@@ -17,7 +17,7 @@ sources:
 # Use the ADDIE model to redesign an underused lecture-based course into a blended digital format meeting five quality criteria
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (2 for, 2 mixed) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · 3 claims (1 for, 2 mixed) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
 
 ## Description
 An implementable redesign recipe: form an interdisciplinary team of lecturers, didactics, and digital-teaching experts plus student assistants; analyze the current teaching situation and time budget; then design, develop, implement, and evaluate. The article states "The ADDIE model describes a process for course development that is divided into five steps: analysis, design, development, implementation, and evaluation." The redesign reduced lecture time to 135 min to create room for an interactive seminar while keeping total student time unchanged, and defined five quality criteria including flexible competence-based digital teaching, patient-oriented insights, interactive learning, doctor–student exchange, and clinical experience.

@@ -39,8 +39,8 @@ A program-level design in which teacher learning and student learning are sequen
 - Teachers' professional learning on developing teamwork skills
 
 ### Claims
-- [Teacher Self Training Modules Posttest Gains](../claims/teacher-self-training-modules-posttest-gains.md) [+M]
-- [Student Teamwork Posttest Gains 300](../claims/student-teamwork-posttest-gains-300.md) [+M]
+- [Teacher Self Training Modules Posttest Gains](../claims/teacher-self-training-modules-posttest-gains.md) [+W]
+- [Student Teamwork Posttest Gains 300](../claims/student-teamwork-posttest-gains-300.md) [+W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

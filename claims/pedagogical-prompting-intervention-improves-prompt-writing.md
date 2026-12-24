@@ -31,7 +31,7 @@ sources:
 # CS novices' pedagogical prompt writing improved significantly on all six prompt components from pre-test to post-test after a scenario-based pedagogical prompting intervention (single group, no control)
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · design `r2` · `q2` · `i3` large
+> **Evidence** · 1 study (2 entries) · design `r2` · `q1`
 > **Currency** · newest study 2025 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims

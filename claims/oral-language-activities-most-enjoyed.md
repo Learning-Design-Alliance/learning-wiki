@@ -23,7 +23,7 @@ sources:
 # Sixth and seventh graders most often chose teacher read aloud, reading plays, short stories, silent reading and student read aloud as reading activities they enjoyed in class, each picked by roughly half of students
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r1` · `q2`
+> **Evidence** · 1 study · associational `r1` · `q1`
 > **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

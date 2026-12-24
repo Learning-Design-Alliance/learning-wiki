@@ -31,7 +31,7 @@ sources:
 # Dyads given a regulation tool with preset goals, hints, prompts and a report template wrote better structured and more complete lab reports than dyads given an empty version of the tool
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r2` · `q2` · `i3` large
+> **Evidence** · 1 study (2 entries) · causal `r2` · `q3` · `i3` large
 > **Currency** · newest study 2007 · not yet checked against its sources · not reviewed by a person
 > **Design limits** · Sarah Manlove 2007: the intervention came bundled with another change (read from the study by two models, 2026-10-25)
 

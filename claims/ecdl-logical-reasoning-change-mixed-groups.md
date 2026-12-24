@@ -23,7 +23,7 @@ sources:
 # After an Alice and 4C-ID programming course, logical reasoning scores rose significantly in one class but not in a smaller class of very low socioeconomic status
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q2`
+> **Evidence** · 1 study · causal `r1` · `q1`
 > **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

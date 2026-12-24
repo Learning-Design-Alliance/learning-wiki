@@ -17,7 +17,7 @@ sources:
 # Implementation strategies for establishing a centralized tutor training program: central coordination, stakeholder inclusion, and evaluation of attained skills
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (4 for) · 1 study (1 qualitative), `q2` · 0 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · 3 claims (3 for) · 1 study (1 qualitative), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
 
 ## Description
 The article distills design and implementation experiences into recommendations for comparable programs. A "central coordination point has proven itself valuable for planning, realization and administration", with a half-time (50% minimum) academically qualified position recommended. Further recommendations include including all responsible people from the start in curricular development to avoid resistance, networking individual departments to use existing school resources, holding regular group meetings such as supervisions to maintain tutor commitment, and evaluating the learning process through portfolios and supervisor feedback.

@@ -31,7 +31,7 @@ sources:
 # Greater mathematics content in a practice test improves subsequent mathematics performance by a small amount (~2% of a standard deviation per hour of practice)
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r2`–`r3` · `q3`
+> **Evidence** · 1 study (2 entries) · causal `r2`–`r3` · `q3` · `i0` negligible
 > **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

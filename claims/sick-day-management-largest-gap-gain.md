@@ -23,7 +23,7 @@ sources:
 # Outpatient sick-day management showed the largest baseline knowledge gap and the greatest observed pre-test-to-post-test rise in correct responses, from 2.9% to 85.3%, in one group with no comparison group
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q2`
+> **Evidence** · 1 study · causal `r1` · `q1`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

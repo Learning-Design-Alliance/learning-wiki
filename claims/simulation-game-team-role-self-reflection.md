@@ -24,7 +24,7 @@ sources:
 # After a computer-based teamwork game, students used team-role theory in their written reflections to identify roles in their team and evaluate their own performance in a role
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · qualitative `r2` · `q2`
+> **Evidence** · 1 study · qualitative `r2` · `q1`
 > **Currency** · newest study 2021 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

@@ -23,7 +23,7 @@ sources:
 # In a large psychiatry MOOC on CBT, average weekly test scores rose slightly from the first to the final week, and 26% of enrolled participants completed the course
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · review `r2` · `q2`
+> **Evidence** · 1 study · review `r2` · `q1`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

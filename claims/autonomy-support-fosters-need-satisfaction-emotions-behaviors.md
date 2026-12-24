@@ -23,7 +23,7 @@ sources:
 # Ninth graders taught an autonomy-supportive physics unit reported more need satisfaction, joy, interest and effort, and less boredom and anger, than classes taught in the regular style
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3`
+> **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium
 > **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

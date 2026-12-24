@@ -23,7 +23,7 @@ sources:
 # No significant difference in perceived indispensability was found between conjunctive and additive group work
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q2`
+> **Evidence** · 1 study · causal `r2` · `q4`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

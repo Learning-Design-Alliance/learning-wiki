@@ -23,7 +23,7 @@ sources:
 # Grades on non-linear PBL assessments did not differ significantly from grades on essays or oral presentations, and were lower than grades on online quizzes
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r2` · `q3`
+> **Evidence** · 1 study · design `r2` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

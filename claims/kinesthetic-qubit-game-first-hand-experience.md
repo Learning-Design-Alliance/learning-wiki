@@ -24,7 +24,7 @@ sources:
 # A kinesthetic game in which students play qubits and scientists is designed to let undergraduates meet quantum features first-hand and explain simulated measurement results
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r1` · `q2`
+> **Evidence** · 1 study · design `r1` · `q1`
 > **Currency** · newest study 2020 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

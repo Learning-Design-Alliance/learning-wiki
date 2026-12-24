@@ -23,7 +23,7 @@ sources:
 # Nursing students in a euthanasia simulation preferred its reflective DML debriefing to the CRM-based debriefing they were used to
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · qualitative `r2` · `q2`
+> **Evidence** · 1 study · qualitative `r2` · `q1`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

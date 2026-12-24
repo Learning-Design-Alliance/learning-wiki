@@ -23,7 +23,7 @@ sources:
 # Students learned more of the collocations they had missed at first when they studied them for an announced test than when they met them a third time incidentally
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3`
+> **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

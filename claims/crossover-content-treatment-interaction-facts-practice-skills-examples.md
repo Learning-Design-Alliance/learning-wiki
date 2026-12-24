@@ -23,7 +23,7 @@ sources:
 # In a human experiment, whether practice-only or example-integrated training gave larger gains depended on the content: practice-only did better for verbatim facts and example-integrated for general skills (cross-over interaction)
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
+> **Evidence** · 1 study · causal `r2` · `q3` · `i1` small
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

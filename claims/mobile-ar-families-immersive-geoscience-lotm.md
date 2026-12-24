@@ -24,7 +24,7 @@ sources:
 # Families' talk about geologic time and geoscience processes during a garden walk was shaped by the immersive features of a mobile AR app, according to an editorial's summary of a qualitative study
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · qualitative `r?` · `q2`
+> **Evidence** · 1 study · qualitative `r?` · `q1`
 > **Currency** · newest study 2023 · checked against its sources 2026-10-20 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

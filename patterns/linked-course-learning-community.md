@@ -14,7 +14,7 @@ grain_size: course
 # Linked-Course Learning Community
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 21 claims (7 for, 10 mixed, 4 against) · 15 studies (7 causal, 5 qualitative, 2 review, 1 associational), `q2`–`q3` · 1 of 15 report an effect size · 21 claims rest on one study
+> **Evidence** · 21 claims (7 for, 10 mixed, 4 against) · 15 studies (7 causal, 5 qualitative, 2 review, 1 associational), `q1`–`q3` · 2 of 15 report an effect size · 21 claims rest on one study
 
 ## Description and scope
 

@@ -23,7 +23,7 @@ sources:
 # Flipped classroom students had 1.87 times the odds of reporting enough physical activity to meet guidelines, compared with traditional-instruction students, immediately after the course
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium
+> **Evidence** · 1 study · causal `r2` · `q3` · `i1` small
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

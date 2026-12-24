@@ -24,7 +24,7 @@ sources:
 # Eleven medical students in a virtual-reality patient simulation pilot valued immersion, practice in clinical communication and a safe place to make decisions
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · qualitative `r3` · `q2`
+> **Evidence** · 1 study · qualitative `r3` · `q1`
 > **Currency** · newest study 2025 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

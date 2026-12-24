@@ -24,7 +24,7 @@ sources:
 # Only about 6% of the coded units in preclerkship narrative comments offered guidance on how to improve
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · qualitative `r3` · `q2`
+> **Evidence** · 1 study · qualitative `r3` · `q1`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person · recheck by 2030: baselines and conditions change
 
 ## Subclaims

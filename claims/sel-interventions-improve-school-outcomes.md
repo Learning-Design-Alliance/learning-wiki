@@ -23,7 +23,7 @@ sources:
 # A review of meta-analyses links socio-emotional learning interventions with better attitudes, behaviour and academic performance, with effects from near zero to large
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · review `r2` · `q2` · `i0` negligible
+> **Evidence** · 1 study · review `r2` · `q2`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

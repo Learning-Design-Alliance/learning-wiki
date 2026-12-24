@@ -23,7 +23,7 @@ sources:
 # Fifth graders with moderate-high, very high, or intrinsic and confident motivation profiles report higher behavioral and cognitive engagement than those with an average profile
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r2` · `q3`
+> **Evidence** · 1 study · associational `r2` · `q2`
 > **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

@@ -23,7 +23,7 @@ sources:
 # Middle school students with maths disabilities in schools assigned to Enhanced Anchored Instruction outscored business-as-usual students on a researcher-made fractions computation test
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q2`
+> **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2013 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

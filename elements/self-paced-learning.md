@@ -13,7 +13,7 @@ generated:
 # Self-Paced Learning
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 4 claims (4 for) · 5 studies (2 causal, 2 review, 1 quant-synthesis), `q1`–`q3` · 1 of 5 report an effect size · 3 claims rest on one study
+> **Evidence** · 4 claims (4 for) · 5 studies (2 review, 1 causal, 1 quant-synthesis, 1 qualitative), `q1`–`q3` · 1 of 5 report an effect size · 3 claims rest on one study
 
 ## Description
 Self-paced learning is the element in which learners control the rate or sequence of progress through material within a designed structure. It is useful when learners need flexibility in timing, review, or progression.

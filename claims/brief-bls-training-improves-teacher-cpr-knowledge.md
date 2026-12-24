@@ -23,7 +23,7 @@ sources:
 # After a brief BLS training session with real-time feedback, more future schoolteachers knew the correct compression-to-ventilation ratio (62% before, 99% after) and all said they knew how to perform CPR (58% before)
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q2`
+> **Evidence** · 1 study · causal `r1` · `q1`
 > **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

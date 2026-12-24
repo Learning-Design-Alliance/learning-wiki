@@ -23,7 +23,7 @@ sources:
 # Applying feedback correlates positively, and ignoring it negatively, with gains on the practised creativity task, but neither correlates with transfer to new tasks
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
+> **Evidence** · 1 study · associational `r2` · `q2` · `i3` large
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

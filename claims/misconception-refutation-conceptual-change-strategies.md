@@ -24,7 +24,7 @@ sources:
 # Readers with misconceptions engage in more conceptual change strategies than readers without misconceptions, but only when reading a refutation text
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
+> **Evidence** · 1 study · causal `r2` · `q2` · `i3` large
 > **Currency** · newest study 2007 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

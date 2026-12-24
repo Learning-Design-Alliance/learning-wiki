@@ -24,7 +24,7 @@ sources:
 # Fifth graders taught an English unit with active learning still scored higher than a matched class taught by direct instruction four weeks after the post-test
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3`
+> **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2019 · checked against its sources 2026-11-02 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

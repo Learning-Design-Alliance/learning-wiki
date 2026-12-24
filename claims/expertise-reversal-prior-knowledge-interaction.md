@@ -48,7 +48,7 @@ Kalyuga, S. (2007). Expertise Reversal Effect and Its Implications for Learner-T
 
 `q2 · i?` · `review · r?`
 
-Narrative review of the expertise reversal literature. The review states that interactions between "levels of learner prior knowledge and effectiveness of different instructional techniques" have been studied within cognitive load theory since the mid-90s; no effect sizes are reported in the reviewed framing.
+Narrative review of the expertise reversal literature. The review states that interactions between "levels of learner prior knowledge and effectiveness of different instructional techniques" have been studied within cognitive load theory since the mid-90s. Its Table 1 sets out effect sizes for less and more knowledgeable learners in each reviewed study. The gap between the two groups' effect sizes ranged from 0.45 to 2.99, with a mid-range value of 1.72, which is not a pooled average. More often than a full reversal, the studies found a partial one, with a reliable difference for only one of the two groups. In some studies expertise was assumed from years of schooling and not measured.
 
 > "The interactions between levels of learner prior knowledge and effectiveness of different instructional techniques and procedures have been intensively investigated within a cognitive load framework since mid-90s. This line of research has become known as the expertise reversal effect."
 

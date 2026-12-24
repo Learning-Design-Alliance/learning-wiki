@@ -23,7 +23,7 @@ sources:
 # When one physical therapy programme ranked qualified applicants by verbal GRE, White/non-Hispanic applicants were overrepresented among those invited to interview; under a holistic rubric the next year there was no significant imbalance
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q3`
+> **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

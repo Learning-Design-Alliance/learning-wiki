@@ -24,7 +24,7 @@ sources:
 # Vocational students taught with JiTT through web technologies scored higher in writing than a conventionally taught class, but they had also scored higher at the start
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q3`
+> **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2016 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

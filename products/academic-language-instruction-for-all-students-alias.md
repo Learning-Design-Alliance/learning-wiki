@@ -13,7 +13,7 @@ generated:
 # Academic Language Instruction for All Students (ALIAS)
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q4` · 1 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 A 20-week classroom-based academic-vocabulary curriculum developed by Lesaux and colleagues for linguistically diverse sixth-grade students in mainstream ELA classrooms.

@@ -23,7 +23,7 @@ sources:
 # Second graders with learning disabilities analysed and summarised stories better after a year of daily story reading than control classes did
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q2`
+> **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

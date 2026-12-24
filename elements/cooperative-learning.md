@@ -13,7 +13,7 @@ generated:
 # Cooperative Learning
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 45 claims (30 for, 13 mixed, 2 against) · 36 studies (22 causal, 10 quant-synthesis, 2 review, 1 associational, 1 qualitative), `q2`–`q3` · 11 of 36 report an effect size · 43 claims rest on one study
+> **Evidence** · 43 claims (29 for, 12 mixed, 2 against) · 34 studies (20 causal, 10 quant-synthesis, 2 review, 1 associational, 1 qualitative), `q2`–`q3` · 11 of 34 report an effect size · 41 claims rest on one study
 
 ## Description
 Cooperative learning organizes instruction so that small groups of learners work interdependently toward a shared goal, with each member responsible for both their own learning and their teammates' learning. It is distinguished from mere group work by deliberate structuring: positive interdependence, individual accountability, promotive interaction, social skills, and group processing (Johnson & Johnson's five elements).

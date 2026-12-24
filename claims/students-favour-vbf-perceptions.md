@@ -23,7 +23,7 @@ sources:
 # Most medical students given video-based feedback wanted it extended to other wards, and most students without it regretted having no personalized debriefing
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3`
+> **Evidence** · 1 study · causal `r2` · `q1`
 > **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

@@ -23,7 +23,7 @@ sources:
 # Undergraduate nursing and midwifery students in flipped course sections scored about 8 points higher in a therapeutic communication course than students in traditionally taught sections (83.3 vs 75.6 of 100)
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q2` · `i0` negligible
+> **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

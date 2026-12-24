@@ -23,7 +23,7 @@ sources:
 # The Reading in Four Voices task is designed to have students connect story values to a distance–time graph through both literacy and oracy
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r2` · `q2`
+> **Evidence** · 1 study · design `r2` · `q1`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

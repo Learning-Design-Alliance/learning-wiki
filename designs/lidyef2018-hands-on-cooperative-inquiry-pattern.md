@@ -17,7 +17,7 @@ sources:
 # Semi-free hands-on experiments, small-group cooperative work, and self-chosen inquiry projects as the instructional core of a frontier-physics outreach school
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 The program's instructional pattern combines three student-focused techniques: experiments "designed to increase the inclusion of the students to the inquiry process by introducing semi-free hands-on activities instead of fully-guided cookbook-type experiments"; cooperative learning in small groups of five; and inquiry-based teaching via self-chosen projects. Lectures were enriched with visualization and daily-life examples, and thought-provoking questions were prioritized to foster independent thinking.
@@ -42,7 +42,7 @@ The program's instructional pattern combines three student-focused techniques: e
 - Communication and critical thinking skills
 
 ### Claims
-- [Lidyef2018 Ten Student Projects](../claims/lidyef2018-ten-student-projects.md) [+M]
+- [Lidyef2018 Ten Student Projects](../claims/lidyef2018-ten-student-projects.md) [+W]
 - [Lidyef2018 Experiment Reports 4 2](../claims/lidyef2018-experiment-reports-4-2.md) [+M]
 
 ## Sequence

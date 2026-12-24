@@ -32,7 +32,7 @@ sources:
 # Student-crafted AI prompts typically evidence only a subset of foundational prompt-engineering techniques, with role-based prompting and delimiters almost entirely absent
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · associational `r1`–`r2` · `q2`
+> **Evidence** · 1 study (2 entries) · associational `r1`–`r2` · `q1`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person · recheck by 2031: baselines and conditions change
 
 ## Subclaims

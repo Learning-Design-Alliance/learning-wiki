@@ -23,7 +23,7 @@ sources:
 # Surgeons and residents with robotic simulation training scored higher on a simulated laparoscopic crural repair than those with no simulation training, after adjusting for training level
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r2` · `q3`
+> **Evidence** · 1 study · design `r2` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

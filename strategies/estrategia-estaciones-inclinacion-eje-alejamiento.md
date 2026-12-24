@@ -17,7 +17,7 @@ sources:
 # Abordar las estaciones mediante la discusión de la inclinación del eje terrestre y el refutado de la teoría del alejamiento
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 qualitative), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 qualitative), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 La segunda actividad pide a los alumnos desplazar la Tierra a lo largo de su órbita y considerar orientaciones alternativas del eje, para reconocer que "una Tierra cuyo eje sea perpendicular al plano de su órbita no permite explicar la existencia de las estaciones del año". El docente debe estar prevenido de la difundida 'teoría del alejamiento' —que atribuye las estaciones a la variación de distancia Tierra-Sol— y usar las preguntas guía para que los estudiantes lleguen a la explicación por la inclinación del eje (23º26').

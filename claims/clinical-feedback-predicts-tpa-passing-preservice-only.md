@@ -31,7 +31,7 @@ sources:
 # Sufficient clinical feedback predicts TPA passing for preservice candidates but not for internship candidates
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · associational `r2` · `q2` · `i1` small
+> **Evidence** · 1 study (2 entries) · associational `r2` · `q2` · `i2` medium
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

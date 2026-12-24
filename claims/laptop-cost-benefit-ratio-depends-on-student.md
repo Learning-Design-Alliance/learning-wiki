@@ -23,7 +23,7 @@ sources:
 # Off-task laptop time and slide-viewing time are related to exam scores to a similarly small degree, in opposite directions, so whether a laptop goes with better or worse scores depends on how the student uses it
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r2` · `q3`
+> **Evidence** · 1 study · associational `r2` · `q2`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

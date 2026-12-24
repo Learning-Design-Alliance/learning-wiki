@@ -23,7 +23,7 @@ sources:
 # Qualitatively, students report learning the patient's perspective and valuing practical content such as the 15-15 Rule and glucagon practice
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q2`
+> **Evidence** · 1 study · causal `r1` · `q1`
 > **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

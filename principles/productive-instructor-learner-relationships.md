@@ -27,7 +27,7 @@ sources:
 # Build productive instructor-learner relationships so adults feel connected and take an active role in learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 31 claims (24 for, 7 mixed) · 33 studies (9 causal, 8 associational, 5 qualitative, 4 review, 3 theoretical, 2 quant-synthesis, 2 design), `q1`–`q4` · 4 of 33 report an effect size · 27 claims rest on one study
+> **Evidence** · 31 claims (23 for, 8 mixed) · 33 studies (9 causal, 8 associational, 5 qualitative, 4 review, 3 theoretical, 2 quant-synthesis, 2 design), `q1`–`q4` · 4 of 33 report an effect size · 27 claims rest on one study
 
 ## Conditional relationship
 

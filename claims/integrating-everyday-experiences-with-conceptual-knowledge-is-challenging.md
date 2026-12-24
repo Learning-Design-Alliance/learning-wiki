@@ -32,7 +32,7 @@ sources:
 # Teachers faced challenges integrating students' everyday experiences with conceptual knowledge, and conversations sometimes remained at an experience-based level without reaching academic perspectives.
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · qualitative `r2` · `q2`
+> **Evidence** · 1 study (2 entries) · qualitative `r2` · `q1`
 > **Currency** · newest study 2026 · checked against its sources 2026-12-05 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims

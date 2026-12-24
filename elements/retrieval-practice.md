@@ -13,7 +13,7 @@ generated:
 # Retrieval Practice
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 29 claims (20 for, 7 mixed, 2 against) · 27 studies (15 causal, 6 review, 5 quant-synthesis, 1 theoretical), `q2`–`q4` · 13 of 27 report an effect size · 25 claims rest on one study
+> **Evidence** · 29 claims (20 for, 7 mixed, 2 against) · 27 studies (15 causal, 6 review, 5 quant-synthesis, 1 theoretical), `q2`–`q4` · 14 of 27 report an effect size · 25 claims rest on one study
 
 ## Description
 Retrieval practice is the element in which learners recall information from memory rather than only re-exposing themselves to it.

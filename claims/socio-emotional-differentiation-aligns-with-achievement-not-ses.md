@@ -23,7 +23,7 @@ sources:
 # Among French early adolescents, academic self-efficacy differed more by later academic achievement than by socioeconomic status, with weaker and less consistent differences in intrinsic motivation
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r3` · `q3`
+> **Evidence** · 1 study · associational `r3` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

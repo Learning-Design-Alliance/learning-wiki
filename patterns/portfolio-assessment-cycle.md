@@ -14,7 +14,7 @@ grain_size: course
 # Portfolio Assessment Cycle
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 30 claims (17 for, 9 mixed, 4 against) · 17 studies (8 causal, 4 design, 2 theoretical, 1 review, 1 associational, 1 qualitative), `q1`–`q3` · 2 of 17 report an effect size · 30 claims rest on one study
+> **Evidence** · 29 claims (16 for, 9 mixed, 4 against) · 17 studies (8 causal, 4 design, 2 theoretical, 1 review, 1 associational, 1 qualitative), `q1`–`q3` · 2 of 17 report an effect size · 29 claims rest on one study
 
 ## Description and scope
 

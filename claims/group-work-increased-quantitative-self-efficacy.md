@@ -24,7 +24,7 @@ sources:
 # Students' self-efficacy for quantitative biology tasks significantly increased after completing collaborative group work assignments, with large effect sizes
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r1` · `q3` · `i3` large
+> **Evidence** · 1 study · associational `r1` · `q1` · `i3` large
 > **Currency** · newest study 2023 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

@@ -23,7 +23,7 @@ sources:
 # Adding chance-based uncertainty to a quiz game did not significantly change learners' motivation
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q2`
+> **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2013 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

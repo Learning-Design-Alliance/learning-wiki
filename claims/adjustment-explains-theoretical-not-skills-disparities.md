@@ -23,7 +23,7 @@ sources:
 # Confounders and socio-demographic variables largely explain ethnicity-related disparities in theoretical examinations but not in language, writing and clinical skills examinations
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r3` · `q3`
+> **Evidence** · 1 study · associational `r3` · `q2`
 > **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

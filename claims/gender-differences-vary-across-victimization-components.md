@@ -32,7 +32,7 @@ sources:
 # Gender differences in victimization vary systematically across the physical, verbal, and relational components
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · associational `r2` · `q2`–`q3` · `i1` small
+> **Evidence** · 1 study (2 entries) · associational `r2` · `q2` · `i1` small
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person · recheck by 2028: baselines and conditions change
 
 ## Subclaims

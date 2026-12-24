@@ -42,7 +42,7 @@ sources:
 # Prompted Self-Explanation
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 85 claims (48 for, 30 mixed, 7 against) · 51 studies (34 causal, 9 review, 3 theoretical, 2 quant-synthesis, 2 associational, 1 design), `q2`–`q4` · 18 of 51 report an effect size · 82 claims rest on one study
+> **Evidence** · 85 claims (48 for, 30 mixed, 7 against) · 51 studies (34 causal, 9 review, 3 theoretical, 2 quant-synthesis, 2 associational, 1 design), `q1`–`q4` · 18 of 51 report an effect size · 82 claims rest on one study
 
 ## Conditional relationship
 

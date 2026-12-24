@@ -23,7 +23,7 @@ sources:
 # Two parent-facilitated experiential learning interventions showed small to medium effects on infants' tummy time
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · quant-synthesis `r2` · `q3` · `i2` medium
+> **Evidence** · 1 study · quant-synthesis `r2` · `q3`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

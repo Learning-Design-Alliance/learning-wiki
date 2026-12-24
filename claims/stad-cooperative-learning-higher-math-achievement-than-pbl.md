@@ -24,7 +24,7 @@ sources:
 # In a comparison of two college mathematics classes, the class taught with STAD cooperative learning scored slightly higher on mathematics achievement after the course than the class taught with problem-based learning
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q3`
+> **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2016 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

@@ -23,7 +23,7 @@ sources:
 # About two thirds of surveyed physiotherapy students preferred a flipped classroom course over conventional teaching
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q2`
+> **Evidence** · 1 study · causal `r1` · `q1`
 > **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 > **Design limits** · Røe Y 2019: no comparison group (read from the study by two models, 2026-11-09)
 

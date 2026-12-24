@@ -31,7 +31,7 @@ sources:
 # In Experiment 1, mental effort was negatively related to perceived effectiveness and (via perceived effectiveness) willingness to use interleaved studying, with a more influential role for interleaved than blocked studying
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
+> **Evidence** · 1 study (2 entries) · causal `r2` · `q2`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 > **Design limits** · Janssen 2023: no comparison group · Janssen 2023 (2): no comparison group (read from the study by two models, 2026-10-25)
 

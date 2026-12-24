@@ -17,7 +17,7 @@ sources:
 # Manage VR exposure with scheduled breaks, gradual acclimatisation, and ergonomic optimisation
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 8 claims (4 for, 4 against) · 8 studies (4 causal, 3 design, 1 qualitative), `q2`–`q3` · 0 of 8 report an effect size · 8 claims rest on one study
+> **Evidence** · 8 claims (4 for, 4 against) · 8 studies (4 causal, 3 design, 1 qualitative), `q1`–`q3` · 0 of 8 report an effect size · 8 claims rest on one study
 
 ## Description
 Because cybersickness symptoms were common though mostly mild, the article recommends "structured exposure management, including scheduled breaks, gradual acclimatisation, and ergonomic optimisation, particularly for first-time learners". It adds that these measures are best addressed at the curriculum-design level, for example by embedding structured exposure schedules and mandatory breaks as planned course components, rather than relying solely on technical optimisation of the VR hardware.

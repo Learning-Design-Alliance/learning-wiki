@@ -23,7 +23,7 @@ sources:
 # Sixth-year students trained with simulation role-play reported larger gains in responding to emotional cues and delivering difficult news than fifth-year students given a lecture, with nearly equal gains in empathy
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q3`
+> **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 > **Design limits** · Alghzawi A 2026: the intervention came bundled with another change; groups were assigned but students were analysed as independent (read from the study by two models, 2026-11-05)
 

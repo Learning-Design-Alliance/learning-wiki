@@ -23,7 +23,7 @@ sources:
 # Under structured pre-session planning, students across four repeatedly taught groups reported no significant differences in perceptions of structure and organization
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r1` · `q2`
+> **Evidence** · 1 study · associational `r1` · `q1`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

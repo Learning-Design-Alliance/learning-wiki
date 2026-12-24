@@ -24,7 +24,7 @@ sources:
 # Stomatology undergraduates' scores in a case-based VR facial wound suture simulation rose from formative to final test over five days of daily practice, in a study with no comparison group
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r2` · `q2`
+> **Evidence** · 1 study · design `r2` · `q1`
 > **Currency** · newest study 2025 · checked against its sources 2026-12-06 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

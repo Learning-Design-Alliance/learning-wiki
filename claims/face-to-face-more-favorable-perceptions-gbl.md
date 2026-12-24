@@ -23,7 +23,7 @@ sources:
 # A face-to-face cohort rated an educational game more favorably than an online cohort did on overall opinion, perceived learning, fun, future use and preference over traditional materials
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q3` · `i1` small
+> **Evidence** · 1 study · causal `r1` · `q2` · `i1` small
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 > **Design limits** · Daniel López-Fernández 2023: the intervention came bundled with another change (read from the study by two models, 2026-11-20)
 

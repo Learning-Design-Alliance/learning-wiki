@@ -13,7 +13,7 @@ generated:
 # Academic Anxiety
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 410 claims (270 show a difference, 72 mixed, 68 no difference) · 265 studies (99 causal, 87 associational, 34 review, 17 quant-synthesis, 10 design, 9 qualitative, 9 theoretical), `q1`–`q4` · 68 of 265 report an effect size · 397 claims rest on one study
+> **Evidence** · 408 claims (268 show a difference, 72 mixed, 68 no difference) · 264 studies (98 causal, 87 associational, 34 review, 17 quant-synthesis, 10 design, 9 qualitative, 9 theoretical), `q1`–`q4` · 69 of 264 report an effect size · 395 claims rest on one study
 
 ## Description
 Academic anxiety is fear or tension aroused by a subject or by being evaluated in it. The research mostly studies three forms: mathematics anxiety, test anxiety and foreign-language anxiety, each measured with self-report scales. Anxiety predicts lower performance, partly because worry takes up [working memory](working-memory.md); it moderates instructional effects (timed or high-stakes formats hurt anxious learners more); and it is an outcome that some designs reduce, such as low-stakes practice testing and expressive writing before an exam. It is a narrower case of [affect regulation](affect-regulation.md).
@@ -55,7 +55,7 @@ Academic anxiety is fear or tension aroused by a subject or by being evaluated i
 - [Computer-based test advantages can be used to manage the effects of test anxiety as a construct-irrelevant factor](../claims/cbt-manages-anxiety-construct-irrelevance.md) [+W] — an instructional effect differs with it
 - [Dental students in a revised low-stress TBL format reported lower stress and frustration than medical students in the original format, in a non-randomised comparison of two cohorts](../claims/low-stress-tbl-lower-stress-frustration.md) [+W] — instruction changes it
 - [Early studies of the relationship between anxiety and achievement produced mixed and confusing results](../claims/early-anxiety-achievement-studies-mixed-results.md) [~W] — learners who differ on it differ in outcomes
-- [EFL students report that games reduce speaking stress and improve speaking skills](../claims/games-reduce-speaking-stress-improve-skills.md) [+M] — instruction changes it
+- [EFL students report that games reduce speaking stress and improve speaking skills](../claims/games-reduce-speaking-stress-improve-skills.md) [+W] — instruction changes it
 - [Emotion regulation partially mediates the negative association between AI anxiety and academic motivation](../claims/emotion-regulation-partially-mediates-ai-anxiety-motivation.md) [+M] — learners who differ on it differ in outcomes
 - [Extensive reading reduced Japanese EFL learners' anxiety about foreign-language reading (r = .34)](../claims/er-reduced-anxiety-efl-reading-attitude.md) [+M] — instruction changes it
 - [Guiding analytics for learners can improve mathematics achievement, retention, learning strategies, and reduce math anxiety](../claims/guiding-analytics-improves-achievement-and-strategies.md) [+M] — instruction changes it

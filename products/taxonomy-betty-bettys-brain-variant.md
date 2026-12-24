@@ -13,7 +13,7 @@ generated:
 # Taxonomy Betty (Betty's Brain variant)
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 3 claims (3 for) · 2 studies (1 causal, 1 review), `q2`–`q3` · 1 of 2 report an effect size · 3 claims rest on one study
+> **Evidence** · 3 claims (3 for) · 2 studies (1 causal, 1 review), `q2` · 1 of 2 report an effect size · 3 claims rest on one study
 
 ## Description
 A Betty's Brain teachable-agent software variant developed by Doris B. Chin and colleagues in which elementary students construct concept maps to teach an agent hierarchical scientific reasoning.

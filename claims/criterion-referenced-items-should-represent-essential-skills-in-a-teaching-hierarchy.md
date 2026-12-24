@@ -23,7 +23,7 @@ sources:
 # Criterion-referenced reading test items should represent skills essential to learning to read and follow either a skill hierarchy or the sequence of the teaching program
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · theoretical `r?` · `q2`
+> **Evidence** · 1 study · theoretical `r?` · `q1`
 > **Currency** · newest study 1973 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

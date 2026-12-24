@@ -13,7 +13,7 @@ generated:
 # Air Reading
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 3 claims (3 for) · 2 studies (2 causal), `q3` · 1 of 2 report an effect size · 3 claims rest on one study
+> **Evidence** · 3 claims (3 for) · 2 studies (2 causal), `q2`–`q3` · 1 of 2 report an effect size · 3 claims rest on one study
 
 ## Description
 Air Reading is an assessment-driven virtual tutoring programme that provides frequent small-group foundational reading instruction through qualified live tutors and is operated by Air Tutors.

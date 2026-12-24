@@ -13,7 +13,7 @@ generated:
 # TRAIN longitudinal dataset (Grades 5-7, German nonacademic-track secondary schools)
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 3 claims (3 for) · 2 studies (2 associational), `q3` · 1 of 2 report an effect size · 3 claims rest on one study
+> **Evidence** · 3 claims (3 for) · 2 studies (2 associational), `q2`–`q3` · 1 of 2 report an effect size · 3 claims rest on one study
 
 ## Description
 A longitudinal dataset from the Transition and Innovation (TRAIN) study containing standardized mathematics and German achievement, subject interest, differentiated-instruction, and academic-orientation measures for students in German nonacademic-track secondary schools.

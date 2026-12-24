@@ -23,7 +23,7 @@ sources:
 # In a small meta-analysis, mathematical modelling had larger achievement effects in algebra than in calculus, while the very large effect for probability and statistics came from one outlier study
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · quant-synthesis `r1` · `q3` · `i3` large
+> **Evidence** · 1 study · quant-synthesis `r1` · `q3`
 > **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

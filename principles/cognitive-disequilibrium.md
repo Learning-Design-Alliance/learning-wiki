@@ -22,7 +22,7 @@ sources:
 # Cognitive Disequilibrium
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 38 claims (21 for, 13 mixed, 4 against) · 35 studies (15 causal, 5 quant-synthesis, 5 review, 5 theoretical, 2 qualitative, 2 design, 1 associational), `q1`–`q4` · 9 of 35 report an effect size · 33 claims rest on one study
+> **Evidence** · 38 claims (21 for, 13 mixed, 4 against) · 35 studies (15 causal, 5 quant-synthesis, 5 review, 5 theoretical, 2 qualitative, 2 design, 1 associational), `q1`–`q4` · 8 of 35 report an effect size · 33 claims rest on one study
 
 ## Conditional relationship
 

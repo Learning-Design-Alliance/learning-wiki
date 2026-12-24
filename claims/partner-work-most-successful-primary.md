@@ -23,7 +23,7 @@ sources:
 # Two teacher candidates observed that partner work kept grades 1–3 students more engaged than groups of three or more
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · qualitative `r2` · `q2`
+> **Evidence** · 1 study · qualitative `r2` · `q1`
 > **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

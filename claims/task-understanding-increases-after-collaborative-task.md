@@ -23,7 +23,7 @@ sources:
 # Students rate their understanding of a task higher after a collaborative physics task than before it
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r1` · `q3` · `i1` small
+> **Evidence** · 1 study · associational `r1` · `q1` · `i1` small
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

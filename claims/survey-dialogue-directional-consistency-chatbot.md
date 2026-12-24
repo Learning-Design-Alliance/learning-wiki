@@ -23,7 +23,7 @@ sources:
 # Physics students who rated an AI tutor as more helpful for knowledge-based skills often asked more specific questions and expected higher grades, though no statistics were reported
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r1` · `q2`
+> **Evidence** · 1 study · associational `r1` · `q1`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

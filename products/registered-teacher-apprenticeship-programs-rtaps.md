@@ -13,7 +13,7 @@ generated:
 # Registered Teacher Apprenticeship Programs (RTAPs)
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 qualitative), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 qualitative), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 A U.S. Department of Labor- or state-registered earn-and-learn teacher-preparation programme in which paid apprentices complete mentored, job-embedded training, related classroom instruction, and competency-based requirements toward teacher licensure.

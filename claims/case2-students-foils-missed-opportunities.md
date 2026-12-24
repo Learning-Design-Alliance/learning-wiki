@@ -24,7 +24,7 @@ sources:
 # In one video debrief, colleagues met a teacher's persistent harsh self-criticism by saying students had missed the opportunities they were given, which cast the teachers in a better light
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · qualitative `r3` · `q2`
+> **Evidence** · 1 study · qualitative `r3` · `q1`
 > **Currency** · newest study 2025 · checked against its sources 2026-10-20 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

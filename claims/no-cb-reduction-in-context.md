@@ -23,7 +23,7 @@ sources:
 # Bias training made no significant difference to confirmation bias within the second murder case, although it reduced it on a separate questionnaire
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3`
+> **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

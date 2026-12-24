@@ -24,7 +24,7 @@ sources:
 # Students in a scaffolded design thinking course describe generative AI as supporting rather than replacing their own judgment
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · qualitative `r?` · `q2`
+> **Evidence** · 1 study · qualitative `r?` · `q1`
 > **Currency** · newest study 2025 · checked against its sources 2026-10-20 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

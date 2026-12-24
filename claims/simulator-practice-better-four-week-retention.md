@@ -23,7 +23,7 @@ sources:
 # Medical students who practised catheterisation on a simulator scored higher four weeks later than those who only watched or had a lecture, and the lecture-only group's scores fell most
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3`
+> **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

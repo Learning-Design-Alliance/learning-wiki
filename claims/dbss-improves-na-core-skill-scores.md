@@ -24,7 +24,7 @@ sources:
 # In one group of 43 practicing nurse anesthetists, core anesthesia nursing skill scores were higher after defect-based scenario simulation than after the traditional teaching that preceded it
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q2`
+> **Evidence** · 1 study · causal `r1` · `q1`
 > **Currency** · newest study 2026 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 > **Design limits** · Ma Yanli 2026: the intervention came bundled with another change (read from the study by two models, 2026-11-05)
 

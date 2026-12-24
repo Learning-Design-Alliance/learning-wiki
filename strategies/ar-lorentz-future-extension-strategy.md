@@ -17,7 +17,7 @@ sources:
 # Extend the AR environment with additional representations, more realistic field visualizations, and direct force measurement sensors.
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The authors outline future extensions of the AR app: "the inclusion of additional representations (e.g. a streamline or needles representation), the visualization of more complex magnetic field structures (e.g. the more realistic magnetic field of the horseshoe magnet) and additional measurement sensors, such as a force sensor to measure the magnitude of the Lorentz force directly". They also note instructors can manipulate the app from an external device such as a laptop via a web-interface.

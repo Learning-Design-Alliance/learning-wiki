@@ -14,7 +14,7 @@ grain_size: unit
 # Belief-Reframing Intervention (Wise Psychological Intervention)
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 33 claims (23 for, 9 mixed, 1 against) · 21 studies (13 causal, 3 review, 3 design, 1 quant-synthesis, 1 theoretical), `q1`–`q4` · 9 of 21 report an effect size · 32 claims rest on one study
+> **Evidence** · 33 claims (22 for, 10 mixed, 1 against) · 21 studies (13 causal, 3 review, 3 design, 1 quant-synthesis, 1 theoretical), `q1`–`q4` · 9 of 21 report an effect size · 32 claims rest on one study
 
 ## Description and scope
 

@@ -23,7 +23,7 @@ sources:
 # Students largely rejected peer marks contributing to grades but accepted a small near-peer contribution
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r1` · `q2`
+> **Evidence** · 1 study · associational `r1` · `q1`
 > **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

@@ -24,7 +24,7 @@ sources:
 # After a lesson built around the game Newton's Race, students' scores on transfer questions did not differ significantly from their scores on matched game-related questions
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r2` · `q2`
+> **Evidence** · 1 study · design `r2` · `q1`
 > **Currency** · newest study 2023 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

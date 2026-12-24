@@ -31,7 +31,7 @@ sources:
 # Participants regard post-simulation debriefing as critical to learning CRM skills, and see role allocation, closed-loop communication and teamwork as crucial to reducing errors
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
+> **Evidence** · 1 study (2 entries) · causal `r1` · `q1`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

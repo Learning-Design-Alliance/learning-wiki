@@ -13,7 +13,7 @@ generated:
 # Promote a Sense of Home
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 11 claims (8 for, 3 mixed) · 12 studies (4 qualitative, 3 review, 2 causal, 2 theoretical, 1 quant-synthesis), `q1`–`q3` · 0 of 12 report an effect size · 9 claims rest on one study
+> **Evidence** · 10 claims (8 for, 2 mixed) · 11 studies (3 review, 3 qualitative, 2 causal, 2 theoretical, 1 quant-synthesis), `q1`–`q3` · 0 of 11 report an effect size · 8 claims rest on one study
 
 ## Description
 Promote a sense of home is the element of creating belonging, familiarity, and social warmth within a learning environment.

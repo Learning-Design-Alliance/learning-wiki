@@ -14,7 +14,7 @@ grain_size: unit
 # Dual-Perspective Modeling (cycling between embedded and external viewpoints)
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 28 claims (17 for, 9 mixed, 2 against) · 19 studies (5 design, 4 causal, 4 qualitative, 3 theoretical, 2 review, 1 associational), `q1`–`q3` · 3 of 19 report an effect size · 28 claims rest on one study
+> **Evidence** · 27 claims (16 for, 9 mixed, 2 against) · 20 studies (5 causal, 5 design, 4 qualitative, 3 theoretical, 2 review, 1 associational), `q1`–`q3` · 3 of 20 report an effect size · 26 claims rest on one study
 
 ## Description and scope
 
@@ -75,7 +75,7 @@ Ask for three facts when the brief omits them: **which frames the learners alrea
 | `advanced`: physics of reference frames (rotating or inertial) | Use predict, observe, explain with views from the stationary and the rotating frame, and ask for the same trajectory in each | [Distractor analysis shows learning during observation and augmented-video instruction](../claims/distractor-analysis-hidden-conceptual-learning.md) [+M]; [3D two-body projection in another inertial frame](../claims/two-body-3d-projection-center-of-mass-confusion.md) [+W] |
 | The goal is observer position on a spherical Earth | Add dedicated observer-located tasks (gnomon, local horizon, latitude change) and check them individually | [Little change on observer-position questions](../claims/no-gain-observer-position-questions.md) [-M] |
 | The unit covers both daily and annual sky motion | Plan separate representations or tasks for each scale and check both | [Planetarium and 3D-model gains differed by question](../claims/per-question-gain-differences-daily-vs-annual-star-motion.md) [~M] |
-| `online-self-paced`: no instructor to circulate | Use a narrated oriented-globe video or digital model with written predictions before and after, and written mapping prompts | Pre-service teachers rated an online oriented-globe lesson very positively [+W]. This is a satisfaction measure in one setting, and learning from the online format is untested here. |
+| `online-self-paced`: no instructor to circulate | Use a narrated oriented-globe video or digital model with written predictions before and after, and written mapping prompts | Learning from the online format is untested here. |
 | `classroom`, a larger group, and room to move | Enact the frames with learners as bodies (Sun, planets, observers) before or alongside the model | [Alignment emerged from learners in an enacted overtaking activity](../claims/alignment-concept-emerged-from-learners-overtaking.md) [+W] |
 | The aim is a `procedure` or `skill` demonstrated on equipment, not a spatial system | Show more than a first-person view of the procedure, and do not treat this pattern as the main design | [Students shown the subjective point of view were rated lower on the hands-on task](../claims/objective-reportorial-beat-subjective-observation-scores.md) [~W] |
 | Graded or high-stakes product (e.g. a sundial) | Grade a separate individual prediction in addition to the artifact, so a copied build cannot stand for understanding | untested proposal |
@@ -98,7 +98,7 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Los estudiantes de secundaria tienen dificultades persistentes para reconocer los cambios observables en el movimiento aparente del Sol y los momentos singulares del año](../claims/students-difficulties-solar-movement-observable-changes.md) [+W]
 - [En una prueba piloto con 16 futuras docentes, el modelo más frecuente para explicar el ciclo día-noche coincidió con el científico, aunque algunas apelaron a un modelo geocéntrico](../claims/ciclo-dia-noche-modelo-cientifico-frecuente.md) [~W]
 - [En una prueba piloto con 16 futuras docentes, muchas explicaron las estaciones del año por el clima (causalidad inversa) y otras por la distancia al Sol](../claims/estaciones-causalidad-inversa-teoria-alejamiento.md) [+W]
-- [Among about 40 viewers who joined a live astronomy quiz, 23% thought summer comes from the Sun being closer and 25% put the polar day and night down to Earth's rotation](../claims/general-public-astronomy-misconceptions-kahoot-2020.md) [+M]
+- [Among about 40 viewers who joined a live astronomy quiz, 23% thought summer comes from the Sun being closer and 25% put the polar day and night down to Earth's rotation](../claims/general-public-astronomy-misconceptions-kahoot-2020.md) [+W]
 - [The tactile sky models were well accepted by sighted students and teachers in outreach activities](../claims/tactile-models-accepted-sighted-students-teachers.md) [+W]
 - [In model creation, experienced AIM-Bio instructors' overall goal was that students create explanatory models of their own ideas, supported by encouraging modeling as a cognitive tool and building a supportive classroom culture.](../claims/model-creation-goal-explanatory-models.md) [~M]
 - [Teachers reported improved mathematical and graphical understanding of motion and judged video modeling suitable for active and deep learning](../claims/teachers-report-improved-understanding-video-modeling.md) [~M]

@@ -23,7 +23,7 @@ sources:
 # Students in a game-based engineering course reported that coursework felt like both work and play 50% of the time and like work 41%, while an earlier cohort without the game reported it felt like work 76% of the time
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3`
+> **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2011 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

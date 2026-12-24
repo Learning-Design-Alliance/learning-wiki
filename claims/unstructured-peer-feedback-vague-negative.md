@@ -23,7 +23,7 @@ sources:
 # When ten engineering students gave feedback on peers' seminars without guidance on what to observe, the author judged it vague, mostly negative and unhelpful to presenters
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r2` · `q2`
+> **Evidence** · 1 study · design `r2` · `q1`
 > **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

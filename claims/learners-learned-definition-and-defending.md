@@ -31,7 +31,7 @@ sources:
 # At the end of the study all learner focus groups said they understood bullying as repeated aggression and reported being confident defenders
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
+> **Evidence** · 1 study (2 entries) · causal `r1` · `q1`
 > **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

@@ -23,7 +23,7 @@ sources:
 # Graduate students who engaged more with structured feedback scored higher on a nanomedicine knowledge test, in a regression within one trial
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium
+> **Evidence** · 1 study · causal `r2` · `q2` · `i1` small
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

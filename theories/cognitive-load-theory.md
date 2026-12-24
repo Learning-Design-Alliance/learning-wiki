@@ -35,7 +35,7 @@ moved_from: [pattern/cognitive-load-theory]
 # Cognitive Load Theory
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 186 claims (128 for, 46 mixed, 12 against) · 152 studies (74 causal, 31 review, 21 theoretical, 14 quant-synthesis, 5 associational, 5 design, 2 qualitative), `q1`–`q4` · 30 of 152 report an effect size · 171 claims rest on one study
+> **Evidence** · 186 claims (128 for, 46 mixed, 12 against) · 152 studies (74 causal, 31 review, 21 theoretical, 14 quant-synthesis, 5 associational, 5 design, 2 qualitative), `q1`–`q4` · 31 of 152 report an effect size · 171 claims rest on one study
 
 ## Description
 Cognitive Load Theory (CLT) proposes that learning is constrained by the limited capacity of working memory. When the total cognitive demand of a learning task exceeds that capacity, learning breaks down — not because the learner lacks ability, but because the instructional design has exhausted the resources available for processing. The theory distinguishes three sources of load and argues that effective instruction reduces unnecessary load to free capacity for the mental work that actually builds schema.

@@ -23,7 +23,7 @@ sources:
 # A few students (9 of 422 response sets) critiqued how teacher-in-the-loop personalization was implemented, including some who objected to personalization itself
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r2` · `q2`
+> **Evidence** · 1 study · design `r2` · `q1`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

@@ -23,7 +23,7 @@ sources:
 # Metacognitive strategies directly and positively predict writing performance in both L1 and L2 task-situated writing
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r2` · `q3`
+> **Evidence** · 1 study · associational `r2` · `q2`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

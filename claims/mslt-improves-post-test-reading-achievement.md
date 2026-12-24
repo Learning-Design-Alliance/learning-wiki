@@ -24,7 +24,7 @@ sources:
 # Fourth graders taught English with multisensory language teaching scored higher on a post-test of reading than a class taught from the mainstream coursebook
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
+> **Evidence** · 1 study · causal `r2` · `q2` · `i3` large
 > **Currency** · newest study 2018 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

@@ -13,7 +13,7 @@ generated:
 # Self-Regulation
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 329 claims (231 show a difference, 59 mixed, 39 no difference) · 248 studies (102 causal, 53 associational, 46 review, 19 quant-synthesis, 13 theoretical, 12 qualitative, 3 design), `q1`–`q4` · 50 of 248 report an effect size · 317 claims rest on one study
+> **Evidence** · 329 claims (231 show a difference, 59 mixed, 39 no difference) · 248 studies (102 causal, 53 associational, 46 review, 19 quant-synthesis, 13 theoretical, 12 qualitative, 3 design), `q1`–`q4` · 51 of 248 report an effect size · 317 claims rest on one study
 
 ## Description
 Whether a learner can plan, monitor and adjust without the structure being supplied for them. It decides whether a multi-week deliverable survives without scaffolding and pacing support. The finding that matters most for design is that self-monitoring is unreliable by default: learners judge fluency rather than learning, and confident misjudgement is the normal case rather than the exception [-M]. So the design job is supplying the external signal, not exhorting reflection.
@@ -242,7 +242,7 @@ Whether a learner can plan, monitor and adjust without the structure being suppl
 - [No significant interaction effect of learning approach and discussion type on self-regulation](../claims/no-interaction-self-regulation.md) [-M] — an instructional effect differs with it
 - [Online flipped learning improves self-regulation more than online learning in a basic math course](../claims/online-flipped-learning-improves-self-regulation.md) [+W] — instruction changes it
 - [Research indicates moderate effect sizes for engagement, project-based learning, self-regulation, and feedback](../claims/moderate-effect-sizes-engagement-pbl-self-regulation-feedback.md) [+M] — instruction changes it
-- [Self-regulation and self-directed learning strategies need to be taught and practiced over time](../claims/self-regulation-strategies-taught-over-time.md) [+M] — instruction changes it
+- [Self-regulation and self-directed learning strategies need to be taught and practiced over time](../claims/self-regulation-strategies-taught-over-time.md) [+W] — instruction changes it
 - [Synchronous online discussions improve self-regulation more than asynchronous online discussions](../claims/synchronous-discussion-improves-self-regulation.md) [+M] — instruction changes it
 - [A self-regulated science inquiry approach benefited elementary students' self-regulation and science learning performance](../claims/self-regulated-science-inquiry-benefits-elementary.md) [+M] — instruction changes it
 - [The co-creation environment significantly influenced post-test self-regulation after controlling for the pretest](../claims/cocreation-environment-causal-self-regulation.md) [+M] — instruction changes it

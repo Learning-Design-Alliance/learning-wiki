@@ -23,7 +23,7 @@ sources:
 # In a team-based biochemistry course, average iRAT score, used as a proxy for preclass preparation, predicted performance on every unit exam, while gender, historically marginalized status and generational status did not
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r2` · `q3`
+> **Evidence** · 1 study · associational `r2` · `q2`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

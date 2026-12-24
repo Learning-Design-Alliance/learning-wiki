@@ -24,7 +24,7 @@ sources:
 # Self-reported Risk Preference is negatively related to student grades, but this relationship is fully explained by heterogeneous scale use and is no longer significant after vignette correction
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r2` · `q3`
+> **Evidence** · 1 study · associational `r2` · `q2`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2024**: tool and model accuracy changes quickly
 
 ## Subclaims

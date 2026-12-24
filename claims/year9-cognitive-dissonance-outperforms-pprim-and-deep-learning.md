@@ -31,7 +31,7 @@ sources:
 # In year 9, classes taught by cognitive dissonance and by the p-prim approach gained about the same on the whole test (15 vs 14 percentage points), and only the cognitive dissonance class gained on deep-understanding questions, not significantly
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r1` · `q2` · `i1`–`i2`
+> **Evidence** · 1 study (2 entries) · causal `r1` · `q2` · `i1` small
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 > **Design limits** · Athanasopoulos 2022: groups were assigned but students were analysed as independent (read from the study by two models, 2026-11-19)
 

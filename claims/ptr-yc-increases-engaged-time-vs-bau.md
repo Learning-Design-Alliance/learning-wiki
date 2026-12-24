@@ -23,7 +23,7 @@ sources:
 # PTR-YC increases preschool children's directly observed engaged time more than business-as-usual
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q4` · `i2` medium
+> **Evidence** · 1 study · causal `r2` · `q3` · `i1` small
 > **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

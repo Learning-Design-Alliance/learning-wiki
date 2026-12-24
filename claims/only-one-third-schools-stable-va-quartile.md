@@ -24,7 +24,7 @@ sources:
 # Only about a third of primary schools kept the same value-added quartile in mathematics over two years, and about four in ten did in language
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r3` · `q3`
+> **Evidence** · 1 study · associational `r3` · `q2`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2025**: tool and model accuracy changes quickly
 
 ## Subclaims

@@ -23,7 +23,7 @@ sources:
 # In BEST in CLASS classrooms, most teacher practices, child engagement and problem behavior were better than at baseline at post-test and four weeks later, but gains in opportunities to respond were not maintained
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3`
+> **Evidence** · 1 study · causal `r2` · `q1`
 > **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

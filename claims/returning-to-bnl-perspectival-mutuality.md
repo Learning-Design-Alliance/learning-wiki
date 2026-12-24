@@ -24,7 +24,7 @@ sources:
 # Some students who got stuck on a desk-scale number line used the walking number line, or their memory of it, to work out or check their answers
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r2` · `q2`
+> **Evidence** · 1 study · design `r2` · `q1`
 > **Currency** · newest study 2025 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

@@ -23,7 +23,7 @@ sources:
 # In one second-language writing lesson, a shared online posting tool supplemented face-to-face group talk by evening out participation and prompting learners to notice language gaps
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · qualitative `r2` · `q2`
+> **Evidence** · 1 study · qualitative `r2` · `q1`
 > **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

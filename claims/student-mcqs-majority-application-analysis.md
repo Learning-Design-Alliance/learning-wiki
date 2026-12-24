@@ -23,7 +23,7 @@ sources:
 # Medical students can write cognitively challenging MCQs: 74% of the expert-rated student pathology MCQs, drawn from those peers rated better, required application or analysis
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r2` · `q3`
+> **Evidence** · 1 study · design `r2` · `q1`
 > **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

@@ -23,7 +23,7 @@ sources:
 # Students in a model-designed flipped algebra course showed significant pre-to-post gains in mature views of mathematics
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r3` · `q2` · `i3` large
+> **Evidence** · 1 study · design `r3` · `q1` · `i3` large
 > **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

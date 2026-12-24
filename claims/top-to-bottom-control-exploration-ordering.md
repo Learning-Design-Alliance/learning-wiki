@@ -8,7 +8,7 @@ generated:
   by: "process:wiki-ingest"
   at: 2026-11-17
 evidence_strength: weak
-newest_evidence: 2013
+newest_evidence: 2014
 sources:
   - id: antje-kohnle-2014
     resource: "https://doi.org/10.1119/perc.2013.pr.040"
@@ -24,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r3` · `q2`
-> **Currency** · newest study 2013 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` In observation sessions most students explored controls top to bottom, starting with single fire mode, supporting the layout ordering that has students make sense of a few data points before fast forwarding. [→ Antje Kohnle 2014](#antje-kohnle-2014)

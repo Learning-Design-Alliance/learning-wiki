@@ -23,7 +23,7 @@ sources:
 # Among children with language delays, mothers' dialogic reading led to greater lexical diversity in play and more utterances in book reading than conversational language training, with no difference on four other measures (Dale et al., 1996)
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium
+> **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
 > **Currency** · newest study 2010 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

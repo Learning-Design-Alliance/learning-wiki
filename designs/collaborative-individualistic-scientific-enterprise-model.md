@@ -17,7 +17,7 @@ sources:
 # Collaborative-individualistic model of the scientific enterprise as a design rationale for assessment
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 2 studies (1 design, 1 theoretical), `q1`–`q2` · 0 of 2 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 2 studies (1 design, 1 theoretical), `q1` · 0 of 2 report an effect size · 2 claims rest on one study
 
 ## Description
 The article defines four peer-involvement environments and argues authentic science is collaborative and individualistic rather than cooperative or competitive: "collaborative: peer interaction is freely available, encouraged, but not necessary", while cooperative groups have defined roles and shared rewards and competitive environments reward only top performers. Research is characterized as not a well-structured task because the outcome is unknown, and publication depends on objective merit rather than relative ranking. The Buddy Quiz is designed to emulate this environment, with each student submitting their own paper as first author.

@@ -13,7 +13,7 @@ generated:
 # The Bullying Prevention Pack (BPP)
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 A five-week, teacher-led primary-school bullying-prevention programme developed by Peadar Donohoe and colleagues that uses discussions, literature-based definitions, role-play, defending-behaviour coaching, an anti-bullying contract, and monthly follow-up check-ups.
@@ -23,7 +23,7 @@ A five-week, teacher-led primary-school bullying-prevention programme developed 
 
 ### Claims
 - [The BPP intervention was followed by a large reduction in bullying victimisation at the research school relative to the control school](../claims/bpp-reduced-victimisation-versus-control.md) [+M]
-- [Teachers reported that role-plays and the discussions after them fostered pupils' empathy and knowledge about bullying](../claims/role-play-discussion-built-knowledge-empathy.md) [+M]
+- [Teachers reported that role-plays and the discussions after them fostered pupils' empathy and knowledge about bullying](../claims/role-play-discussion-built-knowledge-empathy.md) [+W]
 
 ## Related Products and Programmes
 -

@@ -24,7 +24,7 @@ sources:
 # In a case study of six university EFL teachers, five said they delay oral corrective feedback rather than interrupt students, believing interruption could intimidate them
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · qualitative `r3` · `q2`
+> **Evidence** · 1 study · qualitative `r3` · `q1`
 > **Currency** · newest study 2019 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

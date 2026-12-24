@@ -23,7 +23,7 @@ sources:
 # A narrative review states that debriefing after simulation sessions improves learning and clinical performance, but the reference it gives there is a study of virtual reality training
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · review `r2` · `q2`
+> **Evidence** · 1 study · review `r2` · `q1`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

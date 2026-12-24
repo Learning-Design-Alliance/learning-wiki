@@ -23,7 +23,7 @@ sources:
 # Medical students using a cataract surgery simulation most often named immediate feedback on errors and surgical step prompts as useful learning resources
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q3`
+> **Evidence** · 1 study · causal `r1` · `q1`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 > **Design limits** · Xiang Xiaoli 2026: no comparison group (read from the study by two models, 2026-11-04)
 

@@ -31,7 +31,7 @@ sources:
 # The modified BOPPPS model showed no significant post-course difference in basic theoretical knowledge (P = 0.263) but a statistically significant greater score improvement (P = 0.049)
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r1`–`r2` · `q2` · `i2` medium
+> **Evidence** · 1 study (2 entries) · causal `r1`–`r2` · `q2` · `i1`–`i2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

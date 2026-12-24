@@ -24,7 +24,7 @@ sources:
 # When 13 student groups were required to use and document ChatGPT on the same two take-home questions, the instructor saw no noticeable overlap in their answers
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r2` · `q2`
+> **Evidence** · 1 study · design `r2` · `q1`
 > **Currency** · newest study 2023 · checked against its sources 2026-11-20 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

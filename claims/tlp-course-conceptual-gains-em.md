@@ -24,7 +24,7 @@ sources:
 # Students in the Teaching and Learning Physics course showed significant average gains on a conceptual electricity and magnetism survey
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r2` · `q2`
+> **Evidence** · 1 study · design `r2` · `q1`
 > **Currency** · newest study 2005 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

@@ -23,7 +23,7 @@ sources:
 # Feedback on student writing produces moderate gains in writing development compared with control groups, though not among L1-English writers
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · quant-synthesis `r2` · `q3`
+> **Evidence** · 1 study · quant-synthesis `r2` · `q3` · `i2` medium
 > **Currency** · newest study 2011 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

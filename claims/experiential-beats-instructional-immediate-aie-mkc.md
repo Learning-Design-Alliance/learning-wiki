@@ -24,7 +24,7 @@ sources:
 # Students in a hands-on session reported larger immediate gains in AI engagement and metacognitive knowledge of cognition than students given a lecture
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium
+> **Evidence** · 1 study · causal `r2` · `q2` · `i2` medium
 > **Currency** · newest study 2026 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

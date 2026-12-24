@@ -23,7 +23,7 @@ sources:
 # During an mBot programming unit, observers rated sixth-graders' fun, participation, encouragement, interest and motivation mostly good or excellent, but critical thinking much less often, with no comparison group for these ratings
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q2`
+> **Evidence** · 1 study · causal `r1` · `q1`
 > **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

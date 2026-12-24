@@ -23,7 +23,7 @@ sources:
 # Adults were slightly more accurate and faster on an n-back task after fifty minutes of adaptive n-back training, with large individual differences and no control group
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r2` · `q3`
+> **Evidence** · 1 study · associational `r2` · `q1`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

@@ -23,7 +23,7 @@ sources:
 # CPR feedback devices during training improve mean compression depth immediately after training (SMD 0.76)
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · quant-synthesis `r3` · `q3` · `i2` medium
+> **Evidence** · 1 study · quant-synthesis `r3` · `q4` · `i2` medium
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

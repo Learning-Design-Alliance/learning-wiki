@@ -24,7 +24,7 @@ sources:
 # Students produced ten self-chosen particle-physics projects, which the authors read as evidence of acquired basic knowhow for designing and developing products
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r2` · `q2`
+> **Evidence** · 1 study · design `r2` · `q1`
 > **Currency** · newest study 2019 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

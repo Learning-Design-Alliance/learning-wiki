@@ -23,7 +23,7 @@ sources:
 # In one teacher's action research, first graders came to describe good writing by strategies rather than mechanics during a Writer's Workshop programme
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · qualitative `r2` · `q2`
+> **Evidence** · 1 study · qualitative `r2` · `q1`
 > **Currency** · newest study 2011 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

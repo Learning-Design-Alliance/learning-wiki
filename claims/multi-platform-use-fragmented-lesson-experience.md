@@ -23,7 +23,7 @@ sources:
 # Switching among several digital platforms in one physics unit was reported as confusing for students and teachers and as fragmenting the lesson
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r2` · `q2`
+> **Evidence** · 1 study · design `r2` · `q1`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

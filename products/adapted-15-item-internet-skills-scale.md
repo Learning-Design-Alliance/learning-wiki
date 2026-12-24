@@ -13,7 +13,7 @@ generated:
 # Adapted 15-item Internet Skills Scale
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 3 claims (3 for) · 2 studies (2 associational), `q2` · 0 of 2 report an effect size · 3 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 2 studies (2 associational), `q2` · 0 of 2 report an effect size · 2 claims rest on one study
 
 ## Description
 A culturally adapted self-report scale measuring operational, formal/navigation, and informational/evaluation Internet skills among Latin American college students.

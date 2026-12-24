@@ -17,7 +17,7 @@ sources:
 # Three-link MOOC-based blended teaching process: pre-class video self-study, in-class flipped application, post-class group homework
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The article structures its blended teaching as a before/in/after-class sequence on the university MOOC platform. Before class, the platform issues notices and videos and students "complete the preliminary study independently" and fill in a study survey form. In class, basic knowledge is not repeated; flipped forms such as case application, scenario demonstration, and student demonstration with group reports and challenge sessions address key and difficult points. After class, students finish homework in groups, consult literature, and complete a book report while teachers interact via the platform's bulletin board system.

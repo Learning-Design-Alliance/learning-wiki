@@ -23,7 +23,7 @@ sources:
 # In one 4th-grade class, more students raised their hands when teacher candidates allowed wait time than when they did not
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · qualitative `r2` · `q2`
+> **Evidence** · 1 study · qualitative `r2` · `q1`
 > **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

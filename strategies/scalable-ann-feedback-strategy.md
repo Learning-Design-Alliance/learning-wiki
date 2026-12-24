@@ -17,7 +17,7 @@ sources:
 # Use ANN-based adaptive feedback to provide scalable, process-oriented real-time feedback at scale in higher education
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (4 for, 1 mixed) · 4 studies (2 theoretical, 1 causal, 1 review), `q2`–`q3` · 1 of 4 report an effect size · 4 claims rest on one study
+> **Evidence** · 5 claims (4 for, 1 mixed) · 4 studies (2 theoretical, 1 causal, 1 review), `q2`–`q3` · 2 of 4 report an effect size · 4 claims rest on one study
 
 ## Description
 The article recommends automatic adaptive feedback in simulations as a way to give large student cohorts elaborate feedback that would otherwise require instructor effort. It states that such feedback offers "scalable, elaborate, process-oriented feedback in real-time to high numbers of students in higher education". The strategy is implementable in simulation-based learning environments where learner responses can feed a neural network that generates adaptive feedback.

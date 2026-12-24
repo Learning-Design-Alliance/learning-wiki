@@ -24,7 +24,7 @@ sources:
 # In a school physics play, the teacher observed that improvisation engaged student-actors intellectually, physically and intuitively with the theme
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · qualitative `r?` · `q2`
+> **Evidence** · 1 study · qualitative `r?` · `q1`
 > **Currency** · newest study 2025 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

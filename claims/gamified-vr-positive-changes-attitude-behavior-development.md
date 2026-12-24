@@ -23,7 +23,7 @@ sources:
 # Studies of gamified virtual reality report positive changes in student attitude and behavior and in cognitive development, but few examined social-emotional or physical development
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · review `r2` · `q2`
+> **Evidence** · 1 study · review `r2` · `q3`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

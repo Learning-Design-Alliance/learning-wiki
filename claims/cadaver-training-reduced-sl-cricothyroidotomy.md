@@ -24,7 +24,7 @@ sources:
 # Consultants rated all 29 assessed ICU fellows as needing less supervision for cricothyroidotomy after cadaver-based skill training than before it
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r2` · `q2`
+> **Evidence** · 1 study · design `r2` · `q1`
 > **Currency** · newest study 2020 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

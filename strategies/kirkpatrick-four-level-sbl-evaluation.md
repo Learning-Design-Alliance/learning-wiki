@@ -17,7 +17,7 @@ sources:
 # Kirkpatrick four-level evaluation of simulation training outcomes
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 8 claims (1 for, 7 mixed) · 8 studies (5 review, 2 quant-synthesis, 1 qualitative), `q2`–`q3` · 0 of 8 report an effect size · 8 claims rest on one study
+> **Evidence** · 7 claims (1 for, 6 mixed) · 7 studies (5 review, 2 quant-synthesis), `q2`–`q3` · 0 of 7 report an effect size · 7 claims rest on one study
 
 ## Description
 The evaluation phase employs the Kirkpatrick model "across its four levels—reaction, learning, behavior, and results," each with specified methods: post-simulation satisfaction surveys, OSCE with rubric scored by two independent raters, longitudinal clinical follow-up for behavior, and post-course audits with error rates and complication rates for results.

@@ -24,7 +24,7 @@ sources:
 # Residents' masked-graded surgical simulation scores were 6.95 points higher (on a 0–32 scale) after a distance wet lab course, in one uncontrolled pre-post study
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q2`
+> **Evidence** · 1 study · causal `r1` · `q1`
 > **Currency** · newest study 2021 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

@@ -23,7 +23,7 @@ sources:
 # Physiotherapy students and clinical experts reported that an e-learning module alone did not prepare students for higher-level clinical reasoning, handling lines and wires, or out-of-textbook situations in intensive care
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · qualitative `r3` · `q2`
+> **Evidence** · 1 study · qualitative `r3` · `q1`
 > **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

@@ -23,7 +23,7 @@ sources:
 # Sixth graders taught with RAVE did not recall significantly more than control students from a text containing the taught words
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q3`
+> **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 > **Design limits** · McKeown 2018: groups were assigned but students were analysed as independent (read from the study by two models, 2026-11-04)
 

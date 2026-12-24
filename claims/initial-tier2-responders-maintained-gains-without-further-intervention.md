@@ -23,7 +23,7 @@ sources:
 # Initial Tier 2 responders maintained their relative standing in years 2 and 3 without further intervention
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q2`
+> **Evidence** · 1 study · causal `r2` · `q1`
 > **Currency** · newest study 2013 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

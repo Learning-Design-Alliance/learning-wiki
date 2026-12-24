@@ -23,7 +23,7 @@ sources:
 # Students in a class that spent a week learning about discussions rated the course higher than students in the previous semester's class
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q2` · `i3` large
+> **Evidence** · 1 study · causal `r1` · `q2` · `i2` medium
 > **Currency** · newest study 2013 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

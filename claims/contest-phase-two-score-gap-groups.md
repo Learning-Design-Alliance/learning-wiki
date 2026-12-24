@@ -23,7 +23,7 @@ sources:
 # Second-year nursing students scored low on a paediatric medication test, with a median of 3 out of 30 points, and 8.8 among those who qualified for the contest's next round
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r1` · `q2`
+> **Evidence** · 1 study · associational `r1` · `q1`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

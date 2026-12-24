@@ -23,7 +23,7 @@ sources:
 # Dental students' self-rated understanding of oral health and willingness to practise it were higher after a service learning programme
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r2` · `q2`
+> **Evidence** · 1 study · associational `r2` · `q1`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

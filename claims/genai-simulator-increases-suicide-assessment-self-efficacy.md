@@ -23,7 +23,7 @@ sources:
 # Early-career psychiatrists' self-rated self-efficacy in conducting suicide risk assessments rose significantly from pre- to post-intervention after a 20-minute GenAI simulator session, in one uncontrolled pre-post study
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q2` · `i2` medium
+> **Evidence** · 1 study · causal `r1` · `q1` · `i2` medium
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

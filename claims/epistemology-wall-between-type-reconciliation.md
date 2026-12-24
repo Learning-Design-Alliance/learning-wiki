@@ -31,7 +31,7 @@ sources:
 # In a case study, one physics student reconciled conflicting ideas in 13 of 28 cases when both were formal or both everyday, but in 1 of 8 cases when one was formal and the other everyday
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · qualitative `r2`–`r3` · `q2`
+> **Evidence** · 1 study (2 entries) · qualitative `r2`–`r3` · `q1`
 > **Currency** · newest study 2005 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

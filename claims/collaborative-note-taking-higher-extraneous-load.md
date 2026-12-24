@@ -24,7 +24,7 @@ sources:
 # Collaborative note-takers also report higher extraneous cognitive load than controls
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3`
+> **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2021 · checked against its sources 2026-12-06 (automated, 1 of 1 entry) · not reviewed by a person
 > **Design limits** · Jamie Costley 2021: groups were assigned but students were analysed as independent (read from the study by two models, 2026-10-29)
 

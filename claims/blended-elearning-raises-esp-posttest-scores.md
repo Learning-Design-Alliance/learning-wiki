@@ -23,7 +23,7 @@ sources:
 # Students whose business-English class was supplemented with required e-learning scored higher on the post-test than a classroom-only group, in a non-randomised comparison
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q3`
+> **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

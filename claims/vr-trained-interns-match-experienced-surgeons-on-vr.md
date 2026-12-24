@@ -23,7 +23,7 @@ sources:
 # After VR training, inexperienced surgeons completed the VR simulator test faster than experienced arthroscopic surgeons, but not statistically significantly (p = 0.4)
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3`
+> **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2011 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

@@ -23,7 +23,7 @@ sources:
 # Most students who used online learning objects on meta-analysis after a lecture said they did not need a lecturer's help to understand the content
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r3` · `q2`
+> **Evidence** · 1 study · design `r3` · `q1`
 > **Currency** · newest study 2011 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

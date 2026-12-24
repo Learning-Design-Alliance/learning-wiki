@@ -13,7 +13,7 @@ generated:
 # Long-Term Memory
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 373 claims (216 show a difference, 91 mixed, 66 no difference) · 250 studies (143 causal, 51 review, 20 quant-synthesis, 16 theoretical, 12 associational, 5 design, 3 qualitative), `q1`–`q4` · 71 of 250 report an effect size · 361 claims rest on one study
+> **Evidence** · 372 claims (216 show a difference, 91 mixed, 65 no difference) · 249 studies (143 causal, 51 review, 20 quant-synthesis, 16 theoretical, 12 associational, 5 design, 2 qualitative), `q1`–`q4` · 71 of 249 report an effect size · 360 claims rest on one study
 
 ## Description
 Long-term memory holds information, such as words, facts, events, concepts and procedures, so that it can be retrieved and used later, over spans from hours to decades, and in principle indefinitely. Skills and knowledge get there through repeated practice and use, and stay accessible while they continue to be used. It matters for learning because what is stored there is the base for everything that follows: the [prior knowledge](prior-knowledge.md) and vocabulary that support reading and writing, and the arithmetic facts and procedures that free a learner to work on new mathematics problems. It develops through childhood and adolescence as the brain systems supporting it mature, and older learners lean more on memory-based strategies, for example in mathematics. It is measured with standardised memory batteries that ask learners to recall stories, lists or figures after a delay. It is distinct from [working memory](working-memory.md), which holds information briefly while it is being used; rehearsal and use move material from one to the other.

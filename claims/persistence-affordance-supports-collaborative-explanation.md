@@ -24,7 +24,7 @@ sources:
 # In a case study of one small group, the persistence of text and drawings in the VMT environment helped students explain postings and establish collaborative activity
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · theoretical `r2` · `q2`
+> **Evidence** · 1 study · theoretical `r2` · `q1`
 > **Currency** · newest study 2009 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

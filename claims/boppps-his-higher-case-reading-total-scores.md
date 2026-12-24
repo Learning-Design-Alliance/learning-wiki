@@ -40,7 +40,7 @@ sources:
 # The HIS-based BOPPPS teaching model group scored significantly higher than the traditional teaching group on case reading and total end-of-term exam scores in both semesters
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (3 entries) · causal `r1`–`r2` · `q3` · `i3` large
+> **Evidence** · 1 study (3 entries) · causal `r1`–`r2` · `q2` · `i3` large
 > **Currency** · newest study 2025 · checked against its sources 2026-12-22 (automated, 3 of 3 entries) · not reviewed by a person
 > **Design limits** · Yang Ziqing 2025: groups were assigned but students were analysed as independent · Yang Ziqing 2025 (2): groups were assigned but students were analysed as independent · Yang Ziqing 2025 (3): groups were assigned but students were analysed as independent (read from the study by two models, 2026-11-06)
 

@@ -23,7 +23,7 @@ sources:
 # Physiotherapy students in flipped classrooms scored higher on multiple-choice knowledge tests than those in traditional classes, across three non-randomised cohort studies
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · quant-synthesis `r2` · `q3` · `i1` small
+> **Evidence** · 1 study · quant-synthesis `r2` · `q3` · `i2` medium
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

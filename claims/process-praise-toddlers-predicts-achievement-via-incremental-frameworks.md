@@ -23,7 +23,7 @@ sources:
 # Process praise to toddlers predicts fourth grade math and reading comprehension achievement via children's incremental motivational frameworks
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r2` · `q3`
+> **Evidence** · 1 study · associational `r2` · `q2`
 > **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

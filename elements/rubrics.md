@@ -14,7 +14,7 @@ generated:
 # Rubrics
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 54 claims (25 for, 23 mixed, 6 against) · 47 studies (17 causal, 12 design, 7 review, 6 associational, 3 quant-synthesis, 2 qualitative), `q1`–`q3` · 7 of 47 report an effect size · 51 claims rest on one study
+> **Evidence** · 53 claims (25 for, 22 mixed, 6 against) · 46 studies (17 causal, 11 design, 7 review, 6 associational, 3 quant-synthesis, 2 qualitative), `q1`–`q3` · 7 of 46 report an effect size · 50 claims rest on one study
 
 ## Description
 Rubrics are the element in which criteria and performance levels are made explicit to guide quality work and evaluation.

@@ -24,7 +24,7 @@ sources:
 # In a black-box activity modelling Rutherford's experiment, 15 students' worksheets ranged from descriptive recall to causal interpretation to abstract inference about hidden structure
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · qualitative `r2` · `q2`
+> **Evidence** · 1 study · qualitative `r2` · `q1`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person · recheck by 2030: baselines and conditions change
 
 ## Subclaims

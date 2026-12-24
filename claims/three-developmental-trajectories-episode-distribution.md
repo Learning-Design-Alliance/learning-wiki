@@ -24,7 +24,7 @@ sources:
 # In one lower secondary class, 42 observed episodes of AI use in interpretive tasks were AI-dependent (36%), AI-enhanced (38%) or AI-critical (26%), with critical engagement least frequent
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · qualitative `r2` · `q2`
+> **Evidence** · 1 study · qualitative `r2` · `q1`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person · recheck by 2031: baselines and conditions change
 
 ## Subclaims

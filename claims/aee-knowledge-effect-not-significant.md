@@ -24,7 +24,7 @@ sources:
 # The pooled effect of adaptive e-learning on knowledge is moderate-to-large but not statistically significant, with very high heterogeneity
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · quant-synthesis `r3` · `q3`
+> **Evidence** · 1 study · quant-synthesis `r3` · `q3` · `i2` medium
 > **Currency** · newest study 2019 · checked against its sources 2026-12-06 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

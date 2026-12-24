@@ -31,7 +31,7 @@ sources:
 # Slow test-takers perform as well as fast ones when given the time they need, and may perform better on difficult items
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · theoretical `r3` · `q2`
+> **Evidence** · 1 study (2 entries) · theoretical `r3` · `q1`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

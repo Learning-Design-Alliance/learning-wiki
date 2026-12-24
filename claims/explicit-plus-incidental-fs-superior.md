@@ -24,7 +24,7 @@ sources:
 # Students given about 160 minutes of explicit teaching of formulaic sequences alongside their coursebook knew more of them than students who only met them in the coursebook, and still did three weeks later
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
+> **Evidence** · 1 study · causal `r2` · `q2` · `i3` large
 > **Currency** · newest study 2017 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

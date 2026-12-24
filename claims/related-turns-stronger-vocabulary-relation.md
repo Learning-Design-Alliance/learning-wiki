@@ -23,7 +23,7 @@ sources:
 # Teacher vocabulary used in related turns (following the child's lead) is more strongly related to child within-session vocabulary use than vocabulary in any utterance
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r2` · `q3`
+> **Evidence** · 1 study · associational `r2` · `q2`
 > **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

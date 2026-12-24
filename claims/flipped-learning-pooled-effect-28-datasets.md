@@ -23,7 +23,7 @@ sources:
 # Across 28 datasets, the pooled effect of flipped learning on success is positive and statistically significant, with 20 of 28 individual datasets significant
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · quant-synthesis `r3` · `q3`
+> **Evidence** · 1 study · quant-synthesis `r3` · `q4` · `i3` large
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

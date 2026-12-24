@@ -24,7 +24,7 @@ sources:
 # The advantage of VR acupuncture training over instructor-led teaching cannot be credited to VR alone, because self-direction, feedback and instructor involvement also differed
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q2`
+> **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2026 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

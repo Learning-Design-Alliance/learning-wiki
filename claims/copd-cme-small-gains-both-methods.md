@@ -23,7 +23,7 @@ sources:
 # GPs' COPD management knowledge scores were significantly higher at 12 months than at baseline in the case method and traditional lecture CME arms, in within-arm pre-test–post-test comparisons
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3`
+> **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

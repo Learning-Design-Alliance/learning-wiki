@@ -23,7 +23,7 @@ sources:
 # Four months after playing patients or family members in a simulation, emergency medicine interns named setting expectations on process and timing and giving frequent updates as lessons to apply in practice
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · qualitative `r3` · `q2`
+> **Evidence** · 1 study · qualitative `r3` · `q1`
 > **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

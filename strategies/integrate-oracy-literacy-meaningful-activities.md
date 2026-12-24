@@ -17,7 +17,7 @@ sources:
 # Integrate oracy and literacy in meaningful activities rather than treating the four modes as separate
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The brief recommends lessons in which students read, write, listen, and speak to deepen mathematical practices, integrating oracy and literacy instead of treating the modes as separate domains. It cites writing individually before discussing as one integration example, and describes the Reading in Four Voices task where segmented fable readings support collective drawing and distance–time graph coordination.

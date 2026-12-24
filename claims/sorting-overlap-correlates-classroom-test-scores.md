@@ -23,7 +23,7 @@ sources:
 # Grade 7 students' sorting of history terms, done one month after the unit exam, overlapped more with an expert's network when their earlier lesson and unit test scores were higher
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r1` · `q3` · `i3` large
+> **Evidence** · 1 study · associational `r1` · `q2` · `i2` medium
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

@@ -31,7 +31,7 @@ sources:
 # Eighth graders who used an English-game mobile app scored higher on a reading post-test than a conventionally taught group, but they had started 11 points ahead and gained less
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r1`–`r2` · `q3`
+> **Evidence** · 1 study (2 entries) · causal `r1`–`r2` · `q2`
 > **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

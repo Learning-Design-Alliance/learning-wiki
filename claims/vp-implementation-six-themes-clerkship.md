@@ -23,7 +23,7 @@ sources:
 # Students identify six themes for optimal implementation of Virtual Patients in a clerkship, including increasing complexity and a lecture–VP–small-group–real-patient sequence
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · qualitative `r1` · `q2`
+> **Evidence** · 1 study · qualitative `r1` · `q1`
 > **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

@@ -24,7 +24,7 @@ sources:
 # Groups of graduate students working online with generative AI scored higher on mind-map content after roles were assigned to students and AI than before, in a pretest-posttest study with no comparison group
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r?` · `q2`
+> **Evidence** · 1 study · causal `r?` · `q1`
 > **Currency** · newest study 2026 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 > **Design limits** · Cheng 2026: the intervention came bundled with another change; groups were assigned but students were analysed as independent (read from the study by two models, 2026-11-04)
 

@@ -38,7 +38,7 @@ The artifact of this study is a redesigned UI/UX prototype for AIS, a university
 - access to academic information through a usable interface
 
 ### Claims
-- [Ucd Redesign Significant Sus Improvement Ais](../claims/ucd-redesign-significant-sus-improvement-ais.md) [+M]
+- [Ucd Redesign Significant Sus Improvement Ais](../claims/ucd-redesign-significant-sus-improvement-ais.md) [+W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

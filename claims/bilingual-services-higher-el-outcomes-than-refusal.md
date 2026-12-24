@@ -23,7 +23,7 @@ sources:
 # By third grade, ELs who received bilingual education services had slightly higher attendance, grades and test scores than similar ELs whose parents refused services
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r?` · `q2`
+> **Evidence** · 1 study · associational `r?` · `q2` · `i0` negligible
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

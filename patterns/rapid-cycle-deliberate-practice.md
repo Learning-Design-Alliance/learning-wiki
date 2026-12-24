@@ -20,7 +20,7 @@ sources:
 # Rapid-Cycle Deliberate Practice
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 28 claims (14 for, 11 mixed, 3 against) · 20 studies (11 causal, 5 design, 2 review, 1 associational, 1 qualitative), `q1`–`q3` · 1 of 20 report an effect size · 28 claims rest on one study
+> **Evidence** · 27 claims (13 for, 12 mixed, 2 against) · 19 studies (10 causal, 5 design, 2 review, 1 associational, 1 qualitative), `q1`–`q3` · 1 of 19 report an effect size · 27 claims rest on one study
 
 ## Description and scope
 

@@ -23,7 +23,7 @@ sources:
 # Sixth graders taught with a local culture-based picture storybook scored higher on a reading test than those taught with the same story as text only, though the teaching method also differed
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q2`
+> **Evidence** · 1 study · causal `r1` · `q2` · `i2` medium
 > **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

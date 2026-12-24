@@ -23,7 +23,7 @@ sources:
 # Online learners' chat activity was higher, and their questions were judged better, on the last day of a five-day online module than on the first
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q2`
+> **Evidence** · 1 study · causal `r1` · `q1`
 > **Currency** · newest study 2013 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

@@ -17,7 +17,7 @@ sources:
 # Adopt flipped classroom in preventive medicine courses according to institutional resources, with teacher information-technology training
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 11 claims (11 for) · 3 studies (3 quant-synthesis), `q3` · 3 of 3 report an effect size · 11 claims rest on one study
+> **Evidence** · 11 claims (11 for) · 3 studies (3 quant-synthesis), `q2`–`q3` · 3 of 3 report an effect size · 11 claims rest on one study
 
 ## Description
 The article recommends that medical colleges "could consider promoting this model according to their specific circumstances", taking account of "resources such as faculty and facilities" when applying FC in relevant course teaching. It further recommends "emphasizing the development of teachers’ information technology teaching abilities to ensure the effectiveness of the reform". This is the authors' own forward-looking implementation recommendation drawn from the synthesis.

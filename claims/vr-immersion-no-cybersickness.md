@@ -23,7 +23,7 @@ sources:
 # Trainee teachers' simulator sickness scores did not change significantly after a first session in a virtual classroom
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3`
+> **Evidence** · 1 study · causal `r2` · `q1`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

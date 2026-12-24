@@ -17,7 +17,7 @@ sources:
 # Six-session weaving workshop with graduated math goals from shape recognition to sequence exploration
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 qualitative), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 qualitative), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 A reusable instructional design at the unit level: six one-hour sessions during the school day in which youth use laser-cut frame looms and grid paper to plan and create woven artifacts. Sessions progress from introducing weaving designs and warping looms, through planning on grid paper and completing initial projects, to a second project exploring relationships between materials, number, shape, and sequence, ending with reflection on connections to math. Youth were encouraged to make at least two projects and to try new techniques and styles in their second design.
@@ -41,7 +41,7 @@ A reusable instructional design at the unit level: six one-hour sessions during 
 - explore relationships between materials, number, shape, sequence
 
 ### Claims
-- [Twelve Of Thirteen Youth Experimented Or Leveled Up](../claims/twelve-of-thirteen-youth-experimented-or-leveled-up.md) [+M]
+- [Twelve Of Thirteen Youth Experimented Or Leveled Up](../claims/twelve-of-thirteen-youth-experimented-or-leveled-up.md) [+W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

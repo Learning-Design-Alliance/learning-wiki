@@ -17,7 +17,7 @@ sources:
 # Structure peer debriefing around observed actions, good judgement, and closing performance gaps
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 Peer debriefers in the trial used a debriefing form "developed from the best practice guide" structured around three aspects: (i) actions observed, (ii) use of good judgement, and (iii) exploring and closing the gaps observed. This gave inexperienced student debriefers a concrete scaffold for facilitating reflection without an expert instructor. Pairings were changed between scenarios so participants were not debriefed twice by the same peer.
@@ -38,7 +38,7 @@ Peer debriefers in the trial used a debriefing form "developed from the best pra
 
 ## Claims
 
-- [Peer debriefers' non-technical crisis-management skill scores rose from pre-test to post-test and retention test in within-group comparisons](../claims/peer-debriefer-own-skill-improvement.md) [+M]
+- [Peer debriefers' non-technical crisis-management skill scores rose from pre-test to post-test and retention test in within-group comparisons](../claims/peer-debriefer-own-skill-improvement.md) [+W]
 - [Medical students' non-technical skills in simulated crises rose after both peer-led and instructor-led debriefing, with no significant difference between them](../claims/peer-led-debriefing-as-effective-as-instructor-led.md) [+M]
 
 ## Related Strategies

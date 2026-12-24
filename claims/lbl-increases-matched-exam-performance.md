@@ -23,7 +23,7 @@ sources:
 # Introductory biology students given learn-before-lecture assignments with in-class active learning answered matched exam questions correctly more often than earlier cohorts without them
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3`
+> **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2010 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

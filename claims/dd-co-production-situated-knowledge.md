@@ -31,7 +31,7 @@ sources:
 # Students, educators and leaders interviewed after a university deliberative democracy consultation described it as a structured dialogue that drew on their situated knowledge to co-produce ethical principles for AI and analytics in educational technology
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · qualitative `r2` · `q2`
+> **Evidence** · 1 study (2 entries) · qualitative `r2` · `q1`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

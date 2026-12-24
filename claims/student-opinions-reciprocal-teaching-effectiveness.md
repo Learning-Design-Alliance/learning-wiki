@@ -31,7 +31,7 @@ sources:
 # Most experiment students judged reciprocal teaching more effective than their previous comprehension activities, citing ease, effectiveness and fun
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
+> **Evidence** · 1 study (2 entries) · causal `r1` · `q1`
 > **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

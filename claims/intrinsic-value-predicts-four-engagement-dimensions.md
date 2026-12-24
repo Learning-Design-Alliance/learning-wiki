@@ -24,7 +24,7 @@ sources:
 # Intrinsic value shows the most consistent associations with self-reported engagement: behavioral, emotional, agentic and, less reliably, social, but not cognitive engagement
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r2` · `q3` · `i3` large
+> **Evidence** · 1 study · associational `r2` · `q2` · `i3` large
 > **Currency** · newest study 2026 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

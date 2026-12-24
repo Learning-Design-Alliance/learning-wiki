@@ -23,7 +23,7 @@ sources:
 # Trained tutors following a contingent-help rule applied it correctly in 68.9% of interventions, close to the 70% reported for the original 1978 tutor
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r3` · `q3`
+> **Evidence** · 1 study · causal `r3` · `q2`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

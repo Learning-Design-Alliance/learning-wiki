@@ -23,7 +23,7 @@ sources:
 # In a project-based physics lab, fewer than half of students wrote about modeling in their final reflections, although the instructor had stressed it and the prompt asked about it
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · qualitative `r2` · `q2`
+> **Evidence** · 1 study · qualitative `r2` · `q1`
 > **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

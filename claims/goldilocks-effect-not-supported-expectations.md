@@ -23,7 +23,7 @@ sources:
 # Non-linear (Goldilocks) effects of expectations and aspirations on outcomes are small and largely non-significant
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r2` · `q3` · `i0` negligible
+> **Evidence** · 1 study · associational `r2` · `q2` · `i0` negligible
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

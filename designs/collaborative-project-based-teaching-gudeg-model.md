@@ -17,7 +17,7 @@ sources:
 # The Collaborative Project-Based Teaching Model for culturally relevant physics learning through Gudeg
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (1 for, 1 mixed) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 A five-phase instructional model that uses the Gudeg-making process as the context for physics learning. The phases run from "initialization and contextualization" through exploration and experimentation, analysis and conceptualization, collaborative presentation, and reflection and evaluation. It assigns a "triple learning roles between teachers, students, and Gudeg producers" — the teacher as technical director, the student as consultant learner, and the practitioner as subject matter expert validating that findings match traditional standards. The model rests on Vygotskian socio-cultural theory and treats Gudeg producers as "definitive stakeholders" linked to educational output.

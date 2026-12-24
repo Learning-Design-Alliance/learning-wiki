@@ -23,7 +23,7 @@ sources:
 # Self-regulated learning (SRL) interventions have medium-sized positive effects on both SRL activity and achievement in higher education
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · quant-synthesis `r?` · `q4`
+> **Evidence** · 1 study · quant-synthesis `r?` · `q4` · `i2` medium
 > **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

@@ -23,7 +23,7 @@ sources:
 # Students identify ten design principles for Virtual Patients that foster learning of clinical reasoning, and perceive well-designed VPs as preparing them better than any previously experienced method
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · qualitative `r2` · `q2`
+> **Evidence** · 1 study · qualitative `r2` · `q1`
 > **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

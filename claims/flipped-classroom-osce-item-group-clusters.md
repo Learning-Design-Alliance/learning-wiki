@@ -23,7 +23,7 @@ sources:
 # Flipped classroom students score higher than classic classroom students on 19 of 22 OSCE item-group clusters, with no significant difference on two and a lower score on one (stroke basic measures)
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3`
+> **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

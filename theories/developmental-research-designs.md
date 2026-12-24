@@ -13,7 +13,7 @@ generated:
 # Developmental Research Designs — Cross-Sectional, Longitudinal, and Sequential
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 13 claims (4 for, 8 mixed, 1 against) · 13 studies (8 associational, 4 review, 1 design), `q2`–`q3` · 1 of 13 report an effect size · 13 claims rest on one study
+> **Evidence** · 12 claims (4 for, 7 mixed, 1 against) · 12 studies (7 associational, 4 review, 1 design), `q2`–`q3` · 1 of 12 report an effect size · 12 claims rest on one study
 
 ## Description
 Research design is the strategy or blueprint for deciding how to collect and analyze information, distinct from the specific methods used to gather it; when the goal is examining change over time, three designs are available, each with a different cost and a different vulnerability.

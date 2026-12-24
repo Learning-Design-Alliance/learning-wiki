@@ -17,7 +17,7 @@ sources:
 # A master rubric with selectable grading scales to assess knowledge identification, integration, and synthesis across disciplines
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (4 for) · 2 studies (2 design), `q2` · 0 of 2 report an effect size · 4 claims rest on one study
+> **Evidence** · 3 claims (3 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
 
 ## Description
 To generalize rubrics beyond one subject, the authors built a master rubric assessing performance on identifying concepts or terms classified in categories, integrating identified terms into arrow-connected processes, and synthesizing mechanisms that explain a real-life phenomenon. Instructors "further created the criteria to evaluate students' performance on knowledge identification on the terms of the categories," selecting different sets of scales for different assignments, while knowledge integration and synthesis criteria were unified between the two comparison classes. The authors suggest this "may provide insight in designing a unified rubric to assess knowledge identification, integration, and synthesis across disciplines."

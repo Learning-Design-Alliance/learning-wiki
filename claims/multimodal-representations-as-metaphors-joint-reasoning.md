@@ -24,7 +24,7 @@ sources:
 # Multi-modal representations created during collaboration act as metaphors that shape joint reasoning and meaning making
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · qualitative `r?` · `q2`
+> **Evidence** · 1 study · qualitative `r?` · `q1`
 > **Currency** · newest study 2019 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

@@ -23,7 +23,7 @@ sources:
 # Learning with more than two representations raised performance over two representations when instructional support was given, but not without it
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · quant-synthesis `r?` · `q4`
+> **Evidence** · 1 study · quant-synthesis `r?` · `q4` · `i1` small
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

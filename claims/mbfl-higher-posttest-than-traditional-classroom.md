@@ -23,7 +23,7 @@ sources:
 # In a non-randomised comparison of two undergraduate inorganic chemistry classes, the MOOC-based flipped class scored significantly higher on the post-test than the traditional class
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q3`
+> **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

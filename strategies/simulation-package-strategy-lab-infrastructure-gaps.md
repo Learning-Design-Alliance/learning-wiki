@@ -17,7 +17,7 @@ sources:
 # Use simulation combined with varied evidence-based activities as a pragmatic solution to laboratory infrastructure limitations in vocational schools
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (3 for, 2 mixed) · 3 studies (1 causal, 1 quant-synthesis, 1 review), `q2`–`q3` · 1 of 3 report an effect size · 5 claims rest on one study
+> **Evidence** · 4 claims (3 for, 1 mixed) · 2 studies (1 causal, 1 review), `q2`–`q3` · 1 of 2 report an effect size · 4 claims rest on one study
 
 ## Description
 The article recommends that circuit simulations combined with varied learning activities serve as an ICT-based alternative to bridge laboratory infrastructure limitations in vocational education, supporting SDG 4 (quality education) and SDG 10 (reducing inequalities) by narrowing laboratory access gaps between schools with varying resources. Implementation at scale depends on basic hardware, software licenses, and teacher capacity, so infrastructure investment and teacher training must proceed alongside simulation adoption.

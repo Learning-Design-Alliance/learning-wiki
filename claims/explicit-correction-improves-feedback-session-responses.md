@@ -23,7 +23,7 @@ sources:
 # Adult learners of French whose errors were explicitly corrected did better on the corrected suffixation items than uncorrected learners, but showed no evidence of generalizing the rules to new items
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r?` · `q3`
+> **Evidence** · 1 study · causal `r?` · `q2`
 > **Currency** · newest study 1992 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

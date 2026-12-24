@@ -32,7 +32,7 @@ sources:
 # Children who actively generate their own predictions show better conceptual learning about water displacement than children who observe matched predictions from another learner
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r3` · `q3` · `i1`–`i2`
+> **Evidence** · 1 study (2 entries) · causal `r3` · `q4` · `i1`–`i2`
 > **Currency** · newest study 2025 · checked against its sources 2026-12-22 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims

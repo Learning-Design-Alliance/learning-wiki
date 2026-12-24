@@ -23,7 +23,7 @@ sources:
 # After a two-afternoon Quantum TiqTaqToe intervention in one Italian high school, questionnaires indicated that the game supported students' operational understanding of quantum state, superposition and entanglement
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r2` · `q2`
+> **Evidence** · 1 study · design `r2` · `q1`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

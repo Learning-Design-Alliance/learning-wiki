@@ -23,7 +23,7 @@ sources:
 # All 24 interviewed network teachers said that focusing on instructional routines contributed to instructional improvement, and 11 credited Plan-Do-Study-Act cycles specifically
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r3` · `q2`
+> **Evidence** · 1 study · design `r3` · `q1`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

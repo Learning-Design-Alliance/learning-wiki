@@ -14,7 +14,7 @@ grain_size: lesson
 # Predict–Observe–Explain (POE) Cycle
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 22 claims (16 for, 5 mixed, 1 against) · 20 studies (11 causal, 4 design, 3 qualitative, 1 review, 1 theoretical), `q1`–`q3` · 6 of 20 report an effect size · 22 claims rest on one study
+> **Evidence** · 22 claims (16 for, 5 mixed, 1 against) · 20 studies (11 causal, 4 design, 3 qualitative, 1 review, 1 theoretical), `q1`–`q4` · 6 of 20 report an effect size · 22 claims rest on one study
 
 ## Description and scope
 

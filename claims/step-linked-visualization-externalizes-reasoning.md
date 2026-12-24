@@ -22,7 +22,7 @@ sources:
 # Students using a geometry AI tutor valued diagrams that draw auxiliary lines step by step with the text, and one said this spared scrolling back and forth to the figure
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r2` · `q2`
+> **Evidence** · 1 study · design `r2` · `q1`
 > **Currency** · no dated study recorded · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

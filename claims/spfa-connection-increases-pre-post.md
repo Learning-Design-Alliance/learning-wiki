@@ -32,7 +32,7 @@ sources:
 # After a summer program with curriculum and authentic research experience, more of 13 middle and high school students' flowcharts linked science to its questions, to communication and to society than before, in an uncontrolled pre/post comparison
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · design `r2`–`r3` · `q2`
+> **Evidence** · 1 study (2 entries) · design `r2`–`r3` · `q1`
 > **Currency** · newest study 2016 · checked against its sources 2026-12-22 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims

@@ -14,7 +14,7 @@ grain_size: unit
 # Text-Set Reading
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 25 claims (14 for, 10 mixed, 1 against) · 17 studies (11 causal, 4 quant-synthesis, 1 review, 1 qualitative), `q2`–`q4` · 7 of 17 report an effect size · 23 claims rest on one study
+> **Evidence** · 25 claims (14 for, 10 mixed, 1 against) · 17 studies (11 causal, 4 quant-synthesis, 1 review, 1 qualitative), `q1`–`q4` · 7 of 17 report an effect size · 23 claims rest on one study
 
 ## Description and scope
 

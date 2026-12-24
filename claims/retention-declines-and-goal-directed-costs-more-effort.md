@@ -31,7 +31,7 @@ sources:
 # Vocabulary retention declines from immediate to 24-hour-delayed no-feedback testing, and goal-directed associations are more semantically distant but slower to produce than free associations
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · associational `r2` · `q2`–`q3` · `i1`–`i3`
+> **Evidence** · 1 study (2 entries) · associational `r2` · `q1`–`q2` · `i1`–`i3`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

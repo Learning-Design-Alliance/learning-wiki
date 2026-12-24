@@ -31,7 +31,7 @@ sources:
 # Over three learning study cycles, six teachers moved from discussing general methods to analysing the critical features of what pupils were to learn
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · design `r3` · `q2`
+> **Evidence** · 1 study (2 entries) · design `r3` · `q1`
 > **Currency** · newest study 2011 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

@@ -23,7 +23,7 @@ sources:
 # TIPS-trained teams more often documented reductions in office discipline referrals at follow-up than waitlist teams, a difference no longer present once the waitlist teams were also trained
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q4`
+> **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 > **Design limits** · Horner 2018: the intervention came bundled with another change (follow-up technical assistance/coaching after the TIPS workshop) (read from the study by two models, 2026-11-04)
 

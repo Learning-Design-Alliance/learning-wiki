@@ -24,7 +24,7 @@ sources:
 # The teacher-researcher rated 12 of 15 young EFL learners as more interested in English after storytelling lessons than before, with no comparison group reported
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q2`
+> **Evidence** · 1 study · causal `r1` · `q1`
 > **Currency** · newest study 2016 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 > **Design limits** · Farzaneh Kalantari & Mahmood Hashemian 2016: the intervention came bundled with another change (read from the study by two models, 2026-11-04)
 

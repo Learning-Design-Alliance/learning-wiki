@@ -31,7 +31,7 @@ sources:
 # Adjusting OSCE scores for examiner-cohort effects changed the pass/fail classification of 6.0% of students on both global and total percentage scores around the study's cut-scores
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · design `r2` · `q3`
+> **Evidence** · 1 study (2 entries) · design `r2` · `q2`
 > **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

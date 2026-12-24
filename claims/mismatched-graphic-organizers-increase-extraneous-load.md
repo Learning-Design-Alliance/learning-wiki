@@ -24,7 +24,7 @@ sources:
 # Recall from bar graphs is more accurate when the recall format matches the studied graph format, a small effect that the content's thematic emphasis can override
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r?` · `q3` · `i2` medium · n=157 (Experiment 1) and n≈134 (Experiment 2), German university students
+> **Evidence** · 1 study · causal `r?` · `q3` · `i1` small · n=157 (Experiment 1) and n≈134 (Experiment 2), German university students
 > **Currency** · newest study 2015 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person
 <!-- deprecated title (2026-10-05, overstated its evidence): Mismatched Graphic Organizers Increase Extraneous Load -->
 

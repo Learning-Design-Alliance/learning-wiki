@@ -24,7 +24,7 @@ sources:
 # In one qualitative single-case study, a teacher's awareness of why a learning object must be treated in accordance with variation theory and embodiment seemed to help her direct children's learning more constructively
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · qualitative `r3` · `q2`
+> **Evidence** · 1 study · qualitative `r3` · `q1`
 > **Currency** · newest study 2020 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

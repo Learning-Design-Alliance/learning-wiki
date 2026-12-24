@@ -23,7 +23,7 @@ sources:
 # Most EMME experiments that measured immediate learning scores reported at least one positive effect of gaze visualization on immediate learning
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · review `r3` · `q2`
+> **Evidence** · 1 study · review `r3` · `q3`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

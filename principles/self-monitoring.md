@@ -30,7 +30,7 @@ sources:
 # Self-monitoring
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 34 claims (12 for, 19 mixed, 3 against) · 37 studies (16 causal, 8 quant-synthesis, 6 review, 4 associational, 3 theoretical), `q1`–`q4` · 8 of 37 report an effect size · 25 claims rest on one study
+> **Evidence** · 34 claims (12 for, 19 mixed, 3 against) · 37 studies (16 causal, 8 quant-synthesis, 6 review, 4 associational, 3 theoretical), `q1`–`q4` · 9 of 37 report an effect size · 25 claims rest on one study
 
 ## Conditional relationship
 

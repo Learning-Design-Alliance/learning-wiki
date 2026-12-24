@@ -19,7 +19,7 @@ sources:
 # FAST
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 9 claims (2 for, 5 mixed, 2 against) · 3 studies (2 causal, 1 design), `q2`–`q3` · 0 of 3 report an effect size · 9 claims rest on one study
+> **Evidence** · 9 claims (2 for, 5 mixed, 2 against) · 3 studies (2 causal, 1 design), `q1`–`q3` · 1 of 3 report an effect size · 9 claims rest on one study
 
 ## Description
 Families and Schools Together (FAST), developed and implemented by Families and Schools Together, Inc., is a multifamily group programme that strengthens parenting, family relationships, and connections among families, schools, and communities.
@@ -38,7 +38,7 @@ Families and Schools Together (FAST), developed and implemented by Families and 
 - [Students who attended FAST three or more times showed strong positive effects on Grade 1 reading and more modest effects on mathematics, but a strong negative effect on kindergarten attendance](../claims/fast-qed-dose-effects-reading-math-attendance.md) [~W]
 - [Offering FAST produced no meaningful, enduring effects on family functioning, family-school relationships, academic learning, or social-behavioral outcomes in a 60-school cluster RCT](../claims/fast-rct-no-meaningful-enduring-effects.md) [-W]
 - [FAST take-up was far below the projected 60 percent participation rate, with only about 20 percent typical participation per year](../claims/fast-takeup-far-below-projected.md) [~W]
-- [Expert-derived benchmarks for 5 FAST arthroscopic skills modules are established as time-and-error thresholds from aggregated two-hand faculty performance](../claims/fast-five-module-proficiency-benchmarks.md) [+M]
+- [Expert-derived benchmarks for 5 FAST arthroscopic skills modules are established as time-and-error thresholds from aggregated two-hand faculty performance](../claims/fast-five-module-proficiency-benchmarks.md) [+W]
 - [Assigning schools to the multi-family programme FAST did not reduce how many students changed schools between first and third grade](../claims/fast-family-program-no-overall-effect-school-mobility.md) [-M]
 - [In mostly Hispanic elementary schools, Black students were less likely to change schools by third grade when their school was assigned to FAST](../claims/fast-family-program-reduced-school-changes-black-students.md) [+M]
 

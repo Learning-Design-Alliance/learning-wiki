@@ -23,7 +23,7 @@ sources:
 # Blended health professions courses with exercises did not show significantly larger knowledge gains than those without exercises
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · quant-synthesis `r3` · `q3`
+> **Evidence** · 1 study · quant-synthesis `r3` · `q4`
 > **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

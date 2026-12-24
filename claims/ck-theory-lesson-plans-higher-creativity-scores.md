@@ -23,7 +23,7 @@ sources:
 # Students taught with C-K theory-based lesson plans achieved higher creativity scores than those taught with regular lesson plans
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q3`
+> **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

@@ -24,7 +24,7 @@ sources:
 # En una prueba piloto con 16 futuras docentes, el modelo más frecuente para explicar el ciclo día-noche coincidió con el científico, aunque algunas apelaron a un modelo geocéntrico
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r?` · `q2`
+> **Evidence** · 1 study · associational `r?` · `q1`
 > **Currency** · newest study 2008 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2013**: baselines and conditions change
 
 ## Subclaims

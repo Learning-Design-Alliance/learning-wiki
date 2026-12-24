@@ -14,13 +14,13 @@ grain_size: lesson
 # Context-Based Learning
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 29 claims (13 for, 13 mixed, 3 against) · 27 studies (11 causal, 5 review, 4 qualitative, 3 theoretical, 2 design, 1 quant-synthesis), `q1`–`q3` · 7 of 27 report an effect size · 29 claims rest on one study
+> **Evidence** · 28 claims (13 for, 13 mixed, 2 against) · 27 studies (11 causal, 5 review, 4 qualitative, 3 theoretical, 2 design, 1 quant-synthesis), `q1`–`q3` · 7 of 27 report an effect size · 28 claims rest on one study
 
 ## Description and scope
 
 A reusable policy for a lesson, or a short run of lessons, built around a familiar real-life or cultural context: **relate the concept to learners' existing experience → explore the phenomenon inside that context → co-construct explanations in cooperative groups → apply the concept to problems drawn from the same context → transfer it to a different context**. It instantiates the [Cultural & Life Experiences Connections principle](../principles/cultural-life-experiences-connections.md) and leans on the [Transfer of Learning principle](../principles/transfer-of-learning.md) for its last phase. It differs from [Anchored Instruction](../patterns/anchored-instruction.md) and [Problem-Based Learning](../patterns/problem-based-learning.md) in that the context is chosen from learners' own daily-life or cultural knowledge, and in that the lesson ends by deliberately leaving that context. Wiki designs that use it include the Collaborative Project-Based Teaching Model for culturally relevant physics learning through Gudeg and the four hypothesized mechanisms of action of the culturo-techno-contextual approach (CTCA).
 
-**No claim in this wiki tests the five-phase sequence as a whole, or the Cooperate phase (mixed-ability groups co-constructing explanations) as a component.** Related evidence bears on parts. [Context-based learning against lecture-based instruction](../claims/cbl-positive-overall-effect-learning-retention.md) [+M] is a pooled estimate that does not isolate any phase. Two quasi-experiments compare context-based designs with an existing curriculum or lecture, in a single topic each. Several claims concern transfer after contextual learning. The authors of the Gudeg design state that effectiveness data are not yet available [-W]. Treat the sequence below as an **untested design proposal**. Use it to gather better observations of whether learners reach the concept, not to certify that a familiar context has produced understanding.
+**No claim in this wiki tests the five-phase sequence as a whole, or the Cooperate phase (mixed-ability groups co-constructing explanations) as a component.** Related evidence bears on parts. [Context-based learning against lecture-based instruction](../claims/cbl-positive-overall-effect-learning-retention.md) [+M] is a pooled estimate that does not isolate any phase. Two quasi-experiments compare context-based designs with an existing curriculum or lecture, in a single topic each. Several claims concern transfer after contextual learning. Treat the sequence below as an **untested design proposal**. Use it to gather better observations of whether learners reach the concept, not to certify that a familiar context has produced understanding.
 
 ## Inputs: establish the design brief
 
@@ -79,7 +79,7 @@ Ask for three facts when the brief omits them: **whether the context is familiar
 | `classroom` secondary science with a local practice as the anchor | Follow the full sequence with a pretest and an individual post-lesson task; do not assume results from other ages or topics | [CTCA outperformed lecture on refractive indices](../claims/ctca-outperformed-lecture-refractive-indices.md) [+M] (one topic, SS1 classes) |
 | `workplace` or professional training | Use cases or scenarios from learners' own practice as the anchor, and measure individual outcomes on a task from a different work situation | untested proposal; no claim in this wiki tests this pattern in those settings |
 | Time is one short session | Compress Experience into a teacher-led demonstration and keep the individual transfer question | untested proposal |
-| The brief is a curriculum or project plan with no outcome data | Build in the individual outcome measures from the Inputs table before scaling up | Gudeg model effectiveness data are missing [-W] |
+| The brief is a curriculum or project plan with no outcome data | Build in the individual outcome measures from the Inputs table before scaling up | untested here |
 
 ## Elements and limits
 

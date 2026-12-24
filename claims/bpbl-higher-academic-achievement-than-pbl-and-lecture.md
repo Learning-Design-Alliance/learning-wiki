@@ -31,7 +31,7 @@ sources:
 # Nursing students in a blended problem-based learning class scored significantly higher on the course exam than those in problem-based or lecture classes
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r1`–`r2` · `q3`
+> **Evidence** · 1 study (2 entries) · causal `r1`–`r2` · `q2`
 > **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
 > **Design limits** · Yu 2015: the intervention came bundled with another change · Yu 2015 (2): the intervention came bundled with another change (read from the study by two models, 2026-11-04)
 

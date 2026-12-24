@@ -24,7 +24,7 @@ sources:
 # Lasting pedagogical change is more likely when teachers try out strategies, receive feedback, and iteratively improve across multiple workshops
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · qualitative `r?` · `q2`
+> **Evidence** · 1 study · qualitative `r?` · `q1`
 > **Currency** · newest study 2019 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

@@ -14,7 +14,7 @@ grain_size: unit
 # Assumption Surfacing and Revision
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 28 claims (15 for, 11 mixed, 2 against) · 26 studies (13 qualitative, 7 design, 3 causal, 2 theoretical, 1 associational), `q1`–`q3` · 3 of 26 report an effect size · 28 claims rest on one study
+> **Evidence** · 28 claims (15 for, 11 mixed, 2 against) · 26 studies (13 qualitative, 7 design, 3 causal, 2 theoretical, 1 associational), `q1`–`q3` · 2 of 26 report an effect size · 28 claims rest on one study
 
 ## Description and scope
 

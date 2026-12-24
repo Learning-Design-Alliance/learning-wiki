@@ -23,7 +23,7 @@ sources:
 # After a professional development course, educators described UDL less as a static framework and more as a way of thinking built on moment-to-moment responsiveness to students' access needs
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · qualitative `r?` · `q2`
+> **Evidence** · 1 study · qualitative `r?` · `q1`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

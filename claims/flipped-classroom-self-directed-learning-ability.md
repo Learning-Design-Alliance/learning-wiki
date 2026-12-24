@@ -32,7 +32,7 @@ sources:
 # Flipped classrooms are associated with improved self-directed learning ability in medical education (pooled SMD = 2.54), but extreme heterogeneity precludes interpreting this as a uniform effect
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · quant-synthesis `r2` · `q2`–`q3` · `i3` large
+> **Evidence** · 1 study (2 entries) · quant-synthesis `r2` · `q4` · `i3` large
 > **Currency** · newest study 2026 · checked against its sources 2026-10-31 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims

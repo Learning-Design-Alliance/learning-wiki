@@ -23,7 +23,7 @@ sources:
 # Among adolescent EFL learners who studied word pairs with pictures, visual-verbal learning style was not significantly correlated with test scores on correct word use
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3` · `i0` negligible
+> **Evidence** · 1 study · causal `r2` · `q2` · `i0` negligible
 > **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
 > **Design limits** · Lee 2017: groups were assigned but students were analysed as independent (read from the study by two models, 2026-11-04)
 

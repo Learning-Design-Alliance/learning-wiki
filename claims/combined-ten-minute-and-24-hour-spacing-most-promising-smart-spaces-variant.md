@@ -23,7 +23,7 @@ sources:
 # Combining ten-minute and 24-hour spaces was the most promising SMART Spaces variant in a small pilot trial, with very small gains over controls
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q2`
+> **Evidence** · 1 study · causal `r2` · `q2` · `i0` negligible
 > **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

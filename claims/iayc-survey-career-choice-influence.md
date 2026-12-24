@@ -23,7 +23,7 @@ sources:
 # Just under half of surveyed former IAYC participants (145 of 307) said the camp influenced their career choice in some way
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r1` · `q2`
+> **Evidence** · 1 study · associational `r1` · `q1`
 > **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

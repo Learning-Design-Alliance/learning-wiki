@@ -32,7 +32,7 @@ sources:
 # Number of canonical components in students' PF solutions correlates with conceptual knowledge, but the range of distinct components does not
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r2` · `q3` · `i3` large
+> **Evidence** · 1 study (2 entries) · causal `r2` · `q1` · `i3` large
 > **Currency** · newest study 2025 · checked against its sources 2026-10-20 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims

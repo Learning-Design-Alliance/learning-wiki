@@ -17,7 +17,7 @@ sources:
 # Multimediatizing: express didactized content directly in multimedia form rather than digitizing pre-edited media
 
 > **Design Method** · [All design methods](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 The principle of multimediatizing "consists in the direct expression of a didactized content into a multimedia form". The author argues that courseware design should build on what the machine can do best — real-time sound processing and automatic segmenting — rather than on exercises, and that teachers must rethink pedagogical practice rather than merely digitize discretely edited media. With LAVAC, no storyboard is needed because for language teaching the privileged medium is SOUND: automatic segmenting produces numbered sequences to which text, images and exercises are attached by a simple mouse click.

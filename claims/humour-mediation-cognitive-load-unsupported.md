@@ -23,7 +23,7 @@ sources:
 # Extraneous cognitive load did not explain the lower transfer caused by irrelevant humour, and relevant humour did not raise learning through mental effort
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q2`
+> **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

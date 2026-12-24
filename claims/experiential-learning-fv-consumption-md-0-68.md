@@ -23,7 +23,7 @@ sources:
 # School healthy-eating programmes using experiential learning, such as gardening and cooking, had a mean effect of d = 0.68 on fruit and vegetable consumption or preference, though over half of the effect sizes were minimal
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · quant-synthesis `r2` · `q2`
+> **Evidence** · 1 study · quant-synthesis `r2` · `q2` · `i2` medium
 > **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

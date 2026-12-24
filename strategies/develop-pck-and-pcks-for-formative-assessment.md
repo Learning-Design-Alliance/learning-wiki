@@ -17,7 +17,7 @@ sources:
 # Instructors develop personal PCK and PCK&S — including knowledge of common student reasoning difficulties — to design aligned prompts and respond to evidence in real time
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 7 claims (7 for) · 4 studies (2 qualitative, 1 design, 1 theoretical), `q2` · 0 of 4 report an effect size · 7 claims rest on one study
+> **Evidence** · 7 claims (7 for) · 4 studies (2 qualitative, 1 design, 1 theoretical), `q1`–`q2` · 0 of 4 report an effect size · 7 claims rest on one study
 
 ## Description
 The article identifies instructors' personal pedagogical content knowledge (PCK) — knowledge of, reasoning behind, and planning for teaching a particular topic — as a structural critical component, and PCK&S, its activation while teaching, as an instructional one. Both are needed "to make sense of, respond to, and use evidence of student understanding effectively in real time." The article recommends further teacher professional development, noting it is associated with growth in personal PCK, and points to programs such as the National Academies Summer Institutes.

@@ -24,7 +24,7 @@ sources:
 # A systematic review concludes that students found gamified virtual reality more motivating, engaging, and interactive than traditional learning, mostly from subjective measures
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · review `r2` · `q2`
+> **Evidence** · 1 study · review `r2` · `q3`
 > **Currency** · newest study 2024 · checked against its sources 2026-12-06 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

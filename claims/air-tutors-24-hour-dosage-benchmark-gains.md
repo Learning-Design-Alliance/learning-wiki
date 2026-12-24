@@ -31,7 +31,7 @@ sources:
 # Students who received at least 24 hours of Air Tutors tutoring grew more on district benchmark tests than matched untutored students (effect sizes 0.13 and 0.33) but did not differ significantly on state tests
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r2` · `q2` · `i1` small
+> **Evidence** · 1 study (2 entries) · causal `r2` · `q2` · `i0`–`i1`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

@@ -13,7 +13,7 @@ generated:
 # 30-item descriptive-text reading achievement test
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 A researcher-developed pre/post reading-achievement assessment for second-year junior-high students, combining 20 multiple-choice items and 10 written-response items on descriptive texts.

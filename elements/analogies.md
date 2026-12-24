@@ -18,7 +18,7 @@ sources:
 # Analogies
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 5 claims (5 for) · 8 studies (5 causal, 2 qualitative, 1 quant-synthesis), `q2`–`q4` · 3 of 8 report an effect size · 4 claims rest on one study
+> **Evidence** · 5 claims (5 for) · 8 studies (5 causal, 2 qualitative, 1 quant-synthesis), `q1`–`q4` · 3 of 8 report an effect size · 4 claims rest on one study
 
 ## Description
 Analogies connect a new idea to a more familiar situation, structure, or experience so learners can reason about the unfamiliar in terms they already understand.

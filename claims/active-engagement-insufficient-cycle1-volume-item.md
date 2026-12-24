@@ -23,7 +23,7 @@ sources:
 # In one chemistry class, students who were active in an experiment still did worse on the volume-and-rate item after the lesson (48% to 42% correct)
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r3` · `q2`
+> **Evidence** · 1 study · design `r3` · `q1`
 > **Currency** · newest study 2011 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

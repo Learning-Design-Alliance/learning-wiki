@@ -23,7 +23,7 @@ sources:
 # After 30 supervised scans, five of eight gastroenterology trainees reached sustained expert-level agreement on bowel wall thickness, vascularization and diseased segments within 99 further intestinal ultrasounds
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r2` · `q3`
+> **Evidence** · 1 study · associational `r2` · `q1`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

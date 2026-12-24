@@ -33,7 +33,7 @@ sources:
 # Experienced surgeons significantly outperformed novices on nine of 32 individual simulator metrics, while novices outperformed surgeons on one metric (distance from screw to fracture lines), which was excluded as construct-irrelevant
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · design `r2` · `q1`–`q3`
+> **Evidence** · 1 study (2 entries) · design `r2` · `q1`–`q2`
 > **Currency** · newest study 2026 · checked against its sources 2026-12-10 (automated, 2 of 2 entries) · not reviewed by a person · recheck by 2029: tool and model accuracy changes quickly
 
 ## Subclaims

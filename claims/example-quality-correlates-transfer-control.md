@@ -24,7 +24,7 @@ sources:
 # The quality of student teachers' self-generated examples correlated with knowledge transfer and perceived learning control, but not significantly with knowledge retention
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium
+> **Evidence** · 1 study · causal `r2` · `q2` · `i2` medium
 > **Currency** · newest study 2025 · checked against its sources 2026-10-20 (automated, 1 of 1 entry) · not reviewed by a person
 > **Design limits** · Krause-Wichmann 2025: no comparison group (read from the study by two models, 2026-10-25)
 

@@ -31,7 +31,7 @@ sources:
 # A higher level of relevant detail in a student's diagram corresponds to better problem-solving performance, but the detail gradient differs between the one-dimensional and two-dimensional problems
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r1` · `q3` · `i3` large
+> **Evidence** · 1 study (2 entries) · causal `r1` · `q2` · `i3` large
 > **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

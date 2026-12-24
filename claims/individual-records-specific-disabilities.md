@@ -24,7 +24,7 @@ sources:
 # One seventh-grade boy's arithmetic test record showed consistent strength in subtraction but no high score in multiplication
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r1` · `q2`
+> **Evidence** · 1 study · associational `r1` · `q1`
 > **Currency** · newest study 1920 · checked against its sources 2026-10-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

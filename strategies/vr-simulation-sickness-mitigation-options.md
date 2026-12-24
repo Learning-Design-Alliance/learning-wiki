@@ -17,7 +17,7 @@ sources:
 # Offer multiple simulation sickness mitigation options in VR learning scenarios and default to the regular field of view
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 8 claims (8 for) · 9 studies (5 causal, 4 design), `q2`–`q3` · 0 of 9 report an effect size · 7 claims rest on one study
+> **Evidence** · 8 claims (8 for) · 9 studies (5 causal, 4 design), `q1`–`q3` · 0 of 9 report an effect size · 7 claims rest on one study
 
 ## Description
 The study employed three mitigation techniques to minimize simulation sickness: the regular Unity field of view, an increasing reticle of glowing rings that appears with faster user rotation to keep focus on the center of view, and peripheral-view tunneling (VR Tunnelling Pro) that fades the periphery during intense motion. Participants were assigned a mitigation type at the start of the session. The authors report the regular field of view indicated fewer simulation sickness symptoms than the two new techniques, though the techniques were not significantly different from each other.

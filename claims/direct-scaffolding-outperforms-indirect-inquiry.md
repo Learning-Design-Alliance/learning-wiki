@@ -23,7 +23,7 @@ sources:
 # Direct scaffolding led to better hypotheses and conclusions in online inquiry than indirect scaffolding for students with high prior reasoning skills, but not for those with low skills
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q2` · `i3` large
+> **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 > **Design limits** · Wu 2016: groups were assigned but students were analysed as independent (read from the study by two models, 2026-11-03)
 

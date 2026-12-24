@@ -23,7 +23,7 @@ sources:
 # First-minute and last-minute scores in a ten-minute arithmetic practice correlate in every fundamental, averaging from .54 in addition to .73 in division across grades 4 to 8
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r2` · `q3`
+> **Evidence** · 1 study · associational `r2` · `q2`
 > **Currency** · newest study 1916 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

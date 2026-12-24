@@ -32,7 +32,7 @@ sources:
 # Flipped learning shows a small overall advantage over traditional instruction (g = 0.37) with very large heterogeneity across studies
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · quant-synthesis `r2`–`r3` · `q4`
+> **Evidence** · 1 study (2 entries) · quant-synthesis `r2`–`r3` · `q4` · `i1` small
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

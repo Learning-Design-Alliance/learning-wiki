@@ -22,7 +22,7 @@ sources:
 # A monograph on Haitian schooling quotes Daniel (2003) that children who begin their education in their mother tongue make a better start and continue to perform better than those who start in a new language
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · `q2` quasi-experiment
+> **Evidence** · 1 study · `q1` argument or single case
 > **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

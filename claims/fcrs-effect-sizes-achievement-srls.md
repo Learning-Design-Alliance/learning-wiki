@@ -23,7 +23,7 @@ sources:
 # From before to after a flipped classroom course, achievement scores rose by d = 3 and self-rated self-regulated learning skills by d = 0.8
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q2` · `i3` large
+> **Evidence** · 1 study · causal `r2` · `q1` · `i3` large
 > **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

@@ -24,7 +24,7 @@ sources:
 # In a pilot with five graduate students, chat questions to a quantum computing tutor were most often about study strategies (23%), conceptual quantum (20%) and mathematical formalism (17%)
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r2` · `q2`
+> **Evidence** · 1 study · design `r2` · `q1`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person · recheck by 2029: local conditions change quickly
 
 ## Subclaims

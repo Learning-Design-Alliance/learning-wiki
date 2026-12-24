@@ -38,7 +38,7 @@ Four bespoke 90-minute online workshops (on Microsoft Teams) covering confidenti
 
 ### Claims
 - [Proper Pbc Self Care Improvement](../claims/proper-pbc-self-care-improvement.md) [+M]
-- [Proper Four Qualitative Themes](../claims/proper-four-qualitative-themes.md) [+M]
+- [Proper Four Qualitative Themes](../claims/proper-four-qualitative-themes.md) [+W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

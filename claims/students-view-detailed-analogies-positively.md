@@ -23,7 +23,7 @@ sources:
 # Most students taught with detailed analogies rated the technique very good, but average-scoring students reported misunderstanding some of the analogies
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q2`
+> **Evidence** · 1 study · causal `r2` · `q1`
 > **Currency** · newest study 2011 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

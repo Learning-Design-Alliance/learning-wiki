@@ -23,7 +23,7 @@ sources:
 # Teachers in a 16-week cross-age peer tutoring RCT reported high implementation fidelity and support, with 94% reporting that pairs worked well together always or most of the time
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · qualitative `r3` · `q2`
+> **Evidence** · 1 study · qualitative `r3` · `q1`
 > **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

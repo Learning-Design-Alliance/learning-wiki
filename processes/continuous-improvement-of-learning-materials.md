@@ -14,7 +14,7 @@ grain_size: course
 # Continuous Improvement of Learning Materials
 
 > **Design Process** · [All design processes](index.md)
-> **Evidence** · 23 claims (11 for, 11 mixed, 1 against) · 27 studies (7 causal, 5 quant-synthesis, 5 review, 5 design, 3 associational, 1 qualitative, 1 theoretical), `q1`–`q4` · 7 of 27 report an effect size · 20 claims rest on one study
+> **Evidence** · 23 claims (11 for, 11 mixed, 1 against) · 27 studies (7 causal, 5 quant-synthesis, 5 review, 5 design, 3 associational, 1 qualitative, 1 theoretical), `q1`–`q4` · 8 of 27 report an effect size · 20 claims rest on one study
 
 ## Description
 Most design processes end at release. Continuous improvement begins there: the shipped course is treated as the current best hypothesis, instrumented so that every subsequent cohort produces evidence about which of its parts are working, and revised in small, targeted increments rather than in periodic wholesale rewrites.

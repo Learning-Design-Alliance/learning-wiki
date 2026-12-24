@@ -23,7 +23,7 @@ sources:
 # GRE Q scores are negative predictors of STEM PhD completion for men, with men who left programs scoring significantly higher than men who completed
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r2` · `q3`
+> **Evidence** · 1 study · associational `r2` · `q2`
 > **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

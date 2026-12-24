@@ -23,7 +23,7 @@ sources:
 # On 17 of 59 essay concepts, a higher share of students in the cooperative section than in the individual section included the concept; the other 42 showed no significant difference
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q3`
+> **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

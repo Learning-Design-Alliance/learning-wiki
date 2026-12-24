@@ -24,7 +24,7 @@ sources:
 # Students who used a chatbot-based journaling app for three weeks reported more use of cognitive and metacognitive learning strategies 12 weeks later than before, with no comparison group that did not journal
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3`
+> **Evidence** · 1 study · causal `r2` · `q1`
 > **Currency** · newest study 2026 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

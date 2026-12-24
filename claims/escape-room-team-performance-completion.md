@@ -31,7 +31,7 @@ sources:
 # About half of teams (89 of 185) completed the two-hour database escape room, taking 93.4 minutes on average, and the last puzzle, which required writing application code, needed the most hints
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · design `r2` · `q2`
+> **Evidence** · 1 study (2 entries) · design `r2` · `q1`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

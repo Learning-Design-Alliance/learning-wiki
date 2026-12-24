@@ -23,7 +23,7 @@ sources:
 # Students who analyzed music with the LLM-based teachable agent Chat Melody achieved significantly higher adjusted post-test scores than students who analyzed independently
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q2`
+> **Evidence** · 1 study · causal `r1` · `q2` · `i3` large
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

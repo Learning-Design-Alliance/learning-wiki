@@ -24,7 +24,7 @@ sources:
 # First-year surgical trainees' self-assessment and expert scores correlate strongly on a suture exercise, though trainees score themselves about 2 points lower on average
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r2` · `q3`
+> **Evidence** · 1 study · associational `r2` · `q1`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person · recheck by 2029: tool and model accuracy changes quickly
 
 ## Subclaims

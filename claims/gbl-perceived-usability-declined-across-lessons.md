@@ -31,7 +31,7 @@ sources:
 # Among 19 middle school students playing a computational thinking game, perceived usability ratings fell across the lessons, while focused attention, aesthetics, and satisfaction did not change significantly
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r1` · `q2` · `i3` large
+> **Evidence** · 1 study (2 entries) · causal `r1` · `q1` · `i3` large
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

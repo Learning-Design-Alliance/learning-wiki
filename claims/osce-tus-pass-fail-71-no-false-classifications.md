@@ -25,7 +25,7 @@ sources:
 # A contrasting-groups pass/fail score of 71 points on a thoracic ultrasound OSCE misclassified none of 4 novices and 13 experienced operators
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r2` · `q3`
+> **Evidence** · 1 study · design `r2` · `q2`
 > **Currency** · newest study 2023 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person · recheck by 2026: tool and model accuracy changes quickly
 
 ## Subclaims

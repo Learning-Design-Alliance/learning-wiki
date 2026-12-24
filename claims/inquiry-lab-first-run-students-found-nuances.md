@@ -23,7 +23,7 @@ sources:
 # In the first run of a physics lab redesigned from cookbook to inquiry, the developers report that students engaged with the work and identified at least one known experimental nuance during initial data collection
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r2` · `q2`
+> **Evidence** · 1 study · design `r2` · `q1`
 > **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

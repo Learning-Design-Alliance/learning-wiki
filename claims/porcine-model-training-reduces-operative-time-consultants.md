@@ -24,7 +24,7 @@ sources:
 # Among six consultant paediatric surgeons, operative times for hernia repair and varicocelectomy, but not orchiopexy, were shorter after a 12-week porcine-model laparoscopic training programme than before it, in one uncontrolled study
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q2`
+> **Evidence** · 1 study · causal `r1` · `q1`
 > **Currency** · newest study 2026 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

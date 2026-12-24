@@ -23,7 +23,7 @@ sources:
 # See One, Do One students scored higher 5–10 weeks after training than directly after it (significant for one of two raters), while the Mental Training group kept its already high level
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
+> **Evidence** · 1 study · causal `r2` · `q2` · `i3` large
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

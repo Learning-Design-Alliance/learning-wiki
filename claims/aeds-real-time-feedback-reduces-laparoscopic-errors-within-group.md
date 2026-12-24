@@ -23,7 +23,7 @@ sources:
 # Novice trainees' recorded operational errors fell from 78.1 to 59.4 from pre-test to post-test within Group A during laparoscopic simulation practice after AEDS activation
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q3`
+> **Evidence** · 1 study · causal `r1` · `q1`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

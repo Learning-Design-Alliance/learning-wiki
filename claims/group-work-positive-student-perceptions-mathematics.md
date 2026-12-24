@@ -23,7 +23,7 @@ sources:
 # Most students in a group-work mathematics class believed that working in groups helped the way they learn mathematics and developed their critical thinking and analytical skills
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q2`
+> **Evidence** · 1 study · causal `r1` · `q1`
 > **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

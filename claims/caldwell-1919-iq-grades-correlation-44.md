@@ -24,7 +24,7 @@ sources:
 # Stanford Adult test results correlated .44 with college grades across 48 students in a 1919 study, but .69 among Juniors and only .17 among Sophomores
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r1` · `q2`
+> **Evidence** · 1 study · associational `r1` · `q1`
 > **Currency** · newest study 1919 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 1922**: tool and model accuracy changes quickly
 
 ## Subclaims

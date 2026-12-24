@@ -30,7 +30,7 @@ sources:
 # Learning by Producing (multimedia production as learning)
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 37 claims (25 for, 11 mixed, 1 against) · 42 studies (16 causal, 9 quant-synthesis, 6 design, 4 theoretical, 3 qualitative, 2 review, 2 associational), `q1`–`q4` · 11 of 42 report an effect size · 29 claims rest on one study
+> **Evidence** · 36 claims (24 for, 11 mixed, 1 against) · 41 studies (16 causal, 9 quant-synthesis, 6 design, 4 theoretical, 3 qualitative, 2 review, 1 associational), `q1`–`q4` · 11 of 41 report an effect size · 28 claims rest on one study
 
 ## Description and scope
 

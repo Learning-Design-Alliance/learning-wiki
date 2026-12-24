@@ -32,7 +32,7 @@ sources:
 # Most variance in students' momentary classroom emotions lies within students, yet averaging about 22 reports per student gives a fairly reliable person-level measure (ICC(2) 0.735 to 0.901)
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · associational `r2` · `q3`
+> **Evidence** · 1 study (2 entries) · associational `r2` · `q1`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person · recheck by 2028: tool and model accuracy changes quickly
 
 ## Subclaims

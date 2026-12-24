@@ -24,7 +24,7 @@ sources:
 # Trainee radiographers trained in an immersive VR SLE selected empathic responses significantly better on average than role-play trainees (5% higher, P < 0.05)
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3`
+> **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium
 > **Currency** · newest study 2021 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

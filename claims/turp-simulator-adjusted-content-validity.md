@@ -24,7 +24,7 @@ sources:
 # The TURP simulator reaches adequate content validity for core procedural skills (adjusted S-CVI/Ave 0.92) while the all-items index (0.71) is depressed by non-modeled features
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r2` · `q3`
+> **Evidence** · 1 study · design `r2` · `q1`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person · recheck by 2029: tool and model accuracy changes quickly
 
 ## Subclaims

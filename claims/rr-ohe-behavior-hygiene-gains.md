@@ -32,7 +32,7 @@ sources:
 # After monthly reinforced oral health education, the same pupils reported better oral health behavior and had better oral hygiene than after a single session, whether dentists, teachers or peers led it
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
+> **Evidence** · 1 study (2 entries) · causal `r2` · `q1`
 > **Currency** · newest study 2016 · checked against its sources 2026-12-22 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims

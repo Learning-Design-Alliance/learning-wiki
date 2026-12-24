@@ -23,7 +23,7 @@ sources:
 # Nine players of a steering game that adapted its difficulty to their skill reported fairly high Flow (mean 5.1 of 7) that did not change reliably over eight sessions
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r1` · `q2`
+> **Evidence** · 1 study · associational `r1` · `q1`
 > **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

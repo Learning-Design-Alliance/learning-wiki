@@ -23,7 +23,7 @@ sources:
 # Teachers monitored students' text comprehension more accurately when they judged the values of diagnostic cues correctly, not merely when they used such cues; relying on non-diagnostic student cues went with lower accuracy
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · review `r2` · `q2`
+> **Evidence** · 1 study · review `r2` · `q1`
 > **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

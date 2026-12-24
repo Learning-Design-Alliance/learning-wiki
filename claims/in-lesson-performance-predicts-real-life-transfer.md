@@ -25,7 +25,7 @@ sources:
 # Students who made fewer errors in a virtual pipetting lesson scored somewhat higher on a real-life transfer test
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r3` · `q3`
+> **Evidence** · 1 study · causal `r3` · `q2` · `i1` small
 > **Currency** · newest study 2024 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person · recheck by 2027: tool and model accuracy changes quickly
 
 ## Subclaims

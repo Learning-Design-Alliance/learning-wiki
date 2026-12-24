@@ -24,7 +24,7 @@ sources:
 # The generative AI relevance intervention did not significantly increase students' interest in the math class
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q3` · `i0` negligible
+> **Evidence** · 1 study · causal `r1` · `q2` · `i0` negligible
 > **Currency** · newest study 2025 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 > **Design limits** · Guo 2025: groups were assigned but students were analysed as independent (read from the study by two models, 2026-10-25)
 

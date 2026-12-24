@@ -40,7 +40,7 @@ sources:
 # In a cumulative assessment program, initially low scorers' gains relative to high scorers between subtests two and three were inconsistent: as expected in one module, the opposite in another, and not significant in two
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (3 entries) · design `r2` · `q3`
+> **Evidence** · 1 study (3 entries) · design `r2` · `q2`
 > **Currency** · newest study 2013 · checked against its sources 2026-12-22 (automated, 3 of 3 entries) · not reviewed by a person
 
 ## Subclaims

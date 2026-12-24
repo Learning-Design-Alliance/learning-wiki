@@ -24,7 +24,7 @@ sources:
 # Ninth-graders taught English reading texts with electronic mind maps (IMindMap) scored higher on a reading comprehension posttest than a class taught the traditional way
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium
+> **Evidence** · 1 study · causal `r2` · `q2` · `i2` medium
 > **Currency** · newest study 2018 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person
 > **Currency** · newest study 2018 · checked against its sources 2026-11-01 (automated, 1 of 1 entry) · not reviewed by a person
 > **Design limits** · Mohaidat 2018: groups were assigned but students were analysed as independent (read from the study by two models, 2026-11-04)

@@ -17,7 +17,7 @@ sources:
 # Leave some apparatus readings unadapted to promote collaborative work between blind and sighted students
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 2 studies (1 causal, 1 design), `q1` · 0 of 2 report an effect size · 3 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 Rather than adapting every reading, the authors deliberately left the on-screen frequency readout unadapted so the blind student must work with a sighted partner. They write: 'we did not do that in order to promote collaborative work with other student. In this case the blind student's partner should not be visually impaired.'

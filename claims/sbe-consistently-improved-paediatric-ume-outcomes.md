@@ -24,7 +24,7 @@ sources:
 # A scoping review of 30 studies concludes that simulation-based education improves paediatric undergraduate clinical reasoning, procedural skills and confidence, though it pooled no results and some studies found no advantage over the comparison
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · review `r2` · `q3`
+> **Evidence** · 1 study · review `r2` · `q2`
 > **Currency** · newest study 2026 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

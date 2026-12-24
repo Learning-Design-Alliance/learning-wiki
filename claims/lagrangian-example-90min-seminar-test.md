@@ -23,7 +23,7 @@ sources:
 # A four-step worked-example set on Lagrangian mechanics fits a 90-minute seminar, with the last example as short homework for some students
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r2` · `q2`
+> **Evidence** · 1 study · design `r2` · `q1`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

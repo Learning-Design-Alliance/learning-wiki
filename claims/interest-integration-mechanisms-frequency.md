@@ -40,7 +40,7 @@ sources:
 # Tutors asked to teach through a student's interest used analogies most often (38 of 71 instances), then illustrative examples (23) and scenarios (10)
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (3 entries) · qualitative `r3` · `q2`
+> **Evidence** · 1 study (3 entries) · qualitative `r3` · `q1`
 > **Currency** · newest study 2026 · checked against its sources 2026-12-22 (automated, 3 of 3 entries) · not reviewed by a person
 
 ## Subclaims

@@ -23,7 +23,7 @@ sources:
 # Students in a two-week blended SQL course scored higher on the final test than on a different first-week test, but lower on the final test than students taught face to face
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q2`
+> **Evidence** · 1 study · causal `r2` · `q1`
 > **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

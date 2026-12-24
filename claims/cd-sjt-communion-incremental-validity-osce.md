@@ -24,7 +24,7 @@ sources:
 # The communal scale of the CD-SJT incrementally predicts OSCE Interaction performance beyond GPA, HAM-Nat, and gender in the high-stakes sample
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r2` · `q3`
+> **Evidence** · 1 study · associational `r2` · `q2`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person · recheck by 2028: tool and model accuracy changes quickly
 
 ## Subclaims

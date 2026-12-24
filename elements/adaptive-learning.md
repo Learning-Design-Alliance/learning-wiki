@@ -18,7 +18,7 @@ sources:
 # Adaptive Learning
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 46 claims (30 for, 13 mixed, 3 against) · 45 studies (17 causal, 11 review, 5 quant-synthesis, 4 design, 3 associational, 3 qualitative, 2 theoretical), `q1`–`q4` · 6 of 45 report an effect size · 45 claims rest on one study
+> **Evidence** · 45 claims (29 for, 13 mixed, 3 against) · 44 studies (17 causal, 10 review, 5 quant-synthesis, 4 design, 3 associational, 3 qualitative, 2 theoretical), `q1`–`q4` · 7 of 44 report an effect size · 44 claims rest on one study
 
 ## Description
 Adaptive learning tailors content, pacing, support, or task sequence in response to evidence about a learner's current performance, needs, or prior knowledge.

@@ -24,7 +24,7 @@ sources:
 # In an adaptive sixth-grade science unit with an 80% mastery threshold, students needed 2–4 remediation cycles each; 60% reached mastery without repeated remediation and all reached it by the end of the unit
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q2`
+> **Evidence** · 1 study · causal `r1` · `q1`
 > **Currency** · newest study 2026 · checked against its sources 2026-10-20 (automated, 1 of 1 entry) · not reviewed by a person
 > **Design limits** · Bin Bakheet 2026: no comparison group (read from the study by two models, 2026-10-25)
 

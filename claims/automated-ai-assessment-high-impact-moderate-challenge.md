@@ -24,7 +24,7 @@ sources:
 # Experts rated automated formative assessment and feedback with AI agents joint second-highest for impact, with moderate challenge
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r1` · `q2`
+> **Evidence** · 1 study · associational `r1` · `q1`
 > **Currency** · newest study 2026 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

@@ -23,7 +23,7 @@ sources:
 # Knowledge, skills, and self-efficacy in patient-centered communication rose significantly from pre-test to post-test within both standardized patient simulation and role-play groups
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3`
+> **Evidence** · 1 study · causal `r2` · `q1`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 > **Design limits** · Cortés-Rodríguez 2024: the intervention came bundled with another change; groups were assigned but students were analysed as independent (read from the study by two models, 2026-11-07)
 

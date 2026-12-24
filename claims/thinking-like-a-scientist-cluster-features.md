@@ -8,7 +8,7 @@ generated:
   by: "process:wiki-ingest"
   at: 2026-11-19
 evidence_strength: moderate
-newest_evidence: 2018
+newest_evidence: 2020
 sources:
   - id: amin-bayat-barooni-2020
     resource: "https://doi.org/10.48550/arXiv.2009.04020"
@@ -32,7 +32,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · design `r2` · `q2`
-> **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Activities in the Thinking like a Scientist cluster most frequently show Design, Spoken Representation, and Qualifications features, emphasizing student decision-making in creating, modifying, and evaluating experimental methods. [→ Amin Bayat Barooni 2020](#amin-bayat-barooni-2020)

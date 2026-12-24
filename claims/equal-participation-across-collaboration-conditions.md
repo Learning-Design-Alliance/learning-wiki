@@ -23,7 +23,7 @@ sources:
 # Participation within teams was fairly equal in all conditions, with Gini coefficients close to zero and no significant between-condition differences
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3`
+> **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

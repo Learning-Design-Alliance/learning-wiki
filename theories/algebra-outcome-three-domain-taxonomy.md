@@ -17,7 +17,7 @@ sources:
 # Three-domain taxonomy of algebra learning outcomes: conceptual knowledge, procedural knowledge, and procedural flexibility
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 review), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · 3 claims (3 for) · 1 study (1 review), `q2` · 1 of 1 report an effect size · 3 claims rest on one study
 
 ## Description
 The guide organizes the knowledge and skills algebra students are expected to master into three outcome domains used to classify study results. As printed, "the different types of knowledge and skills that algebra students are expected to master are classified into three domains: conceptual knowledge, procedural knowledge, and procedural flexibility." Conceptual knowledge covers understanding algebraic ideas, operations, procedures, and notation; procedural knowledge covers choosing and applying operations and procedures to reach correct solutions; procedural flexibility covers identifying and implementing multiple methods and choosing the most appropriate one. The guide uses these domains to report which recommendations have evidence in which outcome area.

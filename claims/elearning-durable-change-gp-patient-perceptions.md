@@ -23,7 +23,7 @@ sources:
 # GPs who completed a tailored e-module reported lasting changes in how they see patients with sleep problems, in a before-and-after study without a comparison group
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q2`
+> **Evidence** · 1 study · causal `r1` · `q1`
 > **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

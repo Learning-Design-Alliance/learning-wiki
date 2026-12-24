@@ -17,7 +17,7 @@ sources:
 # ASAR single-blind peer-review social platform for research-writing courses
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 mixed) · 1 study (1 theoretical), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 mixed) · 1 study (1 theoretical), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 To align course contents with the real world, the authors designed a social network platform called All Students Are Reviewers (ASAR). "The participants were requested to share homework in the public group unanimously to receive peer feedback in the single-blind journal format." The strategy embeds journal-style peer review into a course's social media space so students practice evaluating others' manuscripts and receive peer feedback on their own writing.

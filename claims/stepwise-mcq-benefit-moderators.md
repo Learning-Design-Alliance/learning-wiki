@@ -23,7 +23,7 @@ sources:
 # Showing a vocabulary question 4 seconds before its answer options helps mainly learners who report trying to recall the answer during the delay; the benefit was not significantly larger for easy-to-guess options
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r?` · `q3`
+> **Evidence** · 1 study · causal `r?` · `q3` · `i1` small
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

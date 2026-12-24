@@ -24,7 +24,7 @@ sources:
 # In a within-subjects experiment (N = 131), load ratings rose strongly with task complexity, but distracting details and incentives had small effects that were not consistent across languages
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r2` · `q3`
+> **Evidence** · 1 study · design `r2` · `q3` · `i3` large
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person · recheck by 2028: tool and model accuracy changes quickly
 
 ## Subclaims

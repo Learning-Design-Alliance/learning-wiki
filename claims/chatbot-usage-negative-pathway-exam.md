@@ -24,7 +24,7 @@ sources:
 # Students who used an AI chatbot more scored lower on the next exam, while use of a structured proof-review tool showed no significant association
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3`
+> **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2026 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 > **Design limits** · Chen 2026: the comparison group also received the intervention (read from the study by two models, 2026-11-21)
 

@@ -12,7 +12,7 @@ generated:
 # Three levels of simulator validation: face, content and construct validity
 
 > **Research Method** · [All research methods](index.md)
-> **Evidence** · 4 claims (4 for) · 3 studies (2 design, 1 review), `q2` · 0 of 3 report an effect size · 4 claims rest on one study
+> **Evidence** · 4 claims (4 for) · 3 studies (2 design, 1 review), `q1`–`q2` · 0 of 3 report an effect size · 4 claims rest on one study
 
 ## Description
 The review organizes simulator validation into "different levels of validation of increasing value and complexity": face validity describes the realism of a simulator, content validity describes the relevance of the simulator content for the real task, and construct validity describes the extent to which groups with more experience perform better than groups with less real-life experience and how far training-session results reflect the trainee's actual skill. The review applies this framework to neonatal echocardiography simulators, reporting that face and content validity have been tested via standardized questionnaires and construct validity by expertise-group comparisons.
@@ -28,7 +28,7 @@ The review organizes simulator validation into "different levels of validation o
 - [The review reports construct validity evidence that experts perform significantly better than intermediates and beginners on a neonatal echocardiography simulator](../claims/neonatal-echo-simulator-construct-validity.md) [+M]
 - [Surgeons and residents rate the LABOT simulator highly for realism and training usefulness](../claims/labot-high-face-and-content-validity-ratings.md) [+M]
 - [Residents outperform students on execution time and errors in the simplest laparoscopic tasks (construct validity)](../claims/labot-construct-validity-residents-outperform-students.md) [+M]
-- [Surgeons rated a VR hip arthroscopy simulator as acceptably realistic in every respect assessed except the feel of soft tissue](../claims/vr-hip-arthroscopy-simulator-face-validity-realism.md) [+M]
+- [Surgeons rated a VR hip arthroscopy simulator as acceptably realistic in every respect assessed except the feel of soft tissue](../claims/vr-hip-arthroscopy-simulator-face-validity-realism.md) [+W]
 
 ## Related Research Methods
 -

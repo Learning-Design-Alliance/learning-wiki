@@ -23,7 +23,7 @@ sources:
 # Flipped lab cohorts scored higher than earlier traditional cohorts by a small margin among low-grade Physics and high-grade Electricity students, and by less than d = 0.2 in the other two groups
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3` · `i0` negligible
+> **Evidence** · 1 study · causal `r2` · `q2` · `i1` small
 > **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
 > **Design limits** · Gómez-Tejedor 2020: groups were assigned but students were analysed as independent (read from the study by two models, 2026-10-29)
 

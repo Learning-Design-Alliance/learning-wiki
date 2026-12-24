@@ -8,8 +8,8 @@ generated:
   by: "process:wiki-ingest"
   at: 2026-11-19
 evidence_strength: moderate
-newest_evidence: 2023
-recheck_by: 2026
+newest_evidence: 2025
+recheck_by: 2028
 sources:
   - id: kaldaras-2025
     resource: "https://doi.org/10.1186/s40594-025-00565-z"
@@ -24,8 +24,8 @@ sources:
 # In an interview study, 22 undergraduates generally engaged in math-science sensemaking at the same broad level in a physics and a chemistry scenario
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · qualitative `r?` · `q2`
-> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person · recheck by 2026: tool and model accuracy changes quickly
+> **Evidence** · 1 study · qualitative `r?` · `q1`
+> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person · recheck by 2028: tool and model accuracy changes quickly
 
 ## Subclaims
 `q1 i?` Students generally engaged in blended math-science sensemaking (MSS) at the same broad level (qualitative, quantitative or conceptual) in both scenarios, which the authors read as a sign that the skill may transfer across disciplines but say needs confirming with a larger sample. [→ Kaldaras 2025](#kaldaras-2025)

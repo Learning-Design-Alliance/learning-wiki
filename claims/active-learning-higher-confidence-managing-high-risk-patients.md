@@ -23,7 +23,7 @@ sources:
 # Dental students taught with active learning more often reported, 12 months later, that they could manage a high-risk patient independently than the previous year's lecture cohort (46.7% vs. 6%, r = 0.467)
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q3` · `i3` large
+> **Evidence** · 1 study · causal `r1` · `q2` · `i3` large
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

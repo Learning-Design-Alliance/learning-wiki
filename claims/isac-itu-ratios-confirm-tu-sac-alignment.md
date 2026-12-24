@@ -23,7 +23,7 @@ sources:
 # In a worked example from one course, dividing each learning outcome's share of assessment by its share of teaching showed all outcomes within a 0.85-1.15 alignment band
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r1` · `q2`
+> **Evidence** · 1 study · design `r1` · `q1`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

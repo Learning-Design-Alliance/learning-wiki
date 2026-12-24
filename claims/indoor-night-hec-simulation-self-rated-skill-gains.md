@@ -23,7 +23,7 @@ sources:
 # Trainees' self-rated non-technical skills and textbook knowledge for nighttime HEC missions improved after indoor simulation training
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r2` · `q2`
+> **Evidence** · 1 study · design `r2` · `q1`
 > **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

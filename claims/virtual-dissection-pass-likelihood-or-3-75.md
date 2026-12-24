@@ -23,7 +23,7 @@ sources:
 # In a small trial, second-year medical students who used virtual dissection before gross dissection did not score significantly higher on the post-dissection test than those who used textbooks
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q2` · `i2` medium
+> **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

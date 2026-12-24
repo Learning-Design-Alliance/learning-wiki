@@ -23,7 +23,7 @@ sources:
 # Two earlier, smaller trials of a learner response strategy (QfL) reported positive effects on maths and grammar, but a later 97-school trial of a learner response system found none on maths or reading
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r3` · `q2` · `i2` medium
+> **Evidence** · 1 study · causal `r3` · `q2` · `i1` small
 > **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

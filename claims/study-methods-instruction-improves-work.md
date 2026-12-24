@@ -23,7 +23,7 @@ sources:
 # A 1922 conference report says school children’s work improved after instruction in how to study, and advises tying that instruction to current classroom tasks
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r?` · `q2`
+> **Evidence** · 1 study · causal `r?` · `q1`
 > **Currency** · newest study 1922 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

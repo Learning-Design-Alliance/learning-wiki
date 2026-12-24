@@ -24,7 +24,7 @@ sources:
 # Criterion- and Norm-Referenced Testing
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 44 claims (12 for, 29 mixed, 3 against) · 30 studies (10 theoretical, 8 associational, 5 design, 4 causal, 2 review, 1 quant-synthesis), `q1`–`q3` · 1 of 30 report an effect size · 44 claims rest on one study
+> **Evidence** · 42 claims (10 for, 29 mixed, 3 against) · 29 studies (10 theoretical, 8 associational, 5 design, 4 causal, 1 quant-synthesis, 1 review), `q1`–`q4` · 2 of 29 report an effect size · 42 claims rest on one study
 
 ## Conditional relationship
 

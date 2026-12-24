@@ -23,7 +23,7 @@ sources:
 # Immediate advantages of a hands-on session in self-reported knowledge of cognition and AI engagement were no longer significant after five weeks
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3`
+> **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

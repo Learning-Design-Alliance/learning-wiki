@@ -23,7 +23,7 @@ sources:
 # Adding social determinants of health to CBL made no significant difference to theoretical knowledge, physical examination or diagnostic analysis versus CBL alone
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3`
+> **Evidence** · 1 study · causal `r2` · `q3` · `i0` negligible
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

@@ -23,7 +23,7 @@ sources:
 # Dyads completing a semiempty concept map use more historical concepts in their talk, and a larger share of metahistorical ones, than dyads writing a summary
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q2`
+> **Evidence** · 1 study · causal `r1` · `q3`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 > **Design limits** · Lucero 2024: groups were assigned but students were analysed as independent (read from the study by two models, 2026-10-25)
 

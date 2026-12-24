@@ -13,7 +13,7 @@ generated:
 # Tiered Activities
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 16 claims (9 for, 7 mixed) · 15 studies (6 causal, 3 quant-synthesis, 2 review, 2 qualitative, 2 design), `q1`–`q4` · 1 of 15 report an effect size · 15 claims rest on one study
+> **Evidence** · 15 claims (9 for, 6 mixed) · 14 studies (5 causal, 3 quant-synthesis, 2 review, 2 qualitative, 2 design), `q1`–`q4` · 1 of 14 report an effect size · 14 claims rest on one study
 
 ## Description
 

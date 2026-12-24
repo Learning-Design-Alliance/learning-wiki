@@ -17,7 +17,7 @@ sources:
 # Pose open design questions for online practical learning: affordability/accessibility, persistence, and multi-user online laboratories
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 2 studies (1 review, 1 theoretical), `q1` · 0 of 2 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 2 studies (1 review, 1 theoretical), `q1` · 0 of 2 report an effect size · 1 claim rests on one study
 
 ## Description
 The editorial closes with forward-looking questions for expanding the literature on practical learning in online spaces. It asks how to review "the affordability and accessibility of CoSIL designs", how to "design for persistence as this is key when experimenting towards a prediction", and whether multi-user online laboratory solutions using group learning through co-operation cycles can be considered. These questions guide future research and practice rather than reporting findings.

@@ -23,7 +23,7 @@ sources:
 # Kolb's experiential learning cycle offers a framework for structuring bedside teaching, but its direct use there still needs empirical testing
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · theoretical `r2` · `q2`
+> **Evidence** · 1 study · theoretical `r2` · `q1`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

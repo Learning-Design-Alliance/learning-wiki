@@ -13,7 +13,7 @@ generated:
 # Persuasive Systems Design (PSD) model
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 5 claims (4 for, 1 mixed) · 1 study (1 review), `q2` · 1 of 1 report an effect size · 5 claims rest on one study
+> **Evidence** · 4 claims (3 for, 1 mixed) · 1 study (1 review), `q2` · 1 of 1 report an effect size · 4 claims rest on one study
 
 ## Description
 A framework developed by Oinas-Kukkonen and Harjumaa for analyzing persuasion contexts and organizing persuasive system principles into primary task support, dialogue support, system credibility, and social support.

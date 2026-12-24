@@ -31,7 +31,7 @@ sources:
 # Students reported that LLM-generated analogies helped them understand recursion and that personally and culturally relevant analogies were easier to remember
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · qualitative `r2`–`r3` · `q1`–`q2`
+> **Evidence** · 1 study (2 entries) · qualitative `r2`–`r3` · `q1`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

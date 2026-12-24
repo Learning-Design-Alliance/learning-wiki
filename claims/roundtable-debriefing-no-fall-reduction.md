@@ -23,7 +23,7 @@ sources:
 # Roundtable debriefing in an emergency department was not followed by a statistically significant reduction in patient falls
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · review `r2` · `q2`
+> **Evidence** · 1 study · review `r2` · `q1`
 > **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

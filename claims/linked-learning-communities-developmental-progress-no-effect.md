@@ -31,7 +31,7 @@ sources:
 # Linked learning communities show no overall effect on progress in developmental education, with a statistically significant but non-substantive gender interaction at Houston
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r3` · `q3`
+> **Evidence** · 1 study (2 entries) · causal `r3` · `q3` · `i0` negligible
 > **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
 > **Design limits** · What Works Clearinghouse 2014 (2): the intervention came bundled with another change (read from the study by two models, 2026-10-25)
 

@@ -23,7 +23,7 @@ sources:
 # Second-year nursing students taught with blended learning combined with a flipped classroom design achieved significantly higher course grades than students taught by traditional teacher-centred learning
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q3` · `i1` small
+> **Evidence** · 1 study · causal `r1` · `q2` · `i2` medium
 > **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
 > **Design limits** · Halasa S  2020: groups were assigned but students were analysed as independent (read from the study by two models, 2026-11-08)
 

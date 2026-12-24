@@ -23,7 +23,7 @@ sources:
 # Undergraduate mentors rated their leadership (d = 1.0) and communication (d = 1.3) skills higher after PSC II than before it, in one uncontrolled survey
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r2` · `q2` · `i3` large
+> **Evidence** · 1 study · design `r2` · `q1` · `i3` large
 > **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

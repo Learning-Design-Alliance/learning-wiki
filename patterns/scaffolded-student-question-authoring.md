@@ -14,7 +14,7 @@ grain_size: course
 # Scaffolded Student Question Authoring
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 23 claims (11 for, 8 mixed, 4 against) · 13 studies (4 causal, 4 design, 3 associational, 1 review, 1 qualitative), `q2`–`q3` · 1 of 13 report an effect size · 23 claims rest on one study
+> **Evidence** · 23 claims (11 for, 8 mixed, 4 against) · 13 studies (4 causal, 4 design, 3 associational, 1 review, 1 qualitative), `q1`–`q3` · 1 of 13 report an effect size · 23 claims rest on one study
 
 ## Description and scope
 

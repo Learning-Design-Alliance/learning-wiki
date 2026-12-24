@@ -31,7 +31,7 @@ sources:
 # Learners in a behavioural medicine MOOC valued trying different responses with a virtual patient, seeing the results, and being told why some choices were poor
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · qualitative `r2` · `q2`
+> **Evidence** · 1 study (2 entries) · qualitative `r2` · `q1`
 > **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

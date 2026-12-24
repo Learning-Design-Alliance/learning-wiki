@@ -13,7 +13,7 @@ generated:
 # MEL-TS: a translingual set of mental effort and mental load self-rating items in six languages
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 6 claims (6 for) · 2 studies (1 associational, 1 qualitative), `q2` · 1 of 2 report an effect size · 6 claims rest on one study
+> **Evidence** · 6 claims (6 for) · 2 studies (1 associational, 1 qualitative), `q2` · 2 of 2 report an effect size · 6 claims rest on one study
 
 ## Description
 A multilingual self-report instrument developed by Tino Endres et al. for assessing learners' perceived mental effort and mental load during self-regulated learning.

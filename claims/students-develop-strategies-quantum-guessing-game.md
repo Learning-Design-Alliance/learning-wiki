@@ -32,7 +32,7 @@ sources:
 # In informal classroom observations, students playing the quantum guessing game moved to more sophisticated measurement and guessing strategies after a couple of rounds
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · design `r2` · `q2`
+> **Evidence** · 1 study (2 entries) · design `r2` · `q1`
 > **Currency** · newest study 2018 · checked against its sources 2026-12-05 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims

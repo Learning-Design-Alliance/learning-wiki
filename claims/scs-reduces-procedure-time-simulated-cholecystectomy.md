@@ -23,7 +23,7 @@ sources:
 # Surgical trainees given cognitive simulation training cut their time on a simulated gallbladder removal more than untrained trainees (–15.98 versus –1.14 min; P = 0.024; n = 14)
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q2` · `i0` negligible
+> **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

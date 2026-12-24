@@ -17,7 +17,7 @@ sources:
 # Use the SEE-SAY-SIGN method to teach sight words: simultaneously see the word card, say the word, and sign it
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The article's ASL treatment procedure has the intern explain that the sign makes a "picture in your mind" of the word's meaning, help the child make a personal connection, then use the SEE-SAY-SIGN method: the child simultaneously sees the word card, says the word, and signs it, first with the intern and then independently. The child then uses the word in a sentence and locates, reads, and signs it in context in a shared book. Sessions lasted about 10 minutes weekly for five weeks, one word per week.

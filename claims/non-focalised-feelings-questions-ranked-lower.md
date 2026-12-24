@@ -23,7 +23,7 @@ sources:
 # Test-takers rated an embedded question about feelings, shown at the end of the video, less helpful than two questions synchronized with the relevant scene
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q2` · `i3` large
+> **Evidence** · 1 study · causal `r2` · `q1` · `i2` medium
 > **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

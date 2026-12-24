@@ -23,7 +23,7 @@ sources:
 # Discussion forum questions posted by online learners rose steadily across the five days and were all answered by mentors
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q2`
+> **Evidence** · 1 study · causal `r1` · `q1`
 > **Currency** · newest study 2013 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

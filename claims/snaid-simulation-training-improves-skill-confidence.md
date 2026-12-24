@@ -39,7 +39,7 @@ sources:
 # Military personnel's self-rated skill, confidence and comfort with the Snaid® extrication device rose from pre-test to post-test after simulation-based training, in one uncontrolled pre-post study
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (3 entries) · causal `r1` · `q2`
+> **Evidence** · 1 study (3 entries) · causal `r1` · `q1`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 > **Design limits** · Segura-Fornieles 2026: the intervention came bundled with another change · Segura-Fornieles 2026 (2): the intervention came bundled with another change · Segura-Fornieles 2026 (3): the intervention came bundled with another change (read from the study by two models, 2026-11-04)
 

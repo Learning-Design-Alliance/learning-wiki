@@ -24,7 +24,7 @@ sources:
 # Higher adherence and lower discipline problems during delivery were associated with more positive changes in utility value
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r3` · `q3`
+> **Evidence** · 1 study · causal `r3` · `q2`
 > **Currency** · newest study 2021 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 > **Design limits** · Gaspard 2021: no comparison group (read from the study by two models, 2026-10-25)
 

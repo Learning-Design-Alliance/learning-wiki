@@ -23,7 +23,7 @@ sources:
 # Children in two classrooms given an inquiry-based science programme gained more in informative explorations of specific variables than children in two control classrooms
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q2` · `i2` medium
+> **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 > **Design limits** · Dejonckheere 2016: groups were assigned but students were analysed as independent (read from the study by two models, 2026-11-04)
 

@@ -17,7 +17,7 @@ sources:
 # Recommendations for adopting instructional programmes in Saudi kindergartens
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The study closes with recommendations for schools, teachers, practitioners, and the Ministry of Education. Developers should build Arabic instructional programmes for tablets, mobile devices and desktops; schools should involve parents via training and awareness sessions; teachers must be properly trained to independently use and troubleshoot the programmes; and schools must provide infrastructure so every child can be instructed using instructional programmes within the school building.

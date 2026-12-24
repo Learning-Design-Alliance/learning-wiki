@@ -14,7 +14,7 @@ grain_size: lesson
 # Analog Enactment Game
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 26 claims (16 for, 10 mixed) · 19 studies (13 design, 3 causal, 2 qualitative, 1 review), `q1`–`q2` · 0 of 19 report an effect size · 26 claims rest on one study
+> **Evidence** · 24 claims (15 for, 9 mixed) · 19 studies (12 design, 4 causal, 2 qualitative, 1 review), `q1`–`q2` · 0 of 19 report an effect size · 24 claims rest on one study
 
 ## Description and scope
 

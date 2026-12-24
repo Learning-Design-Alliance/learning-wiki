@@ -13,7 +13,7 @@ generated:
 # Mixture Achievement Test (MAT)
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 A 17-item multiple-choice chemistry achievement test developed by Kingir (2013) to assess ninth-grade students' understanding of mixtures, including classification, solutions, solubility, and separation.

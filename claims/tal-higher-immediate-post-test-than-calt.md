@@ -23,7 +23,7 @@ sources:
 # Eighth graders who learned from a textbook scored higher on an immediate knowledge test than those who learned from a hypertext with the same teacher-led review, but not six weeks later
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3`
+> **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

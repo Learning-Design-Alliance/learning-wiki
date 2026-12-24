@@ -42,7 +42,7 @@ A revised group project approach optimized for remote delivery: every student fi
 
 ## Claims
 
-- [Students in a remote introductory physics lab reported learning from home experiment kits in ways simulations or supplied data would not allow, and the instructors judged that the kits met most course learning goals](../claims/home-experiment-kits-met-critical-learning-goals.md) [+M]
+- [Students in a remote introductory physics lab reported learning from home experiment kits in ways simulations or supplied data would not allow, and the instructors judged that the kits met most course learning goals](../claims/home-experiment-kits-met-critical-learning-goals.md) [+W]
 - [Requiring each student to individually perform all kit experiments and an individual extension eliminated freeloaders, by students' overwhelming agreement (SU35)](../claims/individual-kit-experiments-eliminated-freeloaders.md) [+M]
 - [Free-response survey responses: 14 of 23 students reported improved troubleshooting of experimental setups and 9 reported enjoyment of the hands-on experience](../claims/kit-free-response-benefits-troubleshooting-enjoyment.md) [+W]
 - [Student engagement and satisfaction were maintained in the remote kit-based labs: no tuning out was observed and a majority felt the remote labs were equal to in-person labs](../claims/remote-kit-labs-engagement-and-satisfaction-maintained.md) [+M]

@@ -17,7 +17,7 @@ sources:
 # Introduce the college's own scientific research achievements into undergraduate experimental teaching as student-led projects
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The RFPETM converts faculty research results into a teaching project library of 10 four-hour pharmacology experiments, "closely followed the latest scientific frontiers and research achievements, and added scientific research elements to experimental teaching." Students search literature, design routes and plans, and complete feasibility analysis with teacher review before implementation. The article reports this research-feedback approach improved course scores and student evaluations.

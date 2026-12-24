@@ -24,7 +24,7 @@ sources:
 # Students valued the curriculum specificity of PeerWise questions and faculty review, but expressed concerns about student-authored question quality
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r2` · `q2`
+> **Evidence** · 1 study · associational `r2` · `q1`
 > **Currency** · newest study 2018 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

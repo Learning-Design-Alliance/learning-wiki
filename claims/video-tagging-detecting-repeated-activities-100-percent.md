@@ -31,7 +31,7 @@ sources:
 # In a survey of 12 trainees, tagging one's own procedure video was rated most helpful for noticing repeated steps, and the feedback report drew some 'not so helpful' ratings for every purpose
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · design `r2` · `q2`
+> **Evidence** · 1 study (2 entries) · design `r2` · `q1`
 > **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

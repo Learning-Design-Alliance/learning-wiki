@@ -23,7 +23,7 @@ sources:
 # Trainees completed basic laparoscopic exercises faster and with shorter instrument paths after short virtual reality simulation training, in a pre-post study without an untrained comparison group
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q3`
+> **Evidence** · 1 study · causal `r1` · `q1`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

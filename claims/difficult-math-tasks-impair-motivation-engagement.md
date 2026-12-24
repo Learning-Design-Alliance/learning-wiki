@@ -23,7 +23,7 @@ sources:
 # Difficult math exercises impair elementary children's motivational, cognitive and affective task experiences relative to easier exercises
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r3` · `q3` · `i3` large
+> **Evidence** · 1 study · causal `r3` · `q3` · `i2` medium
 > **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

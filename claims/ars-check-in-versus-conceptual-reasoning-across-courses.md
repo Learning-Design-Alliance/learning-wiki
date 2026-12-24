@@ -31,7 +31,7 @@ sources:
 # In the biology course ARS questions were intended mainly to check in and elicit immediate recall, while the engineering course used ARS questions to prompt conceptual and quantitative reasoning on new scenarios
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · qualitative `r2` · `q2`
+> **Evidence** · 1 study (2 entries) · qualitative `r2` · `q1`
 > **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

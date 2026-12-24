@@ -32,7 +32,7 @@ sources:
 # Most final-year medical students who used eCREST said it helped them learn clinical reasoning, and more agreed in the cohort where it was integrated into a module and offered before final exams
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
+> **Evidence** · 1 study (2 entries) · causal `r2` · `q2`
 > **Currency** · newest study 2020 · checked against its sources 2026-12-22 (automated, 2 of 2 entries) · not reviewed by a person
 > **Design limits** · Plackett R 2020: no comparison group · Plackett R 2020 (2): the intervention came bundled with another change (read from the study by two models, 2026-11-08)
 

@@ -23,7 +23,7 @@ sources:
 # Students said a post-visit lesson helped them reflect on what they collected at a museum, but one lesson was too short to work through all the items
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r3` · `q2`
+> **Evidence** · 1 study · design `r3` · `q1`
 > **Currency** · newest study 2009 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

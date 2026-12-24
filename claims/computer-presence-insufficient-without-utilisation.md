@@ -23,7 +23,7 @@ sources:
 # Cape Town schools with several years of access to computer labs did not get significantly better final mathematics results than schools with about one year, and the authors suspect the computers were seldom used
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q1`
+> **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

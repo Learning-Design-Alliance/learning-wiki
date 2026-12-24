@@ -23,7 +23,7 @@ sources:
 # Simultaneous presentation slightly improved test performance after interleaved study of low-similarity categories compared with successive presentation (p = .05)
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
+> **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium
 > **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

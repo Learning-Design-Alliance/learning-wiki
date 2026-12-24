@@ -23,7 +23,7 @@ sources:
 # College students with intellectual and developmental disabilities who had spell check and editing tools but no explicit editing instruction corrected no more errors at posttest than at pretest
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q2`
+> **Evidence** · 1 study · causal `r2` · `q1`
 > **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

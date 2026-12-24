@@ -23,7 +23,7 @@ sources:
 # UC performance scores showed no significant difference between the simulation posttest and clinical transfer test on real patients, measured within one group
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q3`
+> **Evidence** · 1 study · causal `r1` · `q1`
 > **Currency** · newest study 2013 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

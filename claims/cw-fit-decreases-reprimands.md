@@ -23,7 +23,7 @@ sources:
 # CW-FIT significantly decreases teacher reprimands
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q4`
+> **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

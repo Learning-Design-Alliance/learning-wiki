@@ -14,7 +14,7 @@ grain_size: unit
 # Gamified Team Competition
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 27 claims (17 for, 9 mixed, 1 against) · 21 studies (12 causal, 3 review, 3 design, 2 associational, 1 qualitative), `q1`–`q3` · 2 of 21 report an effect size · 27 claims rest on one study
+> **Evidence** · 25 claims (16 for, 8 mixed, 1 against) · 20 studies (11 causal, 3 review, 3 design, 2 associational, 1 qualitative), `q1`–`q3` · 1 of 20 report an effect size · 25 claims rest on one study
 
 ## Description and scope
 

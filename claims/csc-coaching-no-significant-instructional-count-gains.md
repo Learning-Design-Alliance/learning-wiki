@@ -23,7 +23,7 @@ sources:
 # Teachers' use of instructional strategies, counted by observers, did not change significantly after brief CSC coaching
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q2`
+> **Evidence** · 1 study · causal `r1` · `q1` · `i1` small
 > **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

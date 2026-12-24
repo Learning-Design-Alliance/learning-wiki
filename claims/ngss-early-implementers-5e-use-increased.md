@@ -23,7 +23,7 @@ sources:
 # Teachers' reported weekly use of the 5E instructional model for lesson planning rose from 13 percent in 2014-15 to 42 percent in 2016-17 among participants in the California NGSS Early Implementers Initiative
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r1` · `q2`
+> **Evidence** · 1 study · associational `r1` · `q1`
 > **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

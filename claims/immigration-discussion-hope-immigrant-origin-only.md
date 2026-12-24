@@ -23,7 +23,7 @@ sources:
 # More frequent immigration discussion predicts increased hope for immigrant-origin GSA members but not non-immigrant-origin members
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r2` · `q3`
+> **Evidence** · 1 study · associational `r2` · `q2`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

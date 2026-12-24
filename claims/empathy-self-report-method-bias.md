@@ -23,7 +23,7 @@ sources:
 # Self-report empathy measures predominate and may inflate associations via common method bias and self-serving bias
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · review `r3` · `q2`
+> **Evidence** · 1 study · review `r3` · `q3`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

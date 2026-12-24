@@ -13,7 +13,7 @@ generated:
 # The Meta-Attention Knowledge Questionnaire (MAKQ)
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 6 claims (6 for) · 1 study (1 design), `q2` · 1 of 1 report an effect size · 6 claims rest on one study
+> **Evidence** · 5 claims (5 for) · 1 study (1 design), `q2` · 1 of 1 report an effect size · 5 claims rest on one study
 
 ## Description
 A self-report and open-ended questionnaire developed by Mulvihill et al. to measure early adolescents' self-perceived attentional control and declarative attention-regulation strategy knowledge.

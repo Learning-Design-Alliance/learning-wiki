@@ -17,7 +17,7 @@ sources:
 # Pair-work 90-minute classroom session emphasizing teamwork, safe practice, and error discussion
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 A concrete classroom implementation format: students work in pairs to measure and analyze data within a 90-minute session, plotting absorbance versus concentration and discussing where linear behavior begins to deviate. The article notes the activity 'emphasized teamwork, safe laboratory practice, and critical discussion of measurement errors.'

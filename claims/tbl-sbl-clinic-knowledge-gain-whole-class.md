@@ -23,7 +23,7 @@ sources:
 # Final-year SLP students scored higher on a six-item infant feeding observation quiz when they retook it in teams in class than when they first took it individually (n = 40, one group)
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q2` · `i3` large
+> **Evidence** · 1 study · causal `r1` · `q1` · `i3` large
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 > **Design limits** · Kwan Connie Ching-Yin 2025: groups were assigned but students were analysed as independent (read from the study by two models, 2026-11-06)
 

@@ -32,7 +32,7 @@ sources:
 # Intervention students used more correctly spelled forms of instructed words in extended writing, with no significant condition effect on measures of general vocabulary or writing fluency
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
+> **Evidence** · 1 study (2 entries) · causal `r2` · `q2`
 > **Currency** · newest study 2014 · checked against its sources 2026-12-22 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims

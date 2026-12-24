@@ -17,7 +17,7 @@ sources:
 # Seven-step music lesson planning model incorporating a 10-minute DI component
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The researchers present a seven-step set of lesson planning principles for class music lessons in lower secondary school, based upon a generic teaching model created by Hattie (2009). The model includes a lesson 'hook', clear learning intentions, the 10-minute scripted DI program, review and clarification, contextualisation activities, and student reflection. The 10-minute DI allotment at the start of each lesson is described as 'central to the effectiveness of the lesson.'

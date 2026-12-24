@@ -14,7 +14,7 @@ grain_size: course
 # Integrated Spiral Curriculum
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 30 claims (11 for, 12 mixed, 7 against) · 27 studies (8 causal, 7 design, 6 associational, 5 qualitative, 1 review), `q1`–`q3` · 3 of 27 report an effect size · 30 claims rest on one study
+> **Evidence** · 29 claims (10 for, 12 mixed, 7 against) · 27 studies (8 causal, 7 design, 6 associational, 5 qualitative, 1 review), `q1`–`q3` · 3 of 27 report an effect size · 29 claims rest on one study
 
 ## Description and scope
 

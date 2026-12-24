@@ -13,7 +13,7 @@ generated:
 # GERQN (General Equation-based Reasoning inventory of QuaNtity)
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 GERQN is a 17-item algebra-based physics quantitative-literacy inventory developed by Charlotte Zimmerman and colleagues for students in introductory algebra-based physics courses.
@@ -24,7 +24,7 @@ GERQN is a 17-item algebra-based physics quantitative-literacy inventory develop
 
 ### Claims
 - [The GERQN v3.0, a test of quantitative reasoning in algebra-based physics, has internal consistency near the recommended 0.7 (Cronbach's alpha 0.67 to 0.73)](../claims/gerqn-single-factor-validation-statistics.md) [+M]
-- [All five physics instructors interviewed to validate the GERQN, a test of quantitative reasoning in algebra-based physics, said its items represent learning outcomes they want](../claims/gerqn-expert-validation-alignment.md) [+M]
+- [All five physics instructors interviewed to validate the GERQN, a test of quantitative reasoning in algebra-based physics, said its items represent learning outcomes they want](../claims/gerqn-expert-validation-alignment.md) [+W]
 
 ## Related Products and Programmes
 -

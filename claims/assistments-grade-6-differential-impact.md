@@ -24,7 +24,7 @@ sources:
 # With ASSISTments, 6th graders scored slightly higher than matched comparison students (effect size 0.07), while 7th and 8th graders showed no significant difference
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q2` · `i1` small
+> **Evidence** · 1 study · causal `r2` · `q2` · `i0` negligible
 > **Currency** · newest study 2025 · checked against its sources 2026-10-20 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

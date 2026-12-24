@@ -31,7 +31,7 @@ sources:
 # Quantitative-reasoning scores rose significantly in a course section using performance tasks and rubric practice and not in a comparison section, but the difference in gains was not significant
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r1` · `q3` · `i2` medium
+> **Evidence** · 1 study (2 entries) · causal `r1` · `q2` · `i2` medium
 > **Currency** · newest study 2013 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

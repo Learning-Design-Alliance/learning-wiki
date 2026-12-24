@@ -31,7 +31,7 @@ sources:
 # Mentoring and Coaching
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 104 claims (62 for, 35 mixed, 7 against) · 79 studies (25 causal, 17 review, 12 associational, 11 qualitative, 7 design, 5 quant-synthesis, 2 theoretical), `q1`–`q4` · 7 of 79 report an effect size · 98 claims rest on one study
+> **Evidence** · 102 claims (61 for, 35 mixed, 6 against) · 77 studies (24 causal, 17 review, 12 associational, 11 qualitative, 6 design, 5 quant-synthesis, 2 theoretical), `q1`–`q4` · 7 of 77 report an effect size · 96 claims rest on one study
 
 ## Conditional relationship
 

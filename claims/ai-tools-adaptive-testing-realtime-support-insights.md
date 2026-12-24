@@ -23,7 +23,7 @@ sources:
 # The authors of a theoretical paper argue that AI-enhanced assessment tools can support adaptive testing, real-time learner support and data-driven insights in computer science education
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · theoretical `r?` · `q2`
+> **Evidence** · 1 study · theoretical `r?` · `q1`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

@@ -17,7 +17,7 @@ sources:
 # Deliver interventionist dynamic assessment mediation as written hint forms graduated from the most implicit to the most explicit hint
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (4 for) · 2 studies (2 causal), `q2` · 1 of 2 report an effect size · 4 claims rest on one study
+> **Evidence** · 3 claims (3 for) · 2 studies (2 causal), `q2` · 1 of 2 report an effect size · 3 claims rest on one study
 
 ## Description
 In this study's interventionist DA, the mediator gave every learner the same hints per item, ordered "from the most implicit to the most direct and explicit" to adjust to learners' ZPDs. Because proficiency and working speed varied, hints were delivered as "written mediation forms" with three hints (A, B, and C) under each test item; learners wrote their names and checked which hints they had used, revealing which hints were useful to each participant.

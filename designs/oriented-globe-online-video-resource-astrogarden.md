@@ -17,7 +17,7 @@ sources:
 # Oriented globe with gnomons and a narrated video as an online resource for discovering time zones and seasons
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The oriented globe, also called self-centered or day-night globe, simulates Earth's orientation in space; any globe becomes oriented when its rotation axis is parallel to the Earth's and the local city sits at its highest point. The Roma Tre team turned the AstroGarden visit into a YouTube video with "detailed, step-by-step instructions" so teachers can replicate the activities autonomously.
@@ -42,7 +42,7 @@ The oriented globe, also called self-centered or day-night globe, simulates Eart
 - relating shadows to the position of the Sun
 
 ### Claims
-- [General Public Astronomy Misconceptions Kahoot 2020](../claims/general-public-astronomy-misconceptions-kahoot-2020.md) [+M]
+- [General Public Astronomy Misconceptions Kahoot 2020](../claims/general-public-astronomy-misconceptions-kahoot-2020.md) [+W]
 
 ## Related Designs
 

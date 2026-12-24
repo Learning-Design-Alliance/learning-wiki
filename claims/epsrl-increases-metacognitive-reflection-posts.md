@@ -31,7 +31,7 @@ sources:
 # Students who use the ePSRL Management System post more scaffold reflections and self-reflections per month than non-users
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r2` · `q2` · `i1`–`i2`
+> **Evidence** · 1 study (2 entries) · causal `r2` · `q3` · `i1`–`i2`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

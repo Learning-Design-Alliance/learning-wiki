@@ -12,7 +12,7 @@ generated:
 # Drawing for Early Writing and Reading Development
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (2 for, 1 mixed) · 11 studies (6 causal, 3 quant-synthesis, 2 review), `q2`–`q3` · 2 of 11 report an effect size
+> **Evidence** · 3 claims (2 for, 1 mixed) · 11 studies (6 causal, 3 quant-synthesis, 2 review), `q2`–`q3` · 3 of 11 report an effect size
 
 ## Description
 Drawing serves as a "picture writing" pre-writing activity in which young children express ideas through illustration before attempting conventional text. Children draw a picture, talk about it, "write" about it to the best of their ability, and then "read" what they have written, with the instructor modeling correct writing underneath. This sequence helps children understand that pictures represent ideas that can be turned into words, connecting writing and reading before formal decoding and encoding are established.

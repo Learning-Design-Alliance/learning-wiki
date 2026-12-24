@@ -24,7 +24,7 @@ sources:
 # In 18 simulated lumbar punctures, an error-focused checklist identified incompetent performances with high accuracy (AUC 0.85), and two or more serious errors marked incompetence with no false positives
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r2` · `q3`
+> **Evidence** · 1 study · design `r2` · `q1`
 > **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2018**: tool and model accuracy changes quickly
 
 ## Subclaims

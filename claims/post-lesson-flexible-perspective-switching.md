@@ -32,7 +32,7 @@ sources:
 # After a lesson series, two sixth graders still compared negative integers in more than one way: one separated number-line order from absolute-value reasoning about debts, while the other changed her answer twice
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · qualitative `r2` · `q2`
+> **Evidence** · 1 study (2 entries) · qualitative `r2` · `q1`
 > **Currency** · newest study 2017 · checked against its sources 2026-12-05 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims

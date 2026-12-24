@@ -13,7 +13,7 @@ generated:
 # HUSP (Haptic Ultrasound Probe) simulator
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 4 claims (4 for) · 2 studies (1 causal, 1 qualitative), `q2` · 0 of 2 report an effect size · 4 claims rest on one study
+> **Evidence** · 4 claims (4 for) · 2 studies (1 causal, 1 qualitative), `q2`–`q3` · 0 of 2 report an effect size · 4 claims rest on one study
 
 ## Description
 A medical-training simulator developed by Sánchez-Poveda and colleagues that combines a sensor-equipped ultrasound-probe replica with desktop software to train ultrasound image identification, probe handling, and anatomical spatial orientation.

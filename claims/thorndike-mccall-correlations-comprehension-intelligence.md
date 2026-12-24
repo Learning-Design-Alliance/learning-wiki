@@ -25,7 +25,7 @@ sources:
 # The Thorndike-McCall correlates about 0.50 with other single comprehension tests and 0.69 with a composite of group intelligence tests
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r2` · `q3` · `i3` large
+> **Evidence** · 1 study · associational `r2` · `q1` · `i3` large
 > **Currency** · newest study 1921 · checked against its sources 2026-10-24 (automated, 1 of 1 entry) · not reviewed by a person · **overdue for a recheck since 1924**: tool and model accuracy changes quickly
 
 ## Subclaims

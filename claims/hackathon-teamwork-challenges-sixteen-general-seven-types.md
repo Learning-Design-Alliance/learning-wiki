@@ -24,7 +24,7 @@ sources:
 # Teams in one two-day hackathon faced cognitive, motivational, emotional, behavioral and external challenges that hampered teamwork
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · qualitative `r1` · `q2`
+> **Evidence** · 1 study · qualitative `r1` · `q1`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person · recheck by 2027: baselines and conditions change
 
 ## Subclaims

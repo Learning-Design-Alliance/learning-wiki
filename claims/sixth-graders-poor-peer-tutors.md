@@ -23,7 +23,7 @@ sources:
 # Sixth graders acting as peer tutors tended to take over problems and provide inaccurate feedback rather than help their tutee
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r1` · `q2`
+> **Evidence** · 1 study · design `r1` · `q1`
 > **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

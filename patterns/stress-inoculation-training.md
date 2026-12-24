@@ -14,7 +14,7 @@ grain_size: course
 # Stress Inoculation Training
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 27 claims (6 for, 16 mixed, 5 against) · 20 studies (13 causal, 3 qualitative, 2 associational, 1 review, 1 design), `q1`–`q3` · 5 of 20 report an effect size · 26 claims rest on one study
+> **Evidence** · 26 claims (5 for, 17 mixed, 4 against) · 19 studies (12 causal, 3 qualitative, 2 associational, 1 review, 1 design), `q1`–`q3` · 4 of 19 report an effect size · 25 claims rest on one study
 
 ## Description and scope
 

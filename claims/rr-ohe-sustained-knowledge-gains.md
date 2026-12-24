@@ -31,7 +31,7 @@ sources:
 # After monthly reinforced oral health education, the same pupils scored much higher on oral health knowledge than after a single session, though part of the gain had faded a year later
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
+> **Evidence** · 1 study (2 entries) · causal `r2` · `q1`
 > **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

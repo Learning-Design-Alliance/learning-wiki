@@ -23,7 +23,7 @@ sources:
 # Students who use the ePSRL Management System meet the course completion deadline at a significantly higher rate than non-users
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q2`
+> **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

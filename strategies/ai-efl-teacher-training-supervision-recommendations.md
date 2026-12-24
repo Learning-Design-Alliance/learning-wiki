@@ -17,7 +17,7 @@ sources:
 # Recommendations for the AI-EFL field: teacher training on digital literacy, investigation of learner obstacles, and management and supervision of AI integration
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 qualitative), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 qualitative), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The article's implications and recommendations for EFL educators, administrators and researchers: run technology-related teacher training programmes to raise teachers' digital literacy and reduce resistance and anxiety toward AI integration; investigate the challenges EFL learners face when using AI to assist study; and manage and supervise AI integration in EFL learning. With "technology acceptance" among the most frequent recent keywords, practitioners should "seek for applicable guidelines for effective supervision" while avoiding potential harms.

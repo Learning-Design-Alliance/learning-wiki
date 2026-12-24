@@ -24,7 +24,7 @@ sources:
 # No significant interaction between learning model and learning interest: the PBL group's mean was higher than the Direct Instruction group's at every interest level
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3`
+> **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2019 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

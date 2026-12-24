@@ -23,7 +23,7 @@ sources:
 # Most of 36 surveyed learners of Spanish had no preference between audio and video for classroom listening practice; those who did chose video more often (31%) than audio (11%)
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r1` · `q2`
+> **Evidence** · 1 study · associational `r1` · `q1`
 > **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

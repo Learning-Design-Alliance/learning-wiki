@@ -17,7 +17,7 @@ sources:
 # Sequence mirror simulation within a mastery learning curriculum to reinforce flexible decision-making after fixed ACLS skills are established
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (4 for, 1 mixed) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 5 claims rest on one study
+> **Evidence** · 4 claims (3 for, 1 mixed) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 4 claims rest on one study
 
 ## Description
 The authors recommend incorporating in situ mirror simulation into a broader mastery learning curriculum: it "initially introduces learners to assume team leadership, and later utilizes in situ mirror simulation to enhance and reinforce flexible decision-making capabilities." Because confidence gains concentrated in flexible, patient-tailored skills rather than fixed protocol skills, the strategy positions mirror simulation as a later-stage adjunct rather than a replacement for initial ACLS instruction.

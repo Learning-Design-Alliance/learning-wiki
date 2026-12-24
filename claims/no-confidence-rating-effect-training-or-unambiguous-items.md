@@ -31,7 +31,7 @@ sources:
 # Confidence ratings did not lower training accuracy or scores on unambiguous and trained items in category learning, but they did lower scores on ambiguous items that show rule learning
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r3` · `q3`
+> **Evidence** · 1 study (2 entries) · causal `r3` · `q4`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

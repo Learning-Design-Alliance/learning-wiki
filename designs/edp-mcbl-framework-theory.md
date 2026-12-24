@@ -38,7 +38,7 @@ The EDP-MGBL framework is an instructional framework that treats Minecraft Educa
 - Applying scientific knowledge through engineering design of energy systems
 
 ### Claims
-- [Six Stakeholder Identified Needs Edp Mcbl](../claims/six-stakeholder-identified-needs-edp-mcbl.md) [+M]
+- [Six Stakeholder Identified Needs Edp Mcbl](../claims/six-stakeholder-identified-needs-edp-mcbl.md) [+W]
 - [Edp Mcbl Group Time Interaction Science Attitudes](../claims/edp-mcbl-group-time-interaction-science-attitudes.md) [+M]
 
 ## Patterns Used

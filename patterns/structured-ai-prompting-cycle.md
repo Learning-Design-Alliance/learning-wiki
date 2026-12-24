@@ -14,7 +14,7 @@ grain_size: lesson
 # Structured AI Prompting Cycle
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 29 claims (15 for, 11 mixed, 3 against) · 23 studies (8 causal, 6 design, 3 theoretical, 2 review, 2 associational, 2 qualitative), `q1`–`q3` · 2 of 23 report an effect size · 27 claims rest on one study
+> **Evidence** · 29 claims (14 for, 12 mixed, 3 against) · 23 studies (8 causal, 6 design, 3 theoretical, 2 review, 2 associational, 2 qualitative), `q1`–`q3` · 1 of 23 report an effect size · 27 claims rest on one study
 
 ## Description and scope
 

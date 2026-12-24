@@ -23,7 +23,7 @@ sources:
 # Displaced students in receiving schools with high student-teacher trust and teacher personal attention showed larger reading and math gains than those in low-support schools
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r?` · `q3`
+> **Evidence** · 1 study · causal `r?` · `q2`
 > **Currency** · newest study 2009 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

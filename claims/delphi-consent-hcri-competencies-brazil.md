@@ -23,7 +23,7 @@ sources:
 # A four-round Delphi panel in Brazil agreed on infection prevention and control competencies for nurses: 4 core, 14 generic ones for every generalist nurse at graduation and 17 specific ones for infection-control specialists
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r2` · `q2`
+> **Evidence** · 1 study · associational `r2` · `q1`
 > **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

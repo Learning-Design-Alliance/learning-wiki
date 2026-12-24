@@ -31,7 +31,7 @@ sources:
 # Pre-test to post-test scores rose significantly on all three topics after pre-class assignments, in one single-group pre-post study
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r2` · `q2` · `i2` medium
+> **Evidence** · 1 study (2 entries) · causal `r2` · `q1` · `i2` medium
 > **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

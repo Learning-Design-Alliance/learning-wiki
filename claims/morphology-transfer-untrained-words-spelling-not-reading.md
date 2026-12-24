@@ -23,7 +23,7 @@ sources:
 # Morphology instruction shows a significant effect on spelling untrained words, but the effect on reading untrained words is not statistically reliable
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · quant-synthesis `r3` · `q3` · `i1` small
+> **Evidence** · 1 study · quant-synthesis `r3` · `q4` · `i2` medium
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

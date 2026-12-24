@@ -23,7 +23,7 @@ sources:
 # Underrepresented physics students were an estimated 83% more likely than their peers to be moved from a pass under 4-point grading to a fail under percent grading
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r2` · `q3`
+> **Evidence** · 1 study · associational `r2` · `q2`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

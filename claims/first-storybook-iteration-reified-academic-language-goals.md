@@ -23,7 +23,7 @@ sources:
 # Teachers persisted in treating academic English as the endpoint of science learning during the first Language Storybook iteration
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · qualitative `r2` · `q2`
+> **Evidence** · 1 study · qualitative `r2` · `q1`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

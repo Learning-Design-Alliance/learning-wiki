@@ -31,7 +31,7 @@ sources:
 # A class that read with video, narration and on-screen text gained in macrostructure comprehension after five weeks, while text-only and narrated-text classes did not gain significantly
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r2` · `q3` · `i3` large
+> **Evidence** · 1 study (2 entries) · causal `r2` · `q2` · `i3` large
 > **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 > **Design limits** · Lin 2016: groups were assigned but students were analysed as independent · Lin 2016 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-11-04)
 

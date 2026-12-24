@@ -17,7 +17,7 @@ sources:
 # Develop adaptive, instructor-steerable refinement policies that decide which rubric dimensions to iterate
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q1` · 1 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 The article's future-work recommendation is that systems move beyond fixed refinement settings toward policies that choose which feedback components to regenerate based on student needs and instructional intent, and extend deployment to more courses and domains with richer tools and content. The authors write that "futuresystemsshouldexplore adaptive, instructor-steerable refinement policies that decide which rubric dimensionstoiteratebasedonstudentneedsandinstructionalintent". This addresses the deployment constraint that latency limited refinement to a subset of criteria.

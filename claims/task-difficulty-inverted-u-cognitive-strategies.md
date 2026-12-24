@@ -23,7 +23,7 @@ sources:
 # Students' self-reported use of cognitive strategies has both a linear and a negative quadratic (inverted U) relation to perceived task difficulty, and the quadratic relation is statistically mediated by reported cognitive load
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r2` · `q3`
+> **Evidence** · 1 study · associational `r2` · `q2`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

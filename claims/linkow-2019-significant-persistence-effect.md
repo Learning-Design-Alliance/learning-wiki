@@ -23,7 +23,7 @@ sources:
 # In the Linkow et al. (2019) scale-up QED, coached students were significantly more likely than matched comparison students to enroll in a second year of college (82.6% versus 78.3%)
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q2`
+> **Evidence** · 1 study · causal `r2` · `q2` · `i0` negligible
 > **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

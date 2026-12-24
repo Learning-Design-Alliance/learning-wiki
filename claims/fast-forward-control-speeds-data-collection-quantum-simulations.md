@@ -8,7 +8,7 @@ generated:
   by: "process:wiki-ingest"
   at: 2026-11-17
 evidence_strength: weak
-newest_evidence: 2013
+newest_evidence: 2014
 sources:
   - id: antje-kohnle-2014
     resource: "https://doi.org/10.1119/perc.2013.pr.040"
@@ -32,7 +32,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · design `r3` · `q2`
-> **Currency** · newest study 2013 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Six Boulder students commented that data collection was too slow in the hidden variable simulation; after the fast-forward control was added, none of the St Andrews students' improvement suggestions mentioned data-collection speed. [→ Antje Kohnle 2014](#antje-kohnle-2014)

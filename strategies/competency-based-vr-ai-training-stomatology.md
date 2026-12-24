@@ -17,7 +17,7 @@ sources:
 # Prioritize competency-based training models integrating VR-based surgical practice and AI-assisted procedural assessments in dental education
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (1 for, 1 mixed) · 1 study (1 review), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (1 for, 1 mixed) · 1 study (1 review), `q3` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 The article recommends that educators translate bibliometric insights on virtual reality and artificial intelligence into practice by prioritizing "competency-based training models that integrate VR-based surgical practice and AI-assisted procedural assessments". It cites supporting studies such as Huang et al, where repeated VR training significantly enhanced students' implantology skills, and simulator work showing students practicing with an inferior alveolar nerve block simulator were more confident during first clinical injections.

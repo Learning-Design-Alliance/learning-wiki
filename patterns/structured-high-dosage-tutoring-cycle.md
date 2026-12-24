@@ -14,7 +14,7 @@ grain_size: lesson
 # Structured High-Dosage Tutoring Cycle
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 25 claims (9 for, 15 mixed, 1 against) · 20 studies (9 causal, 4 review, 3 quant-synthesis, 2 design, 1 associational, 1 qualitative), `q2`–`q3` · 4 of 20 report an effect size · 25 claims rest on one study
+> **Evidence** · 25 claims (9 for, 15 mixed, 1 against) · 20 studies (9 causal, 4 review, 3 quant-synthesis, 2 design, 1 associational, 1 qualitative), `q1`–`q3` · 4 of 20 report an effect size · 25 claims rest on one study
 
 ## Description and scope
 

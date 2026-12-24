@@ -13,7 +13,7 @@ generated:
 # Researcher-built 30-item EFL reading comprehension test
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 A 30-item multiple-choice English reading-comprehension achievement test developed by Mohaidat (2018) for ninth-grade EFL students and validated for measuring three levels of comprehension.

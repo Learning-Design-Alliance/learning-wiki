@@ -18,7 +18,7 @@ sources:
 # Procedural Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 89 claims (61 for, 25 mixed, 3 against) · 96 studies (58 causal, 14 review, 9 quant-synthesis, 7 theoretical, 5 associational, 2 design, 1 qualitative), `q1`–`q4` · 15 of 96 report an effect size · 79 claims rest on one study
+> **Evidence** · 89 claims (58 for, 28 mixed, 3 against) · 96 studies (58 causal, 15 review, 8 quant-synthesis, 7 theoretical, 5 associational, 2 design, 1 qualitative), `q1`–`q4` · 16 of 96 report an effect size · 79 claims rest on one study
 
 ## Conditional relationship
 

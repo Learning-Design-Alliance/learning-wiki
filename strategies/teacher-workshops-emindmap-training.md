@@ -17,7 +17,7 @@ sources:
 # Train English teachers through workshops to design and apply electronic mind maps
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (4 for) · 2 studies (2 causal), `q2`–`q3` · 2 of 2 report an effect size · 4 claims rest on one study
+> **Evidence** · 4 claims (4 for) · 2 studies (2 causal), `q2` · 2 of 2 report an effect size · 4 claims rest on one study
 
 ## Description
 The study's principal recommendation is professional development: "Conducting workshops on how to prepare and apply the electronic mind mapping technique" and urging English teachers to attend so they can use it in teaching English language skills at different levels. In the study itself, the researcher trained the experimental group's teacher on IMindMap until proficient, and the teacher then ran a two-hour training session for students on using and designing the maps.

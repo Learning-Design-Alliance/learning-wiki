@@ -23,7 +23,7 @@ sources:
 # Inquiry-based interventions show no detectable difference from control teaching on students' school science and technology self-concept
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q2`
+> **Evidence** · 1 study · causal `r1` · `q2` · `i0` negligible
 > **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

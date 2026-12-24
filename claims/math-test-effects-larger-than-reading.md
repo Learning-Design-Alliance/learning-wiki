@@ -23,7 +23,7 @@ sources:
 # In targeted interventions for at-risk students in Grades 7–12, effect sizes are about 0.2 larger on mathematics tests than on reading tests once study design is taken into account
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · quant-synthesis `r3` · `q3` · `i1` small
+> **Evidence** · 1 study · quant-synthesis `r3` · `q4` · `i1` small
 > **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

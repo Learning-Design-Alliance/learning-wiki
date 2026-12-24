@@ -23,7 +23,7 @@ sources:
 # In a drone-racing study with 11 learners per AI coach, learners coached by rule-based fading improved only in failure count, and those given minimally invasive assistance improved reliably in neither lap time nor failure count
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3`
+> **Evidence** · 1 study · causal `r2` · `q1`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

@@ -8,7 +8,7 @@ generated:
   by: "process:wiki-ingest"
   at: 2026-11-02
 evidence_strength: moderate
-newest_evidence: 2012
+newest_evidence: 2013
 sources:
   - id: petros-j-katsioloudis-2013
     resource: "https://doi.org/10.21061/jte.v25i1.a.5"
@@ -31,8 +31,8 @@ sources:
 # In a college materials process course, students shown a demonstration video from the objective or reportorial point of view were rated significantly higher on the hands-on task than students shown the subjective point of view
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r1` · `q2` · `i3` large
-> **Currency** · newest study 2012 · not yet checked against its sources · not reviewed by a person
+> **Evidence** · 2 studies · 2 causal `r1` · `q2` · `i3` large
+> **Currency** · newest study 2013 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` A one-way ANOVA of direct observation scores among the three point-of-view groups was significant, F(2, 40) = 14.54, p < 0.01. [→ Petros J. Katsioloudis 2013](#petros-j-katsioloudis-2013)

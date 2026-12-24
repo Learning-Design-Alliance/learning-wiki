@@ -23,7 +23,7 @@ sources:
 # L2 students taught writing with group dynamic assessment gained more from pretest to posttest than a control group, whose mean score did not rise
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q2`
+> **Evidence** · 1 study · causal `r1` · `q3`
 > **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

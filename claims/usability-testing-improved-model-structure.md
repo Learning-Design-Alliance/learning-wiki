@@ -24,7 +24,7 @@ sources:
 # Usability testing of a flipped-learning design model with its design team led to separate course-level and lesson-level design and a central formative evaluation step
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r3` · `q2`
+> **Evidence** · 1 study · design `r3` · `q1`
 > **Currency** · newest study 2017 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

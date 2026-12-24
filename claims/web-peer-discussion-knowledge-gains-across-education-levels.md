@@ -23,7 +23,7 @@ sources:
 # Both bachelor-degree and associate-degree nursing interns taught by web-based learning with peer-facilitated discussion scored higher on a biological-exposure knowledge test than a lecture cohort
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q3`
+> **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

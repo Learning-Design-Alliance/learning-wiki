@@ -40,7 +40,7 @@ A structured training program of "a three hours of theoretical and practical ins
 
 ### Claims
 
-- [Simulation Tourniquet Training Improves Intern Outcomes](../claims/simulation-tourniquet-training-improves-intern-outcomes.md) [+M]
+- [Simulation Tourniquet Training Improves Intern Outcomes](../claims/simulation-tourniquet-training-improves-intern-outcomes.md) [+W]
 - [Extremity tourniquet skill and self-confidence decline significantly at two months while remaining above baseline](../claims/extremity-tourniquet-skill-decay-two-months.md) [~W]
 - [Junctional tourniquet skill scores rose from 1.7 ± 2.1 to 10.8 ± 0.9 and were 10.4 ± 1.0 at two-month follow-up in one single-group pre-post study](../claims/junctional-tourniquet-skill-retention-two-months.md) [+W]
 

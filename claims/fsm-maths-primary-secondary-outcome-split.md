@@ -23,7 +23,7 @@ sources:
 # Pooled effects of EEF trials on the maths attainment of pupils on free school meals were near zero as a primary outcome (0.01) and slightly negative, but uncertain, as a secondary outcome (-0.07)
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · quant-synthesis `r2` · `q3` · `i0` negligible
+> **Evidence** · 1 study · quant-synthesis `r2` · `q4` · `i0` negligible
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

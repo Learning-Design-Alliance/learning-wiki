@@ -17,7 +17,7 @@ sources:
 # Hold teacher training workshops on using the Montessori approach in science classes
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 The article's explicit recommendation following its results: "the study recommends holding training workshops for teachers on how to use the Montessori approach in teaching science classes." In the conclusion the authors add that "One of the requirements of using the Montessori approach in primary education is to train teachers," suggesting workshops and in-field visits as the training format. This targets the implementation requirement identified by the study.

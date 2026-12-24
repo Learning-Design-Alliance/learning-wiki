@@ -31,7 +31,7 @@ sources:
 # In one single-group study, only 1 of 10 graduate-student groups with no correct member reached the right answer on an electrical shielding item after peer discussion, and on a Faraday's law item one wrong option rose from 5% to 10% although correct answers rose from 81% to 85%
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r1` · `q2` · `i1` small
+> **Evidence** · 1 study (2 entries) · causal `r1` · `q1` · `i1` small
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

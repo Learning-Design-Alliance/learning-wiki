@@ -26,7 +26,7 @@ sources:
 # Physical Activity
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 56 claims (29 for, 24 mixed, 3 against) · 43 studies (18 causal, 11 quant-synthesis, 8 review, 3 qualitative, 1 associational, 1 design, 1 theoretical), `q1`–`q4` · 8 of 43 report an effect size · 50 claims rest on one study
+> **Evidence** · 54 claims (28 for, 23 mixed, 3 against) · 41 studies (17 causal, 10 quant-synthesis, 8 review, 3 qualitative, 1 associational, 1 design, 1 theoretical), `q1`–`q4` · 10 of 41 report an effect size · 48 claims rest on one study
 
 ## Conditional relationship
 

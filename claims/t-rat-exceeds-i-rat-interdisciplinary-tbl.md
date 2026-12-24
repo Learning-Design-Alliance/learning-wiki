@@ -40,7 +40,7 @@ sources:
 # Team-based readiness assurance test scores significantly exceeded individual readiness assurance test scores in an interdisciplinary TBL session
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 2 studies (3 entries) · 2 causal `r1`–`r2` · `q3`
+> **Evidence** · 2 studies (3 entries) · 2 causal `r1`–`r2` · `q1`–`q3`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

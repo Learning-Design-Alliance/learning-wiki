@@ -40,9 +40,9 @@ This framework integrates four pedagogies in a first-year engineering design cou
 - technical communication
 
 ### Claims
-- [Narrative Fostered Professional Identity](../claims/narrative-fostered-professional-identity.md) [+M]
-- [Narrative Raised Stakes Motivation Engagement](../claims/narrative-raised-stakes-motivation-engagement.md) [+M]
-- [Narrative Shifted Linear To Cyclical Edp View](../claims/narrative-shifted-linear-to-cyclical-edp-view.md) [+M]
+- [Narrative Fostered Professional Identity](../claims/narrative-fostered-professional-identity.md) [+W]
+- [Narrative Raised Stakes Motivation Engagement](../claims/narrative-raised-stakes-motivation-engagement.md) [+W]
+- [Narrative Shifted Linear To Cyclical Edp View](../claims/narrative-shifted-linear-to-cyclical-edp-view.md) [+W]
 
 ## Patterns Used
 - [Project-Based Learning](../patterns/project-based-learning.md): The course's structure is explicitly PjBL: each project launches as an authentic client request (recyclable car, curve-fitting challenge, science-center exhibit) that drives sustained team inquiry and culminates in a tangible product, with the narrative company framing layered on top rather than replacing that launch–inquire–produce sequence

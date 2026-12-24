@@ -40,7 +40,7 @@ sources:
 # Nearly all weekly reflections written with the Guided Reflection Form contained a narrative, growth or action statement, though action statements appeared in only about 40%
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (3 entries) · design `r3` · `q2`
+> **Evidence** · 1 study (3 entries) · design `r3` · `q1`
 > **Currency** · newest study 2015 · checked against its sources 2026-12-22 (automated, 3 of 3 entries) · not reviewed by a person
 
 ## Subclaims

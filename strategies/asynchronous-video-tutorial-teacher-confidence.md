@@ -17,7 +17,7 @@ sources:
 # Offer the oriented-globe video as an asynchronous tutorial so pre-service teachers can practice until confident enough to run the activity with pupils
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The authors dedicated attention to guiding the audience in the autonomous reproduction of the activities, so that pre-service teachers "can view our video at any time in an asynchronous way in order to practice until feeling" confident enough to realize the hands-on activity with their future pupils. They plan to keep using the resource and to translate the video into English for teachers beyond Italy.

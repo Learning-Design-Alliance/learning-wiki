@@ -23,7 +23,7 @@ sources:
 # Presenters of a network-science workshop for teenagers found one presenter for each half of a 38- or 50-student visit manageable, but judged that more staff would have worked better
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r2` · `q2`
+> **Evidence** · 1 study · design `r2` · `q1`
 > **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

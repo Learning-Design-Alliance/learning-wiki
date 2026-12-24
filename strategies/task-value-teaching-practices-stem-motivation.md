@@ -17,7 +17,7 @@ sources:
 # Increase subjective task values through choice, real-world ties, group work, hands-on activities, and effort-focused evaluation
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (5 for) · 6 studies (2 review, 2 qualitative, 2 design), `q2`–`q3` · 0 of 6 report an effect size · 4 claims rest on one study
+> **Evidence** · 5 claims (5 for) · 6 studies (2 review, 2 qualitative, 2 design), `q1`–`q3` · 0 of 6 report an effect size · 4 claims rest on one study
 
 ## Description
 The review distills teaching practices that research suggests foster math motivation and achievement. It states that "subjective task values can be increased by providing students with choices through self-generated tasks, making clear ties between course material and everyday life, creating opportunities for students to be actively involved in learning by working in groups, doing hands-on activities, engaging in group discussion, and working with peers". Competence beliefs are supported through success at challenging tasks and evaluative feedback emphasizing effort rather than ability.

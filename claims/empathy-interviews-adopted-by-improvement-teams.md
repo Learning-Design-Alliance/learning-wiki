@@ -23,7 +23,7 @@ sources:
 # Some district improvement teams took up empathy interviews as a regular way to learn how teachers and students see a problem
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · qualitative `r3` · `q2`
+> **Evidence** · 1 study · qualitative `r3` · `q1`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

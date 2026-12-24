@@ -23,7 +23,7 @@ sources:
 # In novices learning robot-assisted surgery, longer gaps between practice sessions were associated with lower recruitment of motor and visual brain modules
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r1` · `q2`
+> **Evidence** · 1 study · associational `r1` · `q1`
 > **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

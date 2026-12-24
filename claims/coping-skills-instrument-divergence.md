@@ -25,7 +25,7 @@ sources:
 # Coping-skills scores did not change significantly from pre-test to post-test on the simulation measure but rose significantly with a large pre-post difference on the scenario test, in one group with no comparison group
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3`
+> **Evidence** · 1 study · causal `r2` · `q1`
 > **Currency** · newest study 2016 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person · **overdue for a recheck since 2019**: tool and model accuracy changes quickly
 
 ## Subclaims

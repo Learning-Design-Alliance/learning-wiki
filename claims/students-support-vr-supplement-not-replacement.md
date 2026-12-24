@@ -23,7 +23,7 @@ sources:
 # In a survey, 93% of medical students supported adding VR anatomy scenarios to the curriculum, while 51% agreed that VR could fully replace physical labs
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r1` · `q2`
+> **Evidence** · 1 study · associational `r1` · `q1`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

@@ -31,7 +31,7 @@ sources:
 # University teachers reflecting on their disciplines say VR fieldwork loses embodied presence and team problem-solving in Geography, and that Geography teachers need GIS, remote sensing and UAV skills
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · qualitative `r2` · `q2`
+> **Evidence** · 1 study (2 entries) · qualitative `r2` · `q1`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

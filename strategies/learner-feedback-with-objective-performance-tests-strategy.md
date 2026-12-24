@@ -17,7 +17,7 @@ sources:
 # Combine learner-reported simulation feedback with objective performance tests and controlled designs before judging effectiveness
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 6 claims (6 for) · 4 studies (4 causal), `q2` · 1 of 4 report an effect size · 6 claims rest on one study
+> **Evidence** · 5 claims (5 for) · 3 studies (3 causal), `q2` · 1 of 3 report an effect size · 5 claims rest on one study
 
 ## Description
 The article recommends that nursing educators use post-simulation satisfaction and design ratings as prompts for review rather than as evidence that instruction works. It advises that "Teachers should mix what students say about support, feedback and thinking skills with tests and follow‐up; studies with control groups are needed to see how well the teaching works." Future evaluations should document instrument provenance, use baseline tools with established meaning, and check whether they work the same over time before treating score changes as increased confidence.

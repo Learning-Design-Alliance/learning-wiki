@@ -31,7 +31,7 @@ sources:
 # Exercise time fell from entry to exit whichever of three virtual reality simulators trainees started on, but path length did not fall significantly in the LaparoS-first group
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r1` · `q3`
+> **Evidence** · 1 study (2 entries) · causal `r1` · `q1`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

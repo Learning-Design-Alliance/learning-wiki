@@ -23,7 +23,7 @@ sources:
 # Economics students who chose to watch a multimedia presentation were more likely to answer procedural knowledge questions correctly than similar students who did not, but not reliably so among viewers only
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3`
+> **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

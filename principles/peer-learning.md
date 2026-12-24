@@ -51,7 +51,7 @@ sources:
 # Peer Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 70 claims (41 for, 28 mixed, 1 against) · 72 studies (25 causal, 13 quant-synthesis, 10 review, 9 qualitative, 6 design, 5 associational, 4 theoretical), `q1`–`q4` · 17 of 72 report an effect size · 59 claims rest on one study
+> **Evidence** · 70 claims (40 for, 29 mixed, 1 against) · 72 studies (25 causal, 13 quant-synthesis, 10 review, 9 qualitative, 6 design, 5 associational, 4 theoretical), `q1`–`q4` · 17 of 72 report an effect size · 59 claims rest on one study
 
 ## Conditional relationship
 

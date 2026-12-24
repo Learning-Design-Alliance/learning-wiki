@@ -23,7 +23,7 @@ sources:
 # Air Reading students outscored controls whether they attended 56 or more tutoring sessions (ES = +0.32) or fewer (ES = +0.26)
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3` · `i1` small
+> **Evidence** · 1 study · causal `r2` · `q2` · `i1` small
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

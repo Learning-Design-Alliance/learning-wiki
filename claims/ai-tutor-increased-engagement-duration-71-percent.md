@@ -23,7 +23,7 @@ sources:
 # Learners spent 54.5 minutes on a video lecture with an AI tutor, against 31.8 minutes on the plain video they had all watched first
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q2`
+> **Evidence** · 1 study · causal `r1` · `q1`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

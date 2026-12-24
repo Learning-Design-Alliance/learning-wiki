@@ -13,7 +13,7 @@ generated:
 # Anatomage Table (Medical Convertible, EDU 8.0)
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 7 claims (7 for) · 4 studies (2 causal, 1 review, 1 associational), `q1`–`q2` · 2 of 4 report an effect size · 7 claims rest on one study
+> **Evidence** · 6 claims (6 for) · 4 studies (2 causal, 1 review, 1 associational), `q2` · 1 of 4 report an effect size · 6 claims rest on one study
 
 ## Description
 A touchscreen virtual-dissection and medical-imaging platform made by Anatomage, Inc. that provides interactive digital cadaver exploration and integration of radiological examinations for anatomy and clinical education.

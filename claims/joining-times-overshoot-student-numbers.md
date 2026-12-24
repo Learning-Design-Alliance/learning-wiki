@@ -23,7 +23,7 @@ sources:
 # In four elementary classes using microgames, students rejoined the online classroom many times, but only 28% of joins ended in a completed debriefing
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r2` · `q2`
+> **Evidence** · 1 study · design `r2` · `q1`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

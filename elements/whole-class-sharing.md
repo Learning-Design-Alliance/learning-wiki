@@ -13,7 +13,7 @@ generated:
 # Whole-Class Sharing
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 4 claims (3 for, 1 against) · 8 studies (2 causal, 2 quant-synthesis, 2 review, 1 associational, 1 qualitative), `q2`–`q4` · 1 of 8 report an effect size · 2 claims rest on one study
+> **Evidence** · 4 claims (3 for, 1 against) · 8 studies (2 causal, 2 quant-synthesis, 2 review, 1 associational, 1 qualitative), `q1`–`q4` · 1 of 8 report an effect size · 2 claims rest on one study
 
 ## Description
 Whole-class sharing brings individual or small-group thinking before the entire class for presentation, discussion, and synthesis. It functions as the public, collective phase of a learning sequence — consolidating private reasoning into shared knowledge and giving learners an authentic audience for their ideas.

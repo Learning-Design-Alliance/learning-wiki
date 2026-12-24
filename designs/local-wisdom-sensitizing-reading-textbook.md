@@ -17,7 +17,7 @@ sources:
 # Local wisdom-based sensitizing reading textbook for first-semester EFL university students
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 A one-semester EFL reading textbook of 'fifteen chapters containing fifteen local reading passages from various famous local tourism objects, famous public figures, cultures, traditional cuisines, and music', each with 'eight exercises generated from the reading text itself' of about 400 to 600 words, built through a four-stage research and development cycle and validated by experts, practitioners, and learners.

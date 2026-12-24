@@ -24,7 +24,7 @@ sources:
 # In a cross-sectional survey of Polish medical students, study-related stress was highest in year 4, and satisfaction and intrinsic motivation were lower in year 6 than in year 1
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r2` · `q3`
+> **Evidence** · 1 study · associational `r2` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person · recheck by 2031: baselines and conditions change
 
 ## Subclaims

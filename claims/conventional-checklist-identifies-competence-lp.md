@@ -24,7 +24,7 @@ sources:
 # In 18 simulated lumbar punctures, a conventional checklist identified competent performances with high accuracy (AUC 0.89), but only scores of 93% or more ruled out incompetence
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r2` · `q3`
+> **Evidence** · 1 study · design `r2` · `q1`
 > **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2018**: tool and model accuracy changes quickly
 
 ## Subclaims

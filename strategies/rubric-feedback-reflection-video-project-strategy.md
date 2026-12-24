@@ -17,7 +17,7 @@ sources:
 # Provide a detailed rubric, peer feedback cycles, and a final reflection when implementing student video projects
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (4 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · 4 claims (4 for) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 4 claims rest on one study
 
 ## Description
 The authors' implementation strategy for adopting student-created video assessments: pair the video assignment with structured peer review, a quantitative grading rubric, and self-reflection. They state that "it is necessary to provide a detailed rubric, chances for students to receive and implement peer feedback, and a final reflection on the overall learning process", with reflection opportunities at the midpoint and end of the semester.

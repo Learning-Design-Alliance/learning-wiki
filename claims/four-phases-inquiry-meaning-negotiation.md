@@ -24,7 +24,7 @@ sources:
 # Four teachers sharing lessons moved through four phases in negotiating the meaning of "inquiry": ambiguous use, recognising gaps in their understanding, agreeing a shared definition, and using it to lead workshops
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · qualitative `r2` · `q2`
+> **Evidence** · 1 study · qualitative `r2` · `q1`
 > **Currency** · newest study 2014 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

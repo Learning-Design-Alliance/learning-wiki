@@ -17,7 +17,7 @@ sources:
 # Theory classes followed by a half-day of practice-based simulation across multiple respiratory support modalities
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 4 claims (4 for) · 2 studies (2 causal), `q2`–`q3` · 1 of 2 report an effect size · 4 claims rest on one study
+> **Evidence** · 4 claims (4 for) · 2 studies (2 causal), `q2` · 1 of 2 report an effect size · 4 claims rest on one study
 
 ## Description
 The course combined three 1h30 theory-based classes on HFNO, NIV and MV during ARF spread over two weeks, followed the next week by a half-day of simulation training with four clinical scenarios. Scenarios required residents to choose the optimal equipment, set parameters and install it on the manikin, with the lung model adapting dynamically to their interventions. The authors report this structure "combining theory-based classes and practice-based simulation" improved knowledge, skills and satisfaction.

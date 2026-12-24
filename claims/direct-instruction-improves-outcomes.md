@@ -23,7 +23,7 @@ sources:
 # Engelmann's Direct Instruction curricula improve academic outcomes across reading, mathematics, language and spelling
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · quant-synthesis `r?` · `q4` · n=328 studies / ~4,000 effects
+> **Evidence** · 1 study · quant-synthesis `r?` · `q4` · `i2` medium · n=328 studies / ~4,000 effects
 > **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 <!-- deprecated title (2026-09-30, overstated its evidence): Direct instruction improves learning outcomes -->
 

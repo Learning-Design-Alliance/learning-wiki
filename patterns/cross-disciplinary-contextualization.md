@@ -14,7 +14,7 @@ grain_size: course
 # Cross-Disciplinary Contextualization
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 31 claims (21 for, 10 mixed) · 25 studies (10 qualitative, 8 design, 4 associational, 3 theoretical), `q1`–`q3` · 1 of 25 report an effect size · 31 claims rest on one study
+> **Evidence** · 30 claims (20 for, 10 mixed) · 24 studies (10 qualitative, 8 design, 3 associational, 3 theoretical), `q1`–`q3` · 1 of 24 report an effect size · 30 claims rest on one study
 
 ## Description and scope
 

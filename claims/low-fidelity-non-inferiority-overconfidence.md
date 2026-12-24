@@ -23,7 +23,7 @@ sources:
 # Low-fidelity models are reported to be no worse than high-fidelity ones for medical learners, and high-fidelity models may induce overconfidence, according to one study cited in a review
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · review `r3` · `q2`
+> **Evidence** · 1 study · review `r3` · `q1`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

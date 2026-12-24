@@ -31,7 +31,7 @@ sources:
 # At item level, AI and human SME Angoff estimates show minimal systematic bias (mean difference 0.24) but wide limits of agreement (−17.70 to 18.18)
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · design `r2` · `q2` · `i3` large
+> **Evidence** · 1 study (2 entries) · design `r2` · `q2` · `i2` medium
 > **Currency** · no dated study recorded · checked against its sources 2026-12-22 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims

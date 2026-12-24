@@ -23,7 +23,7 @@ sources:
 # Learners given tree diagrams rated their intrinsic, extraneous, germane, and overall cognitive load higher than learners given text with equations
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3`
+> **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2009 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

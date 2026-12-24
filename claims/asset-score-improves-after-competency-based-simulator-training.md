@@ -23,7 +23,7 @@ sources:
 # Residents' overall ASSET performance score rose significantly from pre- to post simulator training in a single-group pre-post comparison
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q3`
+> **Evidence** · 1 study · causal `r1` · `q1`
 > **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

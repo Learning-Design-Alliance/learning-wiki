@@ -32,7 +32,7 @@ sources:
 # Both instruction groups made comparable large gains on target word reading, spelling, vocabulary and sentence completion, but morpho-phonemic analysis produced much larger gains in extracting base words
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r2` · `q3` · `i3` large
+> **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
 > **Currency** · newest study 2018 · checked against its sources 2026-12-22 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims

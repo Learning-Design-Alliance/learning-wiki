@@ -23,7 +23,7 @@ sources:
 # In Study 2, narrower and more intensive Tier II instruction raised at-risk preschoolers' scores on the letters and words taught, with smaller and fewer gains on standardized tests
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q2`
+> **Evidence** · 1 study · causal `r2` · `q3` · `i1` small
 > **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

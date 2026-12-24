@@ -32,7 +32,7 @@ sources:
 # Undergraduate nursing students in a class taught by CBL combined with the STEM education concept scored higher on self-reported critical thinking disposition, self-directed learning and self-efficacy after one semester than a traditionally taught class
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
+> **Evidence** · 1 study (2 entries) · causal `r2` · `q2`
 > **Currency** · newest study 2020 · checked against its sources 2026-12-05 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims

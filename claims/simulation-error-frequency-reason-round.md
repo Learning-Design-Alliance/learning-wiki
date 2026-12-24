@@ -24,7 +24,7 @@ sources:
 # After Critical Care simulation sessions, participants and tutors most often reported knowledge-based mistakes and lapses (Reason) and frequent communication breakdown and poor team performance (Round), and least often violations and sloths
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r1` · `q2`
+> **Evidence** · 1 study · associational `r1` · `q1`
 > **Currency** · newest study 2025 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

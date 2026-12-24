@@ -23,7 +23,7 @@ sources:
 # Iranian EFL learners shown authentic videos scored higher on a vocabulary post-test than learners taught the same words through drills, in groups not described as randomly assigned
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q3`
+> **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

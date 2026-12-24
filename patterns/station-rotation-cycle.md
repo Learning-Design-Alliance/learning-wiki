@@ -14,7 +14,7 @@ grain_size: lesson
 # Station Rotation Cycle
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 18 claims (5 for, 11 mixed, 2 against) · 14 studies (7 causal, 3 design, 2 review, 1 quant-synthesis, 1 associational), `q1`–`q3` · 1 of 14 report an effect size · 17 claims rest on one study
+> **Evidence** · 16 claims (5 for, 9 mixed, 2 against) · 12 studies (7 causal, 2 design, 1 quant-synthesis, 1 review, 1 associational), `q1`–`q3` · 1 of 12 report an effect size · 15 claims rest on one study
 
 ## Description and scope
 

@@ -31,7 +31,7 @@ sources:
 # In interviews, students taught with argumentation-based science learning (ABSL) most often reported problems in the discussion process and difficulty creating arguments, mainly in concept cartoon activities
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r2` · `q2`
+> **Evidence** · 1 study (2 entries) · causal `r2` · `q1`
 > **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

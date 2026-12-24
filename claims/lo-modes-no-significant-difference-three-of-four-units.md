@@ -23,7 +23,7 @@ sources:
 # Grade 7 and 9 students' gains did not differ significantly between individual and paired study of digital learning objects in three of four units; in the fourth, individual study gained more
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q3`
+> **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

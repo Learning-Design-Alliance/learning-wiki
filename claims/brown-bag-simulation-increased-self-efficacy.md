@@ -23,7 +23,7 @@ sources:
 # After a brown bag medication reconciliation simulation, a larger share of responding second-year medical students rated themselves confident in all four medication-management domains than before it
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r2` · `q2`
+> **Evidence** · 1 study · design `r2` · `q1`
 > **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

@@ -23,7 +23,7 @@ sources:
 # Students' self-efficacy at the end of physics 2 was associated with their earlier self-efficacy (b = 0.41), sense of belonging (b = 0.35), peer interaction (b = 0.21) and perceived recognition (b = 0.16)
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r3` · `q3`
+> **Evidence** · 1 study · associational `r3` · `q2`
 > **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

@@ -23,7 +23,7 @@ sources:
 # Even with an explicit instruction to make an analogy with a solved tension problem, only 35% of introductory physics students correctly solved the isomorphic friction problem.
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q2`
+> **Evidence** · 1 study · causal `r1` · `q1`
 > **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 > **Design limits** · Shih-Yin Lin and Chandralekha Singh 2008: no comparison group (read from the study by two models, 2026-11-17)
 

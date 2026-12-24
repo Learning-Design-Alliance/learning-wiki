@@ -24,7 +24,7 @@ sources:
 # Several teachers of second graders found a science programme's eBooks not user friendly because images covered the text
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q2`
+> **Evidence** · 1 study · causal `r2` · `q1`
 > **Currency** · newest study 2020 · checked against its sources 2026-10-20 (automated, 1 of 1 entry) · not reviewed by a person
 > **Design limits** · Li 2020: no comparison group (read from the study by two models, 2026-10-25)
 

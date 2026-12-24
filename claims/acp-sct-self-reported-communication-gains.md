@@ -24,7 +24,7 @@ sources:
 # Nurses reported improved communication skills after an advance care planning simulation course (ACP-SCT), including patient listening, inferring message meanings, and responding to emotions
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r2` · `q2`
+> **Evidence** · 1 study · design `r2` · `q1`
 > **Currency** · newest study 2021 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

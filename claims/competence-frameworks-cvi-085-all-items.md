@@ -25,7 +25,7 @@ sources:
 # Expert nurses agreed on competence frameworks for training nurses in emergency airway care, with every item reaching a Content Validation Index of at least 0.85 after one revision
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r2` · `q2`
+> **Evidence** · 1 study · design `r2` · `q1`
 > **Currency** · newest study 2021 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person · **overdue for a recheck since 2024**: tool and model accuracy changes quickly
 
 ## Subclaims

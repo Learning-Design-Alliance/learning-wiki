@@ -23,7 +23,7 @@ sources:
 # A year 8 class taught by inducing cognitive dissonance scored higher on the whole post-test than a class taught with the p-prim approach (effect size 0.92)
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q2` · `i2` medium
+> **Evidence** · 1 study · causal `r1` · `q2` · `i3` large
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 > **Design limits** · Athanasopoulos 2022: groups were assigned but students were analysed as independent (read from the study by two models, 2026-11-19)
 

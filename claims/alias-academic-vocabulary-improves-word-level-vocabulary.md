@@ -24,7 +24,7 @@ sources:
 # Academic vocabulary instruction improves linguistically diverse sixth graders' knowledge of the academic words taught
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q4` · `i2` medium
+> **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium
 > **Currency** · newest study 2012 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

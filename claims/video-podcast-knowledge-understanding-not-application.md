@@ -24,7 +24,7 @@ sources:
 # B.Ed students taught with video podcasts gained more than conventionally taught students on knowledge and understanding objectives, while the difference in application gains was not significant
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q3`
+> **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2014 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

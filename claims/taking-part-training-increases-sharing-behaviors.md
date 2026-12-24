@@ -32,7 +32,7 @@ sources:
 # In Guglielmo and Tryon (2001), social skills training plus reinforcement increased sharing behaviors significantly more than reinforcement alone, while effects on being in a group were positive but not significant
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r2` · `q3` · `i3` large
+> **Evidence** · 1 study (2 entries) · causal `r2` · `q3` · `i1`–`i3`
 > **Currency** · newest study 2013 · checked against its sources 2026-10-18 (automated, 2 of 2 entries) · not reviewed by a person
 > **Design limits** · Social Skills Training 2013 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-10-25)
 

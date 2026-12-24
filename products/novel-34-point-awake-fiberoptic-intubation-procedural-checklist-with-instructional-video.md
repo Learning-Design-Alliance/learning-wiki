@@ -13,7 +13,7 @@ generated:
 # Novel 34-point awake fiberoptic intubation procedural checklist with instructional video
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 2 claims (1 for, 1 mixed) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (1 for, 1 mixed) · 1 study (1 causal), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 A literature-informed, multidisciplinary-developed checklist and instructional video for assessing and teaching awake fiberoptic intubation to emergency medicine, anesthesiology, and critical care clinicians.
@@ -22,7 +22,7 @@ A literature-informed, multidisciplinary-developed checklist and instructional v
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [After an awake fiberoptic intubation course, global ratings rose but checklist scores did not, although the two measures were positively correlated](../claims/checklist-grs-correlation-afio.md) [+M]
+- [After an awake fiberoptic intubation course, global ratings rose but checklist scores did not, although the two measures were positively correlated](../claims/checklist-grs-correlation-afio.md) [+W]
 - [No significant improvement in procedural checklist scores was observed](../claims/rcdp-simulation-no-checklist-score-improvement.md) [~M]
 
 ## Related Products and Programmes

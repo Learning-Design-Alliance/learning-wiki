@@ -24,7 +24,7 @@ sources:
 # After the double-dose algebra policy, low-skill students reported much more interactive teaching (0.55 SD), and class composition did not explain it
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3`
+> **Evidence** · 1 study · causal `r2` · `q2` · `i2` medium
 > **Currency** · newest study 2010 · checked against its sources 2026-10-17 (automated, 1 of 1 entry) · not reviewed by a person
 > **Design limits** · Takako Nomi 2010: the intervention came bundled with another change (read from the study by two models, 2026-10-25)
 

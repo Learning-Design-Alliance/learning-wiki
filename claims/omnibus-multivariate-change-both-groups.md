@@ -31,7 +31,7 @@ sources:
 # Passing decisions and execution changed across four phases that included games-based training in both an average-skill and a low-skill under-12 football team
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r1` · `q3` · `i3` large
+> **Evidence** · 1 study (2 entries) · causal `r1` · `q1` · `i3` large
 > **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

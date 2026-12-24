@@ -24,7 +24,7 @@ sources:
 # Preclinical medical students' history taking and clinical reasoning skills rose significantly from pre-test to post-test across all five assessed descriptors after a constructivist VP-based course, in one single-group pre-post study
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q3`
+> **Evidence** · 1 study · causal `r1` · `q1`
 > **Currency** · newest study 2018 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

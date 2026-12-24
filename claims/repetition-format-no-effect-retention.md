@@ -24,7 +24,7 @@ sources:
 # No difference in long-term retention of anatomical knowledge was found between four repetition activities (test only, lecture, e-learning module, or small-group dissection-room session)
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q3`
+> **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2020 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

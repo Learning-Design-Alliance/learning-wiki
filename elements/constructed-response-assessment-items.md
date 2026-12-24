@@ -13,7 +13,7 @@ generated:
 # Constructed-Response Assessment Items
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 85 claims (27 for, 56 mixed, 2 against) · 64 studies (22 design, 14 causal, 12 associational, 11 review, 2 quant-synthesis, 2 theoretical, 1 qualitative), `q1`–`q4` · 9 of 64 report an effect size · 85 claims rest on one study
+> **Evidence** · 82 claims (25 for, 55 mixed, 2 against) · 61 studies (22 design, 13 causal, 11 review, 10 associational, 2 quant-synthesis, 2 theoretical, 1 qualitative), `q1`–`q4` · 9 of 61 report an effect size · 82 claims rest on one study
 
 ## Description
 Constructed-response items ask students to recall information and produce their own answer rather than recognize a provided one, which reduces guessing compared with [selected-response items](selected-response-assessment-items.md). Two major kinds are used: **completion/short-answer** items (answerable in a word, phrase, number, or symbol — the same underlying format whether phrased as a statement to complete or a question to answer) and **extended-response** items (answers ranging from a paragraph to several pages, often called essay questions when they run long).

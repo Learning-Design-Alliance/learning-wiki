@@ -13,7 +13,7 @@ generated:
 # The Pyramid Model for Promoting Social-Emotional Competence in Young Children
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 A tiered framework developed and disseminated through the Center on the Social and Emotional Foundations for Early Learning and the Pyramid Model Consortium to guide early-childhood educators in promoting social-emotional competence and reducing challenging behavior.

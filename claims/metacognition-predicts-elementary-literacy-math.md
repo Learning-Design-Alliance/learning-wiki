@@ -31,7 +31,7 @@ sources:
 # Metacognitive strategy use positively predicts 6th-graders' literacy achievement within and between schools, but its within-school link to math is not significant once school type and location are controlled
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · associational `r3` · `q3`
+> **Evidence** · 1 study (2 entries) · associational `r3` · `q2`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

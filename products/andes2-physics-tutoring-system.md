@@ -13,7 +13,7 @@ generated:
 # Andes2 physics tutoring system
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 6 claims (6 for) · 4 studies (2 causal, 1 review, 1 design), `q2` · 1 of 4 report an effect size · 6 claims rest on one study
+> **Evidence** · 6 claims (6 for) · 4 studies (2 causal, 1 review, 1 design), `q2`–`q3` · 1 of 4 report an effect size · 6 claims rest on one study
 
 ## Description
 Andes2 is an intelligent tutoring system for supporting students solving introductory physics homework problems, including algebraic equation solving and validity checking.

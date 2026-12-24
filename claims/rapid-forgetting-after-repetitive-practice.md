@@ -23,7 +23,7 @@ sources:
 # After repetitive practice of motor sequences, performance slowed within about 3–5 minutes of training ending, which the authors read as very rapid forgetting
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q2`
+> **Evidence** · 1 study · causal `r1` · `q1`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

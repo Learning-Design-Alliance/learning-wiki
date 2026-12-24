@@ -35,7 +35,7 @@ sources:
 # Experiential Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 65 claims (49 for, 16 mixed) · 66 studies (20 causal, 12 review, 12 qualitative, 11 quant-synthesis, 5 theoretical, 3 associational, 3 design), `q1`–`q4` · 10 of 66 report an effect size · 58 claims rest on one study
+> **Evidence** · 63 claims (46 for, 17 mixed) · 64 studies (20 causal, 12 review, 11 quant-synthesis, 11 qualitative, 5 theoretical, 3 associational, 2 design), `q1`–`q4` · 10 of 64 report an effect size · 56 claims rest on one study
 
 ## Conditional relationship
 

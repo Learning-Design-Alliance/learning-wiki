@@ -24,7 +24,7 @@ sources:
 # Most ACORNS items showed no differential functioning by gender; males had slightly more difficulty using key concepts on only two items (Prosimian and Penguin)
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r3` · `q3`
+> **Evidence** · 1 study · associational `r3` · `q2` · `i0` negligible
 > **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2019**: tool and model accuracy changes quickly
 
 ## Subclaims

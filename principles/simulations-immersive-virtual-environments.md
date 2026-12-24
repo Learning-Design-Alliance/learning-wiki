@@ -123,7 +123,7 @@ sources:
 # Simulations & Immersive Virtual Environments
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 665 claims (429 for, 210 mixed, 26 against) · 435 studies (220 causal, 82 review, 45 quant-synthesis, 44 design, 28 qualitative, 12 theoretical, 4 associational), `q1`–`q4` · 80 of 435 report an effect size · 658 claims rest on one study
+> **Evidence** · 647 claims (394 for, 228 mixed, 25 against) · 422 studies (215 causal, 83 review, 44 quant-synthesis, 36 design, 28 qualitative, 12 theoretical, 4 associational), `q1`–`q4` · 82 of 422 report an effect size · 640 claims rest on one study
 
 ## Conditional relationship
 

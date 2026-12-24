@@ -23,7 +23,7 @@ sources:
 # In interviews after inquiry-based science lessons, 7th graders said they enjoyed conducting experiments most and gave little negative feedback
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q2`
+> **Evidence** · 1 study · causal `r1` · `q1`
 > **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

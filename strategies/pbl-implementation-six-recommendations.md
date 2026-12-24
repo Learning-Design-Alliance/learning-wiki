@@ -17,7 +17,7 @@ sources:
 # Six literature-based recommendations for implementing project based learning
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (1 for, 1 mixed, 2 against) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · 4 claims (1 for, 1 mixed, 2 against) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 4 claims rest on one study
 
 ## Description
 The report's literature review distilled six recommendations for facilitating PBL: student support with time and self-management, regular teacher support through networking and professional development with crucial senior-management backing, high-quality group work ensuring equal agency, balancing didactic instruction with independent inquiry, assessment emphasising reflection and self and peer evaluation, and student choice and autonomy. As the review states, "pupils need to be effectively guided and supported through the PBL process". The Learning through REAL Projects programme incorporates all six to some degree.

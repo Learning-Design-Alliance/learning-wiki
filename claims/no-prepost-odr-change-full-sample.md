@@ -23,7 +23,7 @@ sources:
 # No significant pre–post changes in office discipline referrals occurred in the full sample following school-wide professional development
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3`
+> **Evidence** · 1 study · causal `r2` · `q1`
 > **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

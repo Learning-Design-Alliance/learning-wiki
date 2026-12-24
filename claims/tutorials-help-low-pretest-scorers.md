@@ -23,7 +23,7 @@ sources:
 # Students who scored 0-33% before research-based electrostatics tutorials scored far higher on the post-test (no untreated comparison)
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r3` · `q2`
+> **Evidence** · 1 study · design `r3` · `q1`
 > **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

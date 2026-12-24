@@ -31,7 +31,7 @@ sources:
 # Among Grade 6 classes that covered 79% or more of their materials, textbook (CM) learners gained more in mathematics than workbook (PM) learners; at lower coverage the difference was not significant
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
+> **Evidence** · 1 study (2 entries) · causal `r2` · `q2`
 > **Currency** · newest study 2011 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

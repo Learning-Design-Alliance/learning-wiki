@@ -13,7 +13,7 @@ generated:
 # Differentiated Team Roles
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 9 claims (6 for, 3 mixed) · 13 studies (4 causal, 4 review, 3 design, 1 quant-synthesis, 1 associational), `q2`–`q3` · 3 of 13 report an effect size · 6 claims rest on one study
+> **Evidence** · 9 claims (6 for, 3 mixed) · 13 studies (4 causal, 4 review, 3 design, 1 quant-synthesis, 1 associational), `q1`–`q3` · 3 of 13 report an effect size · 6 claims rest on one study
 
 ## Description
 Differentiated team roles assign each member of a collaborative group a distinct function — such as facilitator, recorder, skeptic, or resource manager — so that participation is structured rather than optional. Roles create positive interdependence: the group cannot succeed unless each member performs their function, which raises individual accountability and distributes cognitive labor across the team.

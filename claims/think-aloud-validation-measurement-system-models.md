@@ -23,7 +23,7 @@ sources:
 # In think-aloud interviews, eight physics students built, revised and questioned models of their measurement equipment, which the authors take as support for treating measurement systems as a focus of modeling
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · qualitative `r?` · `q2`
+> **Evidence** · 1 study · qualitative `r?` · `q1`
 > **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

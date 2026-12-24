@@ -23,7 +23,7 @@ sources:
 # Different phases of circuit troubleshooting correspond to different combinations of modeling subtasks
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · theoretical `r3` · `q2`
+> **Evidence** · 1 study · theoretical `r3` · `q1`
 > **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

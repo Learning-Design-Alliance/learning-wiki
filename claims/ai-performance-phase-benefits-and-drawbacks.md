@@ -25,7 +25,7 @@ sources:
 # In the performance phase, learners valued AI tools for organizing tasks and monitoring progress, but some tools did not reflect completed tasks accurately or answer in enough depth
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · review `r2` · `q2`
+> **Evidence** · 1 study · review `r2` · `q3`
 > **Currency** · newest study 2025 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person · recheck by 2028: tool and model accuracy changes quickly
 
 ## Subclaims

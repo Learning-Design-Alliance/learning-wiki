@@ -23,7 +23,7 @@ sources:
 # Students tended to make more edits than substantive revisions when responding to MI Write's automated feedback
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r2` · `q3`
+> **Evidence** · 1 study · associational `r2` · `q1`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

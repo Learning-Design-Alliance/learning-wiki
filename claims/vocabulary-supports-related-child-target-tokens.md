@@ -23,7 +23,7 @@ sources:
 # Teacher use of vocabulary support strategies during EMT play sessions is significantly related to child target word use within the session
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r2` · `q3`
+> **Evidence** · 1 study · associational `r2` · `q2`
 > **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

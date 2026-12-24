@@ -17,7 +17,7 @@ sources:
 # Use multiple actors, accent types, scripts and OSCE scenarios in future examiner-bias experiments to improve blinding and validity
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (4 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · 4 claims (4 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 4 claims rest on one study
 
 ## Description
 The authors recommend design improvements for future studies of accent bias in OSCE assessment: "Using more videos with variations in accents, student characteristics and scripts would improve the blinding", and "Using several actors with different characteristics and accents would improve the reliability of the study." They also recommend several scenarios for higher validity and post-marking questions about what participants thought the study investigated.

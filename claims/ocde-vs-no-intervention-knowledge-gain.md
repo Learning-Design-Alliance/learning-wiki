@@ -24,7 +24,7 @@ sources:
 # Offline computer-based digital education may improve medical doctors' knowledge gain compared with no intervention (low grade evidence)
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · review `r3` · `q2`
+> **Evidence** · 1 study · review `r3` · `q3`
 > **Currency** · newest study 2019 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

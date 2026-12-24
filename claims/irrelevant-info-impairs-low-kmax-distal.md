@@ -31,7 +31,7 @@ sources:
 # In the lab study, adding irrelevant information impaired performance only among low-working-memory participants in the distal condition, a pattern resting on a marginally significant interaction
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r2` · `q2`
+> **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

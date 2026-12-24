@@ -23,7 +23,7 @@ sources:
 # In a nursing simulation, students' parasympathetic activity fell from the first to the second individual patient observation but did not change between repeated peer discussions
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r1` · `q2`
+> **Evidence** · 1 study · associational `r1` · `q1`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

@@ -23,7 +23,7 @@ sources:
 # Only two studies of non-technical skills training in intensive care measured learning: one found a slight rise in scores and the other no significant change
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · review `r3` · `q2`
+> **Evidence** · 1 study · review `r3` · `q3`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

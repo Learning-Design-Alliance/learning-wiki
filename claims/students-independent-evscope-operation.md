@@ -24,7 +24,7 @@ sources:
 # Three students at a two-week astronomy summer camp could operate a digital telescope by themselves by the start of the second week, after nightly practice with decreasing supervisor help
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r1` · `q2`
+> **Evidence** · 1 study · design `r1` · `q1`
 > **Currency** · newest study 2022 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

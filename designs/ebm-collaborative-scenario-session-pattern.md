@@ -44,7 +44,7 @@ This session pattern combines a presession critical appraisal of an EBM article 
 
 ### Claims
 - [Ebm Obesity Session Positive Perception](../claims/ebm-obesity-session-positive-perception.md) [+M]
-- [Ars Appraisal Question Performance Gaps](../claims/ars-appraisal-question-performance-gaps.md) [+M]
+- [Ars Appraisal Question Performance Gaps](../claims/ars-appraisal-question-performance-gaps.md) [+W]
 - [Group Scenario Personalized Recommendations](../claims/group-scenario-personalized-recommendations.md) [+M]
 
 ## Sequence

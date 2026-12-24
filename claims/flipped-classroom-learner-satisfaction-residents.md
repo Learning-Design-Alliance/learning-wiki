@@ -32,7 +32,7 @@ sources:
 # Flipped classrooms are associated with higher learner satisfaction in medical education (pooled SMD = 0.69), with residents showing larger improvement than undergraduates (SMD 1.69 vs 0.37)
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · quant-synthesis `r2` · `q3` · `i1`–`i3`
+> **Evidence** · 1 study (2 entries) · quant-synthesis `r2` · `q4` · `i2`–`i3`
 > **Currency** · newest study 2026 · checked against its sources 2026-12-05 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims

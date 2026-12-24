@@ -23,7 +23,7 @@ sources:
 # Physics majors already doing undergraduate research tended to see independent research, not just research, as what makes someone a physicist
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · qualitative `r3` · `q2`
+> **Evidence** · 1 study · qualitative `r3` · `q1`
 > **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

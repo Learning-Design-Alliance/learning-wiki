@@ -24,7 +24,7 @@ sources:
 # Birth attendants' resuscitation knowledge test pass rates rose from 74% before to 99% after initial HBB training in a single-group pre-post study
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q3`
+> **Evidence** · 1 study · causal `r1` · `q1`
 > **Currency** · newest study 2016 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

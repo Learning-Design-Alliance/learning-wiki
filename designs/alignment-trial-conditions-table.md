@@ -39,7 +39,7 @@ The article specifies a set of conditions for a trial that could test the hypoth
 - small-set addition and subtraction
 
 ### Claims
-- [Alignment Prediction Cardinal Gains Body Percussion](../claims/alignment-prediction-cardinal-gains-body-percussion.md) [+M]
+- [Alignment Prediction Cardinal Gains Body Percussion](../claims/alignment-prediction-cardinal-gains-body-percussion.md) [+W]
 
 ## Related Designs
 - 

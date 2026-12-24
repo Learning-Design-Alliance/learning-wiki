@@ -23,7 +23,7 @@ sources:
 # In classes where teachers delivered Together at School at the intended intensity, teacher-rated cooperation rose more than in control classes, significantly among girls but not boys
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3`
+> **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

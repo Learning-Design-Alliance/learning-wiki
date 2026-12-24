@@ -23,7 +23,7 @@ sources:
 # Faculty at a student-faculty refugee clinic report that nursing students' reflective journals often describe assumptions being challenged and replaced with cultural awareness
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r1` · `q2`
+> **Evidence** · 1 study · design `r1` · `q1`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

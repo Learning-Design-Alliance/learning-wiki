@@ -23,7 +23,7 @@ sources:
 # Pre-service teachers who worked in dyads with static expert-solution feedback diagnosed less accurately than those working alone or in dyads with adaptive feedback
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r?` · `q3`
+> **Evidence** · 1 study · causal `r?` · `q3` · `i2` medium
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

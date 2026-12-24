@@ -31,7 +31,7 @@ sources:
 # In one Saudi secondary EFL class, students taught with a flipped classroom agreed that it increased communication with their teacher and classmates, but were neutral on whether it increased their autonomy
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
+> **Evidence** · 1 study (2 entries) · causal `r1` · `q1`
 > **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

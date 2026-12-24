@@ -32,7 +32,7 @@ sources:
 # Teachers judged LLM-simulated student ideas realistic and most useful when the ideas sparked sensemaking about student thinking and suggested scaffolds
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · design `r2` · `q2`
+> **Evidence** · 1 study (2 entries) · design `r2` · `q1`
 > **Currency** · newest study 2026 · checked against its sources 2026-12-06 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims

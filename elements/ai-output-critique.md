@@ -28,7 +28,7 @@ The element sits between getting AI output and committing to a final product. It
 #### Requirements
 
 - Criteria are stated before critique begins, ideally from [Criteria Development](../elements/criteria-development.md), so judgments rest on shared standards and not on impressions. Educator review in one study addressed a set of criteria and caught a self-contradictory worked example before delivery ([educator review caught a contradiction](../claims/educator-review-seven-criteria-caught-contradiction.md) [+M]).
-- Learners have the AI output in front of them, plus their own view of the task (a self-assessment, a draft or an expected answer) to compare against. Comparing AI feedback with their own observations led participants to disagree with some suggestions ([comparative evaluation](../claims/ai-comparative-evaluation-critical-reading.md) [+M]).
+- Learners have the AI output in front of them, plus their own view of the task (a self-assessment, a draft or an expected answer) to compare against. Comparing AI feedback with their own observations led participants to disagree with some suggestions ([comparative evaluation](../claims/ai-comparative-evaluation-critical-reading.md) [+W]).
 - Learners record a decision and a reason for each output or part of an output. In one assessment design, the required source trace, interaction evidence, revised answer and justification made AI use visible and assessable ([X1-X2-X3 structure](../claims/x123-made-ai-use-visible-assessable.md) [+W]).
 - Learners have a way to act on the decision: re-prompt, edit by hand, or discard. This links to [Revision](../elements/revision.md).
 - Proposal, untested here: give learners a route to an independent check, such as course materials, a peer or the instructor, rather than asking the same AI to verify itself.
@@ -57,7 +57,7 @@ The element sits between getting AI output and committing to a final product. It
 
 ### Affordances
 
-- Supports [Reflection](../principles/reflection.md): in coded responses to LLM feedback, evidence of reflection was found in most responses ([deep engagement with LLM feedback](../claims/deep-engagement-llm-feedback-reflection-rebuttal-acceptance.md) [+M]).
+- Supports [Reflection](../principles/reflection.md): in coded responses to LLM feedback, evidence of reflection was found in most responses ([deep engagement with LLM feedback](../claims/deep-engagement-llm-feedback-reflection-rebuttal-acceptance.md) [+W]).
 - Serves [Technology Augments, Not Supplants, Processes](../principles/technology-augments-not-supplants-processes.md): learners filtered and selectively adopted AI feedback while keeping pedagogical agency ([selective filtering of AI feedback](../claims/learners-selectively-filter-ai-feedback-agency.md) [+M]).
 - Supports [Assessment for Learning](../principles/assessment-for-learning.md) and [Formative Assessment](../principles/formative-assessment.md): critique records show what learners understand. In a descriptive audit of complete response triads, most contained an explicit technical critique or correction of the sourced answer ([X1-X2-X3 structure](../claims/x123-made-ai-use-visible-assessable.md) [+W]).
 - Works with [Scaffolding](../principles/scaffolding.md): criteria lists, prompts to compare against one's own view, and decision labels can structure the critique. This is a design proposal and is not tested directly here.
@@ -65,8 +65,8 @@ The element sits between getting AI output and committing to a final product. It
 
 ### Claims
 
-- [Comparative evaluation of AI output](../claims/ai-comparative-evaluation-critical-reading.md) [+M]: comparing AI output with one's own judgment taught students that AI is not infallible and reinforced critical reading.
-- [Deep engagement with LLM feedback](../claims/deep-engagement-llm-feedback-reflection-rebuttal-acceptance.md) [+M]: coded student responses showed reflection, rebuttal and acceptance in the large majority, so students made active decisions about what to accept or rebut.
+- [Comparative evaluation of AI output](../claims/ai-comparative-evaluation-critical-reading.md) [+W]: comparing AI output with one's own judgment taught students that AI is not infallible and reinforced critical reading.
+- [Deep engagement with LLM feedback](../claims/deep-engagement-llm-feedback-reflection-rebuttal-acceptance.md) [+W]: coded student responses showed reflection, rebuttal and acceptance in the large majority, so students made active decisions about what to accept or rebut.
 - [Selective filtering](../claims/learners-selectively-filter-ai-feedback-agency.md) [+M]: learners did not adopt AI feedback passively but filtered it and incorporated suggestions selectively.
 - [Provisional thinking partner](../claims/ai-provisional-thinking-partner-iterative-design.md) [+M]: teachers adapted AI outputs iteratively and did not simply copy them.
 - [Educator review caught a contradiction](../claims/educator-review-seven-criteria-caught-contradiction.md) [+M]: review against criteria caught a self-contradictory worked example before delivery.

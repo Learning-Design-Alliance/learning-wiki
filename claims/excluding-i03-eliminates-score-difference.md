@@ -23,7 +23,7 @@ sources:
 # Most of the lower exam score of a digitally trained and graded dental cohort came from one criterion that was measured differently: without it the gap fell from 3.88 to 1.04 points
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q3`
+> **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

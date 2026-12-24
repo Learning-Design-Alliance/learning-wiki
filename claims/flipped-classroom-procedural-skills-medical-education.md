@@ -40,7 +40,7 @@ sources:
 # Flipped classrooms are associated with improved procedural/technical skills in medical education (pooled SMD = 1.80 across four studies), with very wide variation between studies
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (3 entries) · quant-synthesis `r2`–`r3` · `q2`–`q3` · `i3` large
+> **Evidence** · 1 study (3 entries) · quant-synthesis `r2`–`r3` · `q4` · `i3` large
 > **Currency** · newest study 2026 · checked against its sources 2026-10-31 (automated, 3 of 3 entries) · not reviewed by a person
 
 ## Subclaims

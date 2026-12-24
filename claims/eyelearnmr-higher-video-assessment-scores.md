@@ -24,7 +24,7 @@ sources:
 # Medical students using EyelearnMR plus traditional teaching scored significantly higher on a video-based ocular motility assessment than students receiving traditional teaching alone, despite less clinical exposure time
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q3`
+> **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2026 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 > **Design limits** · Tan CJM 2026: groups were assigned but students were analysed as independent (read from the study by two models, 2026-11-05)
 

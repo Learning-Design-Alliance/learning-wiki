@@ -23,7 +23,7 @@ sources:
 # Developmental writing students' drafts scored higher after teacher feedback, with no significant difference between oral, written and combined feedback
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
+> **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2012 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

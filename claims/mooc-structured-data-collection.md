@@ -23,7 +23,7 @@ sources:
 # Nursing students in co-design workshops said an online course's cases helped them learn to collect patient data in a structured way and to catch important cues
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r2` · `q2`
+> **Evidence** · 1 study · design `r2` · `q1`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

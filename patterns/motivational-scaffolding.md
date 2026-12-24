@@ -14,7 +14,7 @@ grain_size: unit
 # Motivational Scaffolding
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 30 claims (18 for, 10 mixed, 2 against) · 27 studies (13 causal, 3 review, 3 design, 2 quant-synthesis, 2 associational, 2 qualitative, 2 theoretical), `q1`–`q4` · 3 of 27 report an effect size · 27 claims rest on one study
+> **Evidence** · 29 claims (18 for, 9 mixed, 2 against) · 26 studies (12 causal, 3 review, 3 design, 2 quant-synthesis, 2 associational, 2 qualitative, 2 theoretical), `q1`–`q4` · 3 of 26 report an effect size · 26 claims rest on one study
 
 ## Description and scope
 

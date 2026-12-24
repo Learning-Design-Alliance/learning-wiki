@@ -23,7 +23,7 @@ sources:
 # Medical students reported more independence in medication reconciliation after a case-based workshop without an experiential patient-care component than before it
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · review `r2` · `q2`
+> **Evidence** · 1 study · review `r2` · `q1`
 > **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

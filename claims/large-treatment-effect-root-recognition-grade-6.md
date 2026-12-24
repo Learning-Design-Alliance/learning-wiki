@@ -32,7 +32,7 @@ sources:
 # Sixth graders in the RAVE vocabulary intervention recognised taught bound roots far better than control students
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 2 studies · 2 causal `r1` · `q2`–`q3` · `i3` large
+> **Evidence** · 2 studies · 2 causal `r1` · `q2` · `i3` large
 > **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

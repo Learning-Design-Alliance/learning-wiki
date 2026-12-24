@@ -41,7 +41,7 @@ sources:
 # Among about 40 viewers who joined a live astronomy quiz, 23% thought summer comes from the Sun being closer and 25% put the polar day and night down to Earth's rotation
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (3 entries) · design `r2` · `q2`
+> **Evidence** · 1 study (3 entries) · design `r2` · `q1`
 > **Currency** · newest study 2023 · checked against its sources 2026-12-22 (automated, 3 of 3 entries) · not reviewed by a person · recheck by 2028: baselines and conditions change
 
 ## Subclaims

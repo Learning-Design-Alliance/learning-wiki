@@ -32,7 +32,7 @@ sources:
 # Pre-service teachers who received NLP-based adaptive feedback were better able to justify their diagnoses than those who received static feedback (reported from Sailer et al.)
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 2 studies · 1 causal `r?`, 1 theoretical `r2` · `q2`–`q3`
+> **Evidence** · 2 studies · 1 causal `r?`, 1 theoretical `r2` · `q2`–`q3` · `i3` large
 > **Currency** · newest study 2023 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims

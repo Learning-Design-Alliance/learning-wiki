@@ -32,7 +32,7 @@ sources:
 # After a learning-sciences training, several d.tech teachers began using low-stakes practice tests and one biology teacher set up spaced, interleaved flashcard practice, according to the school's director of learning
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · design `r1` · `q2`
+> **Evidence** · 1 study (2 entries) · design `r1` · `q1`
 > **Currency** · newest study 2017 · checked against its sources 2026-10-20 (automated, 2 of 2 entries) · not reviewed by a person
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on a source with no registered publication record (a web page, book or unpublished report). It is kept because 2 design pages cite it; treat it as a lead to check, not an established finding.
 

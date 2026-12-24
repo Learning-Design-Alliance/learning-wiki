@@ -23,7 +23,7 @@ sources:
 # Sorting supplied key terms right after reading gave networks closer to an expert's than essays written from memory a month later
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r1` · `q2`
+> **Evidence** · 1 study · associational `r1` · `q1`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

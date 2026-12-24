@@ -14,7 +14,7 @@ grain_size: course
 # Interdisciplinary Theme Integration
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 28 claims (16 for, 12 mixed) · 25 studies (9 qualitative, 7 causal, 4 design, 2 review, 2 associational, 1 theoretical), `q1`–`q3` · 2 of 25 report an effect size · 28 claims rest on one study
+> **Evidence** · 27 claims (16 for, 11 mixed) · 24 studies (9 qualitative, 6 causal, 4 design, 2 review, 2 associational, 1 theoretical), `q1`–`q3` · 2 of 24 report an effect size · 27 claims rest on one study
 
 ## Description and scope
 

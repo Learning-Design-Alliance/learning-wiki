@@ -13,7 +13,7 @@ generated:
 # AITS: An Intelligent Tutoring System for Teaching Search Algorithms
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 AITS is a web-based intelligent tutoring system developed by Grivokostopoulou et al. for teaching undergraduate AI students search algorithms through theory, examples, visualizations, interactive exercises, tests, and adaptive assessment.

@@ -17,7 +17,7 @@ sources:
 # AI-integrated take-home assessment framework built on Bloom's taxonomy with mandatory ChatGPT use
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 The article proposes an assessment framework in which conventional higher-order questions are retained, but "the learners are instructed to use ChatGPT as a mandatory, yet not exclusive, source". Learners must document all prompts and responses in raw form, comment on the AI's responses, and produce a concluding statement. The author argues the prompts reflect learner understanding, the comments necessitate in-depth evaluation, and the concluding statement applies the responses, so the scheme "encompassing all the levels of Bloom's taxonomy" assesses understanding, application, analysis, evaluation and creation.
@@ -37,8 +37,8 @@ The article proposes an assessment framework in which conventional higher-order 
 - critical thinking and problem solving at the higher levels of Bloom's taxonomy: understanding, application, analysis, evaluation and creation
 
 ### Claims
-- [Ai Integrated Exam No Overlap Across Groups](../claims/ai-integrated-exam-no-overlap-across-groups.md) [+M]
-- [Majority Groups Adopted Probing Approach](../claims/majority-groups-adopted-probing-approach.md) [+M]
+- [Ai Integrated Exam No Overlap Across Groups](../claims/ai-integrated-exam-no-overlap-across-groups.md) [+W]
+- [Majority Groups Adopted Probing Approach](../claims/majority-groups-adopted-probing-approach.md) [+W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

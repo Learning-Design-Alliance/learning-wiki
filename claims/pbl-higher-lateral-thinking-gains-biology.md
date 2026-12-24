@@ -23,7 +23,7 @@ sources:
 # High school biology students in a class taught with problem-based learning gained more on a lateral thinking test than students in a conventionally taught class
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3`
+> **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

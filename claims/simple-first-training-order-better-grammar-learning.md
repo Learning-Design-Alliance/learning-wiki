@@ -31,7 +31,7 @@ sources:
 # Learners trained on the simple rule before the complex rule scored higher on an artificial grammar than those trained in the reverse order, a difference confined to the simple rule
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r2` · `q3` · `i3` large
+> **Evidence** · 1 study (2 entries) · causal `r2` · `q2` · `i3` large
 > **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

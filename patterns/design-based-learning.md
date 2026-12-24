@@ -14,7 +14,7 @@ grain_size: unit
 # Design-Based Learning (Iterative Design Cycle)
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 30 claims (17 for, 12 mixed, 1 against) · 22 studies (7 qualitative, 7 design, 5 causal, 2 review, 1 theoretical), `q1`–`q2` · 1 of 22 report an effect size · 30 claims rest on one study
+> **Evidence** · 29 claims (16 for, 12 mixed, 1 against) · 21 studies (7 qualitative, 6 design, 5 causal, 2 review, 1 theoretical), `q1`–`q2` · 1 of 21 report an effect size · 29 claims rest on one study
 
 ## Description and scope
 

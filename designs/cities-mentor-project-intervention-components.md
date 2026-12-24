@@ -17,7 +17,7 @@ sources:
 # Cities Mentor Project intervention components and timing.
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 Cities Mentor Project pairs 6th-grade students attending schools in low-income urban neighborhoods with university mentor-advocates who receive course credit and supervision through a service-learning course. Mentors and mentees attend coping training sessions after-school at partner schools administered by school-affiliated staff from a university-based community mental health center. Mentors connect with teachers and parents for academic advocacy, connect mentees to protective settings at partner community organizations, and practice coping strategies with mentees in real-life situations.

@@ -23,7 +23,7 @@ sources:
 # Nursing students taught with interleaved lung sounds identified new sounds more accurately than students taught with blocked sounds
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r?` · `q2`
+> **Evidence** · 1 study · causal `r?` · `q2` · `i2` medium
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

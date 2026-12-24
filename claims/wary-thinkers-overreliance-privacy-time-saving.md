@@ -24,7 +24,7 @@ sources:
 # One group of instructional designers ("Wary Thinkers") worries about over-reliance on ChatGPT, privacy and copyright but acknowledges that it saves time
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r1` · `q2`
+> **Evidence** · 1 study · associational `r1` · `q1`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person · recheck by 2030: baselines and conditions change
 
 ## Subclaims

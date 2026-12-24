@@ -23,7 +23,7 @@ sources:
 # EFL learners given oral interactive feedback made fewer errors in their revised compositions than learners given explicit correction
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q2` · `i2` medium
+> **Evidence** · 1 study · causal `r2` · `q2` · `i3` large
 > **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
 > **Design limits** · Akbarzadeh 2014: groups were assigned but students were analysed as independent (read from the study by two models, 2026-11-04)
 

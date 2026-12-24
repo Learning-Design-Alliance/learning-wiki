@@ -23,7 +23,7 @@ sources:
 # Adding theory annotations to a video model yields no statistically significant additional skill benefit over the same unannotated model
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r3` · `q3`
+> **Evidence** · 1 study · causal `r3` · `q4` · `i0` negligible
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

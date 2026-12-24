@@ -23,7 +23,7 @@ sources:
 # In second-year nursing students' practice portfolios, only "Discussion on basic care and literature" scored statistically below the 0.7 quality threshold
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r2` · `q2`
+> **Evidence** · 1 study · design `r2` · `q1`
 > **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

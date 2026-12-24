@@ -23,7 +23,7 @@ sources:
 # Physics classes taught with intensive practical work scored 26.0 points higher on later topic tests than on an earlier term exam, against 2.8 points in conventionally taught classes
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q3`
+> **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

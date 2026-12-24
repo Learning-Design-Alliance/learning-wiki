@@ -31,7 +31,7 @@ sources:
 # Primary and middle school students scored higher on an evolution test after four lessons than before, with effect sizes above 0.40 in both tranches and no untaught comparison group
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r2` · `q3` · `i2` medium
+> **Evidence** · 1 study (2 entries) · causal `r2` · `q1` · `i2` medium
 > **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

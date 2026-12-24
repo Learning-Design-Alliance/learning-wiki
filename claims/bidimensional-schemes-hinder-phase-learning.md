@@ -31,7 +31,7 @@ sources:
 # Astronomy educators argue that flat textbook diagrams of the lunar phases make the three-dimensional phenomenon harder to understand and obscure the difference between phases and eclipses
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · theoretical `r?` · `q2`
+> **Evidence** · 1 study (2 entries) · theoretical `r?` · `q1`
 > **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

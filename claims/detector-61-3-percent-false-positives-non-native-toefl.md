@@ -34,7 +34,7 @@ sources:
 # AI-text detectors misclassify authentic TOEFL essays by non-native English speakers at a mean false-positive rate of 61.3% across seven detectors, far more often than native-speaker essays
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 2 studies · 1 review `r3`, 1 associational `r1` · `q3`
+> **Evidence** · 2 studies · 1 review `r3`, 1 associational `r1` · `q2`–`q3`
 > **Currency** · newest study 2026 · checked against its sources 2026-12-10 (automated, 2 of 2 entries) · not reviewed by a person · recheck by 2029: tool and model accuracy changes quickly
 
 ## Subclaims

@@ -23,7 +23,7 @@ sources:
 # Phonics instruction shows a small but statistically significant effect on spelling performance in children and adolescents with reading disabilities
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · quant-synthesis `r3` · `q3` · `i1` small
+> **Evidence** · 1 study · quant-synthesis `r3` · `q4` · `i1` small
 > **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

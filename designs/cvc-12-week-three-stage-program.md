@@ -39,7 +39,7 @@ CVC is a 12-week team-sport intervention in which children aged 8–12 trained "
 - Improve peer interaction ability (initiative, acceptance, coordination, openness, conflict resolution)
 
 ### Claims
-- [Cvc Training Reduces Total Social Anxiety](../claims/cvc-training-reduces-total-social-anxiety.md) [+S]
+- [Cvc Training Reduces Total Social Anxiety](../claims/cvc-training-reduces-total-social-anxiety.md) [+M]
 - Cvc Training Improves Five Peer Interaction Dimensions [+S]
 
 ## Sequence

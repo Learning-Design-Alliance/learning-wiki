@@ -23,7 +23,7 @@ sources:
 # Human-GenAI pedagogical partnership is positively associated with both cognitive vigilance and cognitive offloading among business students
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r2` · `q3` · `i2` medium
+> **Evidence** · 1 study · associational `r2` · `q2` · `i2` medium
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

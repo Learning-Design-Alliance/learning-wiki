@@ -23,7 +23,7 @@ sources:
 # In one study of 18 postgraduate dental students, students reported greater engagement and understanding with problem-based learning in orthodontic training
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · review `r2` · `q2`
+> **Evidence** · 1 study · review `r2` · `q1`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

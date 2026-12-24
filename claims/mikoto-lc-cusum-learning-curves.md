@@ -23,7 +23,7 @@ sources:
 # Colonoscopy trainees with and without mikoto simulator training both progressed along their learning curves; the simulator arm appeared to progress earlier, but its post-training completion rate was not significantly higher
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q2`
+> **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

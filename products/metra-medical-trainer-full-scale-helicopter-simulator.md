@@ -13,7 +13,7 @@ generated:
 # MeTra (Medical Trainer) full-scale helicopter simulator
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 A high-fidelity helicopter simulation system developed by Central Helicopter Service, Ltd. for hands-on training of HEMS professionals in emergency operations.
@@ -22,7 +22,7 @@ A high-fidelity helicopter simulation system developed by Central Helicopter Ser
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [Experienced helicopter medical crew rate a simulator's enclosed space and radio communication as closer to a real helicopter than its vibration, noise and visuals](../claims/metra-simulator-fidelity-ratings.md) [+M]
+- [Experienced helicopter medical crew rate a simulator's enclosed space and radio communication as closer to a real helicopter than its vibration, noise and visuals](../claims/metra-simulator-fidelity-ratings.md) [+W]
 
 ## Related Products and Programmes
 -

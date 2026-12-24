@@ -32,7 +32,7 @@ sources:
 # Dental students scored higher on final exam questions about lectures followed by a low-stakes test than about lectures without one
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r2` · `q3` · `i3` large
+> **Evidence** · 1 study (2 entries) · causal `r2` · `q2` · `i3` large
 > **Currency** · newest study 2026 · checked against its sources 2026-12-22 (automated, 2 of 2 entries) · not reviewed by a person
 > **Design limits** · Kalyva 2026: the intervention came bundled with another change (read from the study by two models, 2026-11-05)
 

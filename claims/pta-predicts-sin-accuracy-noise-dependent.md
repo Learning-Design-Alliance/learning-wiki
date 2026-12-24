@@ -23,7 +23,7 @@ sources:
 # Greater hearing loss predicts lower speech-in-noise comprehension accuracy, with the decline more pronounced at higher noise levels
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3`
+> **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

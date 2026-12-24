@@ -24,7 +24,7 @@ sources:
 # Adaptive fading of worked examples based on current skill level produced better learning outcomes than fixed fading or tutored problem solving
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · review `r1` · `q3`
+> **Evidence** · 1 study · review `r1` · `q2`
 > **Currency** · newest study 2010 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

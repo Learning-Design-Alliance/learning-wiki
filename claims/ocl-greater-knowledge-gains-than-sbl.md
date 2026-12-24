@@ -23,7 +23,7 @@ sources:
 # Teachers who chose online collaborative learning gained more on a short knowledge test than teachers who chose simulation-based learning
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3`
+> **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

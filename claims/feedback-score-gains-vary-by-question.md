@@ -23,7 +23,7 @@ sources:
 # Lab groups scored higher after ChatGPT feedback on their first answers on three of four questions, with no significant change on the fourth
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q2` · `i3` large
+> **Evidence** · 1 study · causal `r1` · `q1` · `i3` large
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

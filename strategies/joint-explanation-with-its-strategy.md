@@ -17,7 +17,7 @@ sources:
 # Instruct pairs to jointly explain problem-solving steps while working with a step-based intelligent tutoring system
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (4 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · 4 claims (4 for) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 4 claims rest on one study
 
 ## Description
 The article structures collaboration loosely in two ways: instructions prompting pairs to jointly explain the steps of video-based worked examples, and the use of a step-based tutoring system. The hypothesis tested was that if self-explanation, peer collaboration, and ITS-based problem solving are combined as the context for collaboration, collaboration will be more effective than individual self-explaining. Dyads followed the same procedure as individuals, with only the instructions and prompts to jointly explain differing.

@@ -23,7 +23,7 @@ sources:
 # Four interviewed secondary accounting students said they enjoyed the demonstration method because of step-by-step explanation or verbal explanation with examples
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q2`
+> **Evidence** · 1 study · causal `r2` · `q1`
 > **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

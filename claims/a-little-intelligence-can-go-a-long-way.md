@@ -23,7 +23,7 @@ sources:
 # Editors of a journal issue argue from the wide classroom use of ASSISTments that a tutoring system with little adaptivity can still succeed in practice
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · review `r1` · `q2`
+> **Evidence** · 1 study · review `r1` · `q1`
 > **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

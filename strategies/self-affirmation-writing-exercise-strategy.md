@@ -17,7 +17,7 @@ sources:
 # Brief in-school self-affirmation writing exercises administered before major assessments
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (1 for, 1 mixed, 1 against) · 3 studies (3 causal), `q3` · 1 of 3 report an effect size · 2 claims rest on one study
+> **Evidence** · 3 claims (1 for, 1 mixed, 1 against) · 3 studies (3 causal), `q1`–`q3` · 1 of 3 report an effect size · 2 claims rest on one study
 
 ## Description
 Students receive a personalized list of things that could be important to them (e.g., Friends and Family, Music, Religion), select the two or three most important, and write a brief essay explaining why those things matter to them. Exercises take about 15-20 minutes, are distributed by classroom teachers, completed quietly and independently during the school day, and are timed to precede major assessments. Comparison students write about how unimportant things might matter to someone else.

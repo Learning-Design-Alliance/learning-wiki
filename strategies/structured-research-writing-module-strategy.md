@@ -44,7 +44,7 @@ The article recommends structured modules in the core medical curriculum focusin
 
 ## Claims
 
-- [When medical students wrote research proposals in small groups, half planned observational studies, 40% intervention studies, and about one in ten described no methodology](../claims/proposal-methodology-distribution-observational-interventional.md) [+M]
+- [When medical students wrote research proposals in small groups, half planned observational studies, 40% intervention studies, and about one in ten described no methodology](../claims/proposal-methodology-distribution-observational-interventional.md) [+W]
 - [The protocol writing model helped students apply theories or concepts to new situations by designing their own study](../claims/protocol-writing-applying-concepts-new-situations.md) [+M]
 - [Research protocol writing in small groups enhanced medical students' critical thinking skills, as perceived by most participants](../claims/protocol-writing-enhanced-critical-thinking-perceptions.md) [+M]
 - [Collaborative research protocol writing enhanced medical students' team working skills, as perceived by participants](../claims/protocol-writing-enhanced-teamwork-perceptions.md) [+M]

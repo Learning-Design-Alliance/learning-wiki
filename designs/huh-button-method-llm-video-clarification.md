@@ -17,7 +17,7 @@ sources:
 # The Huh? button method: LLM-generated rephrased explanations triggered during recorded video lectures
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The article names and describes a method for augmenting recorded lectures: a viewer signals misunderstanding by pressing a button or saying a keyword, the video stops, and the LLM rephrases the last spoken content. As the article states, "The video will stop and the last phrases of the video will get rephrased and explained by a LLM which has access to the transcription of the video." It merges the low interruption threshold of digital experiences with the rephrasing typical of face-to-face explanation.

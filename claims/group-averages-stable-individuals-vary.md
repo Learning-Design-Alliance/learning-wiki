@@ -23,7 +23,7 @@ sources:
 # Group average memory span scores stay similar across days while individual scores vary considerably
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r1` · `q3`
+> **Evidence** · 1 study · associational `r1` · `q1`
 > **Currency** · newest study 1918 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

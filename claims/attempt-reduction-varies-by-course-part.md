@@ -23,7 +23,7 @@ sources:
 # On newer course content, Diagnostic and General LLM feedback were associated with fewer attempts than no feedback and Single-Issue feedback was not; Single-Issue feedback reduced attempts more on older content
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q2`
+> **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

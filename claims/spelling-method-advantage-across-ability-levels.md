@@ -32,7 +32,7 @@ sources:
 # The superiority of the combined directed method held across all ability levels, with the advantage present in every section of a grouped correlation table
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r1`–`r2` · `q2`–`q3`
+> **Evidence** · 1 study (2 entries) · causal `r1`–`r2` · `q2`
 > **Currency** · newest study 1913 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
 > **Design limits** · Winch 1913 (2): the intervention came bundled with another change (read from the study by two models, 2026-10-25)
 

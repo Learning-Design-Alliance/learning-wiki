@@ -30,7 +30,7 @@ sources:
 # Quiet Learning Spaces
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 21 claims (13 for, 7 mixed, 1 against) · 32 studies (11 causal, 8 review, 5 quant-synthesis, 5 associational, 3 theoretical), `q2`–`q4` · 7 of 32 report an effect size · 13 claims rest on one study
+> **Evidence** · 21 claims (13 for, 7 mixed, 1 against) · 32 studies (11 causal, 8 review, 5 quant-synthesis, 5 associational, 3 theoretical), `q1`–`q4` · 7 of 32 report an effect size · 13 claims rest on one study
 
 ## Conditional relationship
 

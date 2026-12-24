@@ -23,7 +23,7 @@ sources:
 # Learners who show more metacognitive activity, especially monitoring, during computer-based learning score higher on transfer
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q3`
+> **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

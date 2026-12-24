@@ -17,7 +17,7 @@ sources:
 # Use a modified Seven Jump PBL process with technology-supported flexibility for blended delivery
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The study employed a modified "Seven Jump" PBL process consisting of six steps: define the problem, brainstorm ideas, develop learning issues, research individually, reconvene to discuss findings, and complete a reflective journal entry. In the B-PBL condition, steps 1-4 were completed in class at the group's own pace, step 5 was conducted via e-campus chat room outside class, and step 6 was a collaborative group reflection submitted as homework.

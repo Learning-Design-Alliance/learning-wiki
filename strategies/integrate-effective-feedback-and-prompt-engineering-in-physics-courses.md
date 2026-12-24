@@ -17,7 +17,7 @@ sources:
 # Integrate principles of effective feedback into AI feedback design and incorporate prompt engineering instruction into introductory physics courses
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (4 for) · 2 studies (1 causal, 1 associational), `q2` · 0 of 2 report an effect size · 4 claims rest on one study
+> **Evidence** · 4 claims (4 for) · 2 studies (1 causal, 1 associational), `q1`–`q2` · 0 of 2 report an effect size · 4 claims rest on one study
 
 ## Description
 Based on the finding that students overwhelmingly preferred feedback from structured prompts — particularly those combining prompt-engineering techniques with principles of effective feedback — the article recommends integrating effective-feedback principles into the design and delivery of AI-generated feedback and teaching prompt engineering in introductory physics courses. The article states its implications include "integrating the principles of effective feedback in design and delivery of feedback through AI systems, and incorporating prompt engineering in introductory physics courses". This operationalizes the Feed Up/Feed Back/Feed Forward components within AI prompt templates.

@@ -17,7 +17,7 @@ sources:
 # A-BASE-DE-PROS service-learning project on SDG 12 at the Universidad Politécnica de Madrid
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 A-BASE-DE-PROS (grant APS22.2003) is a service-learning (ApS) project run at the UPM during 2022, using "el ODS 12 de producción y consumos responsables" as its central axis to raise awareness of the 2030 Agenda among university and pre-university students. Fourteen professors from three centres and 50 university students carried out the service with more than 600 secondary students from six centres in the Comunidad de Madrid, both public and private/concerted. Activities also implicitly addressed SDG 6, 2, 7, 8, 13 and 14.
@@ -40,7 +40,7 @@ A-BASE-DE-PROS (grant APS22.2003) is a service-learning (ApS) project run at the
 - environmental conservation
 
 ### Claims
-- [Aps Sdg Knowledge Increase Abase De Pros](../claims/aps-sdg-knowledge-increase-abase-de-pros.md) [+M]
+- [Aps Sdg Knowledge Increase Abase De Pros](../claims/aps-sdg-knowledge-increase-abase-de-pros.md) [+W]
 
 ## Related Designs
 - 

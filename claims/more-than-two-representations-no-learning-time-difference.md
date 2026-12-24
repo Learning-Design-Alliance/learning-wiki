@@ -23,7 +23,7 @@ sources:
 # Learning time did not differ significantly between more than two and exactly two external representations, on only five effects
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · quant-synthesis `r?` · `q4`
+> **Evidence** · 1 study · quant-synthesis `r?` · `q4` · `i1` small
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

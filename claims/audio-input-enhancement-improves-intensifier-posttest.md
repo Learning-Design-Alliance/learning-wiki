@@ -23,7 +23,7 @@ sources:
 # EFL students who heard English intensifiers in amplified audio before reading them scored higher on an immediate test than a class that only read them
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q3`
+> **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

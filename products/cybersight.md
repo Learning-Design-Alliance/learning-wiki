@@ -13,7 +13,7 @@ generated:
 # Cybersight
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 Cybersight is Orbis International's telemedicine and learning platform for delivering, mentoring, assessing, and tracking remote clinical education and training.
@@ -22,7 +22,7 @@ Cybersight is Orbis International's telemedicine and learning platform for deliv
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [Residents' masked-graded surgical simulation scores were 6.95 points higher (on a 0–32 scale) after a distance wet lab course, in one uncontrolled pre-post study](../claims/distance-wet-lab-improves-masked-oscar-competency-scores.md) [+M]
+- [Residents' masked-graded surgical simulation scores were 6.95 points higher (on a 0–32 scale) after a distance wet lab course, in one uncontrolled pre-post study](../claims/distance-wet-lab-improves-masked-oscar-competency-scores.md) [+W]
 
 ## Related Products and Programmes
 -

@@ -24,7 +24,7 @@ sources:
 # In grade IV, a class mean from one Thorndike-McCall test deviates about 0.31 of a school year from the five-test composite; the author concludes that measuring monthly progress takes composites of 3 or 4 tests
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r2` · `q3`
+> **Evidence** · 1 study · associational `r2` · `q1`
 > **Currency** · newest study 1921 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 1924**: tool and model accuracy changes quickly
 
 ## Subclaims

@@ -23,7 +23,7 @@ sources:
 # Service-learning students who rate their relationships with professors, community partners and peer mentors more positively report greater intention to be civically engaged
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r1` · `q3`
+> **Evidence** · 1 study · associational `r1` · `q2`
 > **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

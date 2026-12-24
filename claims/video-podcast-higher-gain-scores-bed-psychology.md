@@ -24,7 +24,7 @@ sources:
 # B.Ed students taught Educational Psychology with video podcasts, plus feedback and repeat screenings where needed, had higher gain scores than conventionally taught students
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q3`
+> **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2014 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

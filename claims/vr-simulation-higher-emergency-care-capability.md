@@ -24,7 +24,7 @@ sources:
 # Virtual reality simulation training combined with skills training produces higher emergency care capability ratings than conventional training in reserve nurses
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q2`
+> **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2021 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

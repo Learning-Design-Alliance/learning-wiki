@@ -24,7 +24,7 @@ sources:
 # Students' self-reported confidence in using generative AI was higher after the fifth LLM assignment of a semester than after the first, in one class with no comparison group
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q2`
+> **Evidence** · 1 study · causal `r1` · `q1`
 > **Currency** · newest study 2025 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

@@ -23,7 +23,7 @@ sources:
 # Time spent reading unfamiliar words predicted learning of their meaning, over and above the number of times readers met them
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r?` · `q3`
+> **Evidence** · 1 study · associational `r?` · `q2`
 > **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

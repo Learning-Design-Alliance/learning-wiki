@@ -13,7 +13,7 @@ generated:
 # Script Concordance Test (SCT)
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 8 claims (8 for) · 4 studies (2 causal, 1 associational, 1 design), `q2`–`q3` · 1 of 4 report an effect size · 8 claims rest on one study
+> **Evidence** · 8 claims (8 for) · 4 studies (2 causal, 1 associational, 1 design), `q1`–`q3` · 1 of 4 report an effect size · 8 claims rest on one study
 
 ## Description
 The Script Concordance Test, developed by Charlin and colleagues, is a medical-education assessment in which examinees judge how new clinical information supports or undermines diagnostic or management hypotheses, with responses scored against an expert panel.
@@ -31,10 +31,10 @@ The Script Concordance Test, developed by Charlin and colleagues, is a medical-e
 - [Interactive training increases the percentage of valid SCTs produced by junior faculty (41% vs 16%, p<0.001)](../claims/interactive-training-increases-valid-sct-production.md) [+M]
 - [Without training, SCT quality declined between successive writing rounds despite reference material](../claims/sct-quality-declines-without-training.md) [+W]
 - [Training arm remains a significant predictor of SCT validity in adjusted analysis (aOR 2.53)](../claims/trained-arm-predictor-sct-validity-aor-2-53.md) [+W]
-- [Script concordance test performance rose significantly from pre-test to post-test in fourth-year medical students in one uncontrolled pre-post study of a team-based learning course on clinical symptoms](../claims/sct-performance-improves-after-tbl-clinical-reasoning.md) [+M]
+- [Script concordance test performance rose significantly from pre-test to post-test in fourth-year medical students in one uncontrolled pre-post study of a team-based learning course on clinical symptoms](../claims/sct-performance-improves-after-tbl-clinical-reasoning.md) [+W]
 - [A script concordance test developed for first-year DPT students achieves satisfactory internal consistency (Cronbach's alpha 0.74)](../claims/sct-dpt-first-year-cronbach-alpha-074.md) [+M]
 - [The SCT significantly differentiates first-year DPT students from an experienced physical therapist reference panel, with the panel scoring higher](../claims/sct-differentiates-students-reference-panel.md) [+M]
-- [A script concordance test on the acute abdomen was more reliable with aggregate or distance scoring (Cronbach's α 0.75 to 0.79) than with single-best-answer scoring (0.68)](../claims/sct-acute-abdomen-reliability-acceptable-except-sba.md) [+M]
+- [A script concordance test on the acute abdomen was more reliable with aggregate or distance scoring (Cronbach's α 0.75 to 0.79) than with single-best-answer scoring (0.68)](../claims/sct-acute-abdomen-reliability-acceptable-except-sba.md) [+W]
 - [Medical students' SCT scores fell more than three expert standard deviations below the expert mean, clearly differentiating students from experts](../claims/sct-students-three-expert-sd-below-experts.md) [+M]
 
 ## Related Products and Programmes

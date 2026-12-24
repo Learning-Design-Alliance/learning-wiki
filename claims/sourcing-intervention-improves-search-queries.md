@@ -23,7 +23,7 @@ sources:
 # Upper secondary students taught a teacher-led sourcing unit used source features in search queries more often at post-test than a non-randomised comparison group
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3`
+> **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

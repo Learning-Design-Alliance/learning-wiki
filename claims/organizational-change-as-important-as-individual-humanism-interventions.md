@@ -23,7 +23,7 @@ sources:
 # Medical faculty describe organizational culture, leadership, time and practice structures as helping or hindering humanistic practice, and the study's authors judge organizational change at least as important as work with individuals
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · qualitative `r3` · `q2`
+> **Evidence** · 1 study · qualitative `r3` · `q1`
 > **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

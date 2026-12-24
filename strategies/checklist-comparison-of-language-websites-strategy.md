@@ -39,7 +39,7 @@ A concrete procedure drawn from the study: design a checklist covering functiona
 
 ## Claims
 
-- [Four free English-learning websites did worst on a functionality checklist at tracking learners' progress and assessing their speaking and writing](../claims/comparative-technical-study-four-english-websites.md) [+M]
+- [Four free English-learning websites did worst on a functionality checklist at tracking learners' progress and assessing their speaking and writing](../claims/comparative-technical-study-four-english-websites.md) [+W]
 - [Free English-learning websites lack the first-use guidance, interaction and task feedback that self-directed learners need, a checklist review of four sites suggests](../claims/web-performance-strengthens-autonomous-learner-experience.md) [~W]
 
 ## Related Strategies

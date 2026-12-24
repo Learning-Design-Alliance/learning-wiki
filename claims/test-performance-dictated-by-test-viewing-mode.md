@@ -23,7 +23,7 @@ sources:
 # In basic laparoscopic tasks, novices' test performance depended on the viewing mode used during testing, with no significant difference by training mode
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
+> **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

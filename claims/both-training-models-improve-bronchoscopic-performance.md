@@ -23,7 +23,7 @@ sources:
 # After 60 minutes of practice on either a clock model or an airway manikin, anesthesia residents reached the carina of a normal-airway manikin faster than before training
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3`
+> **Evidence** · 1 study · causal `r2` · `q1`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

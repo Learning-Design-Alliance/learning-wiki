@@ -31,7 +31,7 @@ sources:
 # Students given the full-complexity task from the start reported higher germane load in the first round only, with no group difference two days later
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r1`–`r2` · `q3` · `i0`–`i3`
+> **Evidence** · 1 study (2 entries) · causal `r1`–`r2` · `q2` · `i0`–`i3`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

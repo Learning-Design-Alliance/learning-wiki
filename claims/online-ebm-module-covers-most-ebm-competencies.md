@@ -23,7 +23,7 @@ sources:
 # A document review found the online EBM module covered most EBM competencies, though critical appraisal focused only on randomised controlled trials and guidelines
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r2` · `q2`
+> **Evidence** · 1 study · design `r2` · `q1`
 > **Currency** · newest study 2013 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

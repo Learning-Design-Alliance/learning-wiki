@@ -14,7 +14,7 @@ grain_size: unit
 # Self-Regulated Strategy Development (SRSD)
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 30 claims (18 for, 10 mixed, 2 against) · 20 studies (12 causal, 3 quant-synthesis, 2 associational, 2 theoretical, 1 review), `q1`–`q4` · 7 of 20 report an effect size · 26 claims rest on one study
+> **Evidence** · 30 claims (18 for, 11 mixed, 1 against) · 20 studies (12 causal, 3 quant-synthesis, 2 associational, 2 theoretical, 1 review), `q1`–`q4` · 7 of 20 report an effect size · 26 claims rest on one study
 
 ## Description and scope
 

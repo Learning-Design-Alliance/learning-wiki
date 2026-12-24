@@ -24,7 +24,7 @@ sources:
 # In three successful optics lab projects, students balanced their own agency with instructor mentorship and peer collaboration by dividing labor and brainstorming solutions together
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · qualitative `r3` · `q2`
+> **Evidence** · 1 study · qualitative `r3` · `q1`
 > **Currency** · newest study 2017 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

@@ -32,7 +32,7 @@ sources:
 # A microbiology major taking physiology alongside physics described the overlap between the two courses as helping her see physics as relevant
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · qualitative `r?` · `q2`
+> **Evidence** · 1 study (2 entries) · qualitative `r?` · `q1`
 > **Currency** · newest study 2019 · checked against its sources 2026-12-22 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims

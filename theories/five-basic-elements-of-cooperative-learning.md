@@ -18,7 +18,7 @@ sources:
 # Five basic elements make cooperative learning work: positive interdependence, face-to-face interaction, individual accountability, interpersonal and small group skills, and group processing
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 13 claims (13 for) · 12 studies (7 causal, 2 quant-synthesis, 1 review, 1 qualitative, 1 design), `q1`–`q4` · 4 of 12 report an effect size · 12 claims rest on one study
+> **Evidence** · 12 claims (12 for) · 11 studies (7 causal, 2 quant-synthesis, 1 review, 1 qualitative), `q2`–`q4` · 4 of 11 report an effect size · 11 claims rest on one study
 
 ## Description
 The report presents five essential basic elements that must be "precisely structured into every learning group" for cooperative learning to work. Positive interdependence means students feel they "sink or swim" together, created through mutual goals, joint rewards, shared materials, and assigned roles. Face-to-face interaction holds that beneficial outcomes come from interaction patterns and verbal exchanges such as oral summarizing and elaborating. Individual accountability requires frequently stressing and assessing individual learning. Interpersonal and small group skills must be taught by teachers, and group processing gives students time and procedures to analyze how well their groups are functioning. These elements were woven throughout the staff development sessions and listed in each manual activity.

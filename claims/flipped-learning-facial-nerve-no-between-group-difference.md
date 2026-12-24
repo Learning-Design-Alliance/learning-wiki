@@ -23,7 +23,7 @@ sources:
 # Facial nerve anatomy scores rose after both flipped and traditional teaching, with no statistically significant difference between the groups
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3`
+> **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

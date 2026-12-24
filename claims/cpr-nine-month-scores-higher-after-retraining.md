@@ -23,7 +23,7 @@ sources:
 # Nine months after retraining, CPR knowledge and skills were statistically higher than nine months after the first training
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q3`
+> **Evidence** · 1 study · causal `r1` · `q1`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

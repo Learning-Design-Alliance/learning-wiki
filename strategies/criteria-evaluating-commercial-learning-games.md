@@ -17,7 +17,7 @@ sources:
 # Use review-derived criteria to evaluate commercial learning games when educators must select quickly
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 2 studies (1 review, 1 theoretical), `q1` · 0 of 2 report an effect size · 2 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 theoretical), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 Lee's response proposes extending academic learning-game design knowledge to commercial games, which are more accessible to educators under time pressure. The editorial states Lee "argues that Ke's work could serve the generation of a set of criteria for evaluating commercial games" and presents "a more comprehensible list of characteristics" to guide that evaluation.

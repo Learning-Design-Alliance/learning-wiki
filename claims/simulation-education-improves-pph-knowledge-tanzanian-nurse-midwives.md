@@ -23,7 +23,7 @@ sources:
 # Student nurse-midwives' knowledge of postpartum hemorrhage prevention and management rose from pre-test to post-test after simulation-based education, in one uncontrolled pre-post study (Tanzania)
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q2`
+> **Evidence** · 1 study · causal `r1` · `q1`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

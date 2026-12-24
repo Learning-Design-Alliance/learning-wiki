@@ -14,7 +14,7 @@ generated:
 # Peyton's four-step approach
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 16 claims (14 for, 1 mixed, 1 against) · 11 studies (6 causal, 2 review, 2 design, 1 quant-synthesis), `q2`–`q3` · 3 of 11 report an effect size · 15 claims rest on one study
+> **Evidence** · 16 claims (14 for, 1 mixed, 1 against) · 11 studies (6 causal, 2 review, 2 design, 1 quant-synthesis), `q1`–`q3` · 3 of 11 report an effect size · 15 claims rest on one study
 
 ## Description
 A structured clinical-skills teaching framework that sequences demonstration, deconstruction, comprehension, and independent performance, used by instructors to teach procedural skills.
@@ -40,7 +40,7 @@ A structured clinical-skills teaching framework that sequences demonstration, de
 - [The essentials of the IO access procedure can be taught to medical students in a four-hour human cadaver course using a modified Walker and Peyton four-step approach](../claims/io-access-taught-four-step-cadaver-course.md) [+M]
 - [Peyton's four-step approach yields significantly higher practical skill scores than conventional instruction for complex spinal manipulation](../claims/peyton-four-step-superior-ospe-spinal-manipulation.md) [+M]
 - [Complex spinal manipulation skills decline significantly within at least 6 months regardless of instructional method](../claims/spinal-manipulation-skills-decline-six-months.md) [~M]
-- [Students' nasogastric tube checklist scores rose from the first to the sixth practice repetition under both high- and low-frequency feedback](../claims/repetitive-practice-intermittent-feedback-improves-procedural-skills.md) [+M]
+- [Students' nasogastric tube checklist scores rose from the first to the sixth practice repetition under both high- and low-frequency feedback](../claims/repetitive-practice-intermittent-feedback-improves-procedural-skills.md) [+W]
 - [The 4-stage teaching technique produces chest compression rate, depth, and hand placement comparable to the conventional 2-stage technique in first-year medical students](../claims/four-stage-versus-two-stage-no-difference-compression-quality.md) [-M]
 - [Best-practice skills lab training produces significantly higher checklist performance than a “see one, do one” approach for both nasogastric tube insertion and i.v. cannulation, with large effect sizes at training and follow-up](../claims/bpsl-immediate-checklist-superiority.md) [+M]
 - [BPSL-trained students show significantly better skill retention than TRAD students at 3-month follow-up](../claims/bpsl-better-retention-3-months.md) [+M]

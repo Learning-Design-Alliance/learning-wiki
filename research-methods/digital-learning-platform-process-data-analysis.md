@@ -13,7 +13,7 @@ generated:
 # Digital learning platform process-data analysis
 
 > **Research Method** · [All research methods](index.md)
-> **Evidence** · 10 claims (8 for, 2 mixed) · 6 studies (3 associational, 1 review, 1 design, 1 theoretical), `q2` · 1 of 6 report an effect size · 10 claims rest on one study
+> **Evidence** · 10 claims (8 for, 2 mixed) · 6 studies (3 associational, 1 review, 1 design, 1 theoretical), `q1`–`q2` · 1 of 6 report an effect size · 10 claims rest on one study
 
 ## Description
 The report urges researchers to use the robust log data DLPs generate, such as which tasks students begin, time spent, and detailed progress. Such data can reveal attrition or compliance indirectly and "may serve as a measure of important intermediate outcomes, or mediators, that are often very difficult to collect in conventional research settings." Researchers unfamiliar with log data should work with platform teams and review codebooks and data dictionaries.
@@ -34,7 +34,7 @@ The report urges researchers to use the robust log data DLPs generate, such as w
 - [Delayed start during math practice predicts standardized ELA test performance (β=.10 SD, p<.001)](../claims/delayed-start-math-predicts-ela-outcomes.md) [+M]
 - [Early starters (<5 min delay) show greater outcome growth while chronic delayers (>13 min) show negative trends relative to regular starters](../claims/early-starter-chronic-delayer-subgroups.md) [+M]
 - [Question specificity during Socratic AI tutoring correlates mildly but positively with self-reported expected course grade (Pearson r ≈ 0.43), with substantial scatter](../claims/question-specificity-correlates-expected-grade.md) [+M]
-- [During one Socratic AI tutoring session, the share of students asking specific rather than broad questions rose from about 10–15% in the first turn to about 58% by the fourth](../claims/question-specificity-rises-over-socratic-ai-dialogue.md) [+M]
+- [During one Socratic AI tutoring session, the share of students asking specific rather than broad questions rose from about 10–15% in the first turn to about 58% by the fourth](../claims/question-specificity-rises-over-socratic-ai-dialogue.md) [+W]
 - [Four distinct session-level engagement types emerge in GenAI Tutor use: Deep, Shallow, Routine-Learning, and Exam-Driven](../claims/four-session-engagement-types-genai-tutor.md) [+M]
 - [Shallow engagement with a GenAI Tutor persists over time, while deep engagers transition flexibly across engagement types](../claims/shallow-engagement-persists-deep-flexible.md) [+M]
 - [Behavioural engagement indicators such as platform interaction and task completion do not by themselves establish cognitive engagement with mathematical ideas](../claims/behavioural-engagement-not-cognitive-engagement.md) [~W]

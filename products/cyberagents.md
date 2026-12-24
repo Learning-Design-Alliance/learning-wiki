@@ -13,7 +13,7 @@ generated:
 # CyberAGENTS
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 4 claims (4 for) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · 3 claims (3 for) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 3 claims rest on one study
 
 ## Description
 A custom orchestrator-worker framework developed by Hornung et al. that coordinates Challenge, Buddy, Critic, and Reward agents to deliver adaptive cybersecurity learning challenges, support, feedback, and progression.

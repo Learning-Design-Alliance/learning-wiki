@@ -23,7 +23,7 @@ sources:
 # Pharmacy students who ran a breast cancer awareness campaign said in focus groups that they applied what they learned to their own health habits and to further outreach
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · qualitative `r3` · `q2`
+> **Evidence** · 1 study · qualitative `r3` · `q1`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

@@ -23,7 +23,7 @@ sources:
 # A single KDIGO-based training session did not significantly improve composite care quality (40.6% to 44.4%; OR 1.17, p=0.802), a null result attributed to underpowering.
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q2`
+> **Evidence** · 1 study · causal `r1` · `q1`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

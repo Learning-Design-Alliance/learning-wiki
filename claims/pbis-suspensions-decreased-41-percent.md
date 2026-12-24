@@ -23,7 +23,7 @@ sources:
 # Out-of-school suspensions fell 41%, from 976 to 580, at one middle school using PBIS alongside mentoring and family engagement programs, with no comparison school
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r2` · `q2`
+> **Evidence** · 1 study · design `r2` · `q1`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

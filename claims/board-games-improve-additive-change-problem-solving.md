@@ -23,7 +23,7 @@ sources:
 # Third graders who played mathematical board games at school for two months did better on additive-change (transformation) problems than a comparison group
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q2` · `i0` negligible
+> **Evidence** · 1 study · causal `r2` · `q2` · `i2` medium
 > **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

@@ -32,7 +32,7 @@ sources:
 # Students rated the flipped-learning component highest and the GenAI module lower, with GenAI rated stronger for ideation than for time saving or direct output use
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
+> **Evidence** · 1 study (2 entries) · causal `r1` · `q1`
 > **Currency** · newest study 2026 · checked against its sources 2026-10-20 (automated, 2 of 2 entries) · not reviewed by a person
 > **Design limits** · Hong Qu 2026: no comparison group · Hong Qu 2026 (2): no comparison group (read from the study by two models, 2026-10-25)
 

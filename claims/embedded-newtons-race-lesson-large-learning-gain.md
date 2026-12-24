@@ -23,7 +23,7 @@ sources:
 # Ninth graders scored much higher on game-related force and motion questions after a lesson built around the game Newton's Race than before it
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r2` · `q2` · `i3` large
+> **Evidence** · 1 study · design `r2` · `q1` · `i3` large
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

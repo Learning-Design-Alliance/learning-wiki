@@ -23,7 +23,7 @@ sources:
 # First-year physics students given mechanics problems without free-body diagrams, most of whom drew their own, outscored students given ready-made diagrams
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3`
+> **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
 > **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

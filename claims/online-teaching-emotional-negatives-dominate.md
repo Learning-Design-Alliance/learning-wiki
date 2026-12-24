@@ -23,7 +23,7 @@ sources:
 # In interviews with 20 Israeli teachers, most emotional statements about online distance teaching were negative, expressing frustration, sadness, and detachment from students
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · qualitative `r2` · `q2`
+> **Evidence** · 1 study · qualitative `r2` · `q1`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

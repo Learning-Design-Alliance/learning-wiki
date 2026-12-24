@@ -17,7 +17,7 @@ sources:
 # Integrate aesthetic pictures into physics tasks at the start of a lesson and for application and transfer
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 7 claims (1 for, 6 mixed) · 8 studies (7 causal, 1 quant-synthesis), `q2`–`q3` · 3 of 8 report an effect size · 6 claims rest on one study
+> **Evidence** · 7 claims (1 for, 6 mixed) · 8 studies (7 causal, 1 quant-synthesis), `q2`–`q3` · 4 of 8 report an effect size · 6 claims rest on one study
 
 ## Description
 The article recommends overcoming the dichotomy between decorative and instructional pictures by using aesthetic pictures inside picture-related tasks, so they serve an instructional purpose beyond decoration. The authors see two stages: tasks with aesthetic pictures "can be used at the beginning of a lesson or teaching sequence to provide immersion in a topic and spark interest", and later "APs can be applied in tasks for application and transfer".

@@ -23,7 +23,7 @@ sources:
 # The behavior performance benefit of simulation-based training is only significant for flexible laryngoscopy or bronchoscopy training, not direct laryngoscopy
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · quant-synthesis `r3` · `q2` · `i2` medium
+> **Evidence** · 1 study · quant-synthesis `r3` · `q4` · `i2` medium
 > **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

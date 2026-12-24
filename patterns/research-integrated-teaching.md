@@ -14,7 +14,7 @@ grain_size: course
 # Research-Integrated Teaching
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 31 claims (22 for, 7 mixed, 2 against) · 23 studies (8 causal, 8 design, 4 qualitative, 1 quant-synthesis, 1 review, 1 associational), `q1`–`q3` · 2 of 23 report an effect size · 31 claims rest on one study
+> **Evidence** · 29 claims (21 for, 6 mixed, 2 against) · 22 studies (8 causal, 7 design, 4 qualitative, 1 quant-synthesis, 1 review, 1 associational), `q1`–`q3` · 2 of 22 report an effect size · 29 claims rest on one study
 
 ## Description and scope
 

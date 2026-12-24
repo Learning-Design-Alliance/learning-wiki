@@ -23,7 +23,7 @@ sources:
 # In middle school science textbooks, 93% of process diagrams prompted students to make a comparison, against 20% of photos
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r2` · `q3`
+> **Evidence** · 1 study · associational `r2` · `q2`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

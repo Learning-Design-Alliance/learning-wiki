@@ -23,7 +23,7 @@ sources:
 # Third graders who made concept maps lost fewer points over five days after a science unit than peers who answered teacher questions, though the difference in loss was not tested
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q3`
+> **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

@@ -31,7 +31,7 @@ sources:
 # The authors observed that choosing one's own investigation target engaged students, and common pitfalls are defining signal length N and sample spacing Ts and failing to crop the data window
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · design `r2` · `q2`
+> **Evidence** · 1 study (2 entries) · design `r2` · `q1`
 > **Currency** · newest study 2023 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims

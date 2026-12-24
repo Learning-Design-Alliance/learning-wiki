@@ -24,7 +24,7 @@ sources:
 # BICS-level language can be acquired in about two years regardless of age on arrival and first language
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · review `r1` · `q2`
+> **Evidence** · 1 study · review `r1` · `q1`
 > **Currency** · newest study 2006 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2011**: baselines and conditions change
 
 ## Subclaims

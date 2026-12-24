@@ -24,7 +24,7 @@ sources:
 # In a TBL physiology course, higher-cognitive-level questions were associated with significantly more conceptual explanations in team discussions than lower-level questions
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · qualitative `r3` · `q3`
+> **Evidence** · 1 study · qualitative `r3` · `q2`
 > **Currency** · newest study 2020 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

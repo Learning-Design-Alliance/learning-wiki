@@ -23,7 +23,7 @@ sources:
 # Some participants reported deliberately exploring wrong paths in the virtual patient to learn from the feedback built into the scenarios
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · qualitative `r2` · `q2`
+> **Evidence** · 1 study · qualitative `r2` · `q1`
 > **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

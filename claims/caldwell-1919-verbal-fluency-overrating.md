@@ -23,7 +23,7 @@ sources:
 # Grades may over-rate students who talk readily: in a 1919 account, a Sophomore who always recited ranked fourth in grades but twenty-fourth on intelligence tests
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r1` · `q2`
+> **Evidence** · 1 study · associational `r1` · `q1`
 > **Currency** · newest study 1919 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

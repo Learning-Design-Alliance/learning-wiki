@@ -23,7 +23,7 @@ sources:
 # Among students with severe reading difficulties, higher attainment value is related to fewer negative emotions before a reading task, while attainment value is unrelated to anticipatory negative emotions for students with No or Mild RD
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
+> **Evidence** · 1 study · associational `r2` · `q2` · `i3` large
 > **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

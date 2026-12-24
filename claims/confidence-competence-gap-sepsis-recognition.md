@@ -24,7 +24,7 @@ sources:
 # Most pre-hospital practitioners said they were confident in recognising sepsis, but only a third correctly judged that a patient without sepsis did not have it
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r2` · `q3`
+> **Evidence** · 1 study · associational `r2` · `q1`
 > **Currency** · newest study 2026 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

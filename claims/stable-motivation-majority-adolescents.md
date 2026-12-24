@@ -24,7 +24,7 @@ sources:
 # A majority of adolescents (about 63%) followed stable trajectories of physics and chemistry motivation across middle and high school
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r3` · `q3`
+> **Evidence** · 1 study · associational `r3` · `q2`
 > **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2021**: baselines and conditions change
 
 ## Subclaims

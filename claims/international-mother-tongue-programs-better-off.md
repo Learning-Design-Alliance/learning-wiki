@@ -23,7 +23,7 @@ sources:
 # A literature review states that first-language and bilingual programs in Peru, Bolivia, and the United States leave students better off for acquiring knowledge in their mother tongues
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q2`
+> **Evidence** · 1 study · causal `r2` · `q1`
 > **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

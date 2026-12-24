@@ -31,7 +31,7 @@ sources:
 # Primary students whose teachers used MITCA homework reported better management of their study environment after twelve weeks than students given traditional homework
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r1` · `q3` · `i1` small
+> **Evidence** · 1 study (2 entries) · causal `r1` · `q2` · `i1` small
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

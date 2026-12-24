@@ -48,7 +48,7 @@ sources:
 # Hackathon participants reported increases in understanding, interest, skills, and confidence, and most expected to apply what they learned within the following year
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (4 entries) · design `r2`–`r3` · `q1`–`q2`
+> **Evidence** · 1 study (4 entries) · design `r2`–`r3` · `q1`
 > **Currency** · newest study 2025 · checked against its sources 2026-12-05 (automated, 4 of 4 entries) · not reviewed by a person
 
 ## Subclaims

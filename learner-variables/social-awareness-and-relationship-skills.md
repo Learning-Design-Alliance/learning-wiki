@@ -13,7 +13,7 @@ generated:
 # Social Awareness and Relationship Skills
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 394 claims (257 show a difference, 81 mixed, 56 no difference) · 280 studies (125 causal, 54 review, 50 associational, 21 quant-synthesis, 18 qualitative, 7 design, 5 theoretical), `q1`–`q4` · 80 of 280 report an effect size · 385 claims rest on one study
+> **Evidence** · 393 claims (256 show a difference, 81 mixed, 56 no difference) · 279 studies (125 causal, 54 review, 50 associational, 21 quant-synthesis, 18 qualitative, 6 design, 5 theoretical), `q1`–`q4` · 81 of 279 report an effect size · 384 claims rest on one study
 
 ## Description
 Social awareness is the ability to take another person's perspective, read their feelings and understand the social norms of a setting; relationship skills are the ability to make and keep positive relationships, cooperate, communicate clearly and handle conflict. They are usually measured by parent, teacher and self-report rating scales of social-emotional competence, and by self-report scales of empathy and of how well a learner feels they fit in.
@@ -194,7 +194,7 @@ The page overlaps with [emotional intelligence](emotional-intelligence.md), whic
 - [Among well-described quantitative NM programme evaluations, statistically significant impacts were reported for increased empathy (three programmes) and increased perspective-taking/reflection (one programme)](../claims/nm-significant-gains-empathy-perspective-taking.md) [+M] — instruction changes it
 - [Empathy levels among medical students show equivocal trajectories across educational years, with significantly lower levels reported in 14 of 30 studies and higher, mixed or unchanged levels in the remainder](../claims/medical-student-empathy-trajectory-equivocal.md) [~W] — instruction changes it
 - [Psychosocial factors (bullying, interpersonal skills) and executive cognitive functions may mediate the obesity–achievement association](../claims/psychosocial-executive-mediation-obesity-achievement.md) [~M] — learners who differ on it differ in outcomes
-- [Caregivers' questionnaire ratings of empathy and confidence in caring were higher after the Through the D'mentia Lens virtual reality simulation and e-learning course, in one group with no comparison](../claims/tdl-virtual-reality-improved-empathy-confidence.md) [+M] — instruction changes it
+- [Caregivers' questionnaire ratings of empathy and confidence in caring were higher after the Through the D'mentia Lens virtual reality simulation and e-learning course, in one group with no comparison](../claims/tdl-virtual-reality-improved-empathy-confidence.md) [+W] — instruction changes it
 - [Well-described qualitative evaluations of NM programmes reported positive impacts most frequently on relationship-building (15 programmes), empathy (10) and perspective-taking/reflection (10)](../claims/nm-qualitative-evaluations-competency-impacts.md) [+M] — instruction changes it
 - [PTR-YC increases preschool children's social skills more than business-as-usual, as measured by the SSIS social skills subscale](../claims/ptr-yc-increases-ssis-social-skills-vs-bau.md) [+M] — instruction changes it
 - [Average parent–teacher congruent communication significantly moderates CBC's effect on teacher-reported children's social skills in a randomized trial of children with behavioral concerns](../claims/average-congruence-moderates-cbc-teacher-reported-social-skills.md) [+M] — an instructional effect differs with it

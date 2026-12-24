@@ -17,7 +17,7 @@ sources:
 # Deploy 'Tuberculosis Alert' beyond classrooms in community outreach, awareness campaigns, and screening-related educational activities
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 qualitative), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 qualitative), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The authors recommend broadening the game's use beyond school settings: "'Tuberculosis Alert' may also have value in community outreach, awareness campaigns, or screening-related educational activities across different TB incidence settings". They also suggest exploring "its use ... within TB drug and vaccine projects to support engagement and communication with affected individuals, families, and communities", and state that future research should assess these broader applications.

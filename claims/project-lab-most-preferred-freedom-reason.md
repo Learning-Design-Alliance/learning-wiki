@@ -23,7 +23,7 @@ sources:
 # Students most frequently preferred the highest-agency Project Lab unit, with freedom the most common stated reason
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · qualitative `r3` · `q3`
+> **Evidence** · 1 study · qualitative `r3` · `q1`
 > **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

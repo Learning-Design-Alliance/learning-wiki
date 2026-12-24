@@ -72,7 +72,7 @@ sources:
 # Anesthesiology residents' anesthetic-drug knowledge scores rose significantly from pretest to posttest around a card-game session, in a single-group study with no control group
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (7 entries) · causal `r1` · `q3`
+> **Evidence** · 1 study (7 entries) · causal `r1` · `q1`
 > **Currency** · newest study 2026 · checked against its sources 2026-12-05 (automated, 7 of 7 entries) · not reviewed by a person
 
 ## Subclaims

@@ -23,7 +23,7 @@ sources:
 # In an early study, teams using VoiceViz, a proactive Proberbot that asks open-ended questions when they appear stuck, were reported to have deeper discussions and generate more hypotheses
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · qualitative `r1` · `q2`
+> **Evidence** · 1 study · qualitative `r1` · `q1`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

@@ -24,7 +24,7 @@ sources:
 # The 5-item DPCC-MS matches a longer validated scale on internal consistency and convergent validity, with higher average inter-rater reliability that varied widely between rater pairs
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r2` · `q3`
+> **Evidence** · 1 study · associational `r2` · `q2`
 > **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2020**: tool and model accuracy changes quickly
 
 ## Subclaims

@@ -17,7 +17,7 @@ sources:
 # Use propensity-score matching to minimize selection bias when randomized control groups are unavailable
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 2 studies (2 causal), `q2`–`q3` · 0 of 2 report an effect size · 2 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 Propensity-score matching is a type of nonrandomized study that can minimize selection bias and estimate treatment effects on outcomes by matching students inside the treatment group with doppelgangers in a comparator group. Only corresponding students with a high degree of similarity on relevant variables should be paired. The authors note it "has been only recently applied in the evaluation of learning environments, in particular in studying MOOCs".

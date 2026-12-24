@@ -23,7 +23,7 @@ sources:
 # Secondary students' chemistry knowledge scores rose from pretest to posttest around a single game-based session, with no group that did not play for comparison
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium
+> **Evidence** · 1 study · causal `r2` · `q1` · `i2` medium
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 > **Design limits** · Hu 2024: the intervention came bundled with another change (read from the study by two models, 2026-10-25)
 

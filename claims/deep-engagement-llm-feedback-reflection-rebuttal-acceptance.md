@@ -32,7 +32,7 @@ sources:
 # When an assignment required students to respond to an LLM's critique of their argument, most responses showed reflection, rebuttal and acceptance of the feedback
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · design `r2` · `q2`
+> **Evidence** · 1 study (2 entries) · design `r2` · `q1`
 > **Currency** · newest study 2025 · checked against its sources 2026-12-22 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims

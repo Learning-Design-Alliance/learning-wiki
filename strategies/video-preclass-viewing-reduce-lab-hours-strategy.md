@@ -17,7 +17,7 @@ sources:
 # Assign interactive video pre-class viewing to reduce in-person laboratory hours
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 6 claims (5 for, 1 mixed) · 3 studies (3 causal), `q2`–`q3` · 0 of 3 report an effect size · 6 claims rest on one study
+> **Evidence** · 6 claims (5 for, 1 mixed) · 3 studies (3 causal), `q1`–`q3` · 0 of 3 report an effect size · 6 claims rest on one study
 
 ## Description
 The article recommends that nursing educators use interactive educational videos as a pre-class preparation strategy, allowing students to watch skill demonstrations at home before attending laboratory sessions. The authors state that 'Watching interactive videos before coming to class allows students to better prepare for the class, thus reducing time for lectures and providing more time for practice and feedback.' This strategy was implemented by having the experimental group watch the video at home and attend six-hour rather than eight-hour laboratory sessions.
@@ -44,7 +44,7 @@ The article recommends that nursing educators use interactive educational videos
 - [Interactive educational video is as effective as traditional demonstration for nursing students' skill competency in oral medication administration](../claims/interactive-video-as-effective-as-demonstration-skill.md) [+M]
 - [Students report high satisfaction with both interactive video and traditional demonstration approaches](../claims/high-satisfaction-both-video-and-demonstration.md) [+M]
 - [FCCL students showed high engagement with pre-class videos (average 2.8 of 3 videos viewed weekly; 78.5% average viewing proportion)](../claims/fccl-high-pre-class-video-engagement.md) [+M]
-- [Students perceived flipped learning as having a distinct set of affordances (flexible video access, preparation, interaction) and constraints (video length, lack of guidance while watching)](../claims/flipped-learning-affordances-constraints-perceptions.md) [~M]
+- [Students perceived flipped learning as having a distinct set of affordances (flexible video access, preparation, interaction) and constraints (video length, lack of guidance while watching)](../claims/flipped-learning-affordances-constraints-perceptions.md) [~W]
 
 ## Related Patterns
 - [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out See

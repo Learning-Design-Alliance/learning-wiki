@@ -17,7 +17,7 @@ sources:
 # Virtual Room of Error design pattern: 360-degree hazard-embedded scene with gamification, shared notebook, and real-time interprofessional teams
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 5 claims (5 for) · 3 studies (2 review, 1 design), `q2` · 0 of 3 report an effect size · 5 claims rest on one study
+> **Evidence** · 4 claims (4 for) · 3 studies (2 review, 1 design), `q2` · 0 of 3 report an effect size · 4 claims rest on one study
 
 ## Description
 A reusable session-level design in which interprofessional teams of about five enter a hazard-embedded virtual patient room simultaneously and operate independently to identify and document patient safety hazards under time pressure. "The room features 13 errors linked to patient safety hazards"; a red-flashing countdown in the final minute heightens stress, and a shared digital notebook with notifications supports real-time collaborative documentation across professional boundaries.

@@ -23,7 +23,7 @@ sources:
 # One teacher concluded from action research that writing attitudes are best changed by building a community with a genuine purpose for writing, not by fixing individuals
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · qualitative `r2` · `q2`
+> **Evidence** · 1 study · qualitative `r2` · `q1`
 > **Currency** · newest study 2011 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

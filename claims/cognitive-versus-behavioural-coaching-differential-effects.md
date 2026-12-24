@@ -32,7 +32,7 @@ sources:
 # Cognitive-only coaching improved accounting students' self-reported study approaches, academic self-concept and anxiety but lowered their GPA relative to controls; behavioural-only coaching reduced test anxiety, with a GPA gain significant only on a one-tailed test
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r?` · `q2`
+> **Evidence** · 1 study (2 entries) · causal `r?` · `q3` · `i3` large
 > **Currency** · newest study 2001 · checked against its sources 2026-11-05 (automated, 2 of 2 entries) · not reviewed by a person
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on an ERIC document (a report, conference paper or thesis). It is kept because 3 design pages cite it; treat it as a lead to check, not an established finding.
 

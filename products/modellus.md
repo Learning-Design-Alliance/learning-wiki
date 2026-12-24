@@ -13,7 +13,7 @@ generated:
 # Modellus
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 6 claims (6 for) · 2 studies (2 design), `q1`–`q2` · 0 of 2 report an effect size · 6 claims rest on one study
+> **Evidence** · 6 claims (6 for) · 2 studies (2 design), `q1` · 0 of 2 report an effect size · 6 claims rest on one study
 
 ## Description
 Modellus is a free Java-based domain-general mathematical modelling environment developed for constructing, manipulating, and interactively exploring mathematical models through animations, tables, graphs, and other representations.

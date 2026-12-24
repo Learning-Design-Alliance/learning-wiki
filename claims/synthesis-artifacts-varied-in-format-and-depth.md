@@ -31,7 +31,7 @@ sources:
 # In a graduate course, most of ten students' individual synthesis artifacts stayed at surface level, and the authors suggest that differing conceptions of synthesis may explain the variation
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · design `r2` · `q2`
+> **Evidence** · 1 study (2 entries) · design `r2` · `q1`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

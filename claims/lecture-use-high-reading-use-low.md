@@ -31,7 +31,7 @@ sources:
 # Medical students in one flipped epidemiology course reported using the online lectures far more than the assigned readings, citing lack of time as the main barrier
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · design `r2` · `q3`
+> **Evidence** · 1 study (2 entries) · design `r2` · `q1`
 > **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

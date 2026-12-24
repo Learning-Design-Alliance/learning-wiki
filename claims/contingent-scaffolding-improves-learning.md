@@ -21,7 +21,7 @@ sources:
     author: "Chi, M. T. H., Siler, S. A., Jeong, H., Yamauchi, T., & Hausmann, R. G."
     q: 2
     i: "?"
-    n: 11 tutor-student pairs
+    n: 22 students (11 in each style), 11 tutors
     kind: causal
     rigour: 1
   - id: swanson-and-lussier-2001
@@ -68,7 +68,7 @@ Contingent scaffolding adjusts the type and level of support in real time based 
 
 `q3 i?` Students receiving fully contingent tutoring (support level adjusted responsively to each response) outperform students receiving fixed, moderate, or no support on both immediate and delayed tests of the same skill. [→ Pratt and Savoy-Levine 1998](#pratt-and-savoy-levine-1998)
 
-`q2 i?` Contingent, interactive tutoring (questioning and hints rather than explaining and feeding back) produces similar immediate learning outcomes to non-interactive tutoring but significantly better transfer and greater student responsibility for learning. [→ Chi et al. 2001](#chi-et-al-2001)
+`q2 i?` When tutors were told to prompt students instead of explaining and giving feedback, students scaffolded this way scored no differently on any type of posttest question, transfer included, from the students those tutors had taught in their usual style, and they took more control of their own learning. [→ Chi et al. 2001](#chi-et-al-2001)
 
 `q4 i?` Among forms of dynamic assessment, scaffolding (contingent prompting and mediation) is more effective than coaching but less effective than explicit strategy training for cognitive tasks. [→ Swanson and Lussier 2001](#swanson-and-lussier-2001)
 
@@ -90,9 +90,9 @@ Fourth and fifth grade students were assigned to one of five one-to-one tutoring
 
 Chi, M. T. H., Siler, S. A., Jeong, H., Yamauchi, T., & Hausmann, R. G. (2001). Learning from human tutoring. *Cognitive Science, 25*(4), 471–533. [doi:10.1207/s15516709cog2504_1](https://doi.org/10.1207/s15516709cog2504_1)
 
-`q2 · quasi-experimental comparison: the same tutors' interactive sessions against their earlier naturalistic sessions, not randomized` · `i? · the abstract prints no effect size; the full text may` · `n=11 tutor-student pairs` · `causal · r1`
+`q2 · quasi-experimental comparison: the same tutors' prompting sessions against their earlier naturalistic sessions, with different students, not randomized` · `i? · the article prints no effect size for this comparison` · `n=22 students (11 in each style), 11 tutors` · `causal · r1`
 
-Inexperienced tutors working one-to-one with eighth grade students on the human circulatory system were then instructed to shift to a more interactive/contingent style — more questioning and hints, less explaining and feeding back. More scaffolding episodes were observed in the interactive condition (verified by coding). Immediate learning outcomes were similar across both styles. However, students in the interactive/contingent tutoring condition performed significantly better on transfer questions (topics not directly covered in tutoring) and took greater responsibility for their own learning, shown by higher frequency of self-initiated reading aloud.
+Eleven inexperienced tutors each taught one eighth grader about the human circulatory system in their own way, then a week later taught a different eighth grader after being told to withhold explanations and feedback and to prompt instead. Coding of the sessions showed more scaffolding in the prompting style. Posttest scores did not differ significantly between the two groups on any of four question types, controlling for pretest and reading scores. On the transfer questions about health the prompted students scored 41% against 31%, which was also not significant. The prompted students took more control of the sessions and read aloud more often. The tutors were told to prompt, not to adjust help to each response, so this is not a direct test of contingent support.
 
 ### Swanson and Lussier 2001
 

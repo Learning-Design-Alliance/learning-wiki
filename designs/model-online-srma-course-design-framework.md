@@ -17,7 +17,7 @@ sources:
 # Model online SR/MA course design framework
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 The article proposes a model online SR/MA course that integrates self-paced and self-directed learning, high interactivity, expert-guided feedback, and PRISMA alignment. It is designed for busy medical and health students and clinicians, delivered via Moodle LMS, and structured so that learners progressively build skills across modules, culminating in a real learner-performed SR/MA project within virtual research teams. The framework emphasizes the 'human' factor through synchronous and asynchronous trainer-learner and learner-learner interactions.

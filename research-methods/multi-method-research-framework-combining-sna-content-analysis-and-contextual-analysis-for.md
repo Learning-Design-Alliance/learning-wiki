@@ -12,7 +12,7 @@ generated:
 # Multi-method research framework combining SNA, content analysis and contextual analysis for networked learning
 
 > **Research Method** · [All research methods](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 qualitative), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 qualitative), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 The article develops a framework in which three methods answer complementary questions about networked learning: social network analysis to find out "who is talking to whom", content analysis of coded learning and tutoring activities to find out "what they are talking about", and contextual analysis (including critical event recall) to find out "why they are talking as they do". The methods triangulate and contextualise findings, using the outcomes of one method to understand the results of the next. Timeline analysis across beginning, middle and end phases adds the dimension of time, which the authors say has been largely ignored in NL research.
@@ -23,7 +23,7 @@ The article develops a framework in which three methods answer complementary que
 
 ### Claims
 - [The NLC with the experienced teacher showed higher and more stable network density than the beginner's NLC, whose density dropped from 36% to 26% in the end phase](../claims/nlc1-higher-stable-density-than-nlc2.md) [+M]
-- [In two online groups, both teachers mainly tutored and took part less over time; the experienced teacher stayed present while the novice stopped contributing by the end](../claims/peripheral-teacher-tutoring-contributions.md) [+M]
+- [In two online groups, both teachers mainly tutored and took part less over time; the experienced teacher stayed present while the novice stopped contributing by the end](../claims/peripheral-teacher-tutoring-contributions.md) [+W]
 
 ## Related Research Methods
 

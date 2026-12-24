@@ -17,7 +17,7 @@ sources:
 # Integrate interactive digital tools into large-enrollment courses to teach conceptually demanding content where lab access is limited
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (5 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 5 claims rest on one study
+> **Evidence** · 4 claims (4 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 4 claims rest on one study
 
 ## Description
 The authors recommend integrating technology-enhanced, simulation-based approaches into cytogenetics education "particularly in contexts where traditional laboratory access is limited", and suggest the approach "offers a flexible model that may be extended to other areas of medical and health sciences education requiring visual interpretation and diagnostic reasoning". They also call for future research on long-term outcomes and objective performance measures.

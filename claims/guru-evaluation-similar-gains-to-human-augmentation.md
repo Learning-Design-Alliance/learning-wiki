@@ -23,7 +23,7 @@ sources:
 # Classroom teaching plus sessions with GURU, a tutor modelled on expert teachers, gave learning gains similar to classroom teaching plus small-group human teaching, and better than classroom teaching alone
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · review `r2` · `q3`
+> **Evidence** · 1 study · review `r2` · `q2`
 > **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

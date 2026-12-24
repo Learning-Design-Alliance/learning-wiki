@@ -23,7 +23,7 @@ sources:
 # Online training and taught lectures showed no significant difference in knowledge or practical skills among licensed health professionals, on very low quality evidence
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · quant-synthesis `r3` · `q2`
+> **Evidence** · 1 study · quant-synthesis `r3` · `q3`
 > **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

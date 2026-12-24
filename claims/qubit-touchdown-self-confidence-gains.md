@@ -32,7 +32,7 @@ sources:
 # High school students reported more confidence in their ability to learn quantum computing after playing Qubit Touchdown, and more again after learning how the game connects to the subject
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
+> **Evidence** · 1 study (2 entries) · causal `r1` · `q1`
 > **Currency** · newest study 2026 · checked against its sources 2026-12-06 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims

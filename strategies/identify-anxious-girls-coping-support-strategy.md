@@ -17,7 +17,7 @@ sources:
 # Identify highly anxious adolescent girls and provide graduated coping supports, from lifestyle regulation to psychotherapy
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 6 claims (6 for) · 3 studies (3 associational), `q2`–`q3` · 0 of 3 report an effect size · 6 claims rest on one study
+> **Evidence** · 6 claims (6 for) · 3 studies (3 associational), `q1`–`q3` · 0 of 3 report an effect size · 6 claims rest on one study
 
 ## Description
 Based on their findings that girls were more anxious and had lower quality of life while anxiety did not predict achievement, the authors recommend targeted support for anxious adolescent girls. They advise that "it is important to identify adolescent girls with high levels of anxiety to improve their coping skills", starting with lifestyle measures and escalating to professional psychological interventions. The strategy is addressed to schools, parents, and clinicians supporting final-year students.

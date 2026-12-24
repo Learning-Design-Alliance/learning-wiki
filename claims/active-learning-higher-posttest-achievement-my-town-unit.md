@@ -23,7 +23,7 @@ sources:
 # Fifth graders taught an English unit with active learning activities scored higher on the post-test than a matched class taught by direct instruction
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3`
+> **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

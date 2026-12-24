@@ -17,7 +17,7 @@ sources:
 # Extend gamified POCUS training research using digital game elements and broader populations and assessment
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 8 claims (4 for, 2 mixed, 2 against) · 4 studies (3 causal, 1 review), `q2`–`q3` · 1 of 4 report an effect size · 8 claims rest on one study
+> **Evidence** · 7 claims (3 for, 2 mixed, 2 against) · 4 studies (3 causal, 1 review), `q2`–`q3` · 1 of 4 report an effect size · 7 claims rest on one study
 
 ## Description
 The article recommends future work applying "digital technology in streamlining game elements such as points, badges, live leader boards, avatars and virtual rewards and game mechanics like quizzes with immediate feedback and video clips", and testing the approach in populations beyond the junior doctors studied, with more comprehensive assessment than the short theory test and one OSCE case used here.

@@ -50,7 +50,7 @@ sources:
 # Contiguity Principle (Spatial and Temporal)
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 36 claims (22 for, 14 mixed) · 31 studies (11 causal, 9 review, 5 quant-synthesis, 2 associational, 2 theoretical, 1 qualitative, 1 design), `q1`–`q4` · 9 of 31 report an effect size · 30 claims rest on one study
+> **Evidence** · 35 claims (22 for, 13 mixed) · 30 studies (11 causal, 9 review, 5 quant-synthesis, 2 theoretical, 1 associational, 1 qualitative, 1 design), `q1`–`q4` · 9 of 30 report an effect size · 29 claims rest on one study
 
 ## Conditional relationship
 

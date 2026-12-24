@@ -23,7 +23,7 @@ sources:
 # In a voluntary online auscultation course, attending all four sessions was associated with higher final quiz scores after adjustment
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r2` · `q3` · `i3` large
+> **Evidence** · 1 study · associational `r2` · `q2`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

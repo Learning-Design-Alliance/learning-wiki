@@ -39,7 +39,7 @@ Based on field findings and participants' explicit requests, the authors list fi
 
 - [In high-stakes homework settings, answer-first checking functions as a rational self-regulation strategy and diagnostic checkpoint rather than shortcutting](../claims/answer-first-checking-as-self-regulated-diagnostic-checkpoint.md) [+M]
 - [For exam-oriented learners, trust in AI tutors hinges on curriculum fit: students abandon mathematically correct solutions that use out-of-syllabus methods](../claims/curriculum-fit-determines-trust-investment.md) [+M]
-- [Students using a geometry AI tutor valued diagrams that draw auxiliary lines step by step with the text, and one said this spared scrolling back and forth to the figure](../claims/step-linked-visualization-externalizes-reasoning.md) [+M]
+- [Students using a geometry AI tutor valued diagrams that draw auxiliary lines step by step with the text, and one said this spared scrolling back and forth to the figure](../claims/step-linked-visualization-externalizes-reasoning.md) [+W]
 - [Students rarely open transfer-practice cards immediately after solving; some want such problems organized into delayed, spaced wrong-book review instead](../claims/transfer-practice-timing-mismatch-delayed-review.md) [+M]
 
 ## Related Strategies

@@ -24,7 +24,7 @@ sources:
 # A script concordance test on the acute abdomen was more reliable with aggregate or distance scoring (Cronbach's α 0.75 to 0.79) than with single-best-answer scoring (0.68)
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r2` · `q3`
+> **Evidence** · 1 study · design `r2` · `q1`
 > **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2019**: tool and model accuracy changes quickly
 
 ## Subclaims

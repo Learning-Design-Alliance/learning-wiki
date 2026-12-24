@@ -13,7 +13,7 @@ generated:
 # Shoulder and knee physical examination checklists with weighted five-domain scoring rubrics
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 A Delphi-developed pair of weighted five-domain OSCE checklists for assessing shoulder and knee physical-examination performance among medical learners and practicing clinicians.

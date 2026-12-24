@@ -23,7 +23,7 @@ sources:
 # Learners' critical sharing of ideas and the teacher's intentional intervention were the two critical factors for effective folding back
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · qualitative `r3` · `q2`
+> **Evidence** · 1 study · qualitative `r3` · `q1`
 > **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

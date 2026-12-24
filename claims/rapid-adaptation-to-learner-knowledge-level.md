@@ -24,7 +24,7 @@ sources:
 # Children using an adaptive maths trainer that started everyone at the easiest skill solved about 148 tasks on average before reaching their first difficult skill
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r2` · `q3`
+> **Evidence** · 1 study · design `r2` · `q1`
 > **Currency** · newest study 2013 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2016**: tool and model accuracy changes quickly
 
 ## Subclaims

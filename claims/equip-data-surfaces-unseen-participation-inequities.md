@@ -31,7 +31,7 @@ sources:
 # Users of EQUIP reported that its data reports showed teachers participation patterns they had not noticed and prompted them to change instruction
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · qualitative `r1` · `q1`–`q2`
+> **Evidence** · 1 study (2 entries) · qualitative `r1` · `q1`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

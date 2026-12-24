@@ -23,7 +23,7 @@ sources:
 # More than 90% of VM-experienced students advocated combining traditional and virtual microscopy in histology laboratory sessions
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r1` · `q3`
+> **Evidence** · 1 study · associational `r1` · `q1`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

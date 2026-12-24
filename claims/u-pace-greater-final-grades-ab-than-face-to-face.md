@@ -31,7 +31,7 @@ sources:
 # Students randomly assigned to U-Pace instruction were more likely to earn a final grade of A or B than face-to-face students, though grades were calculated differently in the two conditions
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r3` · `q4`
+> **Evidence** · 1 study (2 entries) · causal `r3` · `q3`
 > **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

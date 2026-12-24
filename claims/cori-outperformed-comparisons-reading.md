@@ -31,7 +31,7 @@ sources:
 # In matched-group quasi-experiments, students taught with Concept-Oriented Reading Instruction (CORI) scored higher on a standardized reading test than strategy-instruction (SI) and traditional-instruction (TI) students, and their teachers rated them higher in reading motivation than SI teachers rated theirs
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · theoretical `r3` · `q3` · `i3` large
+> **Evidence** · 1 study (2 entries) · theoretical `r3` · `q2` · `i3` large
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

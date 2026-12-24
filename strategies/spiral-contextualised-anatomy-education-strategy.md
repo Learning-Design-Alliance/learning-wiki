@@ -17,7 +17,7 @@ sources:
 # Reform anatomy education with a spiral curriculum, teaching in context, teaching for transfer and assessment for learning
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 qualitative), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 qualitative), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The authors' recommendations follow from students' perceptions: present anatomy topics iteratively with increasing detail (spiral curriculum), contextualise instruction by linking anatomy to clinical manifestations such as radiology or pathology, design explicitly for transfer, and adopt assessment for learning that rewards understanding and higher order cognitive skills. Students also asked for coached laboratory sessions guided by enthusiastic teachers who know students' prior knowledge.

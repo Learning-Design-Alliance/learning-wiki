@@ -23,7 +23,7 @@ sources:
 # In a class interview, high school students described playing Quantum Moves as feeling like doing an experiment, unlike normal teaching where they only calculate results
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r3` · `q2`
+> **Evidence** · 1 study · design `r3` · `q1`
 > **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

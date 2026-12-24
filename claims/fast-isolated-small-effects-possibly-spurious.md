@@ -24,7 +24,7 @@ sources:
 # Being offered FAST was followed by slightly more reported family conflict in one cohort and slightly better parent-teacher joining in the other, but neither effect lasted or recurred and both may be spurious
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r3` · `q3`
+> **Evidence** · 1 study · causal `r3` · `q3` · `i1` small
 > **Currency** · newest study 2018 · checked against its sources 2026-10-16 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

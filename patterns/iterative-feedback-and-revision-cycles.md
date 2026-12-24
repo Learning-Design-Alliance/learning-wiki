@@ -14,7 +14,7 @@ grain_size: course
 # Iterative Feedback and Revision Cycles
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 29 claims (14 for, 14 mixed, 1 against) · 27 studies (10 design, 9 causal, 5 qualitative, 2 review, 1 associational), `q1`–`q3` · 1 of 27 report an effect size · 28 claims rest on one study
+> **Evidence** · 29 claims (14 for, 14 mixed, 1 against) · 27 studies (10 design, 9 causal, 5 qualitative, 2 review, 1 associational), `q1`–`q3` · 2 of 27 report an effect size · 28 claims rest on one study
 
 ## Description and scope
 
@@ -109,7 +109,7 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Expansive learning actions in the meeting followed by and large the theory-predicted order, forming a mini-cycle of two main parts with iterations](../claims/learning-actions-follow-predicted-order-two-parts.md) [~M]
 - [The Exploit phase is expected to require at least three or more offering cycles of the same unit or course before feedback](../claims/genai-exploit-phase-three-cycles-timeline.md) [~W]
 - [Two dietetics education studies used feedback to revise their entrustable professional activities, and both ended with fewer of them](../claims/iterative-revision-of-epas-from-feedback.md) [~M]
-- [After one judge-guided regeneration, LLM-written feedback was rated significantly better on self-regulated next steps in all three models tested, while most other rubric criteria changed little](../claims/judge-guided-regeneration-improves-feedback-quality.md) [~M]
+- [After one judge-guided regeneration, LLM-written feedback was rated significantly better on self-regulated next steps in all three models tested, while most other rubric criteria changed little](../claims/judge-guided-regeneration-improves-feedback-quality.md) [~W]
 - [AI-supported design iteration consists of generation, selection, evaluation, and revision rather than one-off generation](../claims/ai-iteration-generation-selection-evaluation-revision.md) [~M]
 - [Pilot testing led to two design revisions: adding a post-RCDP debriefing and reordering cases to expose pulseless-patient treatment earlier](../claims/rcdp-acls-pilot-design-revisions.md) [~W]
 - [Nearly all interviewed instructors described student engagement in at least one of four types of iteration, with apparatus revisions the most commonly described](../claims/instructors-describe-four-iteration-types-engagement.md) [+M]

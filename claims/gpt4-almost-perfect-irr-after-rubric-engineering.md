@@ -25,7 +25,7 @@ sources:
 # GPT-4 achieved almost perfect inter-rater reliability with faculty after three iterations of rubric engineering on three of four medical school OEQ questions
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r3` · `q3`
+> **Evidence** · 1 study · design `r3` · `q2`
 > **Currency** · newest study 2026 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person · recheck by 2029: tool and model accuracy changes quickly
 
 ## Subclaims

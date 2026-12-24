@@ -23,7 +23,7 @@ sources:
 # Two input-based ways of teaching English request hedges both beat no pragmatics teaching at judging which requests are acceptable, with no significant difference between them
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q3` · `i2` medium
+> **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

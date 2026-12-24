@@ -17,7 +17,7 @@ sources:
 # Support socio-emotional regulation in PBCL through repeated reflection tools and external reflection scripts
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (4 for, 1 mixed) · 4 studies (1 review, 1 qualitative, 1 design, 1 theoretical), `q1`–`q2` · 0 of 4 report an effect size · 5 claims rest on one study
+> **Evidence** · 4 claims (3 for, 1 mixed) · 3 studies (1 review, 1 qualitative, 1 theoretical), `q1`–`q2` · 0 of 3 report an effect size · 4 claims rest on one study
 
 ## Description
 The article recommends supporting socio-emotional regulation in PBCL through reflection-based tools and scripting. It notes 'repeated use of questionnaire tools such as AIRE enables students to understand their learning goals and enhance their awareness of regulation process through reflection', and cites evidence that 'providing students with external scripts for reflection in project-based learning can effectively promote the formation of internal scripts' for students' socially-shared regulation.

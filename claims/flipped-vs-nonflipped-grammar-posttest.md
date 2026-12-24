@@ -23,7 +23,7 @@ sources:
 # Flipped instruction produced higher grammar posttest scores than lecture-based instruction among low-achieving adult beginners in English
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
+> **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

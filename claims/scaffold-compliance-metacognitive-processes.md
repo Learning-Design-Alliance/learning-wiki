@@ -23,7 +23,7 @@ sources:
 # Scaffold compliance varied significantly: compliers engaged in more frequent metacognitive processes than non-compliers
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r?` · `q3`
+> **Evidence** · 1 study · associational `r?` · `q2`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

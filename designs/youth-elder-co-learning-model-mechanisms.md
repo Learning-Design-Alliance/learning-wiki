@@ -42,7 +42,7 @@ The article describes a pedagogical model in which young learners and older adul
 
 ### Claims
 - [Peer Evaluated Gains Youth Elder Co Learning](../claims/peer-evaluated-gains-youth-elder-co-learning.md) [+M]
-- [Three Qualitative Narrative Shifts](../claims/three-qualitative-narrative-shifts.md) [+M]
+- [Three Qualitative Narrative Shifts](../claims/three-qualitative-narrative-shifts.md) [+W]
 
 ## Related Designs
 - 

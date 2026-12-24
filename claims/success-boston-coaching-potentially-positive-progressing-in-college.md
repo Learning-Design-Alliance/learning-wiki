@@ -24,7 +24,7 @@ sources:
 # The What Works Clearinghouse rates Success Boston Coaching as having potentially positive effects on progressing in college, based on two quasi-experimental studies meeting its standards with reservations
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · quant-synthesis `r1` · `q2`
+> **Evidence** · 1 study · quant-synthesis `r1` · `q2` · `i1` small
 > **Currency** · newest study 2020 · checked against its sources 2026-10-20 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

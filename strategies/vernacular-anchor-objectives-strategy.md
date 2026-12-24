@@ -17,7 +17,7 @@ sources:
 # Use a vernacular-language anchor character to state objectives and guide learners
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (3 for, 1 mixed) · 2 studies (1 causal, 1 qualitative), `q2` · 0 of 2 report an effect size · 4 claims rest on one study
+> **Evidence** · 4 claims (3 for, 1 mixed) · 2 studies (1 causal, 1 qualitative), `q1`–`q2` · 0 of 2 report an effect size · 4 claims rest on one study
 
 ## Description
 In each learning scenario, a familiar fairy-tale figure (the fairy) acts as an anchor that states the learning objectives and outcomes to students in their own vernacular (Marathi), connects prior knowledge to new concepts, and provides a guidance system of rows and signs. The article reports this creates curiosity and sustains attention, while activity instructions are also given in the vernacular so learners understand what to do after observing the scenario.

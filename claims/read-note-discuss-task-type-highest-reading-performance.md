@@ -23,7 +23,7 @@ sources:
 # Within one task-based reading class, students scored highest on read-note-and-discuss tasks and, by the printed mean differences, lowest on read-and-discuss tasks
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3`
+> **Evidence** · 1 study · causal `r2` · `q1`
 > **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

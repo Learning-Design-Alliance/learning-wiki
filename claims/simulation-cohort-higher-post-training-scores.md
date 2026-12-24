@@ -23,7 +23,7 @@ sources:
 # Sixth-year simulation students reported higher post-training knowledge, competence, and comfort than fifth-year lecture students
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q3`
+> **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

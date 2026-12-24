@@ -32,7 +32,7 @@ sources:
 # The abbreviated 21-item German CTt had modest internal consistency (alpha .64), which its authors judge adequate for the age group, and a one-factor structure in third and fourth graders
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · associational `r2` · `q3`
+> **Evidence** · 1 study (2 entries) · associational `r2` · `q1`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2025**: tool and model accuracy changes quickly
 
 ## Subclaims

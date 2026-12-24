@@ -23,7 +23,7 @@ sources:
 # G-DA instruction improved L2 writing performance: the experimental group outperformed the control group on the posttest
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q2`
+> **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

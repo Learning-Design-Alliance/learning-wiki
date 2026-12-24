@@ -19,7 +19,7 @@ sources:
 # BATS-R-US (Block-Adaptive-Tree Solarwind Roe Upwind Scheme)
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · 3 claims (3 for) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 3 claims rest on one study
 
 ## Description
 A three-dimensional global magnetohydrodynamics simulation code developed by the University of Michigan and made publicly runnable through NASA's Community Coordinated Modeling Center.

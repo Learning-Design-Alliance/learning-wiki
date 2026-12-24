@@ -32,7 +32,7 @@ sources:
 # Peer-rated quality of contributions in PBL tutorial groups rose only for students with a low initial rating after midterm peer process feedback combined with goal setting, in one pre-post study with no comparison group
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r1` · `q3` · `i2` medium
+> **Evidence** · 1 study (2 entries) · causal `r1` · `q1` · `i2` medium
 > **Currency** · newest study 2012 · checked against its sources 2026-12-10 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims

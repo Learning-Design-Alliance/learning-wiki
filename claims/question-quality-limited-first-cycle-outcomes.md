@@ -23,7 +23,7 @@ sources:
 # First-cycle underperformance was attributed partly to student-generated questions that lacked detail and missed the patterns of the journal articles
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r3` · `q2`
+> **Evidence** · 1 study · design `r3` · `q1`
 > **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

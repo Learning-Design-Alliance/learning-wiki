@@ -25,7 +25,7 @@ sources:
 # The most challenging holistic-rubric question reached only moderate inter-rater reliability (kw=0.54) after three iterations
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r3` · `q3`
+> **Evidence** · 1 study · design `r3` · `q2`
 > **Currency** · newest study 2026 · checked against its sources 2026-10-20 (automated, 1 of 1 entry) · not reviewed by a person · recheck by 2029: tool and model accuracy changes quickly
 
 ## Subclaims

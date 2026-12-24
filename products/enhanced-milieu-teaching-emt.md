@@ -13,7 +13,7 @@ generated:
 # Enhanced Milieu Teaching (EMT)
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 7 claims (6 for, 1 mixed) · 3 studies (2 causal, 1 associational), `q3` · 2 of 3 report an effect size · 7 claims rest on one study
+> **Evidence** · 7 claims (6 for, 1 mixed) · 3 studies (2 causal, 1 associational), `q2`–`q3` · 2 of 3 report an effect size · 7 claims rest on one study
 
 ## Description
 Enhanced Milieu Teaching is a semistructured, naturalistic, play-based language intervention implemented by trained teachers, parents, or clinicians to develop functional language skills in young children with language delays.

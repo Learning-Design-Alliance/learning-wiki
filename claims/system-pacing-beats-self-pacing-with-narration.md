@@ -23,7 +23,7 @@ sources:
 # Biology students learned slightly more from system-paced than from self-paced narrated visualizations, a small difference significant only on a one-tailed test
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3`
+> **Evidence** · 1 study · causal `r2` · `q3` · `i1` small
 > **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

@@ -23,7 +23,7 @@ sources:
 # First-year spiral-curriculum students, who had more hours of concussion teaching, identified long-term consequences of repetitive concussive injury (dementia, second impact syndrome, Parkinsonism, CTE) more often than block-curriculum students in years 2–4
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r1` · `q3`
+> **Evidence** · 1 study · associational `r1` · `q2`
 > **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

@@ -23,7 +23,7 @@ sources:
 # In one South African school, 16 grade 9 learners (reported as 80%) agreed that using indigenous knowledge to learn geography can help them understand the weather better
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q2`
+> **Evidence** · 1 study · causal `r1` · `q1`
 > **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

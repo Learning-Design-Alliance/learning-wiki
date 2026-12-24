@@ -17,7 +17,7 @@ sources:
 # Rapid cycle deliberate practice: repeat the same simulation three times with instructor micro-debriefs, stopping and restarting when critical actions are omitted
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (5 for) · 2 studies (2 design), `q3` · 0 of 2 report an effect size · 5 claims rest on one study
+> **Evidence** · 5 claims (5 for) · 2 studies (2 design), `q1`–`q3` · 0 of 2 report an effect size · 5 claims rest on one study
 
 ## Description
 Rapid cycle deliberate practice (RCDP) is a simulation technique in which "learners repeatedly perform[ing] the same simulation with micro-debriefs interjected by the instructor." In this curriculum, the scenario runs once in full, then twice more with each participant cycling through each role; the facilitator stops the second and third repetitions when a critical action point is omitted, gives feedback, and restarts the case. Four short mini-lectures are delivered between repetitions.

@@ -17,7 +17,7 @@ sources:
 # Integrate online patient simulations into course delivery and learning management platforms to raise uptake and acceptability
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (2 for, 1 against) · 2 studies (1 causal, 1 design), `q2`–`q3` · 0 of 2 report an effect size · 3 claims rest on one study
+> **Evidence** · 3 claims (2 for, 1 against) · 2 studies (1 causal, 1 design), `q1`–`q2` · 0 of 2 report an effect size · 3 claims rest on one study
 
 ## Description
 The article recommends positioning online patient simulations within the curriculum rather than offering them as optional extras. In this trial, cohort two students were recruited "through the faculty online learning management platforms (e.g. Moodle), advertisements on social media, faculty newsletters, and lecture 'shout outs'" and eCREST was integrated into a relevant module, yielding greater uptake (22% vs 13%), higher retention and higher acceptability than cohort one. The authors conclude it is feasible to run a summative effectiveness trial if the tool is appropriately positioned in the curriculum.

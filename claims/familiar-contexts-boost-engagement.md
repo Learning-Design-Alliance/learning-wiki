@@ -24,7 +24,7 @@ sources:
 # In a kindergarten robot activity, replacing an imaginary school with photos of the children's own school immediately engaged every child
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · qualitative `r3` · `q2`
+> **Evidence** · 1 study · qualitative `r3` · `q1`
 > **Currency** · newest study 2021 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

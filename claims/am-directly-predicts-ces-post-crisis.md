@@ -23,7 +23,7 @@ sources:
 # Students with higher academic motivation report slightly more cognitive engagement in mathematics, over and above perceived school support
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r3` · `q3`
+> **Evidence** · 1 study · associational `r3` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

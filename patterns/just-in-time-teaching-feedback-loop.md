@@ -14,7 +14,7 @@ grain_size: lesson
 # Just-in-Time Teaching Feedback Loop
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 23 claims (13 for, 10 mixed) · 17 studies (6 causal, 6 design, 3 review, 2 qualitative), `q2`–`q3` · 1 of 17 report an effect size · 23 claims rest on one study
+> **Evidence** · 23 claims (13 for, 10 mixed) · 17 studies (6 causal, 6 design, 3 review, 2 qualitative), `q1`–`q3` · 1 of 17 report an effect size · 23 claims rest on one study
 
 ## Description and scope
 

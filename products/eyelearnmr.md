@@ -13,7 +13,7 @@ generated:
 # EyelearnMR
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · 3 claims (3 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
 
 ## Description
 EyelearnMR is a mixed-reality HoloLens 2 application developed by Tan CJM et al. for practicing and assessing ocular motility examination with simulated patients and standardized clinical signs.

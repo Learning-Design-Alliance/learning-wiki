@@ -39,7 +39,7 @@ sources:
 # In a field experiment within a high-stakes exam, proximity improved performance of low-achieving examinees only on questions containing irrelevant details
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (3 entries) · causal `r2` · `q2`
+> **Evidence** · 1 study (3 entries) · causal `r2` · `q3`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

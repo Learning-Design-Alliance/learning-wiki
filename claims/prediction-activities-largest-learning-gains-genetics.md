@@ -40,7 +40,7 @@ sources:
 # Questions on topics taught with prediction activities showed larger pretest-to-posttest gains than those taught with worked examples or tell-then-practice in a genetics course
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (3 entries) · causal `r1` · `q3` · `i1`–`i3`
+> **Evidence** · 1 study (3 entries) · causal `r1` · `q2` · `i1`–`i3`
 > **Currency** · newest study 2025 · checked against its sources 2026-12-22 (automated, 3 of 3 entries) · not reviewed by a person
 > **Design limits** · Walck-Shannon 2025 (3): the intervention came bundled with another change (read from the study by two models, 2026-11-06)
 

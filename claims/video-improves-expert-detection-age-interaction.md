@@ -23,7 +23,7 @@ sources:
 # Children who watched a video on how car engines work were better at picking out real car-engine experts than children who had not, with the advantage widening with age
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3`
+> **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

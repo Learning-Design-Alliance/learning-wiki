@@ -23,7 +23,7 @@ sources:
 # Eight novice bronchoscopists' median procedure time on a simulator was 561 s before self-training and 216 s after it (p = 0.002), with no untrained comparison group
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q3`
+> **Evidence** · 1 study · causal `r1` · `q1`
 > **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

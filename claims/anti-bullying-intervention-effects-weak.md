@@ -31,7 +31,7 @@ sources:
 # Anti-bullying interventions have weak effects on average, and randomized trials show even smaller effects than the intervention studies as a whole
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · associational `r2` · `q2` · `i1` small
+> **Evidence** · 1 study (2 entries) · associational `r2` · `q2` · `i0` negligible
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

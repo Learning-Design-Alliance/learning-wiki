@@ -32,7 +32,7 @@ sources:
 # High schools improving instruction and teacher collaboration also showed the largest improvements in parent communication
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · associational `r2` · `q3`
+> **Evidence** · 1 study (2 entries) · associational `r2` · `q2`
 > **Currency** · newest study 1998 · checked against its sources 2026-10-20 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims

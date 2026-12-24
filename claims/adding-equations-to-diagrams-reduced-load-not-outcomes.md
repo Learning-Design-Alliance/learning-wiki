@@ -24,7 +24,7 @@ sources:
 # Learners given tree diagrams with equations rated their cognitive load lower than learners given tree diagrams alone, but did not learn more
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3`
+> **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2009 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

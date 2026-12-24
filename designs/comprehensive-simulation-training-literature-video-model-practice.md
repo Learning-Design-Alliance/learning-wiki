@@ -17,7 +17,7 @@ sources:
 # Comprehensive simulation training combining literature review, instructor video, model preparation, and hands-on practice
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The experimental training protocol layered four components: reading related English literature over approximately 50 days, watching an instructor's video of suprapubic catheter insertion, personally preparing the simulation model, and practicing puncture and catheter insertion with it. The control group received the same protocol "except without hands-on practice using the model". This layered design produced significantly higher performance scores than video and literature alone.

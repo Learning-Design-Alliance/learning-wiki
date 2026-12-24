@@ -24,7 +24,7 @@ sources:
 # Observed lessons in four MathsFlip schools reflected a flipped learning approach, but the evaluators collected no objective fidelity data and could not say definitively how well it was implemented
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q2`
+> **Evidence** · 1 study · causal `r2` · `q1`
 > **Currency** · newest study 2017 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

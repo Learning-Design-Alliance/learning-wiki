@@ -13,7 +13,7 @@ generated:
 # I-SAIL
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q2` · 1 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q1` · 1 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 I-SAIL is a Snap!-based interactive science and AI learning environment with custom AI blocks, visual simulations, and scaffolded activities developed for middle-school AI-focused STEM learning.
@@ -22,7 +22,7 @@ I-SAIL is a Snap!-based interactive science and AI learning environment with cus
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [Middle school students showed a statistically significant pre-to-post improvement on a five-item BFS knowledge assessment after the I-SAIL activities, with a moderate within-subject effect size](../claims/bfs-curriculum-significant-pre-post-gains.md) [+M]
+- [Middle school students showed a statistically significant pre-to-post improvement on a five-item BFS knowledge assessment after the I-SAIL activities, with a moderate within-subject effect size](../claims/bfs-curriculum-significant-pre-post-gains.md) [+W]
 
 ## Related Products and Programmes
 -

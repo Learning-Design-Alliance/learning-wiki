@@ -32,7 +32,7 @@ sources:
 # Analysis of one teacher's computer lessons suggests that making rounds helps limit off-task behaviour, because pupils watch for the teacher's approach and adjust
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · qualitative `r2` · `q2`
+> **Evidence** · 1 study (2 entries) · qualitative `r2` · `q1`
 > **Currency** · newest study 2011 · checked against its sources 2026-12-05 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims

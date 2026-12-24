@@ -31,7 +31,7 @@ sources:
 # Speech pathology students rated their communication skill, knowledge and confidence higher after a single conversational placement of up to 30 minutes, whether the partner was a nursing home resident, an actor or a virtual patient
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r2` · `q3` · `i2` medium
+> **Evidence** · 1 study (2 entries) · causal `r2` · `q1`–`q3` · `i2` medium
 > **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

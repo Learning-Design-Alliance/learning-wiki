@@ -23,7 +23,7 @@ sources:
 # In a multiuser VR teaching simulation, about 55% of trainees mostly watched or read rather than acting out teaching roles with their peers
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3`
+> **Evidence** · 1 study · causal `r2` · `q1`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

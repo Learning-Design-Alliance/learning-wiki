@@ -17,7 +17,7 @@ sources:
 # Interactive, research-inspired learning environments in which students work as teams of scientists do
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The article frames physics learning on the model of scientific research as a dynamic and exploratory process of creation, testing and improvement of mathematical models. It argues that physics may be more successfully taught in interactive and exploratory environments where students, helped by teachers, work as teams of scientists do, promoting knowledge performance and fighting common sense beliefs and incorrect scientific notions, with computation given a central role alongside theory and experiment.

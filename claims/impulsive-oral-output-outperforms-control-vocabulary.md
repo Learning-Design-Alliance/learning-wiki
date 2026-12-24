@@ -23,7 +23,7 @@ sources:
 # Impulsive EFL learners taught with oral output-based instruction scored significantly higher on a vocabulary posttest than control-group learners, a moderate difference
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q3` · `i2` medium
+> **Evidence** · 1 study · causal `r1` · `q2` · `i2` medium
 > **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

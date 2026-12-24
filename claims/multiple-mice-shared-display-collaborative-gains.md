@@ -23,7 +23,7 @@ sources:
 # An editorial reports significant collaborative-learning gains when a whole class shared one projected display with multiple mice and worked together silently
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r?` · `q2`
+> **Evidence** · 1 study · causal `r?` · `q1`
 > **Currency** · newest study 2011 · not yet checked against its sources · not reviewed by a person
 > **Design limits** · Gerry Stahl 2011: the intervention came bundled with another change (read from the study by two models, 2026-10-25)
 

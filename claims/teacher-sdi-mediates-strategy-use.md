@@ -23,7 +23,7 @@ sources:
 # In a one-time survey of 51 physical education teachers, their own self-determination statistically mediated the link between how self-determined they saw their class and their reported autonomy support and involvement, but not structure
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r2` · `q3`
+> **Evidence** · 1 study · associational `r2` · `q2`
 > **Currency** · newest study 2007 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

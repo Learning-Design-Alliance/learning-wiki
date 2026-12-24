@@ -31,7 +31,7 @@ sources:
 # In a laptop simulation of hip replacement, interactive 3D visualization gave a significantly larger score gain than flyover video for femoral stem insertion but not for acetabular cup insertion
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r2` · `q2`
+> **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

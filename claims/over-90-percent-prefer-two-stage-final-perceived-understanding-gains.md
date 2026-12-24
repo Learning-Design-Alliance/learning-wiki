@@ -31,7 +31,7 @@ sources:
 # Over 90% of surveyed students prefer the two-stage final exam format, and self-perceived understanding rises sharply from after the individual exam to after the group exam
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · associational `r1` · `q2`
+> **Evidence** · 1 study (2 entries) · associational `r1` · `q1`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

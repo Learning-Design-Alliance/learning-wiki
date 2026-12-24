@@ -24,7 +24,7 @@ sources:
 # Fourth graders taught with conceptual change texts scored significantly higher on the post-test than peers taught with traditional methods
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q2`
+> **Evidence** · 1 study · causal `r2` · `q2` · `i3` large
 > **Currency** · newest study 2015 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

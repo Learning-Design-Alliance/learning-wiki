@@ -23,7 +23,7 @@ sources:
 # After online evidence-based practice modules, health professions students scored lower on quiz items about critical appraisal and MeSH-only searching than on the other basics
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r2` · `q2`
+> **Evidence** · 1 study · design `r2` · `q1`
 > **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

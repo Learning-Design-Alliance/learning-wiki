@@ -17,7 +17,7 @@ sources:
 # Pair-based timed quiz game with points as the EBMA reading activity routine
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · 3 claims (3 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
 
 ## Description
 The article's treatment routine embeds EBMA into reading lessons as a paired, turn-taking quiz game with time pressure and points. Students first receive reading material and strategy explanation via handbook and PowerPoint, discuss questions in pairs, then play the game on their smartphones. As printed, "Each student had 30 seconds to answer each question that appeared in the application. Students took turns in answering questions." Correct answers earn points and the right to continue; incorrect answers earn no points.

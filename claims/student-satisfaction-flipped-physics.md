@@ -23,7 +23,7 @@ sources:
 # First-year physics students surveyed after an online flipped unit (n = 11) rated it positively and valued rewatching the videos, but missed immediate answers to their questions and preferred more traditional teaching
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r2` · `q2`
+> **Evidence** · 1 study · design `r2` · `q1`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

@@ -23,7 +23,7 @@ sources:
 # Most surveyed students said short assignments after every lecture helped them keep up, learn and prepare, but only 37% said they reduced midterm test anxiety
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q2`
+> **Evidence** · 1 study · causal `r1` · `q1`
 > **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
 > **Design limits** · Janelle Resch 2015: no comparison group (read from the study by two models, 2026-11-17)
 

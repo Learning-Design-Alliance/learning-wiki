@@ -23,7 +23,7 @@ sources:
 # Micro-offline gains were equivalent with 5 s and 10 s practice periods, which argues against recovery from motor fatigue as their source
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3`
+> **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

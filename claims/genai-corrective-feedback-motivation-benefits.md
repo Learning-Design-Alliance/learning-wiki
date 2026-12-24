@@ -31,7 +31,7 @@ sources:
 # Most surveyed translation students say they can use GenAI for corrective feedback on drafts, and about half say it raised their motivation
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · qualitative `r3` · `q2`
+> **Evidence** · 1 study (2 entries) · qualitative `r3` · `q1`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

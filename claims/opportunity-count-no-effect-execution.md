@@ -23,7 +23,7 @@ sources:
 # The number of opportunities tutors had to apply a tutor move was not significantly related to how well they carried it out in real sessions, nor was lesson completion or the interaction of the two
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q3`
+> **Evidence** · 1 study · causal `r1` · `q1`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

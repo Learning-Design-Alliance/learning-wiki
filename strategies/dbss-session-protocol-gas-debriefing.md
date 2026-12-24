@@ -17,7 +17,7 @@ sources:
 # DBSS session protocol: defect-identification exercise followed by GAS-framework debriefing
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (5 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 5 claims rest on one study
+> **Evidence** · 5 claims (5 for) · 1 study (1 causal), `q1` · 0 of 1 report an effect size · 5 claims rest on one study
 
 ## Description
 A repeatable weekly session structure for implementing DBSS: after a unified lecture, participants watch a 15-minute video with embedded defects, then in "a 30-minute group discussion where trainees identified “defect points” and documented them via an online survey platform (Wenjuanxing)". This is followed by "a 40-minute instructor-led debriefing structured around the Gather-Analyze-Summarize (GAS) framework", using submitted group records as the Gather element, then guided hands-on practice on manikins.

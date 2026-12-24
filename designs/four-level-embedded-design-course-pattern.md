@@ -17,7 +17,7 @@ sources:
 # Four-level embedding of target pedagogies within a course: knowledge, active experience, feedback, and personal impact
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 A course design pattern in which the pedagogies being taught are themselves used as the medium of instruction at four levels: "first introduced at a knowledge and awareness level, then in skill building through active experience, in 'real world' application with feedback, and then at a personal impact or consequential level as part of the course assessment". For example, pre-service teachers learned cooperative learning by experiencing Jigsaw II as the workshop medium, met in collaborative groups using each approach to prepare for quizzes, and used the practices in ways that affected their grades.

@@ -23,7 +23,7 @@ sources:
 # Students in a traditional discipline-based curriculum reported slightly higher self-directed learning readiness, interpersonal communication and self-monitoring than students in an integrated systems-based curriculum, though curriculum type is partially confounded with academic year
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r2` · `q3` · `i1` small
+> **Evidence** · 1 study · associational `r2` · `q2` · `i1` small
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

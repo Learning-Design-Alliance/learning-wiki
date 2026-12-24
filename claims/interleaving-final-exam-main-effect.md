@@ -23,7 +23,7 @@ sources:
 # Controlling for midterm score and demographics, students in the calculus section with interleaved homework scored higher on the final exam than those with blocked homework (β = 0.21, p < 0.001)
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q2` · `i2` medium
+> **Evidence** · 1 study · causal `r2` · `q2` · `i1` small
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

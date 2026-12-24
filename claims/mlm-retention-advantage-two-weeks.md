@@ -23,7 +23,7 @@ sources:
 # The multimedia learning module advantage over the textbook persists on a retention test administered two weeks after the lessons
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q2` · `i2` medium
+> **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium
 > **Currency** · newest study 2008 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

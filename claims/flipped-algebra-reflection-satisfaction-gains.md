@@ -23,7 +23,7 @@ sources:
 # In one flipped algebra course, students' reflection journals improved over the semester, while their mid-term satisfaction was mixed
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r3` · `q2`
+> **Evidence** · 1 study · design `r3` · `q1`
 > **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

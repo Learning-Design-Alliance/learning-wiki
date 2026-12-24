@@ -23,7 +23,7 @@ sources:
 # Student perceptions of GenAI feedback functionalities diverged, with some finding them redundant when feedback was perceived as clear
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · qualitative `r2` · `q2`
+> **Evidence** · 1 study · qualitative `r2` · `q1`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

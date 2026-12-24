@@ -31,7 +31,7 @@ sources:
 # In a 17-resident pilot, seniors still outscored juniors significantly after theory-only training but not after added simulation, though juniors’ gains did not differ between the two groups
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r1` · `q3` · `i3` large
+> **Evidence** · 1 study (2 entries) · causal `r1` · `q2` · `i3` large
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

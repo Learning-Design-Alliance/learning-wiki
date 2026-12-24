@@ -23,7 +23,7 @@ sources:
 # Discussing a text in an anchored discussion tool, compared with a regular forum, produces more direct reference to the content of the text and of other messages, and students report rereading passages more often before replying
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q2`
+> **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2006 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

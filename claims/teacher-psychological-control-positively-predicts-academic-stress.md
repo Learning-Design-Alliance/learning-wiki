@@ -24,7 +24,7 @@ sources:
 # University students who perceive more psychological control from teachers report more academic stress, and those who perceive more autonomy support report slightly less
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r2` · `q3` · `i3` large
+> **Evidence** · 1 study · associational `r2` · `q2`
 > **Currency** · newest study 2020 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

@@ -8,7 +8,7 @@ generated:
   by: "process:wiki-ingest"
   at: 2026-11-02
 evidence_strength: weak
-newest_evidence: 2012
+newest_evidence: 2013
 sources:
   - id: petros-j-katsioloudis-2013
     resource: "https://doi.org/10.21061/jte.v25i1.a.5"
@@ -24,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2012 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2013 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The authors report that the reportorial group was the only group to perform well on both the hands-on demonstration and the written quiz. [→ Petros J. Katsioloudis 2013](#petros-j-katsioloudis-2013)

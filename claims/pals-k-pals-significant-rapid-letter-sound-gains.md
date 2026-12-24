@@ -23,7 +23,7 @@ sources:
 # K-PALS shows statistically significant positive effects on Rapid Letter Sounds for kindergarten students, compared with usual teaching, in all three training-support conditions
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r3` · `q4` · `i3` large
+> **Evidence** · 1 study · causal `r3` · `q3` · `i3` large
 > **Currency** · newest study 2012 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

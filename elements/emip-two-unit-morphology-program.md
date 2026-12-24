@@ -17,7 +17,7 @@ sources:
 # Two-unit explicit morphology instruction program (EMIP) with outcome-based teaching for EFL secondary students
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · 3 claims (3 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
 
 ## Description
 The EMIP is a short enrichment program organized thematically along two units: unit one covers basic morphological knowledge and unit two targets the two morphological skills, inflectional and derivational. Content was supported by YouTube videos and student participation, and taught with explicit instruction plus an outcome-based approach in which "the contents, delivery, activities, and assessments are all aligned" to intended learning outcomes. It was kept short because it was delivered as an extra load within the daily school schedule. A panel of three EFL professors, five supervisors and fifteen teachers refined it and judged it feasible.

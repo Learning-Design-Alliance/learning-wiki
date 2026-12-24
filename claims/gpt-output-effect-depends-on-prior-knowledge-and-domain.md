@@ -32,7 +32,7 @@ sources:
 # In a small randomised study in two master's courses, showing students GPT-4o's answers to multiple-choice questions had no significant effect on their scores
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r2` · `q2`
+> **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
 > **Currency** · newest study 2026 · checked against its sources 2026-10-20 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims

@@ -23,7 +23,7 @@ sources:
 # Physics graduate students' average score on questions asking them to work out the input signal from the output rose from roughly 40% before a simulation-based tutorial to over 80% after it
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r3` · `q2`
+> **Evidence** · 1 study · design `r3` · `q1`
 > **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

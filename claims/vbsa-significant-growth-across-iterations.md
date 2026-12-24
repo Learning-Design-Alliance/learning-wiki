@@ -31,7 +31,7 @@ sources:
 # Novices who practised a bleeding-control task with a voice assistant improved from each test to the next, while a comparison group improved only from the first test to the third
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r1` · `q3`
+> **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
 > **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

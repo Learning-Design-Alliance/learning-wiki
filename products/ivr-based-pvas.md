@@ -13,7 +13,7 @@ generated:
 # IVR-based PVAS
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 6 claims (6 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 6 claims rest on one study
+> **Evidence** · 5 claims (5 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 5 claims rest on one study
 
 ## Description
 A Unity 3D immersive virtual-reality assessment system developed by Liu et al. for measuring student teachers’ professional vision in classroom-management scenarios.

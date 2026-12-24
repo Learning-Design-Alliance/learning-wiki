@@ -24,7 +24,7 @@ sources:
 # Engineering groups scored higher on their final solution to a scaffolded ill-structured task than to a later, different non-scaffolded one
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q3` · `i3` large
+> **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2026 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 > **Design limits** · Parks 2026: the intervention came bundled with another change (read from the study by two models, 2026-10-25)
 

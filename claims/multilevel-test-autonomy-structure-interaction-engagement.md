@@ -23,7 +23,7 @@ sources:
 # Classroom autonomy support and structure interacted for students' emotional engagement, but not for behavioral or cognitive engagement
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r2` · `q3`
+> **Evidence** · 1 study · associational `r2` · `q2` · `i0` negligible
 > **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

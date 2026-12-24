@@ -23,7 +23,7 @@ sources:
 # Concept-mapping effects are larger in low- and middle-income countries (g = 1.053) than high-income countries (g = 0.626)
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · quant-synthesis `r2` · `q3`
+> **Evidence** · 1 study · quant-synthesis `r2` · `q4`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

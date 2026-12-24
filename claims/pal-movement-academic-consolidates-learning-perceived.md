@@ -24,7 +24,7 @@ sources:
 # Teachers perceive that combining movement with academic content consolidates learning, particularly for practice-friendly concepts such as multiplication tables
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · qualitative `r3` · `q2`
+> **Evidence** · 1 study · qualitative `r3` · `q1`
 > **Currency** · newest study 2023 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

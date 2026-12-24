@@ -23,7 +23,7 @@ sources:
 # Novice orthodontists placed brackets more accurately with an augmented reality navigation system than with a conventional method, in one study reported by a scoping review
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · review `r3` · `q3`
+> **Evidence** · 1 study · review `r3` · `q2`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

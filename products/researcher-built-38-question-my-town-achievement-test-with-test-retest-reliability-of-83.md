@@ -13,7 +13,7 @@ generated:
 # Researcher-built 38-question 'My Town' achievement test with test-retest reliability of .83
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 A 38-question English achievement test developed by Yenen et al. to assess fifth-grade learners' attainment and retention of the 'My Town' unit outcomes.

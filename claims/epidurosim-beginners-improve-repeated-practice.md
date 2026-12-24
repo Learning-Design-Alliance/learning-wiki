@@ -23,7 +23,7 @@ sources:
 # Seven beginners improved their epiduroscopy simulator scores with repeated practice, significantly so after 10 attempts
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r2` · `q2`
+> **Evidence** · 1 study · design `r2` · `q1`
 > **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

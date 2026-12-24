@@ -23,7 +23,7 @@ sources:
 # Six instructional design experts experienced creativity in four ways: as a skill needing intention, as fundamental but unacknowledged in the field, as part of the designer's character, and as a challenge to teach
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · qualitative `r2` · `q2`
+> **Evidence** · 1 study · qualitative `r2` · `q1`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

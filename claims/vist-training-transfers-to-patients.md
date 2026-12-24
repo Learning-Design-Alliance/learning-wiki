@@ -23,7 +23,7 @@ sources:
 # VIST endovascular simulator training transferred to real-world performance, with improved technical skill metrics on real patients (LoE 3/5)
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · review `r2` · `q2`
+> **Evidence** · 1 study · review `r2` · `q3`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

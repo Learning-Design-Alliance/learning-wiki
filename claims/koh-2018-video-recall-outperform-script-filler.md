@@ -31,7 +31,7 @@ sources:
 # In Koh et al.'s experiment, instructional video and free-recall groups outperformed teaching-script and filler-task groups in comprehension, but did not differ from each other
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · review `r2` · `q2` · `i0`–`i1`
+> **Evidence** · 1 study (2 entries) · review `r2` · `q2` · `i0`–`i2`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

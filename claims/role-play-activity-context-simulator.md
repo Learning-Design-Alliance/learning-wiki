@@ -23,7 +23,7 @@ sources:
 # Role-playing in a ship simulator constitutes an activity context whose ephemeral resources can collapse
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · theoretical `r3` · `q2`
+> **Evidence** · 1 study · theoretical `r3` · `q1`
 > **Currency** · newest study 2013 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

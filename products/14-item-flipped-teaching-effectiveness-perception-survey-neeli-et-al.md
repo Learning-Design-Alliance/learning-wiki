@@ -13,7 +13,7 @@ generated:
 # 14-item flipped teaching effectiveness perception survey (Neeli et al.)
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 A 14-item, five-point Likert self-report survey developed by Neeli et al. to measure undergraduate students' perceived effectiveness of flipped teaching.

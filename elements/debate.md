@@ -13,7 +13,7 @@ generated:
 # Debate
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 2 claims (1 for, 1 mixed) · 3 studies (2 causal, 1 quant-synthesis), `q2`–`q3` · 1 of 3 report an effect size · 1 claim rests on one study
+> **Evidence** · 2 claims (1 for, 1 mixed) · 3 studies (2 causal, 1 quant-synthesis), `q1`–`q3` · 1 of 3 report an effect size · 1 claim rests on one study
 
 ## Description
 Debate is the element in which learners take positions, justify them with evidence, and respond to alternatives in a structured exchange.

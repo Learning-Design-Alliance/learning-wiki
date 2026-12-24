@@ -17,7 +17,7 @@ sources:
 # Allow flexible dashboard design that adjusts to the target teacher population, omitting non-actionable dimensions
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (4 for) · 4 studies (2 theoretical, 1 causal, 1 qualitative), `q2` · 0 of 4 report an effect size · 4 claims rest on one study
+> **Evidence** · 4 claims (4 for) · 4 studies (2 theoretical, 1 causal, 1 qualitative), `q1`–`q2` · 0 of 4 report an effect size · 4 claims rest on one study
 
 ## Description
 The article's second design guideline is to "Allow a flexible dashboard design that adjusts to the specific needs of the target teacher population. For example, omit dimensions that do not provide actionable items." This implements the finding that teachers judged some dimensions, such as Proactivity, far more useful and actionable than others, such as Control, so dashboards should be tailored rather than uniform.

@@ -13,7 +13,7 @@ generated:
 # Performance-Based Assessment
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 40 claims (30 for, 10 mixed) · 31 studies (12 design, 10 causal, 7 associational, 2 review), `q1`–`q4` · 2 of 31 report an effect size · 40 claims rest on one study
+> **Evidence** · 39 claims (29 for, 10 mixed) · 30 studies (11 design, 10 causal, 7 associational, 2 review), `q1`–`q4` · 2 of 30 report an effect size · 39 claims rest on one study
 
 ## Description
 Performance-based assessment is the element in which learners demonstrate knowledge or skill by performing, producing, or solving something observable rather than only selecting answers. It is useful when the learning target involves application, integration, or authentic performance. Typically the teacher observes both the process (e.g., data collection during an experiment) and the product (e.g., the completed report), though for some tasks (a paper drafted partly outside class) only the product may actually be visible, and for others (group interaction skills) there may be no discrete product at all.

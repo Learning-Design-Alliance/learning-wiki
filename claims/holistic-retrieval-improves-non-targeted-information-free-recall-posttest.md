@@ -23,7 +23,7 @@ sources:
 # Holistic retrieval via free-recall improves retention of non-targeted information, but only on the free-recall posttest
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q2` · `i2` medium
+> **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium
 > **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

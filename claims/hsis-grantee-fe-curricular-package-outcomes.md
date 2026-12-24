@@ -39,7 +39,7 @@ sources:
 # In HSIS grantee fixed-effects models, children in Scholastic and HighScope classrooms outperformed children in Creative Curriculum classrooms on some academic subtests, while High Reach children scored worse on receptive vocabulary
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (3 entries) · associational `r2`–`r3` · `q2`
+> **Evidence** · 1 study (3 entries) · associational `r2`–`r3` · `q2` · `i0`–`i1`
 > **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

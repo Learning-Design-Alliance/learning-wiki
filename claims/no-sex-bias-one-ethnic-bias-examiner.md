@@ -31,7 +31,7 @@ sources:
 # In MRCP(UK) PACES and nPACES, no examiner showed significant sex bias after correction for multiple tests, and only one showed apparent ethnic bias in both formats
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · associational `r2`–`r3` · `q3`
+> **Evidence** · 1 study (2 entries) · associational `r2`–`r3` · `q2`
 > **Currency** · newest study 2013 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

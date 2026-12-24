@@ -23,7 +23,7 @@ sources:
 # Among fourth graders with very low reading comprehension, relative rank order stayed stable from fall to spring on most reading measures, but not on GMRT reading comprehension (r = .16)
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3`
+> **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

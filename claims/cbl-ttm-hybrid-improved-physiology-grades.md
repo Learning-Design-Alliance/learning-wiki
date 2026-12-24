@@ -23,7 +23,7 @@ sources:
 # Applied physiology grades rose from the first-semester TTMs period to the fourth-semester combined CBL-and-TTMs period in the same cohort, in a pre-post comparison without a separate comparison group (minimum 2.0 to 7.5; median 8.5 to 10.0; Z = −11.668, P < 0.001)
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q3`
+> **Evidence** · 1 study · causal `r1` · `q1`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

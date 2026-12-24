@@ -17,7 +17,7 @@ sources:
 # Dual coding elucidation booklets for confusing lexical item pairs
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 4 claims (4 for) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · 4 claims (4 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 4 claims rest on one study
 
 ## Description
 Instructional booklets presenting 25 pairs of commonly confused lexical items drawn from Hancock's Is That What You Mean?, mostly high-frequency words (90% among the 2,000 most frequent items). The pictorial version contained "sentences with the target lexical items corresponding to cartoons depicting the incorrect and correct usages as well as written descriptions explaining the errors in the students' first language"; the verbal version contained the same sentences and L1 explanations without pictures. Students studied the booklets individually for 20 minutes before an intervening number task and posttests.

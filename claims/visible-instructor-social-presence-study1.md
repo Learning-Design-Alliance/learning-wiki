@@ -23,7 +23,7 @@ sources:
 # Students randomly given a lecture video with a visible instructor rated social presence higher in a small exploratory field experiment (n = 18, d = 0.85), but two follow-up experiments found no significant difference
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q2` · `i3` large
+> **Evidence** · 1 study · causal `r1` · `q3` · `i3` large
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

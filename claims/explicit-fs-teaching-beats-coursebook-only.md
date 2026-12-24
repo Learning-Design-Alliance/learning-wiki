@@ -24,7 +24,7 @@ sources:
 # Low-proficiency EFL students explicitly taught formulaic sequences on top of a coursebook course scored higher on receptive form-meaning tests than students taught with the coursebook alone, with large effect sizes
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
+> **Evidence** · 1 study · causal `r2` · `q2` · `i3` large
 > **Currency** · newest study 2017 · checked against its sources 2026-12-06 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

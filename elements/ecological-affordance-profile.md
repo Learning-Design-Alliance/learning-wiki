@@ -17,7 +17,7 @@ sources:
 # Ecological Affordance Profile: integrating micro-level observations, formative records, and summative accounts
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 3 claims (3 for) · 2 studies (1 qualitative, 1 theoretical), `q1`–`q2` · 0 of 2 report an effect size · 3 claims rest on one study
+> **Evidence** · 3 claims (3 for) · 2 studies (1 qualitative, 1 theoretical), `q1` · 0 of 2 report an effect size · 3 claims rest on one study
 
 ## Description
 The Ecological Affordance Profile is the paper's proposed reporting artifact, integrating micro-level observations, formative records, and summative accounts into a coherent developmental history. It is designed to document and report the six affordance foci, offering ecological validity and developmental sensitivity, and providing trace-back capacity when discrepancies arise between test results and classroom evidence. It complements rather than replaces existing outcome assessment.

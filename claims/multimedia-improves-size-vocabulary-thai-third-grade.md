@@ -24,7 +24,7 @@ sources:
 # Third-grade Thai pupils scored higher on picture vocabulary tests after multimedia lessons than before them, in one group with no comparison
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q2`
+> **Evidence** · 1 study · causal `r1` · `q1`
 > **Currency** · newest study 2015 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

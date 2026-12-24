@@ -13,7 +13,7 @@ generated:
 # CAVA360VR
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 theoretical), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 theoretical), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 CAVA360VR is a virtual-reality software platform developed for collaborative analysis, annotation, discussion, and debate around 360-degree video recordings.

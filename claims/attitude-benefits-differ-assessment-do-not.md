@@ -23,7 +23,7 @@ sources:
 # Attitudes toward the benefits of portfolios for learning differ significantly in favor of weblog-based electronic portfolios, while attitudes toward portfolios as assessment do not
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q2`
+> **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

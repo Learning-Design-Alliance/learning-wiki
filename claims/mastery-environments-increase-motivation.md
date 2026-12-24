@@ -23,7 +23,7 @@ sources:
 # Mastery-focused environments are argued to raise motivation to learn, and performance-focused ones to lower it for all but the highest achievers, in a conceptual article citing a textbook
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · theoretical `r1` · `q2`
+> **Evidence** · 1 study · theoretical `r1` · `q1`
 > **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

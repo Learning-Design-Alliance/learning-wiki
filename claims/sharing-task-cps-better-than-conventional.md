@@ -23,7 +23,7 @@ sources:
 # A class taught with sharing tasks based on creative problem solving scored higher on problem solving than a class taught conventionally
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3`
+> **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

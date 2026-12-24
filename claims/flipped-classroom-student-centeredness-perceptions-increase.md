@@ -23,7 +23,7 @@ sources:
 # Medical students rated a flipped course as more student-centred in the last week of the semester than in the first, in one course with no comparison group
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r2` · `q3`
+> **Evidence** · 1 study · design `r2` · `q1`
 > **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

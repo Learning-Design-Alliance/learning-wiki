@@ -23,7 +23,7 @@ sources:
 # Autonomy-supportive versus controlling instructions have limited main effects, enhancing autonomy satisfaction only
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3`
+> **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium
 > **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

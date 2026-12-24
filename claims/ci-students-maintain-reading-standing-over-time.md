@@ -24,7 +24,7 @@ sources:
 # Most adolescents with cochlear implants kept the same reading standing relative to hearing peers, average or below average, from elementary school to high school
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r2` · `q3`
+> **Evidence** · 1 study · associational `r2` · `q1`
 > **Currency** · newest study 2011 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2016**: baselines and conditions change
 
 ## Subclaims

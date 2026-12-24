@@ -23,7 +23,7 @@ sources:
 # A portfolio researcher argues that reflective portfolios leave students and teachers dissatisfied because forced, fixed-format reflection offers little perceived gain and little learner direction
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · theoretical `r2` · `q2`
+> **Evidence** · 1 study · theoretical `r2` · `q1`
 > **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

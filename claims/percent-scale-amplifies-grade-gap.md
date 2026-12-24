@@ -23,7 +23,7 @@ sources:
 # The racial/ethnic grade gap in introductory physics was over 30% larger in percent-graded classes than in classes graded on a 4-point scale
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r2` · `q3`
+> **Evidence** · 1 study · associational `r2` · `q2`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

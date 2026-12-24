@@ -17,7 +17,7 @@ sources:
 # Iterative prototyping of clinical skill-practice chatbots by clinicians without extensive programming knowledge
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (5 for) · 2 studies (2 design), `q2` · 0 of 2 report an effect size · 5 claims rest on one study
+> **Evidence** · 5 claims (5 for) · 2 studies (2 design), `q1`–`q2` · 0 of 2 report an effect size · 5 claims rest on one study
 
 ## Description
 The article recommends a design process others can follow: iterative prompt engineering through prototyping, testing, and refinement across versions, followed by blinded rater evaluation of scripted transcripts. It notes "the system was developed by the first author with minimal programming knowledge," suggesting "current LLMs may allow clinicians without extensive technical backgrounds to prototype such tools, although deployment would require further evaluation and appropriate safeguards." Each version's failure mode (help-rejecting interaction, breaking character, over-rigidity) drove the next design change.

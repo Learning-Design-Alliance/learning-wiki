@@ -23,7 +23,7 @@ sources:
 # In classes taught with argument-based inquiry students took 71% of the talk turns, against 14% in the class taught as usual, though post-test achievement did not differ
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q1`
+> **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

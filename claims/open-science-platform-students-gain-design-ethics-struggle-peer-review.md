@@ -24,7 +24,7 @@ sources:
 # Students in an open science citizen science platform gained understanding of experimental design and research ethics but struggled with peer review and aligning methods to questions
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · theoretical `r2` · `q2`
+> **Evidence** · 1 study · theoretical `r2` · `q1`
 > **Currency** · newest study 2023 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

@@ -14,7 +14,7 @@ grain_size: course
 # Train-the-Trainer Cascade
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 28 claims (14 for, 8 mixed, 6 against) · 18 studies (6 qualitative, 6 design, 5 causal, 1 review), `q1`–`q3` · 0 of 18 report an effect size · 28 claims rest on one study
+> **Evidence** · 25 claims (12 for, 7 mixed, 6 against) · 17 studies (6 qualitative, 5 design, 4 causal, 1 review, 1 theoretical), `q1`–`q3` · 0 of 17 report an effect size · 25 claims rest on one study
 
 ## Description and scope
 
@@ -104,9 +104,9 @@ This pattern scopes a delivery structure for a fixed program. It does not design
 ## Further evidence, not yet read against this model
 
 Claims that bear on this pattern and that the model above does not yet use. Each marker's direction is the writer's reading and its strength is capped by the claim's recorded evidence.
-- [Early childhood (PAUD) teachers in a tiered training programme completed independent teaching assignments in their own institutions, with ratings of good to very good](../claims/diklat-berjenjang-effective-paud-teacher-competence.md) [+M]
-- [Twelve teachers scored higher on a teamwork-knowledge test after one month of online self-training modules than before, meeting the 90/90 criterion](../claims/teacher-self-training-modules-posttest-gains.md) [+M]
-- [Students rated their own teamwork skills higher after a two-month teacher-guided development project than before it](../claims/student-teamwork-posttest-gains-300.md) [+M]
+- [Early childhood (PAUD) teachers in a tiered training programme completed independent teaching assignments in their own institutions, with ratings of good to very good](../claims/diklat-berjenjang-effective-paud-teacher-competence.md) [+W]
+- [Twelve teachers scored higher on a teamwork-knowledge test after one month of online self-training modules than before, meeting the 90/90 criterion](../claims/teacher-self-training-modules-posttest-gains.md) [+W]
+- [Students rated their own teamwork skills higher after a two-month teacher-guided development project than before it](../claims/student-teamwork-posttest-gains-300.md) [+W]
 - [Students taught by phonics-trained EFL teachers scored significantly higher in overall English achievement than students taught by untrained teachers](../claims/phonics-trained-teachers-students-higher-overall-achievement.md) [+M]
 - [Birth attendants' resuscitation knowledge test pass rates rose from 74% before to 99% after initial HBB training in a single-group pre-post study](../claims/hbb-initial-training-improves-knowledge.md) [+W]
 - [Cultural safety training programs used a wide variety of delivery modalities, with teaching/lectures most common (30%), and only 12% provided follow-up support beyond the primary training period](../claims/cst-modality-variety-lectures-most-common.md) [~M]

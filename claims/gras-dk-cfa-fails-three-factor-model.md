@@ -23,7 +23,7 @@ sources:
 # The confirmatory factor analysis of GRAS-DK did not replicate the original three-factor model of personal reflection
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r2` · `q3`
+> **Evidence** · 1 study · design `r2` · `q1`
 > **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

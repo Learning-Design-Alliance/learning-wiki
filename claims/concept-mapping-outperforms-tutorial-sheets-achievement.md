@@ -23,7 +23,7 @@ sources:
 # First-year physics students who worked on circular and rotational motion by building concept maps in tutorials scored significantly higher on a post-test than students who used tutorial sheets
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q2`
+> **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

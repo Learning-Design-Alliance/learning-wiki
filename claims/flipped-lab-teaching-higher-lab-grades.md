@@ -31,7 +31,7 @@ sources:
 # Engineering cohorts taught laboratory sessions with flip teaching earned higher laboratory grades than earlier cohorts taught traditionally, in both Physics and Electricity
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r1` · `q3`
+> **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
 > **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
 > **Design limits** · Gómez-Tejedor 2020: groups were assigned but students were analysed as independent · Gómez-Tejedor 2020 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-10-29)
 

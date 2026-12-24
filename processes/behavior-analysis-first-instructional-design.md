@@ -17,7 +17,7 @@ sources:
 # Analyze terminal behavior and objectives before manipulating teaching methods in instructional design
 
 > **Design Process** · [All design processes](index.md)
-> **Evidence** · 27 claims (17 for, 9 mixed, 1 against) · 28 studies (16 causal, 8 associational, 2 theoretical, 1 review, 1 design), `q1`–`q3` · 3 of 28 report an effect size · 26 claims rest on one study
+> **Evidence** · 26 claims (17 for, 8 mixed, 1 against) · 27 studies (15 causal, 8 associational, 2 theoretical, 1 review, 1 design), `q1`–`q3` · 3 of 27 report an effect size · 25 claims rest on one study
 
 ## Description
 Glaser's design orientation sets a task sequence: specify the terminal performance standard, determine student entry characteristics and prerequisites, construct procedures and materials to move the learner from one state to the other with provisions for motivation, and assess achieved competence against criteria. He argues analysis of behavior has been neglected yet has been the most influential element in recent instructional improvements, more so than manipulations of teaching method.

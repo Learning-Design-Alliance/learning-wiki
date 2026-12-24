@@ -23,7 +23,7 @@ sources:
 # Self-rated scores for all five cooperative learning elements and the global cooperation factor rose significantly from pre-test to post-test (d = 0.36 to 0.71) in one uncontrolled pre-post study
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q2` · `i2` medium
+> **Evidence** · 1 study · causal `r1` · `q1` · `i2` medium
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

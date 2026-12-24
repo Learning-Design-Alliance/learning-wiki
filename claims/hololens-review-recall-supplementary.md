@@ -23,7 +23,7 @@ sources:
 # Students perceived benefits for review and recall with HoloLens, but not as a stand-alone learning solution
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · qualitative `r3` · `q2`
+> **Evidence** · 1 study · qualitative `r3` · `q1`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

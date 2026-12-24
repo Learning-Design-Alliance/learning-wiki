@@ -24,7 +24,7 @@ sources:
 # Thai business-English students interviewed after a blended course said its e-learning let them control the time and pace of study and take responsibility for their own learning
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q2`
+> **Evidence** · 1 study · qualitative `r1` · `q1`
 > **Currency** · newest study 2016 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

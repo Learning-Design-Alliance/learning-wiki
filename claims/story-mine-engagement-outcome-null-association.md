@@ -24,7 +24,7 @@ sources:
 # In a pilot of a digital recovery-narrative programme, the number of narratives viewed showed no clear association with changes in self-reported recovery outcomes among 14 users
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q2`
+> **Evidence** · 1 study · causal `r1` · `q1`
 > **Currency** · newest study 2026 · checked against its sources 2026-10-20 (automated, 1 of 1 entry) · not reviewed by a person
 > **Design limits** · Lases Mitch N 2026: no comparison group (read from the study by two models, 2026-10-25)
 

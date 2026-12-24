@@ -23,7 +23,7 @@ sources:
 # Matching a pedagogical agent's age to the age the learning text is aimed at raised transfer but not retention (study 2)
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r?` · `q2`
+> **Evidence** · 1 study · causal `r?` · `q2` · `i2` medium
 > **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

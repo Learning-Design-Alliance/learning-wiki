@@ -31,7 +31,7 @@ sources:
 # Senior medical students judge that repetition, not stricter assessment, promotes retention of anatomical knowledge, and advocate a spiral presentation with increasing detail
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · qualitative `r3` · `q2`
+> **Evidence** · 1 study (2 entries) · qualitative `r3` · `q1`
 > **Currency** · newest study 2013 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

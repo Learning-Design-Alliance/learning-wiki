@@ -31,7 +31,7 @@ sources:
 # In one high school physics class, students described computational activities as uncalled-for stress, and one coped by copying others' solutions
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · qualitative `r?` · `q2`
+> **Evidence** · 1 study (2 entries) · qualitative `r?` · `q1`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

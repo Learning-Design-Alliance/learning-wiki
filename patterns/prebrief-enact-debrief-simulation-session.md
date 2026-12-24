@@ -14,7 +14,7 @@ grain_size: lesson
 # Prebrief-Enact-Debrief Simulation Session
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 31 claims (24 for, 6 mixed, 1 against) · 25 studies (13 qualitative, 7 causal, 3 design, 1 review, 1 theoretical), `q1`–`q3` · 2 of 25 report an effect size · 31 claims rest on one study
+> **Evidence** · 30 claims (23 for, 6 mixed, 1 against) · 24 studies (13 qualitative, 7 causal, 2 design, 1 review, 1 theoretical), `q1`–`q3` · 2 of 24 report an effect size · 30 claims rest on one study
 
 ## Description and scope
 

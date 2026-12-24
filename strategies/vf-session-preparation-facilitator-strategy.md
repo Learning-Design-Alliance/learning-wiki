@@ -17,7 +17,7 @@ sources:
 # Prepare video-feedback sessions with facilitators attentive to learners' psychological needs, skilled at linking feedback to communication theory
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (4 for, 1 mixed) · 4 studies (3 qualitative, 1 design), `q2` · 0 of 4 report an effect size · 5 claims rest on one study
+> **Evidence** · 5 claims (4 for, 1 mixed) · 4 studies (3 qualitative, 1 design), `q1`–`q2` · 0 of 4 report an effect size · 5 claims rest on one study
 
 ## Description
 The article's design recommendations for video-feedback sessions emphasize the facilitator's role in preserving "a pleasant and trustful atmosphere in VF". It advises a mindful facilitator attentive to students' psychological needs who can associate feedback with previously addressed communication theories, and local supervisors who give continuous constructive feedback in real settings. For research, it recommends inter-institutional collaborations to circumvent sample-size limitations and a more extended longitudinal follow-up, since the complex skills targeted take a long time to develop.

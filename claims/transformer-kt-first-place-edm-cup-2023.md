@@ -24,7 +24,7 @@ sources:
 # An ensemble of four Transformer-based knowledge tracing models took first place in the EDM Cup 2023 with an AUC of 78.969% on the private evaluation dataset, and the best single model did as well without ensembling
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r2` · `q3` · `i2` medium
+> **Evidence** · 1 study · design `r2` · `q3`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person · recheck by 2027: tool and model accuracy changes quickly
 
 ## Subclaims

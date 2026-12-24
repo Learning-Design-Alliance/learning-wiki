@@ -17,7 +17,7 @@ sources:
 # Design programs that foster students' positive emotions and reduce negative emotions to support subsequent relationship quality and achievement
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (3 for, 2 mixed) · 7 studies (3 quant-synthesis, 2 review, 1 design, 1 theoretical), `q2`–`q4` · 3 of 7 report an effect size · 4 claims rest on one study
+> **Evidence** · 5 claims (3 for, 2 mixed) · 7 studies (3 quant-synthesis, 2 review, 1 design, 1 theoretical), `q2`–`q4` · 4 of 7 report an effect size · 4 claims rest on one study
 
 ## Description
 The article's authors propose that the strongest practical application of their findings lies in intervention programs targeting students' emotions. They write that "The direct application of these results might be in the design and implementation of programs intended to foster students' positive emotions and to reduce their negative emotions", noting such programs could also test the causality of the observed associations. Because initial emotions predicted later relationship quality and achievement more strongly than the reverse, emotion-focused programs may pay off in both better achievement and better student-teacher relationships.

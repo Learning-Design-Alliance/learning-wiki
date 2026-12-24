@@ -13,7 +13,7 @@ generated:
 # Time Explorers
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 6 claims (5 for, 1 against) · 2 studies (2 qualitative), `q2` · 0 of 2 report an effect size · 6 claims rest on one study
+> **Evidence** · 6 claims (5 for, 1 against) · 2 studies (2 qualitative), `q1`–`q2` · 0 of 2 report an effect size · 6 claims rest on one study
 
 ## Description
 A mobile augmented-reality app developed by Heather Toomey Zimmerman and colleagues for family, place-based learning about Appalachian geological history.

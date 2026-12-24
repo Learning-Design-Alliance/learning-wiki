@@ -13,7 +13,7 @@ generated:
 # Englishgame-based mobile application (EBMA)
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 EBMA is a mobile digital game application developed for English-as-a-foreign-language reading practice, combining text, native-speaker voice, audio, video, and authentic content for junior high school learners.

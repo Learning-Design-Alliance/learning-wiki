@@ -23,7 +23,7 @@ sources:
 # Across trials of empathy training for physicians and medical students, in-person group formats had larger average effects than online or independent formats
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · quant-synthesis `r3` · `q3` · `i2` medium
+> **Evidence** · 1 study · quant-synthesis `r3` · `q3`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

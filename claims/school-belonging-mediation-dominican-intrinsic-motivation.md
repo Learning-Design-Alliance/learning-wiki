@@ -24,7 +24,7 @@ sources:
 # Higher school belonging statistically accounts for about a quarter of Dominican children's higher intrinsic motivation relative to European-American peers
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r1` · `q3`
+> **Evidence** · 1 study · associational `r1` · `q2`
 > **Currency** · newest study 2011 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

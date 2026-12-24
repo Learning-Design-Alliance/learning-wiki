@@ -23,7 +23,7 @@ sources:
 # Students in online groups that mixed native and non-native speakers gained slightly less online interaction self-efficacy than students in groups of native speakers only
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r3` · `q3` · `i2` medium
+> **Evidence** · 1 study · associational `r3` · `q2` · `i0` negligible
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

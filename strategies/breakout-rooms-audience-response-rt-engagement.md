@@ -17,7 +17,7 @@ sources:
 # Use breakout rooms and audience-response platforms to enhance learner engagement in remote teaching environments
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 2 studies (1 causal, 1 qualitative), `q2`–`q3` · 1 of 2 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 2 studies (1 causal, 1 qualitative), `q1`–`q3` · 1 of 2 report an effect size · 2 claims rest on one study
 
 ## Description
 The review identifies specific tools for increasing interactivity in remote teaching: "tools such as breakout rooms and audience-response platforms (e.g., Mentimeter™) can facilitate interaction, provide formative assessment, and mimic elements of in-person education." Students participate in polls and quizzes, which the review says increases engagement and interactivity of RT.

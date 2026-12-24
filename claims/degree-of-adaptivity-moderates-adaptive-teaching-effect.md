@@ -31,7 +31,7 @@ sources:
 # Technology-supported adaptive units outperformed parallel classes only when they held more than 18 adaptive elements; self-efficacy in using technology was also higher right after those units
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r2` · `q3` · `i2` medium
+> **Evidence** · 1 study (2 entries) · causal `r2` · `q2` · `i1`–`i2`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

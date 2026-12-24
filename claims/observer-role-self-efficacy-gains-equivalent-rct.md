@@ -23,7 +23,7 @@ sources:
 # Self-efficacy gains in bowel preparation counselling did not differ significantly between directed observers and active participants in a small randomised simulation trial
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q2`
+> **Evidence** · 1 study · causal `r1` · `q3`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

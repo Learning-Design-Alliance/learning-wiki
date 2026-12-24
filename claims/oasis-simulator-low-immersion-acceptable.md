@@ -23,7 +23,7 @@ sources:
 # Most participants (69%) did not feel immersed in a low-cost classroom simulation of sphincter repair, and the authors suggest immersion matters less when the goal is a specific surgical skill
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r2` · `q2`
+> **Evidence** · 1 study · design `r2` · `q1`
 > **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

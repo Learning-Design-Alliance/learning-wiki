@@ -24,7 +24,7 @@ sources:
 # CALI cost students no reading gains in any grade, and raised oral (d = .47) and passage comprehension (d = .22) in fourth grade only
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r?` · `q3`
+> **Evidence** · 1 study · causal `r?` · `q3` · `i1` small
 > **Currency** · newest study 2017 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

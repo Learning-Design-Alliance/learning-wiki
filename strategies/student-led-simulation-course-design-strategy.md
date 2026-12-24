@@ -17,7 +17,7 @@ sources:
 # Student-led curriculum design with faculty revision for a simulation course
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (4 for) · 1 study (1 associational), `q2` · 0 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · 3 claims (3 for) · 1 study (1 associational), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
 
 ## Description
 The ABCS3 curriculum was proposed largely by medical students themselves: "medical students suggested most of the core parts of its curriculum", including the topics of the ten scenarios and lectures, the learning objectives, and the evaluation tools, after which "the academic professors revised the design process and made appropriate adjustments". This student-led, faculty-approved division of labour is offered as a workable route to introducing simulation into a traditionally oriented curriculum.

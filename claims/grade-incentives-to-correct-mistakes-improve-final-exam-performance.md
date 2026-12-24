@@ -32,7 +32,7 @@ sources:
 # Quantum mechanics classes given grade incentives to correct midterm exam mistakes scored higher than classes without the incentive on the same problems repeated on the final exam
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r1` · `q3` · `i3` large
+> **Evidence** · 1 study (2 entries) · causal `r1` · `q2` · `i3` large
 > **Currency** · newest study 2016 · checked against its sources 2026-12-05 (automated, 2 of 2 entries) · not reviewed by a person
 > **Design limits** · Benjamin R. Brown 2016: groups were assigned but students were analysed as independent · Benjamin R. Brown 2016 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-11-17)
 

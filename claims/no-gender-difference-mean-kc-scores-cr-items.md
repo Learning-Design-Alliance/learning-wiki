@@ -23,7 +23,7 @@ sources:
 # Males and females show no significant difference in mean key-concept scores on constructed-response natural selection items or item strands
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r2` · `q3`
+> **Evidence** · 1 study · associational `r2` · `q2` · `i0` negligible
 > **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

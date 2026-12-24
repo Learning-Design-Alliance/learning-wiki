@@ -23,7 +23,7 @@ sources:
 # Students who played iThinkSmart VR mini games reported higher interest in learning CT concepts than students taught by lecture with Kahoot! quizzes
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q2`
+> **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

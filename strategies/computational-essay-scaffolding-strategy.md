@@ -17,7 +17,7 @@ sources:
 # Scaffold open-ended computational projects with professional-practice guidelines, rubrics, seed simulations, example essays, and TA drop-in sessions
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 3 studies (2 qualitative, 1 design), `q2` · 0 of 3 report an effect size · 3 claims rest on one study
+> **Evidence** · 3 claims (3 for) · 3 studies (2 qualitative, 1 design), `q1`–`q2` · 0 of 3 report an effect size · 3 claims rest on one study
 
 ## Description
 The course supported students' computational essay projects with several scaffolds: a written assignment description framing the project as authentic research, a five-category grading rubric (investigation question, coding, physics, conclusions, written report, each 0-4), example computational essays showcasing best practices, pre-made "seed" simulations in Jupyter notebooks with suggested questions, and 2-hour TA drop-in sessions. Seed simulations were intended to add authenticity, reduce the difficulty of finding a question, and implicitly introduce notebook use.

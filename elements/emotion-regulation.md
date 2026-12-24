@@ -13,7 +13,7 @@ generated:
 # Emotion Regulation
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 42 claims (19 for, 20 mixed, 3 against) · 43 studies (16 causal, 8 review, 7 quant-synthesis, 7 associational, 3 theoretical, 1 qualitative, 1 design), `q1`–`q4` · 13 of 43 report an effect size · 37 claims rest on one study
+> **Evidence** · 41 claims (18 for, 20 mixed, 3 against) · 42 studies (16 causal, 8 review, 7 quant-synthesis, 7 associational, 3 theoretical, 1 qualitative), `q1`–`q4` · 13 of 42 report an effect size · 36 claims rest on one study
 
 ## Description
 Emotion regulation in learning design refers to the deliberate integration of strategies and supports that help learners recognize and manage their emotional responses to academic demands. Drawing on Gross's process model, regulation can target the situation (choosing or modifying tasks), attention (redirecting focus), cognition (reappraising the meaning of stress), or response (calming techniques) ([Gross, 1998](https://doi.org/10.1037/1089-2680.2.3.271)). In instructional contexts, the designer's role is to build regulation opportunities into the learning environment rather than assuming learners arrive with these skills.

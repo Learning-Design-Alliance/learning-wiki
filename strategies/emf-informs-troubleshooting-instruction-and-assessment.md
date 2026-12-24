@@ -17,7 +17,7 @@ sources:
 # Use the EMF to inform explicit instruction and assessment of troubleshooting skills in laboratory courses
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 6 claims (6 for) · 2 studies (2 qualitative), `q2` · 0 of 2 report an effect size · 6 claims rest on one study
+> **Evidence** · 6 claims (6 for) · 2 studies (2 qualitative), `q1`–`q2` · 0 of 2 report an effect size · 6 claims rest on one study
 
 ## Description
 Beyond characterizing model-based reasoning, the authors position the EMF as a tool for curricular transformation of laboratory courses. They state that "our work will inform explicit instruction and assessment of troubleshooting skills in electronics courses," aligning with the AAPT Lab Guidelines that identify troubleshooting as an important learning outcome of the undergraduate laboratory curriculum.

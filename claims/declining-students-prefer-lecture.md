@@ -23,7 +23,7 @@ sources:
 # Students whose relative exam standing slipped slightly tended to rate group problem solving lower in a half-lecture class than in a one-third-lecture class, a difference short of the 5% level
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r?` · `q3`
+> **Evidence** · 1 study · causal `r?` · `q2`
 > **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

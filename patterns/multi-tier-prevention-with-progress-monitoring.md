@@ -14,7 +14,7 @@ grain_size: course
 # Multi-Tier Prevention with Progress Monitoring
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 29 claims (15 for, 9 mixed, 5 against) · 22 studies (8 causal, 4 quant-synthesis, 4 review, 2 associational, 2 design, 1 qualitative, 1 theoretical), `q1`–`q3` · 5 of 22 report an effect size · 29 claims rest on one study
+> **Evidence** · 29 claims (15 for, 9 mixed, 5 against) · 22 studies (8 causal, 4 quant-synthesis, 4 review, 2 associational, 2 design, 1 qualitative, 1 theoretical), `q1`–`q3` · 6 of 22 report an effect size · 29 claims rest on one study
 
 ## Description and scope
 
@@ -101,7 +101,7 @@ This pattern is scoped to academic skill development across a course or year. Mo
 ## Further evidence, not yet read against this model
 Claims that bear on this pattern and that the model above does not yet use. Each marker's direction is the writer's reading and its strength is capped by the claim's recorded evidence.
 - [Within their jurisdiction, teachers describe a four-step escalation ladder: teach the whole class, watch and take note, talk one-on-one, and refer](../claims/teacher-intervention-escalation-ladder.md) [~M]
-- [In a sample of Kansas schools fully implementing MTSS, the share of students at benchmark on reading and math screening rose from fall to spring in 2013/2014, most in kindergarten, with no comparison schools](../claims/kansas-mtss-screening-gains-full-implementation.md) [~M]
+- [In a sample of Kansas schools fully implementing MTSS, the share of students at benchmark on reading and math screening rose from fall to spring in 2013/2014, most in kindergarten, with no comparison schools](../claims/kansas-mtss-screening-gains-full-implementation.md) [~W]
 
 ## Related Patterns
 - [Positive Behavioral Interventions And Supports](positive-behavioral-interventions-and-supports.md): the tiered framework for behaviour; this pattern tiers academic skill support by screening and progress data.

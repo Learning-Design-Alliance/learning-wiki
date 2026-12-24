@@ -24,7 +24,7 @@ sources:
 # Two psychologists rated an AI virtual patient as realistic and said its immediate ACT feedback made them more aware of their intervention choices
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r2` · `q2`
+> **Evidence** · 1 study · design `r2` · `q1`
 > **Currency** · newest study 2026 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

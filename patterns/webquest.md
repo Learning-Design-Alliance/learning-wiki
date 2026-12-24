@@ -14,7 +14,7 @@ grain_size: unit
 # WebQuest
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 25 claims (11 for, 12 mixed, 2 against) · 16 studies (7 causal, 3 review, 3 qualitative, 3 design), `q1`–`q3` · 0 of 16 report an effect size · 25 claims rest on one study
+> **Evidence** · 24 claims (11 for, 11 mixed, 2 against) · 15 studies (7 causal, 3 qualitative, 3 design, 2 review), `q1`–`q3` · 0 of 15 report an effect size · 24 claims rest on one study
 
 ## Description and scope
 

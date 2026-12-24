@@ -31,7 +31,7 @@ sources:
 # When GPT hints were unavailable on harder tasks, the experimental group solved correctly less often in the initial attempts but reached comparable correctness by the seventh attempt
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r2` · `q2`–`q3`
+> **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

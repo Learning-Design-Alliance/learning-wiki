@@ -17,7 +17,7 @@ sources:
 # Linked learning communities model for developmental postsecondary students
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 6 claims (6 against) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 6 claims rest on one study
+> **Evidence** · 6 claims (6 against) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 6 claims rest on one study
 
 ## Description
 Linked learning communities are postsecondary programs "defined by having social and curricular linkages" that give undergraduates intentional integration of the themes and concepts they are learning. In the specific linked model reviewed here, "cohorts of students enroll together in a foundational course (e.g., writing) and at least one additional content course (e.g., American history)", combining shared curricular content across courses with co-registration of the same peer cohort for social continuity. The model rests on the theory that active learning in a community-based setting improves academic outcomes by increasing social and academic integration.

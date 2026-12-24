@@ -23,7 +23,7 @@ sources:
 # Classes that delivered Together at School below the intended intensity did not differ significantly from control classes in teacher-rated socio-emotional skills or psychological problems
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3`
+> **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

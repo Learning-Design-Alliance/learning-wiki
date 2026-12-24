@@ -31,7 +31,7 @@ sources:
 # Residents obtained echocardiographic views on a mannequin faster and with higher ratings after a theory and simulator course than before it, in a single group with no comparison
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
+> **Evidence** · 1 study (2 entries) · causal `r1` · `q1`
 > **Currency** · newest study 2024 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims

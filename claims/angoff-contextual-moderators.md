@@ -23,7 +23,7 @@ sources:
 # Angoff standards tend to be more lenient for undergraduates and OSCEs, and stricter for postgraduates and in dentistry
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · quant-synthesis `r2` · `q2`
+> **Evidence** · 1 study · quant-synthesis `r2` · `q3`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

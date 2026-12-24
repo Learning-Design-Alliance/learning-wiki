@@ -23,7 +23,7 @@ sources:
 # Early childhood (PAUD) teachers in a tiered training programme completed independent teaching assignments in their own institutions, with ratings of good to very good
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · qualitative `r1` · `q2`
+> **Evidence** · 1 study · qualitative `r1` · `q1`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

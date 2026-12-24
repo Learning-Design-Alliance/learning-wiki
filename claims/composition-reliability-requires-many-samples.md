@@ -24,7 +24,7 @@ sources:
 # Scores based on only two compositions were too unreliable to measure pupils' writing ability, with about 17 compositions estimated as needed for a reliability of 0.85
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r1` · `q3`
+> **Evidence** · 1 study · associational `r1` · `q2`
 > **Currency** · newest study 1921 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 1924**: tool and model accuracy changes quickly
 
 ## Subclaims

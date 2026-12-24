@@ -24,7 +24,7 @@ sources:
 # Dyads requested about half as many on-demand hints as individual self-explainers while solving Andes physics problems
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q2` · `i3` large
+> **Evidence** · 1 study · causal `r1` · `q3` · `i3` large
 > **Currency** · newest study 2008 · checked against its sources 2026-12-06 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

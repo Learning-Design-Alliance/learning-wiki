@@ -23,7 +23,7 @@ sources:
 # OSCE global scores did not differ significantly between videos with and without a non-native (Indian) English accent, in a pilot too small to rule out a difference
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q3`
+> **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

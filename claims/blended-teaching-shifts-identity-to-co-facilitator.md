@@ -24,7 +24,7 @@ sources:
 # In a single-teacher case study, a teacher said that teaching a blended class led her to see students as co-facilitators and as co-designers of the curriculum
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · qualitative `r3` · `q2`
+> **Evidence** · 1 study · qualitative `r3` · `q1`
 > **Currency** · newest study 2022 · checked against its sources 2026-10-20 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

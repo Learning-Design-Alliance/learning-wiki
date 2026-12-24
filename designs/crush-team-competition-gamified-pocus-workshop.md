@@ -17,7 +17,7 @@ sources:
 # CRUSH: team-based competition gamification layered over a conventional 2-day POCUS workshop
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The CRUSH (Competition-based Rapid Ultrasound in Shock and Hypotension) design is a team-competition gamification layer over a 2-day POCUS workshop: "Points (or known as e Xperience Points, XP) were allocated for each correct answer and the score was tabulated on a live leader board", with level progression, virtual badges, Jeopardy-style FlipQuiz quizzes and hands-on games replacing individual practice.

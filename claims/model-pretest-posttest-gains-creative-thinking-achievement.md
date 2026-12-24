@@ -24,7 +24,7 @@ sources:
 # Ninth-graders' mathematics achievement and creative thinking scores were higher after 30 hours with a creative-thinking teaching model than before, in one group without a comparison for the gain
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r2` · `q2`
+> **Evidence** · 1 study · design `r2` · `q1`
 > **Currency** · newest study 2015 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

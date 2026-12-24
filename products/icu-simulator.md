@@ -13,7 +13,7 @@ generated:
 # ICU Simulator
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · 3 claims (3 for) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 3 claims rest on one study
 
 ## Description
 ICU Simulator is a browser-based, client-side educational simulation platform developed by İnan Onur and Akyüz Ali for practicing biomedical-device operation and troubleshooting.

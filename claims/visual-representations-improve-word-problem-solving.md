@@ -31,7 +31,7 @@ sources:
 # All students given physical cards solved a logic puzzle, against about 63% using paper and pencil and 64% using virtual cards on a computer
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r1`–`r2` · `q1`–`q2`
+> **Evidence** · 1 study (2 entries) · causal `r1`–`r2` · `q1`–`q3`
 > **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

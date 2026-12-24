@@ -23,7 +23,7 @@ sources:
 # Faculty-signaled classroom climate relates to engagement: students report more engagement in courses where instructors treat no question as too elementary and do not hold success to be primarily up to students
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r2` · `q3`
+> **Evidence** · 1 study · associational `r2` · `q2`
 > **Currency** · newest study 2012 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

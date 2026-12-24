@@ -31,7 +31,7 @@ sources:
 # Primary students whose teachers used MITCA homework reported no rise in self-regulatory deficits over twelve weeks, while students given traditional homework reported a rise
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r1` · `q3` · `i0` negligible
+> **Evidence** · 1 study (2 entries) · causal `r1` · `q2` · `i0` negligible
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

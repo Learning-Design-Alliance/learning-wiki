@@ -23,7 +23,7 @@ sources:
 # In one uncontrolled pre-post study, psychiatrists' self-rated willingness to treat patients at suicide risk rose from pre-intervention to post-intervention after a GenAI simulator session.
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q2` · `i2` medium
+> **Evidence** · 1 study · causal `r1` · `q1` · `i2` medium
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

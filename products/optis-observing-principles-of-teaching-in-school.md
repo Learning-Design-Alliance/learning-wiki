@@ -13,7 +13,7 @@ generated:
 # OPTIS (Observing Principles of Teaching In School)
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 design), `q3` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 A subject-independent classroom observation protocol developed by Mühlberg Theres et al. for trained observers to identify and rate applied teaching principles during school lessons.

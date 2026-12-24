@@ -13,7 +13,7 @@ generated:
 # Together at School
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 2 claims (1 for, 1 mixed) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (1 for, 1 mixed) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 A universal whole-school social-emotional learning and psychological-problem-prevention programme for Finnish primary-school children, developed for implementation by trained teachers with school leadership, instructor visits, and family collaboration.

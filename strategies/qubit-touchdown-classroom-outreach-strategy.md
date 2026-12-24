@@ -17,7 +17,7 @@ sources:
 # Adopt Qubit Touchdown as an accessible outreach and classroom resource for introducing quantum computing and boosting confidence
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 The article recommends the game as a learning and outreach resource, stating "Qubit Touchdown could be a valuable resource for learning and outreach, giving high students students confidence to pursue technical fields they may have initially considered out of reach." This aligns with the national QIST workforce plan's call for learners to be "provided exposure to QIST via accessible outreach and educational opportunities," including games, beginning with K-12 age groups.

@@ -23,7 +23,7 @@ sources:
 # Fewer than half of textbook images requiring comparison have an optimal spatial layout (direct placement) for structural alignment
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r2` · `q3`
+> **Evidence** · 1 study · associational `r2` · `q2`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

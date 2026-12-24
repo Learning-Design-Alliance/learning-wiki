@@ -23,7 +23,7 @@ sources:
 # In rubber dam isolation, improved PBL beat conventional PBL on overall performance and interpersonal skills, but not on operational capability
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r3` · `q3` · `i1` small
+> **Evidence** · 1 study · causal `r3` · `q3` · `i2` medium
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

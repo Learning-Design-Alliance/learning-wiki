@@ -23,7 +23,7 @@ sources:
 # Adult Hispanic ESL students in a graded-reader programme with in-class reading time and teacher conferences read 6 to 15 books each over 14 weeks without grade incentives
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q2`
+> **Evidence** · 1 study · causal `r1` · `q1`
 > **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

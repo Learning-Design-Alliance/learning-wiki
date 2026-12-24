@@ -23,7 +23,7 @@ sources:
 # Conjunctive and additive group work both raised negative feelings about the task beforehand compared with individual work, with no significant difference afterwards
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r3` · `q2`
+> **Evidence** · 1 study · causal `r3` · `q4`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

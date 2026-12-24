@@ -23,7 +23,7 @@ sources:
 # Visitors who could see exhibition objects scored higher on a knowledge test right after the visit than visitors who could only touch them; whether the advantage lasted three weeks is unclear
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r?` · `q3`
+> **Evidence** · 1 study · causal `r?` · `q3` · `i2` medium
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

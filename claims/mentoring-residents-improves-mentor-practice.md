@@ -23,7 +23,7 @@ sources:
 # Nearly all surveyed teacher-residency mentors (94%) reported that mentoring residents made them more effective teachers
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · review `r2` · `q2`
+> **Evidence** · 1 study · review `r2` · `q1`
 > **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

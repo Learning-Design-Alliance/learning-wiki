@@ -8,8 +8,8 @@ generated:
   by: claude/unspecified
   at: 2026-09-25
 evidence_strength: moderate
-newest_evidence: 2000
-recheck_by: 2003
+newest_evidence: 2001
+recheck_by: 2004
 sources:
   - id: harman-2001
     resource: "https://eric.ed.gov/?id=ED460126"
@@ -24,8 +24,8 @@ sources:
 # An ERIC digest reports that a 2000 validity study gave strong initial evidence that National Board certification identifies teachers who are more expert and whose students learn more deeply
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · review `r1` · `q3`
-> **Currency** · newest study 2000 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2003**: tool and model accuracy changes quickly
+> **Evidence** · 1 study · review `r1` · `q2`
+> **Currency** · newest study 2001 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2004**: tool and model accuracy changes quickly
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on a source with no registered publication record (a web page, book or unpublished report). It is kept because a design page cites it; treat it as a lead to check, not an established finding.
 
 <!-- title before 2026-10-15: National Board certification identifies teachers who are more expert and whose students achieve deeper learning -->

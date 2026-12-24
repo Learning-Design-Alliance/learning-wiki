@@ -23,7 +23,7 @@ sources:
 # Images that hint at or reveal the answer during retrieval practice reduce later vocabulary recall without images, compared with practice without images
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r?` · `q3`
+> **Evidence** · 1 study · causal `r?` · `q3` · `i2` medium
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

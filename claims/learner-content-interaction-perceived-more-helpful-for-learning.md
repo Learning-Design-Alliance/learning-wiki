@@ -23,7 +23,7 @@ sources:
 # Learner–content interaction was perceived as significantly more helpful for learning than learner–learner interaction, although measured performance did not differ significantly
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q4` · `i2` medium
+> **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

@@ -17,7 +17,7 @@ sources:
 # Use the three interaction types (learner-system, instructor-learner, learner-learner) at necessary stages to sustain motivation in asynchronous e-learning
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (4 for) · 3 studies (1 causal, 1 design, 1 theoretical), `q2`–`q3` · 0 of 3 report an effect size · 4 claims rest on one study
+> **Evidence** · 4 claims (4 for) · 3 studies (1 causal, 1 design, 1 theoretical), `q1`–`q3` · 0 of 3 report an effect size · 4 claims rest on one study
 
 ## Description
 The review recommends designing asynchronous e-learning around three interaction types — learner–system, instructor–learner, and learner–learner — drawing on Cheng's finding that learner-learner interaction greatly influences nurses' intrinsic motivation and instructor-learner interaction drives extrinsic motivation. It concludes: "using interactive features at necessary stages can help promote motivation among the learners", addressing the motivation problem inherent in self-directed asynchronous formats.

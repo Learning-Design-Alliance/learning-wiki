@@ -17,7 +17,7 @@ sources:
 # Sequencing Virtual Patients and other educational activities according to complexity, aligned with instruction and assessment
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 qualitative), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 qualitative), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 A curriculum-level pattern for embedding VPs in a clerkship: VPs and other activities, including bedside teaching with real patients, are sequenced according to complexity, and instruction and assessment are aligned with VP use. The article reports that studies 4–5 suggest "sequencing VPs and other educational activities, including bedside teaching with real patients, according to complexity" and "aligning instruction and assessment with the use of VPs". Students proposed a concrete sequence of lecture, one to two VPs, tutor-led small group discussion, then a real patient.
@@ -37,7 +37,7 @@ A curriculum-level pattern for embedding VPs in a clerkship: VPs and other activ
 - clinical reasoning
 
 ### Claims
-- [Vp Implementation Six Themes Clerkship](../claims/vp-implementation-six-themes-clerkship.md) [+M]
+- [Vp Implementation Six Themes Clerkship](../claims/vp-implementation-six-themes-clerkship.md) [+W]
 
 ## Patterns Used
 - [Case-to-Authentic-Practice Progression](../patterns/case-to-authentic-practice-progression.md): sequencing the clerkship so students build core knowledge in a lecture, work through virtual-patient cases with tutor-led discussion, then apply their reasoning under supervision with real patients at the bedside

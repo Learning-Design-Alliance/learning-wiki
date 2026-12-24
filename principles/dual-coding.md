@@ -26,7 +26,7 @@ sources:
 # Dual Coding
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 41 claims (20 for, 14 mixed, 7 against) · 50 studies (21 causal, 15 review, 10 quant-synthesis, 2 qualitative, 1 associational, 1 theoretical), `q1`–`q4` · 15 of 50 report an effect size · 32 claims rest on one study
+> **Evidence** · 41 claims (20 for, 14 mixed, 7 against) · 50 studies (21 causal, 15 review, 10 quant-synthesis, 2 qualitative, 1 associational, 1 theoretical), `q1`–`q4` · 16 of 50 report an effect size · 32 claims rest on one study
 
 ## Conditional relationship
 

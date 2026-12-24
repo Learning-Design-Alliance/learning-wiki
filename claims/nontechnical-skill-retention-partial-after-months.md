@@ -23,7 +23,7 @@ sources:
 # After a 107–161 day interval, resident teams' leadership and teamwork scores were higher than at the end of the first simulation day, and task management and global scores had not changed significantly
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q2`
+> **Evidence** · 1 study · causal `r1` · `q1`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

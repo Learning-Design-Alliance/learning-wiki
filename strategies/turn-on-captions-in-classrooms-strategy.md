@@ -17,7 +17,7 @@ sources:
 # Turn on same-language captions whenever videos are shown in classrooms and higher education
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 9 claims (8 for, 1 mixed) · 2 studies (1 causal, 1 review), `q2`–`q3` · 0 of 2 report an effect size · 9 claims rest on one study
+> **Evidence** · 9 claims (8 for, 1 mixed) · 2 studies (1 causal, 1 review), `q1`–`q3` · 0 of 2 report an effect size · 9 claims rest on one study
 
 ## Description
 The article recommends that educators display captions on videos by default, because captions improve comprehension, memory, and attention for all viewers. Given rising international enrollment, "it would behoove professors to turn on captions," since captions particularly benefit non-native speakers while also helping highly literate hearing adults. The strategy requires only enabling existing caption tracks on captioned videos and requires no additional instructional redesign.

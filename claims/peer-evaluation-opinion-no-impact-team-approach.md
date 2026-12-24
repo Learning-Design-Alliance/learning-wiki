@@ -23,7 +23,7 @@ sources:
 # In a modified team-based learning course without peer evaluation, self-rated team approach did not differ significantly between groups that favoured peer evaluation and groups that opposed it
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q2`
+> **Evidence** · 1 study · causal `r1` · `q1`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

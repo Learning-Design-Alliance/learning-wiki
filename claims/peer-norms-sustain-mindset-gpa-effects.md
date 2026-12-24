@@ -23,7 +23,7 @@ sources:
 # GPA treatment effects among lower-achieving students were larger in schools whose peer norms supported challenge-seeking
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r3` · `q4` · `i2` medium
+> **Evidence** · 1 study · causal `r3` · `q4`
 > **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

@@ -24,7 +24,7 @@ A set of six expert-validated entrustable professional activities for assessing 
 ### Claims
 
 - [Experts judged the six EPAs useful with appropriate language, with 44% reporting applicability in simulated environments](../claims/epas-validated-useful-applicable-simulated.md) [+M]
-- [Expert nurses agreed on competence frameworks for training nurses in emergency airway care, with every item reaching a Content Validation Index of at least 0.85 after one revision](../claims/competence-frameworks-cvi-085-all-items.md) [+M]
+- [Expert nurses agreed on competence frameworks for training nurses in emergency airway care, with every item reaching a Content Validation Index of at least 0.85 after one revision](../claims/competence-frameworks-cvi-085-all-items.md) [+W]
 - [Experts identified limitations in the EPAs: extensive content, missing assessment items, difficulty of individual assessment in clinical settings, and need for facilitator training](../claims/epa-validation-expert-identified-limitations.md) [~W]
 
 ## Related Products and Programmes

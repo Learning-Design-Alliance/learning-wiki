@@ -14,7 +14,7 @@ grain_size: lesson
 # BOPPPS (Bridge-In, Objectives, Pre-Assessment, Participatory Learning, Post-Assessment, Summary)
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 39 claims (28 for, 9 mixed, 2 against) · 21 studies (17 causal, 3 quant-synthesis, 1 qualitative), `q2`–`q3` · 11 of 21 report an effect size · 39 claims rest on one study
+> **Evidence** · 38 claims (27 for, 9 mixed, 2 against) · 21 studies (17 causal, 3 quant-synthesis, 1 qualitative), `q2`–`q4` · 10 of 21 report an effect size · 38 claims rest on one study
 
 ## Description and scope
 

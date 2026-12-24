@@ -23,7 +23,7 @@ sources:
 # Staff and students in three California schools describe collaboration among leaders, teachers and students as improving buy-in and creating student leadership opportunities
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · qualitative `r?` · `q2`
+> **Evidence** · 1 study · qualitative `r?` · `q1`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 <!-- title before 2026-10-14: Collaboration among school leaders, teachers, and students improved buy-in and created student leadership opportunities -->
 

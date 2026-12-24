@@ -23,7 +23,7 @@ sources:
 # Researchers concluded from a small pilot that native speakers rating Saudi learners' English attend mainly to stress, rhythm, intonation, and speech rate
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q2`
+> **Evidence** · 1 study · causal `r1` · `q1`
 > **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

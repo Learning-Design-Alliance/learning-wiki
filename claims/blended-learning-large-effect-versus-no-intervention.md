@@ -23,7 +23,7 @@ sources:
 # Blended learning shows a large positive pooled effect on knowledge acquisition compared with no intervention in health professions education
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · quant-synthesis `r3` · `q3` · `i3` large
+> **Evidence** · 1 study · quant-synthesis `r3` · `q4` · `i3` large
 > **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

@@ -23,7 +23,7 @@ sources:
 # Smartphone use during class is a distraction with potential to compromise grades (attributed to an earlier paper in a framework paper)
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · theoretical `r2` · `q2`
+> **Evidence** · 1 study · theoretical `r2` · `q1`
 > **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

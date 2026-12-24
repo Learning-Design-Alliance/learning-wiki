@@ -23,7 +23,7 @@ sources:
 # Sixth graders taught with RAVE recognised the taught words faster than matched untaught words, while control students did not
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q3`
+> **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

@@ -23,7 +23,7 @@ sources:
 # Ethnicity-related differences in clinical grades are smaller under broadly sampled assessment than under global assessment
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r2` · `q3`
+> **Evidence** · 1 study · associational `r2` · `q2`
 > **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

@@ -24,7 +24,7 @@ sources:
 # Adults at a public drop-in computing program learned mostly by trial and error, but at some point needed direct, guided instruction
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · qualitative `r?` · `q2`
+> **Evidence** · 1 study · qualitative `r?` · `q1`
 > **Currency** · newest study 2017 · checked against its sources 2026-10-20 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

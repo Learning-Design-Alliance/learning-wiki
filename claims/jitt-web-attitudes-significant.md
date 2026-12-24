@@ -23,7 +23,7 @@ sources:
 # Vocational students taught with JiTT through web technologies reported more positive attitudes toward learning English than a conventionally taught class
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q3`
+> **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

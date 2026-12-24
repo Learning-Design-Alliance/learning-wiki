@@ -17,7 +17,7 @@ sources:
 # Schedule top-up or refresher sessions after short SBE workshops to maintain knowledge gains
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (4 for) · 3 studies (2 causal, 1 review), `q2` · 0 of 3 report an effect size · 4 claims rest on one study
+> **Evidence** · 4 claims (4 for) · 3 studies (2 causal, 1 review), `q1`–`q2` · 0 of 3 report an effect size · 4 claims rest on one study
 
 ## Description
 Because knowledge gained in a short simulation workshop declined significantly by three months while confidence persisted, the authors recommend scheduling repeat sessions to maintain and build on initial gains. They write: "we recommend "top-up" sessions in the future to maintain and further build on the gains achieved," noting this aligns with literature indicating that repeating teaching over time produces more durable learning.

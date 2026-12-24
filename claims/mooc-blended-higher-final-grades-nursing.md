@@ -23,7 +23,7 @@ sources:
 # A nursing class taught with MOOC-based blended teaching scored higher on operational performance, theory and final grades than a class taught face to face, but lower on daily performance
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3`
+> **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

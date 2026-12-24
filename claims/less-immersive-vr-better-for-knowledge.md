@@ -23,7 +23,7 @@ sources:
 # In subgroups of randomised trials with health personnel, less-immersive VR raised knowledge scores (g = 0.87) while fully immersive VR did not (g = −0.13)
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · quant-synthesis `r3` · `q3` · `i2` medium
+> **Evidence** · 1 study · quant-synthesis `r3` · `q3` · `i3` large
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

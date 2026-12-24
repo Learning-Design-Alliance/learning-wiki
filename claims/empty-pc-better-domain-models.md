@@ -31,7 +31,7 @@ sources:
 # Dyads given an empty planning and monitoring tool built better domain models than dyads given a full version with preset goals, hints and prompts, mainly among lower-achieving dyads
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r2` · `q2` · `i3` large
+> **Evidence** · 1 study (2 entries) · causal `r2` · `q3` · `i3` large
 > **Currency** · newest study 2007 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

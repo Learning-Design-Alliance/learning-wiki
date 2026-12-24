@@ -38,7 +38,7 @@ This instructional pattern reworks polygon-area lessons around Galilean geometry
 
 ### Claims
 - [Galilean Enriched Higher Posttest Polygon Area](../claims/galilean-enriched-higher-posttest-polygon-area.md) [+W]
-- [Galilean Class Qualitative Themes Engagement](../claims/galilean-class-qualitative-themes-engagement.md) [~M]
+- [Galilean Class Qualitative Themes Engagement](../claims/galilean-class-qualitative-themes-engagement.md) [~W]
 
 ## Related Designs
 - 

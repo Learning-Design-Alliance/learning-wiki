@@ -23,7 +23,7 @@ sources:
 # Slow video presentation speed reduces self-rated mental effort for medium and high complexity basketball tactical content, with no significant difference for low complexity content
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium
+> **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
 > **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

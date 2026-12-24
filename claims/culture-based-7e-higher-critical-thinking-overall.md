@@ -23,7 +23,7 @@ sources:
 # Eleventh-grade chemistry students taught with a local culture-based 7E learning cycle model show higher critical thinking skills than students taught with discovery learning (overall sample).
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q3`
+> **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

@@ -17,7 +17,7 @@ sources:
 # Schedule SBML sessions with ample, non-limiting practice time and offer additional sessions for learners who need them
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (2 for, 1 mixed) · 3 studies (2 design, 1 causal), `q2`–`q3` · 0 of 3 report an effect size · 3 claims rest on one study
+> **Evidence** · 3 claims (2 for, 1 mixed) · 3 studies (2 design, 1 causal), `q1`–`q3` · 0 of 3 report an effect size · 3 claims rest on one study
 
 ## Description
 Because mastery learning requires unlimited deliberate practice until the minimum passing standard is met, the authors recommend that schools "recommend scheduling SBML sessions with ample time to accommodate all learners and offering additional training sessions for some learners as needed." In this study sessions lasted two hours with two faculty facilitators and a maximum of 16 students, and each student averaged 15 minutes to complete baseline testing, deliberate practice, and post-testing.

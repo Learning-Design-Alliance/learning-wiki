@@ -32,7 +32,7 @@ sources:
 # Studying solved problems alongside practice problems improves conceptual algebra knowledge compared with practice problems alone, but did worse than reflective questioning in one study
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r?` · `q2`
+> **Evidence** · 1 study (2 entries) · causal `r?` · `q3` · `i2` medium
 > **Currency** · newest study 2015 · checked against its sources 2026-10-20 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims

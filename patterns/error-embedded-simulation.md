@@ -14,7 +14,7 @@ grain_size: lesson
 # Error-Embedded Simulation (Room of Horrors)
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 28 claims (14 for, 11 mixed, 3 against) · 17 studies (7 causal, 3 review, 3 qualitative, 2 design, 1 quant-synthesis, 1 associational), `q1`–`q3` · 2 of 17 report an effect size · 28 claims rest on one study
+> **Evidence** · 27 claims (13 for, 11 mixed, 3 against) · 17 studies (7 causal, 4 review, 3 qualitative, 2 design, 1 associational), `q1`–`q3` · 2 of 17 report an effect size · 27 claims rest on one study
 
 ## Description and scope
 

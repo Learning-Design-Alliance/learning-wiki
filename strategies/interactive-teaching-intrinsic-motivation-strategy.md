@@ -17,7 +17,7 @@ sources:
 # Promote intrinsic motivation through interactive teaching methods that relate lessons to real-life applications and recognize student achievements
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (5 for) · 4 studies (1 causal, 1 review, 1 associational, 1 qualitative), `q1`–`q3` · 0 of 4 report an effect size · 5 claims rest on one study
+> **Evidence** · 5 claims (5 for) · 4 studies (1 causal, 1 review, 1 associational, 1 qualitative), `q1`–`q3` · 1 of 4 report an effect size · 5 claims rest on one study
 
 ## Description
 The article recommends "fostering a positive learning environment that requires promoting intrinsic motivation through interactive teaching methods that relate lessons to real-life applications, thereby recognizing student achievements to build confidence." The practical-implications section adds that intrinsic motivation, which makes learning relevant, should be emphasized along with student-set goals. This strategy stems from the study's finding that intrinsic motivation plays a central role in fostering academic engagement while external rewards serve as moderate, supplementary motivators.

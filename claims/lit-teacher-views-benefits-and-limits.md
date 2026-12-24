@@ -23,7 +23,7 @@ sources:
 # Teachers reported that LIT, a reciprocal teaching programme, encouraged debate, confidence and independent learning, but did not suit pupils with underlying cognitive issues
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · qualitative `r2` · `q2`
+> **Evidence** · 1 study · qualitative `r2` · `q1`
 > **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

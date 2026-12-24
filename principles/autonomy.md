@@ -42,7 +42,7 @@ sources:
 # Autonomy
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 91 claims (49 for, 38 mixed, 4 against) · 79 studies (22 causal, 17 associational, 14 review, 10 theoretical, 6 qualitative, 6 design, 4 quant-synthesis), `q1`–`q4` · 12 of 79 report an effect size · 83 claims rest on one study
+> **Evidence** · 90 claims (48 for, 39 mixed, 3 against) · 78 studies (21 causal, 17 associational, 14 review, 10 theoretical, 7 qualitative, 5 design, 4 quant-synthesis), `q1`–`q4` · 15 of 78 report an effect size · 82 claims rest on one study
 
 ## Conditional relationship
 

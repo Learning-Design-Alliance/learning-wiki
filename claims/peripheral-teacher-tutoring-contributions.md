@@ -23,7 +23,7 @@ sources:
 # In two online groups, both teachers mainly tutored and took part less over time; the experienced teacher stayed present while the novice stopped contributing by the end
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · qualitative `r3` · `q2`
+> **Evidence** · 1 study · qualitative `r3` · `q1`
 > **Currency** · newest study 2007 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

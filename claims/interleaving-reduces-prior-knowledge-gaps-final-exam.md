@@ -47,7 +47,7 @@ sources:
 # On a calculus final exam, gaps by URM status, first-generation status, mother's education and high school mathematics preparation were smaller or reversed in the section with interleaved homework than in the section with blocked homework
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (4 entries) · causal `r2` · `q2` · `i1`–`i2`
+> **Evidence** · 1 study (4 entries) · causal `r2` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

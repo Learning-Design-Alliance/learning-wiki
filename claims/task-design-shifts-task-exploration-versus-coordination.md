@@ -23,7 +23,7 @@ sources:
 # In three teacher-education groups, talk during a GeoGebra tessellation task held more task exploration than coordination, and talk during a later task with physical tiles held more coordination than task exploration
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · qualitative `r3` · `q2`
+> **Evidence** · 1 study · qualitative `r3` · `q1`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

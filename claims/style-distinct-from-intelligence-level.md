@@ -23,7 +23,7 @@ sources:
 # Intellectual style is a way of directing intelligence, not a level of it
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · theoretical `r?` · `q2`
+> **Evidence** · 1 study · theoretical `r?` · `q1`
 > **Currency** · newest study 1990 · not yet checked against its sources · not reviewed by a person
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on an ERIC document (a report, conference paper or thesis). It is kept because 2 design pages cite it; treat it as a lead to check, not an established finding.
 

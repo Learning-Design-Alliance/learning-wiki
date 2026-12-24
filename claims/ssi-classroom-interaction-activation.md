@@ -23,7 +23,7 @@ sources:
 # As socio-scientific issues were integrated, students' classroom interactions shifted from passivity to active communication with the teacher
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q2`
+> **Evidence** · 1 study · causal `r2` · `q1`
 > **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

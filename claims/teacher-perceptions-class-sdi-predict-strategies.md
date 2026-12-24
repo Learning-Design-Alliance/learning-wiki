@@ -23,7 +23,7 @@ sources:
 # Physical education teachers who saw their class as more self-determined reported using more autonomy support and involvement; the link with structure was very small
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r2` · `q3`
+> **Evidence** · 1 study · associational `r2` · `q2`
 > **Currency** · newest study 2007 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

@@ -24,7 +24,7 @@ sources:
 # In one first-grade class of English learners, a student who usually refused to join group discussions offered several evidence-based explanations when the class discussed a boat test they had all just watched
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · qualitative `r2` · `q2`
+> **Evidence** · 1 study · qualitative `r2` · `q1`
 > **Currency** · newest study 2012 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

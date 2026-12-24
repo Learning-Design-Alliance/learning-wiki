@@ -24,7 +24,7 @@ sources:
 # Seventh graders whose online science units included caricature animations scored higher on both unit tests than a class using the same environment without them
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q1`
+> **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2016 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

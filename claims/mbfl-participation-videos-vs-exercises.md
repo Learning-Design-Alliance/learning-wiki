@@ -23,7 +23,7 @@ sources:
 # In a six-week MOOC-based flipped chemistry class, most students kept watching the videos but far fewer completed all the online exercises after the second week
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q2`
+> **Evidence** · 1 study · causal `r2` · `q1`
 > **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

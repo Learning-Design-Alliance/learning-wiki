@@ -23,7 +23,7 @@ sources:
 # Learners taught English request hedges judged request acceptability better after teaching, with no significant loss at the delayed test
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
+> **Evidence** · 1 study · causal `r2` · `q2` · `i3` large
 > **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

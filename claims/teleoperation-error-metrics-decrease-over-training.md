@@ -31,7 +31,7 @@ sources:
 # Task errors (drops, collisions, collision duration) were lower after teleoperation practice than in the first training block, on a retention test given immediately after training
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r2` · `q3` · `i2`–`i3`
+> **Evidence** · 1 study (2 entries) · causal `r2` · `q1` · `i2`–`i3`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

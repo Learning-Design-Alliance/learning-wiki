@@ -19,7 +19,7 @@ sources:
 # Link program elements to workforce entry points and employer-recognized credentials so learners see an immediate economic payoff
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 22 claims (15 for, 7 mixed) · 12 studies (3 qualitative, 2 causal, 2 associational, 2 design, 1 quant-synthesis, 1 review, 1 theoretical), `q1`–`q3` · 1 of 12 report an effect size · 22 claims rest on one study
+> **Evidence** · 22 claims (15 for, 7 mixed) · 12 studies (3 qualitative, 2 causal, 2 associational, 2 design, 1 quant-synthesis, 1 review, 1 theoretical), `q1`–`q3` · 0 of 12 report an effect size · 22 claims rest on one study
 
 ## Conditional relationship
 

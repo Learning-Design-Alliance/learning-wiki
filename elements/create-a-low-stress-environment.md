@@ -13,7 +13,7 @@ generated:
 # Create a Low-Stress Environment
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 10 claims (8 for, 2 mixed) · 11 studies (6 review, 2 causal, 1 quant-synthesis, 1 associational, 1 design), `q1`–`q3` · 2 of 11 report an effect size · 9 claims rest on one study
+> **Evidence** · 9 claims (7 for, 2 mixed) · 10 studies (6 review, 2 causal, 1 quant-synthesis, 1 associational), `q1`–`q3` · 2 of 10 report an effect size · 8 claims rest on one study
 
 ## Description
 Create a low-stress environment is the element of designing routines, norms, and spaces that reduce unnecessary anxiety during learning.

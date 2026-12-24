@@ -23,7 +23,7 @@ sources:
 # In a simulation, starting with a student model that already matched the simulated student's learning styles gave fewer learning problems and higher average performance
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r2` · `q2`
+> **Evidence** · 1 study · design `r2` · `q1`
 > **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

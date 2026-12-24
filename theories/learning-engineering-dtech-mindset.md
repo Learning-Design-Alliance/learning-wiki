@@ -17,7 +17,7 @@ sources:
 # Learning engineering: educators take research and turn it into classroom solutions using engineering problem-solving processes
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 Learning engineering, as described in this report, applies engineering problem-solving processes to problems of educational practice: Uncapher described 'the synergy around design thinking and science of learning' as part of 'what we're calling learning engineering.' Teachers who adopt the mindset treat the classroom like a lab, use research to design solutions, prototype, test, collect data, and iterate. Montgomery framed it as staff turning research into something usable for students, the end users.
@@ -38,8 +38,8 @@ Learning engineering, as described in this report, applies engineering problem-s
 
 ### Claims
 
-- [Design Sprints Prototype Learning Strategies](../claims/design-sprints-prototype-learning-strategies.md) [+M]
-- [After a learning-sciences training, several d.tech teachers began using low-stakes practice tests and one biology teacher set up spaced, interleaved flashcard practice, according to the school's director of learning](../claims/dtech-teachers-adopt-retrieval-interleaving.md) [+M]
+- [Design Sprints Prototype Learning Strategies](../claims/design-sprints-prototype-learning-strategies.md) [+W]
+- [After a learning-sciences training, several d.tech teachers began using low-stakes practice tests and one biology teacher set up spaced, interleaved flashcard practice, according to the school's director of learning](../claims/dtech-teachers-adopt-retrieval-interleaving.md) [+W]
 
 ## Related Theories
 

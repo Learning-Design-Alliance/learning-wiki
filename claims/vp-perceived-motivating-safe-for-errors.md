@@ -23,7 +23,7 @@ sources:
 # Students perceive the VP as a motivating, easy-to-use tool that permits error-making without consequences and supports structured reasoning
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q2`
+> **Evidence** · 1 study · causal `r1` · `q1`
 > **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

@@ -14,7 +14,7 @@ moved_from: [principle/behaviorism, principle/reinforcement-theory]
 # Behaviorism
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 32 claims (18 for, 10 mixed, 4 against) · 33 studies (16 causal, 8 review, 4 quant-synthesis, 4 theoretical, 1 design), `q1`–`q4` · 5 of 33 report an effect size · 28 claims rest on one study
+> **Evidence** · 31 claims (18 for, 10 mixed, 3 against) · 32 studies (15 causal, 8 review, 4 quant-synthesis, 4 theoretical, 1 design), `q1`–`q4` · 5 of 32 report an effect size · 27 claims rest on one study
 
 ## Description
 Behaviorism is a learning theory that defines learning as a change in observable behavior produced by environmental stimuli and reinforcement contingencies. Associated with Watson, Thorndike, and Skinner, behaviorism holds that the internal workings of the mind are not directly accessible and therefore not the proper object of scientific study — what matters is the measurable relationship between stimulus and response ("conclusions about human development should be based on observation of overt behavior rather than speculation about subconscious motives or latent cognitive processes," Shaffer, 2000). Learning occurs when a desired behavior is reliably elicited and strengthened through reinforcement or extinguished through removal of reinforcement.

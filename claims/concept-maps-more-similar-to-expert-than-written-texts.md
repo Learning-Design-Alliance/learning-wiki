@@ -23,7 +23,7 @@ sources:
 # Students' concept maps matched an expert solution more closely than their written texts on three of seven similarity measures, while the texts matched better on surface size
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3`
+> **Evidence** · 1 study · causal `r2` · `q2` · `i2` medium
 > **Currency** · newest study 2010 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

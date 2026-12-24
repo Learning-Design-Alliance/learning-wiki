@@ -24,7 +24,7 @@ sources:
 # Log analysis shows adaptive condition concentrates practice on unmastered concepts while random condition over-practices easy ones
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q2`
+> **Evidence** · 1 study · causal `r1` · `q3`
 > **Currency** · newest study 2024 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

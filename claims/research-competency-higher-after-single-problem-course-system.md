@@ -23,7 +23,7 @@ sources:
 # Engineering students were rated higher on research competency after a system of specialized courses built around a single problem than at the start, in one group with no scores reported
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q2`
+> **Evidence** · 1 study · causal `r1` · `q1`
 > **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

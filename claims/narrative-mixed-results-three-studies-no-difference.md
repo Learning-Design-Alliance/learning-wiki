@@ -31,7 +31,7 @@ sources:
 # Three of eight reviewed studies found no significant exam-score difference between open-book and closed-book exams, although the pooled result favored open-book exams
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · quant-synthesis `r1`–`r2` · `q2`
+> **Evidence** · 1 study (2 entries) · quant-synthesis `r1`–`r2` · `q3`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

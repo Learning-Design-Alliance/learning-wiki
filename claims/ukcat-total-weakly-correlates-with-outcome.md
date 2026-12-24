@@ -23,7 +23,7 @@ sources:
 # Total UKCAT score correlates significantly but weakly with first-year medical school performance
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r3` · `q3` · `i1` small
+> **Evidence** · 1 study · associational `r3` · `q2` · `i1` small
 > **Currency** · newest study 2013 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

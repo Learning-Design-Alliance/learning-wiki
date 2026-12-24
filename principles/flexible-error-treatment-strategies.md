@@ -31,7 +31,7 @@ sources:
 # Employ flexible error treatment strategies matched to objectives, competence, affect, and correction effectiveness
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 49 claims (26 for, 22 mixed, 1 against) · 38 studies (19 causal, 8 review, 4 quant-synthesis, 3 theoretical, 2 qualitative, 1 associational, 1 design), `q1`–`q3` · 7 of 38 report an effect size · 45 claims rest on one study
+> **Evidence** · 49 claims (26 for, 23 mixed) · 38 studies (19 causal, 8 review, 4 quant-synthesis, 3 theoretical, 2 qualitative, 1 associational, 1 design), `q1`–`q3` · 8 of 38 report an effect size · 45 claims rest on one study
 
 ## Conditional relationship
 

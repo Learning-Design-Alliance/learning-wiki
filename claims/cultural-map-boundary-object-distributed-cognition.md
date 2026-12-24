@@ -24,7 +24,7 @@ sources:
 # The authors of a two-student case study interpret their bilingual cultural map as a boundary object that students, museum educators and end-users can each read differently without needing to agree on its meaning
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r2` · `q2`
+> **Evidence** · 1 study · design `r2` · `q1`
 > **Currency** · newest study 2026 · checked against its sources 2026-12-06 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

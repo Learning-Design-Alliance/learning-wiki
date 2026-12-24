@@ -13,7 +13,7 @@ generated:
 # MRIM scale
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 associational), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 associational), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 A 19-item, 6-point Likert self-report assessment developed by Chenghui Chen for measuring planning, monitoring, and evaluating of interactive metadiscourse strategies in L2 argumentative writing among first-year non-English major university EFL students.

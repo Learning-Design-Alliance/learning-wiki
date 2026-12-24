@@ -23,7 +23,7 @@ sources:
 # Low F-grades on exam problems statistically account for most of the extra grade penalty underrepresented students receive under percent grading
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r2` · `q3`
+> **Evidence** · 1 study · associational `r2` · `q2`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

@@ -23,7 +23,7 @@ sources:
 # Repeated in situ simulations of COVID-19 ICU admission surfaced infection control workflow problems, with no additional changes needed after the eighth simulation
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r2` · `q2`
+> **Evidence** · 1 study · design `r2` · `q1`
 > **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

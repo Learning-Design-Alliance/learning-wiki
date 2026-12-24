@@ -31,7 +31,7 @@ sources:
 # In a review of distance simulation, five trials found feedback more effective than no feedback, while trials of at-home practice gave mixed results
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · review `r3` · `q2` · `i0` negligible
+> **Evidence** · 1 study (2 entries) · review `r3` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

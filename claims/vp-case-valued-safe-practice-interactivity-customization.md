@@ -31,7 +31,7 @@ sources:
 # Trainees valued virtual patient cases as a safe place to practice without consequences for patients, and liked their interactivity
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · qualitative `r2`–`r3` · `q2`
+> **Evidence** · 1 study (2 entries) · qualitative `r2`–`r3` · `q1`
 > **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

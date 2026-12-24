@@ -24,7 +24,7 @@ sources:
 # At one remote rural school, too little internet bandwidth delayed an online professional learning community planned to overcome the distance to other schools
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · qualitative `r1` · `q2`
+> **Evidence** · 1 study · qualitative `r1` · `q1`
 > **Currency** · newest study 2014 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

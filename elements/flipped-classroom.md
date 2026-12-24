@@ -13,7 +13,7 @@ generated:
 # Flipped Classroom
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 102 claims (64 for, 31 mixed, 7 against) · 68 studies (48 causal, 12 quant-synthesis, 4 design, 3 review, 1 associational), `q1`–`q4` · 18 of 68 report an effect size · 99 claims rest on one study
+> **Evidence** · 101 claims (64 for, 30 mixed, 7 against) · 68 studies (48 causal, 12 quant-synthesis, 4 design, 3 review, 1 associational), `q1`–`q4` · 18 of 68 report an effect size · 98 claims rest on one study
 
 ## Description
 Flipped classroom is the element in which initial content exposure happens before class so in-class time can focus on application and feedback.

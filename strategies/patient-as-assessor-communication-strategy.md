@@ -17,7 +17,7 @@ sources:
 # Use patients as assessors of trainee communication to lessen resource demands of standardized patients and OSCEs
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (3 for, 1 against) · 4 studies (2 causal, 1 associational, 1 design), `q1`–`q3` · 0 of 4 report an effect size · 4 claims rest on one study
+> **Evidence** · 3 claims (2 for, 1 against) · 3 studies (1 causal, 1 associational, 1 design), `q1`–`q2` · 0 of 3 report an effect size · 3 claims rest on one study
 
 ## Description
 The article recommends using the patient as the assessor of communication skills: "Using the patient as the assessor may lessen the resource utilization and funding needs often required of these more traditional modalities." Unlike standardized patients and direct observation, patient ratings come from the primary participants of the doctor–patient relationship and may yield more distinct evaluative encounters and increased feedback. The authors note an ED attending, nurse, or tech could administer the five-minute survey instead of research assistants.

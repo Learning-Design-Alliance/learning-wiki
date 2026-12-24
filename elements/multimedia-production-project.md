@@ -18,7 +18,7 @@ sources:
 # Multimedia production project
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 3 claims (3 for) · 3 studies (2 causal, 1 design), `q2` · 0 of 3 report an effect size · 3 claims rest on one study
+> **Evidence** · 3 claims (3 for) · 3 studies (2 causal, 1 design), `q1`–`q2` · 0 of 3 report an effect size · 3 claims rest on one study
 
 ## Description
 A learning activity in which pupils design and produce a multimedia product, such as a CD-ROM encyclopedia, slide-show, home town database, botanical database, computer art gallery, or handmade TV program, taking diverse production roles. The article describes a handmade TV program produced in a class combining a broadcasting club and an art and design class.

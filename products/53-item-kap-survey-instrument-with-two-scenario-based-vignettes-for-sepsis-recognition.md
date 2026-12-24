@@ -13,7 +13,7 @@ generated:
 # 53-item KAP survey instrument with two scenario-based vignettes for sepsis recognition
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 associational), `q3` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 associational), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 A self-administered 53-item knowledge, attitudes, and practices questionnaire for pre-hospital emergency medical care practitioners, developed by the study authors through literature synthesis, expert review, and pilot testing.

@@ -23,7 +23,7 @@ sources:
 # In one course's three online debates, the interaction networks of the asynchronous and quasi-synchronous debates were more alike than either was to the synchronous debate
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q2`
+> **Evidence** · 1 study · causal `r1` · `q1`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 > **Design limits** · Duncan Culbreth · Florence Martin 2025: the intervention came bundled with another change (read from the study by two models, 2026-10-29)
 

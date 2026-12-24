@@ -35,7 +35,7 @@ In practice, learners watch together in class or individually on their own devic
 
 #### Constraints
 
-- Viewing slows a session. Students and tutors in one pilot reported that video slowed the pace of problem-based learning sessions, with some estimating about 30 extra minutes ([video slowed PBL pace](../claims/vp-pbl-video-slows-pace.md) [-M]).
+- Viewing slows a session. Students and tutors in one pilot reported that video slowed the pace of problem-based learning sessions, with some estimating about 30 extra minutes ([video slowed PBL pace](../claims/vp-pbl-video-slows-pace.md) [-W]).
 - Learners do not necessarily watch everything. In one study, coverage fell significantly between the preview and the first demonstration, and reviews were viewed more fully than second demonstrations ([coverage declines after preview](../claims/coverage-declines-after-preview-reviews-beat-second-demos.md) [~M]).
 - Learners may attend unevenly within a video. Clickstreams showed access and pauses concentrated on concrete, assignment-required content and less on conceptual or epistemological sections ([students focus on concrete content](../claims/students-focus-on-concrete-assignment-content-in-videos.md) [~M]).
 - Design of the video matters. In one report, screen-recording modeling examples were ineffective while writing-out examples were effective ([modeling example design](../claims/modeling-example-design-affects-training-success.md) [~M]).
@@ -68,7 +68,7 @@ In practice, learners watch together in class or individually on their own devic
 - [Captioned viewing improves EFL vocabulary acquisition](../claims/captions-improve-vocabulary-acquisition-efl.md) [+M]: in one quasi-experimental study, the captioned group outperformed the non-captioned group on vocabulary measures.
 - [Captioned viewing improves EFL language proficiency](../claims/captions-improve-language-proficiency-efl.md) [+M]: the same study found better overall post-test performance for the captioned group.
 - [Viewing improves proficiency with or without captions](../claims/video-viewing-improves-proficiency-regardless-captions.md) [+M]: both groups improved, though the captioned group improved more.
-- [Captions seen as a vocabulary aid, not a distraction](../claims/captions-perceived-as-vocabulary-aid-not-distraction.md) [+M]: in the questionnaire, all experimental participants agreed captions increased vocabulary, and most disagreed that captions made them miss the storyline.
+- [Captions seen as a vocabulary aid, not a distraction](../claims/captions-perceived-as-vocabulary-aid-not-distraction.md) [+W]: in the questionnaire, all experimental participants agreed captions increased vocabulary, and most disagreed that captions made them miss the storyline.
 - [Guiding questions raise later test scores](../claims/guiding-questions-video-test-scores.md) [+M]: in a classroom study reported in a review essay, students who answered guiding questions while watching scored significantly higher later.
 - [Guiding questions and learner control improve learning](../claims/guiding-questions-and-video-control-improve-learning.md) [+M]: the same essay reports better outcomes and greater satisfaction for students who controlled movement through the video.
 - [Strategy guidance increases pauses and scrollbacks](../claims/strategy-guidance-increases-pauses-and-scrollbacks.md) [+M]: learners given strategy guidance used pause and timeline controls more than learners given control without guidance. The text prints no counts and does not show a learning effect.
@@ -77,9 +77,9 @@ In practice, learners watch together in class or individually on their own devic
 - [Video rated more helpful than presentation](../claims/video-rated-more-helpful-than-presentation.md) [+M]: 20 participants rated video-based self-directed material as more helpful than presentation-based material.
 - [Visual input seen as helping comprehension](../claims/visual-input-helps-comprehension-perceptions.md) [+W]: most questionnaire respondents said visual input was very or very much useful for understanding speakers.
 - Generated textbook videos easier to follow [+W]: in a demonstration, participants responded positively and found the video explanations easier to follow than plain text. The feedback was qualitative only.
-- [Just-in-time viewing on assessment day](../claims/just-in-time-video-viewing-assessment-day.md) [~M]: learners with open access watched the videos several times, most often on the first and last days. This shows that viewing is self-timed, not that it is good or bad.
+- [Just-in-time viewing on assessment day](../claims/just-in-time-video-viewing-assessment-day.md) [~W]: learners with open access watched the videos several times, most often on the first and last days. This shows that viewing is self-timed, not that it is good or bad.
 - [FastPerson halves viewing time](../claims/fastperson-halves-viewing-time-no-quiz-loss.md) [~M]: summarized viewing cut viewing time by 53% with no statistically significant quiz difference, but equivalence was not tested.
-- [Video slowed PBL pace](../claims/vp-pbl-video-slows-pace.md) [-M]: perceived slower pace of sessions (see Constraints).
+- [Video slowed PBL pace](../claims/vp-pbl-video-slows-pace.md) [-W]: perceived slower pace of sessions (see Constraints).
 - [Coverage declines after preview](../claims/coverage-declines-after-preview-reviews-beat-second-demos.md) [~M]: learners watched less of later videos (see Constraints).
 - [Students focus on concrete content](../claims/students-focus-on-concrete-assignment-content-in-videos.md) [~M]: attention within videos was uneven (see Constraints).
 - [Modeling example design affects training success](../claims/modeling-example-design-affects-training-success.md) [~M]: the form of the video example mattered (see Constraints).

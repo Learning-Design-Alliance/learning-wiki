@@ -17,7 +17,7 @@ sources:
 # Stratified randomization on baseline performance to ensure equivalent experimental and control groups
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 6 claims (5 for, 1 against) · 6 studies (6 causal), `q2` · 0 of 6 report an effect size · 6 claims rest on one study
+> **Evidence** · 6 claims (5 for, 1 against) · 6 studies (6 causal), `q2`–`q4` · 1 of 6 report an effect size · 6 claims rest on one study
 
 ## Description
 This allocation strategy balances groups on initial performance before the intervention begins. The protocol recommends assigning participants "only after (not before) the analysis of baseline performances", using a combined measure of baseline error rates in the visual and writing tasks to rank children into performance strata (for instance high, medium, and low performers), then randomly assigning within each stratum so high performers are equally distributed across groups. This prevents baseline differences from explaining post-intervention changes in either direction, including ceiling-effect confounds in control groups.

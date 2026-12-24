@@ -23,7 +23,7 @@ sources:
 # Human trainees show no clear asymmetric transfer of motion scaling ratio, and scaling ratio effects are small relative to complexity effects
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q2`
+> **Evidence** · 1 study · causal `r1` · `q3`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

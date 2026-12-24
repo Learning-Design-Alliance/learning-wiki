@@ -31,7 +31,7 @@ sources:
 # Students find magnetopause crossings well in magnetic field data but have more difficulty with particle data, and some data sets contain no crossings at all
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · design `r2` · `q2`
+> **Evidence** · 1 study (2 entries) · design `r2` · `q1`
 > **Currency** · newest study 2007 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

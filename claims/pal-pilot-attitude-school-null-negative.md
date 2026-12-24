@@ -23,7 +23,7 @@ sources:
 # In a small randomised pilot, pupils taught Physically Active Lessons did not differ significantly from controls in how much they said they enjoyed school
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q2`
+> **Evidence** · 1 study · causal `r2` · `q3` · `i0` negligible
 > **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

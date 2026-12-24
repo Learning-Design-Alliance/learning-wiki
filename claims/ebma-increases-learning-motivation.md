@@ -23,7 +23,7 @@ sources:
 # Self-reported learning motivation rose more among eighth graders taught reading with an English-game mobile app than in a conventionally taught group
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q3`
+> **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

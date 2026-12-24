@@ -32,7 +32,7 @@ sources:
 # Students in TBL groups report higher satisfaction than students in LBL groups
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 2 studies · 2 quant-synthesis `r1`–`r2` · `q3` · `i2`–`i3`
+> **Evidence** · 2 studies · 2 quant-synthesis `r1`–`r2` · `q3` · `i3` large
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

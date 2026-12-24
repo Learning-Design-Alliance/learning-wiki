@@ -23,7 +23,7 @@ sources:
 # Students' nasogastric tube checklist scores rose from the first to the sixth practice repetition under both high- and low-frequency feedback
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3`
+> **Evidence** · 1 study · causal `r2` · `q1`
 > **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

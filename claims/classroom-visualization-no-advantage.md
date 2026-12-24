@@ -31,7 +31,7 @@ sources:
 # Visualizations on a flat classroom screen showed no significant advantage over no visualizations right after instruction, and weeks later the control classes had the larger gain
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r1`–`r2` · `q2` · `i1` small
+> **Evidence** · 1 study (2 entries) · causal `r1`–`r2` · `q2`
 > **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

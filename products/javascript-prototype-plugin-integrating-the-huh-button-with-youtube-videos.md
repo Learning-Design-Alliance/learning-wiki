@@ -13,7 +13,7 @@ generated:
 # JavaScript prototype plugin integrating the Huh? button with YouTube videos
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 A Boris Ruf prototype plugin that adds an on-demand clarification button beneath YouTube lecture videos and retrieves pre-produced explanations for selected timestamps.

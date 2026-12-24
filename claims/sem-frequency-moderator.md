@@ -39,7 +39,7 @@ sources:
 # In a meta-analysis, the Sport Education Model had its largest pooled effect at two lessons per week and no significant effect above two lessons per week
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (3 entries) · quant-synthesis `r2` · `q3` · `i1`–`i3`
+> **Evidence** · 1 study (3 entries) · quant-synthesis `r2` · `q3` · `i2`–`i3`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

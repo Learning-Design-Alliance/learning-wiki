@@ -24,7 +24,7 @@ sources:
 # Developers of a digital formative assessment argue that dashboards showing only correctness seldom help teachers improve learning, and should support setting learning goals and monitoring understanding
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · theoretical `r3` · `q2`
+> **Evidence** · 1 study · theoretical `r3` · `q1`
 > **Currency** · newest study 2025 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

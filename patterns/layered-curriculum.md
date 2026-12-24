@@ -14,7 +14,7 @@ grain_size: unit
 # Layered Curriculum (Choice-Based Tiered Activity Progression)
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 24 claims (8 for, 13 mixed, 3 against) · 19 studies (9 causal, 5 design, 3 qualitative, 1 quant-synthesis, 1 associational), `q1`–`q2` · 0 of 19 report an effect size · 24 claims rest on one study
+> **Evidence** · 23 claims (8 for, 12 mixed, 3 against) · 18 studies (8 causal, 5 design, 3 qualitative, 1 quant-synthesis, 1 associational), `q1`–`q2` · 0 of 18 report an effect size · 23 claims rest on one study
 
 ## Description and scope
 

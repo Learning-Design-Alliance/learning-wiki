@@ -23,7 +23,7 @@ sources:
 # The Teachers' Generative AI Professional Competence Scale has the same factor structure and loadings for men and women, but whether their mean scores can be compared was not established
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r3` · `q3`
+> **Evidence** · 1 study · design `r3` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

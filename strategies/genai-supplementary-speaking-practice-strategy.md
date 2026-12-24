@@ -17,7 +17,7 @@ sources:
 # Integrate structured GenAI speaking practice as a supplementary tool alongside human interaction, with prompt templates and critical digital literacy training for teachers
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (3 for, 2 mixed) · 2 studies (1 causal, 1 qualitative), `q2` · 1 of 2 report an effect size · 5 claims rest on one study
+> **Evidence** · 5 claims (3 for, 2 mixed) · 2 studies (1 causal, 1 qualitative), `q1`–`q2` · 1 of 2 report an effect size · 5 claims rest on one study
 
 ## Description
 A deployment strategy for resource-constrained EFL settings: "educators integrate structured GenAI practice as a supplementary tool alongside traditional human interaction rather than a replacement". Implementation pairs teacher-provided structured prompt templates with "critical digital literacy training to ensure ethical and effective use", addressing data privacy and appropriate interpretation of AI feedback.

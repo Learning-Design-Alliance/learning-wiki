@@ -32,7 +32,7 @@ sources:
 # Among students participating in CoC, active-strategy responses were more common at post-assessment than at pre-assessment, and prioritizing study was the top reported strategy post-assessment, in one group with no comparison group
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r1` · `q3`
+> **Evidence** · 1 study (2 entries) · causal `r1` · `q1`
 > **Currency** · newest study 2021 · checked against its sources 2026-12-22 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims

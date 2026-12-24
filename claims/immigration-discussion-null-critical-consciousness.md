@@ -23,7 +23,7 @@ sources:
 # Immigration discussion frequency shows no significant association with critical reflection or sociopolitical efficacy
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r2` · `q3`
+> **Evidence** · 1 study · associational `r2` · `q2`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

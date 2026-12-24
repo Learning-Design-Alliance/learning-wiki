@@ -23,7 +23,7 @@ sources:
 # Thirty minutes of supervised practice plus mental rehearsal led to better facial examination performance right after training than 60 minutes of See One, Do One practice (quasi-randomised)
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
+> **Evidence** · 1 study · causal `r2` · `q2` · `i3` large
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

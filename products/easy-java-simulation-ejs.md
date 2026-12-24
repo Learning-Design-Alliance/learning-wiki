@@ -13,7 +13,7 @@ generated:
 # Easy Java Simulation (EJS)
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 A free Java-based authoring toolkit developed by Francisco Esquembre for creating and modifying interactive computer models and simulations, especially for science education.
@@ -30,7 +30,7 @@ A free Java-based authoring toolkit developed by Francisco Esquembre for creatin
 - **EJS forced-resonance computer model with an array of 100 spring-mass systems across damping levels**: A computer model created with Easy Java Simulation in which (N=100) identical spring-mass systems are subjected to "periodic driving force of equal amplitude but different driving frequencies" and different amounts of damping. It displays theoretical steady-state amplitudes as pink dots, records red maximum amplitudes, and stores data sets so different damping runs appear on one resonance graph. (Loo Kang WEE et al. (2015))
 
 ### Claims
-- [After a real-and-virtual measurement lesson, students answered fewer questions correctly when the instrument had a zero error (77–84%) than on simple readings (90–97%)](../claims/students-88-percent-average-correct-measurement-questions.md) [+M]
+- [After a real-and-virtual measurement lesson, students answered fewer questions correctly when the instrument had a zero error (77–84%) than on simple readings (90–97%)](../claims/students-88-percent-average-correct-measurement-questions.md) [+W]
 
 ## Related Products and Programmes
 -

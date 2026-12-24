@@ -24,7 +24,7 @@ sources:
 # Scholars from marginalised groups may be asked to do more mentoring than colleagues from privileged backgrounds, a commentary argues from individual accounts
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · theoretical `r2` · `q2`
+> **Evidence** · 1 study · theoretical `r2` · `q1`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person · recheck by 2028: baselines and conditions change
 
 ## Subclaims

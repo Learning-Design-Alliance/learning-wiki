@@ -23,7 +23,7 @@ sources:
 # Underperforming first-year medical students' biochemistry marks were higher after six months of remedial classes (29.86 to 68.14 out of 100) and stayed level in the final examination, in one single-group study
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q2`
+> **Evidence** · 1 study · causal `r1` · `q1`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

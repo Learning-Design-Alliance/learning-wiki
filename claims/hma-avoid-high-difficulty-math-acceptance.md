@@ -23,7 +23,7 @@ sources:
 # When math problems were hard, people with high math anxiety accepted significantly fewer of them than people with low math anxiety; when problems were easy, the groups did not differ significantly
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r2` · `q3`
+> **Evidence** · 1 study · associational `r2` · `q2`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

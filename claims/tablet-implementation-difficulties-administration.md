@@ -23,7 +23,7 @@ sources:
 # The principal and assistant principal of one school reported practical difficulties with tablets in first grade, including teacher workload, battery life and off-task use
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · qualitative `r1` · `q2`
+> **Evidence** · 1 study · qualitative `r1` · `q1`
 > **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

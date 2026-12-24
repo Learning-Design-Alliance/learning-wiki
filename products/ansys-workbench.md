@@ -18,7 +18,7 @@ sources:
 # ANSYS Workbench
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 ANSYS Workbench is an engineering simulation platform made by Ansys, Inc., used to build and analyze finite-element models for applications such as heat transfer.

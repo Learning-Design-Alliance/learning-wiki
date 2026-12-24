@@ -24,7 +24,7 @@ A Delphi-developed checklist created by Kocyigit et al. for expert-observed asse
 
 ### Claims
 
-- [Ten caregivers of children with Rett syndrome scored higher on a pediatric basic life support checklist right after a one-day simulation training than before it, in a study with no comparison group](../claims/simulation-pbls-improves-rett-caregiver-performance.md) [+M]
+- [Ten caregivers of children with Rett syndrome scored higher on a pediatric basic life support checklist right after a one-day simulation training than before it, in a study with no comparison group](../claims/simulation-pbls-improves-rett-caregiver-performance.md) [+W]
 - [Simulation-based PBLS training significantly improves specific life-support skills including airway opening, rescue breathing, and chest compression quality](../claims/simulation-pbls-improves-specific-pbls-steps.md) [+W]
 - [The one-step checklist item for checking chest expansion showed no statistically significant change from pre-test to post-test in one group after training, with no comparison group](../claims/chest-expansion-check-not-significant.md) [+W]
 - [Some PBLS steps, including calling for help and checking for clear signs of life, did not reach statistical significance after training](../claims/some-pbls-steps-not-statistically-significant.md) [+W]

@@ -23,7 +23,7 @@ sources:
 # Students in a multi-agent AI course interacted with the AI more often than MOOC students did with a Q&A chatbot, and scores of those who finished the AI course rose slightly from pre-test to post-test
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r1` · `q2`
+> **Evidence** · 1 study · associational `r1` · `q1`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

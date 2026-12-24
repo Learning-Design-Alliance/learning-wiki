@@ -13,7 +13,7 @@ generated:
 # Maastricht-Peer Activity Rating Scale (M-PARS)
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q1` · 1 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The M-PARS is a 14-item, three-subscale peer-rating assessment developed and validated by Kamp and colleagues to evaluate individual cognitive, collaborative, and motivational contributions in problem-based tutorial groups.
@@ -22,7 +22,7 @@ The M-PARS is a 14-item, three-subscale peer-rating assessment developed and val
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [Peer-rated quality of contributions in PBL tutorial groups rose only for students with a low initial rating after midterm peer process feedback combined with goal setting, in one pre-post study with no comparison group](../claims/peer-process-feedback-improves-low-pretest-contributors.md) [+M]
+- [Peer-rated quality of contributions in PBL tutorial groups rose only for students with a low initial rating after midterm peer process feedback combined with goal setting, in one pre-post study with no comparison group](../claims/peer-process-feedback-improves-low-pretest-contributors.md) [+W]
 
 ## Related Products and Programmes
 -

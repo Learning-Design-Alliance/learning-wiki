@@ -23,7 +23,7 @@ sources:
 # Students rated the option to wager points in review games as helping to keep them engaged, especially when their team was off the leaderboard
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q2`
+> **Evidence** · 1 study · causal `r2` · `q1`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

@@ -17,7 +17,7 @@ sources:
 # Design escape room games that break complex One Health threats like antimicrobial resistance into bite-sized units for medical and veterinary curricula
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (5 for) · 2 studies (1 review, 1 design), `q2` · 0 of 2 report an effect size · 5 claims rest on one study
+> **Evidence** · 4 claims (4 for) · 1 study (1 review), `q2` · 0 of 1 report an effect size · 4 claims rest on one study
 
 ## Description
 The review recommends designing educational escape rooms that address broad global health threats such as antimicrobial resistance, arguing such games 'can effectively break complex topics into manageable' bite-sized units that increase motivation and enhance knowledge acquisition, skills, and attitudes. It grounds this in ERs' capacity to simulate real-world, collaborative, interdisciplinary problem-solving scenarios, and positions targeted games as a way to enrich medical and veterinary curricula.

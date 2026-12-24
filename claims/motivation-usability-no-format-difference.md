@@ -23,7 +23,7 @@ sources:
 # Students' ratings of motivation, ease of use, required help and platform integration did not differ significantly between a face-to-face cohort and an online cohort playing the same educational game
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q3`
+> **Evidence** · 1 study · causal `r1` · `q2` · `i0` negligible
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

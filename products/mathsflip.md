@@ -13,7 +13,7 @@ generated:
 # MathsFlip
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 MathsFlip is an online mathematics learning environment built on Microsoft Office 365, comprising teacher-managed class sites and a topic-organised learning zone for primary pupils' learning inside and outside school.

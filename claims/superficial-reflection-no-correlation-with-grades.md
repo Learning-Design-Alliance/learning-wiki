@@ -32,7 +32,7 @@ sources:
 # In one physics section of 24 students, most reflected only superficially in homework reports, and neither report quality nor amount of reported practice correlated with grades
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · design `r2` · `q2`
+> **Evidence** · 1 study (2 entries) · design `r2` · `q1`
 > **Currency** · newest study 2016 · checked against its sources 2026-12-05 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims

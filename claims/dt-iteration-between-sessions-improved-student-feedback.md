@@ -24,7 +24,7 @@ sources:
 # After a flipped session was redesigned from questionnaire feedback, students described a more supportive teacher role and more involvement in informal discussion
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r3` · `q2`
+> **Evidence** · 1 study · design `r3` · `q1`
 > **Currency** · newest study 2024 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

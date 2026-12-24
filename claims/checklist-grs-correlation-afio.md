@@ -23,7 +23,7 @@ sources:
 # After an awake fiberoptic intubation course, global ratings rose but checklist scores did not, although the two measures were positively correlated
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q2`
+> **Evidence** · 1 study · causal `r1` · `q1`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

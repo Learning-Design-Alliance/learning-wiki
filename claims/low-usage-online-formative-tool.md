@@ -23,7 +23,7 @@ sources:
 # Most clerkship students did not use a promoted online formative assessment tool: 6 of 30 in one group and 11 of 28 in another attempted any case
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3`
+> **Evidence** · 1 study · causal `r2` · `q1`
 > **Currency** · newest study 2008 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

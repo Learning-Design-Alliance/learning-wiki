@@ -23,7 +23,7 @@ sources:
 # In one uncontrolled pre-post study, LapSim scores rose from pre-test to post-test after instructor feedback among senior residents performing complex laparoscopic procedures and junior residents performing basic tasks, with a larger rise for seniors
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q2`
+> **Evidence** · 1 study · causal `r1` · `q1`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

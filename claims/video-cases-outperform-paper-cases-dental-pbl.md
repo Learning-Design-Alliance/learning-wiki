@@ -23,7 +23,7 @@ sources:
 # Dental students given a video case had better survey-measured cognitive, affective, and overall learning outcomes than earlier cohorts given a paper case
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · review `r2` · `q3`
+> **Evidence** · 1 study · review `r2` · `q2`
 > **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

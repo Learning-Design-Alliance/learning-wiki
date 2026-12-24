@@ -24,7 +24,7 @@ sources:
 # Expert and novice teachers do not differ significantly in the number of classroom events they notice when reflecting on their own MET video footage
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r1` · `q3`
+> **Evidence** · 1 study · associational `r1` · `q2`
 > **Currency** · newest study 2022 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

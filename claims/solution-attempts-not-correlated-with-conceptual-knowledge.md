@@ -24,7 +24,7 @@ sources:
 # Neither the quantity nor the quality of PF students' own solution attempts correlated with their conceptual knowledge acquisition
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3` · `i0` negligible
+> **Evidence** · 1 study · causal `r2` · `q1` · `i0` negligible
 > **Currency** · newest study 2021 · checked against its sources 2026-10-20 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

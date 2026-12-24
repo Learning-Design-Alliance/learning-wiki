@@ -31,7 +31,7 @@ sources:
 # Among 16 struggling second-grade readers playing GraphoLearn, higher adult-observed cognitive engagement was related to larger gains in word reading and reading fluency
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r2` · `q2`
+> **Evidence** · 1 study (2 entries) · causal `r2` · `q1`
 > **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 > **Design limits** · Ronimus 2019: no comparison group · Ronimus 2019 (2): no comparison group; groups were assigned but students were analysed as independent (read from the study by two models, 2026-10-28)
 

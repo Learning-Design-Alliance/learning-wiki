@@ -24,7 +24,7 @@ sources:
 # During one Socratic AI tutoring session, the share of students asking specific rather than broad questions rose from about 10–15% in the first turn to about 58% by the fourth
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r1` · `q2`
+> **Evidence** · 1 study · associational `r1` · `q1`
 > **Currency** · newest study 2025 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

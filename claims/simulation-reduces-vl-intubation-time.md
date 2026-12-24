@@ -23,7 +23,7 @@ sources:
 # Mean videolaryngoscope intubation time on a simulator fell from 149.81±108 sec before to 51±96 sec after a simulation session in one uncontrolled pre-post study (p<0.001)
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q2`
+> **Evidence** · 1 study · causal `r1` · `q1`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 > **Design limits** · Bahri Badra 2025: the intervention came bundled with another change (read from the study by two models, 2026-11-04)
 

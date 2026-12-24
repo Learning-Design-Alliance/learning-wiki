@@ -19,7 +19,7 @@ sources:
 # Support Early Language Development
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 33 claims (24 for, 6 mixed, 3 against) · 33 studies (10 causal, 10 quant-synthesis, 6 review, 5 associational, 1 qualitative, 1 theoretical), `q1`–`q4` · 11 of 33 report an effect size · 27 claims rest on one study
+> **Evidence** · 33 claims (24 for, 6 mixed, 3 against) · 33 studies (10 causal, 10 quant-synthesis, 6 review, 5 associational, 1 qualitative, 1 theoretical), `q1`–`q4` · 12 of 33 report an effect size · 27 claims rest on one study
 
 ## Conditional relationship
 

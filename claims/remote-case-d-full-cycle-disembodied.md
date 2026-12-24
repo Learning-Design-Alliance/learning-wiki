@@ -24,7 +24,7 @@ sources:
 # A remote individual working from photographs completed a full and physically correct ISLE cycle, but the inquiry was disembodied
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · qualitative `r2` · `q2`
+> **Evidence** · 1 study · qualitative `r2` · `q1`
 > **Currency** · newest study 2026 · checked against its sources 2026-10-20 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

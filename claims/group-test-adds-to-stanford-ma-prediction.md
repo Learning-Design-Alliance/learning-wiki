@@ -25,7 +25,7 @@ sources:
 # Adding a verbal group test to Stanford mental age raises the multiple correlation with achievement from 0.54 to 0.605 in grades IV to VI
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r2` · `q3` · `i3` large
+> **Evidence** · 1 study · associational `r2` · `q2`
 > **Currency** · newest study 1923 · checked against its sources 2026-10-25 (automated, 1 of 1 entry) · not reviewed by a person · **overdue for a recheck since 1926**: tool and model accuracy changes quickly
 
 ## Subclaims

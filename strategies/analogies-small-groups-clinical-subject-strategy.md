@@ -17,7 +17,7 @@ sources:
 # Teaching clinical subjects using analogies in small groups of about 6 students as a student-centered alternative to traditional instruction.
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (3 for, 1 against) · 3 studies (3 causal), `q2`–`q3` · 0 of 3 report an effect size · 4 claims rest on one study
+> **Evidence** · 4 claims (3 for, 1 against) · 3 studies (3 causal), `q2` · 0 of 3 report an effect size · 4 claims rest on one study
 
 ## Description
 In an experimental cross-sectional study, the experimental group worked in small groups of 6 people each and was taught using analogies, while the control group was taught in the traditional way; both had four sessions of four hours each. Descriptive results favored the analogy group though the difference was not statistically significant. The strategy seeks to change from teacher-centered strategies to student-centered strategies.

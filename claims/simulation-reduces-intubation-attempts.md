@@ -23,7 +23,7 @@ sources:
 # The mean number of attempts for successful intubation on a simulator was 3.81 before simulation training and 1.84 after the session (p<0.001), in one group with no comparison group
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q2`
+> **Evidence** · 1 study · causal `r1` · `q1`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

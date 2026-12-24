@@ -23,7 +23,7 @@ sources:
 # Older and younger adults did not differ significantly in the strength of active–constructive connections in their collaborative talk
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r1` · `q3`
+> **Evidence** · 1 study · associational `r1` · `q2` · `i0` negligible
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

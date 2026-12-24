@@ -13,7 +13,7 @@ generated:
 # PeLe mobile testing system
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 3 claims (2 for, 1 against) · 1 study (1 causal), `q1` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · 2 claims (1 for, 1 against) · 1 study (1 causal), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 PeLe is a mobile testing system developed by HiST in Norway for administering classroom tests through students' smartphones or tablets and tracking individual responses across sessions.

@@ -31,7 +31,7 @@ sources:
 # Sierra Leone field trial: new master trainers reverted to lecturing on new topics and reported needing to improve feedback skills
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · design `r2` · `q2`
+> **Evidence** · 1 study (2 entries) · design `r2` · `q1`
 > **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

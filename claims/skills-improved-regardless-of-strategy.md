@@ -23,7 +23,7 @@ sources:
 # Trainees' infiltration skills on the OSCE rose significantly from pre-test to post-test within each training group, regardless of which of the three training strategies was used
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3`
+> **Evidence** · 1 study · causal `r2` · `q1`
 > **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

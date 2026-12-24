@@ -31,7 +31,7 @@ sources:
 # Medical students' own multiple-choice questions are mostly reported as good or high quality, but few studies report whether they test higher-order skills
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · review `r3` · `q2`
+> **Evidence** · 1 study (2 entries) · review `r3` · `q3`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

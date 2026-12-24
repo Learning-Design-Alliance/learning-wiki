@@ -31,7 +31,7 @@ sources:
 # Among learners with weak prior knowledge, those who worked out anatomy tasks themselves scored higher on a post-test than those who read the solutions; learners with strong prior knowledge showed no significant difference
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r1`–`r2` · `q3`
+> **Evidence** · 1 study (2 entries) · causal `r1`–`r2` · `q2`
 > **Currency** · newest study 2011 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

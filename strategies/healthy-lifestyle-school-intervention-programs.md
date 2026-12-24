@@ -17,7 +17,7 @@ sources:
 # Develop school-based healthy-lifestyle education and free intervention programs (workshops, afterschool programs) targeting eating, sleep, and screen-time habits
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 8 claims (8 for) · 2 studies (2 associational), `q3` · 2 of 2 report an effect size · 8 claims rest on one study
+> **Evidence** · 8 claims (8 for) · 2 studies (2 associational), `q2`–`q3` · 2 of 2 report an effect size · 8 claims rest on one study
 
 ## Description
 The authors recommend that high school policy makers and educators act on the study's predictive findings by promoting healthy lifestyles through structured school offerings. They suggest "developing new courses that will help educate students in adopting a healthy lifestyle" and free intervention programs via "organizing workshops and afterschool programs" that promote improving eating habits (e.g., more fruits/vegetables), earlier bedtimes, and less screen time. The recommendation rests on the study's longitudinal associations rather than on a tested intervention.

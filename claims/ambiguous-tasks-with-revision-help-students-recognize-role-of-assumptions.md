@@ -23,7 +23,7 @@ sources:
 # In two Japanese lessons, students given ambiguous tasks and then asked to make the answer unique came to recognise the role of assumptions
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r3` · `q3` · n=2 fully analyzed episodes (38 grade-9 students; 22 grade-5 students), from 5 classes across 3 design cycles over 3 years, Japan
+> **Evidence** · 1 study · design `r3` · `q1` · n=2 fully analyzed episodes (38 grade-9 students; 22 grade-5 students), from the 5 classes that used the two tasks, in a 3-year design study, Japan
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 In one grade 5 class and one grade 9 class, students given a task with a deliberately unspecified assumption produced or defended different answers. Through teacher-led discussion and a sub-task on making the answer unique, students stated both that a conclusion's truth depends on unstated assumptions and that reaching a shared answer requires making those assumptions explicit.

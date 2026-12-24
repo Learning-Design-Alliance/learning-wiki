@@ -23,7 +23,7 @@ sources:
 # After correcting for publication bias, the effect of phonics instruction on reading performance remains small but statistically significant
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · quant-synthesis `r2` · `q3` · `i0` negligible
+> **Evidence** · 1 study · quant-synthesis `r2` · `q4` · `i0` negligible
 > **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

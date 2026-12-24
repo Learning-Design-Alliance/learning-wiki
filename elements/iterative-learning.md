@@ -13,7 +13,7 @@ generated:
 # Iterative Learning
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 21 claims (13 for, 7 mixed, 1 against) · 21 studies (6 causal, 4 quant-synthesis, 4 design, 3 review, 2 associational, 2 qualitative), `q1`–`q4` · 5 of 21 report an effect size · 20 claims rest on one study
+> **Evidence** · 21 claims (13 for, 7 mixed, 1 against) · 21 studies (6 causal, 4 quant-synthesis, 4 design, 3 review, 2 associational, 2 qualitative), `q1`–`q4` · 6 of 21 report an effect size · 20 claims rest on one study
 
 ## Description
 Iterative learning is the element in which learners improve through repeated cycles of attempt, feedback, revision, and retry. It is useful when quality emerges through refinement rather than one-shot performance.

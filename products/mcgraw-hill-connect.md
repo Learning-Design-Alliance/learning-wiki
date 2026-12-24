@@ -13,7 +13,7 @@ generated:
 # McGraw-Hill Connect
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 2 claims (2 for) · 2 studies (1 causal, 1 qualitative), `q2`–`q3` · 0 of 2 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 2 studies (1 causal, 1 qualitative), `q2` · 0 of 2 report an effect size · 2 claims rest on one study
 
 ## Description
 McGraw-Hill Connect is a commercial web-based courseware and assignment platform that includes the LearnSmart adaptive-learning tool for tailoring practice, feedback, and progression to learners' demonstrated performance.

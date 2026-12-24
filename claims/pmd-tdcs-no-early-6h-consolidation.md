@@ -23,7 +23,7 @@ sources:
 # Stimulation at PMd during repetitive practice of motor sequences did not produce the 6-hour improvement seen after interleaved practice
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q3` · `i3` large
+> **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

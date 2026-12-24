@@ -23,7 +23,7 @@ sources:
 # Medical students' average knowledge score was 85% four weeks before a brown bag medication simulation and 92% two days after it, on different question sets and without a control group
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r2` · `q2`
+> **Evidence** · 1 study · design `r2` · `q1`
 > **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

@@ -23,7 +23,7 @@ sources:
 # Students who see scientific knowledge as evolving score higher on science knowledge tests in grades 5, 8 and 11
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r2` · `q3`
+> **Evidence** · 1 study · associational `r2` · `q2`
 > **Currency** · newest study 2012 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

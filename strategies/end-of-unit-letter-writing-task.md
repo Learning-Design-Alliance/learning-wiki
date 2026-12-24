@@ -17,7 +17,7 @@ sources:
 # Assign end-of-unit letter-writing tasks summarizing science concepts for a chosen audience
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (4 for, 1 mixed) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 5 claims rest on one study
+> **Evidence** · 5 claims (4 for, 1 mixed) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 5 claims rest on one study
 
 ## Description
 A concrete implementable activity: after completing a science unit, students summarize the major concepts in the form of a letter addressed to a specified audience (younger students, peers, or teacher), written at home and submitted within a set period. The study gave students a handout informing them how to write a letter and asked them to summarize major mixture concepts such as types of mixtures and separation of mixtures. Teachers can assess the letters with a structured writing scale covering language, content, and audience appropriateness.

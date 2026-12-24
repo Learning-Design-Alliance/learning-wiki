@@ -23,7 +23,7 @@ sources:
 # Students who produced a public information resource said they felt responsible toward its readers, which motivated care about information quality
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · qualitative `r3` · `q2`
+> **Evidence** · 1 study · qualitative `r3` · `q1`
 > **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

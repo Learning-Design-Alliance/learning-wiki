@@ -31,7 +31,7 @@ sources:
 # Three months of daily computer-based MSL training in L3 English produced significant pre-post gains for the Test Dyslexic group on L2 and L3 rapid naming and L3 receptive vocabulary tasks, while control groups did not improve
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
+> **Evidence** · 1 study (2 entries) · causal `r1` · `q3`
 > **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

@@ -31,7 +31,7 @@ sources:
 # After controlling for nonlanguage factors, L1 predicts L2 and L2 predicts L3, but L1 does not predict L3
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · associational `r2` · `q3`
+> **Evidence** · 1 study (2 entries) · associational `r2` · `q2`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

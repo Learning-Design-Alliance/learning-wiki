@@ -32,7 +32,7 @@ sources:
 # In two dental education trials, students trained with virtual simulation scored higher on pulpotomy or periodontal scaling than students trained without it
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · review `r2` · `q2`
+> **Evidence** · 1 study (2 entries) · review `r2` · `q3`
 > **Currency** · newest study 2026 · checked against its sources 2026-12-22 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims

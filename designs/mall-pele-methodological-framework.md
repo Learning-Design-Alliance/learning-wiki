@@ -17,7 +17,7 @@ sources:
 # MALL methodological framework combining mobile testing with enquiry-based learning and formative assessment
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 A methodological framework for implementing the PeLe mobile testing system into the language classroom, developed and pilot tested in the MobiLL project. It combines enquiry-based methods ("collaborative and peer learning post-test activities, brainstorming, problem solving activities, group discussions") with mobile learning opportunities such as "immediate feedback, formative assessment, interactivity and flexibility". The framework was implemented through eight in-class PeLe grammar and vocabulary tests followed by teacher-led post-test activity grids.

@@ -24,7 +24,7 @@ sources:
 # Criterion-referenced tests indicate whether a particular skill or objective has been achieved rather than comparing performance to other test takers
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · theoretical `r?` · `q2`
+> **Evidence** · 1 study · theoretical `r?` · `q1`
 > **Currency** · newest study 1973 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

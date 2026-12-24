@@ -24,7 +24,7 @@ sources:
 # A class given dynamic speaking assessments built on the content of a criterion-referenced test scored higher on that test than the previous year's class
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q3`
+> **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2015 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

@@ -23,7 +23,7 @@ sources:
 # Expanding Social Networks
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 39 claims (27 for, 11 mixed, 1 against) · 43 studies (17 qualitative, 9 causal, 5 associational, 4 review, 3 quant-synthesis, 3 design, 2 theoretical), `q1`–`q4` · 1 of 43 report an effect size · 34 claims rest on one study
+> **Evidence** · 38 claims (26 for, 11 mixed, 1 against) · 42 studies (16 qualitative, 9 causal, 5 associational, 4 review, 3 quant-synthesis, 3 design, 2 theoretical), `q1`–`q4` · 2 of 42 report an effect size · 33 claims rest on one study
 
 ## Conditional relationship
 

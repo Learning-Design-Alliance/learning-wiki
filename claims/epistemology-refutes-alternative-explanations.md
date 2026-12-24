@@ -23,7 +23,7 @@ sources:
 # The authors of a one-student case study argue that math facility, informal-reasoning skill, checking skill, formal expectations and confidence cannot explain her tutorial difficulties without her epistemology
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · qualitative `r2` · `q2`
+> **Evidence** · 1 study · qualitative `r2` · `q1`
 > **Currency** · newest study 2005 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

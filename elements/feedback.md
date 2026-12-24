@@ -13,7 +13,7 @@ generated:
 # Feedback
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 306 claims (155 for, 132 mixed, 19 against) · 226 studies (105 causal, 37 review, 27 quant-synthesis, 21 associational, 16 design, 10 qualitative, 10 theoretical), `q1`–`q4` · 54 of 226 report an effect size · 280 claims rest on one study
+> **Evidence** · 306 claims (155 for, 132 mixed, 19 against) · 226 studies (105 causal, 37 review, 27 quant-synthesis, 21 associational, 16 design, 10 qualitative, 10 theoretical), `q1`–`q4` · 56 of 226 report an effect size · 280 claims rest on one study
 
 ## Description
 Feedback is information provided to learners about their performance or understanding, intended to close the gap between current and desired performance. Effective feedback answers three questions: Where am I going? How am I doing? Where to next? ([Hattie & Timperley, 2007](https://doi.org/10.3102/003465430298487)). It functions as the corrective mechanism in any instructional cycle that includes [Practice](practice.md) or [Assessment](assessment.md).

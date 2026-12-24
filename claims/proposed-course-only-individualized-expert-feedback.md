@@ -23,7 +23,7 @@ sources:
 # None of three existing online systematic-review courses compared by one author team gave individualized expert feedback on assignments
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r1` · `q2`
+> **Evidence** · 1 study · design `r1` · `q1`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

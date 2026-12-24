@@ -24,7 +24,7 @@ sources:
 # The memory rating requirement moderated the restudy-versus-retrieval pattern: interference on retrieval trials and facilitation on restudy trials both contributed to the restudy superiority.
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r3` · `q2`
+> **Evidence** · 1 study · causal `r3` · `q3` · `i1` small
 > **Currency** · newest study 2023 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

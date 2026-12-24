@@ -23,7 +23,7 @@ sources:
 # Students at all three international sites showed significant pre-test to post-test learning gains with the Scatterplot Tutor
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r2` · `q3`
+> **Evidence** · 1 study · associational `r2` · `q1`
 > **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

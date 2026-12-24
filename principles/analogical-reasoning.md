@@ -35,7 +35,7 @@ sources:
 # Analogical Reasoning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 32 claims (17 for, 15 mixed) · 37 studies (19 causal, 5 review, 4 associational, 4 qualitative, 3 quant-synthesis, 2 design), `q1`–`q4` · 6 of 37 report an effect size · 25 claims rest on one study
+> **Evidence** · 31 claims (16 for, 15 mixed) · 36 studies (18 causal, 5 review, 4 associational, 4 qualitative, 3 quant-synthesis, 2 design), `q1`–`q4` · 6 of 36 report an effect size · 24 claims rest on one study
 
 ## Conditional relationship
 

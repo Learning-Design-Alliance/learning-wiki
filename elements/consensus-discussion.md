@@ -13,7 +13,7 @@ generated:
 # Consensus Discussion
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 5 claims (4 for, 1 mixed) · 8 studies (3 causal, 2 quant-synthesis, 1 review, 1 associational, 1 design), `q2`–`q4` · 1 of 8 report an effect size · 4 claims rest on one study
+> **Evidence** · 4 claims (3 for, 1 mixed) · 7 studies (3 causal, 2 quant-synthesis, 1 associational, 1 design), `q2`–`q4` · 1 of 7 report an effect size · 3 claims rest on one study
 
 ## Description
 A consensus discussion asks a group of learners to move beyond stating positions toward agreeing on a shared judgment, decision, or jointly worded answer. Unlike [Debate](debate.md), the goal is not to win but to integrate perspectives into a single defensible position that all participants can endorse.

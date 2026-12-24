@@ -31,7 +31,7 @@ sources:
 # Dental students taught with active learning more often reported independent practice 12 months later than the previous year's lecture cohort, including vital signs monitoring (46.7% vs. 3%, r = 0.512) and maximum safe local anesthetic dose calculation (82.6% vs. 44%, r = 0.398)
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r1` · `q3` · `i3` large
+> **Evidence** · 1 study (2 entries) · causal `r1` · `q2` · `i3` large
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

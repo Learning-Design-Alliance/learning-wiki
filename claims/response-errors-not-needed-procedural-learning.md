@@ -23,7 +23,7 @@ sources:
 # Near-errorless learning: participants acquiring procedural knowledge under accuracy instructions learned despite minimizing response errors
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r?` · `q2`
+> **Evidence** · 1 study · causal `r?` · `q3`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

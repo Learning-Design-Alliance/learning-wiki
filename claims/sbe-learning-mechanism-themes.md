@@ -23,7 +23,7 @@ sources:
 # Learners' accounts of powerful simulation experiences credited five mechanisms for learning: verisimilitude; feedback, debriefing and facilitation; observation of self and others; repetition; and role-playing the patient
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · qualitative `r3` · `q2`
+> **Evidence** · 1 study · qualitative `r3` · `q1`
 > **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

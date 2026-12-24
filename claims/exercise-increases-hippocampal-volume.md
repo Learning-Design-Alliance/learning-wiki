@@ -33,7 +33,7 @@ sources:
 # Aerobic exercise helps older adults keep hippocampal volume compared with controls, but a meta-analysis finds no significant effect on total hippocampal volume
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 2 studies · 1 causal `r2`, 1 quant-synthesis `r?` · `q3`–`q4`
+> **Evidence** · 2 studies · 1 causal `r2`, 1 quant-synthesis `r?` · `q3`–`q4` · `i0` negligible
 > **Currency** · newest study 2018 · checked against its sources 2026-12-05 (automated, 2 of 2 entries) · not reviewed by a person
 
 Aerobic exercise appears to offset loss of volume in the hippocampus, a brain structure critical for memory formation. A direct link from exercise-related volume change to better cognitive performance has not been established.

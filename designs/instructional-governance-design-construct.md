@@ -17,7 +17,7 @@ sources:
 # Instructional governance: the designed allocation of authority, agency, accountability, context, and evaluation visibility in AI-mediated teaching interactions
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 3 claims (3 for) · 3 studies (1 review, 1 qualitative, 1 theoretical), `q2` · 0 of 3 report an effect size · 3 claims rest on one study
+> **Evidence** · 3 claims (3 for) · 3 studies (1 review, 1 qualitative, 1 theoretical), `q1`–`q2` · 0 of 3 report an effect size · 3 claims rest on one study
 
 ## Description
 The article defines instructional governance as "the designed allocation of pedagogical authority, learner agency, human accountability, contextual boundaries, and evaluation visibility within an AI-mediated teaching interaction". It locates governance at the level where educators and students encounter AI: prompts, rubrics, approval gates, interfaces, dashboards, style guides, and course-specific constraints. The construct complements institutional policy by making governance choices visible in concrete instructional artifacts and workflows.

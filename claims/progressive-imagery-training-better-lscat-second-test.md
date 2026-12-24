@@ -23,7 +23,7 @@ sources:
 # At the mid-training (second) test, residents trained with combined progressive and imagery training had significantly lower (better) LS-CAT scores and fewer operation errors than residents trained with traditional whole-action practice
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q2`
+> **Evidence** · 1 study · causal `r1` · `q3`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

@@ -17,7 +17,7 @@ sources:
 # University students design and monitor gamified activities (escape room and Kahoot! quiz) to teach an SDG to secondary students
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (5 for) · 3 studies (2 design, 1 qualitative), `q2`–`q3` · 0 of 3 report an effect size · 5 claims rest on one study
+> **Evidence** · 4 claims (4 for) · 3 studies (1 causal, 1 qualitative, 1 design), `q1`–`q3` · 0 of 3 report an effect size · 4 claims rest on one study
 
 ## Description
 In the A-BASE-DE-PROS project, university students acted as monitors of gamified activities for secondary students: an escape room on SDG 6 in which ESO students completed "6 pruebas" under university-student supervision, earning crossword clues whose yellow, green and blue letters yielded the final enigma (solution: ODS + AGUA + SANEAMIENTO), and a Kahoot! quiz competition prepared by university students and run with secondary students at Colegio El Porvenir after presentations of their university coursework.

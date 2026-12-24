@@ -32,7 +32,7 @@ sources:
 # In a survey of Iranian ICU nurses, a scale of critical reflection in delirium care separated into three dimensions: analytical–evaluative, person-centred ethical, and risk-oriented preventive reflection
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · design `r3` · `q3`
+> **Evidence** · 1 study (2 entries) · design `r3` · `q1`
 > **Currency** · newest study 2026 · checked against its sources 2026-12-05 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims

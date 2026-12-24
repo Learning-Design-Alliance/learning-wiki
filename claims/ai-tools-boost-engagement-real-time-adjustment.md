@@ -23,7 +23,7 @@ sources:
 # Teachers trying AI tools reported that students were more engaged and that student feedback let them adjust lessons in real time
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · qualitative `r?` · `q2`
+> **Evidence** · 1 study · qualitative `r?` · `q1`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

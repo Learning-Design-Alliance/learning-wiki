@@ -17,7 +17,7 @@ sources:
 # Structure blended learning as pre-class online input, in-class offline internalization, and post-class online-offline consolidation
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (4 for, 1 against) · 2 studies (2 causal), `q2`–`q3` · 1 of 2 report an effect size · 5 claims rest on one study
+> **Evidence** · 4 claims (3 for, 1 against) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 4 claims rest on one study
 
 ## Description
 The article describes its intervention as a "pre-class input—in-class internalization—post-class consolidation" teaching process: online pre-class task assignment and self-study, offline lectures, skills training and group case discussions, then post-class online review, summative testing and teacher adjustment based on platform data and questionnaire feedback. The authors suggest this sequence helped explain improvements in theoretical and daily performance scores.

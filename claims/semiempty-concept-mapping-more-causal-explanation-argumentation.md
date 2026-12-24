@@ -23,7 +23,7 @@ sources:
 # Dyads completing a semiempty concept map talk more in causal explanations, while summary-writing dyads talk more to set context; argumentation is rare in both
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q2`
+> **Evidence** · 1 study · causal `r1` · `q3`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 > **Design limits** · Lucero 2024: groups were assigned but students were analysed as independent (read from the study by two models, 2026-10-25)
 

@@ -23,7 +23,7 @@ sources:
 # Verification bottleneck: as reliance on AI increases, accuracy in detecting AI errors decreases while confidence does not
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · theoretical `r2` · `q2`
+> **Evidence** · 1 study · theoretical `r2` · `q1`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

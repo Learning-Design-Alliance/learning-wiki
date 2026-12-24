@@ -17,7 +17,7 @@ sources:
 # Mental Training session recipe: video instruction, brief practice, individual mental map, subvocal visualization
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (4 for) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · 4 claims (4 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 4 claims rest on one study
 
 ## Description
 The article's Mental Training protocol fits in a 60-minute session: students first receive the same standardized video instruction as the control group, then practice the skill under tutor supervision for 30 minutes. They then "actively developed an individual detailed, stepwise sequence of the performance of a structured facial examination under the supervision and review of the tutor", noting sub-steps on index cards, and finally visualize and internalize every step subvocally for 30 minutes.

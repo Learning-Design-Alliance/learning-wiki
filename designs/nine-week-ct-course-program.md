@@ -41,7 +41,7 @@ The researchers developed a Critical Thinking Course Program based on a needs an
 ### Claims
 - [Structured Ct Training Improves Dispositions](../claims/structured-ct-training-improves-dispositions.md) [+M]
 - [Ct Training Improves Teaching Attitudes](../claims/ct-training-improves-teaching-attitudes.md) [+M]
-- [Ct Training Raises Perceived Teaching Competence](../claims/ct-training-raises-perceived-teaching-competence.md) [+M]
+- [Ct Training Raises Perceived Teaching Competence](../claims/ct-training-raises-perceived-teaching-competence.md) [+W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

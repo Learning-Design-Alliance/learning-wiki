@@ -17,7 +17,7 @@ sources:
 # Present the double conical roller as a telekinesis magic trick to expose the misconception that high and low are absolute properties of a support surface
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 theoretical), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 theoretical), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 The instructor lets a pen roll down an inclined wedge to establish which side is higher, then claims mental power will drag the double cone up the incline — and the cone rolls 'upward'. The demonstration targets the belief that "what constitutes 'high' and 'low' in determining the direction in which an object will fall is absolute", showing instead that fall direction follows the path of the center of mass. Students are then asked to debunk the trick through structured inquiry.

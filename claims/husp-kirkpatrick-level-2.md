@@ -24,7 +24,7 @@ sources:
 # Medical students trained on the HUSP ultrasound simulator did not differ significantly from traditionally taught students in success at locating nerves
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q2`
+> **Evidence** · 1 study · causal `r1` · `q3`
 > **Currency** · newest study 2026 · checked against its sources 2026-12-06 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

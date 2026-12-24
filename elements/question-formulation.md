@@ -13,7 +13,7 @@ generated:
 # Question Formulation
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 12 claims (9 for, 3 mixed) · 17 studies (5 review, 3 causal, 3 quant-synthesis, 3 design, 1 associational, 1 qualitative, 1 theoretical), `q2`–`q4` · 3 of 17 report an effect size · 8 claims rest on one study
+> **Evidence** · 12 claims (9 for, 3 mixed) · 17 studies (5 review, 3 causal, 3 quant-synthesis, 3 design, 1 associational, 1 qualitative, 1 theoretical), `q1`–`q4` · 3 of 17 report an effect size · 8 claims rest on one study
 
 ## Description
 Question Formulation asks learners to generate, refine, and prioritize their own questions about a topic before or during inquiry, rather than responding only to instructor-posed questions. The questions learners produce become the driving agenda for research, discussion, or investigation, positioning them as owners of the inquiry process.

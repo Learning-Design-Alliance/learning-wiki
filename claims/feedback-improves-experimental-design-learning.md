@@ -23,7 +23,7 @@ sources:
 # Biology students who got immediate feedback in an experimental-design tutorial more often designed a fully correct follow-up experiment than students without it
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r?` · `q2`
+> **Evidence** · 1 study · causal `r?` · `q2` · `i2` medium
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 > **Design limits** · Meir Eli 2024: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-01)
 

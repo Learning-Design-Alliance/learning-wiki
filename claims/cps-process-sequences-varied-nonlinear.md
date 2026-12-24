@@ -23,7 +23,7 @@ sources:
 # The sequence of creative problem solving processes varied across students, with most students showing non-linear, iterative ordering
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · qualitative `r?` · `q2`
+> **Evidence** · 1 study · qualitative `r?` · `q1`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

@@ -24,7 +24,7 @@ sources:
 # In a fully nested multi-circuit OSCE, examiner cohorts differ substantially in stringency or leniency on global scores, with a maximal model-adjusted difference of 0.47 out of 7.0 (Cohen's d = 0.96) for students of the same ability
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r2` · `q3` · `i3` large
+> **Evidence** · 1 study · design `r2` · `q2` · `i3` large
 > **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2022**: tool and model accuracy changes quickly
 
 ## Subclaims

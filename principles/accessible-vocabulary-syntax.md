@@ -31,7 +31,7 @@ sources:
 # Accessible Vocabulary & Syntax
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 26 claims (19 for, 5 mixed, 2 against) · 33 studies (12 causal, 7 review, 4 quant-synthesis, 4 design, 2 associational, 2 qualitative, 2 theoretical), `q1`–`q4` · 5 of 33 report an effect size · 21 claims rest on one study
+> **Evidence** · 26 claims (18 for, 6 mixed, 2 against) · 33 studies (12 causal, 7 review, 4 quant-synthesis, 4 design, 2 associational, 2 qualitative, 2 theoretical), `q1`–`q4` · 4 of 33 report an effect size · 21 claims rest on one study
 
 ## Conditional relationship
 

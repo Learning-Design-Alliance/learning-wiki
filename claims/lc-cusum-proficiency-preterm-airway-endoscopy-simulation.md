@@ -31,7 +31,7 @@ sources:
 # All 39 neonatologists and medical students crossed the procedural proficiency threshold in simulated preterm airway endoscopy across 12 assessed trials, most by the second trial
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · associational `r1` · `q2`
+> **Evidence** · 1 study (2 entries) · associational `r1` · `q1`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

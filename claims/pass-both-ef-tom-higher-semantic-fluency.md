@@ -23,7 +23,7 @@ sources:
 # Preschool children who pass both EF and TOM tests score significantly higher on semantic fluency than children who fail both
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r1` · `q3`
+> **Evidence** · 1 study · associational `r1` · `q2`
 > **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

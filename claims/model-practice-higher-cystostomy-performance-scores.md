@@ -24,7 +24,7 @@ sources:
 # Fourth-year medical students who received hands-on practice with the suprapubic cystostomy training model scored significantly higher on final performance than students trained without the model
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q2`
+> **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2019 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

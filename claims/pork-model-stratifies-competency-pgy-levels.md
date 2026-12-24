@@ -48,7 +48,7 @@ sources:
 # Scores on a pork-based surgical simulation separated first-year residents from second- and third-year residents, but not second-year from third-year residents
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (4 entries) · design `r2` · `q3`
+> **Evidence** · 1 study (4 entries) · design `r2` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person · recheck by 2029: tool and model accuracy changes quickly
 
 ## Subclaims

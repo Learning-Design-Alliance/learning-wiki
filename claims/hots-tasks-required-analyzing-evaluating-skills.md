@@ -23,7 +23,7 @@ sources:
 # In interviews, 70 percent of students felt that debating pros and cons and giving recommendations in reading-response tasks required analyzing and evaluating skills
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q2`
+> **Evidence** · 1 study · causal `r1` · `q1`
 > **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

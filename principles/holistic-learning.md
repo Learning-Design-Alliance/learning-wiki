@@ -18,7 +18,7 @@ sources:
 # Holistic Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 18 claims (9 for, 9 mixed) · 25 studies (8 causal, 7 review, 6 theoretical, 4 quant-synthesis), `q1`–`q4` · 4 of 25 report an effect size · 13 claims rest on one study
+> **Evidence** · 18 claims (9 for, 9 mixed) · 25 studies (8 causal, 7 review, 6 theoretical, 4 quant-synthesis), `q1`–`q4` · 5 of 25 report an effect size · 13 claims rest on one study
 
 ## Conditional relationship
 

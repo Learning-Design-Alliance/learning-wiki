@@ -31,7 +31,7 @@ sources:
 # Conjunctive group work shows mixed evidence of lower self-rated task procrastination than individual work among high trait-procrastinators
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r2` · `q2` · `i1` small
+> **Evidence** · 1 study (2 entries) · causal `r2` · `q3`–`q4` · `i1` small
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

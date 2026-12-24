@@ -32,7 +32,7 @@ sources:
 # Students given a partial diagram (empty tube) scored significantly worse on the standing-wave quiz than students prompted to draw a diagram or given no support
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 2 studies · 2 causal `r1` · `q2`–`q3`
+> **Evidence** · 2 studies · 2 causal `r1` · `q2`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 > **Design limits** · Alexandru Maries and Chandralekha Singh 2013: groups were assigned but students were analysed as independent (read from the study by two models, 2026-11-17)
 

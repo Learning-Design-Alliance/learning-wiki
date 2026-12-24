@@ -23,7 +23,7 @@ sources:
 # Readers with misconceptions spend more time reading law sentences than readers without misconceptions, but only in refutation texts
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
+> **Evidence** · 1 study · causal `r2` · `q2` · `i3` large
 > **Currency** · newest study 2007 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

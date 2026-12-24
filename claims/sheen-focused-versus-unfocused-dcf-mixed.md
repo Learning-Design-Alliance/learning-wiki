@@ -23,7 +23,7 @@ sources:
 # In the Sheen et al. (2009) study, students given focused direct feedback on articles used "a" and "the" more accurately than the control group (d = 0.32), while those given unfocused direct feedback were less accurate (d = -0.45)
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · quant-synthesis `r1` · `q2`
+> **Evidence** · 1 study · quant-synthesis `r1` · `q2` · `i1` small
 > **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

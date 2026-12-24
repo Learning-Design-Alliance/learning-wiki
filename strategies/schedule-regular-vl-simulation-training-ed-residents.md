@@ -17,7 +17,7 @@ sources:
 # Schedule simulation-based VL intubation training regularly in emergency medicine and intensive care residency curricula
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (4 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · 4 claims (4 for) · 1 study (1 causal), `q1` · 0 of 1 report an effect size · 4 claims rest on one study
 
 ## Description
 Based on their findings, the authors recommend that "This kind of training should be introduced in the training course of emergency medicine and intensive care residents to generalize the use of VL in the ED and to improve conditions of intubation in the ED. It also should be scheduled regularly to maintain knowledge and skills." The recommendation rests on reduced intubation time and fewer attempts after a single session.

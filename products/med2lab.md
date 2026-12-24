@@ -13,7 +13,7 @@ generated:
 # Med2Lab
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 6 claims (5 for, 1 mixed) · 2 studies (2 design), `q2`–`q3` · 0 of 2 report an effect size · 6 claims rest on one study
+> **Evidence** · 6 claims (5 for, 1 mixed) · 2 studies (2 design), `q2` · 0 of 2 report an effect size · 6 claims rest on one study
 
 ## Description
 Med2Lab is a platform used in medical education to submit case vignettes, open-ended questions, rubrics, and deidentified student responses to GPT-4 for automated scoring and feedback.

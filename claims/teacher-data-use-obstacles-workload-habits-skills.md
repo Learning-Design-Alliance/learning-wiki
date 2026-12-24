@@ -24,7 +24,7 @@ sources:
 # Ten interviewed teachers named high workload, habits, low-quality data and skills, and predisposition as the main constraints on data-informed analysis, and none regularly collected data about their teaching
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r3` · `q2`
+> **Evidence** · 1 study · design `r3` · `q1`
 > **Currency** · newest study 2022 · checked against its sources 2026-10-20 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

@@ -8,7 +8,7 @@ generated:
   by: "process:wiki-ingest"
   at: 2026-11-02
 evidence_strength: weak
-newest_evidence: 2011
+newest_evidence: 2013
 sources:
   - id: siko-2013
     resource: "https://eric.ed.gov/?id=EJ1007072"
@@ -24,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r?` · `q1`
-> **Currency** · newest study 2011 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2013 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q1 i?` In an analysis of over 1,900 questions, the overwhelming majority were Knowledge-level questions per Bloom's taxonomy. [→ Siko 2013](#siko-2013)

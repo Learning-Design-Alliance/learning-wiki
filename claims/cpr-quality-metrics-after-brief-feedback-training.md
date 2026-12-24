@@ -23,7 +23,7 @@ sources:
 # After brief hands-on training with real-time feedback, future teachers gave more than 80% of chest compressions at an adequate rate and all with correct hand position, but only about half at adequate depth
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q2`
+> **Evidence** · 1 study · causal `r1` · `q1`
 > **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

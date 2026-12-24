@@ -24,7 +24,7 @@ sources:
 # After a delivery unit began recurring simulation-based shoulder dystocia team training, brachial plexus injury at birth fell from 73% to 17% of affected deliveries
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q2`
+> **Evidence** · 1 study · causal `r1` · `q1`
 > **Currency** · newest study 2018 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

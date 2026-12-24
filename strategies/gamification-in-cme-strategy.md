@@ -17,7 +17,7 @@ sources:
 # Integrate gamified formats into continuing medical education to support lifelong learning
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (4 for) · 2 studies (1 review, 1 design), `q2` · 0 of 2 report an effect size · 4 claims rest on one study
+> **Evidence** · 4 claims (4 for) · 2 studies (1 review, 1 design), `q2`–`q3` · 0 of 2 report an effect size · 4 claims rest on one study
 
 ## Description
 The article suggests that "gamification must not necessarily be limited to graduate medical education but might be integrated in the wider continuing medical education (CME) framework". It notes that American Board of Medical Specialties self-assessment modules, typically MCQs, "lack the interactivity and nuanced feedback of gamified systems", and suggests "that a more interactive, game-like framework could better support lifelong learning and ultimately improve patient outcomes".

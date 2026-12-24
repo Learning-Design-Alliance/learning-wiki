@@ -17,7 +17,7 @@ sources:
 # Design training rotas with consistent, protected time for access to robotic simulators for skill progression
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (4 for) · 2 studies (2 associational), `q2` · 0 of 2 report an effect size · 4 claims rest on one study
+> **Evidence** · 4 claims (4 for) · 2 studies (2 associational), `q1`–`q2` · 0 of 2 report an effect size · 4 claims rest on one study
 
 ## Description
 The article recommends that training rotas be designed with protected time for simulation, given the low median simulation exposure reported. It states that "Training rotas could be designed with consistent, protected time to access simulators for skill progression." This addresses the finding that respondents had a median of only 5 hours of simulation training and that restricted access to robotic consoles for simulation was a significant barrier.

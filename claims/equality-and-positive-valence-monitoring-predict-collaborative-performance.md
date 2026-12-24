@@ -23,7 +23,7 @@ sources:
 # Higher equality of participation in monitoring interactions and more monitoring with positive valence predict better collaborative task performance
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r2` · `q3`
+> **Evidence** · 1 study · associational `r2` · `q1`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

@@ -26,7 +26,7 @@ A scripted academic-vocabulary curriculum developed by McKeown et al. that teach
 ### Claims
 - [Sixth graders taught with RAVE scored higher than control students on a researcher-designed test of the taught academic words](../claims/rave-improves-word-knowledge-year1.md) [+M]
 - [Sixth graders taught with RAVE recognised the taught words faster than matched untaught words, while control students did not](../claims/rave-improves-lexical-access-year1.md) [+M]
-- [Sixth graders in the RAVE vocabulary intervention recognised taught bound roots far better than control students](../claims/large-treatment-effect-root-recognition-grade-6.md) [+S]
+- [Sixth graders in the RAVE vocabulary intervention recognised taught bound roots far better than control students](../claims/large-treatment-effect-root-recognition-grade-6.md) [+M]
 - [The direct route—explicitly applying bound-root meanings—was the most common morphological problem-solving strategy for all groups, and RAVE and Honors RAVE students used it more frequently than control students](../claims/direct-route-bound-roots-intervention-higher-rate.md) [+M]
 - [Sixth graders taught with RAVE did not recall significantly more than control students from a text containing the taught words](../claims/rave-no-text-recall-effect-year1.md) [-M]
 - [In Year 2, small advances in comprehension were found for RAVE students](../claims/rave-small-comprehension-advances-year2.md) [+W]

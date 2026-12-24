@@ -32,7 +32,7 @@ sources:
 # The vOSCE is judged unable to formally assess 8% of DCN competencies, and 3% (notably physical examinations) cannot be assessed via either method
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · design `r2` · `q2`
+> **Evidence** · 1 study (2 entries) · design `r2` · `q1`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person · recheck by 2028: tool and model accuracy changes quickly
 
 ## Subclaims

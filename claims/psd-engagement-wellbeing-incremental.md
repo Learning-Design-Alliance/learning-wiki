@@ -23,7 +23,7 @@ sources:
 # Both PSD dimensions explain variance in study engagement and subjective well-being beyond core self-evaluations and PsyCap, with designing competition contributing most to engagement
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r2` · `q3`
+> **Evidence** · 1 study · associational `r2` · `q2`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

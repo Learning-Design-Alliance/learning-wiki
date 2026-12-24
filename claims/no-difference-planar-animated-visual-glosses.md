@@ -23,7 +23,7 @@ sources:
 # No statistically significant difference was found between planar still images and animated stereo images as visual glosses for learning preposition senses
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q2`
+> **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2012 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

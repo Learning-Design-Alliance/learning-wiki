@@ -38,7 +38,7 @@ InkSurvey is free, web-based software developed for educators that collects keye
 - [Anonymous real-time sharing of student responses mitigates evaluation apprehension while preserving individual accountability (authors' account)](../claims/anonymity-mitigates-evaluation-apprehension.md) [+W]
 - [Every student present submitted at least one question response for each simulation, without external incentives](../claims/full-participation-question-submission.md) [+W]
 - [Engineering physics undergraduates are more curious than they appear in lecture when given the chance to submit questions about interactive simulations](../claims/students-more-curious-than-lecture-appears.md) [+W]
-- [Open-format formative assessment questions reveal student misconceptions and gaps in calculus fluency in an undergraduate electromagnetics course](../claims/open-format-questions-reveal-student-thinking-electromagnetics.md) [+M]
+- [Open-format formative assessment questions reveal student misconceptions and gaps in calculus fluency in an undergraduate electromagnetics course](../claims/open-format-questions-reveal-student-thinking-electromagnetics.md) [+W]
 
 ## Related Products and Programmes
 -

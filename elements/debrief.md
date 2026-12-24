@@ -66,7 +66,7 @@ Debriefing is where much of the learning from experience is actually consolidate
 - [Feedback improves learning](../claims/feedback-improves-learning.md) [+S]
 - [A 1970 teacher self-analysis programme argues, without data, that knowledge gained by self-analysis is more likely to produce constructive change in teaching than insights given by an observer](../claims/self-analysis-knowledge-drives-teacher-change.md) [+W]
 - [Peer discussion improves conceptual understanding](../claims/peer-discussion-improves-conceptual-understanding.md) [+M]
-- [Students' evaluation of group processing increased over the course and after](../claims/group-processing-perceived-value-increases-over-time.md) [+M]
+- [Students' evaluation of group processing increased over the course and after](../claims/group-processing-perceived-value-increases-over-time.md) [+W]
 - [Reflection interventions in higher education have a medium positive average effect on learning that varies with duration, peer interaction and the reflective activity used](../claims/reflective-practice-evidence-mixed-in-professional-education.md) [~M]
 - [Graduate students in a simulated clinical course reported positive experiences with its weekly debriefing and guided exploration of psychometric properties](../claims/debriefing-psychometric-instruction-valued.md) [+W]
 - [In the debriefings, students who observed a scenario via live video join facilitators in attempts to reconceptualise the experiences expressed by scenario participants, using audiovisual appearances as a resource](../claims/peer-students-reconceptualisation-supported.md) [+W]
@@ -108,7 +108,7 @@ Debriefing is where much of the learning from experience is actually consolidate
 
 ### Who explains: peers, the facilitator, or both?
 - **Default:** both, in sequence; peer discussion alone and instructor explanation alone gave similar gains, and combining them gave markedly larger gains for weak, medium and strong students — [Peer discussion improves conceptual understanding](../claims/peer-discussion-improves-conceptual-understanding.md) [+M]
-- **Changes when:** reflection is run as a recurring group routine across a course → former students rated group processing as a growing contribution to their learning (5.4 → 8.6 → 8.9 on a 10-point scale) — [Students' evaluation of group processing increased over the course and after](../claims/group-processing-perceived-value-increases-over-time.md) [+M]
+- **Changes when:** reflection is run as a recurring group routine across a course → former students rated group processing as a growing contribution to their learning (5.4 → 8.6 → 8.9 on a 10-point scale) — [Students' evaluation of group processing increased over the course and after](../claims/group-processing-perceived-value-increases-over-time.md) [+W]
 - **Tested with:** undergraduate genetics clicker questions (two classroom studies, no randomised control); 46 former seminar students' retrospective ratings.
 - **Not settled:** whether peers who share a misconception reinforce it in a debrief (raised in the peer-discussion Discussion, not tested).
 

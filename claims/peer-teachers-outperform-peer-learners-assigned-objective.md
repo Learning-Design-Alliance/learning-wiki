@@ -23,7 +23,7 @@ sources:
 # In an online anatomy course, students who had prepared and taught an objective had the highest or tied-highest mean on its examination question, but groups differed significantly on only 8 of 15 objectives
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3`
+> **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 > **Design limits** · Bradley LJ 2025: groups were assigned but students were analysed as independent (read from the study by two models, 2026-11-06)
 

@@ -16,7 +16,7 @@ sources:
 # Teach the conceptual underpinnings of L2 forms rather than only their structural aspects or formulaic units
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 27 claims (16 for, 8 mixed, 3 against) · 22 studies (9 causal, 5 theoretical, 3 quant-synthesis, 2 review, 2 associational, 1 qualitative), `q1`–`q3` · 1 of 22 report an effect size · 24 claims rest on one study
+> **Evidence** · 27 claims (15 for, 9 mixed, 3 against) · 22 studies (9 causal, 5 theoretical, 3 quant-synthesis, 2 review, 2 associational, 1 qualitative), `q1`–`q3` · 1 of 22 report an effect size · 24 claims rest on one study
 
 ## Conditional relationship
 

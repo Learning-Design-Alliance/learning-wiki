@@ -32,7 +32,7 @@ sources:
 # The editorial reports that a meta-analysis of 53 primary studies found CSCL collaboration scripts had a non-significant positive effect on motivation, countering criticism that scripts harm motivation
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 2 studies · 1 quant-synthesis `r?`, 1 review `r1` · `q2`–`q3`
+> **Evidence** · 2 studies · 1 quant-synthesis `r?`, 1 review `r1` · `q2`–`q4` · `i0` negligible
 > **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

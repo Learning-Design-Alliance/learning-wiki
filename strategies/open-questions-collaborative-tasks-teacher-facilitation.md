@@ -17,7 +17,7 @@ sources:
 # Teachers facilitate peer interactions during storybook reading with open-ended questions and collaborative tasks
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 2 studies (2 qualitative), `q2` · 0 of 2 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 2 studies (2 qualitative), `q1`–`q2` · 0 of 2 report an effect size · 2 claims rest on one study
 
 ## Description
 The article recommends that early childhood teachers scaffold peer learning during storybook reading. Teachers "can facilitate peer interactions by using open-ended questions and collaborative tasks", encouraging children to share their viewpoints and maintaining continuous back-and-forth exchanges of information. The recommendation rests on the study's positive results for balanced and mixed-age peer discussion groups.

@@ -23,7 +23,7 @@ sources:
 # In one 4-year-old with intestinal failure who refused food and drink, a functional analysis indicated that escape and attention maintained inappropriate mealtime behavior
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q2`
+> **Evidence** · 1 study · causal `r1` · `q1`
 > **Currency** · newest study 2011 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

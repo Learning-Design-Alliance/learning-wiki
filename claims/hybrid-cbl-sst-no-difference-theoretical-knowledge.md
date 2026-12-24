@@ -24,7 +24,7 @@ sources:
 # The hybrid CBL-SST-simulator model shows no significant difference from lecture-based learning in theoretical knowledge scores
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q2`
+> **Evidence** · 1 study · causal `r1` · `q3`
 > **Currency** · newest study 2026 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

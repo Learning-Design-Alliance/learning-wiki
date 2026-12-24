@@ -23,7 +23,7 @@ sources:
 # Students in sections taught with an experimental tree-thinking curriculum gained more than business-as-usual sections on an unannounced closed-book posttest given 5–6 weeks after the main instruction
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q2`
+> **Evidence** · 1 study · causal `r1` · `q2` · `i2` medium
 > **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

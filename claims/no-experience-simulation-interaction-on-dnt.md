@@ -23,7 +23,7 @@ sources:
 # The association between team simulation training and shorter door-to-needle time did not differ significantly by registrars' clinical experience
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r2` · `q3`
+> **Evidence** · 1 study · associational `r2` · `q2`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

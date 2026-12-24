@@ -23,7 +23,7 @@ sources:
 # Senior tutors in a structured near-peer program enacted five major domains of tutoring practice spanning academic, behavioral, and emotional support
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · qualitative `r2` · `q2`
+> **Evidence** · 1 study · qualitative `r2` · `q1`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

@@ -23,7 +23,7 @@ sources:
 # In an online course for mathematics mentors, participants asked to work on a mathematical problem first reflected on both their own knowledge and their teaching experience
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r2` · `q2`
+> **Evidence** · 1 study · design `r2` · `q1`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

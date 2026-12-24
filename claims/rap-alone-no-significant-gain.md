@@ -23,7 +23,7 @@ sources:
 # Three weeks of peer-tutored RAP strategy instruction with only a simple token economy brought no significant reading comprehension gain in low-achieving fourth graders
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q2`
+> **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

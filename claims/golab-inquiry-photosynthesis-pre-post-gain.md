@@ -23,7 +23,7 @@ sources:
 # 9th-grade students' photosynthesis knowledge was statistically significantly higher after a three-hour inquiry-based photosynthesis intervention via the Go-LAB platform than before it, in one single-group pre-post study with no comparison group
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q2`
+> **Evidence** · 1 study · causal `r1` · `q1`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 > **Design limits** · Fermani 2023: the intervention came bundled with another change (read from the study by two models, 2026-12-01)
 

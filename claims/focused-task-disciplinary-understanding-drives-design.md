@@ -23,7 +23,7 @@ sources:
 # In three yearly case groups, students' robot designs drew more on disciplinary understanding as the design task was narrowed and targeted supports were added
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r3` · `q2`
+> **Evidence** · 1 study · design `r3` · `q1`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

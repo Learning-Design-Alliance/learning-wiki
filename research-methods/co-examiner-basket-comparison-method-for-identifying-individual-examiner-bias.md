@@ -12,7 +12,7 @@ generated:
 # Co-examiner basket comparison method for identifying individual examiner bias
 
 > **Research Method** · [All research methods](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 associational), `q3` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 associational), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 A statistical method in which each examiner's marks are compared with the aggregate 'basket' of marks made by all co-examiners who judged the same candidates at the same stations. Because two examiners see identical candidate performance, differences must reflect examiner variance, giving the method "much greater statistical power, as well much greater face validity". It assesses hawkishness-doveishness, sex bias, ethnic bias and a control odd-even bias, using t-tests with Bonferroni correction.

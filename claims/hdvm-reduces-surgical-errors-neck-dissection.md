@@ -23,7 +23,7 @@ sources:
 # In one single-group pre-post study, the number of surgical errors residents committed during selective neck dissection fell from 91 to 41 after exposure to a high definition video teaching module
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q2`
+> **Evidence** · 1 study · causal `r1` · `q1`
 > **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

@@ -23,7 +23,7 @@ sources:
 # Surgeons at a small workshop reported that three-minute presentations followed by twelve-minute discussions made it less lecture-centred and left time for dialogue and critical reflection
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · qualitative `r2` · `q2`
+> **Evidence** · 1 study · qualitative `r2` · `q1`
 > **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

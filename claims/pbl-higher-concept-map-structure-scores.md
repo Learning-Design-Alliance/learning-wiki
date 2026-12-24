@@ -24,7 +24,7 @@ sources:
 # PBL students score higher than LBL students on concept relationships, hierarchy levels, and cross linkages in concept maps
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
+> **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium
 > **Currency** · newest study 2015 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 > **Design limits** · Hung Chia-Hui 2015: groups were assigned but students were analysed as independent (read from the study by two models, 2026-11-09)
 

@@ -23,7 +23,7 @@ sources:
 # Role-play in Second Life was graded about one point in ten higher than in-class role-play on multicultural acceptance and cultural enrichment, at borderline significance
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q2`
+> **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

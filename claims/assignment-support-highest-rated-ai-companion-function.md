@@ -23,7 +23,7 @@ sources:
 # Students gave an AI course companion their highest mean rating for help with assignments (M = 3.38 of 4) and their lowest for assessing knowledge and skills (M = 2.88)
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r2` · `q2`
+> **Evidence** · 1 study · design `r2` · `q1`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

@@ -18,7 +18,7 @@ sources:
 # Self-Directed Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 58 claims (19 for, 36 mixed, 3 against) · 58 studies (17 review, 16 causal, 9 theoretical, 8 quant-synthesis, 5 associational, 2 qualitative, 1 design), `q1`–`q4` · 9 of 58 report an effect size · 49 claims rest on one study
+> **Evidence** · 58 claims (19 for, 36 mixed, 3 against) · 58 studies (17 review, 15 causal, 9 theoretical, 8 quant-synthesis, 5 associational, 3 qualitative, 1 design), `q1`–`q4` · 9 of 58 report an effect size · 49 claims rest on one study
 
 ## Conditional relationship
 

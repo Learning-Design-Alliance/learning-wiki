@@ -42,7 +42,7 @@ The study proposes that legal pluralism — the coexistence of multiple normativ
 
 ### Claims
 - [Ctr Dimension Level Gains](../claims/ctr-dimension-level-gains.md) [+M]
-- [Qualitative Thematic Shifts](../claims/qualitative-thematic-shifts.md) [+M]
+- [Qualitative Thematic Shifts](../claims/qualitative-thematic-shifts.md) [+W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

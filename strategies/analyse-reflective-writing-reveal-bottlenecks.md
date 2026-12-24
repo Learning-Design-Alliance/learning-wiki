@@ -42,7 +42,7 @@ The article recommends gathering insights into learning processes through reflec
 - [Students’ reflections focused predominantly on challenges and areas for growth rather than perceived competence](../claims/reflections-challenges-outweigh-perceived-competence.md) [+M]
 - [Students expressed intentions to implement communication strategies and recognised the importance of physician-patient communication](../claims/reflections-intentions-implement-communication-importance.md) [+M]
 - [Medical students’ reflections in the e-learning course addressed all key communication topics conveyed in the course](../claims/reflections-recalled-course-content-communication.md) [+M]
-- [Medical students' reflective writing in an e-learning course showed metacognitive engagement and insights beyond the formal learning objectives](../claims/reflective-writing-elearning-metacognitive-transformative.md) [+M]
+- [Medical students' reflective writing in an e-learning course showed metacognitive engagement and insights beyond the formal learning objectives](../claims/reflective-writing-elearning-metacognitive-transformative.md) [+W]
 
 ## Related Strategies
 - 

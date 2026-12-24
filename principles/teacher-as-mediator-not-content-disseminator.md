@@ -68,7 +68,7 @@ sources:
 # Educators should act as mediators and facilitators of learning rather than content disseminators
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 60 claims (39 for, 20 mixed, 1 against) · 59 studies (13 causal, 11 qualitative, 11 theoretical, 10 review, 9 quant-synthesis, 3 associational, 2 design), `q1`–`q4` · 7 of 59 report an effect size · 55 claims rest on one study
+> **Evidence** · 59 claims (38 for, 20 mixed, 1 against) · 59 studies (13 causal, 11 qualitative, 11 theoretical, 10 review, 9 quant-synthesis, 3 associational, 2 design), `q1`–`q4` · 7 of 59 report an effect size · 54 claims rest on one study
 
 ## Conditional relationship
 
@@ -157,7 +157,7 @@ These rows are proposals, untested as diagnostics. A question that probes unders
 
 - [Active learning improves exam performance](../claims/active-learning-improves-exam-performance.md) [+S]: undergraduate STEM courses; across 158 studies, exam and concept-inventory scores were 0.47 SD higher under active learning than traditional lecturing, largest in classes of 50 or fewer; in 15 studies only high-intensity active learning narrowed gaps for underrepresented and low-income students. Its table counts 5 distinct studies. It shows that changing what learners do in class changes exam results; it does not isolate the teacher's mediating moves. Qualified by [Most active learning conditions in college science courses contain some lecture, and most with a main class session spend at least 20% of it on lecture](../claims/active-learning-courses-retain-lecture-component.md) [~M]: 79.5% of 88 active-learning conditions in a systematic review kept lecture, so "mediator" in practice usually includes some presenting.
 - [Teacher Guided Inquiry Outperforms Student Led](../claims/teacher-guided-inquiry-outperforms-student-led.md) [+S]: in a meta-analysis of 37 studies of inquiry-based school science, studies with teacher-led activities had mean effects about .40 larger than studies with student-led ones (a between-study contrast); a synthesis of 138 studies found a positive trend for inquiry over more passive instruction. It supports the teacher as active guide inside learner work, not a teacher who steps back.
-- [Contingent scaffolding improves learning more than fixed or absent support.](../claims/contingent-scaffolding-improves-learning.md) [+S]: mostly one-to-one tutoring (fourth and fifth graders on long division, eighth graders on the circulatory system); a meta-analysis of dynamic assessment ranked explicit strategy training above scaffolding. Its table counts 20 distinct studies. It supports the questioning-and-help part of mediation; generalizing it to whole classes is not shown.
+- [Contingent scaffolding improves learning more than fixed or absent support.](../claims/contingent-scaffolding-improves-learning.md) [+M]: mostly one-to-one tutoring (fourth and fifth graders on long division, eighth graders on the circulatory system); a meta-analysis of dynamic assessment ranked explicit strategy training above scaffolding. Its table counts 20 distinct studies. It supports the questioning-and-help part of mediation; generalizing it to whole classes is not shown.
 
 **Limiting claims:**
 

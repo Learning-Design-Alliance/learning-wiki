@@ -23,7 +23,7 @@ sources:
 # Average heart rate rose about 1.5 bpm during active learning sessions, then returned immediately to a level similar to or lower than before, in one single-group pre-post study with no comparison group
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q3`
+> **Evidence** · 1 study · causal `r1` · `q1`
 > **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

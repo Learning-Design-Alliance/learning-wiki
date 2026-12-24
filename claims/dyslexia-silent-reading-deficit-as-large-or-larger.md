@@ -24,7 +24,7 @@ sources:
 # For children and adolescents with dyslexia, the silent reading deficit is as large as or larger than the oral reading deficit
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r2` · `q3`
+> **Evidence** · 1 study · associational `r2` · `q2`
 > **Currency** · newest study 2022 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

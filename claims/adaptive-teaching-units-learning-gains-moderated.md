@@ -23,7 +23,7 @@ sources:
 # Students' knowledge scores rose from pretest to posttest across technology-supported adaptive teaching units, more so with low prior knowledge and high implementation fidelity
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · theoretical `r3` · `q2`
+> **Evidence** · 1 study · theoretical `r3` · `q1`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

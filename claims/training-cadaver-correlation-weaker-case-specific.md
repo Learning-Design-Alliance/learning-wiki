@@ -23,7 +23,7 @@ sources:
 # Training scores tracked later cadaver performance very strongly for residents who trained on generic models, but not significantly for those on case-specific models
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q4` · `i3` large
+> **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

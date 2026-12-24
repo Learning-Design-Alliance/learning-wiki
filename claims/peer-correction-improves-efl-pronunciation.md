@@ -23,7 +23,7 @@ sources:
 # EFL learners who corrected each other's pronunciation in pairs improved over a semester of narrative tasks and ended ahead of teacher-corrected learners
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q2`
+> **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

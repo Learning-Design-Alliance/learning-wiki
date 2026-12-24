@@ -13,7 +13,7 @@ generated:
 # Practice Testing
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 85 claims (41 for, 39 mixed, 5 against) · 58 studies (33 causal, 9 review, 6 quant-synthesis, 5 associational, 2 qualitative, 2 theoretical, 1 design), `q1`–`q4` · 21 of 58 report an effect size · 80 claims rest on one study
+> **Evidence** · 84 claims (40 for, 39 mixed, 5 against) · 57 studies (33 causal, 9 review, 6 quant-synthesis, 5 associational, 2 theoretical, 1 qualitative, 1 design), `q1`–`q4` · 22 of 57 report an effect size · 79 claims rest on one study
 
 ## Description
 Practice testing (retrieval practice) asks learners to recall or apply information from memory — via low- or no-stakes quizzes, flashcards, free recall, or problem-solving — before or instead of restudying. The act of successful retrieval itself strengthens memory and reveals gaps, making testing a learning event rather than merely an assessment event.

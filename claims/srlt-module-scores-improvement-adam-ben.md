@@ -24,7 +24,7 @@ sources:
 # Two science teachers' online modules scored slightly higher for supporting self-regulated learning after a year of mentoring (Adam from three to five or six points out of ten, Ben from five to six)
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · qualitative `r3` · `q2`
+> **Evidence** · 1 study · qualitative `r3` · `q1`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person · recheck by 2028: local conditions change quickly
 
 ## Subclaims

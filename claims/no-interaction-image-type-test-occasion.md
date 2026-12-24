@@ -24,7 +24,7 @@ sources:
 # Pre-test to post-test gains in learning preposition senses did not differ significantly between planar still-image and animated stereo-image glosses
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q2`
+> **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2012 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

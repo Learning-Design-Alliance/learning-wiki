@@ -23,7 +23,7 @@ sources:
 # Kindergarten students taught English vocabulary through authentic childhood games scored significantly higher on the post-test than students taught through traditional methods
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q3`
+> **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

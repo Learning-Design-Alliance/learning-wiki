@@ -12,7 +12,7 @@ generated:
 # Three-level analytical framework for analyzing SRL-promoting recommender systems
 
 > **Research Method** · [All research methods](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 review), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 review), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The article develops a three-tiered analytical framework that considers challenges in three areas: data and experiments, user experience/interface design, and technical factors. It uses this framework to systematically examine foundational recommendation methods, their integration into comprehensive systems, and the experimental validation of their effectiveness for supporting SRL in online environments.

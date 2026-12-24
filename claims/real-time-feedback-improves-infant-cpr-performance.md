@@ -23,7 +23,7 @@ sources:
 # EMS providers' infant manikin CPR scores were higher after six months of access to manikins with real-time feedback (55.1% to 86.5%), a larger gain than for adult CPR, in a before-after study with no control group
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q2`
+> **Evidence** · 1 study · causal `r1` · `q1`
 > **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

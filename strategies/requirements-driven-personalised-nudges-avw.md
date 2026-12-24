@@ -17,7 +17,7 @@ sources:
 # Derive requirements for personalised nudges from empirical studies of learner engagement
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 associational), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 associational), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 The authors distilled four requirements from Studies 1 and 2 to guide the extension of AVW-Space with nudges: add intelligent support encouraging students to write comments while watching; make specifying aspects mandatory and encourage a diverse range of reflective aspects; include comment frequency and micro-scaffold use in the learner profile for personalisation; and add interaction means such as indicating areas of videos with interesting points and showing example comments. As printed: "Requirement 1: Further enhance AVW-Space with intelligent support to promote Active/Constructive engagement by encouraging students to write comments while watching videos." This empirically-driven strategy links observed engagement deficits directly to nudge design targets.

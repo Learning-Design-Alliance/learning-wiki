@@ -23,7 +23,7 @@ sources:
 # Thirty-one nursing specialists rated a humanized childbirth simulation scenario adequate, with agreement above 80% on every criterion; it was not tested with undergraduate students
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r2` · `q3`
+> **Evidence** · 1 study · design `r2` · `q1`
 > **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

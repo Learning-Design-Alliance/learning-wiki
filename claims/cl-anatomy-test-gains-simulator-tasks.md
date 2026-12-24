@@ -39,7 +39,7 @@ sources:
 # Medical students' shoulder anatomy scores rose after simulator tasks, but the overall gains were not significant, and correct answers rose significantly only in the 3D-printed simulator group
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (3 entries) · causal `r2` · `q3`
+> **Evidence** · 1 study (3 entries) · causal `r2` · `q1`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

@@ -13,7 +13,7 @@ generated:
 # Three-tier classification of HCRI competencies: core, generic and specific
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 associational), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 associational), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 A competency-classification framework developed by Massaroli and colleagues for organizing healthcare-related infection prevention and control competencies for generalist and specialist nurses.
@@ -24,7 +24,7 @@ A competency-classification framework developed by Massaroli and colleagues for 
 - **Consensual list of 35 named and described HCRI competencies for generalist and specialist nurses (Tables 1-3)**: The study's central artifact is a list of competencies with name and description, organized in three tables: 4 core competencies (Table 1), 14 generic competencies for the generalist nurse (Table 2) and 17 specific competencies for the specialist nurse (Table 3), each with its coefficient of variation. The article reports that "the competences were organized in 4 core, 14 generic and 17 specific, with name and description of each competency". Descriptions detail what each competency involves, e.g. hand hygiene "involves the knowledge about microorganisms of the hands, contaminating microorganisms, understanding the importance of HH, mastering the techniques". (Massaroli Aline et al. (2019))
 
 ### Claims
-- [A four-round Delphi panel in Brazil agreed on infection prevention and control competencies for nurses: 4 core, 14 generic ones for every generalist nurse at graduation and 17 specific ones for infection-control specialists](../claims/delphi-consent-hcri-competencies-brazil.md) [+M]
+- [A four-round Delphi panel in Brazil agreed on infection prevention and control competencies for nurses: 4 core, 14 generic ones for every generalist nurse at graduation and 17 specific ones for infection-control specialists](../claims/delphi-consent-hcri-competencies-brazil.md) [+W]
 
 ## Related Products and Programmes
 

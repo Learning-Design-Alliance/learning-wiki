@@ -24,7 +24,7 @@ sources:
 # Role-play scores for history-taking and physical examination did not track next-day patient-encounter scores when the complaint was the same (13 students), though communication scores did
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q2` · `i1` small
+> **Evidence** · 1 study · associational `r2` · `q2`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2024**: tool and model accuracy changes quickly
 
 ## Subclaims

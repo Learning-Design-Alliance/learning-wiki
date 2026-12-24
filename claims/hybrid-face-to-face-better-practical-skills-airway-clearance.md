@@ -23,7 +23,7 @@ sources:
 # Face-to-face students scored substantially higher than remote students on practical skills in a hybrid chest physiotherapy seminar
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q2` · `i3` large
+> **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

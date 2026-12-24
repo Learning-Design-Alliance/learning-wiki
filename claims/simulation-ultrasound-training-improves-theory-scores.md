@@ -23,7 +23,7 @@ sources:
 # Final-year medical students' theoretical exam scores rose from 7.9 ± 2.2 to 17.1 ± 1.6 after simulation-based ultrasound training, in one uncontrolled pre-post study
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q2`
+> **Evidence** · 1 study · causal `r1` · `q1`
 > **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

@@ -25,7 +25,7 @@ sources:
 # Direct Instruction
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 58 claims (31 for, 23 mixed, 4 against) · 60 studies (27 causal, 14 quant-synthesis, 12 review, 5 theoretical, 1 associational, 1 qualitative), `q1`–`q4` · 16 of 60 report an effect size · 51 claims rest on one study
+> **Evidence** · 58 claims (30 for, 24 mixed, 4 against) · 60 studies (27 causal, 14 quant-synthesis, 12 review, 5 theoretical, 1 associational, 1 qualitative), `q1`–`q4` · 16 of 60 report an effect size · 51 claims rest on one study
 
 ## Description and scope
 

@@ -40,7 +40,7 @@ The article proposes a positive-design model for building chatbots in mobile lea
 - Digital well-being
 
 ### Claims
-- [Positive Design Chatbot Increased Referencing Knowledge](../claims/positive-design-chatbot-increased-referencing-knowledge.md) [+M]
+- [Positive Design Chatbot Increased Referencing Knowledge](../claims/positive-design-chatbot-increased-referencing-knowledge.md) [+W]
 
 ## Related Designs
 - 

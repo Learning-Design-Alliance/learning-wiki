@@ -32,7 +32,7 @@ sources:
 # Thirty low-scoring Malaysian secondary students all passed their level and scored higher on an English placement test after a four-week intensive programme, in one group with no comparison
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
+> **Evidence** · 1 study (2 entries) · causal `r1` · `q1`
 > **Currency** · newest study 2012 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2015**: local conditions change quickly
 
 ## Subclaims

@@ -24,7 +24,7 @@ sources:
 # In one observed lower secondary class, students tended to treat AI outputs as reliable authority, though some used them as a tool for inquiry
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · qualitative `r2` · `q2`
+> **Evidence** · 1 study · qualitative `r2` · `q1`
 > **Currency** · newest study 2026 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

@@ -23,7 +23,7 @@ sources:
 # In maritime simulator training, instructors moved between in-role corrections and out-of-role explanations, which the authors conclude is important to its pedagogical value
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · qualitative `r2` · `q2`
+> **Evidence** · 1 study · qualitative `r2` · `q1`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

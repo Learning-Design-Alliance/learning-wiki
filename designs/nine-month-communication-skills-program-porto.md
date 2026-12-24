@@ -17,7 +17,7 @@ sources:
 # Nine-month structured communication skills program for healthcare professionals (cognitive, modeling and role-playing components)
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 A postgraduate program taught in 2008 and 2009 with identical content, faculty, structure and sequence, targeting basic communication skills in its first three months. Classes met twice weekly for five hours and combined "theoretical presentations of the materials, role-modeling through video viewing and discussion, and role-playing in small groups of peers (six or seven students), with feedback by both peers and faculty". Role-playing represented "about 67 percent of the course load" and used scripts based on real faculty and student cases.
@@ -38,7 +38,7 @@ A postgraduate program taught in 2008 and 2009 with identical content, faculty, 
 
 ### Claims
 - [Program Outcomes Replicate Across Two Cohorts](../claims/program-outcomes-replicate-across-two-cohorts.md) [+M]
-- [Faculty Rated Sp Communication Skills Increase Both Cohorts](../claims/faculty-rated-sp-communication-skills-increase-both-cohorts.md) [+M]
+- [Faculty Rated Sp Communication Skills Increase Both Cohorts](../claims/faculty-rated-sp-communication-skills-increase-both-cohorts.md) [+W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

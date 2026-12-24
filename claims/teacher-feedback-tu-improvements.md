@@ -23,7 +23,7 @@ sources:
 # Teachers' feedback from piloting a high school AI curriculum led its designers to lengthen the teaching units by about 50 percent and add two levels of student guidance
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r2` · `q2`
+> **Evidence** · 1 study · design `r2` · `q1`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

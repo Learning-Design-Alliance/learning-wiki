@@ -24,7 +24,7 @@ sources:
 # Real-world simulated-assessment scores for scrub nurses in revision TKA rose from 11.3% to 83.5% correct after an iVR curriculum in a single-group pre-post study with no comparison group
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q3`
+> **Evidence** · 1 study · causal `r1` · `q1`
 > **Currency** · newest study 2021 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

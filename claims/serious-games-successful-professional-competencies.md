@@ -23,7 +23,7 @@ sources:
 # Most studies in a systematic review of serious games for professional competencies reported success: 21 of 25 for cognitive skills, 30 of 36 for knowledge and 4 of 4 for motor skills
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · review `r2` · `q2`
+> **Evidence** · 1 study · review `r2` · `q3`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

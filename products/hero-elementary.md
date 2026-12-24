@@ -13,7 +13,7 @@ generated:
 # Hero Elementary
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 8 claims (4 for, 1 mixed, 3 against) · 3 studies (2 causal, 1 qualitative), `q2` · 0 of 3 report an effect size · 8 claims rest on one study
+> **Evidence** · 8 claims (4 for, 1 mixed, 3 against) · 3 studies (2 causal, 1 qualitative), `q1`–`q2` · 0 of 3 report an effect size · 8 claims rest on one study
 
 ## Description
 Hero Elementary is a multiplatform K–2 science and literacy curriculum programme offering themed activity playlists for use in formal and informal learning settings.

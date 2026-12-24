@@ -17,7 +17,7 @@ sources:
 # Three-phase educational trip procedure: preliminary preparation, site visit with observation, follow-up evaluation
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article details an implementable field-trip recipe: before the trip the teacher obtains factual background and skills and gives pupils an outline and purpose; during the trip teacher and pupils visit study sites such as illegal dump sites, an erosion site, and Old Oyo National Park, with each pupil writing down observations and asking questions of the teacher or community members; afterwards pupils present and discuss observations and the teacher evaluates by questioning.

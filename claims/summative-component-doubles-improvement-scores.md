@@ -23,7 +23,7 @@ sources:
 # A student cohort whose online formative cases came with mandatory graded mini-tests improved about twice as much as the previous year's voluntary-use cohort (38.5% vs 19%)
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q3`
+> **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

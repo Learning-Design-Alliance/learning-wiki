@@ -23,7 +23,7 @@ sources:
 # Effort that students report while working on a task is a significant positive predictor of test achievement across three learning tasks
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r2` · `q3`
+> **Evidence** · 1 study · associational `r2` · `q2`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

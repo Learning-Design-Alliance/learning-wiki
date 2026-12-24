@@ -23,7 +23,7 @@ sources:
 # In a small rating study, 96.9% of 32 STEM instructors judged a video, assessment and remediation workflow more effective for learning than instructional videos alone
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r2` · `q2`
+> **Evidence** · 1 study · design `r2` · `q1`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

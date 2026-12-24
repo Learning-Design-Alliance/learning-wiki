@@ -17,7 +17,7 @@ sources:
 # Deploy the demonstration as a Predict–Observe–Explain sequence in which students commit to predictions before confronting the counterintuitive impedance surge
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 2 studies (1 review, 1 theoretical), `q2` · 0 of 2 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 2 studies (1 review, 1 theoretical), `q1`–`q2` · 0 of 2 report an effect size · 2 claims rest on one study
 
 ## Description
 The article recommends integrating the demonstration into lecture via a Predict–Observe–Explain (POE) sequence, since passive observation is often ineffective. Before the measurement, the instructor prompts students to predict the relative AC impedance of both materials compared to their DC baseline, "requiring them to commit to a choice via live polling or immediate written notes". The subsequent measurement confronts them with a counterintuitive result that induces a cognitive conflict, which is then resolved by introducing skin depth as a permeability-dependent length scale.

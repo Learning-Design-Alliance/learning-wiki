@@ -17,7 +17,7 @@ sources:
 # Configure ChatGPT prompts to act as a teacher who guides students toward correct answers without revealing them
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (2 for, 1 mixed) · 2 studies (1 causal, 1 design), `q2` · 1 of 2 report an effect size · 3 claims rest on one study
+> **Evidence** · 3 claims (2 for, 1 mixed) · 2 studies (1 causal, 1 design), `q1`–`q2` · 1 of 2 report an effect size · 3 claims rest on one study
 
 ## Description
 In this study, feedback prompts instructed ChatGPT to compare the student's answer with the correct answer and, for incorrect or incomplete responses, guide students toward the correct answer without providing information about it, telling students to proceed once their answer was considered correct. The article stresses that "ChatGPT was not used to provide information but rather as a tool to guide students towards discovering information", positioning the model as a virtual group partner that fosters discussion of missing points.

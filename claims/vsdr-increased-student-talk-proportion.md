@@ -23,7 +23,7 @@ sources:
 # Students' share of words in whole-class talk was higher after VSDR in both dose groups, although high-dose students spoke fewer words in total
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q2`
+> **Evidence** · 1 study · causal `r1` · `q1`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

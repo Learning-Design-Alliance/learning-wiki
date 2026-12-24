@@ -23,7 +23,7 @@ sources:
 # A causal model of an assessment can estimate how likely a hint or a skill level is to be necessary or sufficient for solving a task, though its estimates are not yet validated
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · theoretical `r3` · `q2`
+> **Evidence** · 1 study · theoretical `r3` · `q1`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

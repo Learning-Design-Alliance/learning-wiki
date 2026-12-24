@@ -23,7 +23,7 @@ sources:
 # Fourth graders taught with the regular curriculum gained in intratextual and nontextual comprehension over 11 weeks, but not significantly in intertextual comprehension
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q3`
+> **Evidence** · 1 study · causal `r1` · `q1`
 > **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

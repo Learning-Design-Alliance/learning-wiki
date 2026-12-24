@@ -17,7 +17,7 @@ sources:
 # Extend meta-analytic research on flipped learning to attitudinal, motivational, and self-efficacy outcomes and to non-Turkish samples
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (3 for, 1 mixed) · 1 study (1 quant-synthesis), `q3` · 0 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · 4 claims (3 for, 1 mixed) · 1 study (1 quant-synthesis), `q3` · 1 of 1 report an effect size · 4 claims rest on one study
 
 ## Description
 The authors' concluding recommendations call for broadening the outcome variables and populations of flipped learning synthesis research. They note this study "examines the effect of flipped learning on only academic achievement" and recommend that "The effects of flipped learning on factors such as attitude, self-efficacy, and motivation can also be analyzed through meta-analysis in future studies". They further suggest repeating the meta-analysis after sample diversity increases and comparing Turkish results with studies outside Turkey.

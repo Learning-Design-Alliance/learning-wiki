@@ -23,7 +23,7 @@ sources:
 # Lowest-tertile students in an interactive, ideas-first physics section had 4.2 times the odds of a large concept gain of students in a standard-lecture section
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q2` · `i3` large
+> **Evidence** · 1 study · causal `r2` · `q2` · `i2` medium
 > **Currency** · newest study 2012 · not yet checked against its sources · not reviewed by a person
 > **Design limits** · D. J. Webb 2012: the intervention came bundled with another change (read from the study by two models, 2026-11-17)
 

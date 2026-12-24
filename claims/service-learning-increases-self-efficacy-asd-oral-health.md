@@ -23,7 +23,7 @@ sources:
 # Service learning participation is associated with increased self-efficacy for ASD-specific oral health tasks
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r1` · `q2`
+> **Evidence** · 1 study · associational `r1` · `q1`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

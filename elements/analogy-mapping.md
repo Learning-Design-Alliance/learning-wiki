@@ -13,7 +13,7 @@ generated:
 # Analogy Mapping
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 11 claims (7 for, 3 mixed, 1 against) · 5 studies (3 causal, 1 qualitative, 1 theoretical), `q2`–`q3` · 0 of 5 report an effect size · 11 claims rest on one study
+> **Evidence** · 11 claims (7 for, 3 mixed, 1 against) · 5 studies (3 causal, 1 qualitative, 1 theoretical), `q1`–`q3` · 0 of 5 report an effect size · 11 claims rest on one study
 
 ## Description
 
@@ -34,7 +34,7 @@ In the patterns that use it, the element sits after the analog has been presente
 
 #### Constraints
 
-- Telling learners to make the analogy does not guarantee they can. In a recitation-class study, [only 35% solved the isomorphic friction problem](../claims/explicit-analogy-instruction-insufficient-friction.md) [-M] even when explicitly asked to use a worked tension problem. Scaffold the mapping (provide a partial table, ask for specific pairs) rather than only instructing it. The scaffolding is a proposal; no claim here tests it.
+- Telling learners to make the analogy does not guarantee they can. In a recitation-class study, [only 35% solved the isomorphic friction problem](../claims/explicit-analogy-instruction-insufficient-friction.md) [-W] even when explicitly asked to use a worked tension problem. Scaffold the mapping (provide a partial table, ask for specific pairs) rather than only instructing it. The scaffolding is a proposal; no claim here tests it.
 - A theoretical review reports that [isomorphism has a greater impact on mapping than on access, whereas semantic similarity has relatively greater impact on access than on mapping](../claims/semantic-similarity-greater-impact-on-access-than-mapping.md) [~M]. That comparison is between access and mapping. It does not show how structure and surface resemblance compare within mapping. As a proposal, check the structural fit of a candidate analog in the reference mapping before using it; no claim here tests this.
 - Informal observation reported in a theory paper suggests that, on semantically empty analogies, people [re-represent the analogs and test correspondences serially](../claims/humans-re-represent-unnatural-analogies-serially.md) [~M]. The claim does not address how long mapping takes. As a proposal, structure the mapping task so learners can work through correspondences one at a time, and pilot the timing for your own analog and target.
 - Getting the analog to mind is a separate problem from mapping it. In a cited retrieval study, [same-domain analogs were retrieved far more readily](../claims/domain-similar-analogs-retrieved-more-readily.md) [~M], yet generating the solution once the analog was cued was equally high for same- and different-domain analogs. Because the analog is supplied, mapping is the step to design for, not retrieval.
@@ -67,7 +67,7 @@ In the patterns that use it, the element sits after the analog has been presente
 - [Joint interpretation plus correspondence and similarity](../claims/joint-corr-higher-similarity.md) [+M]: these participants rated the two scenarios as more similar than noncomparing participants did.
 - [Deeper differences](../claims/joint-corr-deeper-differences.md) [+M]: the same condition listed differences more causally relevant to the common structure than control did.
 - [Schema-term use](../claims/comparison-schema-term-use.md) [+M]: comparison conditions used more of the key schema terms in their scenario descriptions.
-- [Explicit instruction is not enough](../claims/explicit-analogy-instruction-insufficient-friction.md) [-M]: only 35% solved the isomorphic problem even when told to make the analogy.
+- [Explicit instruction is not enough](../claims/explicit-analogy-instruction-insufficient-friction.md) [-W]: only 35% solved the isomorphic problem even when told to make the analogy.
 - [Structural audit by students](../claims/students-audit-genai-analogy-structural-correspondence.md) [+M]: students judged analogies by structural correspondence and flagged specific mapping breakdowns.
 - [Isomorphism and mapping versus access](../claims/semantic-similarity-greater-impact-on-access-than-mapping.md) [~M]: isomorphism has a greater impact on mapping than on access, while semantic similarity has relatively greater impact on access than on mapping.
 - [Serial correspondence testing](../claims/humans-re-represent-unnatural-analogies-serially.md) [~M]: people may re-represent semantically empty analogies and test correspondences serially.

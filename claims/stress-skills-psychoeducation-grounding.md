@@ -23,7 +23,7 @@ sources:
 # Undergraduates in wellness courses reported learning stress management techniques, and several said that understanding how stress works in the brain and nervous system changed how they saw anxiety
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · qualitative `r3` · `q2`
+> **Evidence** · 1 study · qualitative `r3` · `q1`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

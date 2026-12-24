@@ -31,7 +31,7 @@ sources:
 # Secondary students scored higher on marine ecology knowledge after computer simulations than after hands-on experiments, slightly in a 90-minute school session and much more in a 180-minute student-laboratory session on a more complex topic
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r2` · `q3` · `i1`–`i3`
+> **Evidence** · 1 study (2 entries) · causal `r2` · `q3` · `i0`–`i3`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

@@ -23,7 +23,7 @@ sources:
 # Perception activities helped undergraduates learn chemistry only when combined with understanding activities; without them, they lowered scores below the control condition
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r?` · `q3`
+> **Evidence** · 1 study · causal `r?` · `q3` · `i2` medium
 > **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

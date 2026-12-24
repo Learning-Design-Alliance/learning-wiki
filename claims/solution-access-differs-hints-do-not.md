@@ -31,7 +31,7 @@ sources:
 # Low-performing students access solutions more often than higher-performing students, while hint access does not differ across quartiles
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · associational `r1`–`r2` · `q3` · `i2` medium
+> **Evidence** · 1 study (2 entries) · associational `r1`–`r2` · `q2` · `i1` small
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

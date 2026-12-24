@@ -24,7 +24,7 @@ sources:
 # On one 40-item test, a regression-based method flagged three unfair items, supported by expert judgment, that a negative item-total correlation rule would have missed
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r2` · `q2`
+> **Evidence** · 1 study · design `r2` · `q1`
 > **Currency** · newest study 2012 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2015**: tool and model accuracy changes quickly
 
 ## Subclaims

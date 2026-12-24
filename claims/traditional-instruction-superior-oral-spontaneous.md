@@ -23,7 +23,7 @@ sources:
 # Students taught the English passive voice with standard rules scored higher on a timed oral test than students taught with cognitive grammar explanations
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q2`
+> **Evidence** · 1 study · causal `r1` · `q2` · `i3` large
 > **Currency** · newest study 2013 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

@@ -31,7 +31,7 @@ sources:
 # First-year nursing students in class groups trained on a teacher-made IV injection model improved as much as those trained on a commercial model, with no significant difference in post-practice scores
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
+> **Evidence** · 1 study (2 entries) · causal `r2` · `q2`
 > **Currency** · newest study 2012 · not yet checked against its sources · not reviewed by a person
 > **Design limits** · Tran Trung Q 2012: groups were assigned but students were analysed as independent · Tran Trung Q 2012 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-11-10)
 

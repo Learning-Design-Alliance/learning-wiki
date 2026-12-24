@@ -13,7 +13,7 @@ generated:
 # Adapted System Usability Scale (SUS)
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 4 claims (4 for) · 4 studies (2 design, 1 causal, 1 qualitative), `q2`–`q3` · 0 of 4 report an effect size · 4 claims rest on one study
+> **Evidence** · 4 claims (4 for) · 4 studies (2 design, 1 causal, 1 qualitative), `q1`–`q3` · 0 of 4 report an effect size · 4 claims rest on one study
 
 ## Description
 A ten-item, five-point Likert self-report instrument adapted from Brooke's System Usability Scale to measure users' perceived usability of an interactive learning environment.

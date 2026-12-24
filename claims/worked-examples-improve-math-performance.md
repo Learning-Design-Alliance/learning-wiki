@@ -32,7 +32,7 @@ newest_evidence: 2016
 # Studying worked examples improves novices' algebra performance on problems with the same structure as the examples
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 2 studies · 2 causal `r?` · `q2`–`q3`
+> **Evidence** · 2 studies · 2 causal `r?` · `q3`
 > **Currency** · newest study 2016 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
 <!-- title before 2026-10-15: Worked examples improve mathematics performance, especially for novices. -->
 

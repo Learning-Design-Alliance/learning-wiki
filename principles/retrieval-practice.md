@@ -23,7 +23,7 @@ sources:
 # Retrieval Practice
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 176 claims (84 for, 82 mixed, 10 against) · 95 studies (53 causal, 17 review, 10 quant-synthesis, 6 associational, 6 theoretical, 3 qualitative), `q1`–`q4` · 32 of 95 report an effect size · 167 claims rest on one study
+> **Evidence** · 175 claims (83 for, 82 mixed, 10 against) · 94 studies (53 causal, 17 review, 10 quant-synthesis, 6 associational, 6 theoretical, 2 qualitative), `q1`–`q4` · 35 of 94 report an effect size · 166 claims rest on one study
 
 ## Conditional relationship
 

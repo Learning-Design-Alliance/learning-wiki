@@ -13,7 +13,7 @@ generated:
 # eCREST (electronic Clinical Reasoning Educational Simulation Tool)
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 3 claims (3 for) · 2 studies (1 causal, 1 associational), `q2`–`q3` · 0 of 2 report an effect size · 3 claims rest on one study
+> **Evidence** · 3 claims (3 for) · 2 studies (1 causal, 1 associational), `q2` · 0 of 2 report an effect size · 3 claims rest on one study
 
 ## Description
 eCREST is an online patient-simulation software tool developed by its authors for clinical-reasoning training in medical and physician-assistant education.

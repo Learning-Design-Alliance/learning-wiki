@@ -13,7 +13,7 @@ generated:
 # Clinical Simulation Learning Leadership and Teamwork Scale (CSL-LTS)
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 4 claims (4 for) · 1 study (1 design), `q3` · 0 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · 4 claims (4 for) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 4 claims rest on one study
 
 ## Description
 The CSL-LTS is an 18-item self-report scale developed by González-Moret et al. to assess nursing students' teamwork and leadership competencies and their transfer from clinical simulation to clinical practice.

@@ -23,7 +23,7 @@ sources:
 # Late-career teachers prefer socially embedded and collaborative learning opportunities such as mentoring, dialogue and reflective practice
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · quant-synthesis `r?` · `q2`
+> **Evidence** · 1 study · review `r?` · `q3`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

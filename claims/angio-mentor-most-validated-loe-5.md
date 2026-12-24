@@ -24,7 +24,7 @@ sources:
 # ANGIO Mentor was the most highly validated and effective vascular simulator and the only simulator to achieve an LoE of 5/5
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · review `r3` · `q2`
+> **Evidence** · 1 study · review `r3` · `q3`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2025**: tool and model accuracy changes quickly
 
 ## Subclaims

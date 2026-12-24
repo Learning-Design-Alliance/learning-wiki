@@ -24,7 +24,7 @@ sources:
 # Classroom observations in an affluent district found most teachers did not use deeper-learning strategies, with students passively listening to lectures
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · qualitative `r2` · `q2`
+> **Evidence** · 1 study · qualitative `r2` · `q1`
 > **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2020**: local conditions change quickly
 
 ## Subclaims

@@ -19,7 +19,7 @@ sources:
 # Mangomon
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 5 claims (4 for, 1 against) · 2 studies (1 causal, 1 quant-synthesis), `q2` · 1 of 2 report an effect size · 5 claims rest on one study
+> **Evidence** · 4 claims (3 for, 1 against) · 2 studies (1 causal, 1 quant-synthesis), `q1`–`q2` · 1 of 2 report an effect size · 4 claims rest on one study
 
 ## Description
 Mangomon is a CEFR-based role-playing gamification mobile application developed by a Thai software company with Thammasat University's Language Institute for out-of-class business English vocabulary learning.

@@ -17,7 +17,7 @@ sources:
 # Introductory patient communication training curriculum for medical physics graduate students
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 An introductory patient communication training curriculum for medical physics graduate students, developed by a medical physicist together with a radiation oncologist, social workers, and two experts in simulated patient interactions. Instruction centered on "a 1.5‐h lecture developed and led by the social workers", and encounters were scored with a rubric "based on the communication rubric developed through the Macy Initiative in Health Communications".
@@ -40,7 +40,7 @@ An introductory patient communication training curriculum for medical physics gr
 
 ### Claims
 - [Confidence Gains Patient Communication Training Medphys](../claims/confidence-gains-patient-communication-training-medphys.md) [+M]
-- [Simulated Patient Competence Scores Increase Postlecture](../claims/simulated-patient-competence-scores-increase-postlecture.md) [+M]
+- [Simulated Patient Competence Scores Increase Postlecture](../claims/simulated-patient-competence-scores-increase-postlecture.md) [+W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

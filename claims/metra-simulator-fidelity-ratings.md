@@ -24,7 +24,7 @@ sources:
 # Experienced helicopter medical crew rate a simulator's enclosed space and radio communication as closer to a real helicopter than its vibration, noise and visuals
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q3`
+> **Evidence** · 1 study · causal `r1` · `q1`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person · recheck by 2028: tool and model accuracy changes quickly
 
 ## Subclaims

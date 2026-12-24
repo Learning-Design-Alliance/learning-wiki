@@ -8,7 +8,7 @@ generated:
   by: "process:wiki-ingest"
   at: 2026-11-01
 evidence_strength: moderate
-newest_evidence: 2008
+newest_evidence: 2011
 sources:
   - id: somayeh-kazemi-tari-2011
     resource: "https://doi.org/10.7575/aiac.alls.v.2n.1p.108"
@@ -24,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2008 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2011 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The explicit correction group outperformed the or-choice group on the posttest (t=2.12, p<0.05; posttest means 12.3 vs 10.1). [→ Somayeh Kazemi Tari 2011](#somayeh-kazemi-tari-2011)

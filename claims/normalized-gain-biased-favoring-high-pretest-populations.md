@@ -41,7 +41,7 @@ sources:
 # Normalized gain g is positively biased in favor of populations with higher pretest scores
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 2 studies (3 entries) · 2 associational `r2` · `q2`–`q3` · `i3` large
+> **Evidence** · 2 studies (3 entries) · 2 associational `r2` · `q2` · `i3` large
 > **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2021**: tool and model accuracy changes quickly
 
 ## Subclaims

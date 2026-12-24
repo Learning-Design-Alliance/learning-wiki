@@ -32,7 +32,7 @@ sources:
 # Students' declared GenAI uses differed across three assessments: Learning and Formatting were most common in a purpose-specific presentation, Learning in an open-use laboratory workbook (83.3%), and Feedback in an open-use take-home quiz (66.7%)
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · qualitative `r?` · `q2`
+> **Evidence** · 1 study (2 entries) · qualitative `r?` · `q1`
 > **Currency** · newest study 2026 · checked against its sources 2026-12-22 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims

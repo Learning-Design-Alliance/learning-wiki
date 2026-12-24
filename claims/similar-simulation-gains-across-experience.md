@@ -23,7 +23,7 @@ sources:
 # Door-to-needle times were about 5 minutes shorter for registrars who had attended team simulation training than for those who had not, among both experienced and inexperienced registrars
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r2` · `q3`
+> **Evidence** · 1 study · associational `r2` · `q2`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

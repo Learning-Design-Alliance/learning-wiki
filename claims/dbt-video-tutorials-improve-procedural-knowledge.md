@@ -23,7 +23,7 @@ sources:
 # Students scored higher on software formatting tasks after demonstration-based video tutorials than before them, both during practice and two weeks later
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
+> **Evidence** · 1 study · causal `r2` · `q1` · `i3` large
 > **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

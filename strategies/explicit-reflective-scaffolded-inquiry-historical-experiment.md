@@ -17,7 +17,7 @@ sources:
 # Explicit and reflective inquiry with progressive scaffolding from structured toward open investigative activities
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 2 studies (1 qualitative, 1 design), `q1`–`q2` · 0 of 2 report an effect size · 3 claims rest on one study
+> **Evidence** · 3 claims (3 for) · 2 studies (1 qualitative, 1 design), `q1` · 0 of 2 report an effect size · 3 claims rest on one study
 
 ## Description
 This implementable instructional strategy underpins the article's TLS: instruction proceeds through explicit and reflective inquiry in which scaffolds fade as competence grows. "Instruction was based on explicit and reflective inquiry involving progressive scaffolding of students from structured towards more open investigative activities." During enactment the teacher used "a gradually fading approach, reducing support as students' competence and independence increased." Worksheets guide questioning, prediction, experimentation, and interpretation, culminating in reflective discussion of the historical case.

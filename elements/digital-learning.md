@@ -13,7 +13,7 @@ generated:
 # Digital Learning
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 93 claims (55 for, 33 mixed, 5 against) · 75 studies (40 causal, 9 review, 8 quant-synthesis, 6 associational, 5 qualitative, 4 theoretical, 3 design), `q1`–`q4` · 12 of 75 report an effect size · 91 claims rest on one study
+> **Evidence** · 93 claims (55 for, 33 mixed, 5 against) · 75 studies (40 causal, 9 review, 8 quant-synthesis, 6 associational, 5 qualitative, 4 theoretical, 3 design), `q1`–`q4` · 11 of 75 report an effect size · 91 claims rest on one study
 
 ## Description
 Digital learning is the element in which instruction, resources, or interaction are mediated through digital tools, platforms, or networks. It is useful when learners need flexible access, interactive media, or non-linear exploration.

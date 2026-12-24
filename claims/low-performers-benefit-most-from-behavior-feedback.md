@@ -31,7 +31,7 @@ sources:
 # Medical students who started with low communication ratings improved after training with specific, behavior-oriented feedback, while higher-rated students did not change, in a small subgroup analysis
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r1` · `q2`–`q3`
+> **Evidence** · 1 study (2 entries) · causal `r1` · `q1`–`q2`
 > **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

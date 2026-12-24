@@ -23,7 +23,7 @@ sources:
 # Girls in an online coding club, most of them with little coding experience, produced 34 comprehensive Scratch public service announcements and dozens of smaller projects
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r3` · `q2`
+> **Evidence** · 1 study · design `r3` · `q1`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

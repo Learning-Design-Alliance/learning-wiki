@@ -23,7 +23,7 @@ sources:
 # EFL students who wanted more control over listening practice still doubted they could learn well or plan their study without a teacher
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q2`
+> **Evidence** · 1 study · causal `r2` · `q1`
 > **Currency** · newest study 2010 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

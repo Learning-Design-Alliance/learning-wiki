@@ -31,7 +31,7 @@ sources:
 # Undergraduates showed better conceptual understanding of probability in an evaluation of the quantum game Particle in a Box, and qualitative evaluations found that Psi and Delta engaged students with basic quantum concepts
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r?` · `q2`
+> **Evidence** · 1 study (2 entries) · causal `r?` · `q1`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

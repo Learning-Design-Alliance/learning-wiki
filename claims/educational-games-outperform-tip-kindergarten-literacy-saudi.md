@@ -23,7 +23,7 @@ sources:
 # Educational computer games produced higher literacy test scores than tutorial instructional programmes among Saudi kindergarten children after eight weeks
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q2`
+> **Evidence** · 1 study · causal `r1` · `q3`
 > **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

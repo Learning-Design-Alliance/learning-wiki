@@ -17,7 +17,7 @@ sources:
 # Defect-Based Scenario Simulation: error-embedded high-fidelity simulation for specialized skills training
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 DBSS is an instructional method that uses simulation technology to create highly realistic, immersive clinical environments in which procedural flaws or latent risks are deliberately embedded. The article defines it as one where "the deliberate embedding of procedural flaws or latent risks within high-fidelity clinical simulations" compels learners to identify, analyze, and resolve problems. It aligns with Kolb's experience–reflection–conceptualization–application cycle and reflective learning theory, moving trainees from passive execution to active thinking. The article notes DBSS currently lacks an independent theoretical framework.
@@ -39,8 +39,8 @@ DBSS is an instructional method that uses simulation technology to create highly
 - critical thinking disposition
 
 ### Claims
-- [Dbss Improves Na Core Skill Scores](../claims/dbss-improves-na-core-skill-scores.md) [+M]
-- [Dbss Reduces Clinical Practice Error Rates](../claims/dbss-reduces-clinical-practice-error-rates.md) [+M]
+- [Dbss Improves Na Core Skill Scores](../claims/dbss-improves-na-core-skill-scores.md) [+W]
+- [Dbss Reduces Clinical Practice Error Rates](../claims/dbss-reduces-clinical-practice-error-rates.md) [+W]
 
 ## Patterns Used
 - [Error-Embedded Simulation (Room of Horrors)](../patterns/error-embedded-simulation.md): Runs its core sequence as a realistic high-fidelity clinical scenario with deliberately embedded procedural flaws or latent risks that nurse anesthetists must detect, analyze, and resolve, then consolidate through reflection, adapted to specialized anesthesia nursing training

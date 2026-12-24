@@ -23,7 +23,7 @@ sources:
 # Organisers of a simulated-outbreak exercise report that dynamical epidemiologists practised empirical skills and classical epidemiologists learned systems thinking
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r1` · `q2`
+> **Evidence** · 1 study · design `r1` · `q1`
 > **Currency** · newest study 2012 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

@@ -17,7 +17,7 @@ sources:
 # ICM periodontology module pattern: self-study preparation followed by small-group case discussion of digitized patient cases with lecturers as mediators
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q1` · 1 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 A lesson-level design combining the inverted classroom with case-based learning: students first acquire declarative knowledge via lectures, slides and self-study on an e-learning platform, then attend two four-hour units in which each student classifies a real digitized patient case (staging and grading), develops a patient-specific treatment concept, and presents and discusses it in small groups. The article states "the inverse principle was synergistically combined with “case-based learning” (CBL) for didactic reasons in this periodontology module", and that "The periodontology module comprised two teaching units of four hours each". Lecturers acted "rather as mediators than as instructors".
@@ -41,7 +41,7 @@ A lesson-level design combining the inverted classroom with case-based learning:
 
 ### Claims
 
-- [Icm Periodontology Module Total Error Rate Reduction](../claims/icm-periodontology-module-total-error-rate-reduction.md) [+M]
+- [Icm Periodontology Module Total Error Rate Reduction](../claims/icm-periodontology-module-total-error-rate-reduction.md) [+W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

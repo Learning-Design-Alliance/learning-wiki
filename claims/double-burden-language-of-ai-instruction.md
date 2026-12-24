@@ -31,7 +31,7 @@ sources:
 # Content taught only in a foreign language produced lower learning outcomes than native-language or bilingual instruction in two studies, which a preprint extends by argument to English-only AI tutors
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · review `r2` · `q3`
+> **Evidence** · 1 study (2 entries) · review `r2` · `q2`–`q3`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

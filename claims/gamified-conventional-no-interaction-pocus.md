@@ -24,7 +24,7 @@ sources:
 # Gamified and conventional point-of-care ultrasound courses did not differ significantly in junior doctors' knowledge or practical skills scores
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium
+> **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2020 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

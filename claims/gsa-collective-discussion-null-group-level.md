@@ -23,7 +23,7 @@ sources:
 # Collective GSA-level immigration discussion frequency is not associated with group-level gains in any empowerment or critical consciousness outcome
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r?` · `q3`
+> **Evidence** · 1 study · associational `r?` · `q2`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

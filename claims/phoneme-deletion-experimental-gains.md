@@ -31,7 +31,7 @@ sources:
 # Phoneme deletion gains occurred in both experimental groups but not the control groups, and pretest L3 phoneme differences between the two experimental groups disappeared at posttest
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r1`–`r2` · `q2`
+> **Evidence** · 1 study (2 entries) · causal `r1`–`r2` · `q3`
 > **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

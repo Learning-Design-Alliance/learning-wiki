@@ -23,7 +23,7 @@ sources:
 # A chemistry teacher said a virtual laboratory let students spend more time thinking and problem-solving by removing the physical steps of practical work
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · qualitative `r2` · `q2`
+> **Evidence** · 1 study · qualitative `r2` · `q1`
 > **Currency** · newest study 2011 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

@@ -23,7 +23,7 @@ sources:
 # At the final (third) test the combined-method group retained significantly fewer operation errors and better tissue-handling scores, but LS-CAT total scores and suturing time no longer differed between groups
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q2`
+> **Evidence** · 1 study · causal `r1` · `q3`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

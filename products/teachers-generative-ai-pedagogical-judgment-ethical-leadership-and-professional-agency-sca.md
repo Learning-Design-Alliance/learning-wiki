@@ -13,7 +13,7 @@ generated:
 # Teachers' Generative AI Pedagogical Judgment, Ethical Leadership, and Professional Agency Scale
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 2 claims (1 for, 1 mixed) · 1 study (1 design), `q3` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (1 for, 1 mixed) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 A 30-item Likert-scale assessment developed by Aldighrir Wafa Mohammed to measure K–12 teachers' pedagogical judgment, ethical leadership, and professional agency in responsible generative-AI use.

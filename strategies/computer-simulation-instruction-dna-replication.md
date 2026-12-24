@@ -17,7 +17,7 @@ sources:
 # Use computer simulation-based instruction to teach complex biology concepts such as DNA replication and transcription
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 2 studies (1 causal, 1 qualitative), `q2` · 0 of 2 report an effect size · 2 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 qualitative), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The article recommends Computer Simulation Instruction strategy as a tool to make difficult biology concepts easier and more concrete for learners. It states it is "pertinent to provide tools that can make teaching and learning difficult biology conce pts such as genetics easier and concrete", and implemented this by teaching undergraduate education students DNA replication and transcription concepts with computer simulations instead of blackboard lecture. The strategy was evaluated against a lecture-method control with pre- and post-tests and a semi-structured interview.

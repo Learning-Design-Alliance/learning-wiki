@@ -24,7 +24,7 @@ sources:
 # In a small pilot of an inquiry science workshop, students' interest, self-efficacy and belonging became more closely related over time
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r1` · `q2`
+> **Evidence** · 1 study · associational `r1` · `q1`
 > **Currency** · newest study 2026 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

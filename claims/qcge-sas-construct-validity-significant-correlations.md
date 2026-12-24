@@ -23,7 +23,7 @@ sources:
 # Construct validity of the QCGE-SAS is supported by significant correlations between its subscales and pre-validated related scales
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r2` · `q3`
+> **Evidence** · 1 study · associational `r2` · `q2`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

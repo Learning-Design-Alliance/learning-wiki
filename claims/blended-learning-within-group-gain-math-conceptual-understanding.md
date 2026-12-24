@@ -23,7 +23,7 @@ sources:
 # Pre-to-post gains in mathematics conceptual understanding were larger in a blended learning class (14.3 points) than in a conventionally taught class (8.2 points)
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q2` · `i3` large
+> **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

@@ -24,7 +24,7 @@ sources:
 # Secondary classes taught climate change with AI-assisted inquiry gained more in decision-making scores than classes taught by inquiry without AI or by traditional instruction
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r?` · `q2`
+> **Evidence** · 1 study · causal `r?` · `q2` · `i2` medium
 > **Currency** · newest study 2026 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

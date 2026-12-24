@@ -23,7 +23,7 @@ sources:
 # Students rate instructor-generated videos as more valuable preclass assignments than other reading or textbook reading
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium
+> **Evidence** · 1 study · causal `r2` · `q1` · `i2` medium
 > **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

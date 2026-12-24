@@ -23,7 +23,7 @@ sources:
 # Former students recalled group processing as more important to their learning at the end of an enquiry-based seminar than at its start
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r1` · `q2`
+> **Evidence** · 1 study · associational `r1` · `q1`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

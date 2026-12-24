@@ -23,7 +23,7 @@ sources:
 # Students scored higher on exam essays about topics they had practised with individual writing, with or without discussion, than with peer discussion only
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3`
+> **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
 > **Design limits** · Linton 2014: the intervention came bundled with another change (read from the study by two models, 2026-11-10)
 

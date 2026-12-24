@@ -23,7 +23,7 @@ sources:
 # Students in the school given a graphic novel with narration scored higher on a critical thinking posttest than students in the schools given on-screen text or both text and narration
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3`
+> **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2013 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

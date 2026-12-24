@@ -23,7 +23,7 @@ sources:
 # Residents' overall arthroscopic performance z-scores rose significantly from pre-training to post-training after a standardized competency-based virtual reality simulator training program, in one uncontrolled pre-post study
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q3`
+> **Evidence** · 1 study · causal `r1` · `q1`
 > **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

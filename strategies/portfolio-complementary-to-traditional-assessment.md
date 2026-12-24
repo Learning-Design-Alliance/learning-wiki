@@ -17,7 +17,7 @@ sources:
 # Use portfolio assessment as a complementary alternative alongside traditional timed writing assessment
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 3 studies (2 causal, 1 design), `q2` · 0 of 3 report an effect size · 3 claims rest on one study
+> **Evidence** · 3 claims (3 for) · 3 studies (2 causal, 1 design), `q1`–`q2` · 0 of 3 report an effect size · 3 claims rest on one study
 
 ## Description
 The article concludes that portfolio assessment "could be used as a complementary alternative along with traditional assessment to shed new light on the process of writing", supplementing one-shot tests with numerous drafts and writing assignments collected in the portfolio. It recommends investigating alternative ways of giving students grades in writing courses and notes that electronic portfolios add real-time interactive feedback requiring a new research agenda.

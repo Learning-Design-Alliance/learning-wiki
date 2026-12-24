@@ -23,7 +23,7 @@ sources:
 # Students rate their situational interest higher after free-recall than after short-answer retrieval practice, and better recall performance predicts greater interest
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q2`
+> **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
 > **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

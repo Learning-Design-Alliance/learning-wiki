@@ -31,7 +31,7 @@ sources:
 # Video-supported self-directed learning is noninferior to instructor-led workshop training for passing a practical assessment on a new anaesthesia workstation
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r2`–`r3` · `q3`
+> **Evidence** · 1 study (2 entries) · causal `r2`–`r3` · `q4`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

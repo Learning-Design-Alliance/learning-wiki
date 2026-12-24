@@ -13,7 +13,7 @@ generated:
 # Metaphors
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 3 claims (2 for, 1 mixed) · 4 studies (3 qualitative, 1 associational), `q2` · 0 of 4 report an effect size · 2 claims rest on one study
+> **Evidence** · 3 claims (2 for, 1 mixed) · 4 studies (3 qualitative, 1 associational), `q1`–`q2` · 0 of 4 report an effect size · 2 claims rest on one study
 
 ## Description
 Metaphors are explanatory comparisons that map a less familiar concept onto a more familiar image or experience. They are useful when learners need a concrete entry point into abstract or complex ideas.

@@ -23,7 +23,7 @@ sources:
 # A family-member AI teaching agent prompted to be more empathic scored high on role-play quality but lowest of eight agents on knowledge coverage
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r2` · `q3`
+> **Evidence** · 1 study · design `r2` · `q1`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

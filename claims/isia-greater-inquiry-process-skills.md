@@ -23,7 +23,7 @@ sources:
 # Students taught physics with the ISIA rated their own inquiry process skills higher than conventionally taught students did
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
+> **Evidence** · 1 study · causal `r2` · `q2` · `i3` large
 > **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

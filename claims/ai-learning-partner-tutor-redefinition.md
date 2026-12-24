@@ -23,7 +23,7 @@ sources:
 # In dialogue, two programming educators came to see AI as a learning partner and tutor rather than an answer provider
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · qualitative `r2` · `q2`
+> **Evidence** · 1 study · qualitative `r2` · `q1`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

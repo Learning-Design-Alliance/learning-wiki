@@ -23,7 +23,7 @@ sources:
 # In the first assessment stage, students rated peer group and ChatGPT-4o feedback as similar in quality
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q3`
+> **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

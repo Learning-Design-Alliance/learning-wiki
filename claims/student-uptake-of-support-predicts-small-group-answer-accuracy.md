@@ -23,7 +23,7 @@ sources:
 # Students who apply a teacher's support in small-group work are more likely to give accurate answers afterwards
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r1` · `q3` · n=7 eighth-grade Dutch social studies teachers, 28 students (7 groups of 4), 35 lessons, 13,316 coded interaction turns
+> **Evidence** · 1 study · associational `r1` · `q2` · n=7 eighth-grade Dutch social studies teachers, 28 students (7 groups of 4), 35 lessons, 13,316 coded interaction turns
 > **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 
 A mediation analysis of 35 secondary lessons found that students who applied (rather than ignored or merely copied) a teacher's scaffolding were more likely to give accurate answers in the small-group work that followed, but how well-calibrated (contingent) the teacher's support was did not itself predict whether students applied it; an exploratory qualitative analysis suggested untimely fading (withdrawing before students' understanding was checked or shown) as a possible explanation.

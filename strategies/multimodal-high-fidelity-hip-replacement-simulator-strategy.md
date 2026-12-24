@@ -17,7 +17,7 @@ sources:
 # Build multimodal haptic, visual and audio VR simulators, prioritising a new high-fidelity hip replacement training simulator to fill the identified market gap
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 6 claims (5 for, 1 mixed) · 4 studies (3 review, 1 design), `q2` · 0 of 4 report an effect size · 6 claims rest on one study
+> **Evidence** · 6 claims (5 for, 1 mixed) · 4 studies (3 review, 1 design), `q1`–`q2` · 0 of 4 report an effect size · 6 claims rest on one study
 
 ## Description
 The review recommends that future orthopaedic simulator development be multimodal and immersive: "An ideal simulator should be multimodal, combining haptic, visual and audio technology to create an immersive training environment." It concludes there is "a gap in the market for a new high fidelity hip replacement and resurfacing training simulator", because more training simulators exist for trauma hip surgery than for elective hip replacement. Developers should also exploit increasing use of patient-specific virtual models from MRI or CT data, which the review says reduce the learning curve.

@@ -17,7 +17,7 @@ sources:
 # Semantic Mapping with Morpho-Phonemic Analysis (SM-MPA) intervention
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 7 claims (4 for, 3 mixed) · 5 studies (3 causal, 2 quant-synthesis), `q3` · 2 of 5 report an effect size · 6 claims rest on one study
+> **Evidence** · 7 claims (4 for, 3 mixed) · 5 studies (3 causal, 2 quant-synthesis), `q3` · 1 of 5 report an effect size · 6 claims rest on one study
 
 ## Description
 SM-MPA is a scripted, individually delivered vocabulary tutoring treatment in which participants were taught 40 morphologically complex academic vocabulary words through sub-lexical (within word) analysis using a semantic map graphic organizer. Its nine teaching elements include reading definitions, writing synonyms and word origins, creating word sums, identifying suffix roles, reading morphologically related words, flexible syllable segmentation with scoop lines, and assigning primary stress. It was delivered via color-coded PowerPoint scripts over 8 h of tutoring within a civics curriculum.

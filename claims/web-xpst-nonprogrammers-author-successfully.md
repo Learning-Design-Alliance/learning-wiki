@@ -33,7 +33,7 @@ sources:
 # Ten non-programmer graduate students using an early Web xPST produced 26 tutors, most rated above the minimum needed, with average authoring time falling from 5.1 to 1.7 hours across three tasks
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · design `r2` · `q2`
+> **Evidence** · 1 study (2 entries) · design `r2` · `q1`
 > **Currency** · newest study 2015 · checked against its sources 2026-12-22 (automated, 2 of 2 entries) · not reviewed by a person · **overdue for a recheck since 2018**: tool and model accuracy changes quickly
 
 ## Subclaims

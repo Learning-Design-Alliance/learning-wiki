@@ -23,7 +23,7 @@ sources:
 # In one air ambulance service, critical care paramedics' success at intubation within two attempts in cardiac arrest was 89.8% in 2019 and 97.7% in 2024, over years in which training was expanded and video laryngoscopy introduced
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q2`
+> **Evidence** · 1 study · causal `r1` · `q1`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

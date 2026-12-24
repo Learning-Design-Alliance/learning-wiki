@@ -13,7 +13,7 @@ generated:
 # Metacognition
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 554 claims (272 for, 252 mixed, 30 against) · 302 studies (152 causal, 64 associational, 34 review, 16 theoretical, 14 quant-synthesis, 14 qualitative, 8 design), `q1`–`q4` · 99 of 302 report an effect size · 545 claims rest on one study
+> **Evidence** · 553 claims (271 for, 252 mixed, 30 against) · 302 studies (152 causal, 64 associational, 34 review, 16 theoretical, 14 quant-synthesis, 14 qualitative, 8 design), `q1`–`q4` · 100 of 302 report an effect size · 544 claims rest on one study
 
 ## Description
 Metacognition is knowledge about, and the ability to regulate, one's own cognitive processes — realistically judging how difficult a task will be, monitoring whether a strategy is working, and adjusting accordingly. It is closely related to, but distinct from, [Executive Function Development](executive-function-development.md): executive function is the underlying capacity to control and coordinate cognition, while metacognition is specifically the learner's own knowledge *about* that cognition and the strategies available to direct it.

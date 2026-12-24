@@ -18,7 +18,7 @@ sources:
 # Text Chats
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 25 claims (13 for, 11 mixed, 1 against) · 22 studies (8 causal, 7 qualitative, 2 review, 2 design, 1 quant-synthesis, 1 associational, 1 theoretical), `q1`–`q4` · 1 of 22 report an effect size · 23 claims rest on one study
+> **Evidence** · 24 claims (12 for, 11 mixed, 1 against) · 22 studies (8 causal, 7 qualitative, 2 review, 2 design, 1 quant-synthesis, 1 associational, 1 theoretical), `q1`–`q4` · 1 of 22 report an effect size · 22 claims rest on one study
 
 ## Conditional relationship
 

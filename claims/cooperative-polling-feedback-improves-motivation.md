@@ -23,7 +23,7 @@ sources:
 # Peer discussion combined with teacher feedback during Socrative polling raises secondary students' self-reported motivation to learn physics
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
+> **Evidence** · 1 study · causal `r2` · `q3` · `i1` small
 > **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

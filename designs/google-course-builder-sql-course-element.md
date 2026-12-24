@@ -17,7 +17,7 @@ sources:
 # Introductory SQL Course built on Google Course Builder with three content levels and W3 SQL Tryit Editor practice
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 An introductory level SQL Course designed using Google Course Builder's infrastructure for the experimental group. The learning content was separated into three levels: the first covered the database concept, principles of database design, types of databases, database management systems, and an introduction to SQL; the second and third levels had students learn and practice writing SQL statements from simple to complex. At the end of each section, students wrote SQL statements using the "W3 SQL Tryit Editor", an online database editor. The platform was accessible for two weeks and included an introductory video and discussion forums.

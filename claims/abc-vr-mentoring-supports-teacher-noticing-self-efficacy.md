@@ -23,7 +23,7 @@ sources:
 # The authors of a VR mentoring case report that reviewing 360-degree video of their own teaching supports newly qualified teachers' noticing, classroom management and self-efficacy
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · theoretical `r3` · `q2`
+> **Evidence** · 1 study · theoretical `r3` · `q1`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

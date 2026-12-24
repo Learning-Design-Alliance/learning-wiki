@@ -24,7 +24,7 @@ sources:
 # About 65% of pre-clinical medical students surveyed in Sindh, Pakistan, reported being unable to interact with colleagues and teachers during online classes in the COVID-19 period
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r1` · `q3`
+> **Evidence** · 1 study · associational `r1` · `q1`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person · recheck by 2029: baselines and conditions change
 
 ## Subclaims

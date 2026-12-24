@@ -41,7 +41,7 @@ sources:
 # Normalized gain g overestimates gender inequities in student learning compared to Cohen's d
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 2 studies (3 entries) · 2 associational `r2` · `q2`–`q3`
+> **Evidence** · 2 studies (3 entries) · 2 associational `r2` · `q2`
 > **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2021**: tool and model accuracy changes quickly
 
 ## Subclaims

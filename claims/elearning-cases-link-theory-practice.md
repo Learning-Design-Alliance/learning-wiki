@@ -23,7 +23,7 @@ sources:
 # GP residents said that clinical cases with feedback in a dermatology e-learning programme helped them link theory to practice and that they recognized the cases in daily practice
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · qualitative `r3` · `q2`
+> **Evidence** · 1 study · qualitative `r3` · `q1`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

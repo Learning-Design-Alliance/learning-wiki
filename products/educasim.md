@@ -13,7 +13,7 @@ generated:
 # EducaSim
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 EducaSim is a web-based LLM-agent simulation environment developed by Cameron Mohne and colleagues for teacher-training role-play practice with simulated small-group students.

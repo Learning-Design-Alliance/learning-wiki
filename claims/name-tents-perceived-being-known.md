@@ -23,7 +23,7 @@ sources:
 # In a class of 185 that used name tents, 78 per cent of students believed the instructor knew their name, though the instructor could recall only 53 per cent
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r2` · `q2`
+> **Evidence** · 1 study · design `r2` · `q1`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

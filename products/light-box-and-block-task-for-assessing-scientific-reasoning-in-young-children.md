@@ -13,7 +13,7 @@ generated:
 # Light box and block task for assessing scientific reasoning in young children
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 A researcher-built wooden-box and block assessment task developed by Dejonckheere et al. to measure preschool children's control-of-variables strategy and informative experiment design.

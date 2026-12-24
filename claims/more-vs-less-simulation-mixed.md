@@ -32,7 +32,7 @@ sources:
 # Increasing the proportion of simulation within a nursing course shows mixed effects on competency outcomes (Hayden et al. trial)
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · quant-synthesis `r3` · `q2`
+> **Evidence** · 1 study (2 entries) · quant-synthesis `r3` · `q3`
 > **Currency** · newest study 2026 · checked against its sources 2026-12-05 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims

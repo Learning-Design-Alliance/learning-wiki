@@ -23,7 +23,7 @@ sources:
 # Students noticed on their own that a black-box model of Rutherford's experiment differed in materials and scale, but the missing electrostatic force came up only in guided discussion
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r2` · `q2`
+> **Evidence** · 1 study · design `r2` · `q1`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

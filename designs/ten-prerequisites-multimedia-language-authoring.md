@@ -17,7 +17,7 @@ sources:
 # Ten fundamental prerequisites for a multimedia language authoring system
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 The author, as a cognitive scientist and linguist, designed "the implementation of ten fundamental prerequisites for a multimedia language authoring system". They span multimediatizing from didactized content, a coherent semiological code, easy-to-use authoring for non-programming teachers, adaptation to cognitive and personality types, metalinguistic deduction-based hints, "automatic segmenting with answering time and segment visualization", personalized access to the solution tied to metacognitive performance, teacher presence for personalized tutoring, and real-time modification of answering times, hints and questions.

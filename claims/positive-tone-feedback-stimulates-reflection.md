@@ -23,7 +23,7 @@ sources:
 # Medical educators tended to judge positively toned feedback comments as more stimulating of reflection, but the difference was only marginal (p < .10)
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r1` · `q2` · `i3` large
+> **Evidence** · 1 study · associational `r1` · `q2` · `i2` medium
 > **Currency** · newest study 2013 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

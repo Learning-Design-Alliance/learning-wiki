@@ -23,7 +23,7 @@ sources:
 # The developers of a simulated learning companion with menu-based dialogue argue that it encourages students to reflect on and articulate what they are learning
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · theoretical `r2` · `q2`
+> **Evidence** · 1 study · theoretical `r2` · `q1`
 > **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

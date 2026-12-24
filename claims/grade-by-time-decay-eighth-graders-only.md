@@ -23,7 +23,7 @@ sources:
 # Eighth graders show significant vocabulary decline from 3 days to 2 months post-learning, which sixth graders do not
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3`
+> **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

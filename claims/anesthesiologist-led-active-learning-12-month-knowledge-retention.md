@@ -23,7 +23,7 @@ sources:
 # Dental students taught with anesthesiologist-led active learning scored higher 12 months later on basic medical history-taking, vital signs and safe anesthetic dose knowledge than the previous year's lecture cohort
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q3`
+> **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

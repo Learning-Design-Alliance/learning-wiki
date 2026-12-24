@@ -13,7 +13,7 @@ generated:
 # ForceSense objective force and time measuring system
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 3 claims (3 for) · 2 studies (1 causal, 1 associational), `q2`–`q3` · 0 of 2 report an effect size · 3 claims rest on one study
+> **Evidence** · 3 claims (3 for) · 2 studies (1 causal, 1 associational), `q2` · 0 of 2 report an effect size · 3 claims rest on one study
 
 ## Description
 ForceSense, made by Medishield in Delft, is an instrumented surgical-simulation assessment system that measures force- and time-based performance parameters and records trials for feedback and learning-curve analysis.

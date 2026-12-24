@@ -23,7 +23,7 @@ sources:
 # Students scored higher on a database test right after a remote educational escape room than right before it (r=0.69), in a study with no comparison group
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r2` · `q2` · `i3` large
+> **Evidence** · 1 study · design `r2` · `q1` · `i3` large
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

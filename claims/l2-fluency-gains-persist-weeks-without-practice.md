@@ -25,7 +25,7 @@ sources:
 # Gains from a one-week intensive second-language course held at a three-week follow-up with no structured practice afterwards, in a single-group pilot.
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q2` · n=18
+> **Evidence** · 1 study · causal `r1` · `q1` · n=18
 > **Currency** · newest study 2026 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 A pilot study, and three weeks is not months — but the gain held almost exactly, which is a

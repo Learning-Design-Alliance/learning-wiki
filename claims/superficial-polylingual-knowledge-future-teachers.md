@@ -24,7 +24,7 @@ sources:
 # At two universities in Kazakhstan, only 27% of future teachers recognized the essence of the polylingual approach and 13% knew CLIL methodology and technologies
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r1` · `q2`
+> **Evidence** · 1 study · associational `r1` · `q1`
 > **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2020**: baselines and conditions change
 
 ## Subclaims

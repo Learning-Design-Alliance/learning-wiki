@@ -13,7 +13,7 @@ generated:
 # SEE+
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 SEE+ is a computerized whole-class socio-emotional learning programme developed by Mayer and colleagues that uses animated social scenarios, reflection, prediction, and feedback to teach emotion recognition, mental-state inference, perspective taking, and empathy to primary-school pupils.

@@ -24,7 +24,7 @@ sources:
 # An optional AI feedback tool gives students openings to practise feedback literacy, its pilot’s authors argue, but only about 13% of students used it
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r1` · `q2`
+> **Evidence** · 1 study · design `r1` · `q1`
 > **Currency** · newest study 2022 · checked against its sources 2026-10-20 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

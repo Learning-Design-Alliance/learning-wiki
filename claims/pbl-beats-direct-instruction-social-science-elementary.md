@@ -23,7 +23,7 @@ sources:
 # Fourth-grade students taught with PBL scored higher on social science post-tests than students taught with Direct Instruction
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3`
+> **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

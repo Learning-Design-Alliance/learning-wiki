@@ -17,7 +17,7 @@ sources:
 # Expose physics students to computer-assisted STAD cooperative instruction to improve performance
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (4 for) · 2 studies (2 causal), `q2` · 0 of 2 report an effect size · 4 claims rest on one study
+> **Evidence** · 3 claims (3 for) · 2 studies (2 causal), `q2` · 0 of 2 report an effect size · 3 claims rest on one study
 
 ## Description
 Based on its findings, the article recommends that "Physics teachers should expose their students to computer-assisted STAD cooperative instructional strategy so as to improve their performance in physics." It further recommends that ministries and stakeholders organize workshops on computer-assisted cooperative learning, that teacher education programs prepare teachers in such innovative strategies, and that instructional designers develop relevant computer-assisted instructional packages for Nigerian schools.

@@ -24,7 +24,7 @@ sources:
 # Engineering groups' talk was spread across four problem-solving processes closer to a predetermined ideal on a scaffolded ill-structured task than on a later non-scaffolded one
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q3` · `i3` large
+> **Evidence** · 1 study · causal `r1` · `q2` · `i3` large
 > **Currency** · newest study 2026 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
 > **Design limits** · Parks 2026: the intervention came bundled with another change (read from the study by two models, 2026-10-25)
 

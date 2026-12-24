@@ -31,7 +31,7 @@ sources:
 # The anxiety-complexity effect was replicated in response time only, with no speed-accuracy trade-off, in manageable two-digit arithmetic
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
+> **Evidence** · 1 study (2 entries) · causal `r2` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

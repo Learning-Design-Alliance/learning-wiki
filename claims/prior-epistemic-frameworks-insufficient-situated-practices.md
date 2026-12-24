@@ -23,7 +23,7 @@ sources:
 # Barzilai and Chinn argue that earlier epistemic thinking frameworks were insufficient for educational problems because they described broad beliefs or perspectives rather than situated practices
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · theoretical `r3` · `q2`
+> **Evidence** · 1 study · theoretical `r3` · `q1`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
