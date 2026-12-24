@@ -45,7 +45,7 @@ Authors' observation during the September 2019 classroom sequence with 12-year-o
 
 
 ## Related Claims
-- [In the enacted overtaking activity, the concept of alignment with the Sun emerged from the learners themselves](alignment-concept-emerged-from-learners-overtaking.md) — related
+- [When pupils acted out planets overtaking one another, they came to state that the two planets line up with the Sun, in most groups after the teacher drew attention to the positions](alignment-concept-emerged-from-learners-overtaking.md) — related
 - [A large majority of students perceived the gamified review activities as useful, motivating, and enjoyable](students-perceive-gamification-useful-motivating-enjoyable.md) — a broader claim this one bears on
 - [In one observed session, six five-year-olds composing text with their teacher as scribe exercised autonomy of composition and judgement and stayed on task for 240 turns](co-construction-scribe-teacher-fosters-composition-autonomy.md) — related
 - [VR is enjoyable and motivating for language learners, especially those initially uninterested or unconfident, though novelty effects are a caveat](vr-enjoyable-motivating-language-learners.md) — a broader claim this one bears on

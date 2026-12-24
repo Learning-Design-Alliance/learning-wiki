@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Cronbach's alpha for FASCI scores (FA 0.62, SCI 0.51) falls well below the 0.80 target for an open-ended scenario-based instrument"
-description: "Cronbach's alpha for FASCI scores (FA 0.62, SCI 0.51) falls well below the 0.80 target for an open-ended scenario-based instrument"
+title: "Scores on FASCI, a five-item open-ended scenario measure of STEM teacher strategic knowledge, fall well below the 0.80 reliability target (alpha 0.62 and 0.51), and doubling the items is estimated not to reach it"
+description: "Scores on FASCI, a five-item open-ended scenario measure of STEM teacher strategic knowledge, fall well below the 0.80 reliability target (alpha 0.62 and 0.51), and doubling the items is estimated not to reach it"
 id: fasci-cronbach-alpha-below-target
 status: review
 generated:
@@ -21,14 +21,14 @@ sources:
     rigour: 2
 ---
 
-# Cronbach's alpha for FASCI scores (FA 0.62, SCI 0.51) falls well below the 0.80 target for an open-ended scenario-based instrument
+# Scores on FASCI, a five-item open-ended scenario measure of STEM teacher strategic knowledge, fall well below the 0.80 reliability target (alpha 0.62 and 0.51), and doubling the items is estimated not to reach it
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
 > **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2020**: tool and model accuracy changes quickly
 
 ## Subclaims
-`q2 i?` FA score reliability in this study was 0.62 and SCI was 0.51, within the range of previous pilot tests but below the 0.80 benchmark. [→ Talbot 2017](#talbot-2017)
+`q2 i?` FA score reliability in this study was 0.62 and SCI was 0.51, within the range of previous pilot tests but below the 0.80 benchmark; doubling the items from five to ten was estimated to raise relative reliability only to about 0.71 (FA) and 0.64 (SCI), and adding raters would help little. [→ Talbot 2017](#talbot-2017)
 
 ## Evidence
 
@@ -38,7 +38,7 @@ Talbot, R. M., III. (2017). A Multi-Faceted Approach to Scrutinizing the Reliabi
 
 `q2 · i?` · `design · r2`
 
-Classical test theory analysis comparing this study's 60 respondents with two prior pilot tests (n = 63 and 96). The article reports "FA score reliability for this study was 0.62" and SCI 0.51, and concludes the observed reliability is "not very high, indicating a lack of internal consistency in this measure of SK."
+Classical test theory analysis comparing this study's 60 respondents with two prior pilot tests (n = 63 and 96). The article reports "FA score reliability for this study was 0.62" and SCI 0.51, and concludes the observed reliability is "not very high, indicating a lack of internal consistency in this measure of SK." A generalizability analysis found that the number of items, not the number of raters, drives reliability, and that comparing teachers or judging one against a standard would be difficult with five items, which already take about 35 minutes.
 
 > "FA score reliability for this study was 0.62, and in the two previous pilot tests it was found to be 0.69 and 0.43. SCI score reliability was 0.51, and in the two previous pilot tests it was found to be 0.42 and 0.46."
 

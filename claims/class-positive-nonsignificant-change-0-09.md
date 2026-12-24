@@ -47,6 +47,6 @@ Pre/post modified CLASS survey of a remote introductory physics laboratory; post
 ## Related Claims
 - [Students in large Modeling Instruction introductory physics courses showed a statistically significant decrease in overall physics self-efficacy](mi-large-class-self-efficacy-decrease.md) — related
 - [Students' physics self-efficacy decreases significantly over a semester of Modeling Instruction introductory physics](mi-course-physics-self-efficacy-decrease.md) — related
-- [Team-Based Learning in an IPLS course produces a small positive overall self-efficacy shift for she-identifying students](tbl-ipls-overall-self-efficacy-gain-she-students.md) — related
+- [She-identifying students in a Team-Based Learning IPLS course report slightly higher physics self-efficacy at the end of the semester than at the start](tbl-ipls-overall-self-efficacy-gain-she-students.md) — related
 - [Female students in calculus-based laboratory sections showed significant positive self-efficacy change, while algebra-based females were the only group with negative normalized change](female-calculus-based-significant-gains.md) — related
 - [CLASP students' expert-like epistemologies (MPEX-II) were statistically unchanged over the quarter, unlike the declines reported for most standard and many reformed physics classes](clasp-mpex-epistemologies-unchanged.md) — related

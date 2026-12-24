@@ -48,4 +48,4 @@ In Experiment 2's linking analysis, "comparison-condition participants (98%) wer
 ## Related Claims
 - [Comparing two cases yields a marked advantage over studying the same two cases separately for schema abstraction and transfer](comparison-beats-separate-case-study.md) — related
 - [Comparing cases side by side improves learning and transfer by a moderate average amount, though in one algebra study it raised procedural knowledge and flexibility but not conceptual knowledge](comparing-contrasting-cases-improves-learning.md) — related
-- [Professors initially employed systematic problem-solving heuristics (visualizing, considering conservation laws, examining limiting cases) that students rarely used](expert-systematic-heuristics-under-intuition-failure.md) — related
+- [Faced with a physics problem that defeated their intuition, professors still began with systematic heuristics (visualizing, looking for conservation laws, examining limiting cases) that introductory students rarely used](expert-systematic-heuristics-under-intuition-failure.md) — related

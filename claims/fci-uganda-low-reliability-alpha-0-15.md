@@ -47,7 +47,7 @@ CTT reliability analysis of the 941-student Ugandan FCI dataset: "alpha = 0.15" 
 
 ## Related Claims
 - [Standard errors of measurement show precision insufficient for most decisions: SEM Δ for SCI is about 0.35 (95% CI ±0.70), making criterion-referenced SCI decisions very difficult to defend](sem-shows-insufficient-precision-fasci.md) — related
-- [Cronbach's alpha for FASCI scores (FA 0.62, SCI 0.51) falls well below the 0.80 target for an open-ended scenario-based instrument](fasci-cronbach-alpha-below-target.md) — related
+- [Scores on FASCI, a five-item open-ended scenario measure of STEM teacher strategic knowledge, fall well below the 0.80 reliability target (alpha 0.62 and 0.51), and doubling the items is estimated not to reach it](fasci-cronbach-alpha-below-target.md) — related
 - [The SUN-modified STEBI-A shows acceptable reliability overall and for the PSTE subscale, but the STOE subscale falls below the accepted threshold](sun-modified-stebi-a-reliability.md) — related
 - [The 8-item DialogPR shows acceptable-to-good internal consistency (Cronbach's alpha = 0.82) and SEM = 2.0 in a combined sample of 49 mother-child dyads](dialogpr-internal-consistency-alpha-082.md) — related
 - [Cronbach's alpha values for OSCE scores vary widely, from 0.43 to 0.93, with 15 of 26 reported values below the 0.8 threshold for good internal consistency](osce-cronbach-alpha-wide-variability.md) — related

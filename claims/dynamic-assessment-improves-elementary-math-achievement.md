@@ -11,7 +11,7 @@ evidence_strength: moderate
 newest_evidence: 2015
 sources:
   - id: nicoleta-laura-popa-2015
-    resource: "https://portal.issn.org/resource/ISSN-2065-1430"
+    resource: "https://eric.ed.gov/?id=EJ1073270"
     title: "Nicoleta Laura Popa, Ramona Loredana Păuc. (2015). Dynamic Assessment, Potential Giftedness and Mathematics Achievement in Elementary School. Acta Didactica Napocensia, Volume 8, Number 2. https://eric.ed.gov/?id=EJ1073270"
     author: Nicoleta Laura Popa, Ramona Loredana Păuc
     q: 2
@@ -19,7 +19,7 @@ sources:
     kind: causal
     rigour: 1
   - id: nicoleta-laura-popa-2015-2
-    resource: "https://portal.issn.org/resource/ISSN-2065-1430"
+    resource: "https://eric.ed.gov/?id=EJ1073270"
     title: "Nicoleta Laura Popa, Ramona Loredana Păuc. (2015). Dynamic Assessment, Potential Giftedness and Mathematics Achievement in Elementary School. Acta Didactica Napocensia, Volume 8, Number 2. https://eric.ed.gov/?id=EJ1073270"
     author: Nicoleta Laura Popa, Ramona Loredana Păuc
     q: 2

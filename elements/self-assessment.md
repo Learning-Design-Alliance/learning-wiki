@@ -128,7 +128,7 @@ Self-assessment is the element in which learners judge their own work, understan
 - [Most pre-hospital practitioners said they were confident in recognising sepsis, but only a third correctly judged that a patient without sepsis did not have it](../claims/confidence-competence-gap-sepsis-recognition.md) [-W]
 - [Less surgical experience is associated with overestimation of abilities](../claims/less-experience-overestimation.md) [-W]
 - [With a more typical quiz problem, even minimal scaffolding (notes and textbook) supported reasonable self-diagnosis, unlike with the earlier extremely difficult problem](../claims/easier-quiz-problem-minimal-scaffold-self-diagnosis.md) [~W] — attached 2026-11-17 from E. Yerushalmi et al. (2009), which proposed "Self-diagnosis task with varied scaffolding supports in introductory physics".
-- [Self-assessment checklist treatment significantly improves Iranian EFL learners' writing post-test performance compared with a no-feedback control group](../claims/self-assessment-checklist-improves-efl-writing-posttest.md) [+W] — attached 2026-12-01 from Javaherbakhsh (2010), which proposed "Five-aspect writing self-assessment checklist rated on a five-point Likert scale"; tests this page's relationship.
+- [Iranian EFL learners who assessed their own writing with a checklist and received the teacher's written comments on it scored higher on a writing post-test than learners who received no feedback](../claims/self-assessment-checklist-improves-efl-writing-posttest.md) [+W] — attached 2026-12-01 from Javaherbakhsh (2010), which proposed "Five-aspect writing self-assessment checklist rated on a five-point Likert scale"; tests this page's relationship.
 
 ## The evidence by question
 

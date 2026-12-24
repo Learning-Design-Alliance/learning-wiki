@@ -40,7 +40,7 @@ The article develops an analogy between a mass in a homogeneous gravitational fi
 
 ### Claims
 
-- [No significant improvement was observed for voltage problems on parallel or mixed circuits, and students had difficulty differentiating electric potential from voltage](../claims/parallel-mixed-circuits-no-improvement.md) [+M]
+- [After a 90-minute lesson with 3D-printed height models, year 8 students showed no significant improvement on voltage problems for parallel or mixed circuits and still had trouble telling electric potential from voltage](../claims/parallel-mixed-circuits-no-improvement.md) [+M]
 - [Students have difficulty with the principle of superposition, failing to distinguish the field due to individual charges from the net electric field](../claims/superposition-principle-difficulty.md) [+W]
 
 ## Patterns Used

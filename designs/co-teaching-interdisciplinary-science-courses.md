@@ -37,7 +37,6 @@ The article argues that fulfilling an interdisciplinary approach "requires oblig
 - Interdisciplinary integration of physics and the life sciences
 
 ### Claims
-- [Current Topics Biophysics High Student Satisfaction](../claims/current-topics-biophysics-high-student-satisfaction.md) [+M]
 - [Biophysics Course Performance Unrelated To Major](../claims/biophysics-course-performance-unrelated-to-major.md) [+M]
 
 ## Related Designs

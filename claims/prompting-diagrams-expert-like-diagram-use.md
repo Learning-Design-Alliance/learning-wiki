@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Prompting students to draw a diagram makes them statistically more likely to draw expert-like diagrams than giving no instruction, while providing a pre-drawn diagram leaves many students using an unmodified basic diagram
-description: Prompting students to draw a diagram makes them statistically more likely to draw expert-like diagrams than giving no instruction, while providing a pre-drawn diagram leaves many students using an unmodified basic dia...
+title: "On one of two electric force and field problems, students told to draw a diagram drew expert-like diagrams more often than students given no instruction (66% versus 41%), and many students given a basic diagram left it unmodified"
+description: "On one of two electric force and field problems, students told to draw a diagram drew expert-like diagrams more often than students given no instruction (66% versus 41%), and many students given a basic diagram left it unmodified"
 id: prompting-diagrams-expert-like-diagram-use
 status: review
 generated:
@@ -28,15 +28,15 @@ sources:
     rigour: 1
 ---
 
-# Prompting students to draw a diagram makes them statistically more likely to draw expert-like diagrams than giving no instruction, while providing a pre-drawn diagram leaves many students using an unmodified basic diagram
+# On one of two electric force and field problems, students told to draw a diagram drew expert-like diagrams more often than students given no instruction (66% versus 41%), and many students given a basic diagram left it unmodified
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
 > **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Students prompted to draw a diagram were statistically more likely to draw expert-like diagrams than students in the no-support group. [→ Alexandru Maries and Chandralekha Singh 2016](#alexandru-maries-and-chandralekha-singh-2016)
-`q2 i?` Students given a pre-drawn diagram were statistically more likely than prompted students to use a diagram of only the two charges, i.e., they did not modify the provided diagram to make it expert-like. [→ Alexandru Maries and Chandralekha Singh 2016 (2)](#alexandru-maries-and-chandralekha-singh-2016-2)
+`q2 i?` On a one-dimensional problem, 66% of students prompted to draw a diagram drew an expert-like one, against 41% of students in the no-support group (p = .036); on a two-dimensional problem the groups did not differ. [→ Alexandru Maries and Chandralekha Singh 2016](#alexandru-maries-and-chandralekha-singh-2016)
+`q2 i?` Students given a pre-drawn diagram were statistically more likely than prompted students to use a diagram of only the two charges (48% versus 14%, p = .001), i.e., they did not modify the provided diagram to make it expert-like. [→ Alexandru Maries and Chandralekha Singh 2016 (2)](#alexandru-maries-and-chandralekha-singh-2016-2)
 
 ## Evidence
 
@@ -46,7 +46,7 @@ Alexandru Maries and Chandralekha Singh. (2016). To Use or Not to Use Diagrams: 
 
 `q2 · i?` · `causal · r1`
 
-Comparison of intervention groups on recitation quiz problems in an algebra-based introductory physics course, contrasting the percentage of students who drew expert-like diagrams in the prompt-only group versus the no-support group. The article reports this difference as statistically significant.
+Comparison of intervention groups on recitation quiz problems in an algebra-based introductory physics course, contrasting the percentage of students who drew expert-like diagrams in the prompt-only group versus the no-support group. The article reports this difference as statistically significant on the first problem and finds no significant group differences, in diagrams or in scores, on the second. Students chose which recitation to attend, and the condition was given to whole recitations.
 
 > "Table 3 shows that students in PO are statistically more likely to draw expert-like diagrams than students in NS."
 

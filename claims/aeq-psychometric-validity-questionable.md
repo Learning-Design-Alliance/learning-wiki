@@ -67,4 +67,4 @@ The review reports, citing Hong et al. (2017), a psychometric study of a teacher
 ## Related Claims
 - [Most existing online SRL questionnaires have at least one scale outside the ideal Cronbach's alpha range of 0.70 to 0.90](existing-online-srl-scales-reliability-issues.md) — related
 - [CCMI Cronbach's alpha of 0.77 falls just below the 0.80 low-stakes cutoff, but is argued to underestimate true internal consistency](ccmi-cronbach-alpha-internal-consistency.md) — related
-- [Cronbach's alpha for FASCI scores (FA 0.62, SCI 0.51) falls well below the 0.80 target for an open-ended scenario-based instrument](fasci-cronbach-alpha-below-target.md) — related
+- [Scores on FASCI, a five-item open-ended scenario measure of STEM teacher strategic knowledge, fall well below the 0.80 reliability target (alpha 0.62 and 0.51), and doubling the items is estimated not to reach it](fasci-cronbach-alpha-below-target.md) — related

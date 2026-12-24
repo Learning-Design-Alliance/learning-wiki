@@ -49,7 +49,7 @@ Post-completion IMMS survey among 23 of the 28 residents (56% of participants) w
 - [Across all survey items, learners rated the CME modules highly, with median Likert scores of 4 and means above 4.0 for content quality, clarity, motivation, competence, and perceived educational value](espe-cme-high-likert-satisfaction.md) — a broader claim this one bears on
 - [VRS teaching produced significantly higher posttest learning attention than traditional teaching, with no between-group differences in overall motivation or relevance and satisfaction](vrs-higher-learning-attention-posttest.md) — related
 - [Each of the four ARCS motivational components (attention, relevance, confidence, satisfaction) was rated significantly higher in the e-learning group](arcs-components-all-higher-ecme.md) — related
-- [Most students reacted positively to the VR experience and felt it contributed to their learning](vr-positive-student-reactions.md) — related
+- [Most students who volunteered for a virtual reality activity on Moon phases reacted positively to it, but even "tech-savvy" students wanted clear and concise instructions for using the system](vr-positive-student-reactions.md) — related
 - [Achievement groups differ significantly in Attention, Relevance, and Confidence but not Satisfaction on the IMMS](anova-imms-achievement-groups.md) — related
 - [Satisfaction and self-confidence scores do not differ significantly between MyDispense and traditional classroom groups](satisfaction-selfconfidence-no-between-group-difference.md) — related
 - [Patients receiving immersive VR preoperative education report higher satisfaction with the educational experience than those receiving attention-matched in-person education](vr-preop-education-higher-satisfaction.md) — related

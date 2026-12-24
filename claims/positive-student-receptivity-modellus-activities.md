@@ -71,7 +71,7 @@ Same 2009 questionnaire responses: alongside positive reactions, "students also 
 - [Instructors judged that the real-time link between Modellus animations and model mathematics helped students resolve difficulties in key concepts](modellus-real-time-correspondence-resolved-difficulties.md) — related
 - [Students reported that modelling with Modellus helped them distinguish and interpret multiple representations such as trajectories and coordinate graphs](modellus-multiple-representations-interpretation.md) — related
 - [Students experienced difficulty starting fieldwork due to the ambiguous nature of ill-structured problems, team-balance frustration, and felt 8 weeks were not enough](pf-course-reported-difficulties-ambiguity-team-balance-duration.md) — related
-- [Most students reacted positively to the VR experience and felt it contributed to their learning](vr-positive-student-reactions.md) — related
+- [Most students who volunteered for a virtual reality activity on Moon phases reacted positively to it, but even "tech-savvy" students wanted clear and concise instructions for using the system](vr-positive-student-reactions.md) — related
 - [Student reactions to the open-ended remote course were strongly polarized, with substantial frustration alongside high declared interest](bimodal-student-reactions-open-ended-course.md) — related
 - [Surveyed undergraduates report learning difficulties in lecture-based courses that they associate with insufficient visualization of materials](undergraduates-report-visualization-related-learning-difficulties.md) — related
 - [Interview participants experienced the e-portfolio as simple, accessible and user-friendly, improving on the paper portfolio.](eportfolio-experienced-simple-and-accessible.md) — related

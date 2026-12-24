@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Kindergarten test scores show patterns that can predict academic success or identify students at risk of falling further behind by third grade
-description: Kindergarten test scores show patterns that can predict academic success or identify students at risk of falling further behind by third grade
+title: "Few students who enter kindergarten in the bottom fifth in reading or math reach proficiency by third grade (about 14% in reading and 10% in math), and the odds fall further by the end of first grade"
+description: "Few students who enter kindergarten in the bottom fifth in reading or math reach proficiency by third grade (about 14% in reading and 10% in math), and the odds fall further by the end of first grade"
 id: kindergarten-scores-predict-third-grade-trajectories
 status: review
 generated:
@@ -13,7 +13,7 @@ source_checked: 2026-10-20
 recheck_by: 2029
 sources:
   - id: megan-kuhfeld-2026
-    resource: "https://www.nwea.org/research/publication/behind-at-the-starting-line-what-kindergarten-test-scores-tell-us-about-reaching-proficiency-in-3rd-grade/"
+    resource: "https://eric.ed.gov/?id=ED682805"
     title: "Megan Kuhfeld, Karyn Lewis, Emily Morton. (2026). Behind at the starting line: What Kindergarten test scores tell us about reaching proficiency in 3rd grade. NWEA Research brief. https://eric.ed.gov/?id=ED682805"
     author: Megan Kuhfeld, Karyn Lewis, Emily Morton
     q: 2
@@ -22,14 +22,14 @@ sources:
     rigour: "?"
 ---
 
-# Kindergarten test scores show patterns that can predict academic success or identify students at risk of falling further behind by third grade
+# Few students who enter kindergarten in the bottom fifth in reading or math reach proficiency by third grade (about 14% in reading and 10% in math), and the odds fall further by the end of first grade
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r?` · `q2`
 > **Currency** · newest study 2026 · checked against its sources 2026-10-20 (automated, 1 of 1 entry) · not reviewed by a person · recheck by 2029: tool and model accuracy changes quickly
 
 ## Subclaims
-`q2 i?` Patterns in Kindergarten test scores can predict academic success and identify students at risk of falling further behind before third grade. [→ Megan Kuhfeld 2026](#megan-kuhfeld-2026)
+`q2 i?` Of students scoring in the bottom fifth at the start of kindergarten, 13.9% reached third-grade proficiency in reading and 10.3% in math; of those in the bottom fifth at the end of first grade, 2.5% and 2.1% did. [→ Megan Kuhfeld 2026](#megan-kuhfeld-2026)
 
 ## Evidence
 
@@ -39,7 +39,7 @@ Megan Kuhfeld, Karyn Lewis, Emily Morton. (2026). Behind at the starting line: W
 
 `q2 · i?` · `associational · r?`
 
-The brief's own description states it examines Kindergarten test scores from "more than 400,000 U.S. students" and notes patterns predicting success or risk. The supplied text provides only this summary; no effect sizes or specific findings are printed.
+The brief follows more than 400,000 students who entered kindergarten in 2021-22, using MAP Growth reading and math scores from fall of kindergarten to spring of third grade. Nearly half of those who started in the bottom fifth were still there in third grade, and more than half of those who started in the top fifth stayed there. Proficiency was set at about the 65th percentile in reading and the 64th in math. The authors stress that early scores do not fix a student's future.
 
 > "NWEA research brief examining Kindergarten test scores from more than 400,000 U.S. students and noting patterns that can predict academic success or identify students at risk of falling further behind."
 

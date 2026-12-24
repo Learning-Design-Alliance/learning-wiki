@@ -38,7 +38,6 @@ The course was divided into three components: case studies applying physical app
 - Analytical, open-ended problem solving at the biology–physics interface
 
 ### Claims
-- [Current Topics Biophysics High Student Satisfaction](../claims/current-topics-biophysics-high-student-satisfaction.md) [+M]
 - [Biophysics Course Performance Unrelated To Major](../claims/biophysics-course-performance-unrelated-to-major.md) [+M]
 
 ## Sequence

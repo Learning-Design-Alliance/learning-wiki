@@ -45,7 +45,7 @@ Post-intervention focus group interviews on the professional writer’s impact o
 ## Related Claims
 - [Strategy Instruction Improves Writing Quality](strategy-instruction-improves-writing-quality.md) — related
 - [Facilitators and youth reported that co-regulation strategies helped them build warm, trusting relationships](co-regulation-builds-warm-trusting-relationships.md) — related
-- [Trusting teacher-evaluator relationships lessened evaluation anxiety and encouraged teachers to welcome and use REACH feedback](trusting-teacher-evaluator-relationships-reduce-anxiety.md) — related
+- [Teachers who trusted their evaluators reported less anxiety about evaluation and were more open to using the feedback from it](trusting-teacher-evaluator-relationships-reduce-anxiety.md) — related
 - [IDs use GenAI to brainstorm ideas and overcome creative blocks when drafting content](genai-brainstorm-ideas-creative-blocks.md) — related
 - [Writers reported that suggestions from a synchronous AI agent shaped what they wrote next, giving new ideas but risking their own voice and argument](synchronous-suggestions-shape-subsequent-writing.md) — related
 - [Educators emphasize leveraging non-physicists' existing expertise and welcoming them into QIST rather than requiring physics quantum mechanics coursework](leverage-existing-expertise-non-physicists.md) — related

@@ -11,7 +11,7 @@ evidence_strength: weak
 newest_evidence: 2016
 sources:
   - id: hursen-2016
-    resource: "http://sproc.org/ojs/index.php/cjes/"
+    resource: "https://eric.ed.gov/?id=EJ1140760"
     title: "Hursen, C., & Salaz, D. (2016). Investigating the effects of authentic childhood games in teaching English. Cypriot Journal of Educational Science. 11(2), 58-62. https://eric.ed.gov/?id=EJ1140760"
     author: "Hursen, C., & Salaz, D."
     q: 1
@@ -19,7 +19,7 @@ sources:
     kind: causal
     rigour: 1
   - id: hursen-2016-2
-    resource: "http://sproc.org/ojs/index.php/cjes/"
+    resource: "https://eric.ed.gov/?id=EJ1140760"
     title: "Hursen, C., & Salaz, D. (2016). Investigating the effects of authentic childhood games in teaching English. Cypriot Journal of Educational Science. 11(2), 58-62. https://eric.ed.gov/?id=EJ1140760"
     author: "Hursen, C., & Salaz, D."
     q: 1

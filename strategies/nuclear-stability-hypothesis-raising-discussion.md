@@ -39,7 +39,7 @@ When students cannot explain nuclear stability with known interactions, the teac
 
 ## Claims
 
-- [Even students who choose the wrong answer on a multiple-choice physics question can generate the correct explanation when prompted for alternatives](../claims/wrong-answer-students-generate-correct-explanations.md) [+W]
+- [Some students who choose the wrong answer to a multiple-choice physics question can explain the correct one when asked to justify every option: 11 of 13 on one question, but only three on another](../claims/wrong-answer-students-generate-correct-explanations.md) [+W]
 
 ## Related Strategies
 

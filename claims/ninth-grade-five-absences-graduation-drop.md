@@ -11,7 +11,7 @@ evidence_strength: weak
 newest_evidence: 2018
 sources:
   - id: allensworth-2018
-    resource: "https://consortium.uchicago.edu/page/presentations"
+    resource: "https://eric.ed.gov/?id=ED593604"
     title: "Allensworth, E.M., Farrington, C.A., Gordon, M.F., Johnson, D.W., Klein, K., McDaniel, B., & Nagaoka, J. (2018). Supporting social, emotional, & academic development: Research implications for educators. Chicago, IL: University of Chicago Consortium on School Research. https://eric.ed.gov/?id=ED593604"
     author: "Allensworth, E.M., Farrington, C.A., Gordon, M.F., Johnson, D.W., Klein, K., McDaniel, B., & Nagaoka, J."
     q: 2

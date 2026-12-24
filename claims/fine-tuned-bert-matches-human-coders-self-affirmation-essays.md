@@ -13,7 +13,7 @@ source_checked: 2026-10-20
 recheck_by: 2029
 sources:
   - id: ye-2026
-    resource: "https://github.com/visortown/bert-self-affirm"
+    resource: "https://eric.ed.gov/?id=EJ1506380"
     title: "Ye, C., Borman, T. H., & Borman, G. D. (2026). Automating Self-Affirmation Essay Coding: Fine-Tuned BERT Performance Comparable to Human Coders and Comparison with GPT-4. Journal of Educational Data Mining, Volume 18, No 1. https://eric.ed.gov/?id=EJ1506380"
     author: "Ye, C., Borman, T. H., & Borman, G. D."
     q: 2

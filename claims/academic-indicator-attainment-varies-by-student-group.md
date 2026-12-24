@@ -12,7 +12,7 @@ newest_evidence: 2022
 recheck_by: 2027
 sources:
   - id: hester-2022
-    resource: "https://ies.ed.gov/ncee/edlabs/regions/southwest/rel_2023-145.asp"
+    resource: "https://eric.ed.gov/?id=ED624014"
     title: "Hester, C., Lazarev, V., Zacamy, J., Nardi, C., & Feygin, A. (2022). Student group differences in Arkansas' indicators of postsecondary readiness and success. Regional Educational Laboratory Southwest. https://eric.ed.gov/?id=ED624014"
     author: "Hester, C., Lazarev, V., Zacamy, J., Nardi, C., & Feygin, A."
     q: 2

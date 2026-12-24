@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Professors initially employed systematic problem-solving heuristics (visualizing, considering conservation laws, examining limiting cases) that students rarely used
-description: Professors initially employed systematic problem-solving heuristics (visualizing, considering conservation laws, examining limiting cases) that students rarely used
+title: "Faced with a physics problem that defeated their intuition, professors still began with systematic heuristics (visualizing, looking for conservation laws, examining limiting cases) that introductory students rarely used"
+description: "Faced with a physics problem that defeated their intuition, professors still began with systematic heuristics (visualizing, looking for conservation laws, examining limiting cases) that introductory students rarely used"
 id: expert-systematic-heuristics-under-intuition-failure
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Professors initially employed systematic problem-solving heuristics (visualizing, considering conservation laws, examining limiting cases) that students rarely used
+# Faced with a physics problem that defeated their intuition, professors still began with systematic heuristics (visualizing, looking for conservation laws, examining limiting cases) that introductory students rarely used
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r2` · `q2`
 > **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Professors almost always visualized the problem globally, pondered applicable physics principles, considered limiting cases, and drew analogies, while students seldom employed a systematic approach. [→ Chandralekha Singh 2016](#chandralekha-singh-2016)
+`q2 i?` Professors almost always visualized the problem and thought about which physics principles applied, many considered limiting cases and several drew analogies, while students seldom used a systematic approach; the professors still could not readily solve the problem. [→ Chandralekha Singh 2016](#chandralekha-singh-2016)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Chandralekha Singh, University of Pittsburgh. (2016). When physical intuition fa
 
 `q2 · i?` · `qualitative · r2`
 
-Qualitative comparison of professor interviews and student recitation-quiz responses; the authors report students "seldom employed a syste matic approach" while such oversights were rare among professors, who visualized problems and examined limiting cases.
+Twenty physics professors discussed one non-intuitive problem on rolling motion for 15 to 30 minutes each, and 67 calculus-based introductory students answered it as a recitation quiz, with several interviewed. The discussions were recorded in notes, not on tape. Students seldom took a systematic approach, and some oversights common among them were rare among professors.
 
 > "Individual discussion shows that students seldom employed a syste matic approach to problem solving and certain types of oversights common in student respons es, were rare in the response of pro- fessors."
 

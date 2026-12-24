@@ -19,7 +19,7 @@ sources:
     kind: causal
     rigour: 1
   - id: marušić-and-sliško-2014-2
-    resource: "http://www.edpsycinteractive.org/topics/affect/humed.html"
+    resource: "https://eric.ed.gov/?id=EJ1068156"
     title: "Mirko Marušić & Josip Sliško. (2014). High-School Students Believe School Physics Helps in Developing Logical But not Creative Thinking: Active Learning Can Change This Idea. European J of Physics Education, Volume 5 Issue 4. https://eric.ed.gov/?id=EJ1068156"
     author: "Mirko Marušić & Josip Sliško"
     q: 2

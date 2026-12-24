@@ -11,7 +11,7 @@ evidence_strength: moderate
 newest_evidence: 2017
 sources:
   - id: üstünbaş-2017
-    resource: "https://dergipark.org.tr/en/pub/novitasroyal"
+    resource: "https://eric.ed.gov/?id=EJ1171091"
     title: "Üstünbaş, Ü. (2017). Language Learners' Feelings about Pragmatics in Action. Novitas-ROYAL (Research on Youth and Language), 11(2), 155-168. https://eric.ed.gov/?id=EJ1171091"
     author: Üstünbaş, Ü
     q: 2
@@ -19,7 +19,7 @@ sources:
     kind: causal
     rigour: 1
   - id: üstünbaş-2017-2
-    resource: "https://dergipark.org.tr/en/pub/novitasroyal"
+    resource: "https://eric.ed.gov/?id=EJ1171091"
     title: "Üstünbaş, Ü. (2017). Language Learners' Feelings about Pragmatics in Action. Novitas-ROYAL (Research on Youth and Language), 11(2), 155-168. https://eric.ed.gov/?id=EJ1171091"
     author: Üstünbaş, Ü
     q: 2

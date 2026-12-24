@@ -61,7 +61,7 @@ Authors' discussion in the introduction's themes section about state tests, whic
 
 
 ## Related Claims
-- [Reliability of state test scores is highest near cut-scores or the mean and much lower for very high- or low-performing students](conditional-reliability-low-at-score-tails.md) — related
+- [Reliability of state test scores tends to be highest near cut-scores or the mean and can be much lower for very high- or low-performing students](conditional-reliability-low-at-score-tails.md) — related
 - [Test scores at the floor of a test's score scale contain real information about students' performance, so floor scores do not distort teacher value-added estimates](floor-test-scores-contain-real-information-value-added.md) — reports the opposite
 - [Some educators are concerned that students scoring at the bottom or top of a test's score distribution will negatively affect the value-added estimates of those students' teachers](educator-concern-floor-ceiling-value-added.md) — related
 - [The lower a test's score ceiling, the more teacher value-added estimates shrink toward the average teacher, because ceiling scores contain imprecise information about achievement](lower-ceilings-shrink-value-added-toward-average.md) — a narrower finding that bears on this claim

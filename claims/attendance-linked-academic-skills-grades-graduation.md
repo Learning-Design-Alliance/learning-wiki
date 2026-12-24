@@ -11,7 +11,7 @@ evidence_strength: moderate
 newest_evidence: 2024
 sources:
   - id: uchicago-consortium-on-school-research-2024
-    resource: "https://consortium.uchicago.edu/events-and-resources"
+    resource: "https://eric.ed.gov/?id=ED675591"
     title: "UChicago Consortium on School Research. (2024). Family playbook: How can we understand students' progress in school? Chicago, IL: University of Chicago Consortium on School Research. https://eric.ed.gov/?id=ED675591"
     author: UChicago Consortium on School Research
     q: 2
@@ -55,7 +55,7 @@ The playbook summarizes prior research (citing Attendance Works' compilation of 
 | Stevens 2014 | q3 · associational · r2 | i? | [Unexcused absences quadruple from eighth to ninth grade, explaining most of the drop in gr](absences-quadruple-transition-explain-grade-drop.md) (supports) |
 | Seeskin 2020 | q2 · associational · r2 | i? | [Freshman attendance below 85 percent predicts non-graduation even among students with simi](freshman-attendance-predicts-graduation-independent-of-gpa.md) (supports) |
 | King 2020 | q3 · associational · r3 | i2; i1 | [Students chronically absent (10%+) in the prior year start the following school year 0.22 ](prior-year-chronic-absence-lower-fall-math-achievement.md) (supports); [Even moderately absent students (0.1-4.9% of days) start the following year at significant](moderate-absence-significant-starting-deficit.md) (supports); [Students highly absent (5-9.9% of days) in the prior year, below the chronic threshold, st](highly-absent-below-threshold-lower-starting-math.md) (supports); [Each single prior-year absence is associated with a .010 to .016 SD decrease in fall mathe](single-absence-cumulative-fall-math-decline.md) (supports) |
-| Ehrlich 2014 | q3 · associational · r2 | i? | [Chronically absent preschoolers are much more likely to stay chronically absent, and each ](preschool-absence-predicts-later-chronic-absence-and-reading-risk.md) (supports); [Good attendance is more strongly related to academic gains for students who enter preschoo](attendance-benefits-strongest-low-incoming-skills.md) (qualifies) |
+| Ehrlich 2014 | q3 · associational · r2 | i? | [Chronically absent preschoolers are much more likely to stay chronically absent, and each ](preschool-absence-predicts-later-chronic-absence-and-reading-risk.md) (supports); [Good preschool attendance is more strongly related to math and letter recognition scores for students who enter with lower incoming skills than for those entering with higher skills](attendance-benefits-strongest-low-incoming-skills.md) (qualifies) |
 | Rumberger 2017 | q2 · review · r3 | i? | [Attendance, behavior, and course performance (the ABC indicators) reliably predict which s](abc-early-warning-indicators-predict-dropout.md) (supports) |
 | Julia Gwynne 2009 | q2 · associational · r2 | i? | [Higher absence rates are the most important factor explaining why students with disabiliti](absences-explain-course-performance-gaps-disabilities.md) (supports) |
 | Seeskin 2022 | q2 · associational · r2 | i? | [Attendance Support students maintained a 3.0 GPA despite low attendance but graduated high](condensed-eot-attendance-support-below-average-graduation.md) (supports) |
@@ -81,7 +81,7 @@ The playbook summarizes prior research (citing Attendance Works' compilation of 
 - [Chronically absent preschoolers are much more likely to stay chronically absent, and each successive year of chronic absenteeism compounds risk of low second-grade reading](preschool-absence-predicts-later-chronic-absence-and-reading-risk.md) — a narrower finding that bears on this claim
 - [Descriptively, prior-year chronically absent students achieved over half a standard deviation below their peers at the start of the following year](descriptive-half-sd-chronic-absent-gap.md) — a narrower finding that bears on this claim
 - [Prior-year absence effects on starting achievement are much smaller in reading than mathematics and non-significant in most grade levels](reading-effects-smaller-nonsignificant-most-grades.md) — a narrower finding that bears on this claim
-- [Good attendance is more strongly related to academic gains for students who enter preschool with lower incoming skills than for those entering with higher skills](attendance-benefits-strongest-low-incoming-skills.md) — a narrower finding that bears on this claim
+- [Good preschool attendance is more strongly related to math and letter recognition scores for students who enter with lower incoming skills than for those entering with higher skills](attendance-benefits-strongest-low-incoming-skills.md) — a narrower finding that bears on this claim
 - [Each single prior-year absence is associated with a .010 to .016 SD decrease in fall mathematics starting achievement the following year](single-absence-cumulative-fall-math-decline.md) — a narrower finding that bears on this claim
 - [Ninth grade truancy rates do not differ much by gender, undercutting the hypothesis that gang activity primarily drives absenteeism](truancy-rates-similar-by-gender.md) — related
 - [Peer victimization is associated with more school absences and lower grades and achievement among school-aged students](peer-victimization-academic-costs.md) — a narrower finding that bears on this claim

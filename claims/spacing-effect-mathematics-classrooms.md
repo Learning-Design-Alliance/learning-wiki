@@ -11,7 +11,7 @@ evidence_strength: weak
 newest_evidence: 2020
 sources:
   - id: rohrer-2020
-    resource: "https://link.springer.com/journal/10648"
+    resource: "https://eric.ed.gov/?id=ED611830"
     title: "Rohrer, D., Dedrick, R. F., & Hartwig, M. K. (2020). The scarcity of interleaved practice in mathematics textbooks. Educational Psychology Review, 32, 873–883. https://eric.ed.gov/?id=ED611830"
     author: "Rohrer, D., Dedrick, R. F., & Hartwig, M. K."
     q: 2

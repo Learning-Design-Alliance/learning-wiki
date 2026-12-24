@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Secondary students who received more LLI or were pulled out of other classes were particularly negatively affected, possibly from missing grade-level content
-description: Secondary students who received more LLI or were pulled out of other classes were particularly negatively affected, possibly from missing grade-level content
+title: "Secondary students who received more LLI did worse on ELA/literacy standards, and those taught in pullout groups did worse on both reading tests, possibly from missing grade-level content"
+description: "Secondary students who received more LLI did worse on ELA/literacy standards, and those taught in pullout groups did worse on both reading tests, possibly from missing grade-level content"
 id: lli-more-dosage-pullout-negatively-affected
 aliases: [lli-pull-out-students-particularly-negatively-affected]
 status: review
@@ -21,7 +21,7 @@ sources:
     rigour: "?"
 ---
 
-# Secondary students who received more LLI or were pulled out of other classes were particularly negatively affected, possibly from missing grade-level content
+# Secondary students who received more LLI did worse on ELA/literacy standards, and those taught in pullout groups did worse on both reading tests, possibly from missing grade-level content
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r?` · `q3`
@@ -30,9 +30,9 @@ sources:
 
 ## Subclaims
 
-`q3 i?` Students who received more LLI or were pulled out of other classes to receive LLI were particularly negatively affected, possibly as a result of missing grade-level content. [→ Naihobe Gonzalez 2018](#naihobe-gonzalez-2018)
+`q3 i?` Receiving at least 48 LLI sessions had no impact on reading comprehension and a larger negative impact on ELA/literacy scores (about 10 months of learning) than being assigned to LLI overall (about 5.5 months). [→ Naihobe Gonzalez 2018](#naihobe-gonzalez-2018)
 
-`q3 i?` Students who were pulled out of other classes to receive LLI were particularly negatively affected, possibly as a result of missing grade-level content. [→ Naihobe Gonzalez 2018](#naihobe-gonzalez-2018)
+`q3 i?` The impact of LLI on both the reading comprehension and ELA/literacy tests was worse for students taught in pullout groups, which the authors suggest may reflect missed grade-level content. [→ Naihobe Gonzalez 2018](#naihobe-gonzalez-2018)
 
 ## Evidence
 
@@ -42,7 +42,7 @@ Naihobe Gonzalez, Sophie MacIntyre, Pilar Beccar-Varela. (2018). Leveled Literac
 
 `q3 · i?` · `causal · r?`
 
-The brief's key findings report this subgroup pattern from the Oakland RCT, with the authors' stated possible explanation being missed grade-level content. No effect sizes or subgroup test statistics are printed.
+The brief's key findings report this subgroup pattern from the Oakland RCT, with the authors' stated possible explanation being missed grade-level content. The loss on ELA/literacy is given as about 10 months of learning for students with at least 48 sessions, against 5.5 months for all students assigned to LLI; no standardised effect sizes or subgroup test statistics are printed. The lottery assigned groups to LLI or control, not to a dosage or a pullout format, so these patterns are less certain than the overall effect.
 
 > "Students who received more LLI or were pulled out of other classes to receive LLI were particularly negatively affected, possibly as a result of missing grade-level content."
 

@@ -12,7 +12,7 @@ newest_evidence: 2022
 recheck_by: 2025
 sources:
   - id: shyjka-2022
-    resource: "https://www.cps.edu/about/departments/talent/"
+    resource: "https://eric.ed.gov/?id=ED623750"
     title: "Shyjka, A. (2022). Reaching for improvement: Teacher evaluation and its role in instructional improvement. Chicago, IL: University of Chicago Consortium on School Research. https://eric.ed.gov/?id=ED623750"
     author: Shyjka, A.
     q: 2

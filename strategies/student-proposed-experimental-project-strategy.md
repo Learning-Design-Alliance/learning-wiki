@@ -44,7 +44,6 @@ In the proposal seminar stage, the student "must present the necessary materials
 ## Claims
 
 - [Students hold mixed views on whether the project's high degree of freedom facilitates failures such as lack of responsibility](../claims/survey-freedom-risk-mixed-perception.md) [+W]
-- [Students mostly agree the methodology resembles job-market challenges and could extend to other disciplines, with reservations](../claims/survey-job-market-and-transferability-perceptions.md) [+W]
 - [Students report the activities as highly motivating and time management as essential to project success](../claims/survey-motivation-and-time-management.md) [+W]
 - [Students report that the active lab methodology supports content fixation, creativity and protagonism](../claims/survey-positive-perceptions-fixation-creativity-protagonism.md) [+W]
 

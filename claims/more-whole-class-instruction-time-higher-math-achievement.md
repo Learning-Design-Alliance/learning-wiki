@@ -12,7 +12,7 @@ newest_evidence: 2013
 source_checked: 2026-10-20
 sources:
   - id: douglas-h-clements-2013
-    resource: "https://ies.ed.gov/ncee/"
+    resource: "https://eric.ed.gov/?id=ED544189"
     title: "Douglas H. Clements, Roberto Agodini, Barbara Harris. (2013). Instructional Practices and Student Math Achievement: Correlations from a Study of Math Curricula (Issue Brief). Washington, DC: U.S. Department of Education, Institute of Education Sciences, National Center for Education Evaluation and Regional Assistance. https://eric.ed.gov/?id=ED544189"
     author: Douglas H. Clements, Roberto Agodini, Barbara Harris
     q: 2

@@ -38,7 +38,7 @@ sources:
 
 ## Subclaims
 
-`q2 i?` The Treatment section coefficient was positive and significant across all models, with students likely to increase almost a point in grades relative to the Traditional section. [→ J. Pulgar 2019](#j-pulgar-2019)
+`q2 i?` The Treatment section coefficient was positive and significant across all models, with Treatment students scoring almost a point higher on the physics test (grades run from 1 to 7) than comparable Traditional-section students. [→ J. Pulgar 2019](#j-pulgar-2019)
 
 `q2 i?` Students under the Treatment condition were likely to increase almost a point in their physics grades compared to what Traditional-section students would score under similar conditions. [→ J. Pulgar 2019](#j-pulgar-2019-2)
 
@@ -50,7 +50,7 @@ J. Pulgar, Cristian Candia, P. Leonardi. (2019). Undergrad classroom cooperation
 
 `q2 · i?` · `causal · r1`
 
-OLS regression models predicting physics grades on three algebra-based problems for 67 students across the three sections, controlling for confounding variables. The article reports the Treatment-versus-Traditional coefficient as "positive and signiﬁcant, with a large effect over physics grades in all models", worth almost a point in grades.
+OLS regression models predicting physics grades on three algebra-based problems for 67 students across the three sections, controlling for confounding variables. The article reports the Treatment-versus-Traditional coefficient as "positive and signiﬁcant, with a large effect over physics grades in all models", worth almost a point in grades. Each condition was a single class section and no random assignment is reported, so the difference may also reflect the section or its instructor.
 
 > "The regression co- eﬃcient for the Treatment section is positive and signiﬁcant, with a large effect over physics grades in all models, even after controlling for all the confounding variables."
 
@@ -65,8 +65,7 @@ OLS multiple regression of physics grades, from an algebra-based physics test, o
 > "Students under the Treatment condition are likely to increase almost a point in their grades, compared to what students in the Traditional section would score under similar conditions."
 
 ## Discussion
-
-
+Problems in the article itself, found on checking this page against it: The text says the Treatment coefficient is significant in all models, but in the extracted text of Figure 4 the sixth model (F, good-student centrality) shows 0.89 with no significance star; the other five are starred (0.93 to 1.16).
 
 ## Related Claims
 

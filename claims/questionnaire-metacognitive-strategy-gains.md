@@ -12,7 +12,7 @@ newest_evidence: 2009
 source_checked: 2026-12-01
 sources:
   - id: zhao-2009
-    resource: "https://www.ccsenet.org/journal/index.php/elt"
+    resource: "https://eric.ed.gov/?id=EJ1083695"
     title: "Zhao, N. (2009). Metacognitive Strategy Training and Vocabulary Learning of Chinese College Students. English Language Teaching, 2(4). https://eric.ed.gov/?id=EJ1083695"
     author: Zhao, N.
     q: 2
@@ -20,7 +20,7 @@ sources:
     kind: causal
     rigour: 1
   - id: zhao-2009-2
-    resource: "https://www.ccsenet.org/journal/index.php/elt"
+    resource: "https://eric.ed.gov/?id=EJ1083695"
     title: "Zhao, N. (2009). Metacognitive Strategy Training and Vocabulary Learning of Chinese College Students. English Language Teaching, 2(4). https://eric.ed.gov/?id=EJ1083695"
     author: Zhao, N.
     q: 2

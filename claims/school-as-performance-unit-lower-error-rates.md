@@ -11,7 +11,7 @@ evidence_strength: moderate
 newest_evidence: 2010
 sources:
   - id: peter-z-schochet-2010
-    resource: "https://ies.ed.gov/ncee/"
+    resource: "https://eric.ed.gov/?id=ED511026"
     title: "Peter Z. Schochet, Hanley S. Chiang. (2010). Error Rates in Measuring Teacher and School Performance Based on Student Test Score Gains. Washington, DC: National Center for Education Evaluation and Regional Assistance, Institute of Education Sciences, U.S. Department of Education. https://eric.ed.gov/?id=ED511026"
     author: Peter Z. Schochet, Hanley S. Chiang
     q: 2

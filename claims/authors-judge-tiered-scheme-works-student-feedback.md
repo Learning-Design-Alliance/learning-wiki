@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Authors judge the revised tiered scheme successful, with advanced tasks rewarding and learnable by choice
-description: Authors judge the revised tiered scheme successful, with advanced tasks rewarding and learnable by choice
+title: "Instructors judged that assessment with a required basic tier and optional advanced tasks worked in upper-level physics courses, based on student feedback and their own impressions"
+description: "Instructors judged that assessment with a required basic tier and optional advanced tasks worked in upper-level physics courses, based on student feedback and their own impressions"
 id: authors-judge-tiered-scheme-works-student-feedback
 status: review
 generated:
@@ -21,14 +21,14 @@ sources:
     rigour: 2
 ---
 
-# Authors judge the revised tiered scheme successful, with advanced tasks rewarding and learnable by choice
+# Instructors judged that assessment with a required basic tier and optional advanced tasks worked in upper-level physics courses, based on student feedback and their own impressions
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q1`
 > **Currency** · newest study 2017 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q1 i?` The authors believe the current assessment scheme works: some students enjoy the optional advanced problems and report learning a lot, and the authors perceive a correlation between achievement of learning outcomes and final grades. [→ Timo A. Nieminen 2017](#timo-a-nieminen-2017)
+`q1 i?` The authors believe their scheme of required basic tasks and optional advanced tasks works: student feedback is that some enjoy the advanced problems and learn a lot from them, and the authors perceive a correlation between achievement of learning outcomes and final grades. [→ Timo A. Nieminen 2017](#timo-a-nieminen-2017)
 
 ## Evidence
 

@@ -47,5 +47,5 @@ Fisher's Exact Test moderator analysis splitting students by initial correctness
 ## Related Claims
 - [For students who solved the initial problem incorrectly, Cue + Video significantly outperformed Cue Only on near transfer but not far transfer](low-prior-knowledge-cue-video-near-transfer-only.md) — related
 - [Training with video solutions (with or without visual cues) produces significantly better near-transfer performance than visual cues alone in algebra-based physics](video-solutions-better-near-transfer-than-cues.md) — a broader claim this one bears on
-- [After working through the tutorial, all eight interviewed students drew correct free body diagrams and Newton's second law equations for a near-transfer three-box problem](post-tutorial-near-far-transfer-success.md) — related
+- [After working through a video tutorial, all eight interviewed students set up a similar three-box problem correctly, though some still doubted that the boxes push on each other equally](post-tutorial-near-far-transfer-success.md) — related
 - [No significant difference between training conditions on far transfer problems overall](no-far-transfer-difference-overall.md) — related

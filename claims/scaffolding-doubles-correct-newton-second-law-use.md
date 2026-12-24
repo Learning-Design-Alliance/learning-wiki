@@ -45,8 +45,8 @@ Chi-square analyses of problem-solving-approach categories (Tables 5-7): percent
 
 
 ## Related Claims
-- [Scaffolding supports for analogical problem solving help calculus-based introductory physics students solve a static friction problem correctly](analogical-scaffolding-improves-friction-problem-solving.md) — possibly the same claim (merge candidate)
+- [Introductory physics students given a solved analogous problem with guiding questions used Newton's second law correctly on a static friction problem more often than classmates who worked without support](analogical-scaffolding-improves-friction-problem-solving.md) — possibly the same claim (merge candidate)
 - [Intervention 3 (solved analogical problem plus explaining the meaning of the static-friction inequality) worked better for calculus-based students than for algebra-based students](intervention-3-course-type-moderation.md) — related
-- [After working through the tutorial, all eight interviewed students drew correct free body diagrams and Newton's second law equations for a near-transfer three-box problem](post-tutorial-near-far-transfer-success.md) — related
+- [After working through a video tutorial, all eight interviewed students set up a similar three-box problem correctly, though some still doubted that the boxes push on each other equally](post-tutorial-near-far-transfer-success.md) — related
 - [In intervention 2, most students' qualitative predictions about static friction on a steeper incline fell into three categories, and not all students discovered the inconsistency between their prediction and their calculation](prediction-calculation-conflict-not-always-noticed.md) — related
 - [Scaffolding supports involving an analogical tension problem significantly improved introductory physics students' performance on a friction problem involving a strong alternative conception, except for calculus-based intervention group 1](scaffolding-improves-friction-problem-performance.md) — related

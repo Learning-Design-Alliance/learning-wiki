@@ -45,6 +45,6 @@ Finding from semi-structured interviews across phases: "mentors provided by the 
 
 
 ## Related Claims
-- [IT entrepreneurs' desired mentoring support changes across the conception, start-up and growth phases of their entrepreneurial career](mentoring-support-needs-vary-by-entrepreneurial-phase.md) — related
+- [IT entrepreneurs at the conception, start-up and growth phases describe wanting different kinds of support from a mentor](mentoring-support-needs-vary-by-entrepreneurial-phase.md) — related
 - [Conception-phase entrepreneurs attend more to surface-level mentor characteristics such as age, gender, race and language than entrepreneurs at later phases](surface-level-characteristics-matter-most-at-conception.md) — related
 - [Entrepreneurs' intentions towards mentoring are influenced by peers and superiors, while family influence is marginal](peer-and-superior-influence-mentoring-intentions.md) — related

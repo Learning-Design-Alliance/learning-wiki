@@ -24,7 +24,7 @@ A five-item scenario-based constructed-response assessment developed by Talbot e
 
 ### Claims
 
-- [Cronbach's alpha for FASCI scores (FA 0.62, SCI 0.51) falls well below the 0.80 target for an open-ended scenario-based instrument](../claims/fasci-cronbach-alpha-below-target.md) [~M]
+- [Scores on FASCI, a five-item open-ended scenario measure of STEM teacher strategic knowledge, fall well below the 0.80 reliability target (alpha 0.62 and 0.51), and doubling the items is estimated not to reach it](../claims/fasci-cronbach-alpha-below-target.md) [~M]
 - [Standard errors of measurement show precision insufficient for most decisions: SEM Δ for SCI is about 0.35 (95% CI ±0.70), making criterion-referenced SCI decisions very difficult to defend](../claims/sem-shows-insufficient-precision-fasci.md) [~M]
 - [D Studies show adding items, not raters, is the best way to improve FASCI reliability: doubling items to ten raises relative reliability to about 0.71 (FA) and 0.64 (SCI)](../claims/d-study-adding-items-beats-adding-raters.md) [+W]
 - [In the G Study, most observed-score variance lies in the person-by-item interaction for FA (~60%) and in the items themselves for SCI (42%)](../claims/g-study-variance-items-dominate-error.md) [~W]

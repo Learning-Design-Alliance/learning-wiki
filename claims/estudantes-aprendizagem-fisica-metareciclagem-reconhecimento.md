@@ -64,5 +64,4 @@ Methods section describing participants: 12 first-year high school students aged
 
 
 ## Related Claims
-- [The authors' mentored projects show high competition placement rates and frequent publication](mentored-science-project-outcome-rates.md) — related
 - [Science fair mentor networks determine county participation: when individual mentors stop, county competition support collapses](mentor-networks-determine-competition-participation.md) — related

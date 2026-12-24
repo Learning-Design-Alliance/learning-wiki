@@ -49,4 +49,4 @@ Grade data disaggregated by pronoun identification (Nshe = 91, NHe = 37) from th
 - [She-identifying students gain in physiological state and test-taking self-efficacy but do not close the gap to he-identifying peers in these dimensions](she-students-gain-but-not-catch-up-physio-test-taking.md) — related
 - [Gender disparities in CT education show a very small but statistically significant overall effect favoring males (g = 0.106)](small-significant-gender-gap-ct-overall.md) — a broader claim this one bears on
 - [Testimony at a 1987 congressional hearing argued that the SAT underpredicts girls' academic performance, citing averages 61 points below boys' despite higher grades](sat-underpredicts-girls-performance.md) — related
-- [Team-Based Learning in an IPLS course produces a small positive overall self-efficacy shift for she-identifying students](tbl-ipls-overall-self-efficacy-gain-she-students.md) — related
+- [She-identifying students in a Team-Based Learning IPLS course report slightly higher physics self-efficacy at the end of the semester than at the start](tbl-ipls-overall-self-efficacy-gain-she-students.md) — related

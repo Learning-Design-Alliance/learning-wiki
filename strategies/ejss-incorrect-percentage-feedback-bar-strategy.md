@@ -42,7 +42,7 @@ The paper recommends a visual indicator showing the percentage of students who p
 ## Claims
 
 - [Online-related decreases in MCMR difficulty arise from students choosing incorrect responses in addition to correct ones, not from choosing no correct responses](../claims/mcmr-online-decrease-mixed-correct-incorrect-selection.md) [~W]
-- [Even students who choose the wrong answer on a multiple-choice physics question can generate the correct explanation when prompted for alternatives](../claims/wrong-answer-students-generate-correct-explanations.md) [+W]
+- [Some students who choose the wrong answer to a multiple-choice physics question can explain the correct one when asked to justify every option: 11 of 13 on one question, but only three on another](../claims/wrong-answer-students-generate-correct-explanations.md) [+W]
 - [Asking students to draw a graph before showing multiple-choice options leads to a significantly higher percentage ultimately answering the clicker question correctly](../claims/draw-graph-first-improves-clicker-answers.md) [+W]
 
 ## Related Patterns

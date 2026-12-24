@@ -42,7 +42,7 @@ The Instructional Improvement Support System (IISS) is a framework describing th
 - [Colleagues were the most cited influential resource supporting instructional improvement efforts across seven Chicago schools](../claims/colleagues-most-cited-resource-instructional-improvement.md) [+W]
 - [Personalized, practice-focused collaboration around classroom observations was particularly impactful for teachers' practice improvement efforts](../claims/personalized-practice-focused-collaboration-observations-impactful.md) [+W]
 - [Programmatic churn from constant turnover of curricula and initiatives hindered teachers' capacity for personalized, evaluation-driven improvement](../claims/programmatic-churn-hinders-personalized-improvement.md) [+W]
-- [Trusting teacher-evaluator relationships lessened evaluation anxiety and encouraged teachers to welcome and use REACH feedback](../claims/trusting-teacher-evaluator-relationships-reduce-anxiety.md) [+W]
+- [Teachers who trusted their evaluators reported less anxiety about evaluation and were more open to using the feedback from it](../claims/trusting-teacher-evaluator-relationships-reduce-anxiety.md) [+W]
 
 ## Related Theories
 

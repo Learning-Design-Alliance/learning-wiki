@@ -84,8 +84,7 @@ Dichotomous simulation correlations in the same Table IX analysis (N=153): the c
 > "When it comes to the correlation between the rubric -graded FR performance and the dichotomous multiple-choice simulation, the correlation coefficient for Question 1 is similarly high but the correlation coefficient for Question 2 drops to 0.483."
 
 ## Discussion
-
-
+Problems in the article itself, found on checking this page against it: Both scores come from the same written answers, and the weights were set to match the rubric, so a higher weighted correlation is partly built in; the authors say so for the between-course comparison.
 
 ## Related Claims
 

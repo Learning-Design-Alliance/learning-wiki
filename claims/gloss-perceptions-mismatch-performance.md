@@ -57,5 +57,5 @@ Descriptive questionnaire (24 items, in Chinese) administered to all subjects af
 - [Embedded text aids went with 10-15% higher comprehension scores in a chemistry-text study of about 200 tenth graders, but a larger social studies replication found no significant difference](embedded-aids-improve-reading-comprehension.md) — related
 - [In Salem's (2006) CALL study, adding more gloss types beyond L1 textual glosses progressively lowered reading comprehension scores](salem-more-gloss-types-lower-scores.md) — related
 - [Progress is greatest when vocabulary questions match the student's proficiency level while grammar and reading comprehension questions are set one level lower](personalized-strategy-vocabulary-matched-grammar-reading-lower.md) — related
-- [Multimedia glosses of all three types improved EFL learners' reading comprehension from pre-test to post-test](multimedia-glosses-improve-efl-reading-comprehension.md) — related
+- [EFL learners scored higher on reading passages when multimedia glosses were available than on the same passages without glosses earlier that day](multimedia-glosses-improve-efl-reading-comprehension.md) — related
 - [93.05% of the tertiary Saudi EFL learners preferred reading glossed texts over non-glossed texts.](saudi-efl-learners-prefer-glossed-texts-93-percent.md) — related

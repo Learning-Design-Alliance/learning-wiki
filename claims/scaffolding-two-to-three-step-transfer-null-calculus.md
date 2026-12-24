@@ -46,7 +46,7 @@ Recitation-quiz study in which calculus-based students were randomly divided int
 
 
 ## Related Claims
-- [Scaffolding supports for analogical problem solving help calculus-based introductory physics students solve a static friction problem correctly](analogical-scaffolding-improves-friction-problem-solving.md) — related
+- [Introductory physics students given a solved analogous problem with guiding questions used Newton's second law correctly on a static friction problem more often than classmates who worked without support](analogical-scaffolding-improves-friction-problem-solving.md) — related
 - [First-year physics graduate students largely succeed on the three-step putty problem without scaffolding, providing an upper-limit benchmark of 9.2 out of 10](graduate-benchmark-putty-problem.md) — related
 - [Scaffolding interventions did not significantly improve calculus-based students' putty-problem scores, while all three intervention groups in the algebra-based course scored significantly better than the comparison group (p < 0.05)](interventions-course-dependent-effects.md) — a broader claim this one bears on
 - [Learning from a solved isomorphic problem with scaffolding significantly improves introductory students' quiz-problem scores in the algebra-based course (all three interventions) and for the struggle-first intervention in the calculus-based course](isomorphic-solved-problem-scaffolding-improves-quiz-scores.md) — reports the opposite

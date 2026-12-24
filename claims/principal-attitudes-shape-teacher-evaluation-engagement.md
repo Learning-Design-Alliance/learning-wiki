@@ -11,7 +11,7 @@ evidence_strength: moderate
 newest_evidence: 2022
 sources:
   - id: shyjka-2022
-    resource: "https://www.cps.edu/about/departments/talent/"
+    resource: "https://eric.ed.gov/?id=ED623750"
     title: "Shyjka, A. (2022). Reaching for improvement: Teacher evaluation and its role in instructional improvement. Chicago, IL: University of Chicago Consortium on School Research. https://eric.ed.gov/?id=ED623750"
     author: Shyjka, A.
     q: 2
@@ -45,7 +45,7 @@ Interview study across 7 CPS schools found that "Principals' attitudes toward an
 
 
 ## Related Claims
-- [Trusting teacher-evaluator relationships lessened evaluation anxiety and encouraged teachers to welcome and use REACH feedback](trusting-teacher-evaluator-relationships-reduce-anxiety.md) — related
+- [Teachers who trusted their evaluators reported less anxiety about evaluation and were more open to using the feedback from it](trusting-teacher-evaluator-relationships-reduce-anxiety.md) — related
 - [Most principals in EPIC sites have positive attitudes toward EPIC and merit pay in general](epic-principals-positive-attitudes-merit-pay.md) — related
 - [Most CPS teachers and administrators reported the REACH evaluation process improved classroom instruction and student learning](reach-evaluation-perceived-instruction-improvement.md) — related
 - [Teachers report the REACH observation process encouraged reflection and that they used observation feedback to improve their teaching](reach-observation-process-reflection-and-feedback-use.md) — related

@@ -12,7 +12,7 @@ newest_evidence: 2009
 source_checked: 2026-11-01
 sources:
   - id: means-2009
-    resource: "https://www.ed.gov/about/offices/list/opepd/ppss/reports.html"
+    resource: "https://eric.ed.gov/?id=ED505824"
     title: "Means, Toyama, Murphy, Bakia, & Jones. (2009). Evaluation of Evidence-Based Practices in Online Learning: A Meta-Analysis and Review of Online Learning Studies. U.S. Department of Education. https://eric.ed.gov/?id=ED505824"
     author: "Means, Toyama, Murphy, Bakia, & Jones"
     q: 3

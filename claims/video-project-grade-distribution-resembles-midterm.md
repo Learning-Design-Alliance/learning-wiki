@@ -46,4 +46,3 @@ Observational comparison of the video project's grade distribution with the cour
 
 ## Related Claims
 - [The outreach course attracted disproportionately few top-grade students: only about 3% of the top 10% students took the elective, and some student productions treated the physics superficially](outreach-course-top-students-underrepresented.md) — related
-- [Students mostly agree the methodology resembles job-market challenges and could extend to other disciplines, with reservations](survey-job-market-and-transferability-perceptions.md) — related

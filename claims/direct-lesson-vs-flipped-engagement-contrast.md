@@ -1,7 +1,7 @@
 ---
 type: claim
-title: A previous direct-lesson introduction of Audacity produced weak engagement and no materials, while the flipped-classroom format produced engagement and educational materials
-description: A previous direct-lesson introduction of Audacity produced weak engagement and no materials, while the flipped-classroom format produced engagement and educational materials
+title: "In one pre-service physics course, a direct lesson on Audacity was followed by weak engagement and no materials, while a later flipped cohort of four teachers each made a learning path"
+description: "In one pre-service physics course, a direct lesson on Audacity was followed by weak engagement and no materials, while a later flipped cohort of four teachers each made a learning path"
 id: direct-lesson-vs-flipped-engagement-contrast
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# A previous direct-lesson introduction of Audacity produced weak engagement and no materials, while the flipped-classroom format produced engagement and educational materials
+# In one pre-service physics course, a direct lesson on Audacity was followed by weak engagement and no materials, while a later flipped cohort of four teachers each made a learning path
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
 > **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` In the previous TFA course (about ten participants), introducing Audacity by a participate lesson yielded very weak engagement and no educational materials, in contrast to the flipped cohort's production. [→ Vera Montalbano 2016](#vera-montalbano-2016)
+`q2 i?` In the previous TFA course (about ten participants), introducing Audacity by a participate lesson yielded very weak engagement and no educational materials, whereas each of the four teachers in the later flipped cohort designed and presented a learning path with a multimedia tool. [→ Vera Montalbano 2016](#vera-montalbano-2016)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Vera Montalbano. (2016). Promoting Multimedia in Physics Teaching Through the Fl
 
 `q2 · i?` · `design · r2`
 
-Retrospective comparison in section 3.1 between the earlier direct-lesson Audacity introduction (about ten participants) and the flipped-classroom pilot. The author states "the assessment was disappointing: very weak engagement for teachers and no production of educational materials". No effect size is printed.
+Retrospective comparison in section 3.1 between the earlier direct-lesson Audacity introduction (about ten participants) and the flipped-classroom pilot. The author states "the assessment was disappointing: very weak engagement for teachers and no production of educational materials". No effect size is printed. The flipped cohort had only four teachers, was assigned to produce a learning path, and chose among four tools, and the author describes them as excellent and highly interested students, so the cohorts are not comparable.
 
 > "In this case, the assessment was disappointing: very weak engagement for teachers and no production of educational materials."
 

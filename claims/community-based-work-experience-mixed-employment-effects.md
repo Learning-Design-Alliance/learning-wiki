@@ -45,6 +45,6 @@ WWC systematic review of three group-design studies (Baer et al. 2011; Cimera 20
 
 
 ## Related Claims
-- [Community-based work programs for transition-age students with disabilities show mixed effects on employment outcomes](community-based-work-programs-mixed-employment-effects.md) — possibly the same claim (merge candidate)
+- [Community-based work experience programs show mixed effects on employment for students with disabilities: one of three quasi-experiments found a gain and two found no significant effect](community-based-work-programs-mixed-employment-effects.md) — possibly the same claim (merge candidate)
 - [Way2Work Maryland did not affect employment or expectation outcomes as of 24 months after enrollment](way2work-no-employment-expectation-effects.md) — related
 - [LLC produced large impacts on service use in the two years after enrollment, particularly services the program intended to offer](llc-large-impact-service-use-two-years.md) — related

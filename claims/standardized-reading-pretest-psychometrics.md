@@ -12,7 +12,7 @@ newest_evidence: 2010
 recheck_by: 2013
 sources:
   - id: babaie-shalmani-2010
-    resource: "https://www.ccsenet.org/elt"
+    resource: "https://eric.ed.gov/?id=EJ1081980"
     title: "Babaie Shalmani, H. & Khalili Sabet, M. (2010). Pictorial, Textual, and Picto-Textual Glosses in E-Reading: A Comparative Study. English Language Teaching, 3(4). https://eric.ed.gov/?id=EJ1081980"
     author: "Babaie Shalmani, H. & Khalili Sabet, M."
     q: 2
@@ -20,7 +20,7 @@ sources:
     kind: causal
     rigour: 2
   - id: babaie-shalmani-2010-2
-    resource: "https://www.ccsenet.org/elt"
+    resource: "https://eric.ed.gov/?id=EJ1081980"
     title: "Babaie Shalmani, H. & Khalili Sabet, M. (2010). Pictorial, Textual, and Picto-Textual Glosses in E-Reading: A Comparative Study. English Language Teaching, 3(4). https://eric.ed.gov/?id=EJ1081980"
     author: "Babaie Shalmani, H. & Khalili Sabet, M."
     q: 2

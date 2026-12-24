@@ -11,7 +11,7 @@ evidence_strength: weak
 newest_evidence: 2014
 sources:
   - id: zhang-et-al-2014
-    resource: "http://www.aabri.com/copyright.html"
+    resource: "https://eric.ed.gov/?id=EJ1055303"
     title: "Yi Zhang, Qiang Fei, Munir Quddus, Carolyn Davis. (2014). An examination of the impact of early intervention on learning outcomes of at-risk students. Research in Higher Education Journal, Volume 26. https://eric.ed.gov/?id=EJ1055303"
     author: Yi Zhang, Qiang Fei, Munir Quddus, Carolyn Davis
     q: 2
@@ -19,7 +19,7 @@ sources:
     kind: causal
     rigour: 1
   - id: zhang-et-al-2014-2
-    resource: "http://www.aabri.com/copyright.html"
+    resource: "https://eric.ed.gov/?id=EJ1055303"
     title: "Yi Zhang, Qiang Fei, Munir Quddus, Carolyn Davis. (2014). An examination of the impact of early intervention on learning outcomes of at-risk students. Research in Higher Education Journal, Volume 26. https://eric.ed.gov/?id=EJ1055303"
     author: Yi Zhang, Qiang Fei, Munir Quddus, Carolyn Davis
     q: 2

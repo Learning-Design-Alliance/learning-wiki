@@ -42,7 +42,7 @@ This is the training procedure the article describes for the experimental group.
 ## Claims
 
 - [Before training, Chinese college students rarely used metacognitive strategies in vocabulary learning, with planning strategies the least used](../claims/baseline-low-metacognitive-strategy-use.md) [+W]
-- [Experimental-group students who received metacognitive strategy training outperformed control-group students on the post-training vocabulary test](../claims/metacognitive-training-vocabulary-posttest-gain.md) [+W]
+- [Chinese college students taught metacognitive as well as cognitive vocabulary strategies scored higher on a vocabulary post-test than a class taught cognitive strategies only](../claims/metacognitive-training-vocabulary-posttest-gain.md) [+W]
 - [After metacognitive strategy training, students' reported use of metacognitive strategies improved on all 28 questionnaire items except MO3, with planning strategies showing the largest gain](../claims/questionnaire-metacognitive-strategy-gains.md) [+W]
 - [Socially oriented metacognitive strategies remained the weakest after training, with four items still below the scale average](../claims/social-strategies-lowest-after-training.md) [~W]
 - [After explicit metacognitive strategy instruction, ESL learners reported using more monitoring and assessment strategies but not more planning strategies](../claims/metacognitive-instruction-increases-monitoring-assessment-not-planning.md) [~W]

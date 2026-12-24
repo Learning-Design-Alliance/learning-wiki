@@ -11,7 +11,7 @@ evidence_strength: weak
 newest_evidence: 2022
 sources:
   - id: breaking-barriers-2022
-    resource: "https://WestEd.org/permissions"
+    resource: "https://eric.ed.gov/?id=ED621273"
     title: "Breaking Barriers, California Alliance of Child and Family Services, Santa Clara County Office of Education, & WestEd. (2022). Supporting California's children through a whole child approach: A field guide for creating integrated, school-based systems of care. https://eric.ed.gov/?id=ED621273"
     author: "Breaking Barriers, California Alliance of Child and Family Services, Santa Clara County Office of Education, & WestEd"
     q: 1

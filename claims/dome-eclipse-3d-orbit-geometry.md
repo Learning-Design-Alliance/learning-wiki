@@ -51,4 +51,4 @@ The article asserts that "By teaching eclipses in a dome, the students correctly
 ## Related Claims
 - [Astronomy educators argue that flat textbook diagrams of the lunar phases make the three-dimensional phenomenon harder to understand and obscure the difference between phases and eclipses](bidimensional-schemes-hinder-phase-learning.md) — related
 - [Most preservice teachers believe the Moon does not rotate on its axis, and none correctly explained the Moon's same-face motion or a lunar eclipse](moon-motion-misconceptions-preservice-teachers.md) — related
-- [A three-dimensional two-body projection in alternative inertial frames addresses student perplexity about orbits of each body in the center-of-mass system](two-body-3d-projection-center-of-mass-confusion.md) — related
+- [Many students are perplexed about how each body's orbit looks in the center-of-mass system, one physics instructor reports, and suggests a simulation that projects both bodies' motion may help](two-body-3d-projection-center-of-mass-confusion.md) — related

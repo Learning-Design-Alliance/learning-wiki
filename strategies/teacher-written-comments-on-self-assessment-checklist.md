@@ -38,7 +38,7 @@ After students self-assess a composition with the checklist, the teacher reads t
 
 ## Claims
 
-- [Self-assessment checklist treatment significantly improves Iranian EFL learners' writing post-test performance compared with a no-feedback control group](../claims/self-assessment-checklist-improves-efl-writing-posttest.md) [+W]
+- [Iranian EFL learners who assessed their own writing with a checklist and received the teacher's written comments on it scored higher on a writing post-test than learners who received no feedback](../claims/self-assessment-checklist-improves-efl-writing-posttest.md) [+W]
 
 ## Related Patterns
 - [Iterative Feedback and Revision Cycles](../patterns/iterative-feedback-and-revision-cycles.md): carries out Expert feedback

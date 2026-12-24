@@ -47,5 +47,5 @@ Case-study of 28 students' mid-term exam responses at CIIT Islamabad; Table I re
 ## Related Claims
 - [Binary and computational questions on resistor networks were nearly uncorrelated, suggesting they do not test the same construct](binary-computational-uncorrelated-constructs.md) — related
 - [Success on the descriptive question guaranteed success on binary and computational questions, but the converse did not hold](descriptive-success-predicts-other-types.md) — related
-- [Most students who computed the network correctly did so without demonstrating deeper conceptual understanding of series and parallel combinations](computation-without-conceptual-understanding.md) — related
+- [In one class, 11 of the 16 students who computed a resistor network correctly could not justify their reasoning about series and parallel combinations in words](computation-without-conceptual-understanding.md) — related
 - [Students heavily compartmentalized the linked binary and computational parts, failing to use the binary answer to build an expectation for the computation](compartmentalization-expectation-building-failure.md) — related

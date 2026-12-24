@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.48550/arXiv.1602.06441"
     title: "Chandralekha Singh. (2016). What Can Learn from PER: Physics Education Research? The Physics Teacher. Originally published 2006. [doi:10.48550/arXiv.1602.06441](https://doi.org/10.48550/arXiv.1602.06441)"
     author: Chandralekha Singh
-    q: 2
+    q: 1
     i: "?"
     kind: theoretical
     rigour: 2
@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Beginning students need effective instructional approaches to help them focus on the "deep" features of problems, because they may not immediately discern that two superficially different problems map onto the same principle. [→ Chandralekha Singh 2016](#chandralekha-singh-2016)
+`q1 i?` Beginning students need effective instructional approaches to help them focus on the "deep" features of problems, because they may not immediately discern that two superficially different problems map onto the same principle. [→ Chandralekha Singh 2016](#chandralekha-singh-2016)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Chandralekha Singh. (2016). What Can Learn from PER: Physics Education Research? The Physics Teacher. Originally published 2006. [doi:10.48550/arXiv.1602.06441](https://doi.org/10.48550/arXiv.1602.06441)
 
-`q2 · i?` · `theoretical · r2`
+`q1 · i?` · `theoretical · r2`
 
 An illustrative argument from the column's "Learning is context-dependent" section, using the angular momentum conservation example of a spinning ballerina versus a collapsing neutron star. It is the author's expert illustration, not a reported study.
 
@@ -48,7 +48,7 @@ An illustrative argument from the column's "Learning is context-dependent" secti
 - [In a rolling pool-ball problem, 76% of students claimed higher friction lowers final speed, versus 43% on the isomorphic spinning-wheel problem](rolling-context-doubles-friction-opposes-speed-response.md) — a narrower finding that bears on this claim
 - [Responses crediting friction with making the object roll fell from 27% on the spinning-wheel problem to 4% on the pool-ball problem](friction-makes-it-roll-responses-fall-across-isomorphs.md) — a narrower finding that bears on this claim
 - [Think-aloud interviews show students superficially map principles from the solved problem to the quiz problem without checking the governing conditions or planning a solution](superficial-mapping-without-applicability-conditions.md) — a narrower finding that bears on this claim
-- [Transfer between isomorphic questions depends on contextual closeness: no significant gain for the far pair (7)-(8) but significant gain for the closer pair (9)-(10)](transfer-depends-on-context-closeness.md) — related
+- [Answering a paired quantitative question first went with better performance on the conceptual question for a momentum pair with similar contexts, but not for a projectile pair that needed farther transfer](transfer-depends-on-context-closeness.md) — related
 - [Angular momentum conservation can be solved pedagogically with the wedge product, with tile area giving the magnitude](wedge-product-angular-momentum-example.md) — related
 - [In classroom implementation, students sometimes express surprise when rescaling collapses data onto a common relation, and differ in when they question what the fitted constant characterizes; no systematic assessment was conducted](informal-observations-student-surprise-rescaling.md) — related
 - [Traditional physics problems are goal-directed, narrow, disconnected, and simplistic, and elicit undesirable problem-solving behaviors in students](traditional-physics-problems-elicit-undesirable-behaviors.md) — related

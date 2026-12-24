@@ -12,7 +12,7 @@ newest_evidence: 2021
 recheck_by: 2024
 sources:
   - id: haarman-2021
-    resource: "https://www.ovpes.org/"
+    resource: "https://eric.ed.gov/?id=EJ1344748"
     title: "Haarman, Susan. (2021). The Data Should Not Speak for Itself: Epistemic Injustice and Data as Rhetoric. Philosophical Studies in Education 52. https://eric.ed.gov/?id=EJ1344748"
     author: Haarman, Susan
     q: 1
@@ -20,7 +20,7 @@ sources:
     kind: theoretical
     rigour: 2
   - id: haarman-2021-2
-    resource: "https://www.ovpes.org/"
+    resource: "https://eric.ed.gov/?id=EJ1344748"
     title: "Haarman, Susan. (2021). The Data Should Not Speak for Itself: Epistemic Injustice and Data as Rhetoric. Philosophical Studies in Education 52. https://eric.ed.gov/?id=EJ1344748"
     author: Haarman, Susan
     q: 1

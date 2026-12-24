@@ -1,7 +1,7 @@
 ---
 type: claim
-title: A three-dimensional two-body projection in alternative inertial frames addresses student perplexity about orbits of each body in the center-of-mass system
-description: A three-dimensional two-body projection in alternative inertial frames addresses student perplexity about orbits of each body in the center-of-mass system
+title: "Many students are perplexed about how each body's orbit looks in the center-of-mass system, one physics instructor reports, and suggests a simulation that projects both bodies' motion may help"
+description: "Many students are perplexed about how each body's orbit looks in the center-of-mass system, one physics instructor reports, and suggests a simulation that projects both bodies' motion may help"
 id: two-body-3d-projection-center-of-mass-confusion
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# A three-dimensional two-body projection in alternative inertial frames addresses student perplexity about orbits of each body in the center-of-mass system
+# Many students are perplexed about how each body's orbit looks in the center-of-mass system, one physics instructor reports, and suggests a simulation that projects both bodies' motion may help
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r1` · `q1`

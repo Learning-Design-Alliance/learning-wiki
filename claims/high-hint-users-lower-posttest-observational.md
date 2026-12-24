@@ -15,7 +15,7 @@ sources:
     title: "Adam C Sales and John F Pane. (2018). Student Log-Data from a Randomized Evaluation of Educational Technology: A Causal Case Study. [doi:10.48550/arXiv.1808.02528](https://doi.org/10.48550/arXiv.1808.02528)"
     author: Adam C Sales and John F Pane
     q: 2
-    i: "?"
+    i: 0
     kind: associational
     rigour: 2
 ---
@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Among CTA1 treatment-group students, high hint users (H=1) scored roughly 0.15 standard deviations lower on the algebra posttest than matched low hint users under three weighting schemes; the article prints weighted estimates but no standardized effect-size statistic, so no effect size is coded. [→ Adam C Sales and John F Pane 2018](#adam-c-sales-and-john-f-pane-2018)
+`q2 i0` Among CTA1 treatment-group students, high hint users (H=1) scored roughly 0.15 standard deviations lower on the algebra posttest than matched low hint users under three weighting schemes (estimates of -0.18, -0.12 and -0.14); an unmeasured difference in ability between the groups could account for the gap. [→ Adam C Sales and John F Pane 2018](#adam-c-sales-and-john-f-pane-2018)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Adam C Sales and John F Pane. (2018). Student Log-Data from a Randomized Evaluation of Educational Technology: A Causal Case Study. [doi:10.48550/arXiv.1808.02528](https://doi.org/10.48550/arXiv.1808.02528)
 
-`q2 · i?` · `associational · r2`
+`q2 · i0` · `associational · r2`
 
-Observational study (propensity score optimal full matching within schools) of 2,108 CTA1 treatment students; OLS, ATE, and TOT weighted estimates were -0.18, -0.12, and -0.14, and all three "agree that being a high hint user decreases posttest scores by around 0.15 standard deviations." No standardized effect-size statistic (d, g, r) is printed for this finding.
+Observational study (propensity score optimal full matching within schools) of 2,108 CTA1 treatment students; OLS, ATE, and TOT weighted estimates were -0.18, -0.12, and -0.14, and all three "agree that being a high hint user decreases posttest scores by around 0.15 standard deviations." Allowing for an unmeasured confounder as important as the pretest, the intervals for all three estimates included zero. A separate principal stratification analysis in the same article pointed the other way: students inclined to ask for hints may have benefited more from the program.
 
 > "The three estimates all roughly agree that being a high hint user decreases posttest scores by around 0.15 standard deviations. That is, they suggest that requesting hints hurts posttest scores."
 

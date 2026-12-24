@@ -45,4 +45,4 @@ Numerical results (type b) shown in Fig. 1, tracing σp,max as a function of σo
 
 
 ## Related Claims
-- [A fairness criterion on the weight and number of Participation Grades keeps their volatility from affecting the reliability of the final laboratory grade (analytical derivation)](performance-grade-fairness-criterion.md) — related
+- [A derivation shows that a lab participation grade worth 5 to 10% of the total, given at least as often as ordinary grades, can fluctuate widely without affecting the reliability of the final grade](performance-grade-fairness-criterion.md) — related

@@ -12,7 +12,7 @@ newest_evidence: 2010
 source_checked: 2026-10-13
 sources:
   - id: fulton-2010
-    resource: "https://www.nctaf.org/resources/events/STEMWingspreadConference.htm"
+    resource: "https://eric.ed.gov/?id=ED521325"
     title: "Fulton, K., Doerr, H., & Britton, T. (2010). STEM Teachers in Professional Learning Communities: A Knowledge Synthesis. National Commission on Teaching & America's Future / WestEd. https://eric.ed.gov/?id=ED521325"
     author: "Fulton, K., Doerr, H., & Britton, T."
     q: 2
@@ -20,7 +20,7 @@ sources:
     kind: review
     rigour: 3
   - id: fulton-2010-2
-    resource: "https://www.nctaf.org/resources/events/STEMWingspreadConference.htm"
+    resource: "https://eric.ed.gov/?id=ED521325"
     title: "Fulton, K., Doerr, H., & Britton, T. (2010). STEM Teachers in Professional Learning Communities: A Knowledge Synthesis. National Commission on Teaching & America's Future / WestEd. https://eric.ed.gov/?id=ED521325"
     author: "Fulton, K., Doerr, H., & Britton, T."
     q: 2

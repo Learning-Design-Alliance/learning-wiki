@@ -72,6 +72,6 @@ SCEF numerical ratings on a four-point scale (SA, GA, GD, SD) introduced in acad
 - [Flipped classroom in dental materials science yields student satisfaction but no significant knowledge advantage over traditional lectures](flipped-classroom-dental-materials-satisfaction-no-knowledge-difference.md) — related
 - [Students report high satisfaction with all three course formats, particularly the blended learning approach](high-satisfaction-blended-local-anaesthesia-course.md) — related
 - [All students appreciated the inverted classroom approach because it freed seminar time for interactive, practice-based learning](inverted-classroom-appreciated-interactive-time.md) — related
-- [A previous direct-lesson introduction of Audacity produced weak engagement and no materials, while the flipped-classroom format produced engagement and educational materials](direct-lesson-vs-flipped-engagement-contrast.md) — related
+- [In one pre-service physics course, a direct lesson on Audacity was followed by weak engagement and no materials, while a later flipped cohort of four teachers each made a learning path](direct-lesson-vs-flipped-engagement-contrast.md) — related
 - [Compared to students in traditional lecture-based courses, HoS students changed in the opposite direction on all four attitude dimensions (significant group × time interactions)](hos-versus-lecture-opposite-attitude-change.md) — related
 - [Majorities of flipped-classroom students reported increased workload and fragmented knowledge delivery](flipped-workload-fragmented-concerns.md) — related

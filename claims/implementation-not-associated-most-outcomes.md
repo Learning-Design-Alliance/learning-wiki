@@ -11,7 +11,7 @@ evidence_strength: moderate
 newest_evidence: 2025
 sources:
   - id: boal-2025
-    resource: "https://ies.ed.gov/ncee/rel/Products/RWR/Publication/108318"
+    resource: "https://eric.ed.gov/?id=ED665871"
     title: "Boal, A., McCullough, S., & Chin, A. (2025). Exploring implementation of trauma-engaged practices in Alaska schools (REL 2025–011). U.S. Department of Education, Institute of Education Sciences, National Center for Education Evaluation and Regional Assistance, Regional Educational Laboratory Northwest. https://eric.ed.gov/?id=ED665871"
     author: "Boal, A., McCullough, S., & Chin, A."
     q: 2

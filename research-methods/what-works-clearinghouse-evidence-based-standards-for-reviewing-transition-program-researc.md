@@ -29,7 +29,7 @@ The review applies a structured evidence-rating framework in which programs rece
 - **What Works Clearinghouse evidence standards and reporting indicators applied to transition research**: The review applies the WWC Procedures and Standards Handbook, Version 2.1, including pilot single-case design standards, to rate transition studies. Reporting indicators include the rating of effectiveness (positive, potentially positive, mixed, no discernible, potentially negative, or negative effects), the improvement index (percentile-point change for an average student), and the extent of evidence rating (small versus medium-to-large, based on number of studies, schools, and participants). SCDs contribute evidence only when at least five studies from three distinct research teams with at least 20 participants meet pilot standards. (Cobb et al. (2013))
 
 ### Claims
-- [Community-based work programs for transition-age students with disabilities show mixed effects on employment outcomes](../claims/community-based-work-programs-mixed-employment-effects.md) [+M]
+- [Community-based work experience programs show mixed effects on employment for students with disabilities: one of three quasi-experiments found a gain and two found no significant effect](../claims/community-based-work-programs-mixed-employment-effects.md) [+M]
 - [Community-based work programs show potentially positive effects on postsecondary education outcomes for students with disabilities](../claims/community-based-work-programs-postsecondary-potentially-positive.md) [+M]
 - [Functional life skills development programs show potentially positive effects on independent living, with a small evidence base](../claims/functional-life-skills-independent-living-potentially-positive.md) [+M]
 

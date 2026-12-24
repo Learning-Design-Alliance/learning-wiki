@@ -66,7 +66,7 @@ Plot of all 60 mean SCI scores with 95% confidence intervals based on SEM δ = 0
 
 ## Related Claims
 - [D Studies show adding items, not raters, is the best way to improve FASCI reliability: doubling items to ten raises relative reliability to about 0.71 (FA) and 0.64 (SCI)](d-study-adding-items-beats-adding-raters.md) — related
-- [Cronbach's alpha for FASCI scores (FA 0.62, SCI 0.51) falls well below the 0.80 target for an open-ended scenario-based instrument](fasci-cronbach-alpha-below-target.md) — related
+- [Scores on FASCI, a five-item open-ended scenario measure of STEM teacher strategic knowledge, fall well below the 0.80 reliability target (alpha 0.62 and 0.51), and doubling the items is estimated not to reach it](fasci-cronbach-alpha-below-target.md) — related
 - [Criterion-referenced tests require empirically-based construct validation studies](criterion-referenced-tests-need-construct-validation.md) — a broader claim this one bears on
 - [Criterion-referenced coefficients Φ(λ) above 0.95 support pass-or-fail decisions about scenario quality at cut-scores based on borderline scenario means](qassh-cut-score-decision-reliability.md) — related
 - [DC estimates tend to be lowest when the cut score is set at the peak of the score distribution, where inconsistent decisions are most likely](dc-lowest-at-score-distribution-peak.md) — related

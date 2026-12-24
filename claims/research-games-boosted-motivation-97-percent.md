@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.48550/arXiv.1506.08128"
     title: "Ole Eggers Bjaelde, Mads Kock Pedersen, Jacob Sherson. (2015). Gamification of Quantum Mechanics Teaching. E-Learn 2014 - New Orleans, LA, United States, October 27-30, 2014. Originally published 2014. [doi:10.48550/arXiv.1506.08128](https://doi.org/10.48550/arXiv.1506.08128)"
     author: Ole Eggers Bjaelde, Mads Kock Pedersen, Jacob Sherson
-    q: 2
+    q: 1
     i: "?"
     kind: causal
     rigour: 1
@@ -28,7 +28,7 @@ sources:
 > **Design limits** · Ole Eggers Bjaelde 2014: no comparison group (read from the study by two models, 2026-11-17)
 
 ## Subclaims
-`q2 i?` In the intervention cohort, 97 per cent of students responded that the research element of the gamified sessions gave them a higher or much higher motivation for learning. [→ Ole Eggers Bjaelde 2015](#ole-eggers-bjaelde-2015)
+`q1 i?` In the intervention cohort, 97 per cent of students responded that the research element of the gamified sessions gave them a higher or much higher motivation for learning. [→ Ole Eggers Bjaelde 2015](#ole-eggers-bjaelde-2015)
 
 ## Evidence
 
@@ -36,9 +36,9 @@ sources:
 
 Ole Eggers Bjaelde, Mads Kock Pedersen, Jacob Sherson. (2015). Gamification of Quantum Mechanics Teaching. E-Learn 2014 - New Orleans, LA, United States, October 27-30, 2014. Originally published 2014. [doi:10.48550/arXiv.1506.08128](https://doi.org/10.48550/arXiv.1506.08128)
 
-`q2 · i?` · `causal · r1`
+`q1 · i?` · `causal · r1`
 
-Self-report finding from the evaluation survey of the 64-student gamified quantum mechanics intervention, reported in the discussion section. The article prints the percentage 97 per cent but no effect size or test, and no raw response distribution for this item is shown in the provided text.
+Self-report finding from the evaluation survey of the 64-student gamified quantum mechanics intervention, reported in the discussion section. There was no comparison group, and the article gives no response distribution for this item.
 
 > "it is a good way of boosting the students' motivation for learning - especially when coupled to research as in our case (97 per cent of students in the present study responded that the research element gave them a higher or much higher motivation for learning)."
 

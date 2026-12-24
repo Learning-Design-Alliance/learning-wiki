@@ -47,7 +47,7 @@ Item-level paired t-tests on the vicarious-learning questions of the SOSESC-P fo
 ## Related Claims
 - [Self-efficacy decreased significantly on all four sources of self-efficacy in the MI courses](self-efficacy-source-subscale-decreases-mi.md) — reports the opposite
 - [She-identifying students show significant self-efficacy gains in all measured course attributes except attention, with test-taking largest](tbl-ipls-attributes-gains-except-attention.md) — related
-- [Team-Based Learning in an IPLS course produces a small positive overall self-efficacy shift for she-identifying students](tbl-ipls-overall-self-efficacy-gain-she-students.md) — a broader claim this one bears on
+- [She-identifying students in a Team-Based Learning IPLS course report slightly higher physics self-efficacy at the end of the semester than at the start](tbl-ipls-overall-self-efficacy-gain-she-students.md) — a broader claim this one bears on
 - [She-identifying students show significant self-efficacy gains in three of four Bandura sources but not vicarious learning](tbl-ipls-three-of-four-sources-gain-she-students.md) — a broader claim this one bears on
 - [Students in large Modeling Instruction introductory physics courses showed a statistically significant decrease in overall physics self-efficacy](mi-large-class-self-efficacy-decrease.md) — related
 - [She-identifying students gain in physiological state and test-taking self-efficacy but do not close the gap to he-identifying peers in these dimensions](she-students-gain-but-not-catch-up-physio-test-taking.md) — related

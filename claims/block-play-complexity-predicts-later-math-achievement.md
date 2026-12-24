@@ -11,7 +11,7 @@ evidence_strength: moderate
 newest_evidence: 2002
 sources:
   - id: bergen-2002
-    resource: "http://ecrp.uiuc.edu/v4n1/bergen.htm"
+    resource: "https://eric.ed.gov/?id=ED464763"
     title: "Bergen, Doris. (2002). The Role of Pretend Play in Children's Cognitive Development. Early Childhood Research & Practice, v4 n1. https://eric.ed.gov/?id=ED464763"
     author: Bergen, Doris
     q: 3

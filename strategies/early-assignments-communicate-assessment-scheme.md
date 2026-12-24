@@ -43,7 +43,7 @@ Because the scheme differs from what students have previously encountered, the a
 ## Claims
 
 - [A dual A/B-marks aggregation scheme tracked advanced performance but confused students and produced low-mark anxiety](../claims/ab-marks-scheme-confusion-and-anxiety.md) [+W]
-- [Authors judge the revised tiered scheme successful, with advanced tasks rewarding and learnable by choice](../claims/authors-judge-tiered-scheme-works-student-feedback.md) [+W]
+- [Instructors judged that assessment with a required basic tier and optional advanced tasks worked in upper-level physics courses, based on student feedback and their own impressions](../claims/authors-judge-tiered-scheme-works-student-feedback.md) [+W]
 - [Traditional exams behave like implicit tiered assessment but retain workload, anxiety and grade-inflation problems](../claims/traditional-exams-pass-at-fifty-percent-dilutes-competence-evidence.md) [+W]
 
 ## Related Strategies

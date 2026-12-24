@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Most students reacted positively to the VR experience and felt it contributed to their learning
-description: Most students reacted positively to the VR experience and felt it contributed to their learning
+title: "Most students who volunteered for a virtual reality activity on Moon phases reacted positively to it, but even \"tech-savvy\" students wanted clear and concise instructions for using the system"
+description: "Most students who volunteered for a virtual reality activity on Moon phases reacted positively to it, but even \"tech-savvy\" students wanted clear and concise instructions for using the system"
 id: vr-positive-student-reactions
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# Most students reacted positively to the VR experience and felt it contributed to their learning
+# Most students who volunteered for a virtual reality activity on Moon phases reacted positively to it, but even "tech-savvy" students wanted clear and concise instructions for using the system
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q1`
@@ -28,7 +28,7 @@ sources:
 > **Design limits** · Philip Blanco 2019: no comparison group (read from the study by two models, 2026-11-18)
 
 ## Subclaims
-`q1 i?` Survey responses on an adapted IMMS/ARCS instrument showed generally favorable reactions to the VR activity. [→ Philip Blanco 2019](#philip-blanco-2019)
+`q1 i?` In a survey adapted from a motivation questionnaire (IMMS), most students reacted positively to the VR activity and felt that it contributed to their learning, and even "tech-savvy" students appreciated clear and concise instructions on using the system. [→ Philip Blanco 2019](#philip-blanco-2019)
 
 ## Evidence
 
@@ -38,7 +38,7 @@ Philip Blanco, Gur Windmiller, William Welsh, and Sean Hauze. (2019). Lessons Le
 
 `q1 · i?` · `causal · r1`
 
-Self-report survey using Likert-scale and freeform questions adapted from Keller's IMMS measuring motivation via attention, relevance, confidence, and satisfaction. The article reports only that "most students reacted positively"; no statistics are printed.
+Self-report survey using Likert-scale and freeform questions adapted from Keller's IMMS measuring motivation via attention, relevance, confidence, and satisfaction. Students had volunteered for the 20-minute VR activity, which they did in pairs. The article reports only that "most students reacted positively"; no survey statistics are printed.
 
 > "From the survey questions, we found that most students reacted positively to the VR experience and felt that it contributed to their learning. However, even "tech-savvy" students appreciated the need for clear and concise instructions on the use of the VR system."
 

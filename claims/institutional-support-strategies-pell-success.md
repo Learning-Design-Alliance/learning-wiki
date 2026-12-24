@@ -11,7 +11,7 @@ evidence_strength: weak
 newest_evidence: 2015
 sources:
   - id: andrew-howard-nichols-2015
-    resource: "https://www.edtrust.org/resource/pellgradrates"
+    resource: "https://eric.ed.gov/?id=ED566658"
     title: "Andrew Howard Nichols. (2015). The Pell Partnership: Ensuring a Shared Responsibility for Low-Income Student Success. The Education Trust. https://eric.ed.gov/?id=ED566658"
     author: Andrew Howard Nichols
     q: 1
@@ -19,7 +19,7 @@ sources:
     kind: associational
     rigour: 2
   - id: andrew-howard-nichols-2015-2
-    resource: "https://www.edtrust.org/resource/pellgradrates"
+    resource: "https://eric.ed.gov/?id=ED566658"
     title: "Andrew Howard Nichols. (2015). The Pell Partnership: Ensuring a Shared Responsibility for Low-Income Student Success. The Education Trust. https://eric.ed.gov/?id=ED566658"
     author: Andrew Howard Nichols
     q: 1

@@ -47,4 +47,3 @@ Case-study description of the LI(A)RA project within LIA. The team, originating 
 ## Related Claims
 - [Cooperative Learning Improves Achievement](cooperative-learning-improves-achievement.md) — related
 - [Collaborative Learning Improves Outcomes](collaborative-learning-improves-outcomes.md) — related
-- [The authors' mentored projects show high competition placement rates and frequent publication](mentored-science-project-outcome-rates.md) — related

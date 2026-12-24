@@ -11,7 +11,7 @@ evidence_strength: moderate
 newest_evidence: 2021
 sources:
   - id: doutre-2021
-    resource: "https://ies.ed.gov/ncee/edlabs"
+    resource: "https://eric.ed.gov/?id=ED616506"
     title: "Doutre, S. M., Barrett, T., & Rice, J. (2021). California's Special Education Local Plan Areas: Funding patterns, inclusion rates, and student outcomes. Regional Educational Laboratory West at WestEd. https://eric.ed.gov/?id=ED616506"
     author: "Doutre, S. M., Barrett, T., & Rice, J."
     q: 2
@@ -19,7 +19,7 @@ sources:
     kind: associational
     rigour: 2
   - id: doutre-2021-2
-    resource: "https://ies.ed.gov/ncee/edlabs"
+    resource: "https://eric.ed.gov/?id=ED616506"
     title: "Doutre, S. M., Barrett, T., & Rice, J. (2021). California's Special Education Local Plan Areas: Funding patterns, inclusion rates, and student outcomes. Regional Educational Laboratory West at WestEd. https://eric.ed.gov/?id=ED616506"
     author: "Doutre, S. M., Barrett, T., & Rice, J."
     q: 2
@@ -27,7 +27,7 @@ sources:
     kind: associational
     rigour: 2
   - id: doutre-2021-3
-    resource: "https://ies.ed.gov/ncee/edlabs"
+    resource: "https://eric.ed.gov/?id=ED616506"
     title: "Doutre, S. M., Barrett, T., & Rice, J. (2021). California's Special Education Local Plan Areas: Funding patterns, inclusion rates, and student outcomes. Regional Educational Laboratory West at WestEd. https://eric.ed.gov/?id=ED616506"
     author: "Doutre, S. M., Barrett, T., & Rice, J."
     q: 2
@@ -87,6 +87,6 @@ general education setting 53 (42–68) 57 (42–78) 0.56*"
 
 ## Related Claims
 - [Among small districts in multidistrict SELPAs, membership in a SELPA without a large district was associated with higher preK inclusion but lower K–12 inclusion](small-districts-mixed-inclusion-by-selpa-composition.md) — related
-- [Single-district SELPAs had meaningfully lower inclusion rates, with a higher proportion of students with disabilities in general education less than 40 percent of the school day](single-district-selpas-lower-inclusion-restrictive-settings.md) — related
+- [In California, single-district special education planning areas (SELPAs) placed more students with disabilities in general education for under 40 percent of the day than multidistrict areas did (25 versus 18 percent)](single-district-selpas-lower-inclusion-restrictive-settings.md) — related
 - [A state funding report's research review, citing earlier studies, states that inclusive preschool special education benefits students with and without disabilities and that effective early education reduces later special education identification](inclusive-preschool-benefits-reduced-identification.md) — related
 - [Per-student special education costs fall with enrollment up to an ideal size, then rise as diseconomies of scale set in](special-education-economies-of-scale-ideal-enrollment.md) — related

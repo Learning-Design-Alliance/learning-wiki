@@ -19,7 +19,7 @@ sources:
     kind: causal
     rigour: 1
   - id: nor-fadzlinda-ishak-and-paul-seedhouse-2012-2
-    resource: "https://digitalinstitute.ncl.ac.uk/ilablearn/kitchen"
+    resource: "https://eric.ed.gov/?id=ED574910"
     title: "Nor Fadzlinda Ishak and Paul Seedhouse. (2012). Interactive Digital Kitchen: The impact on Language learning. EUROCALL Conference, Gothenburg, Sweden, Proceedings. https://eric.ed.gov/?id=ED574910"
     author: Nor Fadzlinda Ishak and Paul Seedhouse
     q: 3

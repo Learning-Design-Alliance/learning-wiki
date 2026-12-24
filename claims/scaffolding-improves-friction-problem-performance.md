@@ -46,7 +46,7 @@ In-class recitation-quiz study with 410 students in calculus-based (183) and alg
 
 ## Related Claims
 - [Only intervention 2 in the algebra-based course significantly reduced use of the fs = μsFN alternative-conception approach; in intervention 1 and algebra-based intervention 3 its use remained similar to the comparison group](alternative-conception-approach-reduction-limited.md) — related
-- [Scaffolding supports for analogical problem solving help calculus-based introductory physics students solve a static friction problem correctly](analogical-scaffolding-improves-friction-problem-solving.md) — related
+- [Introductory physics students given a solved analogous problem with guiding questions used Newton's second law correctly on a static friction problem more often than classmates who worked without support](analogical-scaffolding-improves-friction-problem-solving.md) — related
 - [Students given a solved analogous problem scored higher on the quiz problem than unscaffolded students in intervention 2 in both courses and intervention 1 in the algebra-based course, but not intervention 1 in the calculus-based course](analogical-scaffolding-raises-quiz-scores-most-groups.md) — possibly the same claim (merge candidate)
 - [Even with an explicit instruction to make an analogy with a solved tension problem, only 35% of introductory physics students correctly solved the isomorphic friction problem.](explicit-analogy-instruction-insufficient-friction.md) — related
 - [Intervention 3 (solved analogical problem plus explaining the meaning of the static-friction inequality) worked better for calculus-based students than for algebra-based students](intervention-3-course-type-moderation.md) — related

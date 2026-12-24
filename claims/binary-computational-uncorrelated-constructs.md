@@ -46,7 +46,7 @@ Statistical analysis of the 28 students' scores: Cronbach's alpha values (Table 
 
 ## Related Claims
 - [Students performed best on the binary question and worst on the descriptive question in a resistor-network exam](binary-best-descriptive-worst-resistor-networks.md) — related
-- [Most students who computed the network correctly did so without demonstrating deeper conceptual understanding of series and parallel combinations](computation-without-conceptual-understanding.md) — related
+- [In one class, 11 of the 16 students who computed a resistor network correctly could not justify their reasoning about series and parallel combinations in words](computation-without-conceptual-understanding.md) — related
 - [Success on the descriptive question guaranteed success on binary and computational questions, but the converse did not hold](descriptive-success-predicts-other-types.md) — related
 - [Students heavily compartmentalized the linked binary and computational parts, failing to use the binary answer to build an expectation for the computation](compartmentalization-expectation-building-failure.md) — related
 - [Integrated testlet and constructed-response scores correlate more closely with each other than ITs correlate among themselves, suggesting the formats measure the same construct](it-cr-measure-same-construct.md) — reports the opposite

@@ -45,6 +45,6 @@ Subjective-norms finding from the three-phase interview study: "intentions towar
 
 
 ## Related Claims
-- [IT entrepreneurs' desired mentoring support changes across the conception, start-up and growth phases of their entrepreneurial career](mentoring-support-needs-vary-by-entrepreneurial-phase.md) — related
+- [IT entrepreneurs at the conception, start-up and growth phases describe wanting different kinds of support from a mentor](mentoring-support-needs-vary-by-entrepreneurial-phase.md) — related
 - [Interpersonal and social factors — mentors, peers, leaders, living pressure, social consensus and life goals — influence trainees' SDL](interpersonal-social-factors-sdl.md) — related
 - [IT entrepreneurs perceive incubator-provided mentoring as generic, formal and unhelpful](incubator-mentoring-perceived-generic-unhelpful.md) — related

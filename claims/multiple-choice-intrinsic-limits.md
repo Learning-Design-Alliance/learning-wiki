@@ -47,4 +47,4 @@ The authors' theoretical argument, stated in the abstract and elaborated in the 
 ## Related Claims
 - [Preliminary results suggest multiple choice questions can mimic free-response questions under the right circumstances](multiple-choice-mimics-free-response-preliminary.md) — reports the opposite
 - [Distractor similarity to the correct answer increases MCQ complexity](distractor-similarity-increases-complexity.md) — related
-- [Even students who choose the wrong answer on a multiple-choice physics question can generate the correct explanation when prompted for alternatives](wrong-answer-students-generate-correct-explanations.md) — related
+- [Some students who choose the wrong answer to a multiple-choice physics question can explain the correct one when asked to justify every option: 11 of 13 on one question, but only three on another](wrong-answer-students-generate-correct-explanations.md) — related

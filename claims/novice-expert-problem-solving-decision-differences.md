@@ -69,6 +69,6 @@ The same novice–expert chi-squared comparison found experts 'better at focusin
 
 ## Related Claims
 - [Students taught an explicit problem-solving framework (DP1) made goals, features, difficulty, and information-planning decisions significantly more than non-framework students (RP2), who more often focused on a potential solution](dp1-rp2-decision-differences.md) — related
-- [Professors initially employed systematic problem-solving heuristics (visualizing, considering conservation laws, examining limiting cases) that students rarely used](expert-systematic-heuristics-under-intuition-failure.md) — related
+- [Faced with a physics problem that defeated their intuition, professors still began with systematic heuristics (visualizing, looking for conservation laws, examining limiting cases) that introductory students rarely used](expert-systematic-heuristics-under-intuition-failure.md) — related
 - [Problem detection and diagnosis are the hardest revision steps, and novices focus on surface changes](revision-problem-detection-novice-difficulty.md) — related
 - [The report attributes to Glaser et al. (1985) that skilled and less skilled avionics technicians generated plans equally often but differed in plan quality, with experts deploying domain-particularized strong methods](weak-methods-shared-strong-methods-expert-only.md) — related

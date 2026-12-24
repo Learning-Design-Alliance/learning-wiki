@@ -47,5 +47,5 @@ End-of-course survey of the inaugural AI4CHEM offering (N = 13, per Figure 3 cap
 ## Related Claims
 - [Students' self-reported likelihood of applying AI or ML in future research increased substantially from the beginning to the end of the AI4CHEM course](ai-use-likelihood-increase-ai4chem.md) — related
 - [Students perceived the AI Hub as most helpful for understanding concepts and completing homework, and were more ambivalent about its effect on grades and studying](ai-hub-helpfulness-concepts-homework-grades.md) — related
-- [Students rated QuILTs highly effective and 10 of 12 preferred completing them in class rather than as homework](quilt-student-survey-effectiveness.md) — related
+- [In a survey of 12 advanced quantum mechanics students, 10 found interactive tutorials (QuILTs) more useful in class than as homework, and all rated them 3 or higher out of 5 for effectiveness](quilt-student-survey-effectiveness.md) — related
 - [Students reported positive experience with the tutor-web: 92% said they learned from it, but 82% preferred a mixture of tutor-web and written homework](tutor-web-student-survey-positive-mixed-preference.md) — related

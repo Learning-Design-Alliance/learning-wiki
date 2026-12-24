@@ -45,7 +45,7 @@ The article recommends structuring researcher outreach training around building 
 ## Claims
 
 - [Nearly all students reported a better sense of which outreach product types suit them personally, though three did not feel confident designing and implementing products](../claims/better-sense-of-suitable-outreach-formats.md) [+W]
-- [PhD students in the outreach training programme rated expert feedback as the most useful training phase, and every phase except After-Session Tasks was found useful](../claims/expert-feedback-most-useful-training-phase.md) [+W]
+- [PhD students in an outreach training programme picked expert feedback among its most useful phases, and 10 of 12 said they particularly enjoyed learning from feedback](../claims/expert-feedback-most-useful-training-phase.md) [+W]
 - [About half of the students had not previously considered outreach skills to be generally applicable to their careers](../claims/outreach-skills-transferability-unexpected-learning.md) [+W]
 - [The large majority of senior researchers agreed the outreach portfolio was a good learning experience for students](../claims/senior-researchers-endorse-portfolio.md) [+W]
 - [Students found simplifying complex concepts and understanding the audience the most difficult aspects of designing outreach products for non-physicists](../claims/simplification-and-audience-difficulties.md) [+W]

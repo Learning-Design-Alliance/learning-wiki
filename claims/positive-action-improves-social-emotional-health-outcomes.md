@@ -11,7 +11,7 @@ evidence_strength: moderate
 newest_evidence: 2014
 sources:
   - id: brian-r-flay-2014
-    resource: "https://clinicaltrials.gov/ct2/show/NCT01025674"
+    resource: "https://eric.ed.gov/?id=ED562840"
     title: "Brian R. Flay, D.Phil. (2014). Replication of effects of the Positive Action program in randomized trials in Hawai'i and Chicago schools. SREE Spring 2014 Conference Abstract. https://eric.ed.gov/?id=ED562840"
     author: Brian R. Flay, D.Phil
     q: 3
@@ -19,7 +19,7 @@ sources:
     kind: causal
     rigour: 2
   - id: brian-r-flay-2014-2
-    resource: "https://clinicaltrials.gov/ct2/show/NCT01025674"
+    resource: "https://eric.ed.gov/?id=ED562840"
     title: "Brian R. Flay, D.Phil. (2014). Replication of effects of the Positive Action program in randomized trials in Hawai'i and Chicago schools. SREE Spring 2014 Conference Abstract. https://eric.ed.gov/?id=ED562840"
     author: Brian R. Flay, D.Phil
     q: 3
@@ -27,7 +27,7 @@ sources:
     kind: causal
     rigour: 2
   - id: brian-r-flay-2014-3
-    resource: "https://clinicaltrials.gov/ct2/show/NCT01025674"
+    resource: "https://eric.ed.gov/?id=ED562840"
     title: "Brian R. Flay, D.Phil. (2014). Replication of effects of the Positive Action program in randomized trials in Hawai'i and Chicago schools. SREE Spring 2014 Conference Abstract. https://eric.ed.gov/?id=ED562840"
     author: Brian R. Flay, D.Phil
     q: 3

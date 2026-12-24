@@ -11,7 +11,7 @@ evidence_strength: mixed
 newest_evidence: 2013
 sources:
   - id: termos-2013
-    resource: "http://www.isetl.org/ijtlhe/"
+    resource: "https://eric.ed.gov/?id=EJ1016534"
     title: "Termos, M. H. (2013). The Effects of the Classroom Performance System on Student Participation, Attendance, and Achievement. International Journal of Teaching and Learning in Higher Education, 25(1), 66-78. https://eric.ed.gov/?id=EJ1016534"
     author: Termos, M. H.
     q: 2
@@ -19,7 +19,7 @@ sources:
     kind: causal
     rigour: 1
   - id: termos-2013-2
-    resource: "http://www.isetl.org/ijtlhe/"
+    resource: "https://eric.ed.gov/?id=EJ1016534"
     title: "Termos, M. H. (2013). The Effects of the Classroom Performance System on Student Participation, Attendance, and Achievement. International Journal of Teaching and Learning in Higher Education, 25(1), 66-78. https://eric.ed.gov/?id=EJ1016534"
     author: Termos, M. H.
     q: 2

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Written self-diagnosis interventions reduce the gap between low and high prior-knowledge students on a subsequent transfer problem
-description: Written self-diagnosis interventions reduce the gap between low and high prior-knowledge students on a subsequent transfer problem
+title: "After written self-diagnosis of quiz mistakes, quiz scores no longer correlated significantly with scores on a later transfer problem, which the authors read as a smaller gap between students with low and high prior knowledge"
+description: "After written self-diagnosis of quiz mistakes, quiz scores no longer correlated significantly with scores on a later transfer problem, which the authors read as a smaller gap between students with low and high prior knowledge"
 id: self-diagnosis-reduces-prior-knowledge-gap
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Written self-diagnosis interventions reduce the gap between low and high prior-knowledge students on a subsequent transfer problem
+# After written self-diagnosis of quiz mistakes, quiz scores no longer correlated significantly with scores on a later transfer problem, which the authors read as a smaller gap between students with low and high prior knowledge
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
@@ -28,7 +28,7 @@ sources:
 > **Design limits** · Mason 2012: groups were assigned but students were analysed as independent (read from the study by two models, 2026-11-18)
 
 ## Subclaims
-`q2 i?` No significant correlations between quiz and transfer scores were found in any self-diagnosis group in either the challenging or typical problem setting, suggesting the interventions reduced the prior-knowledge gap. [→ Mason 2016](#mason-2016)
+`q2 i?` No significant correlations between quiz and transfer scores were found in any self-diagnosis group in either the challenging or typical problem setting, while the control group showed one (r = 0.41, p = .03); the authors take this to suggest that the interventions reduced the prior-knowledge gap. [→ Mason 2016](#mason-2016)
 
 ## Evidence
 
@@ -38,7 +38,7 @@ Mason, A., Yerushalmi, E., Cohen, E., & Singh, C. (2016). Learning from mistakes
 
 `q2 · i?` · `causal · r2`
 
-Comparison across the three self-diagnosis intervention groups (I, W, S) versus control in an introductory physics course; no correlation coefficients are printed for the intervention groups, only the finding of "no significant correlations" and gap reduction.
+Comparison across the three self-diagnosis intervention groups (I, W, S) versus control in an introductory physics course; no correlation coefficients are printed for the intervention groups, only the finding of "no significant correlations". The size of the gap was not tested directly. Of five recitation sections, two were assigned at random to control and one to each self-diagnosis condition.
 
 > "we found no significant correlations between the quiz score and score on the transfer problem in any of the self-diagnosis groups in either setting, suggesting, as further evidence has confirmed, that all of the self-diagnosis interventions reduced the gap between students with low and high prior knowledge to some extent"
 

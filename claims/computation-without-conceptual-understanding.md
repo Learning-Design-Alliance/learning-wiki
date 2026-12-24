@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Most students who computed the network correctly did so without demonstrating deeper conceptual understanding of series and parallel combinations
-description: Most students who computed the network correctly did so without demonstrating deeper conceptual understanding of series and parallel combinations
+title: "In one class, 11 of the 16 students who computed a resistor network correctly could not justify their reasoning about series and parallel combinations in words"
+description: "In one class, 11 of the 16 students who computed a resistor network correctly could not justify their reasoning about series and parallel combinations in words"
 id: computation-without-conceptual-understanding
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.48550/arXiv.1611.06583"
     title: "Abid H. Mujtaba. (2016). Analyzing student conceptual understanding of resistor networks using binary, descriptive, and computational questions. arXiv preprint. [doi:10.48550/arXiv.1611.06583](https://doi.org/10.48550/arXiv.1611.06583)"
     author: Abid H. Mujtaba
-    q: 2
+    q: 1
     i: "?"
     kind: associational
     rigour: 1
 ---
 
-# Most students who computed the network correctly did so without demonstrating deeper conceptual understanding of series and parallel combinations
+# In one class, 11 of the 16 students who computed a resistor network correctly could not justify their reasoning about series and parallel combinations in words
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r1` · `q2`
 > **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` P(¯D|C) = 11/16 ≈ 0.69 meant 69% of students who successfully carried out the detailed computation did so without demonstrating deeper conceptual understanding of series and parallel combinations. [→ Abid H. Mujtaba 2016](#abid-h-mujtaba-2016)
+`q1 i?` Of the 16 students who carried out the detailed computation successfully, 11 (69%) did not succeed on the descriptive question, which asked them to justify an estimate of the resistance; all 5 who succeeded on the descriptive question also computed correctly. [→ Abid H. Mujtaba 2016](#abid-h-mujtaba-2016)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Abid H. Mujtaba. (2016). Analyzing student conceptual understanding of resistor networks using binary, descriptive, and computational questions. arXiv preprint. [doi:10.48550/arXiv.1611.06583](https://doi.org/10.48550/arXiv.1611.06583)
 
-`q2 · i?` · `associational · r1`
+`q1 · i?` · `associational · r1`
 
-Conditional-probability analysis of the same 28-student dataset. The article reports "P ( ¯D|C) = 11 /16 ≈ 0.69" and that these students could combine resistors iteratively without understanding the abstract nature of the combinations.
+Twenty-eight undergraduates in a circuit theory course in Pakistan answered one open-book exam question with yes/no, descriptive and computational parts; success on the last two meant scoring at least 75%. The author asks for caution in generalising from one question of each type and a small class. The article reports "P ( ¯D|C) = 11 /16 ≈ 0.69" and that these students could combine resistors iteratively without understanding the abstract nature of the combinations.
 
 > "For the computational question P ( ¯D|C) = 11 /16 ≈ 0.69 meant 69% of students who successfully carried out a fairly detailed computation involving the reduction of a resistor network were able to do so without demonstrating deeper conceptual understanding."
 

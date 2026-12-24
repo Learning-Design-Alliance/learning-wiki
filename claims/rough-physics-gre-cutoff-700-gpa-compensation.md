@@ -67,5 +67,5 @@ A second feature of the same plotted decision surface: the article finds "a nega
 - [GRE score gaps by race, gender, and citizenship, combined with cutoff use, select against underrepresented groups in physics admissions](gre-cutoffs-select-against-underrepresented-groups.md) — related
 - [Physics GRE score and undergraduate GPA are the only meaningful admissions factors at the studied program](physics-gre-and-gpa-only-meaningful-admissions-factors.md) — related
 - [A 700 QGRE cutoff would reject nearly three quarters of Hispanic physical-sciences test takers, more for other minority groups, and filter out women at a higher rate than men](qgre-cutoff-700-diversity-filter.md) — related
-- [A 60th-percentile PGRE cutoff would have eliminated 43.6% of prize fellows overall and 60.4% of female fellows](pgre-cutoff-eliminates-fellows-disproportionately-women.md) — related
+- [A 60th-percentile PGRE cutoff would have eliminated 43.6% of surveyed prize fellows overall and 60.4% of the female fellows](pgre-cutoff-eliminates-fellows-disproportionately-women.md) — related
 - [A conditional inference forest acceptably models pre-rubric physics graduate admissions decisions, with physics GRE score, quantitative GRE score, and undergraduate GPA the only meaningful features](pre-rubric-admissions-model-quantitative-metrics-meaningful.md) — related

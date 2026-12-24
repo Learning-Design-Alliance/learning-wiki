@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Transfer between isomorphic questions depends on contextual closeness: no significant gain for the far pair (7)-(8) but significant gain for the closer pair (9)-(10)"
-description: "Transfer between isomorphic questions depends on contextual closeness: no significant gain for the far pair (7)-(8) but significant gain for the closer pair (9)-(10)"
+title: "Answering a paired quantitative question first went with better performance on the conceptual question for a momentum pair with similar contexts, but not for a projectile pair that needed farther transfer"
+description: "Answering a paired quantitative question first went with better performance on the conceptual question for a momentum pair with similar contexts, but not for a projectile pair that needed farther transfer"
 id: transfer-depends-on-context-closeness
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 1
 ---
 
-# Transfer between isomorphic questions depends on contextual closeness: no significant gain for the far pair (7)-(8) but significant gain for the closer pair (9)-(10)
+# Answering a paired quantitative question first went with better performance on the conceptual question for a momentum pair with similar contexts, but not for a projectile pair that needed farther transfer
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
@@ -36,8 +36,8 @@ sources:
 > **Design limits** · Chandralekha Singh 2016: groups were assigned but students were analysed as independent (read from the study by two models, 2026-11-17)
 
 ## Subclaims
-`q2 i?` Performance on question (8) did not improve significantly when given with question (7), while performance on question (10) improved significantly when given with question (9) despite somewhat different contexts. [→ Chandralekha Singh 2016](#chandralekha-singh-2016)
-`q2 i?` Students transferred relevant knowledge from question (9) to question (10) even though one context involves a person falling vertically into a boat and the other rain falling into a cart. [→ Chandralekha Singh 2016 (2)](#chandralekha-singh-2016-2)
+`q2 i?` Correct answers on question (8) were 44% alone and 51% when given with question (7), not a significant difference (p = 0.19), while correct answers on question (10) were 53% alone and 71% with question (9), a significant one. [→ Chandralekha Singh 2016](#chandralekha-singh-2016)
+`q2 i?` Many students transferred relevant knowledge from question (9) to question (10) even though one context involves a person falling vertically into a boat and the other rain falling into a cart. [→ Chandralekha Singh 2016 (2)](#chandralekha-singh-2016-2)
 
 ## Evidence
 
@@ -47,7 +47,7 @@ Chandralekha Singh. (2016). Assessing Student Expertise in Introductory Physics 
 
 `q2 · i?` · `causal · r1`
 
-Experiment 1 projectile-motion pair judged to require the farthest transfer: question (7) asks time to maximum height, question (8) compares flight times of three projectiles. Interviews found students unsure whether the horizontal component of motion mattered.
+Experiment 1 projectile-motion pair judged to require the farthest transfer: question (7) asks time to maximum height, question (8) compares flight times of three projectiles. Discussions with individual students found some unsure whether the horizontal component of motion mattered. Closeness of context was not the whole story: the pair (3)-(4), judged among the closest, also showed no significant gain, which the authors put down to the difficulty of question (3).
 
 > "Consistent with hypothesis H3, student performance on question (8) did not improve signiﬁcantly when it was given together with question (7)."
 

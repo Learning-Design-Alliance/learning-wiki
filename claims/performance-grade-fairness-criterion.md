@@ -1,7 +1,7 @@
 ---
 type: claim
-title: A fairness criterion on the weight and number of Participation Grades keeps their volatility from affecting the reliability of the final laboratory grade (analytical derivation)
-description: A fairness criterion on the weight and number of Participation Grades keeps their volatility from affecting the reliability of the final laboratory grade (analytical derivation)
+title: "A derivation shows that a lab participation grade worth 5 to 10% of the total, given at least as often as ordinary grades, can fluctuate widely without affecting the reliability of the final grade"
+description: "A derivation shows that a lab participation grade worth 5 to 10% of the total, given at least as often as ordinary grades, can fluctuate widely without affecting the reliability of the final grade"
 id: performance-grade-fairness-criterion
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# A fairness criterion on the weight and number of Participation Grades keeps their volatility from affecting the reliability of the final laboratory grade (analytical derivation)
+# A derivation shows that a lab participation grade worth 5 to 10% of the total, given at least as often as ordinary grades, can fluctuate widely without affecting the reliability of the final grade
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r2` · `q1`
 > **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q1 i?` Under a first-order approximation and a gaussian uncertainty model, choosing u = 0.1 renders the uncertainty of the Participation Grade one order of magnitude smaller than that of the Ordinary Grade, so its contribution to the total grade uncertainty is negligible. [→ G.L. Lippi 2015](#gl-lippi-2015)
+`q1 i?` Under a first-order approximation and a gaussian uncertainty model, limiting the participation grade's relative contribution to the total uncertainty to u = 0.1 makes that contribution negligible; with a 10% weight, equal numbers of both grades and an ordinary-grade uncertainty of 0.02, the participation grade's own uncertainty can be as large as 0.08. [→ G.L. Lippi 2015](#gl-lippi-2015)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ G.L. Lippi. (2015). Improving Students' Lab Practices: the Performance Grade. ar
 
 `q1 · i?` · `theoretical · r2`
 
-Analytical derivation (type a) of the combined uncertainty of the total grade from eqs. (1)-(6), assuming homogeneous uncertainties and a small weight ratio wp/wo; the derivation yields a constraint on the maximum uncertainty σp,max of the participation grade.
+Analytical derivation of the combined uncertainty of the total grade from eqs. (1)-(6), assuming homogeneous uncertainties and a small weight ratio wp/wo; the derivation yields a constraint on the maximum uncertainty σp,max of the participation grade. Lowering the weight to 5% or doubling the number of participation grades relaxes the constraint. No real grades were analysed.
 
 > "to ensure that the impact of the Performance Grade on the reliability of the total lab grade be negligible it suffices to choose u = 0.1, since it renders the value of σp one order of magnitude smaller"
 

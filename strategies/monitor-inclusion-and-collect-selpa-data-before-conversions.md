@@ -38,7 +38,7 @@ The report recommends that if large districts are allowed to leave multidistrict
 
 ## Claims
 
-- [Single-district SELPAs had meaningfully lower inclusion rates, with a higher proportion of students with disabilities in general education less than 40 percent of the school day](../claims/single-district-selpas-lower-inclusion-restrictive-settings.md) [+W]
+- [In California, single-district special education planning areas (SELPAs) placed more students with disabilities in general education for under 40 percent of the day than multidistrict areas did (25 versus 18 percent)](../claims/single-district-selpas-lower-inclusion-restrictive-settings.md) [+W]
 - [Multidistrict SELPAs without a large district received higher per pupil special education funding and had higher preK and K–12 inclusion rates than those with a large district](../claims/multidistrict-selpas-without-large-district-higher-funding-inclusion.md) [+W]
 - [Among small districts in multidistrict SELPAs, membership in a SELPA without a large district was associated with higher preK inclusion but lower K–12 inclusion](../claims/small-districts-mixed-inclusion-by-selpa-composition.md) [~W]
 

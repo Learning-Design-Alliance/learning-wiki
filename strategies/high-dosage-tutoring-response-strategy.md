@@ -38,7 +38,7 @@ The brief presents high dosage tutoring as "one strategy to address the needs" o
 
 ## Claims
 
-- [High dosage tutoring can produce accelerated academic growth for academically at-risk students if implemented effectively and at proper scale](../claims/high-dosage-tutoring-accelerated-growth-at-risk.md) [+W]
+- [High dosage tutoring can raise test scores for academically at-risk students, but its effectiveness when run at scale is not yet known](../claims/high-dosage-tutoring-accelerated-growth-at-risk.md) [+W]
 
 ## Related Strategies
 - 

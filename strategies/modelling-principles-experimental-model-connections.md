@@ -42,7 +42,7 @@ The occultation sequence is based on modelling principles (Halloun & Hestenes, 1
 ## Claims
 
 - [The 2D Human Orrery wrongly predicts frequent Venus transits, and the discrepancy with the rare real phenomenon forces learners to question the model's validity](../claims/2d-orrery-transit-discrepancy-model-questioning.md) [+W]
-- [In the enacted overtaking activity, the concept of alignment with the Sun emerged from the learners themselves](../claims/alignment-concept-emerged-from-learners-overtaking.md) [+W]
+- [When pupils acted out planets overtaking one another, they came to state that the two planets line up with the Sun, in most groups after the teacher drew attention to the positions](../claims/alignment-concept-emerged-from-learners-overtaking.md) [+W]
 - [Gamifying the overtaking task engaged almost all learners, including those initially uninterested](../claims/gamification-overtaking-engagement.md) [+W]
 - [Enacting overtaking led learners to connect overtaking with planetary speed: Mars never overtakes and Mercury overtakes all inner planets](../claims/mars-never-overtakes-speed-connection.md) [+W]
 - [In prior Human Orrery sequences, 16-year-old students showed significant improvement in understanding and use of change of reference frames](../claims/orrery-frames-significant-improvement-16yo.md) [+W]

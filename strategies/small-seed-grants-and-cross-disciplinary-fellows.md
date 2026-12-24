@@ -38,7 +38,6 @@ Twice-yearly competitions award project-support prizes of £500-1000, with a per
 
 ## Claims
 
-- [The authors' mentored projects show high competition placement rates and frequent publication](../claims/mentored-science-project-outcome-rates.md) [+W]
 - [A Best Project competition across simulation methods proved impractical because fair competition across unequal methods is difficult to design](../claims/best-project-competition-impractical.md) [-W]
 - [Students won multiple OTDK prizes in 2019 and 2021, with more first places in 2021](../claims/konkoly-students-otdk-prizes.md) [+W]
 

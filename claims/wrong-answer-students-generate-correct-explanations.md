@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Even students who choose the wrong answer on a multiple-choice physics question can generate the correct explanation when prompted for alternatives
-description: Even students who choose the wrong answer on a multiple-choice physics question can generate the correct explanation when prompted for alternatives
+title: "Some students who choose the wrong answer to a multiple-choice physics question can explain the correct one when asked to justify every option: 11 of 13 on one question, but only three on another"
+description: "Some students who choose the wrong answer to a multiple-choice physics question can explain the correct one when asked to justify every option: 11 of 13 on one question, but only three on another"
 id: wrong-answer-students-generate-correct-explanations
 status: review
 generated:
@@ -15,7 +15,7 @@ sources:
     resource: "https://doi.org/10.48550/arXiv.1909.01455"
     title: "Nolan K. Weinlader, Eric Kuo, Benjamin M. Rottman, and Timothy J. Nokes-Malach. (2019). A new approach for uncovering student resources with multiple-choice questions. Originally published 2018. [doi:10.48550/arXiv.1909.01455](https://doi.org/10.48550/arXiv.1909.01455)"
     author: Nolan K. Weinlader, Eric Kuo, Benjamin M. Rottman, and Timothy J. Nokes-Malach
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 3
@@ -23,21 +23,21 @@ sources:
     resource: "https://doi.org/10.48550/arXiv.1909.01455"
     title: "Nolan K. Weinlader, Eric Kuo, Benjamin M. Rottman, and Timothy J. Nokes-Malach. (2019). A new approach for uncovering student resources with multiple-choice questions. Originally published 2018. [doi:10.48550/arXiv.1909.01455](https://doi.org/10.48550/arXiv.1909.01455)"
     author: Nolan K. Weinlader, Eric Kuo, Benjamin M. Rottman, and Timothy J. Nokes-Malach
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 3
 ---
 
-# Even students who choose the wrong answer on a multiple-choice physics question can generate the correct explanation when prompted for alternatives
+# Some students who choose the wrong answer to a multiple-choice physics question can explain the correct one when asked to justify every option: 11 of 13 on one question, but only three on another
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · qualitative `r3` · `q2`
 > **Currency** · newest study 2019 · checked against its sources 2026-12-22 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` On Two Boats Q1, 11 of the 13 students who believed strongly in the incorrect answer provided a valid explanation for the correct answer when prompted. [→ Nolan K. Weinlader 2019](#nolan-k-weinlader-2019)
-`q2 i?` On Two Boats Q2, three students who chose the incorrect answer generated the correct explanation for the correct answer. [→ Nolan K. Weinlader 2019 (2)](#nolan-k-weinlader-2019-2)
+`q1 i?` On Two Boats Q1, 11 of the 13 students who rated the incorrect answer C as most likely (one of them tied with another option) provided a valid explanation for the correct answer when prompted. [→ Nolan K. Weinlader 2019](#nolan-k-weinlader-2019)
+`q1 i?` On Two Boats Q2, only three of the students who chose the incorrect answer A (nine rated it most likely and two tied it) generated the correct explanation for the correct answer. [→ Nolan K. Weinlader 2019 (2)](#nolan-k-weinlader-2019-2)
 
 ## Evidence
 
@@ -45,7 +45,7 @@ sources:
 
 Nolan K. Weinlader, Eric Kuo, Benjamin M. Rottman, and Timothy J. Nokes-Malach. (2019). A new approach for uncovering student resources with multiple-choice questions. Originally published 2018. [doi:10.48550/arXiv.1909.01455](https://doi.org/10.48550/arXiv.1909.01455)
 
-`q2 · i?` · `qualitative · r3`
+`q1 · i?` · `qualitative · r3`
 
 Interview study in which 16 undergraduates were asked to generate explanations for every option of the Two Boats questions (all but one did so; one student failed to explain all three options on one question). Using part 3 dominant ratings, of the 13 students favoring incorrect choice C on Q1, 11 "provided a valid explanation for why B might be the answer" (the correct choice B).
 
@@ -55,7 +55,7 @@ Interview study in which 16 undergraduates were asked to generate explanations f
 
 Nolan K. Weinlader, Eric Kuo, Benjamin M. Rottman, and Timothy J. Nokes-Malach. (2019). A new approach for uncovering student resources with multiple-choice questions. Originally published 2018. [doi:10.48550/arXiv.1909.01455](https://doi.org/10.48550/arXiv.1909.01455)
 
-`q2 · i?` · `qualitative · r3`
+`q1 · i?` · `qualitative · r3`
 
 Same interview study, Two Boats Q2, where the majority chose incorrect option A. When generating explanations for correct answer C, "three of those students gave the correct explanation" that equal peak heights mean equal flight times, replicating the Q1 pattern with fewer students.
 

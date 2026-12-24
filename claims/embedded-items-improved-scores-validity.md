@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Embedded-item passages may yield improved student reading comprehension scores and a more valid measurement approach
-description: Embedded-item passages may yield improved student reading comprehension scores and a more valid measurement approach
+title: "Third graders scored higher on a reading passage with questions embedded in the text than on a passage with all questions at the end, but whether the embedded format is more valid was not tested"
+description: "Third graders scored higher on a reading passage with questions embedded in the text than on a passage with all questions at the end, but whether the embedded format is more valid was not tested"
 id: embedded-items-improved-scores-validity
 status: review
 generated:
@@ -11,7 +11,7 @@ evidence_strength: weak
 newest_evidence: 2022
 sources:
   - id: guerreiro-2022
-    resource: "https://www.nwea.org/research/publication/measuring-student-reading-comprehension-performance-considerations-of-accuracy-equity-and-engagement-by-embedding-comprehension-items-within-reading-passages/"
+    resource: "https://eric.ed.gov/?id=EJ1348591"
     title: "Guerreiro, M., & Johnson, J. (2022). Measuring student reading comprehension performance: Considerations of accuracy, equity, and engagement by embedding comprehension items within reading passages. Practical Assessment, Research, and Evaluation, 27. https://eric.ed.gov/?id=EJ1348591"
     author: "Guerreiro, M., & Johnson, J."
     q: 2
@@ -20,14 +20,14 @@ sources:
     rigour: "?"
 ---
 
-# Embedded-item passages may yield improved student reading comprehension scores and a more valid measurement approach
+# Third graders scored higher on a reading passage with questions embedded in the text than on a passage with all questions at the end, but whether the embedded format is more valid was not tested
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r?` · `q2`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Embedding items may be a more valid approach to measuring reading comprehension, resulting in improved student reading comprehension scores. [→ Guerreiro 2022](#guerreiro-2022)
+`q2 i?` Third graders scored higher on a passage with embedded comprehension items (mean RIT 227.91) than on a passage with the items at the end (189.43); the authors suggest that embedding may be a more valid measure, but did not test validity. [→ Guerreiro 2022](#guerreiro-2022)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Guerreiro, M., & Johnson, J. (2022). Measuring student reading comprehension per
 
 `q2 · i?` · `causal · r?`
 
-The article interprets its findings as suggesting embedding "may be a more valid approach to measurement of reading comprehension resulting in improved student reading comprehension scores"; the claim is hedged and no effect size is printed in the available text.
+A convenience sample of Grade 3 students in one Midwestern public elementary school (130 students, 115 in the paired analysis) took two five-item passages, one in each layout, in random order. Scores were higher on the embedded passage, t(114) = 12.33, p < .001, and the authors print r = 0.57. Each layout was used with its own passage and items, and the two sets differed in their score scales, so the gap may partly reflect the passages and not the layout. The article interprets its findings as suggesting embedding "may be a more valid approach to measurement of reading comprehension resulting in improved student reading comprehension scores"; it did not compare the scores with any other measure of reading comprehension.
 
 > "This may be a more valid approach to measurement of reading comprehension resulting in improved student reading comprehension scores."
 

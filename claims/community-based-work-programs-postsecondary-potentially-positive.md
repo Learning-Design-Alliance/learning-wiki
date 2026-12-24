@@ -70,5 +70,5 @@ WWC review finding from one quasi-experimental study (215 students) examining po
 ## Related Claims
 
 - [Outcomes of students with disabilities improve when they receive specially designed instruction responsive to assessment data](specially-designed-instruction-responsive-to-assessment-data-improves-outcomes.md) — the general claim this finding bears on, with the studies behind it
-- [Community-based work programs for transition-age students with disabilities show mixed effects on employment outcomes](community-based-work-programs-mixed-employment-effects.md) — related
+- [Community-based work experience programs show mixed effects on employment for students with disabilities: one of three quasi-experiments found a gain and two found no significant effect](community-based-work-programs-mixed-employment-effects.md) — related
 - [Functional life-skills development programs show potentially positive effects on independent living outcomes, with a small extent of evidence](functional-life-skills-independent-living-potentially-positive.md) — related

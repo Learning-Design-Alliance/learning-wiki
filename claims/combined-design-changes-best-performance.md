@@ -11,7 +11,7 @@ evidence_strength: moderate
 newest_evidence: 2021
 sources:
   - id: jesse-chandler-2021
-    resource: "https://ies.ed.gov/ncee/edlabs"
+    resource: "https://eric.ed.gov/?id=ED613806"
     title: "Jesse Chandler, Jacob Hartog, Erin Lipman, Jonathan Gellar. (2021). The Effect of School Report Card Design on Usability, Understanding, and Satisfaction. Regional Educational Laboratory Mid-Atlantic, U.S. Department of Education, Institute of Education Sciences. https://eric.ed.gov/?id=ED613806"
     author: Jesse Chandler, Jacob Hartog, Erin Lipman, Jonathan Gellar
     q: 3

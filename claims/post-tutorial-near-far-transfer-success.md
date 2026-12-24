@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "After working through the tutorial, all eight interviewed students drew correct free body diagrams and Newton's second law equations for a near-transfer three-box problem"
-description: "After working through the tutorial, all eight interviewed students drew correct free body diagrams and Newton's second law equations for a near-transfer three-box problem"
+title: "After working through a video tutorial, all eight interviewed students set up a similar three-box problem correctly, though some still doubted that the boxes push on each other equally"
+description: "After working through a video tutorial, all eight interviewed students set up a similar three-box problem correctly, though some still doubted that the boxes push on each other equally"
 id: post-tutorial-near-far-transfer-success
 status: review
 generated:
@@ -15,20 +15,20 @@ sources:
     resource: "https://doi.org/10.48550/arXiv.1602.07746"
     title: "Chandralekha Singh. (2016). Interactive video tutorials for enhancing problem solving, reasoning, and meta-cognitive skills of introductory physics students. arXiv. [doi:10.48550/arXiv.1602.07746](https://doi.org/10.48550/arXiv.1602.07746)"
     author: Chandralekha Singh
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 2
 ---
 
-# After working through the tutorial, all eight interviewed students drew correct free body diagrams and Newton's second law equations for a near-transfer three-box problem
+# After working through a video tutorial, all eight interviewed students set up a similar three-box problem correctly, though some still doubted that the boxes push on each other equally
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
 > **Currency** · newest study 2016 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` All eight students who worked through the sub-problems and videos correctly drew free body diagrams and wrote Newton's second law equations for a three-box near-transfer problem, and several correctly set up a farther-transfer rope-tension problem. [→ Chandralekha Singh 2016](#chandralekha-singh-2016)
+`q1 i?` All eight students who worked through the sub-problems and videos correctly drew free body diagrams and wrote Newton's second law equations for a similar three-box problem, but some were unsure whether the forces between two boxes are equal; on a second problem with ropes, several set it up correctly and two were confused about the directions of the tension forces. [→ Chandralekha Singh 2016](#chandralekha-singh-2016)
 
 ## Evidence
 
@@ -36,9 +36,9 @@ sources:
 
 Chandralekha Singh. (2016). Interactive video tutorials for enhancing problem solving, reasoning, and meta-cognitive skills of introductory physics students. arXiv. [doi:10.48550/arXiv.1602.07746](https://doi.org/10.48550/arXiv.1602.07746)
 
-`q2 · i?` · `design · r2`
+`q1 · i?` · `design · r2`
 
-In eight later think-aloud interviews, students attempted the tutorial then solved two unaided transfer problems on a worksheet. The article reports all students drew correct free body diagrams and Newton's second law equations for the three-box problem; no effect size is printed.
+In eight later think-aloud interviews, students attempted the tutorial then solved two unaided transfer problems on a worksheet. The article reports all students drew correct free body diagrams and Newton's second law equations for the three-box problem; they then only explained verbally how they would solve them. None of the 12 students interviewed in the project could solve the original tutorial problem without help. There was no comparison group, and no effect size is printed.
 
 > "All students were able to draw the correct free body diagrams for the three boxes and write down Newton's second law equations for the non-equilibrium situation."
 

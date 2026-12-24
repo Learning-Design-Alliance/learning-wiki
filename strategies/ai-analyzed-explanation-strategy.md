@@ -43,7 +43,7 @@ This strategy adapts existing multiple-choice or concept-inventory questions by 
 - [Dewey's analysis of the second BCI question revealed misconceptions about gene dosage, dominance in homozygous organisms, and the functional roles of genes.](../claims/dewey-gene-deletion-analysis.md) [+W]
 - [The Dewey bot's analysis of student explanations of a genetic drift/diffusion BCI question identified misconceptions about directed movement, barriers, and direction in diffusion, with bot-estimated percentages.](../claims/dewey-genetic-drift-diffusion-analysis.md) [+W]
 - [Multiple-choice tests are intrinsically limited: unreflective distractors can be ignored and choosing the correct answer does not guarantee understanding.](../claims/multiple-choice-intrinsic-limits.md) [+W]
-- [Even students who choose the wrong answer on a multiple-choice physics question can generate the correct explanation when prompted for alternatives](../claims/wrong-answer-students-generate-correct-explanations.md) [+W]
+- [Some students who choose the wrong answer to a multiple-choice physics question can explain the correct one when asked to justify every option: 11 of 13 on one question, but only three on another](../claims/wrong-answer-students-generate-correct-explanations.md) [+W]
 
 ## Related Strategies
 

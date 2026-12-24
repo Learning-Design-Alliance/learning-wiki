@@ -1,7 +1,7 @@
 ---
 type: claim
-title: No significant improvement was observed for voltage problems on parallel or mixed circuits, and students had difficulty differentiating electric potential from voltage
-description: No significant improvement was observed for voltage problems on parallel or mixed circuits, and students had difficulty differentiating electric potential from voltage
+title: "After a 90-minute lesson with 3D-printed height models, year 8 students showed no significant improvement on voltage problems for parallel or mixed circuits and still had trouble telling electric potential from voltage"
+description: "After a 90-minute lesson with 3D-printed height models, year 8 students showed no significant improvement on voltage problems for parallel or mixed circuits and still had trouble telling electric potential from voltage"
 id: parallel-mixed-circuits-no-improvement
 status: review
 generated:
@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.48550/arXiv.1805.02522"
     title: "Bodensiek, O., Sonntag, D., Glawe, I., & Müller, R. (2018). 3D-Printable Height Models for DC Circuits. Originally published 2006. [doi:10.48550/arXiv.1805.02522](https://doi.org/10.48550/arXiv.1805.02522)"
     author: "Bodensiek, O., Sonntag, D., Glawe, I., & Müller, R."
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 2
@@ -22,21 +22,21 @@ sources:
     resource: "https://doi.org/10.48550/arXiv.1805.02522"
     title: "Bodensiek, O., Sonntag, D., Glawe, I., & Müller, R. (2018). 3D-Printable Height Models for DC Circuits. Originally published 2006. [doi:10.48550/arXiv.1805.02522](https://doi.org/10.48550/arXiv.1805.02522)"
     author: "Bodensiek, O., Sonntag, D., Glawe, I., & Müller, R."
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 2
 ---
 
-# No significant improvement was observed for voltage problems on parallel or mixed circuits, and students had difficulty differentiating electric potential from voltage
+# After a 90-minute lesson with 3D-printed height models, year 8 students showed no significant improvement on voltage problems for parallel or mixed circuits and still had trouble telling electric potential from voltage
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · design `r2` · `q2`
 > **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Students had difficulties solving similar voltage problems for parallel or mixed circuits correctly, and the authors do not observe a significant improvement following the teaching intervention for these circuit types. [→ Bodensiek 2018](#bodensiek-2018)
-`q2 i?` Students still had problems differentiating between electric potential and voltage, which the authors attribute to the almost simultaneous introduction of both concepts under limited teaching time. [→ Bodensiek 2018 (2)](#bodensiek-2018-2)
+`q1 i?` Students had difficulties solving similar voltage problems for parallel or mixed circuits correctly, and the authors do not observe a significant improvement following the teaching intervention for these circuit types. [→ Bodensiek 2018](#bodensiek-2018)
+`q1 i?` Students still had problems differentiating between electric potential and voltage, which the authors suggest might be due to the almost simultaneous introduction of both concepts under limited teaching time. [→ Bodensiek 2018 (2)](#bodensiek-2018-2)
 
 ## Evidence
 
@@ -44,9 +44,9 @@ sources:
 
 Bodensiek, O., Sonntag, D., Glawe, I., & Müller, R. (2018). 3D-Printable Height Models for DC Circuits. Originally published 2006. [doi:10.48550/arXiv.1805.02522](https://doi.org/10.48550/arXiv.1805.02522)
 
-`q2 · i?` · `design · r2`
+`q1 · i?` · `design · r2`
 
-Null result from the same exploratory pre-post case study (N=59): the article reports that for parallel or mixed circuits "we do not observe a significant improvement following the teaching intervention"; no effect size is printed.
+Exploratory pre-post case study of two year 8 courses (N=59) with no control group. Scores rose on simple and series circuits, but the article reports that for parallel or mixed circuits "we do not observe a significant improvement following the teaching intervention"; no effect size is printed.
 
 > "Contrary to these promising results, students had difficulties to solve similar problems for parallel or mixed circuits correctly. In these cases we do not observe a significant improvement following the teaching intervention."
 
@@ -54,9 +54,9 @@ Null result from the same exploratory pre-post case study (N=59): the article re
 
 Bodensiek, O., Sonntag, D., Glawe, I., & Müller, R. (2018). 3D-Printable Height Models for DC Circuits. Originally published 2006. [doi:10.48550/arXiv.1805.02522](https://doi.org/10.48550/arXiv.1805.02522)
 
-`q2 · i?` · `design · r2`
+`q1 · i?` · `design · r2`
 
-The authors' stated interpretation of student difficulty distinguishing potential from voltage after the intervention, attributed to the "almost simultaneous introduction of both concepts due to the limited amount of time available for the intervention".
+Students still had difficulty distinguishing potential from voltage after the intervention, which the authors say might be due to the "almost simultaneous introduction of both concepts due to the limited amount of time available for the intervention".
 
 > "In addition, students still had problems to differentiate between electric p otential and voltage. This might be due to the almost simultaneous in troduction of both concepts due to the limited amount of time available for the intervention."
 

@@ -45,5 +45,5 @@ Summary of coded theme frequencies in Table 2 across the three interview phases;
 
 
 ## Related Claims
-- [IT entrepreneurs' desired mentoring support changes across the conception, start-up and growth phases of their entrepreneurial career](mentoring-support-needs-vary-by-entrepreneurial-phase.md) — related
+- [IT entrepreneurs at the conception, start-up and growth phases describe wanting different kinds of support from a mentor](mentoring-support-needs-vary-by-entrepreneurial-phase.md) — related
 - [IT entrepreneurs perceive incubator-provided mentoring as generic, formal and unhelpful](incubator-mentoring-perceived-generic-unhelpful.md) — related

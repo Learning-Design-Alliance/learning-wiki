@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Students accept virtual experiments for hands-on activities when the interfaces approximate real instruments, the data are genuinely messy, differences from realistic portrayal are clarified, and the tool is flagged as training
-description: Students accept virtual experiments for hands-on activities when the interfaces approximate real instruments, the data are genuinely messy, differences from realistic portrayal are clarified, and the tool is flagged a...
+title: "In surveys and interviews, distance learning students accepted a telescope simulator for hands-on work when it resembled the real interface, gave messy data, made clear how it differed from reality and was flagged as training"
+description: "In surveys and interviews, distance learning students accepted a telescope simulator for hands-on work when it resembled the real interface, gave messy data, made clear how it differed from reality and was flagged as training"
 id: ve-acceptance-messy-data
 status: review
 generated:
@@ -15,20 +15,20 @@ sources:
     resource: "https://doi.org/10.48550/arXiv.1806.02989"
     title: "Kolb U., Brodeur M., Braithwaite NStJ., and Minocha S. (2018). A Robotic Telescope For University-Level Distance Teaching. RTSRE Proceedings Vol. 1, No. 1. [doi:10.48550/arXiv.1806.02989](https://doi.org/10.48550/arXiv.1806.02989)"
     author: Kolb U., Brodeur M., Braithwaite NStJ., and Minocha S.
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 2
 ---
 
-# Students accept virtual experiments for hands-on activities when the interfaces approximate real instruments, the data are genuinely messy, differences from realistic portrayal are clarified, and the tool is flagged as training
+# In surveys and interviews, distance learning students accepted a telescope simulator for hands-on work when it resembled the real interface, gave messy data, made clear how it differed from reality and was flagged as training
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
 > **Currency** · newest study 2018 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Open University distance students accepted a telescope simulator as a virtual experiment under conditions of interface realism, messy data, explicit clarification, and training-tool framing. [→ Kolb U. 2018](#kolb-u-2018)
+`q1 i?` Open University distance students accepted a telescope simulator as a virtual experiment under conditions of interface realism, messy data, explicit clarification, and training-tool framing. [→ Kolb U. 2018](#kolb-u-2018)
 
 ## Evidence
 
@@ -36,9 +36,9 @@ sources:
 
 Kolb U., Brodeur M., Braithwaite NStJ., and Minocha S. (2018). A Robotic Telescope For University-Level Distance Teaching. RTSRE Proceedings Vol. 1, No. 1. [doi:10.48550/arXiv.1806.02989](https://doi.org/10.48550/arXiv.1806.02989)
 
-`q2 · i?` · `design · r2`
+`q1 · i?` · `design · r2`
 
-Mixed-methods evaluation (2013-2015) of OU students using PIRATE and its simulator, drawing on surveys and interviews; the summary reports that students accept virtual experiments when they "deliver genuine, ”messy” data" and approximate real interfaces.
+Mixed-methods evaluation (2013-2015) of OU students using PIRATE and its simulator, drawing on surveys and 17 interviews, with no comparison group; the summary reports that students accept virtual experiments when they "deliver genuine, ”messy” data" and approximate real interfaces.
 
 > "Students accept virtual experiments (telescope simulator) for ”hands on” activities when VEs approximate the interfaces used to operate real-world instruments, when VEs deliver genuine, ”messy” data"
 

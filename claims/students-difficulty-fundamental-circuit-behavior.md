@@ -46,5 +46,5 @@ The poster asserts this difficulty as motivation, citing a study of students' co
 
 
 ## Related Claims
-- [No significant improvement was observed for voltage problems on parallel or mixed circuits, and students had difficulty differentiating electric potential from voltage](parallel-mixed-circuits-no-improvement.md) — related
+- [After a 90-minute lesson with 3D-printed height models, year 8 students showed no significant improvement on voltage problems for parallel or mixed circuits and still had trouble telling electric potential from voltage](parallel-mixed-circuits-no-improvement.md) — related
 - [Some students lacked fundamental understanding of basic circuit concepts and offloaded critical thinking to AI during collaborative debugging](students-offload-critical-thinking-ai-debugging.md) — related

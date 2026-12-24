@@ -1,7 +1,7 @@
 ---
 type: claim
-title: In the enacted overtaking activity, the concept of alignment with the Sun emerged from the learners themselves
-description: In the enacted overtaking activity, the concept of alignment with the Sun emerged from the learners themselves
+title: "When pupils acted out planets overtaking one another, they came to state that the two planets line up with the Sun, in most groups after the teacher drew attention to the positions"
+description: "When pupils acted out planets overtaking one another, they came to state that the two planets line up with the Sun, in most groups after the teacher drew attention to the positions"
 id: alignment-concept-emerged-from-learners-overtaking
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.48550/arXiv.1910.09403"
     title: "Rollinde, E. (2019). Enacting Planets to Understand Occultation Phenomena. [doi:10.48550/arXiv.1910.09403](https://doi.org/10.48550/arXiv.1910.09403)"
     author: Rollinde, E.
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 1
 ---
 
-# In the enacted overtaking activity, the concept of alignment with the Sun emerged from the learners themselves
+# When pupils acted out planets overtaking one another, they came to state that the two planets line up with the Sun, in most groups after the teacher drew attention to the positions
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r1` · `q2`
 > **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` When 12-year-old pupils enacted planets overtaking one another on the Human Orrery, the alignment of the two planets with the Sun emerged from the learners themselves, either spontaneously or after teacher prompting. [→ Rollinde 2019](#rollinde-2019)
+`q1 i?` When 12-year-old pupils enacted planets overtaking one another on the Human Orrery, the alignment of the two planets with the Sun was stated by the learners at some point; in one group the pupil playing the Sun pointed it out, and in the others the teacher had to highlight the relative positions. [→ Rollinde 2019](#rollinde-2019)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Rollinde, E. (2019). Enacting Planets to Understand Occultation Phenomena. [doi:10.48550/arXiv.1910.09403](https://doi.org/10.48550/arXiv.1910.09403)
 
-`q2 · i?` · `qualitative · r1`
+`q1 · i?` · `qualitative · r1`
 
 Qualitative classroom observation of the 'When Planets Cross Each Other' activity tested in September 2019 with French 12-year-old pupils of junior high school Pailleron in Paris. In repeated attempts, five learners played the inner planets and Sun while observers raised hands at overtaking; at each stop the teacher asked about the relative position, and "the concept of alignment emerged at some point from the learners themselves."
 

@@ -40,7 +40,6 @@ The article proposes an educational scenario that keeps the conventional face-to
 
 - [Distance-learning students who chose to prepare with the OnLabs virtual lab, alongside a tutor-led Skype session, scored better on microscopy Pre-Tests in all three test-difficulty groups](../claims/onlabs-higher-pretest-baseline-all-groups.md) [+W]
 - [The face-to-face tutorial equated Post-Test scores at low and medium difficulty, but With-OnLabs students scored higher in the high-difficulty group](../claims/onlabs-posttest-advantage-high-difficulty-only.md) [~W]
-- [With-OnLabs students responded positively on an ARCS-based satisfaction questionnaire, with nearly all endorsing the Skype session and a majority wanting it before every lab exercise](../claims/onlabs-skype-satisfaction-arcs-positive.md) [+W]
 - [Rasch-model difficulty estimates confirmed the three test sets were of augmented difficulty and that Post-Tests were less difficult than their corresponding Pre-Tests](../claims/rasch-difficulty-pre-post-tests.md) [~W]
 
 ## Related Patterns

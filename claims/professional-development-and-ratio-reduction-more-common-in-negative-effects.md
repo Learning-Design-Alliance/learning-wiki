@@ -11,7 +11,7 @@ evidence_strength: weak
 newest_evidence: 2023
 sources:
   - id: elias-walsh-2023
-    resource: "https://ies.ed.gov/ncee/wwc/Publication/WWC-2023008"
+    resource: "https://eric.ed.gov/?id=ED630495"
     title: "Elias Walsh, John Deke, Silvia Robles, Andrei Streke, and Dan Thal. (2023). Using Bayesian Meta-Analysis to Explore the Components of Early Literacy Interventions. What Works Clearinghouse, NCEE, U.S. Department of Education. https://eric.ed.gov/?id=ED630495"
     author: Elias Walsh, John Deke, Silvia Robles, Andrei Streke, and Dan Thal
     q: 2

@@ -68,6 +68,6 @@ Instructor feedback; some students considered obtaining data enough to complete 
 - [Mentors and mentees in remote STEM mentoring perceived different sets of challenges: mentees time management and logistics, mentors STEM content delivery and social challenges](remote-mentoring-divergent-challenges-by-role.md) — related
 - [Open-project students more often mentioned interactions with teachers despite equal teacher time in both lab formats](open-project-students-mention-teacher-interactions-more.md) — related
 - [Students selected open-inquiry experiments more frequently than other experiments when choosing a culminating report topic](students-prefer-open-inquiry-experiments.md) — related
-- [Students in the Maker Lab completed two successive open-inquiry projects under pandemic restrictions, with the second round observed to run more smoothly than the first](maker-lab-two-round-projects-second-round-smoother.md) — related
+- [In a lab course built on two successive open-inquiry projects done at home, instructors saw the second round run more smoothly than the first](maker-lab-two-round-projects-second-round-smoother.md) — related
 - [Some instructors found remote-era practices so successful—including open-ended project-based labs and simulations—that they planned to retain them after returning to in-person instruction](instructors-retain-remote-practices-post-pandemic.md) — related
 - [The vast majority of module participants consider the module effective, especially for digital skills](educator-satisfaction-competency-module.md) — related
