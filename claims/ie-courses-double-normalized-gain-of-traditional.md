@@ -10,7 +10,6 @@ generated:
   at: 2026-11-22
 evidence_strength: moderate
 newest_evidence: 2005
-source_checked: 2026-12-04
 sources:
   - id: richard-r-hake-2002
     resource: "https://doi.org/10.5751/es-00286-050228"
@@ -58,7 +57,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 3 studies (5 entries) · 2 associational `r1`–`r2`, 1 theoretical `r2` · `q2`
-> **Currency** · newest study 2005 · checked against its sources 2026-12-04 (automated, 5 of 5 entries) · not reviewed by a person
+> **Currency** · newest study 2005 · 3 of 5 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 

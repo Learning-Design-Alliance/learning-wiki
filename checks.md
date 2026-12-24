@@ -10,7 +10,7 @@ This wiki is written by language models, from published research, and checked by
 |---|---|
 | Claims | 106,165, from 27,015 sources |
 | Reviewed by a person | 0 |
-| Every evidence entry compared with its source by the faithfulness judge | 8,681 claims (8%) |
+| Every evidence entry compared with its source by the faithfulness judge | 8,677 claims (8%) |
 | Claims citing at least one DOI | 97,959 claims (92%) |
 | Sources whose citations went through the Crossref identity gate | 26,165 of 27,015 |
 | Sources read for impossible statistics and invented references | 6,251 of 7,135 (2026-10-25) |
@@ -47,7 +47,7 @@ Every DOI written on a page is resolved against Crossref (DataCite after a Cross
 
 ### 4. A verifiable source for every claim
 
-A claim whose evidence has no DOI after a Crossref and DataCite search is removed, unless it rests on a report from a named evaluation organisation (What Works Clearinghouse, MDRC, RAND and others) or a principle, pattern or ten or more designs depend on it, in which case it says so in an *Evidence quality* line.
+A claim whose evidence has no DOI after a Crossref and DataCite search is removed, unless its report's own text shows sound research or a principle, pattern or ten or more designs depend on it, in which case it says so in an *Evidence quality* line. Two models check each such report against a fixed list for its kind of study (who was compared, how groups were formed, how many were analysed), and every yes must quote the report. Who published it is hidden from them and counts for nothing.
 
 **Cannot catch.** Whether the DOI'd source is any good.
 
@@ -59,7 +59,7 @@ A second model, from a different provider, reads each evidence entry beside the 
 
 **Cannot catch.** A claim checked only against an abstract, for detail an abstract does not carry. The judge is a model and has been wrong; its failures are read before they are acted on.
 
-**Coverage.** 8,681 claims (8%) have had every evidence entry compared with its source and passed; 524 judge failures were read and recorded with a reason. Each claim states this on its page, in its *Currency* line.
+**Coverage.** 8,677 claims (8%) have had every evidence entry compared with its source and passed; 524 judge failures were read and recorded with a reason. Each claim states this on its page, in its *Currency* line.
 
 ### 6. Can the source be believed?
 
