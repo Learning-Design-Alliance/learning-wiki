@@ -66,6 +66,5 @@ Same judge benchmark. The article reports bloom-level-of-exercise at 0.40 and ex
 
 ## Related Claims
 - [Human-LLM agreement remains low across constructs (κ = 0.000 to 0.419), with self-efficacy showing the best alignment and Prior KSAs none](human-llm-agreement-low-construct-varying.md) — a broader claim this one bears on
-- [Within-judge variance of the repeated LLM-judge rubric is negligible, but cross-model-family agreement remains untested](within-judge-stability-llm-rubric.md) — related
 - [For radio-button problems, cognitive-demand metrics (Bloom level, difficulty, distinct misconceptions) are the strongest random-forest predictors of student choice](radio-choice-predictors-cognitive-demand.md) — related
 - [LLM classification performance is high on simple educational tasks but drops on complex ones](llm-classification-performance-varies-task-complexity.md) — related

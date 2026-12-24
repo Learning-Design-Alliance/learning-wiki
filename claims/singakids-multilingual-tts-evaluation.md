@@ -48,4 +48,4 @@ Subjective MOS ratings by 20 native Malay and Tamil listeners on 15 child speech
 ## Related Claims
 - [Fine-tuning Whisper on local Malay and Tamil speech data lowers WER, especially on children's speech](singakids-asr-finetuning-wer-gains.md) — related
 - [XTTS and Orpheus achieve the highest human-rated MOS for Singaporean-accented ATC speech synthesis (3.71 and 3.70), with female voices preferred across models](astra-tts-mos-xtts-orpheus-best.md) — related
-- [In retrospective within-subject comparison, no core metric distinguished synthesized TTS narration from recorded instructor voice, and equivalence testing supported non-inferiority](tts-narration-equivalent-instructor-voice-retrospective.md) — related
+- [High school students looking back on three video lessons with different content rated the synthesized-voice lessons and the instructor-voice lesson about the same](tts-narration-equivalent-instructor-voice-retrospective.md) — related

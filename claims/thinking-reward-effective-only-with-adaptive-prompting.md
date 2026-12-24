@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Prompt style is the largest driver of disability-aware Fit gains, and the Thinking Reward becomes effective only in combination with adaptive prompting
-description: Prompt style is the largest driver of disability-aware Fit gains, and the Thinking Reward becomes effective only in combination with adaptive prompting
+title: "In tutoring dialogues with simulated students, prompt style was the largest driver of LLM-judged disability-aware Fit, and the Thinking Reward helped only in combination with adaptive prompting"
+description: "In tutoring dialogues with simulated students, prompt style was the largest driver of LLM-judged disability-aware Fit, and the Thinking Reward helped only in combination with adaptive prompting"
 id: thinking-reward-effective-only-with-adaptive-prompting
 status: review
 generated:
@@ -28,14 +28,14 @@ sources:
     rigour: 2
 ---
 
-# Prompt style is the largest driver of disability-aware Fit gains, and the Thinking Reward becomes effective only in combination with adaptive prompting
+# In tutoring dialogues with simulated students, prompt style was the largest driver of LLM-judged disability-aware Fit, and the Thinking Reward helped only in combination with adaptive prompting
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1`–`r2` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Switching the prompt from Normal to SPED-static adds +1.08 on persona-aware Fit (the single largest effect), adaptivity adds +0.45, and activating the Thinking Reward in the adaptive condition adds a further +0.09 on Fit. [→ Unggi Lee 2026](#unggi-lee-2026)
+`q2 i?` On a 1-10 LLM-judge scale, switching the tutor prompt from Normal to SPED-static adds +1.08 on persona-aware Fit (the single largest effect), adaptivity adds +0.45, and activating the Thinking Reward in the adaptive condition adds a further +0.09 on Fit. [→ Unggi Lee 2026](#unggi-lee-2026)
 `q2 i?` The Thinking Reward is near-inert in Normal and SPED-static conditions but becomes productive in the adaptive condition, where moving from M6 to M7 raises Total from 2.847 to 2.911 and lowers the leak rate from 11.2% to 8.3%. [→ Unggi Lee 2026 (2)](#unggi-lee-2026-2)
 
 ## Evidence
@@ -46,7 +46,7 @@ Unggi Lee, Jihoi Na, Yeil Jeong, Haeun Park, Yeonju Jang. (2026). Reinforcement 
 
 `q2 · i?` · `causal · r1`
 
-Ablation decomposition across the seven trained configurations on SPED-Tutor-Mix, reported in the results section. The article concludes the prompt-style axis does most of the heavy lifting for persona-aware Fit while the Thinking Reward acts as a small multiplier requiring adaptive prompting.
+Ablation decomposition across the seven trained configurations on SPED-Tutor-Mix, reported in the results section. The students were simulated by a language model and Fit was scored by an LLM judge; no human learners took part. The article concludes the prompt-style axis does most of the heavy lifting for persona-aware Fit while the Thinking Reward acts as a small multiplier requiring adaptive prompting.
 
 > "Switching the prompt from Normal to SPED-static (M2 vs. M4) adds+0.215on Total and +1.08on Fit, the single largest effect on both axes."
 

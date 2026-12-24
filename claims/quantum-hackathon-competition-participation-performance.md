@@ -65,5 +65,4 @@ Evaluation of student performance based on the number of objectives each team so
 
 
 ## Related Claims
-- [Students enjoyed the first day's microcycle lectures and activities (lecture ratings 3.71–4.42 on a 5-point scale), but second-day competition participants were neutral on feeling motivated to complete challenges](quantum-hackathon-enjoyment-motivation-ratings.md) — related
 - [One university's research makerspace team judged hackathons critical for mixing disciplines and building confidence in experimenting, and dropped conventional lectures that were poorly attended](participatory-events-over-lectures-for-mixing.md) — related

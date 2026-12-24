@@ -22,7 +22,7 @@ CURIOBOT is a Ganganath et al. research-developed inference-time prompting frame
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [Curiosity-oriented linguistic interventions via CURIOBOT consistently improve all learner-side exploratory dimensions relative to baseline LLM tutoring across model families](../claims/curiosity-interventions-increase-exploratory-learner-behaviors.md) [+M]
+- [Learners' tutoring dialogues with the curiosity-oriented CURIOBOT were rated more exploratory by LLM judges than dialogues with baseline LLM tutors, across three model families](../claims/curiosity-interventions-increase-exploratory-learner-behaviors.md) [+M]
 - [CONFLICT operator achieves the highest downstream success rate among Berlyne-inspired curiosity operators, while NOVELTY is selected most frequently with a substantially lower success rate](../claims/conflict-operator-highest-success-rate.md) [+M]
 
 ## Related Products and Programmes

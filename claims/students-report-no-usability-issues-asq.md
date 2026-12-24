@@ -47,5 +47,4 @@ Pierpaolo Vittorini, Stefano Menini, Sara Tonelli. (2021). An AI-Based System fo
 
 ## Related Claims
 - [Students reported positive usability and acceptance of MentorChat](mentorchat-positive-usability-acceptance.md) — related
-- [The system receives a good average usability rating (SUS 69.7, grade B) but with wide individual variation, which the authors take to suggest UI consistency issues](photon-fusion-sus-good-but-variable-usability.md) — related
 - [After-Scenario Questionnaire usability ratings are significantly higher for the VR system than the traditional paper-based system](asq-usability-higher-vr.md) — related

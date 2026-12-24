@@ -27,7 +27,6 @@ Taklif.AI is an LLM-powered platform developed by Kurdya et al. for automaticall
 - [In preliminary user acceptance testing, 84% of participants rated Taklif.AI's personalization feature as beneficial](../claims/uat-84-percent-rate-personalization-beneficial.md) [+W]
 - [Under a simulated load of 100 concurrent users, Taklif.AI averaged 30 seconds end-to-end response time per request](../claims/load-test-100-concurrent-users-30-second-response.md) [~W]
 - [During development testing, Taklif.AI guardrails rejected roughly 12% of interests, 8% of input documents, and 3% of generated assignments](../claims/guardrails-rejection-rates-development-testing.md) [+W]
-- [91% of UAT participants rated the Taklif.AI user interface as intuitive](../claims/uat-91-percent-rate-interface-intuitive.md) [+W]
 
 ## Related Products and Programmes
 

@@ -49,5 +49,5 @@ Problems in the article itself, found on checking this page against it: The arti
 - [After a physics escape room, on average about 0.44 ± 0.15 of the answers students had not known beforehand were correct at posttest (0.47 ± 0.13 without the heat-engine efficiency question)](eerp-normalized-knowledge-increase-means.md) — related
 - [Students scored higher on a database test right after a remote educational escape room than right before it (r=0.69), in a study with no comparison group](remote-escape-room-database-learning-gains.md) — related
 - [An immersive cinematic escape room approach improved nurses' disaster preparedness over time compared with traditional teaching](immersive-cinematic-escape-room-improved-preparedness.md) — related
-- [Participants who completed more levels and in-game quizzes achieved higher post-game scores](qubitquest-completion-linked-higher-scores.md) — related
+- [In an 11-person trial of QubitQuest, the four players who finished nearly all levels and all in-game quizzes averaged higher post-game scores than the group as a whole](qubitquest-completion-linked-higher-scores.md) — related
 - [Each analysed Escape Room platform produced significant pre-to-post improvements with large effect sizes](per-platform-er-improvements.md) — related

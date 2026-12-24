@@ -47,4 +47,3 @@ The authors' own judgement of the programme's trial events, with no participant 
 ## Related Claims
 - [Hackathon participants reported increases in understanding, interest, skills, and confidence, and most expected to apply what they learned within the following year](hackathon-self-reported-gains-and-adoption.md) — related
 - [Only half of the ten first-day attendees participated in the second-day competition, and completed objectives varied greatly from 2 to 10 across teams](quantum-hackathon-competition-participation-performance.md) — related
-- [Students enjoyed the first day's microcycle lectures and activities (lecture ratings 3.71–4.42 on a 5-point scale), but second-day competition participants were neutral on feeling motivated to complete challenges](quantum-hackathon-enjoyment-motivation-ratings.md) — related

@@ -39,7 +39,6 @@ Based on lessons learned, the authors recommend extending the event beyond two d
 ## Claims
 
 - [Only half of the ten first-day attendees participated in the second-day competition, and completed objectives varied greatly from 2 to 10 across teams](../claims/quantum-hackathon-competition-participation-performance.md) [+W]
-- [Students enjoyed the first day's microcycle lectures and activities (lecture ratings 3.71–4.42 on a 5-point scale), but second-day competition participants were neutral on feeling motivated to complete challenges](../claims/quantum-hackathon-enjoyment-motivation-ratings.md) [+W]
 - [After the hackathon, students became more familiar with the quantum computing topics covered, and freeform explanations from 5 students covered most event topics, though learning varied greatly across students](../claims/quantum-hackathon-familiarity-gain.md) [+W]
 
 ## Related Strategies

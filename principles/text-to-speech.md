@@ -153,7 +153,7 @@ Understanding with speech on, understanding without it, reading the words unaide
 ## Claims
 
 - [The advantage of listening while physically active depended on the exam sub-section: significant for both oral comprehension sections and for translating from Ukrainian, not for the other five](../claims/lwpa-by-exam-subsection-interaction.md) [+W]
-- [In retrospective within-subject comparison, no core metric distinguished synthesized TTS narration from recorded instructor voice, and equivalence testing supported non-inferiority](../claims/tts-narration-equivalent-instructor-voice-retrospective.md) [+W]
+- [High school students looking back on three video lessons with different content rated the synthesized-voice lessons and the instructor-voice lesson about the same](../claims/tts-narration-equivalent-instructor-voice-retrospective.md) [+W]
 
 ## Related Principles
 - [Accessible Vocabulary & Syntax](accessible-vocabulary-syntax.md) — simpler language and audio support often work together.

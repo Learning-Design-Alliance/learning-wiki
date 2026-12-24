@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Metacognitive development exhibits equifinality: multiple viable trajectories challenge linear developmental models"
-description: "Metacognitive development exhibits equifinality: multiple viable trajectories challenge linear developmental models"
+title: "A theoretical taxonomy proposes that professionals' metacognition may develop along several viable pathways rather than one linear sequence"
+description: "A theoretical taxonomy proposes that professionals' metacognition may develop along several viable pathways rather than one linear sequence"
 id: equifinality-metacognitive-trajectories
 status: review
 generated:
@@ -21,14 +21,14 @@ sources:
     rigour: 2
 ---
 
-# Metacognitive development exhibits equifinality: multiple viable trajectories challenge linear developmental models
+# A theoretical taxonomy proposes that professionals' metacognition may develop along several viable pathways rather than one linear sequence
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r2` · `q1`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person · recheck by 2031: baselines and conditions change
 
 ## Subclaims
-`q1 i?` Beyond the common trajectory (Scenario 1 → 7 → 17/24), the analysis identifies a specialist pathway (1 → 6 → 19) and a strategic pathway (3 → 13 → 24), suggesting multiple pathways lead to effective professional performance. [→ Gibson 2026](#gibson-2026)
+`q1 i?` Beyond the common trajectory (Scenario 1 → 7 → 17/24), the authors propose a specialist pathway (1 → 6 → 19) and a strategic pathway (3 → 13 → 24), and suggest that multiple pathways may lead to effective professional performance. [→ Gibson 2026](#gibson-2026)
 
 ## Evidence
 
@@ -38,7 +38,7 @@ Gibson, D. C., Azukas, M. E., & Yilmaz Soylu, M. (2026). A Taxonomy of Metacogni
 
 `q1 · i?` · `theoretical · r2`
 
-Authors' interpretive analysis in the Developmental Trajectories discussion section. The specialist pathway emphasizes bottom-up monitoring with rich external engagement without full bidirectional integration; the strategic pathway emphasizes top-down control and knowledge-driven performance.
+Authors' interpretive analysis in the Developmental Trajectories discussion section, based on a modelled taxonomy of 24 scenarios and not on data from learners. The specialist pathway emphasizes bottom-up monitoring with rich external engagement without full bidirectional integration; the strategic pathway emphasizes top-down control and knowledge-driven performance.
 
 > "The existence of multiple viable trajectories challenges linear developmental models and suggests that metacognitive development may exhibit equifinality, multiple pathways leading to effective professional performance."
 

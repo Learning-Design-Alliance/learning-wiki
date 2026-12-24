@@ -47,6 +47,6 @@ Evaluation of seven trained tutor configurations on the SPED-Tutor-Mix conversat
 
 ## Related Claims
 - [Specific learning disability in mathematics is the weakest persona profile across all GRPO-trained models](sld-math-weakest-persona-profile.md) — related
-- [Prompt style is the largest driver of disability-aware Fit gains, and the Thinking Reward becomes effective only in combination with adaptive prompting](thinking-reward-effective-only-with-adaptive-prompting.md) — related
+- [In tutoring dialogues with simulated students, prompt style was the largest driver of LLM-judged disability-aware Fit, and the Thinking Reward helped only in combination with adaptive prompting](thinking-reward-effective-only-with-adaptive-prompting.md) — related
 - [SPED-adaptive prompting shifts tutor behavior toward We-Do scaffolding, naturalistic language support, and participation-affirming feedback across three codebooks](sped-adaptive-shifts-tutor-behavior-codebooks.md) — related
 - [Disability-aware training does not degrade out-of-domain educational knowledge on OpenLearnLM](sped-training-no-ood-knowledge-cost.md) — related

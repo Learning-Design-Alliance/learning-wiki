@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "LLM self-detection performance is strongly task-dependent: reliable for programming tasks and longer reflective responses but poor for short-answer questions"
-description: "LLM self-detection performance is strongly task-dependent: reliable for programming tasks and longer reflective responses but poor for short-answer questions"
+title: "An LLM asked to detect LLM-written work separated it from student work better for programming tasks and longer reflections than for short answers, where real student answers looked more LLM-like"
+description: "An LLM asked to detect LLM-written work separated it from student work better for programming tasks and longer reflections than for short answers, where real student answers looked more LLM-like"
 id: llm-self-detection-task-dependent
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 1
 ---
 
-# LLM self-detection performance is strongly task-dependent: reliable for programming tasks and longer reflective responses but poor for short-answer questions
+# An LLM asked to detect LLM-written work separated it from student work better for programming tasks and longer reflections than for short answers, where real student answers looked more LLM-like
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r1` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Detection of LLM-generated content by an LLM detector was most reliable for the two programming tasks and longer reflective responses, and performed poorly for short-answer responses in a university introductory programming course. [→ Juho Leinonen 2026](#juho-leinonen-2026)
+`q2 i?` Detection of LLM-generated content by an LLM detector was most reliable for the two programming tasks and longer reflective responses, and performed poorly for short-answer responses, where real student answers received higher LLM-likelihood scores than LLM-generated ones, in a university introductory programming course. [→ Juho Leinonen 2026](#juho-leinonen-2026)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Juho Leinonen, Paul Denny. (2026). Distinguishing Artificial from Authentic: Eva
 
 `q2 · i?` · `associational · r1`
 
-Discussion of results from an evaluation using authentic student submissions from a 12-week introductory programming course at the University of Auckland (913 unique students) and 1200 GPT-4o-generated responses, judged by an LLM detector. The authors state detection was "most reliable for the two programming tasks and for the longer reflective responses".
+Discussion of results from an evaluation using authentic student submissions from a 12-week introductory programming course at the University of Auckland (913 unique students) and 1200 GPT-4o-generated responses, judged by an LLM detector. Likelihood scores were higher for LLM responses than for student work on reflections and both programming tasks (Cliff's delta from -0.13 to -0.84) but lower on short answers (0.16 to 0.61). Yes/no judgements were weaker: at most 10% of LLM responses to the first programming task and 42% to the second were flagged. The authors conclude that such detection should not be the only evidence in academic integrity decisions.
 
 > "Detection was most reliable for the two programming tasks and for the longer reflective responses, where LLM-generated submissions typically received higher “LLM-likelihood” scores than real student work."
 

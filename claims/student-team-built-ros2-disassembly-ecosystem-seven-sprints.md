@@ -1,7 +1,7 @@
 ---
 type: claim
-title: In a winter 2025/2026 student project, a student team incrementally built a ROS2 software ecosystem for automated disassembly of brick assemblies across seven sprints
-description: In a winter 2025/2026 student project, a student team incrementally built a ROS2 software ecosystem for automated disassembly of brick assemblies across seven sprints
+title: "A one-semester robotics project paired front-loaded short teaching sessions ('schools') with seven two-week Scrum sprints in which a student team built a robot disassembly system; learning outcomes were not measured"
+description: "A one-semester robotics project paired front-loaded short teaching sessions ('schools') with seven two-week Scrum sprints in which a student team built a robot disassembly system; learning outcomes were not measured"
 id: student-team-built-ros2-disassembly-ecosystem-seven-sprints
 status: review
 generated:
@@ -21,14 +21,14 @@ sources:
     rigour: 1
 ---
 
-# In a winter 2025/2026 student project, a student team incrementally built a ROS2 software ecosystem for automated disassembly of brick assemblies across seven sprints
+# A one-semester robotics project paired front-loaded short teaching sessions ('schools') with seven two-week Scrum sprints in which a student team built a robot disassembly system; learning outcomes were not measured
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r1` · `q1`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person · recheck by 2029: local conditions change quickly
 
 ## Subclaims
-`q1 i?` A student team, managed by the authors as Product Owners, developed a ROS2-based ecosystem for automated disassembly of plastic brick assemblies over seven two-week sprints, culminating in system integration and documentation. [→ Tobias Geger 2026](#tobias-geger-2026)
+`q1 i?` A student team, managed by the authors as Product Owners, developed a ROS2-based ecosystem for automated disassembly of plastic brick assemblies over seven two-week sprints, culminating in system integration and documentation; teaching sessions filled the first two weeks and tapered off by week seven. [→ Tobias Geger 2026](#tobias-geger-2026)
 
 ## Evidence
 

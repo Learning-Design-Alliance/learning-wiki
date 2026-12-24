@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Curiosity-oriented linguistic interventions via CURIOBOT consistently improve all learner-side exploratory dimensions relative to baseline LLM tutoring across model families
-description: Curiosity-oriented linguistic interventions via CURIOBOT consistently improve all learner-side exploratory dimensions relative to baseline LLM tutoring across model families
+title: "Learners' tutoring dialogues with the curiosity-oriented CURIOBOT were rated more exploratory by LLM judges than dialogues with baseline LLM tutors, across three model families"
+description: "Learners' tutoring dialogues with the curiosity-oriented CURIOBOT were rated more exploratory by LLM judges than dialogues with baseline LLM tutors, across three model families"
 id: curiosity-interventions-increase-exploratory-learner-behaviors
 status: review
 generated:
@@ -21,14 +21,14 @@ sources:
     rigour: 2
 ---
 
-# Curiosity-oriented linguistic interventions via CURIOBOT consistently improve all learner-side exploratory dimensions relative to baseline LLM tutoring across model families
+# Learners' tutoring dialogues with the curiosity-oriented CURIOBOT were rated more exploratory by LLM judges than dialogues with baseline LLM tutors, across three model families
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2026 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Across all three model families, CURIOBOT consistently improves all learner-side dimensions (L1–L4) relative to Baseline, with all differences significant at p<0.005; largest gains in exploratory questioning (+21–32%), curiosity (+26–35%), agency (+30–34%), and productive struggle (+44–47%). [→ Ganganath 2026](#ganganath-2026)
+`q2 i?` Across all three model families, LLM judges rated learners' dialogue turns higher on all four learner-side dimensions (L1–L4) with CURIOBOT than with the baseline tutor, with all differences significant at p<0.005; ratings rose for exploratory questioning (+21–32%), curiosity (+26–35%), agency (+30–34%), and productive struggle (+44–47%). [→ Ganganath 2026](#ganganath-2026)
 
 ## Evidence
 
@@ -38,7 +38,7 @@ Ganganath, G., Bolonghege, P., Lyu, Q., Varakantham, P., & Kandappu, T. (2026). 
 
 `q2 · i?` · `causal · r2`
 
-Controlled 3×3×3 factorial study (§5.1) with 45 participants and 270 tutoring conversations comparing CURIOBOT vs Baseline across Claude, Gemini, and GPT. The article reports gains in "exploratory questioning (L1: +21–32%)" and productive struggle (L2: +44–47%); only p-values printed, no effect sizes.
+Controlled 3×3×3 factorial study (§5.1) with 45 participants and 270 tutoring conversations comparing CURIOBOT, a baseline tutor and commercial study modes across Claude, Gemini, and GPT; each participant met every tutoring variant in counterbalanced order. Three LLM judges scored the transcripts on 7-point scales, which the authors name as a primary limitation; learning was not tested. The article reports gains in "exploratory questioning (L1: +21–32%)" and productive struggle (L2: +44–47%); only p-values printed, no effect sizes.
 
 > "Across all three model families, CURIOBOTconsistently improves all learner-side dimensions ( L1–L4) relative to Baseline, with all differences significant at p <0.005."
 

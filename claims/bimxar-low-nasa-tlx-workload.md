@@ -46,4 +46,3 @@ NASA TLX survey administered after the posttest in the pilot study: "the overall
 
 ## Related Claims
 - [Perceived overall workload of the HoloLens-based hip arthroplasty simulation session is low](low-overall-workload-hololens-orthopaedic-simulation.md) — related
-- [The Bloom classification UI shows low perceived workload and high usability in a 50-participant user study](bloom-ui-low-workload-high-usability.md) — related

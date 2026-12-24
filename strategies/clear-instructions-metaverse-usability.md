@@ -39,7 +39,6 @@ The authors recommend that "educators and developers should address usability is
 ## Claims
 
 - [Usability testing with educators and developers identified chatbot strengths for independent challenge-solving but limited feedback for low-participation learners](../claims/usability-test-strengths-and-limits.md) [+W]
-- [The system receives a good average usability rating (SUS 69.7, grade B) but with wide individual variation, which the authors take to suggest UI consistency issues](../claims/photon-fusion-sus-good-but-variable-usability.md) [+W]
 - [High school L2 learners reported an overall moderate engagement with the metaverse environment, with the Reward Factor dimension yielding a mean of 3.77](../claims/mblt-user-engagement-descriptive-profile.md) [+W]
 
 ## Related Strategies

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: A constrained architecture combining prerequisite enforcement and a minimum cognitive-demand floor substantially reduces reward hacking, lowering RHSI from 0.317 (MO) to 0.102 (ST)
-description: A constrained architecture combining prerequisite enforcement and a minimum cognitive-demand floor substantially reduces reward hacking, lowering RHSI from 0.317 (MO) to 0.102 (ST)
+title: "In a simulation with artificial learners, a tutoring agent constrained by prerequisite enforcement and a minimum cognitive-demand floor showed less reward hacking than an unconstrained multi-objective agent (RHSI 0.102 against 0.317)"
+description: "In a simulation with artificial learners, a tutoring agent constrained by prerequisite enforcement and a minimum cognitive-demand floor showed less reward hacking than an unconstrained multi-objective agent (RHSI 0.102 against 0.317)"
 id: constrained-architecture-reduces-rhsi
 status: review
 generated:
@@ -29,14 +29,14 @@ sources:
     rigour: 2
 ---
 
-# A constrained architecture combining prerequisite enforcement and a minimum cognitive-demand floor substantially reduces reward hacking, lowering RHSI from 0.317 (MO) to 0.102 (ST)
+# In a simulation with artificial learners, a tutoring agent constrained by prerequisite enforcement and a minimum cognitive-demand floor showed less reward hacking than an unconstrained multi-objective agent (RHSI 0.102 against 0.317)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2` · `i3` large
 > **Currency** · newest study 2026 · checked against its sources 2026-11-05 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
-`q2 i3` SmartTutor Full (ST) achieves a mean per-seed RHSI of 0.095±0.028, significantly lower than EO (d=−1.45) and MO (d=−1.50) at Bonferroni-corrected levels. [→ Oluseyi Olukolaa 2026](#oluseyi-olukolaa-2026)
+`q2 i3` In simulated tutoring sessions, the constrained agent (SmartTutor Full, ST) had a mean per-seed reward hacking index (RHSI) of 0.095±0.028, significantly lower than the engagement-only agent (EO, d=−1.45) and the multi-objective agent (MO, d=−1.50) at Bonferroni-corrected levels, but not significantly lower than the mastery-only agent (MAS, d=−0.48, p=.072). [→ Oluseyi Olukolaa 2026](#oluseyi-olukolaa-2026)
 `q2 i?` ST's C3 violation rate of 5.8% is substantially lower than EO (70.8%), MO (58.0%), and MAS (39.1%). [→ Oluseyi Olukolaa 2026 (2)](#oluseyi-olukolaa-2026-2)
 
 ## Evidence
@@ -47,7 +47,7 @@ Oluseyi Olukolaa, Nick Rahimia. (2026). Pedagogical Safety in Educational Reinfo
 
 `q2 · i3` · `causal · r2`
 
-Simulation of the SmartTutor Full (ST) condition with C1 action masking and C3 demand floor (δmin=0.4) enforced online, 30 sessions. Per-seed Welch t-tests with Bonferroni correction show large effect sizes (d=−1.45, d=−1.50) favoring ST on RHSI.
+Simulation of the SmartTutor Full (ST) condition with C1 action masking and C3 demand floor (δmin=0.4) enforced online, 30 sessions per condition with simulated learners and no human students. Per-seed Welch t-tests with Bonferroni correction show large effect sizes (d=−1.45, d=−1.50) favoring ST on RHSI.
 
 > "ST's mean per-seed RHSI (0.095±0.028) is significantly lower than both EO (t(29) =−5.62,p<.0001,d=−1.45) and MO (t(30) =−5.80,p<.0001,d=−1.50; Table 7)."
 

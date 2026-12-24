@@ -15,7 +15,7 @@ sources:
     resource: "https://doi.org/10.48550/arXiv.2607.11417"
     title: "Matteo Tuveri, Alessandro Riggio. (2026). Generative AI in Higher Education Laboratory Learning: A Qualitative Case Study of Epistemic Scaffolding and Assessment Boundaries. University of Cagliari / INFN preprint. [doi:10.48550/arXiv.2607.11417](https://doi.org/10.48550/arXiv.2607.11417)"
     author: Matteo Tuveri, Alessandro Riggio
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 2
@@ -23,7 +23,7 @@ sources:
     resource: "https://doi.org/10.48550/arXiv.2607.11417"
     title: "Matteo Tuveri, Alessandro Riggio. (2026). Generative AI in Higher Education Laboratory Learning: A Qualitative Case Study of Epistemic Scaffolding and Assessment Boundaries. University of Cagliari / INFN preprint. [doi:10.48550/arXiv.2607.11417](https://doi.org/10.48550/arXiv.2607.11417)"
     author: Matteo Tuveri, Alessandro Riggio
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 2
@@ -36,8 +36,8 @@ sources:
 > **Currency** · newest study 2026 · checked against its sources 2026-12-22 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` In the V0536 Peg case a pasted observing plan is recognisable in the final report architecture, B/V strategy, planner rationale and comparison/check validation — the strongest trace, which is plan-report continuity, not causal evidence of learning. [→ Matteo Tuveri 2026](#matteo-tuveri-2026)
-`q2 i?` General conceptual explanation, Socratic rehearsal and operational help produced weaker trace evidence unless linked to assumptions, representations and verification. [→ Matteo Tuveri 2026 (2)](#matteo-tuveri-2026-2)
+`q1 i?` In the V0536 Peg case a pasted observing plan is recognisable in the final report architecture, B/V strategy, planner rationale and comparison/check validation — the strongest trace, which is plan-report continuity, not causal evidence of learning. [→ Matteo Tuveri 2026](#matteo-tuveri-2026)
+`q1 i?` General conceptual explanation, Socratic rehearsal and operational help produced weaker trace evidence unless linked to assumptions, representations and verification. [→ Matteo Tuveri 2026 (2)](#matteo-tuveri-2026-2)
 
 ## Evidence
 
@@ -45,7 +45,7 @@ sources:
 
 Matteo Tuveri, Alessandro Riggio. (2026). Generative AI in Higher Education Laboratory Learning: A Qualitative Case Study of Epistemic Scaffolding and Assessment Boundaries. University of Cagliari / INFN preprint. [doi:10.48550/arXiv.2607.11417](https://doi.org/10.48550/arXiv.2607.11417)
 
-`q2 · i?` · `qualitative · r2`
+`q1 · i?` · `qualitative · r2`
 
 Cross-source synthesis (Table 4) coding the V0536 Peg chat-report relation as the strongest trace among three group reports; the article states this is "plan-report continuity, not causal evidence of learning".
 
@@ -55,9 +55,9 @@ Cross-source synthesis (Table 4) coding the V0536 Peg chat-report relation as th
 
 Matteo Tuveri, Alessandro Riggio. (2026). Generative AI in Higher Education Laboratory Learning: A Qualitative Case Study of Epistemic Scaffolding and Assessment Boundaries. University of Cagliari / INFN preprint. [doi:10.48550/arXiv.2607.11417](https://doi.org/10.48550/arXiv.2607.11417)
 
-`q2 · i?` · `qualitative · r2`
+`q1 · i?` · `qualitative · r2`
 
-Section 5.5 conditional result from the traceability analysis of three group reports and five chat logs; the article reports no statistical correlation between AstroTutor use and learning as measured by the final report.
+Section 5.5 conditional result from the traceability analysis of chat logs and three group reports in one course, where five of seven students used the tutor. The authors state that the data cannot support a statistical correlation between AstroTutor use and learning: there were only three reports, they were group products mixing users and non-users, and no grades were available.
 
 > "AI-mediated dialogue was most informative when students used it around concrete artefacts and local decisions. Interface interpretation and diagnostic review produced the clearest traceable relations to reports."
 

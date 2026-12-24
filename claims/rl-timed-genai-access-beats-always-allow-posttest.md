@@ -1,7 +1,7 @@
 ---
 type: claim
-title: RL-timed GenAI access yields higher objective post-test scores than unrestricted access in higher education students
-description: RL-timed GenAI access yields higher objective post-test scores than unrestricted access in higher education students
+title: "University students given RL-timed GenAI access scored higher on an unassisted post-test than students with unrestricted access, but no higher than students with no access"
+description: "University students given RL-timed GenAI access scored higher on an unassisted post-test than students with unrestricted access, but no higher than students with no access"
 id: rl-timed-genai-access-beats-always-allow-posttest
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.48550/arXiv.2605.15850"
     title: "Janne Rotter, Pau Benazet i Montobbio, Davinia Hernández-Leo. (2026). Access Timing as Scaffolding: A Reinforcement Learning Approach to GenAI in Education. [doi:10.48550/arXiv.2605.15850](https://doi.org/10.48550/arXiv.2605.15850)"
     author: Janne Rotter, Pau Benazet i Montobbio, Davinia Hernández-Leo
-    q: 3
+    q: 2
     i: 2
     kind: causal
     rigour: "?"
 ---
 
-# RL-timed GenAI access yields higher objective post-test scores than unrestricted access in higher education students
+# University students given RL-timed GenAI access scored higher on an unassisted post-test than students with unrestricted access, but no higher than students with no access
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r?` · `q3` · `i2` medium
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i2` Participants under the RL access policy scored significantly higher on the unassisted post-test than participants with always-allowed GenAI access (d = 0.59). [→ Janne Rotter 2026](#janne-rotter-2026)
+`q2 i2` Participants under the RL access policy scored significantly higher on the unassisted post-test than participants with always-allowed GenAI access (d = 0.59), and did not differ significantly from participants with no access (d = -0.07). [→ Janne Rotter 2026](#janne-rotter-2026)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Janne Rotter, Pau Benazet i Montobbio, Davinia Hernández-Leo. (2026). Access Timing as Scaffolding: A Reinforcement Learning Approach to GenAI in Education. [doi:10.48550/arXiv.2605.15850](https://doi.org/10.48550/arXiv.2605.15850)
 
-`q3 · i2` · `causal · r?`
+`q2 · i2` · `causal · r?`
 
-Controlled lab experiment, N=105 university students in a 3x1 between-subject design comparing RL, Never, and Always GenAI access conditions during text-comprehension tasks. The RL vs Always contrast showed "t(71) = 2.51,p= .014,d= 0.59" on the 0-8 point unassisted post-test.
+Controlled lab experiment, N=105 university students in a 3x1 between-subject design comparing RL, Never, and Always GenAI access conditions during text-comprehension tasks. Each of the nine workshop sessions was assigned as a whole to one condition, and the article does not report random assignment. The RL vs Always contrast showed "t(71) = 2.51,p= .014,d= 0.59" on the 0-8 point unassisted post-test.
 
 > "participants in the RL condition significantly outperformed those in the Always condition regarding objective post-test scores,t(71) = 2.51,p= .014,d= 0.59"
 

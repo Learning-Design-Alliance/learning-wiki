@@ -52,7 +52,7 @@ Analysis of written and interview responses to mechanical wave questions in the 
 - [Students fail to coordinate the multiple, ontologically conflicting descriptions embedded in physicists' language, which may produce patterns interpreted as misconceptions](students-fail-to-coordinate-conflicting-descriptions.md) — a broader claim this one bears on
 - [Student understanding of wave-particle duality falls into three clusters ranging from classical to quasiquantum description](three-clusters-wave-particle-duality-understanding.md) — related
 - [Different student pairs activated different, yet overlapping, resource sets to make sense of simultaneous particle-like and wave-like photon behavior](varied-resource-sets-single-photon-interference.md) — a narrower finding that bears on this claim
-- [Classical analogies can hinder learning of quantum topics such as wave–particle duality and tunnelling](classical-analogies-hinder-quantum-topics.md) — related
+- [Classical analogies are reported to hinder learning of quantum topics such as wave–particle duality and tunnelling](classical-analogies-hinder-quantum-topics.md) — related
 - [Over-attaching significance to the deciding resource may interfere with reasoning about multi-particle systems](deciding-resource-overuse-interferes-multiparticle.md) — related
 - [Many students have difficulties principally separating spatial and temporal observations when using the wave theory](space-time-confusion-wave-theory.md) — related
 - [Before instruction, about half of university physics students describe a sound wave as pushing a dust particle away from the loudspeaker rather than oscillating longitudinally](students-describe-sound-waves-as-pushing-medium.md) — a narrower finding that bears on this claim

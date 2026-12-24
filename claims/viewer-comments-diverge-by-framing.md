@@ -28,7 +28,7 @@ sources:
 > **Currency** · newest study 2025 · checked against its sources 2026-10-20 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Thematic analysis of 936 viewer comments found learning-tool descriptions concentrated under G1/G2 content and over-reliance/cognitive-offloading concerns concentrated under G3 content, including the dataset's most-engaged comments. [→ Shayla Sharmin 2025](#shayla-sharmin-2025)
+`q2 i?` Thematic analysis of 936 viewer comments found learning-tool descriptions under learning- and skill-oriented videos (G1/G2) and over-reliance and cognitive-offloading concerns concentrated under productivity-oriented videos (G3), including some of the dataset's most-engaged comments; many G3 comments came from a single video, so the authors call the finding exploratory. [→ Shayla Sharmin 2025](#shayla-sharmin-2025)
 
 ## Evidence
 
@@ -38,12 +38,12 @@ Shayla Sharmin, Mohammad Al-Ratrout, Mohammad Fahim Abrar, and Roghayeh Leila Ba
 
 `q2 · i?` · `qualitative · r2`
 
-Qualitative thematic analysis of 936 comments from 28 videos (nG1=56, nG2=306, nG3=574), treated as an independent triangulation layer. The analysis found over-reliance concern "concentrated in G3 comments" and absent from G1 and G2 comments.
+Qualitative thematic analysis of 936 comments from 28 videos (nG1=56, nG2=306, nG3=574), treated as an independent triangulation layer. The analysis found over-reliance concern "concentrated in G3 comments" and absent from G1 and G2 comments. Many G3 comments came from a single high-engagement video, and the authors ask that the pattern be interpreted cautiously.
 
 > "Over- reliance concern was concentrated in𝐺3comments, with some of the highest engagement across the dataset"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The article's own reference line prints 2025, but its arXiv number and stamp (9 Jul 2026) and conference dates (October 2026) put it in 2026.
 
 ## Related Claims
 - [Titles and thumbnails mirror transcript framing: learning-oriented language and imagery dominate G1/G2 while productivity and urgency language dominate G3](multimodal-titles-thumbnails-mirror-framing.md) — related

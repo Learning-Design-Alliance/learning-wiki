@@ -175,7 +175,7 @@ Following the information on the corrected item, unaided performance on a new it
 ## Claims
 
 - [A design-based study with 42 undergraduates reported a 15% improvement in rubric alignment and faster correction cycles from proactive agentic feedback loops](../claims/agentic-feedback-42-undergrads-rubric-alignment-gain.md) [+W]
-- [In the MM-04 workflow case, similar-looking model activity has different evidential validity: GPT-5.5 closes the evidence-to-action loop while GLM-5.1 leaves the assigned deck unchanged and Gemini-3.1-Pro misses required numeric or visual evidence](../claims/mm04-workflow-boundary-failures.md) [~W]
+- [In one benchmark task, AI agents that looked similarly active differed in whether their work reached the course: GPT-5.5 revised the assigned slide deck to target the diagnosed weaknesses, GLM-5.1 left the deck unchanged, and Gemini-3.1-Pro missed required numeric or visual evidence](../claims/mm04-workflow-boundary-failures.md) [~W]
 - [Districts use multiple forms of data—learning walks, state assessment items, dashboards, and diagnostics—to give teachers feedback and refine IM implementation over time](../claims/data-use-supports-ongoing-hqim-implementation.md) [~W]
 - [Originality is almost never invoked in builders' spoken acceptance verdicts, and defects as well as defaults exit the loop by acceptance without verification](../claims/shallow-acceptance-originality-rarely-invoked.md) [-W]
 - [On newer course content, Diagnostic and General LLM feedback were associated with fewer attempts than no feedback and Single-Issue feedback was not; Single-Issue feedback reduced attempts more on older content](../claims/attempt-reduction-varies-by-course-part.md) [~W]

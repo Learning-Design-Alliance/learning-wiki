@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Students in both conditions trusted simulated pendulums more than physical ones, and simulation users reported a somewhat better lab experience and wanted more simulations in future
-description: Students in both conditions trusted simulated pendulums more than physical ones, and simulation users reported a somewhat better lab experience and wanted more simulations in future
+title: "Most students in both conditions trusted simulated pendulums more than physical ones, and simulation users found the lab less difficult and wanted slightly more simulations in future"
+description: "Most students in both conditions trusted simulated pendulums more than physical ones, and simulation users found the lab less difficult and wanted slightly more simulations in future"
 id: student-trust-and-experience-survey-findings
 status: review
 generated:
@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.48550/arXiv.2605.30624"
     title: "Jeff Bale, James Day, J. Ives, and D. A. Bonn. (2026). Constraints From Simulation Improve Experiential Outcomes in Laboratory Environment. arXiv. [doi:10.48550/arXiv.2605.30624](https://doi.org/10.48550/arXiv.2605.30624)"
     author: Jeff Bale, James Day, J. Ives, and D. A. Bonn
-    q: 2
+    q: 3
     i: "?"
     kind: causal
     rigour: 2
@@ -22,21 +22,21 @@ sources:
     resource: "https://doi.org/10.48550/arXiv.2605.30624"
     title: "Jeff Bale, James Day, J. Ives, and D. A. Bonn. (2026). Constraints From Simulation Improve Experiential Outcomes in Laboratory Environment. arXiv. [doi:10.48550/arXiv.2605.30624](https://doi.org/10.48550/arXiv.2605.30624)"
     author: Jeff Bale, James Day, J. Ives, and D. A. Bonn
-    q: 2
+    q: 3
     i: "?"
     kind: causal
     rigour: 2
 ---
 
-# Students in both conditions trusted simulated pendulums more than physical ones, and simulation users reported a somewhat better lab experience and wanted more simulations in future
+# Most students in both conditions trusted simulated pendulums more than physical ones, and simulation users found the lab less difficult and wanted slightly more simulations in future
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Both groups overwhelmingly reported trusting simulation results more, with no difference in trust levels between conditions. [→ Jeff Bale 2026](#jeff-bale-2026)
-`q2 i?` Simulation users found the lab less difficult, reported doing a bit more than usual, and wanted slightly more simulations in future labs. [→ Jeff Bale 2026 (2)](#jeff-bale-2026-2)
+`q3 i?` Both groups overwhelmingly reported trusting simulation results more, with no difference in trust levels between conditions. [→ Jeff Bale 2026](#jeff-bale-2026)
+`q3 i?` Simulation users found the lab less difficult, reported being able to do a bit more than usual, and wanted slightly more simulations in future labs, but both groups rated their overall lab experience about the same. [→ Jeff Bale 2026 (2)](#jeff-bale-2026-2)
 
 ## Evidence
 
@@ -44,7 +44,7 @@ sources:
 
 Jeff Bale, James Day, J. Ives, and D. A. Bonn. (2026). Constraints From Simulation Improve Experiential Outcomes in Laboratory Environment. arXiv. [doi:10.48550/arXiv.2605.30624](https://doi.org/10.48550/arXiv.2605.30624)
 
-`q2 · i?` · `causal · r2`
+`q3 · i?` · `causal · r2`
 
 Open-ended survey question 4 was coded by two authors into three categories with 100% agreement; Table IV shows 68.2% of physical-apparatus students and 71.1% of simulation students trusted simulations more. No effect size reported.
 
@@ -54,9 +54,9 @@ Open-ended survey question 4 was coded by two authors into three categories with
 
 Jeff Bale, James Day, J. Ives, and D. A. Bonn. (2026). Constraints From Simulation Improve Experiential Outcomes in Laboratory Environment. arXiv. [doi:10.48550/arXiv.2605.30624](https://doi.org/10.48550/arXiv.2605.30624)
 
-`q2 · i?` · `causal · r2`
+`q3 · i?` · `causal · r2`
 
-Likert survey results (Table V) show simulation users tilted toward finding the lab less difficult (Q6 median 4.21 vs 3.43), reported being able to do a bit more than usual (Q9 median 3.88 vs 3.07), and wanted more future simulations (Q8 median 3.76 vs 3.12); questions 5 and 7 showed little difference between groups.
+Likert survey results (Table V) show simulation users tilted toward finding the lab less difficult (Q6 median 4.21 vs 3.43), reported being able to do a bit more than usual (Q9 median 3.88 vs 3.07), and wanted more future simulations (Q8 median 3.76 vs 3.12); question 5 (lab experience compared with previous labs) and question 7 (discussion with other students) showed little difference between groups.
 
 > "Students who used simulations reported wanting “slightly more simulations than physical labs in the future,”"
 

@@ -46,7 +46,7 @@ Thematic analysis of semi-structured interviews with 20 undergraduates who self-
 
 
 ## Related Claims
-- [Strict AI prohibitions can intensify students' moral conflict without preventing AI use](strict-ai-prohibition-intensifies-moral-conflict.md) — related
+- [A strict AI ban can leave a student who wants to comply in moral conflict without stopping their AI use, as one interviewee described](strict-ai-prohibition-intensifies-moral-conflict.md) — related
 - [Validator false-negative cases reveal structural reasoning weaknesses, including answer-schema misinterpretation and internal inconsistency](code-gen-validator-fn-reasoning-weaknesses.md) — related
 - [Moral disengagement is the most common justification category among job-seeking CS students rationalizing ethically concerning employment choices](moral-disengagement-most-common-justification.md) — related
 - [Nursing academics report limited, unclear and inconsistently applied institutional guidance on GenAI use in teaching and assessment](nursing-academics-report-genai-policy-ambiguity.md) — related

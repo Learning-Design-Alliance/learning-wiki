@@ -52,7 +52,6 @@ Rubrics are the element in which criteria and performance levels are made explic
 - [Rationale-first evaluation improves depth alignment under the initial rubric but yields only limited gains for openness](../claims/rationale-first-limited-gains-openness.md) [~W]
 - [Rubric-enhanced prompting (Variant 2) raises LLM assigned scores relative to the no-rubric baseline, with model-specific gaps at particular taxonomy levels](../claims/rubric-prompting-raises-llm-assigned-scores.md) [+W]
 - [Removing detailed rubric explanations from prompts improved grading accuracy across all approaches in an ablation study](../claims/simplified-prompts-outperform-detailed-rubrics.md) [-W]
-- [Within-judge variance of the repeated LLM-judge rubric is negligible, but cross-model-family agreement remains untested](../claims/within-judge-stability-llm-rubric.md) [~W]
 - [Rubric performance level order shapes visual reading patterns—students attend most to the level presented first—but does not affect verbal references or performance](../claims/rubric-level-order-shapes-visual-reading-patterns.md) [~W]
 - [Law students overestimated their writing performance when self-assessing against the formal rubric](../claims/law-students-overestimate-rubric-self-assessment.md) [~W]
 - [Research-informed and ML-based rubrics assess students' mechanistic reasoning comparably, supporting ML techniques in rubric development](../claims/ml-and-research-informed-rubrics-assess-comparably.md) [~W]

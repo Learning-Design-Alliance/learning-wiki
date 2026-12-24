@@ -73,7 +73,7 @@ Same correlational intent-enactment analysis, reporting null associations for le
 - [Students' stated pre-interaction intentions only weakly correspond to their enacted help-seeking with an LLM](stated-intentions-weakly-match-enacted-help-seeking.md) — a broader claim this one bears on
 - [Grade-9 students' LLM-supported mathematical interactions are strongly request-dominated, with little explicit planning, monitoring, or evaluation](llm-math-interactions-request-dominated-grade9.md) — related
 - [Behavioral intention translates only weakly into self-reported use behavior, and the extended UTAUT model explains intention formation better than enactment](intention-use-gap-t2i-creative-education.md) — related
-- [Direct student requests for answers significantly increased the AI's provision of direct answers (26.1% vs. 12.5% baseline; r = 0.14), though the AI maintained scaffolding in most cases](student-pressure-shifts-ai-toward-answers.md) — related
+- [When K-12 students directly asked for answers, the AI gave a direct answer more often (26.1% vs. 12.5% baseline; r = 0.14), though it kept scaffolding in most cases](student-pressure-shifts-ai-toward-answers.md) — related
 - [Adaptive help seeking is a self-regulatory behavioral strategy, distinct from dependent help seeking](adaptive-versus-dependent-help-seeking.md) — related
 - [ChatGPT biased information access toward solution-oriented artifacts over principle-oriented information](chatgpt-artifact-over-principle-bias.md) — related
 - [Within a single LLM session, students' help-seeking shifts toward answer- and verification-seeking while explicit self-regulation modestly increases](within-session-hs-shifts-toward-closure-srl-increases.md) — related

@@ -51,4 +51,4 @@ PB2 Stage III regression analysis with individualised inputs replacing PB1's bat
 - [Llama 4 Maverick shows the strongest human-LLM alignment, while Claude Sonnet 4 performs weakest with poor calibration](llama-strongest-human-llm-alignment-claude-weakest.md) — related
 - [Models with similar rank correlations differ substantially in estimating difficulty magnitude (RMSE and MAE)](llm-difficulty-magnitude-error-varies-across-models.md) — a broader claim this one bears on
 - [Generation 5 LLMs reach near-perfect scores on text-based undergraduate physics benchmarks, with standard errors near zero](gen5-llms-saturate-text-physics-benchmarks.md) — related
-- [In PB1 AI grading with a mark scheme, models showed systemic over-marking, with ChatGPT-o3 the only evaluator closely aligned with human marks](pb1-ai-grading-over-marking-o3-alignment.md) — related
+- [When six earlier LLMs graded university physics solutions with a mark scheme, most over-marked weak answers, and only ChatGPT-o3 scaled its marks closely with human marks](pb1-ai-grading-over-marking-o3-alignment.md) — related

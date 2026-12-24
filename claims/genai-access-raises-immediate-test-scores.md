@@ -76,7 +76,7 @@ Intent-to-treat estimate from a proctored, in-person randomized experiment (211 
 - [AI-generated summary materials improve reading comprehension, with image summaries raising post-reading test scores by 7.50% over baseline](genai-summary-materials-raise-post-reading-scores.md) — related
 - [Students who engaged with ChatGPT during a physics problem showed higher learning gains than students who did not use AI](chatgpt-users-higher-physics-gains.md) — related
 - [Immediate post-test scores rose from traditional video instruction to AI-augmented video instruction in a pilot within-subjects study](ai-augmented-video-higher-immediate-post-test-pilot.md) — a narrower finding that bears on this claim
-- [RL-timed GenAI access yields higher objective post-test scores than unrestricted access in higher education students](rl-timed-genai-access-beats-always-allow-posttest.md) — related
+- [University students given RL-timed GenAI access scored higher on an unassisted post-test than students with unrestricted access, but no higher than students with no access](rl-timed-genai-access-beats-always-allow-posttest.md) — related
 - [Adaptive LLM-guided problem sequencing improves unassisted final exam performance by 0.156 SD relative to a fixed easy-to-hard sequence](adaptive-problem-sequencing-exam-gain-0-15sd.md) — related
 - [The intervention increases science content knowledge, showing students learned content during a reading-focused intervention](tier2-intervention-increases-science-knowledge.md) — related
 - [Students flagged 70% more discrepancies in news articles when working with AI tools than in their earlier unaided analyses](ai-assisted-bias-identification-increased-70-percent.md) — related

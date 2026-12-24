@@ -48,5 +48,5 @@ Email to program facilitators quoted in the Culture Change findings, documenting
 ## Related Claims
 - [Inclusive-culture reforms coincided with shifts in physics enrollment, retention, and female participation](inclusive-culture-female-enrollment-shift.md) — related
 - [Retrospective self-efficacy survey shows gains in instructional decision-making and higher-order thinking constructs after joining the CoP](tebs-self-efficacy-gains-after-cop-joining.md) — related
-- [CoP participation shifted from peripheral, support-seeking engagement to central, contributing membership recognized by peers](cop-participation-peripheral-to-central-shift.md) — related
+- [In a five-year case study, one physics teacher's participation in a community of practice shifted from support-seeking to contributing membership recognized by peers](cop-participation-peripheral-to-central-shift.md) — related
 - [Pedagogical agency enacted leadership: micro-sequencing, macro-sequencing, and systems-thinking changes in instruction](pedagogical-agency-sequencing-systems-thinking.md) — related

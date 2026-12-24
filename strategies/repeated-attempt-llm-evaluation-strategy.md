@@ -40,7 +40,6 @@ The article recommends evaluating LLM reliability through repeated administratio
 
 - [LLM-based essay grading is not fully reproducible: repeated ChatGPT sessions on the same submissions show only moderate consistency (Krippendorff's alpha 0.625)](../claims/llm-grading-session-variability-limited-reproducibility.md) [+W]
 - [Pooling Repeated LLM Grades Does Not Improve Agreement on Short Answers](../claims/pooling-repeated-llm-grades-does-not-improve-agreement.md) [~W]
-- [Within-judge variance of the repeated LLM-judge rubric is negligible, but cross-model-family agreement remains untested](../claims/within-judge-stability-llm-rubric.md) [+W]
 - [Gemini 1.5 Pro shows the highest response consistency across 30 repeated exam attempts, significantly exceeding GPT-4o but statistically comparable to Claude](../claims/gemini-highest-response-consistency-repeated-attempts.md) [+W]
 
 ## Related Strategies

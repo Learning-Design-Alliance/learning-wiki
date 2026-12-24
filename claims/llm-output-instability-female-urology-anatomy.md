@@ -48,5 +48,4 @@ Consistency secondary outcome from five independent runs per model, quantified b
 ## Related Claims
 - [Inter-run reliability of LLM performance on the EBHS examination was consistently high, with an overall mean Cohen's κ of 0.821 and no model falling below moderate agreement.](llm-ebhs-inter-run-reliability-high-kappa-0821.md) — reports the opposite
 - [Self-Consistency is the most reproducible strategy across repeated runs yet agrees less with teacher mean scores than Fs+CoT does (ICC (2,1) = 0.537 against 0.657)](sc-repeatable-but-weaker-agreement.md) — related
-- [Within-judge variance of the repeated LLM-judge rubric is negligible, but cross-model-family agreement remains untested](within-judge-stability-llm-rubric.md) — related
 - [GPT-2 generates different text for the same prompt across repeated runs, demonstrating its stochastic output](gpt2-stochastic-output-varies-across-runs.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Coach-guided interactive teaching yields higher and more progressive recovery than static relearning, particularly under moderate forgetting levels (10%–30%)"
-description: "Coach-guided interactive teaching yields higher and more progressive recovery than static relearning, particularly under moderate forgetting levels (10%–30%)"
+title: "In a simulation where a language model played the novice student, coach-guided dialogue restored more of its suppressed Python knowledge than static retraining, particularly under moderate forgetting levels (10%–30%)"
+description: "In a simulation where a language model played the novice student, coach-guided dialogue restored more of its suppressed Python knowledge than static retraining, particularly under moderate forgetting levels (10%–30%)"
 id: coach-guided-relearning-beats-static
 status: review
 generated:
@@ -29,14 +29,14 @@ sources:
     rigour: 2
 ---
 
-# Coach-guided interactive teaching yields higher and more progressive recovery than static relearning, particularly under moderate forgetting levels (10%–30%)
+# In a simulation where a language model played the novice student, coach-guided dialogue restored more of its suppressed Python knowledge than static retraining, particularly under moderate forgetting levels (10%–30%)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
 > **Currency** · newest study 2026 · checked against its sources 2026-10-20 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` In a three-agent teachable-agent setting, coach-guided dialogue produces consistent and progressive accuracy gains, especially under moderate unlearning. [→ Jiajia Song 2026](#jiajia-song-2026)
+`q2 i?` In a simulation with a language model as the student, coach-guided dialogue produced more consistent and progressive accuracy gains than static retraining, especially under moderate unlearning. [→ Jiajia Song 2026](#jiajia-song-2026)
 `q2 i?` Relearn (LLM Coach) achieves consistently higher F1 than static relearning, indicating more balanced and coherent knowledge recovery. [→ Jiajia Song 2026 (2)](#jiajia-song-2026-2)
 
 ## Evidence
@@ -47,7 +47,7 @@ Jiajia Song, Zhihan Guo, and Jionghao Lin. (2026). Simulating Novice Students Us
 
 `q2 · i?` · `causal · r1`
 
-In the Stage 3 three-agent environment (teachable, judge, and DeepSeek-V3.2 coach agents), the unlearned model as teachable agent shows "consistent and progressive gains in accuracy" across unlearning ratios versus static relearning, per Fig. 4(a).
+In the Stage 3 three-agent environment (teachable, judge, and DeepSeek-V3.2 coach agents), the unlearned model as teachable agent shows "consistent and progressive gains in accuracy" across unlearning ratios versus static relearning, per Fig. 4(a). No human learners took part.
 
 > "Compared with static relearning, coach-guided interac- tion yields consistent and progressive gains in accuracy across unlearning ratios,"
 

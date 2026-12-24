@@ -45,7 +45,7 @@ Appendix B reports an ANOVA and Levene's test on marks from the five markers of 
 
 
 ## Related Claims
-- [Three independent expert instructors reached exceptionally high inter-rater reliability when grading 1200 bash exam responses, establishing a reliable human reference standard](expert-triad-high-inter-rater-reliability-bash-grading.md) — reports the opposite
+- [Three instructors grading 1200 short bash exam responses independently with a shared question-specific rubric agreed almost perfectly (ICC = 0.949)](expert-triad-high-inter-rater-reliability-bash-grading.md) — reports the opposite
 - [The Facilitation Behavioural Assessment Tool achieves suitable inter-rater reliability after short online rater training, with ICC2 of 0.73 and ICC2k of 0.89](fbat-inter-rater-reliability-icc.md) — related
 - [A 3-point subjective Accuracy scoring system for free-text ECG interpretations shows fair-to-good to excellent inter-rater agreement across four evaluators of different training levels](pecg-accuracy-score-interrater-agreement-validated.md) — related
 - [Peer and instructor assessment of high-fidelity-simulation-based clinical performance show high inter-rater reliability (ICC 0.685)](peer-instructor-icc-0685-simulation-assessment.md) — related

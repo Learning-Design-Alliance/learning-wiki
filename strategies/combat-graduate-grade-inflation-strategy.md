@@ -45,7 +45,7 @@ The authors' discussion lays out responses to graduate grade inflation. They rec
 - [Graduate GPAs increased over time even after controlling for student prior ability, providing preliminary evidence of graduate grade inflation](../claims/graduate-grade-inflation-after-ability-controls.md) [+W]
 - [The magnitude of graduate grade inflation differs between master's and doctoral programs, with slightly higher cumulative inflation for master's programs](../claims/inflation-magnitude-masters-vs-doctoral.md) [+W]
 - [Bayesian multilevel ordinal models confirm the upward GPA trend, with cumulative odds of a higher GPA category 43% greater for 2020 than 1999 admits](../claims/ordinal-model-confirms-upward-gpa-trend.md) [+W]
-- [Three independent expert instructors reached exceptionally high inter-rater reliability when grading 1200 bash exam responses, establishing a reliable human reference standard](../claims/expert-triad-high-inter-rater-reliability-bash-grading.md) [+W]
+- [Three instructors grading 1200 short bash exam responses independently with a shared question-specific rubric agreed almost perfectly (ICC = 0.949)](../claims/expert-triad-high-inter-rater-reliability-bash-grading.md) [+W]
 - [In one reviewed study, GPT-4 automated essay scoring showed score inflation, with AI–human rating discrepancies exceeding 1.5 standard deviations in 38% of graduate-level bibliographies](../claims/gpt4-essay-score-inflation.md) [~W]
 - [Automated essay scoring can achieve high agreement with human raters but faces calibration constraints](../claims/aes-high-agreement-calibration-constraint.md) [~W]
 

@@ -228,7 +228,6 @@ Claims this page cited that the model above does not use. Each keeps its old mar
 - [Viewers of learning-oriented content describe ChatGPT as a tutor or thinking partner, while viewers of output-oriented content raise over-reliance and cognitive-offloading concerns](../claims/viewer-comments-diverge-by-framing.md) [+W] — one study · qualitative `r2` · `q2`
 - [Expert scenarios envision AI saturation as augmenting rather than displacing human pedagogical work (the more-human paradox)](../claims/more-human-paradox-ai-augments-pedagogical-work.md) [+W] — one study · qualitative `r3` · `q1`
 - [Most higher education practitioners surveyed reject the idea that AI can replace instructor expertise, while nearly all agree that it can support instructors](../claims/rejection-of-ai-replacing-instructor-expertise.md) [+W] — one study · associational `r1` · `q2`
-- [A large introductory statistics unit integrated AI-enabled elements (AI-assisted poster assessment, AI-enhanced lectures, and an AI chatbot) to complement statistical reasoning](../claims/stat1170-ai-enabled-elements-complement-reasoning.md) [+W] — one study · design `r1` · `q1`
 
 **Arguments, frameworks and design theses.** Read 2026-10-15: theoretical, no new data; they restate the relationship or a mechanism for it (offloading, cognitive debt, automation bias, substitutive versus duplicative offloading), not tests.
 
@@ -495,7 +494,6 @@ Among the assumptions in Table 1, the paper holds that understanding is best sup
 - [Among LLM users, Low-Reliance students (use in under half of submissions) consistently outperformed High-Reliance students by roughly 7-8% across all three midterms](../claims/low-reliance-outperformed-high-reliance-midterms.md) [+W]
 - [Overreliance on AI is the most prevalent pedagogical limitation (27 studies, 50%), followed by reduced critical thinking (25 studies, 46%)](../claims/overreliance-reduced-critical-thinking-ai-efl.md) [+W]
 - [Multi-tool GenAI users report higher support, reliance, and benefit than single-tool users, but lower confidence working without GenAI](../claims/multi-tool-users-benefits-lower-independent-confidence.md) [~W]
-- [A large introductory statistics unit integrated AI-enabled elements (AI-assisted poster assessment, AI-enhanced lectures, and an AI chatbot) to complement statistical reasoning](../claims/stat1170-ai-enabled-elements-complement-reasoning.md) [+W]
 - [ChatGPT improves programming learning outcomes when integrated through structured pedagogical frameworks and teacher facilitation](../claims/structured-chatgpt-integration-improves-programming-learning.md) [~W]
 - [The Struggling profile exhibited a fragmented AI-support pattern, with strong ENA connections between foundational scaffolding and irrelevant/off-task responses alongside cognitive offloading and collaborative impasse](../claims/struggling-profile-fragmented-ai-support-pattern.md) [-W]
 - [Substitutive offloaders show severe performance decline when external stores become unavailable, while duplicative offloaders maintain accuracy](../claims/substitutive-duplicative-offloading-outcomes.md) [+W]

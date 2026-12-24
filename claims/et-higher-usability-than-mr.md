@@ -46,7 +46,6 @@ Independent-samples comparison of SUS scores (10 items, 0-100 scale) from the 16
 
 ## Related Claims
 - [Learner confidence was significantly higher for the Engineering Toolkit than Mixed Reality (d = 1.59), while satisfaction did not differ significantly](et-higher-confidence-satisfaction-null.md) — related
-- [The system receives a good average usability rating (SUS 69.7, grade B) but with wide individual variation, which the authors take to suggest UI consistency issues](photon-fusion-sus-good-but-variable-usability.md) — related
 - [The VR system received a mean System Usability Scale score of 76.68, indicating good usability](vr-als-system-sus-76-good-usability.md) — related
 - [Students rated the HoloLens 2 above average on the System Usability Scale (mean 79.4)](hololens-sus-79-above-average-usability.md) — related
 - [Mobile AR for anatomy education received a mean System Usability Scale score of 58.25 (SD ±15.41), below the average threshold of 68 and translating to a 'D' grade](mobile-ar-anatomy-sus-58-25-d-grade.md) — related

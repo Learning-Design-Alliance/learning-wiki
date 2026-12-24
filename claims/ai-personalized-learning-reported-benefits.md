@@ -64,7 +64,7 @@ The review reports, citing Essel et al. (2022), that intelligent tutoring system
 
 
 ## Related Claims
-- [AURA's within-session reinforcement learning improved composite response quality over non-adaptive baselines (p = 0.044, d = 0.66), with fewer specification prompts and more validation behavior](aura-rl-improves-response-quality.md) — related
+- [In tests with AI-simulated users, a survey chatbot that adapted its question types within the session gained more in response quality than a non-adaptive version (d = 0.66)](aura-rl-improves-response-quality.md) — related
 - [Personalized ChatGPT-supported feedback in an augmented-reality quantum physics laboratory improved learning outcomes and directed visual attention](chatgpt-ar-lab-feedback-improves-outcomes.md) — a narrower finding that bears on this claim
 - [The review argues that the dominance of adaptive learning within AI integration undermines educational goals and limits student agency and creativity](adaptive-learning-dominance-limits-student-agency.md) — reports the opposite
 - [As cited second-hand in an AI-literacy framework paper: ChatGPT use improved short-term essay scores but triggered metacognitive laziness with no significant knowledge-transfer gains](chatgpt-metacognitive-laziness-fan-2025.md) — related

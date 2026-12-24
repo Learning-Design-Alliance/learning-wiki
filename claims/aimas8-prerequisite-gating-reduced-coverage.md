@@ -47,5 +47,5 @@ Simulation check of the learner model and selection policy (Section 7.2) on 300 
 ## Related Claims
 - [In simulation, the adaptive selection policy did not classify mastery more accurately than a fixed sequence of the same length (0.836 under both policies)](aimas8-adaptive-no-measurement-advantage-simulation.md) — related
 - [An analytical chapter identifies reward hacking, engagement optimization over learning, and scaffolding dependency as risks of RL policies with poorly specified rewards](rl-reward-misalignment-failure-modes.md) — related
-- [A constrained architecture combining prerequisite enforcement and a minimum cognitive-demand floor substantially reduces reward hacking, lowering RHSI from 0.317 (MO) to 0.102 (ST)](constrained-architecture-reduces-rhsi.md) — related
+- [In a simulation with artificial learners, a tutoring agent constrained by prerequisite enforcement and a minimum cognitive-demand floor showed less reward hacking than an unconstrained multi-objective agent (RHSI 0.102 against 0.317)](constrained-architecture-reduces-rhsi.md) — related
 - [A twenty-thousand-draw simulation found about one student in nine would receive a quiz with no calculation, prompting a minimum of two numeric items in the quiz draw](depthstem-quiz-draw-numeric-minimum.md) — related

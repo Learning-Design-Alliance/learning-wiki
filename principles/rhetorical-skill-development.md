@@ -136,7 +136,7 @@ Evidence the page cites or touches that is not part of the model above.
 
 - [Critical Pedagogy As Rhetorical Education](../theories/critical-pedagogy-as-rhetorical-education.md) — a theory page, not a claim (the folded Cyphert page cited it with `[+M]`): Giroux's critical pedagogy read as rhetorical education; its own page says it is one interpretation, not an empirically tested model. It is the framework behind steps 1 and 2.
 - [The PS-GenAI-PF group outperformed the PF group on rebuttal data and warrant and on addressing the opposing view](../claims/ps-genai-pf-improves-rebuttals-and-opposing-view.md) [~W] and [Most individual argument structure and quality dimensions showed no significant differences across the three peer feedback conditions](../claims/null-results-argument-dimensions-genai-peer-feedback.md) [~W] — one 2026 study of collaborative argumentation comparing peer feedback with and without generative-AI support: the AI-supported arms scored higher on rebuttals and on addressing the opposing view, and most other dimensions, persuasiveness among them, did not differ. It bears on how peer response on arguments is supported, not on rhetorical-choice teaching, and has not been read against step 8.
-- [Les LLMs utilisés comme juges d'évaluation scientifique présentent douze types de biais qui désavantagent les productions s'écartant des canons dominants](../claims/llm-as-a-judge-twelve-bias-types.md) [+W]
+- [Les LLMs utilisés comme juges présentent douze types de biais, dont plusieurs peuvent désavantager les productions scientifiques s'écartant des canons dominants](../claims/llm-as-a-judge-twelve-bias-types.md) [+W]
 - [Duplicating readers' experiences helps young writers revise descriptive writing to meet readers' informational needs](../claims/duplicating-reader-experiences-meets-informational-needs.md) [+W] — attached 2026-10-15 from Holliway et al. (2004), which proposed "Give young writers tasks that duplicate their readers' experiences to improve audience-aware revision".
 - [Reading-as-the-reader perspective-taking improves young writers' revision and new drafting of descriptive essays in both 5th and 9th grade](../claims/reading-as-the-reader-improves-revision-and-drafting.md) [+W] — attached 2026-10-15 from Holliway et al. (2004), which proposed "Give young writers tasks that duplicate their readers' experiences to improve audience-aware revision".
 - [A 1996 essay argues that basic speech textbooks do not reflect contemporary rhetorical theory, based on the author's comparison of an old and a new textbook](../claims/basic-speech-texts-unchanged.md) [+W]
@@ -461,7 +461,7 @@ The third operationalization shifts from studying canonical exemplars to studyin
 ### Claims
 
 - [Critical Pedagogy As Rhetorical Education](../theories/critical-pedagogy-as-rhetorical-education.md) [+M]
-- [Les LLMs utilisés comme juges d'évaluation scientifique présentent douze types de biais qui désavantagent les productions s'écartant des canons dominants](../claims/llm-as-a-judge-twelve-bias-types.md) [+W]
+- [Les LLMs utilisés comme juges présentent douze types de biais, dont plusieurs peuvent désavantager les productions scientifiques s'écartant des canons dominants](../claims/llm-as-a-judge-twelve-bias-types.md) [+W]
 
 ## Related Principles
 

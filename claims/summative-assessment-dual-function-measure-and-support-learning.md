@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Summative examinations have a dual function: measuring achieved learning while also shaping and supporting learning through engagement with tasks"
-description: "Summative examinations have a dual function: measuring achieved learning while also shaping and supporting learning through engagement with tasks"
+title: "Authors argue that summative examinations should support learning through engagement with tasks as well as measure what was learned"
+description: "Authors argue that summative examinations should support learning through engagement with tasks as well as measure what was learned"
 id: summative-assessment-dual-function-measure-and-support-learning
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Summative examinations have a dual function: measuring achieved learning while also shaping and supporting learning through engagement with tasks
+# Authors argue that summative examinations should support learning through engagement with tasks as well as measure what was learned
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q1`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q1 i?` Summative assessment has a dual function: in addition to measuring the achieved level of learning, examinations should support conceptual consolidation, since students use past and expected examinations as central learning material. [→ Hartwig Grabowski 2026](#hartwig-grabowski-2026)
+`q1 i?` The authors argue that summative assessment has a dual function: in addition to measuring the achieved level of learning, examinations should support conceptual consolidation, since students use past and expected examinations as central learning material. [→ Hartwig Grabowski 2026](#hartwig-grabowski-2026)
 
 ## Evidence
 

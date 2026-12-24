@@ -47,7 +47,6 @@ Demographic analysis of registration and attendance at the August 2025 two-day e
 
 ## Related Claims
 - [Women and minority students are underrepresented in quantum-related Bachelor's disciplines, motivating early introductory QISE courses as gateways](qise-underrepresentation-early-gateway-courses.md) — a broader claim this one bears on
-- [Students enjoyed the first day's microcycle lectures and activities (lecture ratings 3.71–4.42 on a 5-point scale), but second-day competition participants were neutral on feeling motivated to complete challenges](quantum-hackathon-enjoyment-motivation-ratings.md) — related
 - [Physics degrees are unequally awarded relative to population composition, and out-of-school informal STEM experiences were the most frequent influence on Black physics degree recipients](ipe-recruitment-retention-representation-gap.md) — a broader claim this one bears on
 - [Selection criteria produced cohorts reflecting the district's diversity, with room for improvement in African-American recruitment](srmp-diverse-cohort-outcome.md) — related
 - [Students without physics majors produced an alternative Elitzur-Vaidman solution using polarizing beam splitters, and learners across levels enjoyed working with Quantum Flytrap](non-physics-students-solve-elitzur-vaidman-flytrap.md) — related

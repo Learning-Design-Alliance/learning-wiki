@@ -43,7 +43,7 @@ The article proposes "their use as educational aids rather than assessment tools
 - [Detection-centered academic integrity regimes are unreliable and potentially biased, making sole reliance on AI detectors unsuitable for high-stakes decisions](../claims/ai-detection-unreliable-biased-high-stakes.md) [+M]
 - [Universities disabling AI detection cite false-positive risk at scale, and detector influence persists in individual grading, journal screening, and institutions without policy revision](../claims/detector-false-positives-at-scale-institutional-retreat.md) [+M]
 - [Unclear university guidelines create a risk that GenAI-using students fear false plagiarism accusations](../claims/unclear-guidelines-plagiarism-accusation-risk.md) [+M]
-- [AI detectors are reported as linguistically biased, unreliable, and psychologically damaging in student discourse](../claims/ai-detectors-reported-unreliable-biased.md) [+M]
+- [In Reddit discussions of AI detection in education, detectors are described as linguistically biased, unreliable, and psychologically damaging](../claims/ai-detectors-reported-unreliable-biased.md) [+M]
 - [AI-content detection tools achieve only marginally higher success than human reviewers, around 80% versus 78.4%](../claims/ai-detection-only-marginally-better-than-humans.md) [+M]
 - [AI-text detectors misclassify authentic TOEFL essays by non-native English speakers at a mean false-positive rate of 61.3% across seven detectors, far more often than native-speaker essays](../claims/detector-61-3-percent-false-positives-non-native-toefl.md) [+M]
 - [AI-detection tools produce inequitable outcomes, disadvantaging non-native English speakers through false positives](../claims/ai-detection-tools-inequitable-false-positives.md) [+M]

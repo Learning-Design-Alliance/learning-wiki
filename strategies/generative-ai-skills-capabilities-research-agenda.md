@@ -42,7 +42,6 @@ Across the expert contributions the article identifies questions for further res
 - [The skills required in a world powered by ChatGPT and related technologies will be different from those demanded previously](../claims/chatgpt-era-skills-reorganisation.md) [+W]
 - [Generative AI platforms cannot yet independently lead meaningful innovation; at best they augment human intelligence for innovation](../claims/generative-ai-augments-not-leads-innovation.md) [+W]
 - [The review identifies three pathways of AI-empowered STEM education: technological leap to generative AI, integration into instructional systems, and value shift toward competency cultivation](../claims/three-pathways-ai-empowered-stem-education.md) [+M]
-- [AI's key contribution in STEM education is intelligent scaffolding that lowers the threshold for understanding knowledge, driving a shift from knowledge transmission to capability development](../claims/ai-intelligent-scaffolding-lowers-knowledge-threshold.md) [+W]
 - [AI-supported design learning demands integrative capabilities, judgement, and learner agency rather than a single new skill](../claims/ai-design-integration-judgement-agency.md) [+W]
 
 ## Related Strategies

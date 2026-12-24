@@ -48,4 +48,4 @@ The author observed one class of 27 students aged 13–15 over six sessions and 
 ## Related Claims
 - [In AI-mediated SSH classrooms, generative sense-making is the most frequent category of AI involvement, with AI used predominantly as interpretive support rather than full substitute](generative-sense-making-most-frequent-ai-involvement.md) — related
 - [AI-mediated SSH learning externalizes interpretive cognition as students delegate thematic identification, contextual explanation, and comparative analysis to AI systems](externalization-of-interpretive-cognition.md) — related
-- [Metacognitive development exhibits equifinality: multiple viable trajectories challenge linear developmental models](equifinality-metacognitive-trajectories.md) — related
+- [A theoretical taxonomy proposes that professionals' metacognition may develop along several viable pathways rather than one linear sequence](equifinality-metacognitive-trajectories.md) — related

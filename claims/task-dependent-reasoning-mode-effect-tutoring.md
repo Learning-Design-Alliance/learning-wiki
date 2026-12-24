@@ -47,7 +47,7 @@ Results section (§3.2, Figure 3): comparison of NoThink vs. Think conditions ac
 
 ## Related Claims
 - [In-domain reward maximization is essentially uncorrelated with out-of-distribution tutoring performance across methods](indomain-reward-uncorrelated-with-ood-tutoring.md) — related
-- [Prompt style is the largest driver of disability-aware Fit gains, and the Thinking Reward becomes effective only in combination with adaptive prompting](thinking-reward-effective-only-with-adaptive-prompting.md) — related
+- [In tutoring dialogues with simulated students, prompt style was the largest driver of LLM-judged disability-aware Fit, and the Thinking Reward helped only in combination with adaptive prompting](thinking-reward-effective-only-with-adaptive-prompting.md) — related
 - [Ped. Think Reward achieves the best tutoring performance among trained models, and Thinking Reward is most effective when combined with pedagogical prompting](thinking-reward-needs-pedagogical-prompting.md) — related
 - [Explicit thinking mechanisms degrade rubric-aligned conversation scoring but improve recommendation acceptability](thinking-degrades-scoring-improves-recommendations.md) — related
 - [Training-free tutors rely on teaching-knowledge patterns at 2–3× the rate of RL-trained models with a ~10 percentage-point deficit in intent-level scaffolding](training-free-mkt-piu-redistribution.md) — related

@@ -115,7 +115,7 @@ Claims this page cited before it was rewritten as a conditional model. They are 
 - [Perceived task load and germane load did not differ between the contingent tutor and either baseline](../claims/perceived-load-unchanged-under-contingent-tutor.md) [~W] — attached 2026-10-10 from Hou et al. (2026), which proposed "Preserved metacognitive demand: hold what the learner must decide constant and let carried load vary with demonstrated need"; tests this page's relationship.
 - [Successively fading out worked solution steps is effective for facilitating the transition from learning from worked examples to problem solving, compared to example-problem pairs](../claims/fading-worked-steps-facilitates-example-to-problem-transition.md) [+W] — attached 2026-10-13 from Renkl et al. (2004), which proposed "Fade out worked solution steps successively to support the transition from example study to problem solving"; tests this page's relationship.
 - [Fading is associated with fewer unproductive learning events, which the authors link to better learning outcomes](../claims/fading-fewer-unproductive-learning-events.md) [+W] — attached 2026-10-13 from Renkl et al. (2004), which proposed "Fade out worked solution steps successively to support the transition from example study to problem solving".
-- [Metacognitive development exhibits equifinality: multiple viable trajectories challenge linear developmental models](../claims/equifinality-metacognitive-trajectories.md) [-W]
+- [A theoretical taxonomy proposes that professionals' metacognition may develop along several viable pathways rather than one linear sequence](../claims/equifinality-metacognitive-trajectories.md) [-W]
 - [In interviews, older adults said a digital falls-prevention programme's ease of use supported their engagement and confidence and asked for challenge matched to ability, while care staff asked for cultural adaptation](../claims/koku-qualitative-acceptability-themes.md) [+W]
 - [More teacher support in AI-based instruction is not always better; a review found support worked well when balanced with students' autonomy and independent thinking](../claims/teacher-support-benefits-conditional-on-autonomy-balance.md) [~W]
 - [Adaptive fading adjusted to discourse quality is reported as more effective than fixed fading regimes for developing internal script components, but long-term evidence is lacking](../claims/adaptive-fading-beats-fixed-regimes-short-term.md) [+W] — attached 2026-10-22 from Noroozi et al. (2018), which proposed "Design second-order argument scaffolding through a three-step guideline: diagnose internal scripts, adapt support, fade adaptively"; tests this page's relationship.
@@ -464,7 +464,7 @@ The paper organizes library learners into four developmental quadrants, each cal
 ### Claims
 
 - [Imbalanced challenge and support causes novice library learners to give up or remain dependent (authors' asserted relationship)](../claims/challenge-support-imbalance-effects-novice-learners.md) [+W]
-- [Metacognitive development exhibits equifinality: multiple viable trajectories challenge linear developmental models](../claims/equifinality-metacognitive-trajectories.md) [-W]
+- [A theoretical taxonomy proposes that professionals' metacognition may develop along several viable pathways rather than one linear sequence](../claims/equifinality-metacognitive-trajectories.md) [-W]
 
 ## Related Patterns
 - 

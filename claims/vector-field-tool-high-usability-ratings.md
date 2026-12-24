@@ -49,6 +49,5 @@ Evaluation questionnaire administered after intervention phases in the 2022 and 
 - [Students perceived the tool as helpful for understanding vector field concepts and recommended its use, with an educational impact scale mean of 0.65 (N = 65)](vector-field-tool-perceived-educational-impact.md) — related
 - [Questionnaire ranking with 248 participants using a five-level Likert item and a mean-points formula identifies ease of use and user-friendly interface as top MCL requirements](likert-questionnaire-ranks-mcl-basic-requirements.md) — related
 - [Students evaluated the e-learning tool positively, with 75.0% overall agreement on functionality and satisfaction and 87.5% on scope](vp-elearning-high-satisfaction-evaluation.md) — related
-- [91% of UAT participants rated the Taklif.AI user interface as intuitive](uat-91-percent-rate-interface-intuitive.md) — related
 - [Field-tested IDSA prototype received moderate usability ratings: usage enjoyment highest, design and realization lowest](idsa-usability-ratings-enjoyment-high-design-low.md) — related
 - [Health professionals reported no significant usability problems with the website mock-up while end-users encountered visual design issues](website-evaluation-professionals-endusers.md) — related

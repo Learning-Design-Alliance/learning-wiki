@@ -47,4 +47,3 @@ Pre/post Likert survey (1–5 scale) of event attendees on interest in quantum c
 
 ## Related Claims
 - [After the hackathon, students became more familiar with the quantum computing topics covered, and freeform explanations from 5 students covered most event topics, though learning varied greatly across students](quantum-hackathon-familiarity-gain.md) — related
-- [Students enjoyed the first day's microcycle lectures and activities (lecture ratings 3.71–4.42 on a 5-point scale), but second-day competition participants were neutral on feeling motivated to complete challenges](quantum-hackathon-enjoyment-motivation-ratings.md) — related

@@ -64,7 +64,7 @@ Secondary within-group paired t-tests with Wilcoxon signed-rank checks in the sa
 
 
 ## Related Claims
-- [Both interactive post-lecture conditions outperformed lecture-only instruction on adjusted post-test scores, while MR and ET did not differ significantly](interactive-conditions-outperform-lecture-only.md) — related
+- [Adding a mixed reality or hands-on toolkit activity after a lecture raised adjusted post-test scores over the lecture alone in a small randomised pilot, and the two activities did not differ significantly](interactive-conditions-outperform-lecture-only.md) — related
 - [Instructional modality significantly affects baseline-adjusted post-test performance in undergraduate solid mechanics, F(2, 20) = 3.60, p = .048, partial η² = .263](modality-ancova-effect-post-test-solid-mechanics.md) — related
 - [A mixed-reality holo.lab setting improves undergraduate students' gain in conceptual understanding of heat transfer and thermal conduction, with a small adjusted effect](mr-hololab-improves-heat-conduction-conceptual-gain.md) — related
 - [The treatment group improved significantly from pre- to post-test while the control group did not show a significant effect](tg-significant-gain-cg-not-significant-htce.md) — related

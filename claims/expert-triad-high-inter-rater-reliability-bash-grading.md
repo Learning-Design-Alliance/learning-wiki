@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Three independent expert instructors reached exceptionally high inter-rater reliability when grading 1200 bash exam responses, establishing a reliable human reference standard
-description: Three independent expert instructors reached exceptionally high inter-rater reliability when grading 1200 bash exam responses, establishing a reliable human reference standard
+title: "Three instructors grading 1200 short bash exam responses independently with a shared question-specific rubric agreed almost perfectly (ICC = 0.949)"
+description: "Three instructors grading 1200 short bash exam responses independently with a shared question-specific rubric agreed almost perfectly (ICC = 0.949)"
 id: expert-triad-high-inter-rater-reliability-bash-grading
 status: review
 generated:
@@ -15,20 +15,20 @@ sources:
     resource: "https://doi.org/10.48550/arxiv.2607.02432"
     title: "Alonso-Carracedo, M., Fernandez-Boullon, R., Celard, P., Rodríguez-Martínez, F. J., Otero-Cerdeira, L. (2026). Automated grading of Linux/bash examinations using large language models: a four-level cognitive taxonomy approach. https://arxiv.org/abs/2607.02432 [doi:10.48550/arxiv.2607.02432](https://doi.org/10.48550/arxiv.2607.02432)"
     author: Alonso-Carracedo, M., Fernandez-Boullon, R., Celard, P., Rodríguez-Martínez, F. J., Otero-Cerdeira, L.
-    q: 3
+    q: 1
     i: "?"
     kind: associational
     rigour: 2
 ---
 
-# Three independent expert instructors reached exceptionally high inter-rater reliability when grading 1200 bash exam responses, establishing a reliable human reference standard
+# Three instructors grading 1200 short bash exam responses independently with a shared question-specific rubric agreed almost perfectly (ICC = 0.949)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q3`
 > **Currency** · newest study 2026 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q3 i?` The three human evaluators showed near-perfect association and excellent absolute agreement (Pearson r = 0.949; ICC(2,1) = 0.949) with negligible error and bias. [→ Alonso-Carracedo 2026](#alonso-carracedo-2026)
+`q1 i?` Using a rubric with accepted solutions and set deductions for common errors, the three human evaluators showed near-perfect association and excellent absolute agreement (Pearson r = 0.949; ICC(2,1) = 0.949) with negligible error and bias. [→ Alonso-Carracedo 2026](#alonso-carracedo-2026)
 
 ## Evidence
 
@@ -36,9 +36,9 @@ sources:
 
 Alonso-Carracedo, M., Fernandez-Boullon, R., Celard, P., Rodríguez-Martínez, F. J., Otero-Cerdeira, L. (2026). Automated grading of Linux/bash examinations using large language models: a four-level cognitive taxonomy approach. https://arxiv.org/abs/2607.02432 [doi:10.48550/arxiv.2607.02432](https://doi.org/10.48550/arxiv.2607.02432)
 
-`q3 · i?` · `associational · r2`
+`q1 · i?` · `associational · r2`
 
-Inter-rater reliability analysis of the three instructors' independent blind grades of the 1200 exam responses (Section 4.1.3). The article reports "ICC(2,1) = 0.949(95% CI[0.941,0.955],p < 0.001)", plus Pearson r = 0.949, Weighted Kappa 0.948, MAE 0.028, and Bland-Altman bias of −0.008 points.
+Inter-rater reliability analysis of three instructors' independent grades of the same 1200 responses from one operating systems midterm (Section 4.1.3). All used one rubric, refined over several terms, that listed accepted solutions and point deductions for common errors; no other way of grading was compared. The article reports "ICC(2,1) = 0.949(95% CI[0.941,0.955],p < 0.001)", plus Pearson r = 0.949, Weighted Kappa 0.948, MAE 0.028, and Bland-Altman bias of −0.008 points.
 
 > "The Intraclass Correlation Coefficient ICC(2,1) = 0.949(95% CI[0.941,0.955],p < 0.001) indicates excellent absolute agreement."
 

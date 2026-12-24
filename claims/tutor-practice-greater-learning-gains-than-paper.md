@@ -15,7 +15,7 @@ sources:
     title: "Xinfei Cen, Vincent Aleven, Kenneth R. Koedinger, Conrad Borchers, and Paulo F. Carvalho. (2026). Self-Efficacy and Favorability Shape Learning from Tutoring Systems and Paper Practice. https://arxiv.org/abs/2606.17470 [doi:10.48550/arxiv.2606.17470](https://doi.org/10.48550/arxiv.2606.17470)"
     author: Xinfei Cen, Vincent Aleven, Kenneth R. Koedinger, Conrad Borchers, and Paulo F. Carvalho
     q: 2
-    i: "?"
+    i: 2
     kind: causal
     rigour: 2
 ---
@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Students in the tutor-based condition showed greater learning gains than those in the paper-based condition (t(62.30) = 2.38, p = .020). [→ Xinfei Cen 2026](#xinfei-cen-2026)
+`q2 i2` Students in the tutor-based condition showed greater learning gains than those in the paper-based condition (standardised estimate 0.53, t(62.30) = 2.38, p = .020). [→ Xinfei Cen 2026](#xinfei-cen-2026)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Xinfei Cen, Vincent Aleven, Kenneth R. Koedinger, Conrad Borchers, and Paulo F. Carvalho. (2026). Self-Efficacy and Favorability Shape Learning from Tutoring Systems and Paper Practice. https://arxiv.org/abs/2606.17470 [doi:10.48550/arxiv.2606.17470](https://doi.org/10.48550/arxiv.2606.17470)
 
-`q2 · i?` · `causal · r2`
+`q2 · i2` · `causal · r2`
 
-Linear mixed-effects analysis of learning gains from a counterbalanced within-subject classroom study (analytic sample 54 ninth-graders) with matched problem sets. The tutor main effect was significant: "t(62.30) = 2.38,p=.020". No effect size was printed, so impact is coded i? (no magnitude reported; not a null effect).
+Linear mixed-effects analysis of learning gains from a counterbalanced within-subject classroom study (analytic sample 54 of 97 ninth-graders, those with usable survey and test data) with matched problem sets. The tutor main effect was significant: "t(62.30) = 2.38,p=.020". Table 1 gives an estimate of 0.532 on variables the authors normalised to estimate effect sizes. The paper version left out the tutor's step-level feedback and hints. The advantage varied with students' baseline self-efficacy and how much they liked each format (three-way interaction, p = .011).
 
 > "The main effect of the practice condition (tutor vs. paper) on learning gain was statistically significant,t(62.30) = 2.38,p=.020, indicating that students in the tutor-based condition showed greater learning gains than those in the paper-based condition."
 
