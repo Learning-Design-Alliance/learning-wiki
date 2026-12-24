@@ -14,7 +14,7 @@ generated:
 # Inquiry-Based Learning
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 34 claims (17 for, 14 mixed, 3 against) · 41 studies (19 causal, 9 quant-synthesis, 9 review, 1 associational, 1 qualitative, 1 design, 1 theoretical), `q1`–`q4` · 11 of 41 report an effect size · 29 claims rest on one study
+> **Evidence** · 35 claims (17 for, 14 mixed, 4 against) · 42 studies (19 causal, 10 quant-synthesis, 9 review, 1 associational, 1 qualitative, 1 design, 1 theoretical), `q1`–`q4` · 12 of 42 report an effect size · 30 claims rest on one study
 
 ## Description
 Inquiry-based learning is the element in which learners investigate questions, evidence, or problems in order to build understanding through guided exploration.
@@ -83,6 +83,7 @@ Inquiry-based learning is the element in which learners investigate questions, e
 - [In one single-group pretest-to-posttest study with no comparison group, students in guided-inquiry laboratory courses showed no overall change in experimental design skills, while lowest-quartile students' EDAT scores rose significantly on all measures](../claims/guided-inquiry-lowest-quartile-edat-gains.md) [~W] — attached 2026-12-02 from Blumer Lawrence S. (2019), which proposed "Bean beetle guided-inquiry laboratory modules with faculty professional development workshops"; tests this page's relationship.
 - [No reliable difference was detected between boys and girls in how much reflective inquiry improved electronics achievement over conventional teaching](../claims/no-treatment-gender-interaction-electronic-works.md) [~W]
 - [Seventh graders with higher prior scientific reasoning scored higher on identifying variables and making hypotheses, both right after a web-based inquiry program and three months later](../claims/high-reasoning-outperforms-inquiry-steps.md) [~W]
+- [In a meta-analysis of Sub-Saharan African evaluations, pedagogical programmes built on procedural learning had a very large pooled effect on learning, while no reliable effect was detected for inquiry-based learning](../claims/pedagogical-interventions-0-862-sd-higher.md) [-W]
 
 ## The evidence by question
 - *Does inquiry-based teaching raise science achievement over the usual instruction?* [Inquiry Based Teaching Improves Science Achievement](../claims/inquiry-based-teaching-improves-science-achievement.md) [+S]

@@ -9,6 +9,7 @@ generated:
   at: 2026-12-24
 evidence_strength: moderate
 newest_evidence: 2026
+source_checked: 2026-12-24
 sources:
   - id: kraft-2024
     resource: "https://doi.org/10.3102/00346543261446660"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r3` · `q4` · `i2` medium
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q4 i2` Across 265 RCTs, the average effect of tutoring on math and reading achievement is 0.42 SD, with a prediction interval from -0.31 to 1.16 SD. [→ Kraft 2024](#kraft-2024)

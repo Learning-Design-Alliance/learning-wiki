@@ -9,6 +9,7 @@ generated:
   at: 2026-10-31
 evidence_strength: moderate
 newest_evidence: 2014
+source_checked: 2026-12-24
 sources:
   - id: roslinda-rosli-2014
     resource: "http://dx.doi.org/10.5539/ies.v7n13p227"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r2` · `q3` · `i3` large
-> **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2014 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i3` Across five weighted effect sizes, problem posing interventions had a large positive effect on skill-based outcomes such as problem solving performance, with a mean Hedges' g of 0.83 (95% CI 0.58-1.08). [→ Roslinda Rosli 2014](#roslinda-rosli-2014)

@@ -13,7 +13,7 @@ generated:
 # Peer Collaboration
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 68 claims (28 for, 37 mixed, 3 against) · 62 studies (19 causal, 12 qualitative, 9 review, 9 associational, 7 theoretical, 6 quant-synthesis), `q1`–`q4` · 8 of 62 report an effect size · 65 claims rest on one study
+> **Evidence** · 71 claims (31 for, 37 mixed, 3 against) · 64 studies (21 causal, 12 qualitative, 9 review, 9 associational, 7 theoretical, 6 quant-synthesis), `q1`–`q4` · 11 of 64 report an effect size · 68 claims rest on one study
 
 ## Description
 Peer collaboration places two or more learners in joint work on a shared task, requiring them to explain, question, negotiate, and build on each other's thinking. It functions as a social engine for learning: the value comes not from proximity but from the elaboration, conflict, and mutual regulation that genuine joint work provokes.
@@ -118,6 +118,9 @@ Collaboration supports learning when it forces learners to articulate reasoning 
 - [Dutch pupils continuously took the floor to discuss task issues while Finnish pupils adopted a more receptive role, in contrast to more symmetrical discussions in the Dutch control group](../claims/tila-unequal-floor-patterns-dutch-finnish.md) [~W]
 - [No effect of conjunctive or additive group work on task performance among high trait-procrastinators](../claims/group-work-no-performance-effect.md) [~W]
 - [Students who worked with a partner for part of a fractions tutoring unit reported more interest in it than students who worked only alone, and no reliable difference from those always paired](../claims/mixed-condition-higher-situational-interest-than-individual-only.md) [+W]
+- [Students learning collaboratively in iVR reported higher use of cognitive resources than students learning individually in iVR](../claims/collaborative-ivr-higher-use-of-cognitive-resources.md) [+W]
+- [mCSCL produces a medium overall effect on learning performance (Hedges's g = 0.516)](../claims/mcscl-medium-overall-effect-0-516.md) [+W]
+- [Higher collaboration scores are associated with higher self-reported academic integrity](../claims/collaboration-associated-with-academic-integrity.md) [+W]
 
 ## The evidence by question
 

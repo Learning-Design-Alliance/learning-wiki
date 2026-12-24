@@ -14,7 +14,7 @@ grain_size: lesson
 # Worked Examples
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 48 claims (22 for, 23 mixed, 3 against) · 45 studies (29 causal, 6 review, 4 design, 4 theoretical, 2 quant-synthesis), `q1`–`q3` · 11 of 45 report an effect size · 36 claims rest on one study
+> **Evidence** · 53 claims (25 for, 24 mixed, 4 against) · 49 studies (33 causal, 6 review, 4 design, 4 theoretical, 2 quant-synthesis), `q1`–`q3` · 13 of 49 report an effect size · 41 claims rest on one study
 
 ## Description and scope
 
@@ -146,6 +146,11 @@ This pattern is scoped to selecting solution support for structured tasks. Open-
 - [MetaForest identifies worked-out examples, intervention duration, intervention condition, learning outcome type, and immediate measurement as the most important moderators](../claims/metaforest-top-moderators-its-effects.md) [~M]
 - [In one meta-analysis of U.S. K-12 studies, tutoring systems that offer worked examples or on-demand hints outperform classroom instruction](../claims/its-on-demand-features-significant-effects.md) [+W]
 - [Printing finished free-body diagrams in mechanics problems lowered students' scores reliably only on the two of five problems whose diagrams split forces into components](../claims/fbds-with-force-decomposition-impede-most.md) [-W]
+- [Adaptively fading worked-out examples yields higher immediate transfer than fixed fading or pure tutored problem solving in a lab study](../claims/adaptive-fading-lab-immediate-transfer-advantage.md) [+W]
+- [Worked examples were superior for near transfer, while both worked and completion training beat conventional training for far transfer in statistics](../claims/near-far-transfer-condition-effects-statistics.md) [+W]
+- [Seventh graders' treatment effects fade by follow-up, with only the strategy knowledge contrast remaining significant](../claims/grade7-effects-fade-at-follow-up.md) [~W]
+- [Erroneous examples in the game did not improve posttest performance, failing to replicate the prior intelligent-tutor finding](../claims/errex-game-no-posttest-advantage.md) [-W]
+- [Participants answered the originally studied examples faster than other examples, consistent with retrieval of the study example](../claims/study-example-retrieval-advantage.md) [+W]
 
 ## Examples
 - [Four-step heuristic worked example model for mathematical modeling with dialogical fictitious-student examples](../designs/four-step-heuristic-worked-example-model-modeling.md)

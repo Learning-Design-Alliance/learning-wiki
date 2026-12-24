@@ -24,7 +24,7 @@ sources:
 # Modeling
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 36 claims (27 for, 9 mixed) · 60 studies (20 causal, 16 review, 8 quant-synthesis, 6 qualitative, 4 theoretical, 3 associational, 3 design), `q1`–`q4` · 9 of 60 report an effect size · 20 claims rest on one study
+> **Evidence** · 37 claims (28 for, 9 mixed) · 60 studies (20 causal, 16 review, 8 quant-synthesis, 6 qualitative, 4 theoretical, 3 associational, 3 design), `q1`–`q4` · 9 of 60 report an effect size · 21 claims rest on one study
 
 ## Conditional relationship
 
@@ -163,6 +163,7 @@ Imitation right after the model, unaided immediate performance, delayed retentio
 - [Two of six novice ESL teachers said that seeing experienced teachers advocate for emergent bilinguals influenced their own beliefs and practices](../claims/mentor-modeling-shapes-novice-advocacy-beliefs.md) [+W]
 - [Novice secondary students show large pretest-to-posttest gains in learning and near transfer of probability calculation after studying a video modeling example, regardless of model or observer gender](../claims/video-modeling-examples-large-gains-probability-novices.md) [+W]
 - [Students in practice-based subjects reported that the online mode impeded their practical learning, though video demonstrations helped in some cases](../claims/online-mode-impeded-practical-learning.md) [+W]
+- [Learners taught with Peyton’s approach need considerably less time to perform procedures at post-acquisition testing](../claims/peyton-four-step-less-performance-time.md) [+W]
 
 ## Related Principles
 - [Observation/Shadowing](observationshadowing.md) — both principles rely on seeing performance, but modeling is usually more intentionally annotated and instructional

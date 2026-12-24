@@ -13,7 +13,7 @@ generated:
 # Contextualization
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 5 claims (4 for, 1 against) · 8 studies (5 causal, 1 quant-synthesis, 1 associational, 1 design), `q1`–`q3` · 1 of 8 report an effect size · 4 claims rest on one study
+> **Evidence** · 6 claims (5 for, 1 against) · 8 studies (5 causal, 1 quant-synthesis, 1 associational, 1 design), `q1`–`q3` · 1 of 8 report an effect size · 5 claims rest on one study
 
 ## Description
 Contextualization is the element in which new ideas, texts, or tasks are framed within a meaningful situation, purpose, domain, or prior experience. It is useful when learners need to understand why something matters before they can engage with it deeply.
@@ -42,6 +42,7 @@ Contextualization is the element in which new ideas, texts, or tasks are framed 
 - [Average and low achievers scored higher on a vocabulary posttest with the structural method, while high achievers scored higher with the contextual method](../claims/structural-method-outperforms-contextual-posttest-vocabulary.md) [-W]
 - [Iterative prompt engineering of GPT-4 achieved meaningful contextualization of algebra problems that preserved difficulty and original intent](../claims/gpt4-prompt-engineering-contextualization-preserves-intent.md) [+W] — attached 2026-11-19 from Gautam Yadav et al. (2023), which proposed "CTAT 'Contextualize by Interest' feature using GPT-4 for teacher-controlled problem contextualization".
 - [Greater exposure to clinical impulses was associated with more frequent agreement that the impulses motivated learning and deepened engagement with scientific foundations](../claims/impulse-exposure-motivation-engagement.md) [+W] — attached 2026-12-17 from Steiner Robert-Patrick et al. (2026), which proposed "Clinical impulse lectures embedded in the first-semester biology curriculum at the Medical Faculty Dresden"; tests this page's relationship.
+- [High achievers taught with the contextual method outperformed high achievers taught with the structural method on the posttest](../claims/contextual-method-better-for-high-achievers-posttest.md) [+W]
 
 ## Related Elements
 - [Prior Knowledge Activation](prior-knowledge-activation.md)

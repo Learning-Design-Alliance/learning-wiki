@@ -23,7 +23,7 @@ sources:
 # Effective Classroom Management Plan Criteria
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 38 claims (22 for, 14 mixed, 2 against) · 48 studies (16 quant-synthesis, 15 causal, 9 review, 4 qualitative, 2 design, 1 associational, 1 theoretical), `q1`–`q4` · 15 of 48 report an effect size · 29 claims rest on one study
+> **Evidence** · 39 claims (23 for, 14 mixed, 2 against) · 49 studies (16 causal, 16 quant-synthesis, 9 review, 4 qualitative, 2 design, 1 associational, 1 theoretical), `q1`–`q4` · 16 of 49 report an effect size · 30 claims rest on one study
 
 ## Conditional relationship
 
@@ -168,6 +168,7 @@ Fewer disruptions, more engaged time, learning gains, lasting self-control and f
 - [In a rural trial, teachers in the consultation condition delivered 82% of observed behaviour-plan steps, two thirds of them at a quality rated highly effective](../claims/cbc-fidelity-high-rural-trial.md) [~W]
 - [I Control reduced teacher- and student-rated externalizing problems and student-rated internalizing problems, mainly among students with higher baseline risk](../claims/i-control-reduces-behavior-problems-high-baseline-risk.md) [~W]
 - [Preservice teachers' vignette scores rose from pretest to posttest on legal and motivation problems but not on classroom management, under both lecture and active learning](../claims/management-vignette-no-significant-gains.md) [~W]
+- [CW-FIT effects replicated across three sites and across lower and upper elementary grade levels](../claims/cw-fit-effects-across-sites-and-grades.md) [+W]
 
 ## Related Principles
 - [Functional Behavior Assessment](functional-behavior-assessment.md) — a complementary, more individualized approach for the subset of students whose disruptive behavior does not respond to a general classroom-wide plan

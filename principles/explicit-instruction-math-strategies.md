@@ -31,7 +31,7 @@ sources:
 # Explicit Instruction: Math Strategies
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 35 claims (27 for, 6 mixed, 2 against) · 44 studies (28 causal, 6 review, 4 quant-synthesis, 4 theoretical, 1 associational, 1 qualitative), `q1`–`q4` · 11 of 44 report an effect size · 24 claims rest on one study
+> **Evidence** · 37 claims (28 for, 7 mixed, 2 against) · 46 studies (30 causal, 6 review, 4 quant-synthesis, 4 theoretical, 1 associational, 1 qualitative), `q1`–`q4` · 11 of 46 report an effect size · 26 claims rest on one study
 
 ## Conditional relationship
 
@@ -165,6 +165,8 @@ Choosing a method, writing a correct equation, solving correctly, explaining why
 - [Seventh graders taught with SBI scored higher than business-as-usual peers on a general problem-solving test (GMADE) after adjustment for pretest and other covariates (g = 0.32), though unadjusted posttest means were nearly equal](../claims/sbi-improves-gmade-general-problem-solving.md) [~W]
 - [Sixth graders taught several strategies for solving ratio problems scored higher on a proportional reasoning test than classmates taught the regular curriculum](../claims/strategy-teaching-improves-proportional-reasoning-posttest.md) [+W]
 - [After being taught ratio problem strategies, sixth graders used a valid strategy in 81% of their test answers, against 37% for students taught the regular curriculum, and made fewer additive errors](../claims/strategy-teaching-increases-strategy-use-reduces-errors.md) [+W]
+- [Schema-based multiplicative word-problem instruction produces broader transfer to fraction word problems than additive word-problem instruction in fourth graders at risk](../claims/multiplicative-word-problem-broader-transfer.md) [+W]
+- [Strategy conditions do not improve problem-solving performance for children without math difficulties](../claims/no-strategy-benefit-for-children-without-md.md) [~W]
 
 ## Related Principles
 - [Worked Examples](worked-examples.md) — strategy instruction often begins with explicit modeled solutions

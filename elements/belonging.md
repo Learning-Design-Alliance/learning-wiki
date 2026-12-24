@@ -18,7 +18,7 @@ sources:
 # Belonging
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 39 claims (24 for, 12 mixed, 3 against) · 29 studies (7 review, 6 qualitative, 5 associational, 4 causal, 4 theoretical, 2 quant-synthesis, 1 design), `q1`–`q4` · 3 of 29 report an effect size · 36 claims rest on one study
+> **Evidence** · 42 claims (26 for, 13 mixed, 3 against) · 30 studies (7 review, 6 qualitative, 5 causal, 5 associational, 4 theoretical, 2 quant-synthesis, 1 design), `q1`–`q4` · 4 of 30 report an effect size · 39 claims rest on one study
 
 ## Description
 Belonging is a learner's subjective sense of being a valued member of a learning community — accepted by peers and instructors, and confident that they fit there. It is not an activity but a psychological state that instructional designs can foster or undermine. Because belonging shapes persistence, engagement, and interpretation of difficulty, it functions as a motivational foundation on which other elements depend.
@@ -98,6 +98,9 @@ Belonging uncertainty — doubt about whether one fits in a setting — dispropo
 - [Adolescent girls with obesity report weight-related teasing and exclusion particularly in Physical Education](../claims/weight-teasing-pe-adolescent-girls-obesity.md) [-W]
 - [Fully inclusive classrooms were rated higher than less inclusive ones on classroom climate and on having typical peers close by during instruction](../claims/inclusive-classrooms-higher-membership-and-climate.md) [~W]
 - [Most students in Facebook-supported English classes said conversations with classmates on Facebook made them feel connected with the university](../claims/facebook-course-engagement-perceptions.md) [+W]
+- [The belonging intervention increased students' selection of challenging courses, significantly for Black students and marginally for White students](../claims/belonging-intervention-increases-challenge-seeking.md) [+W]
+- [SOBAS differs across attributes of countries, families, schools, teachers, and students in 41 countries](../claims/sobas-varies-across-country-family-school-teacher-student-attributes.md) [+W]
+- [Family, schoolmate, teacher, and student characteristics are linked to SOBAS and account for most of its variance](../claims/multi-level-characteristics-linked-sobas.md) [~W]
 
 ## The evidence by question
 - *Do brief interventions that address belonging uncertainty improve achievement and persistence, and for whom?* [Brief belonging interventions raise grades or first-year completion among college students from groups that have historically progressed at lower rates, where the college gives them opportunities to belong](../claims/belonging-interventions-improve-outcomes.md) [+S]

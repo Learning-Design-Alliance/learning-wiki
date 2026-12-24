@@ -13,7 +13,7 @@ generated:
 # Moderation
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 7 claims (5 for, 2 mixed) · 9 studies (5 causal, 2 quant-synthesis, 1 review, 1 associational), `q2`–`q4` · 1 of 9 report an effect size · 6 claims rest on one study
+> **Evidence** · 8 claims (5 for, 3 mixed) · 9 studies (5 causal, 2 quant-synthesis, 1 review, 1 associational), `q2`–`q4` · 1 of 9 report an effect size · 7 claims rest on one study
 
 ## Description
 Moderation is the active facilitation of discussion by an instructor or trained facilitator who shapes participation, keeps dialogue on task, and pushes learners toward deeper reasoning. The moderator does not lecture or supply answers but structures turn-taking, probes claims, surfaces disagreement, and ensures that conversational norms support knowledge building rather than social drift.
@@ -59,6 +59,7 @@ Well-moderated discussion converts unstructured peer talk into productive [Knowl
 - [Facilitation competencies for IPE include commitment, credibility, role modeling, understanding of interactive learning methods, group dynamics knowledge, flexibility with professional differences, and balancing individual and group needs](../claims/ipe-facilitation-competencies-seven-areas.md) [~W]
 - [Both bachelor-degree and associate-degree nursing interns taught by web-based learning with peer-facilitated discussion scored higher on a biological-exposure knowledge test than a lecture cohort](../claims/web-peer-discussion-knowledge-gains-across-education-levels.md) [+W]
 - [A GPT-4 chatbot co-facilitator increased original posts per student on Day 1 of an Afghan online course RCT](../claims/gpt-facilitator-day1-more-posts-afghanistan.md) [+W] — attached 2026-12-23 from Jawad Ahmad HAQBEEN et al. (2026), which proposed "GPT-4-based discussion facilitator with a predefined 17-message library and three timed phases on the Hyper-Democracy platform".
+- [Web-based learning with peer-facilitated discussion increases safe behaviors and decreases unsafe behaviors related to biological exposure at six months](../claims/web-peer-discussion-improves-safe-behaviors.md) [~W]
 
 ## Related Elements
 - [Discussion Prompt](discussion-prompt.md) — the task that moderation operates on; prompt quality bounds what moderation can achieve

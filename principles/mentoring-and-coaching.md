@@ -31,7 +31,7 @@ sources:
 # Mentoring and Coaching
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 113 claims (64 for, 42 mixed, 7 against) · 89 studies (30 causal, 17 review, 13 associational, 13 qualitative, 9 quant-synthesis, 5 design, 2 theoretical), `q1`–`q4` · 14 of 89 report an effect size · 102 claims rest on one study
+> **Evidence** · 119 claims (67 for, 45 mixed, 7 against) · 92 studies (32 causal, 17 review, 13 associational, 13 qualitative, 10 quant-synthesis, 5 design, 2 theoretical), `q1`–`q4` · 16 of 92 report an effect size · 108 claims rest on one study
 
 ## Conditional relationship
 
@@ -226,6 +226,12 @@ Observed practice, the coached person's students' achievement, persistence, comp
 - [In a six-teacher exploratory study, teachers of children with autism who reviewed videos of their own teaching with a mentor improved more in teaching accuracy than teachers who reviewed theirs alone](../claims/mentored-vsm-training-greatest-improvement.md) [+W]
 - [Rural science teachers valued coaches with classroom experience and flexible schedules, while their coaches also stressed knowing the subject](../claims/requisite-coach-characteristics-qualitative-findings.md) [+W]
 - [Rural science teachers and their coaches said teachers gain most from coaching when they are willing to engage, believe their students can adapt and know the basics of their subject](../claims/requisite-teacher-characteristics-qualitative-findings.md) [~W]
+- [Just-in-time coaching improved technical skill metrics (airway views, advancement maneuvers, technical difficulties, intubation time) but complications did not differ significantly](../claims/jit-coaching-technical-metrics-complications-null.md) [+W]
+- [Literacy coaching and professional development for teachers raised kindergartners' early reading total score slightly in the program's second year, after no reliable difference in the first](../claims/cli-improves-kindergarten-early-reading-total.md) [+W]
+- [Faculty coaching, mentoring, and feedback practices are positively related to student performance and to students' judgments of faculty instruction](../claims/faculty-coaching-feedback-student-outcomes.md) [+W]
+- [The first attempt success benefit of just-in-time coaching was significant among residents but not among fellows or student registered nurse anesthetists](../claims/jit-coaching-resident-subgroup-benefit.md) [~W]
+- [Extended coaching dose benefited faculty with prior research grant submissions but not those without](../claims/extended-dose-prior-submission-moderator.md) [~W]
+- [The just-in-time coaching benefit on first attempt success was significant with video laryngoscopy but not with direct laryngoscopy](../claims/jit-coaching-video-laryngoscopy-subgroup.md) [~W]
 
 ## Related Principles
 - [Scaffolding and Fading](scaffolding-and-fading.md) — coaching often operates through contingent support and gradual release.

@@ -40,7 +40,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · causal `r2` · `q3`
-> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2025 · 2 of 3 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Post-intervention academic motivation means were 57.66 ± 11.87 and 72.17 ± 12.42 for the tutorial and jigsaw groups respectively. [→ Haider Ambreen Khurshid 2025](#haider-ambreen-khurshid-2025)

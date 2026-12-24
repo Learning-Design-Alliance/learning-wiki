@@ -9,6 +9,7 @@ generated:
   at: 2026-12-10
 evidence_strength: weak
 newest_evidence: 2022
+source_checked: 2026-12-24
 sources:
   - id: joan-carles-trullàs-2022
     resource: "https://doi.org/10.1186/s12909-022-03154-8"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
-> **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2022 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The review attributes to four systematic reviews and meta-analyses, all conducted in China, the finding that PBL was more effective than lecture-based learning for knowledge and clinical, problem-solving, self-learning and collaborative skills. [→ Joan Carles Trullàs 2022](#joan-carles-trullas-2022)

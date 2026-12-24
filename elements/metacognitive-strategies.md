@@ -13,7 +13,7 @@ generated:
 # Metacognitive Strategies
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 19 claims (11 for, 6 mixed, 2 against) · 19 studies (8 causal, 3 theoretical, 2 quant-synthesis, 2 review, 2 associational, 1 qualitative, 1 design), `q1`–`q4` · 3 of 19 report an effect size · 18 claims rest on one study
+> **Evidence** · 20 claims (12 for, 6 mixed, 2 against) · 19 studies (8 causal, 3 theoretical, 2 quant-synthesis, 2 review, 2 associational, 1 qualitative, 1 design), `q1`–`q4` · 3 of 19 report an effect size · 19 claims rest on one study
 
 ## Description
 Metacognitive strategies are deliberate learner moves for planning, monitoring, checking, and revising thinking during learning. This element captures concrete supports for self-regulation such as confidence checks, self-questioning, and strategy review.
@@ -60,6 +60,7 @@ Metacognitive strategies are deliberate learner moves for planning, monitoring, 
 - [Among Indonesian senior high school students learning Distance in Solids, the geometry learning strategy infusing metacognition into the van Hiele model (GLS-MvH) produced significantly higher final geometry thinking levels than the strategy based on van Hiele learning phases alone (GLS-vH).](../claims/gls-mvh-more-effective-than-gls-vh-geometry-thinking.md) [+W] — attached 2026-12-10 from Naufal et al. (2021), which proposed "GLS-MvH: geometry learning strategy infusing metacognition into the van Hiele model"; tests this page's relationship.
 - [Students given metacognitive support by a pedagogical agent in a flipped classroom reported significantly higher self-regulation than students without it](../claims/pedagogical-agent-metacognitive-support-raises-self-regulation.md) [+W] — attached 2026-12-22 from Karaoğlan Yılmaz et al. (2017), which proposed "Pedagogical agent-delivered metacognitive support in flipped classroom online learning".
 - [No reliable evidence was found that a metacognitive strategy course helped Iranian student teachers' spoken fluency more under one planning condition than another](../claims/no-interaction-metacognitive-awareness-planning-fluency.md) [~W]
+- [MS-PDCA enhances technical and conceptual validity aspects of scientific explanations proportionally, shown by a normal-constant distribution shift](../claims/ms-pdca-proportional-enhancement-both-aspects.md) [+W]
 
 ## Related Elements
 - [Self-Assessment](self-assessment.md)

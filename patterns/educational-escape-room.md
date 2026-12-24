@@ -14,7 +14,7 @@ grain_size: lesson
 # Educational Escape Room
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 26 claims (18 for, 7 mixed, 1 against) · 13 studies (7 causal, 3 review, 2 qualitative, 1 design), `q1`–`q3` · 6 of 13 report an effect size · 25 claims rest on one study
+> **Evidence** · 28 claims (20 for, 7 mixed, 1 against) · 13 studies (7 causal, 3 review, 2 qualitative, 1 design), `q1`–`q3` · 6 of 13 report an effect size · 27 claims rest on one study
 
 ## Description and scope
 
@@ -111,6 +111,11 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [A high school class that learned the history of Earth and life through an escape room gained more on a knowledge test than a class taught by lecture](../claims/escape-room-vs-lecture-high-school-earth-history-knowledge-gains.md) [+M] — attached 2026-12-23 from Alicia Giner-Baixauli et al. (2025), which proposed "Era-by-era escape room for geological time"; tests this page's relationship.
 - [In an escape room on Earth history, students linked their recall to the themed rooms that represented geological eras](../claims/students-attribute-recall-to-era-themed-rooms-escape-room.md) [+W] — attached 2026-12-23 from Alicia Giner-Baixauli et al. (2025), which proposed "Era-by-era escape room for geological time".
 - [Students in an Earth history escape room reported that the time available was too short to complete the challenges well](../claims/students-report-too-little-time-in-earth-history-escape-room.md) [~W] — attached 2026-12-23 from Alicia Giner-Baixauli et al. (2025), which proposed "Era-by-era escape room for geological time".
+
+## Claims
+
+- [Students' self-assessment accuracy improved after the escape room, with about one-third accurately evaluating their knowledge beforehand rising to nearly half afterwards](../claims/escape-room-improved-self-assessment.md) [+W]
+- [Students who completed the escape room achieved higher academic performance than controls, with a small-medium effect](../claims/escape-room-academic-performance-advantage.md) [+W]
 
 ## Related Patterns
 - [Game-Based Mastery Learning](game-based-mastery-learning.md): gates progress on mastery over a game structure; the escape room is a single time-boxed run with one chain and a shared end.

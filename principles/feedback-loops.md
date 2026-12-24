@@ -34,7 +34,7 @@ sources:
 # Feedback Loops
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 48 claims (27 for, 18 mixed, 3 against) · 78 studies (33 causal, 14 review, 13 quant-synthesis, 5 associational, 5 qualitative, 5 design, 3 theoretical), `q1`–`q4` · 17 of 78 report an effect size · 35 claims rest on one study
+> **Evidence** · 50 claims (27 for, 20 mixed, 3 against) · 80 studies (35 causal, 14 review, 13 quant-synthesis, 5 associational, 5 qualitative, 5 design, 3 theoretical), `q1`–`q4` · 17 of 80 report an effect size · 37 claims rest on one study
 
 ## Conditional relationship
 
@@ -195,6 +195,8 @@ Following the information on the corrected item, unaided performance on a new it
 - [A review reports that Thai learners of English got better at forming questions when they could modify their output after negative feedback](../claims/feedback-plus-modified-output-question-development.md) [+W]
 - [Experts supported needs-based instruction informed by ongoing observation and assessment](../claims/experts-support-needs-based-instruction-ongoing-assessment.md) [~W]
 - [EFL learners given oral interactive feedback made fewer errors in their revised compositions than learners given explicit correction](../claims/oif-outperformed-ef-accuracy-uptake.md) [~W]
+- [Response to automated feedback is heterogeneous: returning and non-U.S. instructors increase uptake roughly three to four times more than their counterparts](../claims/heterogeneous-response-automated-teacher-feedback.md) [~W]
+- [Revision-quality gains from AI-mediated feedback increase as TAs adopt more AI suggestions](../claims/revision-gains-increase-with-ai-adoption.md) [~W]
 
 ## Related Principles
 - [Immediate Feedback](immediate-feedback.md)

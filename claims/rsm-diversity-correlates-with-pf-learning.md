@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 1 review `r2`, 1 associational `r2` · `q2`–`q3` · n=74 productive-failure students (37 per study)
-> **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2014 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` The diversity of student-generated RSMs significantly correlates with how much students learn from productive failure. [→ Manu Kapur 2012](#manu-kapur-2012)

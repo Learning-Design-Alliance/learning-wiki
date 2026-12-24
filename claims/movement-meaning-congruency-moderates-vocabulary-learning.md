@@ -32,7 +32,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · quant-synthesis `r3` · `q3` · `i2` medium
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q3 i2` In between-subject designs, congruent movements yielded larger effects (g = 0.74) than non-congruent movements (g = 0.38). [→ Xiaoxuan Li · Julia Chatain · Fan Wang · Manu Kapur 2026](#xiaoxuan-li-julia-chatain-fan-wang-manu-kapur-2026)

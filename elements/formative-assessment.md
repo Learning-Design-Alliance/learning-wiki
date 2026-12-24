@@ -13,7 +13,7 @@ generated:
 # Formative Assessment
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 19 claims (14 for, 4 mixed, 1 against) · 24 studies (7 causal, 6 quant-synthesis, 6 review, 3 qualitative, 1 associational, 1 theoretical), `q1`–`q4` · 7 of 24 report an effect size · 14 claims rest on one study
+> **Evidence** · 20 claims (14 for, 4 mixed, 2 against) · 25 studies (8 causal, 6 quant-synthesis, 6 review, 3 qualitative, 1 associational, 1 theoretical), `q1`–`q4` · 7 of 25 report an effect size · 15 claims rest on one study
 
 ## Description
 Formative assessment is the ongoing, low-stakes gathering of evidence about learner understanding, used to provide feedback to learners and to adjust instruction in real time. Its defining feature is not the instrument (quiz, discussion, draft) but the *use* of the information: assessment becomes formative only when it changes what happens next for the learner or the teacher.
@@ -66,6 +66,7 @@ Formative assessment closes the gap between current and desired performance by m
 - [Cognitive activation and supportive climate positively moderate the effect of embedded formative assessment on science understanding](../claims/process-quality-moderates-efa-effectiveness.md) [+W] — attached 2026-12-04 from Decristan et al. (2015), which proposed "Project IGEL curriculum-embedded formative assessment intervention with diagnostic tasks, feedback sheets, and differentiated tasks".
 - [Learning progress assessment alone produced no significant reading or motivation gains for low-performing readers, with only small nonsignificant positive trends](../claims/lpa-null-effect-low-performing-readers-meta.md) [-W] — attached 2026-12-10 from Peters M. T. et al. (2021), which proposed "Learning progress assessment (LPA) via the quop platform: computer-based repeated reading progress tests"; tests this page's relationship.
 - [University design students earned slightly higher project and course grades in a semester with repeated formative peer evaluation of teamwork than in an earlier semester where peer evaluation was mainly summative](../claims/formative-peer-evaluation-improves-performance.md) [+W]
+- [Adding detailed feedback to app-based formative testing does not further improve final exam scores](../claims/detailed-feedback-no-exam-score-benefit.md) [-W]
 
 ## The evidence by question
 - *Does using assessment evidence during instruction raise achievement compared with the usual teaching?* [Assessment for learning improves achievement](../claims/assessment-for-learning-improves-achievement.md) [+S]

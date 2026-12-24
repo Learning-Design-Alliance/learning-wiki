@@ -36,7 +36,7 @@ sources:
 # Adaptive Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 105 claims (56 for, 44 mixed, 5 against) · 109 studies (44 causal, 24 review, 16 design, 10 quant-synthesis, 7 associational, 6 theoretical, 2 qualitative), `q1`–`q4` · 20 of 109 report an effect size · 93 claims rest on one study
+> **Evidence** · 110 claims (58 for, 47 mixed, 5 against) · 112 studies (44 causal, 27 review, 16 design, 10 quant-synthesis, 7 associational, 6 theoretical, 2 qualitative), `q1`–`q4` · 20 of 112 report an effect size · 98 claims rest on one study
 
 ## Conditional relationship
 
@@ -230,6 +230,11 @@ Within-system performance, aligned achievement, standardised achievement, delaye
 - [In a simulated-student test, a tutor using Deep Knowledge Tracing to decide mastery kept treating skills in multi-step problems as unmastered and assigned nearly every problem of one type](../claims/dkt-limitation-multi-step-mastery-learning.md) [-W]
 - [Tracing the likely causes of a learner's multiplication errors worked best from the last 30 errors, the longest history tested, rather than from 1 to 15](../claims/larger-error-windows-improve-set-ranking.md) [+W]
 - [No reliable difference by age (under 22 or over 22) was detected in how much better IELTS candidates wrote with interactive rather than pre-scripted dynamic assessment hints](../claims/no-da-age-interaction-writing-accuracy.md) [~W]
+- [Personalized adaptive learning improved academic performance in 41 of 69 included studies (59%), while 28 studies (41%) reported no impact on academic performance](../claims/adaptive-learning-improved-academic-performance-41-of-69-studies.md) [+M]
+- [Answer format moderates the adaptive teaching effect: with open-answer items controlled, immediate learning benefits also emerge](../claims/answer-format-moderates-adaptive-teaching-effect.md) [~W]
+- [Adaptive learning paths significantly outperformed other strategies in accommodating diverse learner needs and preferences](../claims/adaptive-paths-outperform-diverse-needs-liu.md) [+W]
+- [A meta-analysis found that Intelligent Tutoring Systems outperformed, in aggregate, the other modes of instruction they were compared against, though publication bias may partly explain this](../claims/its-meta-analysis-outperformed-other-instruction-modes.md) [~M]
+- [Personalized adaptive learning faces limitations including programming and content-preparation challenges, restricted student control, and the need for high learner self-regulation](../claims/adaptive-learning-limitations-control-self-regulation.md) [~W]
 
 ## Related Principles
 - [Cognitive Load Management](cognitive-load-management.md) — adaptation is the primary mechanism for keeping intrinsic load matched to learner expertise over time

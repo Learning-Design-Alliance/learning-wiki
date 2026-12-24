@@ -13,7 +13,7 @@ generated:
 # Performance Support
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 17 claims (10 for, 5 mixed, 2 against) · 32 studies (12 causal, 11 review, 4 theoretical, 3 quant-synthesis, 1 associational, 1 qualitative), `q1`–`q4` · 3 of 32 report an effect size · 12 claims rest on one study
+> **Evidence** · 19 claims (11 for, 6 mixed, 2 against) · 33 studies (12 causal, 12 review, 4 theoretical, 3 quant-synthesis, 1 associational, 1 qualitative), `q1`–`q4` · 3 of 33 report an effect size · 14 claims rest on one study
 
 ## Description
 Performance support delivers just-in-time, task-specific guidance — job aids, checklists, embedded wizards, tooltips, decision trees — at the moment a learner attempts a task, rather than requiring the task to be recalled from memory. It functions as externalized knowledge: the system or artifact carries procedural detail so the performer can act competently before full mastery is achieved.
@@ -65,6 +65,8 @@ Performance support shifts the instructional goal from "train everything in adva
 - [Laser visual guidance shows no significant improvement over 2D vision in laparoscopic motor skill parameters among surgical novices](../claims/lvg-no-significant-motor-skill-improvement.md) [-M] — attached 2026-11-09 from Sørensen Stine Maya Dreier et al. (2016), which proposed "Laser visual guidance (LVG) prototype projecting a green 6-by-6 laser grid from the instrument tip"; tests this page's relationship.
 - [Student perceptions of the debugging cheat sheet were mixed, with only four of twenty respondents finding the reminders helpful and most not having or using the sheet](../claims/mixed-student-perceptions-cheat-sheet.md) [~W] — attached 2026-11-21 from Andrew Ash et al. (2025), which proposed "Circuit Debugging Cheatsheet with common bugs and bug-location strategies".
 - [Undergraduates scored lower on statistics exams with an open textbook than with no aid or an instructor-prepared aid sheet, while instructor-prepared sheets were not reliably different from no aid](../claims/open-textbook-condition-worse-than-no-aids-and-instructor-aids.md) [-W]
+- [Most participants reported that cheat sheets boosted their confidence and efficiency during exams](../claims/cheatsheets-boost-confidence-efficiency.md) [+W]
+- [Mixed reality surgical mentoring shows no benefit over audio guidance for combat casualty care procedures](../claims/mixed-reality-combat-casualty-null.md) [~W]
 
 ## The evidence by question
 - *Does performing with an aid at hand leave learners able to do the task once the aid is removed?* [Unrestricted GPT-4 access in high-school mathematics raised assisted practice performance but left students worse off after withdrawal](../claims/gpt4-access-harms-learning-after-withdrawal.md) [~M]

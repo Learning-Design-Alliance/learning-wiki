@@ -20,7 +20,7 @@ grain_size: lesson
 # Peer Instruction
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 43 claims (26 for, 17 mixed) · 52 studies (25 causal, 7 associational, 6 quant-synthesis, 6 review, 6 theoretical, 2 qualitative), `q1`–`q4` · 15 of 52 report an effect size · 34 claims rest on one study
+> **Evidence** · 54 claims (34 for, 19 mixed, 1 against) · 58 studies (29 causal, 7 review, 7 associational, 6 quant-synthesis, 6 theoretical, 3 qualitative), `q1`–`q4` · 15 of 58 report an effect size · 45 claims rest on one study
 
 ## Description and scope
 
@@ -149,6 +149,17 @@ This pattern is scoped to conceptual questions with a defensible answer. Open-en
 - [Partner confidence does not significantly affect whether learners change their assumption in the face of disagreement](../claims/partner-confidence-no-effect-on-change.md) [~W]
 - [Peer instruction students scored higher than lecture students on post-test comprehension after adjusting for pre-test scores](../claims/peer-instruction-higher-posttest-conceptual-comprehension.md) [+W]
 - [Item-level analysis found statistically significant score rises on 9 of 10 peer instruction questions from pre-test to post-test in one group with no comparison group, after Holm–Bonferroni correction.](../claims/pi-item-level-improvement-nine-of-ten.md) [+W]
+- [Former group members corrected initially incorrect responses at a conditional probability of .84 versus .25 for control individuals](../claims/conditional-probability-corrected-errors-84-vs-25.md) [+W]
+- [Sound arguments change people's minds on intellective tasks even without confidence markers or epistemic authority](../claims/arguments-change-minds-intellective-tasks.md) [+W]
+- [Dyad composition shifts toward both-correct after peer instruction, including among initially both-incorrect dyads](../claims/dyad-composition-shifts-toward-correct.md) [+M]
+- [Giving students an opportunity to formulate their own responses before peer discussion (IG) did not significantly improve group performance compared with discussing first (GI).](../claims/individual-first-before-peer-discussion-no-gain.md) [-W]
+- [Peer discussion after individual work and hints increased scientifically correct isobaric-process explanations from 52% to 80%](../claims/peer-discussion-isobaric-explanations-52-to-80.md) [+W]
+- [Peer instruction improves student scores and comprehension compared with traditional lecture and with self-explanation](../claims/peer-instruction-improves-scores-comprehension.md) [+W]
+- [Both peer instruction and self-explanation significantly improve post-test comprehension scores relative to pre-test](../claims/pi-and-se-improve-comprehension-prepost.md) [+W]
+- [Both PI and SE improve transfer performance versus no intervention, with no significant difference between them](../claims/pi-se-transfer-versus-control.md) [+W]
+- [Learning gains after peer discussion reflect more than copying, but revote improvements may overestimate understanding](../claims/pi-peer-discussion-more-than-copying.md) [~M]
+- [Final course grade does not predict switching from less common to most common answers, but does predict switching from most common to less common answers when the bar graph is shown](../claims/grade-moderates-switch-direction-with-bar-graph.md) [~W]
+- [Treatment effects on learning gains are robust to restricting analysis to question pairs asked in all conditions and to sufficiently challenging question pairs](../claims/learning-gain-effects-robust-to-question-restriction.md) [+W]
 
 ## Related Patterns
 - [Think-Pair-Share](think-pair-share.md)

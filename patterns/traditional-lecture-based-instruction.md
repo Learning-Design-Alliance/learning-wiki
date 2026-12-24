@@ -21,7 +21,7 @@ sources:
 # Traditional Lecture-Based Instruction
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 126 claims (30 for, 43 mixed, 53 against) · 132 studies (59 causal, 34 quant-synthesis, 18 review, 8 theoretical, 6 qualitative, 5 associational, 2 design), `q1`–`q4` · 31 of 132 report an effect size · 107 claims rest on one study
+> **Evidence** · 154 claims (39 for, 50 mixed, 65 against) · 154 studies (73 causal, 40 quant-synthesis, 19 review, 8 theoretical, 6 qualitative, 5 associational, 3 design), `q1`–`q4` · 38 of 154 report an effect size · 135 claims rest on one study
 
 ## Description and scope
 
@@ -258,6 +258,34 @@ This pattern is scoped to courses where a lecturer's explanation to a whole grou
 - [Class XI students with learning disabilities in India taught English through computer-assisted instruction scored higher on the post-test than matched students taught by lecture](../claims/cai-outperforms-lecture-ld-posttest.md) [+W]
 - [In intermediate algebra, students with higher SAT math scores tended to do better in computer-lab \"emporium\" sections, and those with lower scores in lecture sections](../claims/sat-math-moderates-delivery-mode-effect.md) [~W]
 - [Algebra students in computer-lab \"emporium\" sections more often solved non-routine problems correctly than lecture students but less often saw what an equation meant in its context](../claims/cb-students-weaker-contextual-interpretation.md) [~W]
+- [Discussion-based active learning produced significantly higher paraphrased- and verbatim-question performance than lecture-based passive learning](../claims/discussion-beats-lecture-paraphrased-verbatim.md) [-W]
+- [Discussion-based active learning produced significantly higher transfer-question performance than lecture-based passive learning](../claims/discussion-beats-lecture-transfer-items.md) [-W]
+- [Flipped classroom significantly improves Chinese nursing students' skill scores compared to lecture-based learning](../claims/fc-improves-skill-scores-china.md) [+W]
+- [Flipped classroom significantly improves Chinese nursing students' theoretical knowledge scores compared to lecture-based learning](../claims/fc-improves-theoretical-knowledge-scores-china.md) [-W]
+- [Active instruction raises college humanities and social science students' assessment scores by about half a standard deviation compared with traditional lecturing](../claims/active-learning-hss-achievement-gain-0-489.md) [+W]
+- [Lecture yielded the highest mean ACS score and teacher‐guided e‐learning the lowest, but the difference was minimal](../claims/lecture-highest-mean-minimal-gap-elearning.md) [+W]
+- [Long-term learning at eight months did not differ significantly between flipped classroom and lecture-based groups](../claims/flipped-classroom-no-long-term-learning-difference.md) [+W]
+- [No statistically significant differences in anatomy and physiology knowledge between Jigsaw and traditional teaching at post-intervention or three-month follow-up](../claims/no-knowledge-difference-jigsaw-vs-tt.md) [+W]
+- [Physicians randomly assigned to a self-paced internet CPR course or a six-hour lecture showed no reliable difference in CPR knowledge scores](../claims/ibl-tcl-no-knowledge-difference-cpr.md) [+W]
+- [Self-reported learning burden did not differ significantly between interns taught CPR by case-based scenario simulation and lecture-based peers](../claims/case-scenario-simulation-no-extra-learning-burden.md) [~W]
+- [PBL is associated with a significant increase in students' theoretical examination scores compared with LBL in Chinese preventive medicine education (pooled SMD = 0.62)](../claims/pbl-higher-exam-scores-preventive-medicine-china.md) [+M]
+- [Scaffolded case-based learning yields higher clinical reasoning proficiency than lecture-based teaching with the same case at Week 4 in anesthesiology residents](../claims/scaffolded-cbd-clinical-reasoning-week4.md) [-W]
+- [PBL-CBL produces significantly higher theoretical knowledge scores than LBL in orthopedic education](../claims/pbl-cbl-higher-theoretical-scores-orthopedics.md) [-W]
+- [Flipped and lecture sections with equivalent review questions had similar exam averages in a randomized trial](../claims/rct-equivalent-review-flipped-lecture-similar-exam-averages.md) [+W]
+- [Students taught with PBL have significantly higher theoretical test pass rates than LBL students (pooled OR = 2.88)](../claims/pbl-higher-pass-rate-preventive-medicine.md) [-W]
+- [The advantage of PBL over lectures is largest in other health disciplines and nursing, and smaller in medicine and dentistry](../claims/pbl-discipline-subgroup-pattern.md) [~W]
+- [LEDs found the SIMBA programme highly acceptable and predominantly preferred it over traditional lecture-based learning](../claims/simba-high-acceptability-leds.md) [-W]
+- [Small-group learning methods produce a moderate positive overall effect on college students' achievement in undergraduate engineering and technology classrooms compared with lecture-based and individualized instruction](../claims/small-group-learning-achievement-engineering-technology-meta-analysis.md) [-W]
+- [The flipped classroom group perceived most topics as less difficult, but perceived the first topic as significantly more difficult than the lecture-based group](../claims/flipped-classroom-perceived-difficulty-lower-except-first-topic.md) [~W]
+- [The AI-vs-traditional score advantage held in each academic year's combined sessions but was not significant in one of the four individual sessions](../claims/ai-advantage-holds-per-year-mixed-per-session.md) [~W]
+- [Nursing students in TBL show higher classroom engagement, more positive attitudes, and higher satisfaction than LBL students](../claims/tbl-higher-engagement-satisfaction-nursing.md) [-W]
+- [Flipped classroom students reported significantly higher satisfaction than traditional lecture students](../claims/flipped-classroom-higher-satisfaction-gondar.md) [-W]
+- [Medical students report a stronger feeling of learning after a large-group interactive session than after a passive lecture](../claims/medical-students-report-higher-feeling-of-learning-interactive-session.md) [+W]
+- [Students approved the flipped classroom and lecture-based learning to a similar extent](../claims/equal-student-approval-flipped-lbl.md) [~W]
+- [Scaffolded case-based learning yields higher self-directed learning capacity than lecture-based teaching at Week 4, driven by resource utilization and reflective learning](../claims/scaffolded-cbd-self-directed-learning-week4.md) [-W]
+- [TBL students spent significantly more time learning and used more diverse learning methods than lecture-based students](../claims/tbl-increases-learning-time-and-method-diversity.md) [-W]
+- [Students taught in VR had less spread in overall scores than students taught by lecture, in groups that were not randomised, and total scores did not differ significantly](../claims/vr-more-consistent-total-scores.md) [~W]
+- [The highly structured active-learning conditions outperformed the less-structured original format only on low-level recall items](../claims/structured-active-learning-outperformed-original-low-level-only.md) [~W]
 
 ## Related Patterns
 - [Direct Instruction](direct-instruction.md) — the explain, model, guided-practice and hand-over policy; a lecture segment is its explanation step delivered to a large group

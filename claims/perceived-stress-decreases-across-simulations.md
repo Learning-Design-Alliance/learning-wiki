@@ -9,6 +9,7 @@ generated:
   at: 2026-11-09
 evidence_strength: moderate
 newest_evidence: 2017
+source_checked: 2026-12-24
 sources:
   - id: hagemann-vera-2017
     resource: "https://doi.org/10.5116/ijme.58c1.9f0d"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium
-> **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2017 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i2` Perceived stress decreased significantly from pre to post in both the NTS group (r=0.32) and the control group (r=0.37). [→ Hagemann Vera 2017](#hagemann-vera-2017)

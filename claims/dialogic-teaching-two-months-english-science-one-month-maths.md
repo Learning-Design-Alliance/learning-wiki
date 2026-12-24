@@ -9,6 +9,7 @@ generated:
   at: 2026-11-02
 evidence_strength: moderate
 newest_evidence: 2017
+source_checked: 2026-12-24
 sources:
   - id: jay-et-al-2017
     resource: "https://eric.ed.gov/?id=ED581114"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q4` · `i0` negligible
-> **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2017 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q4 i0` In science, pupils in Dialogic Teaching schools scored slightly higher than pupils in usual-teaching schools (effect size 0.12, 95% CI 0.01 to 0.23, p = 0.04); with prior attainment as the only control the effect was 0.08 and not significant. [→ Jay et al. 2017](#jay-et-al-2017)

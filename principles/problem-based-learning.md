@@ -32,7 +32,7 @@ sources:
 # Problem-based Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 153 claims (74 for, 70 mixed, 9 against) · 121 studies (40 quant-synthesis, 39 causal, 15 review, 11 associational, 8 qualitative, 6 theoretical, 2 design), `q1`–`q4` · 35 of 121 report an effect size · 132 claims rest on one study
+> **Evidence** · 182 claims (78 for, 94 mixed, 10 against) · 136 studies (49 causal, 45 quant-synthesis, 15 review, 11 associational, 8 qualitative, 6 theoretical, 2 design), `q1`–`q4` · 43 of 136 report an effect size · 161 claims rest on one study
 
 ## Conditional relationship
 
@@ -255,6 +255,35 @@ At the curriculum level, the expectation of a small and variable average should 
 - [Video-assisted PBL yields higher pediatric nursing knowledge than traditional PBL and conventional teaching](../claims/video-assisted-pbl-higher-pediatric-knowledge.md) [~W]
 - [PBL-DeepSeek students achieve higher theoretical examination scores than traditionally taught students in a glaucoma clerkship](../claims/deepseek-pbl-higher-theory-scores-glaucoma.md) [+W]
 - [In one medical school, Year 2 PBL collaboration networks were denser, more transitive and had shorter average path lengths than Year 1 networks, with no significance test reported for these differences](../claims/year2-pbl-networks-denser-more-transitive-shorter-paths.md) [~W]
+- [The knowledge advantage of the STEM-PBL group was largest in the application domain](../claims/application-domain-largest-knowledge-advantage.md) [~W]
+- [Both PBL and traditional instruction produce statistically significant positive shifts in students' attitudes towards physics](../claims/both-instructions-significant-positive-attitude-shift.md) [~W]
+- [MDTBL continued to show significant case-analysis improvement between midterm and final, whereas PBL and LBL did not](../claims/mdtbl-continued-case-analysis-improvement-midterm-final.md) [-W]
+- [Improved PBL residents outperform conventional PBL residents in operational capability for complex root canal treatment (p = 0.027, d = 0.41)](../claims/improved-pbl-rct-operational-capability.md) [~W]
+- [Exposure to PBL is associated with enhanced clinical reasoning, critical thinking, and problem-solving in pharmacy students](../claims/pbl-enhances-clinical-reasoning-critical-thinking-pharmacy.md) [+W]
+- [Students taught with PBL have significantly higher theoretical test pass rates than LBL students (pooled OR = 2.88)](../claims/pbl-higher-pass-rate-preventive-medicine.md) [~W]
+- [Problem-driven learning shows larger motivation effects in healthcare and STEM domains than in other academic domains](../claims/domain-moderator-healthcare-stem-larger.md) [~W]
+- [PBL experiences are not uniformly positive: learner anxiety and cultural misalignment constrain engagement in some contexts](../claims/pbl-anxiety-cultural-misalignment-limits.md) [~W]
+- [PBL shows a larger effect in laboratory courses than in theory courses](../claims/pbl-larger-effect-laboratory-than-theory-courses.md) [~W]
+- [Improved PBL residents obtain patient consent better than conventional PBL residents for both root canal treatment and rubber dam isolation](../claims/improved-pbl-patient-consent-advantage.md) [~W]
+- [Post-hoc comparisons show the PBL-with-simulation group outperformed both the PBL-only and conventional groups on posttest scores](../claims/pbl-simulation-posthoc-outperformed-both-groups.md) [~W]
+- [The advantage of PBL over lectures is largest in other health disciplines and nursing, and smaller in medicine and dentistry](../claims/pbl-discipline-subgroup-pattern.md) [~W]
+- [Students report generally high satisfaction with AI-powered PBL/CBL](../claims/ai-pbl-cbl-high-satisfaction.md) [~W]
+- [Problem-based learning has a low positive effect on students' attitudes toward courses compared to traditional teaching (random effects g = 0.44)](../claims/pbl-low-positive-effect-attitude-meta-analysis.md) [~W]
+- [Problem-based learning has little effect on surface approaches to learning (average ES = .08), with eleven of 21 studies showing no effect](../claims/pbl-little-effect-surface-approach.md) [~W]
+- [Instructional support has a moderate positive effect on diagnostic competences in higher education (g = 0.39)](../claims/instructional-support-moderate-effect-diagnostic-competences.md) [~W]
+- [Knowledge application, comprehensive care process, and self-directed learning scores rose from pre-test to post-test after PBL, but motivation to learn did not change, in one uncontrolled pre-post study](../claims/pbl-rubric-domains-mixed-gains.md) [~W]
+- [Community-oriented PBL with real-patient videos: medical students' comprehension test scores rose significantly from pre-test to post-test in one uncontrolled pre-post study (r=0.528)](../claims/community-pbl-videos-improve-comprehension-scores.md) [~W]
+- [Effects of PBL+LBL differ between practical and theoretical courses for some outcomes](../claims/pbl-lbl-subgroup-practical-theoretical-courses.md) [~W]
+- [Effect of PBL on attitude does not vary significantly by scientific field (science, mathematics, social sciences)](../claims/pbl-attitude-scientific-field-moderator-null.md) [~W]
+- [PBL was superior to conventional teaching on every measured lateral thinking factor](../claims/pbl-superior-on-all-four-lateral-factors.md) [+W]
+- [Across 82 studies and 201 outcomes, meta-analytic findings favor problem-based learning with a small pooled effect (d = 0.13)](../claims/pbl-meta-analysis-small-positive-effect-82-studies.md) [+M]
+- [PBL is associated with a significant increase in students' theoretical examination scores compared with LBL in Chinese preventive medicine education (pooled SMD = 0.62)](../claims/pbl-higher-exam-scores-preventive-medicine-china.md) [~M]
+- [The largest PBL-versus-conventional difference among four lateral thinking factors is on recognizing the dominant idea of the problem](../claims/pbl-dominant-idea-factor-largest-gain.md) [~W]
+- [Self-reported self-directed learning and problem-solving gains were maintained through week 28, after both groups had received the online PBL intervention](../claims/sustained-sdl-ps-effects-week-28.md) [+W]
+- [Students in the PBL-SP group perceive the standardized patient as more helpful for learning than LBL-SP students](../claims/pbl-sp-students-perceive-sp-more-helpful.md) [~W]
+- [PBL-SP students invest more preclass preparation time and search materials more often than LBL-SP students](../claims/pbl-sp-greater-preclass-preparation-effort.md) [~W]
+- [Single-course implementations of problem-driven learning show larger motivation effects than curriculum-wide implementations](../claims/single-course-larger-effect-than-curriculum.md) [~W]
+- [PBL implementation shows the best performance in sophomore students, with a nonsignificant effect in juniors](../claims/pbl-sophomore-grade-best-performance.md) [~W]
 
 ## Related Principles
 - [Inquiry-based Learning](inquiry-based-learning.md) — PBL is one inquiry form centered on authentic problems.

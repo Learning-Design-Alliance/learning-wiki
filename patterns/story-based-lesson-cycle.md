@@ -14,7 +14,7 @@ grain_size: lesson
 # Story-Based Lesson Cycle
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 31 claims (19 for, 11 mixed, 1 against) · 22 studies (17 causal, 4 quant-synthesis, 1 design), `q1`–`q4` · 7 of 22 report an effect size · 30 claims rest on one study
+> **Evidence** · 35 claims (21 for, 13 mixed, 1 against) · 22 studies (17 causal, 4 quant-synthesis, 1 design), `q1`–`q4` · 7 of 22 report an effect size · 34 claims rest on one study
 
 ## Description and scope
 
@@ -114,6 +114,10 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 ## Claims
 
 - [About 28 hours of small-group read-aloud and text discussion improved struggling middle-school readers' knowledge of taught words (d = .78), with no reliable difference detected on comprehension measures](../claims/study1-vocabulary-gain-no-standardized-transfer.md) [~W]
+- [In Experiment 2, reading the textbook-plus-story produced higher quiz scores than reading either version of the textbook alone, while the story outperformed the photocopied textbook](../claims/combined-story-textbook-highest-quiz.md) [+W]
+- [Stories consistently help both native and non-native participants relate legal concepts to their personal lives](../claims/stories-increase-relevance-both-groups.md) [+W]
+- [Stories increase interest in law among non-native speakers but not native speakers](../claims/stories-increase-interest-non-native-only.md) [~W]
+- [Non-native speakers who read stories show higher retention of concept knowledge after three days](../claims/stories-higher-retention-non-native.md) [~M]
 
 ## Related Patterns
 - [Gagné's 9 Events of Instruction](../patterns/gagnes-9-events-of-instruction.md) is a general sequence of instructional events for any content; this cycle is narrower, with a story as the shared object of every phase.

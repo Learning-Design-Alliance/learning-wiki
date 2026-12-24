@@ -9,6 +9,7 @@ generated:
   at: 2026-12-10
 evidence_strength: moderate
 newest_evidence: 2022
+source_checked: 2026-12-24
 sources:
   - id: akgün-and-atıcı-2022
     resource: "https://doi.org/10.17275/per.22.57.9.3"
@@ -40,7 +41,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · quant-synthesis `r2` · `q2`–`q3` · `i2` medium
-> **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2022 · checked against its sources 2026-12-24 (automated, 3 of 3 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i2` The overall random-effects effect size on academic achievement was d = 0.526, computed because the selected studies were heterogeneous. [→ Akgün and & Atıcı 2022](#akgun-and-atc-2022)

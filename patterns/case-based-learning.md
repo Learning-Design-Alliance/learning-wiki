@@ -37,7 +37,7 @@ sources:
 # Case-Based Learning
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 111 claims (63 for, 46 mixed, 2 against) · 114 studies (68 causal, 24 quant-synthesis, 8 review, 6 associational, 4 design, 3 qualitative, 1 theoretical), `q1`–`q4` · 43 of 114 report an effect size · 90 claims rest on one study
+> **Evidence** · 121 claims (68 for, 50 mixed, 3 against) · 118 studies (71 causal, 25 quant-synthesis, 8 review, 6 associational, 4 design, 3 qualitative, 1 theoretical), `q1`–`q4` · 46 of 118 report an effect size · 100 claims rest on one study
 
 ## Description and scope
 
@@ -236,6 +236,16 @@ This pattern is scoped to lessons in which cases are analysed and compared and t
 - [After a fully virtual flipped course, pharmacy students in both the CBL and GBL groups said they would prefer face-to-face contact](../claims/face-to-face-preferred-over-virtual.md) [~W]
 - [Students taught with integrated Rain Classroom and CBL scored significantly lower on objective questions than students taught with traditional lectures](../claims/rain-classroom-cbl-lower-objective-scores.md) [-W]
 - [Students taught with integrated Rain Classroom and CBL scored significantly higher on subjective questions than students taught with traditional lectures](../claims/rain-classroom-cbl-higher-subjective-scores.md) [+W]
+- [Case-based scenario simulation improved all four Mini-CEX dimensions — knowledge mastery, operational skills, clinical judgment, and team collaboration — over lecture-based instruction](../claims/case-scenario-simulation-mini-cex-four-dimensions.md) [+W]
+- [Analysis of individual parameters shows a substantial performance difference favoring case-based learning over traditional learning (MD 4.45, 95% CI 2.73 to 6.16)](../claims/cbl-individual-parameters-md-4-45-significant.md) [+W]
+- [No statistically significant difference in academic performance between case-based learning and traditional learning (MD 1.06, 95% CI -0.78 to 2.90)](../claims/cbl-vs-traditional-no-significant-difference.md) [~W]
+- [Pooled total across subgroups: case-based learning vs comparators MD 1.26 (-0.20, 2.72), not statistically significant (p=0.09)](../claims/cbl-pooled-md-1-26-not-significant.md) [~W]
+- [Inventing students transition among contrasting cases far more often than told-then-practicing students, who apply the formula case by case](../claims/icc-pairs-transition-among-cases.md) [+W]
+- [Scaffolded case-based learning yields higher self-directed learning capacity than lecture-based teaching at Week 4, driven by resource utilization and reflective learning](../claims/scaffolded-cbd-self-directed-learning-week4.md) [+W]
+- [No significant difference in basic theoretical knowledge scores between BOPPPS-CBL and LBL groups after training](../claims/no-theoretical-knowledge-difference-post-training.md) [~W]
+- [CBL improved performance at the knowledge level of Bloom's taxonomy, with no differences at comprehension or application levels](../claims/cbl-improves-knowledge-level-bloom-performance.md) [~W]
+- [Scaffolded case-based learning yields higher clinical reasoning proficiency than lecture-based teaching with the same case at Week 4 in anesthesiology residents](../claims/scaffolded-cbd-clinical-reasoning-week4.md) [+W]
+- [Traditional lectures outperformed the reference group on follow-up of stable patients and multimorbidity with airway symptoms, and outperformed case method on smoking cessation support for motivated patients](../claims/tl-outperforms-reference-and-cm-on-items.md) [-W]
 
 ## Related Patterns
 - [Problem-Based Learning (PBL)](problem-based-learning.md)

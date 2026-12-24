@@ -13,7 +13,7 @@ generated:
 # Worked Examples
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 49 claims (25 for, 19 mixed, 5 against) · 58 studies (33 causal, 13 review, 5 quant-synthesis, 5 theoretical, 1 associational, 1 design), `q1`–`q4` · 15 of 58 report an effect size · 35 claims rest on one study
+> **Evidence** · 57 claims (29 for, 21 mixed, 7 against) · 62 studies (37 causal, 13 review, 5 quant-synthesis, 5 theoretical, 1 associational, 1 design), `q1`–`q4` · 15 of 62 report an effect size · 43 claims rest on one study
 
 ## Description
 Worked examples are the element in which learners study complete or partial solutions before attempting similar problems independently.
@@ -83,6 +83,14 @@ Worked examples are the element in which learners study complete or partial solu
 - [Giving Algebra I teachers supplemental worked-example pairs to compare produced no reliable difference in students' algebra scores after a year in which teachers used them less than once a week on average](../claims/comparison-curriculum-negligible-impact-algebra-i.md) [~W]
 - [In Algebra I classes given worked-example pairs to compare, more total time with the materials was associated with higher conceptual and flexibility knowledge, but not reliably with procedural knowledge or a standardized test](../claims/dosage-improves-conceptual-flexibility-knowledge.md) [+W]
 - [Algebra assignments pairing worked examples with practice problems showed no reliable overall gain over problem-only assignments, with a non-significant trend toward better procedural scores in high-minority classrooms](../claims/example-based-assignments-high-minority-classrooms-procedural-gains.md) [~W]
+- [Studying worked examples takes far less time than solving the equivalent conventional algebra problems during acquisition](../claims/worked-examples-less-acquisition-time-algebra.md) [+W]
+- [Conventional training generated significantly more initial incorrect solutions than completion training, though errors on condition-independent problems did not differ](../claims/conventional-more-incorrect-solutions-than-completion.md) [+W]
+- [Worked examples were superior for near transfer, while both worked and completion training beat conventional training for far transfer in statistics](../claims/near-far-transfer-condition-effects-statistics.md) [+W]
+- [Fading produced significantly higher posttest math scores than business-as-usual problem solving after controlling for pretest](../claims/fading-beats-bau-posttest-geometry.md) [~W]
+- [Learners who solve practice problems themselves do marginally better on the step that far transfer changes than learners given the solutions](../claims/self-solved-practice-marginal-advantage-critical-far-transfer-step.md) [-W]
+- [Erroneous examples in the game did not improve posttest performance, failing to replicate the prior intelligent-tutor finding](../claims/errex-game-no-posttest-advantage.md) [-W]
+- [Students rate faded worked examples as more helpful than prediction and tell-then-practice activities for exam performance](../claims/worked-examples-rated-most-helpful-performance-genetics.md) [+W]
+- [Perceived mental effort during specific instruction did not differ across the conventional, worked, and completion conditions](../claims/equal-mental-effort-during-instruction.md) [~W]
 
 ## Design Decisions
 <!-- Decision section (2026-09-30 pilot): drafted from the linked claim pages only; every choice

@@ -14,7 +14,7 @@ grain_size: course
 # Frequent Cumulative Testing Cycle
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 35 claims (21 for, 11 mixed, 3 against) · 35 studies (17 causal, 5 review, 4 quant-synthesis, 3 qualitative, 3 design, 2 theoretical, 1 associational), `q1`–`q4` · 14 of 35 report an effect size · 30 claims rest on one study
+> **Evidence** · 36 claims (21 for, 12 mixed, 3 against) · 35 studies (17 causal, 5 review, 4 quant-synthesis, 3 qualitative, 3 design, 2 theoretical, 1 associational), `q1`–`q4` · 14 of 35 report an effect size · 31 claims rest on one study
 
 ## Description and scope
 
@@ -114,6 +114,10 @@ The pattern is scoped to courses where content arrives in chunks and quiz result
 ## Further evidence, not yet read against this model
 Claims that bear on this pattern and that the model above does not yet use. Each marker's direction is the writer's reading and its strength is capped by the claim's recorded evidence.
 - [After a learning-sciences training, several d.tech teachers began using low-stakes practice tests and one biology teacher set up spaced, interleaved flashcard practice, according to the school's director of learning](../claims/dtech-teachers-adopt-retrieval-interleaving.md) [+W]
+
+## Claims
+
+- [Midterm format and cognitive level interact on the retention exam: non-cumulative students retain more on high-order questions](../claims/retention-cognitive-level-interaction.md) [~M]
 
 ## Related Patterns
 - [Spaced Learning](../patterns/spaced-learning.md): centred on the schedule of repeated exposure. This pattern adds a quiz tied to each content chunk, feedback after each quiz and recurrence of missed items.

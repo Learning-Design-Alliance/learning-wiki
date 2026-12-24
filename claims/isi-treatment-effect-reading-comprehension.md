@@ -9,6 +9,7 @@ generated:
   at: 2026-12-01
 evidence_strength: moderate
 newest_evidence: 2009
+source_checked: 2026-12-24
 sources:
   - id: connor-carol-mcdonald-2009
     resource: "https://doi.org/10.1111/j.1467-8624.2008.01247.x"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i1` small
-> **Currency** · newest study 2009 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2009 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i1` Children in ISI intervention classrooms demonstrated greater residualized growth in reading comprehension than control children, a difference of about two months in grade equivalent scores (d = .25). [→ Connor Carol McDonald 2009](#connor-carol-mcdonald-2009)

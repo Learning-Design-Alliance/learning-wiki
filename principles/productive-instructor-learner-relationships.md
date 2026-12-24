@@ -27,7 +27,7 @@ sources:
 # Build productive instructor-learner relationships so adults feel connected and take an active role in learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 31 claims (24 for, 7 mixed) · 33 studies (9 causal, 8 associational, 5 qualitative, 4 review, 3 quant-synthesis, 2 design, 2 theoretical), `q1`–`q4` · 5 of 33 report an effect size · 27 claims rest on one study
+> **Evidence** · 32 claims (24 for, 8 mixed) · 33 studies (9 causal, 8 associational, 5 qualitative, 4 review, 3 quant-synthesis, 2 design, 2 theoretical), `q1`–`q4` · 5 of 33 report an effect size · 28 claims rest on one study
 
 ## Conditional relationship
 
@@ -165,6 +165,7 @@ A good reported relationship, participation, persistence, openness to opposing a
 - [Student-teacher relationship quality and students' classroom emotions show reciprocal longitudinal associations over one year](../claims/reciprocal-relationship-quality-emotions-associations.md) [+W]
 - [The induction improved treatment teachers' relationships with focal students: more positivity (Cohen's d = 0.41) and less negativity (Cohen's d = -0.52)](../claims/spt-induction-improves-teacher-tsr.md) [+W]
 - [Students of treatment teachers perceived more positive relationships with their teachers (Cohen's d = 0.82)](../claims/spt-induction-raises-student-tsr-positivity.md) [+W]
+- [Mentor rapport predicts more helpful feedback only in the cross-study meta-analysis, not in either mentor study alone](../claims/rapport-helpfulness-meta-only.md) [~W]
 
 ## Related Principles
 

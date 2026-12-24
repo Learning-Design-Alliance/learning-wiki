@@ -9,6 +9,7 @@ generated:
   at: 2026-12-02
 evidence_strength: weak
 newest_evidence: 2020
+source_checked: 2026-12-24
 sources:
   - id: song-2020
     resource: "https://doi.org/10.7739/jkafn.2020.27.3.246"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r2` · `q3`
-> **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2020 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Meta-ANOVA found no significant differences by grade (Q=.90, p=.34), duration (Q=3.25, p=.20), session length (Q=2.12, p=.15), or frequency (Q=.62, p=.43). [→ Song 2020](#song-2020)

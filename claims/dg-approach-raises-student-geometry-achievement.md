@@ -9,6 +9,7 @@ generated:
   at: 2026-11-01
 evidence_strength: moderate
 newest_evidence: 2015
+source_checked: 2026-12-24
 sources:
   - id: jiang-et-al-2015
     resource: "https://eric.ed.gov/?id=ED584322"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium
-> **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2015 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` In a randomised trial of 64 geometry teachers, students of teachers trained in the dynamic geometry (DG) approach outscored students of teachers given equal training without technology on a 25-item geometry post-test, with pre-test, class level and teaching experience controlled (p = .002). [→ Jiang et al. 2015](#jiang-et-al-2015)

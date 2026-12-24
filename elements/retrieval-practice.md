@@ -13,7 +13,7 @@ generated:
 # Retrieval Practice
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 29 claims (20 for, 7 mixed, 2 against) · 33 studies (21 causal, 6 review, 5 quant-synthesis, 1 theoretical), `q2`–`q4` · 17 of 33 report an effect size · 22 claims rest on one study
+> **Evidence** · 32 claims (23 for, 7 mixed, 2 against) · 36 studies (24 causal, 6 review, 5 quant-synthesis, 1 theoretical), `q2`–`q4` · 18 of 36 report an effect size · 25 claims rest on one study
 
 ## Description
 Retrieval practice is the element in which learners recall information from memory rather than only re-exposing themselves to it.
@@ -64,6 +64,9 @@ Retrieval practice is the element in which learners recall information from memo
 - [Model-based analysis shows the relative efficacy of testing is reduced for highly related word pairs, with the dual-memory model overpredicting test performance only in the high-relatedness group](../claims/retrieval-efficacy-reduced-high-relatedness-model-fit.md) [~W]
 - [Practice tests are probably more effective than restudying for both retention of information and transfer of knowledge or skills.](../claims/practice-tests-probably-more-effective-than-restudying.md) [+W]
 - [Both the KimposedTT and KinducedTT keyword-retrieval groups outperformed the SRR restudy and STT retrieval-practice groups on the delayed final test](../claims/keyword-retrieval-combination-beats-restudy-retrieval-l2.md) [~W] — attached 2026-12-10 from Qu Kejia et al. (2024), which proposed "Two-time keyword-retrieval laboratory protocol for L2 vocabulary learning".
+- [Practising retrieval in any question format enhances 1-week retention on both verbatim and inference questions relative to a no-retrieval study-only control](../claims/retrieval-practice-all-formats-enhance-retention.md) [+W]
+- [Taking initial tests on a series of word lists enhances final free-recall performance relative to studying without initial tests](../claims/initial-testing-enhances-final-recall.md) [+W]
+- [In Experiment 1, retrieval practice also enhanced the standard final test (56% vs. 34%), with a slightly smaller effect than for transfer](../claims/testing-effect-standard-final-test-experiment-1.md) [+W]
 
 ## The evidence by question
 - *Does retrieving material (quizzes, practice tests, recall) improve later retention more than restudying it?* [Retrieval practice improves long-term retention](../claims/retrieval-practice-improves-retention.md) [+S]

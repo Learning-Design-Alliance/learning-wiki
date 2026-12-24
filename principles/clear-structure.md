@@ -31,7 +31,7 @@ sources:
 # Clear Structure
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 43 claims (29 for, 13 mixed, 1 against) · 50 studies (19 causal, 10 quant-synthesis, 8 review, 6 qualitative, 4 theoretical, 2 associational, 1 design), `q1`–`q4` · 13 of 50 report an effect size · 31 claims rest on one study
+> **Evidence** · 45 claims (30 for, 14 mixed, 1 against) · 52 studies (21 causal, 10 quant-synthesis, 8 review, 6 qualitative, 4 theoretical, 2 associational, 1 design), `q1`–`q4` · 13 of 52 report an effect size · 33 claims rest on one study
 
 ## Conditional relationship
 
@@ -138,6 +138,8 @@ A gain on an immediate test, a change in what is recalled, delayed retention, tr
 - [School level, explicit instruction, and signal words did not significantly moderate text structure instruction effects](../claims/tsi-null-moderators-school-explicit-signal-words.md) [~W]
 - [Consistent with a dual process model of engagement, structure shows stronger associations with engagement than with disengagement](../claims/structure-stronger-engagement-than-disengagement.md) [+W]
 - [Students learning qualitative research report early anxiety and confusion, especially about coding and unclear procedures, alongside excitement, surprise and humility](../claims/affective-dimension-anxiety-frustration-excitement-qualitative-research.md) [+W]
+- [Prior knowledge and text coherence interacted on the keyword sorting task: only high-knowledge readers of the low-coherence text and low-knowledge readers of the high-coherence text improved from pretest to posttest](../claims/prior-knowledge-coherence-interaction-keyword-sorting.md) [~W]
+- [Learning from advance organizer lessons was maintained at six months and transferred to far-distant dissimilar test materials with no significant differences from phase 2 posttest performance](../claims/ao-learning-durable-six-months-lawton-1977.md) [+W]
 
 ## Related Principles
 

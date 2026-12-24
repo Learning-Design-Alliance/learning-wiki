@@ -14,7 +14,7 @@ grain_size: unit
 # Case-to-Authentic-Practice Progression
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 32 claims (20 for, 10 mixed, 2 against) · 29 studies (16 causal, 7 qualitative, 2 review, 2 associational, 2 design), `q1`–`q4` · 5 of 29 report an effect size · 31 claims rest on one study
+> **Evidence** · 34 claims (21 for, 11 mixed, 2 against) · 29 studies (16 causal, 7 qualitative, 2 review, 2 associational, 2 design), `q1`–`q4` · 5 of 29 report an effect size · 33 claims rest on one study
 
 ## Description and scope
 
@@ -113,6 +113,11 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Post-intervention, PBP e-learning produced the highest simulation proficiency (81.1%) among the three training groups, significantly above both comparison groups](../claims/pbp-elearning-highest-post-simulation-proficiency.md) [+M]
 - [No significant between-group differences in learning-process measures across the simulator's clinical cases](../claims/pocus-process-measures-no-between-group-difference.md) [~M]
 - [Nursing interns receiving CBL combined with scenario simulation had higher post-internship clinical skills scores than those receiving conventional teaching](../claims/cbl-ss-higher-clinical-skills-nursing-interns.md) [+W] — attached 2026-12-17 from Liao Xiaoyu et al. (2026), which proposed "CBL combined with scenario simulation as a structured CCU internship teaching pattern: case scripts, role assignment, weekly rehearsal and guided debriefing".
+
+## Claims
+
+- [In high-fidelity simulation NRP training, lecture-then-simulation trainees showed significantly larger score gains after the first training turn than simulation-then-lecture trainees](../claims/nrp-lecture-first-larger-interim-gains.md) [~W]
+- [An extra 67.6% of the PBP group became proficient from pre- to post-intervention, significantly more than either comparison group](../claims/pbp-elearning-greater-proficiency-gains.md) [+W]
 
 ## Related Patterns
 - [Case-Based Learning](case-based-learning.md): covers the case-analysis phase alone; this pattern adds preparation before it and rehearsal and supervised practice after it.

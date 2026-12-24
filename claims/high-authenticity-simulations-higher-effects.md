@@ -51,7 +51,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 4 studies · 3 quant-synthesis `r1`–`r2`, 1 causal `r2` · `q3`–`q4` · `i2`–`i3`
-> **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2020 · 3 of 4 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q3 i2` Simulations resembling reality at a high level had larger effects (g = 0.86) than low authenticity simulations (g = 0.58). [→ Olga Chernikova 2020](#olga-chernikova-2020)

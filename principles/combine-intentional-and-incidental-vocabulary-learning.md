@@ -18,7 +18,7 @@ sources:
 # Combine intentional and incidental vocabulary learning rather than relying on incidental learning alone
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 42 claims (25 for, 15 mixed, 2 against) · 35 studies (21 causal, 8 quant-synthesis, 5 review, 1 associational), `q1`–`q3` · 11 of 35 report an effect size · 32 claims rest on one study
+> **Evidence** · 45 claims (26 for, 17 mixed, 2 against) · 35 studies (21 causal, 8 quant-synthesis, 5 review, 1 associational), `q1`–`q3` · 11 of 35 report an effect size · 35 claims rest on one study
 
 ## Conditional relationship
 
@@ -162,6 +162,9 @@ Words recognised at the end of a session, words recalled at a delay, words used 
 - [Gloss conditions produce significant time, treatment, and interaction effects on the translation test](../claims/marginal-l1-glosses-translation-test-effects.md) [~W]
 - [Teaching story words together with families of similar words whose meanings students infer from context was associated with higher standardised vocabulary scores in grades 3-5 than the same basal readers alone, with a larger advantage in higher grades](../claims/inductive-vocabulary-model-itbs-vocabulary-effect.md) [+W]
 - [Teaching story words together with families of similar words whose meanings students infer from context was associated with higher standardised reading scores than the same basal readers alone in grades 4 and 5, but control students scored higher in grade 3](../claims/inductive-vocabulary-transfer-reading-comprehension.md) [~W]
+- [Incidental vocabulary learning occurs in reading, reading-while-listening, and listening-only modes, but most words are not learned](../claims/incidental-vocabulary-gains-all-three-modes-most-not-learned.md) [+W]
+- [Repetition may significantly affect incidental learning of collocation form and meaning, with Group 15 scoring 73% on the productive and 82% on the receptive form-and-meaning tests](../claims/repetition-effect-collocation-form-and-meaning.md) [~W]
+- [Extensive reading produces a huge pre-post improvement in vocabulary learning (d = 3.26), to be interpreted cautiously without control groups](../claims/extensive-reading-huge-effect-prepost-contrasts.md) [~W]
 
 ## Related Principles
 - 

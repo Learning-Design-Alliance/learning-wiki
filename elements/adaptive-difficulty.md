@@ -18,7 +18,7 @@ sources:
 # Adaptive Difficulty
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 23 claims (14 for, 8 mixed, 1 against) · 20 studies (8 causal, 4 design, 3 quant-synthesis, 2 associational, 2 theoretical, 1 qualitative), `q1`–`q4` · 6 of 20 report an effect size · 22 claims rest on one study
+> **Evidence** · 27 claims (15 for, 11 mixed, 1 against) · 21 studies (8 causal, 4 design, 3 quant-synthesis, 2 associational, 2 theoretical, 1 review, 1 qualitative), `q1`–`q4` · 6 of 21 report an effect size · 26 claims rest on one study
 
 ## Description
 Adaptive difficulty adjusts task challenge in response to learner performance so work remains demanding enough to promote growth without becoming discouraging or trivial.
@@ -75,6 +75,10 @@ Adaptive difficulty adjusts task challenge in response to learner performance so
 - [Adolescent tennis players who supplemented regular training with an adaptive VR cognitive training program showed significantly greater Universal Tennis Rating improvement than a training-as-usual control group](../claims/vr-cognitive-training-greater-utr-improvement-ancova.md) [~W] — attached 2026-12-12 from Mavragani Amaryllis et al. (2025), which proposed "Mastermind Cognitive Training program: adaptive VR and tablet cognitive training targeting cognitive control".
 - [Mental-workload-based adaptation makes difficulty progress more slowly than performance-only adaptation, and fewer participants reached a plateau](../claims/mw-adaptive-vr-slower-progression-fewer-plateaus.md) [+M] — attached 2026-12-23 from Emilie Hummel et al. (2026), which proposed "VR document-sorting cognitive task with performance and mental workload adaptive logic"; tests this page's relationship.
 - [Participants' ratings of what drove the VR difficulty adaptation did not differ significantly between performance-only and workload-based adaptation](../claims/mw-adaptive-vr-imperceptible-adaptation.md) [~M] — attached 2026-12-23 from Emilie Hummel et al. (2026), which proposed "VR document-sorting cognitive task with performance and mental workload adaptive logic".
+- [Continuously aligning assessment difficulty with learner proficiency significantly decreased dissatisfaction and improved accuracy rates](../claims/adaptive-difficulty-calibration-zhang-huang.md) [+W]
+- [Adapting VR task difficulty using both performance and self-reported mental workload lowers participants' self-rated mental workload compared with performance-only adaptation](../claims/mw-adaptive-vr-reduces-mental-workload.md) [~M]
+- [Mental-workload-based difficulty adaptation gives better in-task performance than performance-only adaptation, partly because participants work at easier levels](../claims/mw-adaptive-vr-improves-performance.md) [~W]
+- [Most participants chose the mental-workload-based adaptation as the condition they felt most successful in, least stressed in, and preferred](../claims/mw-adaptive-vr-preferred-experience.md) [~W]
 
 ## The evidence by question
 

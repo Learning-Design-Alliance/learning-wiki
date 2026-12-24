@@ -9,6 +9,7 @@ generated:
   at: 2026-11-01
 evidence_strength: moderate
 newest_evidence: 2013
+source_checked: 2026-12-24
 sources:
   - id: fei-gao-2013
     resource: "https://eric.ed.gov/?id=EJ1043164"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2013 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2013 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` In the final module, the section taught discussion strategies and labels (n = 17) wrote significantly more Phase I and Phase II posts than the comparison section (n = 22; MANOVA, p < .05), but not significantly more in Phases III–V; students were not randomly assigned to sections. [→ Fei Gao 2013](#fei-gao-2013)

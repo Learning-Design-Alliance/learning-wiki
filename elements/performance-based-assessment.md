@@ -13,7 +13,7 @@ generated:
 # Performance-Based Assessment
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 39 claims (29 for, 10 mixed) · 30 studies (11 design, 10 causal, 7 associational, 2 review), `q1`–`q4` · 2 of 30 report an effect size · 39 claims rest on one study
+> **Evidence** · 43 claims (31 for, 11 mixed, 1 against) · 32 studies (11 causal, 11 design, 8 associational, 2 review), `q1`–`q4` · 2 of 32 report an effect size · 43 claims rest on one study
 
 ## Description
 Performance-based assessment is the element in which learners demonstrate knowledge or skill by performing, producing, or solving something observable rather than only selecting answers. It is useful when the learning target involves application, integration, or authentic performance. Typically the teacher observes both the process (e.g., data collection during an experiment) and the product (e.g., the completed report), though for some tasks (a paper drafted partly outside class) only the product may actually be visible, and for others (group interaction skills) there may be no discrete product at all.
@@ -81,6 +81,10 @@ Performance assessments carry real, specific tradeoffs (Linn & Miller, 2005). Th
 - [Most students passed the OSCE with a ceiling effect: mean checklist score 34.71 (SD 5.19), 89.9% meeting the 70% threshold, and 16 of 17 items classified as easy](../claims/pharmacopuncture-osce-ceiling-effect.md) [~W] — attached 2026-12-17 from Lee et al. (2026), which proposed "17-item OSCE checklist with Global Rating Scale for ultrasound-guided pharmacopuncture competency assessment".
 - [v-OSCE scores correlate positively and significantly with students' overall clinical practical skills scores in emergency medicine (criterion validity)](../claims/vosce-criterion-validity-clinical-scores.md) [+M] — attached 2026-12-23 from Mosalanejad Leili et al. (2026), which proposed "A 12-station virtual OSCE (v-OSCE) for emergency medicine delivered on Adobe Connect with four assessment formats".
 - [Split-half reliability of the 12-station v-OSCE is acceptable, with even and odd station scores correlating significantly](../claims/vosce-split-half-reliability.md) [+W] — attached 2026-12-23 from Mosalanejad Leili et al. (2026), which proposed "A 12-station virtual OSCE (v-OSCE) for emergency medicine delivered on Adobe Connect with four assessment formats".
+- [Change dressing scores were significantly higher under DOPS than routine evaluation](../claims/dops-change-dressing-score-advantage.md) [+W]
+- [Pre-hospital emergency personnel show weakest OSCE performance in complicated childbirth management (33.3%) and strongest in pregnant women's resuscitation (83.2%)](../claims/osce-weakest-childbirth-strongest-resuscitation.md) [~W]
+- [Objective assessment of otoscopy in a practical exam is feasible with strong interrater reliability for the OSATS checklist and good reliability for the IPPI](../claims/simulator-based-otoscopy-exam-interrater-reliability.md) [+W]
+- [Overall OSCE internal consistency is acceptable but varies widely across stations](../claims/osce-internal-consistency-varies-across-stations.md) [-W]
 
 ## Related Elements
 

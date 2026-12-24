@@ -9,6 +9,7 @@ generated:
   at: 2026-11-17
 evidence_strength: moderate
 newest_evidence: 2011
+source_checked: 2026-12-24
 sources:
   - id: lin-2011
     resource: "https://doi.org/10.1103/physrevstper.7.020104"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2011 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2011 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` All three intervention groups in the algebra-based course and intervention group 2 in the calculus-based course significantly outperformed the comparison group on the isomorphic quiz problem. [→ Lin 2011](#lin-2011)

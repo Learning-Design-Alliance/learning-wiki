@@ -9,6 +9,7 @@ generated:
   at: 2026-10-18
 evidence_strength: moderate
 newest_evidence: 2014
+source_checked: 2026-12-24
 sources:
   - id: j-van-de-pol-2014
     resource: "https://doi.org/10.1080/10508406.2013.805300"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3`
-> **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2014 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` At postmeasurement, teachers who participated in the MCT program showed more complete cycles of contingent teaching than the other teachers. [→ J. van de Pol 2014](#j-van-de-pol-2014)

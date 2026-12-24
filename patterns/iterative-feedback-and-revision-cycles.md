@@ -14,7 +14,7 @@ grain_size: course
 # Iterative Feedback and Revision Cycles
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 33 claims (17 for, 15 mixed, 1 against) · 34 studies (14 causal, 11 design, 5 qualitative, 2 review, 1 quant-synthesis, 1 associational), `q1`–`q4` · 4 of 34 report an effect size · 31 claims rest on one study
+> **Evidence** · 34 claims (17 for, 15 mixed, 2 against) · 35 studies (15 causal, 11 design, 5 qualitative, 2 review, 1 quant-synthesis, 1 associational), `q1`–`q4` · 4 of 35 report an effect size · 32 claims rest on one study
 
 ## Description and scope
 
@@ -130,6 +130,7 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 ## Claims
 
 - [Oral, written and combined teacher feedback produced no reliable difference in how much developmental writing students' revised drafts improved](../claims/feedback-method-no-difference-rubric-revisions.md) [~W]
+- [Learners' design quality did not significantly change from the first to the second activity in any criterion in a single-group pre-post comparison](../claims/no-iteration-improvement-design-grades.md) [-W]
 
 ## Related Patterns
 - [Structured Peer Review](structured-peer-review.md): covers the peer-exchange phase on its own; this pattern adds self-assessment, expert feedback and repeated revision around it.

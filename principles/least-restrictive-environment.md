@@ -23,7 +23,7 @@ sources:
 # Least Restrictive Environment
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 30 claims (14 for, 14 mixed, 2 against) · 19 studies (7 associational, 5 causal, 3 quant-synthesis, 2 qualitative, 1 review, 1 theoretical), `q1`–`q4` · 3 of 19 report an effect size · 28 claims rest on one study
+> **Evidence** · 31 claims (14 for, 14 mixed, 3 against) · 20 studies (8 associational, 5 causal, 3 quant-synthesis, 2 qualitative, 1 review, 1 theoretical), `q1`–`q4` · 3 of 20 report an effect size · 29 claims rest on one study
 
 ## Conditional relationship
 
@@ -165,6 +165,7 @@ Placement, the instruction delivered in each setting, achievement, adjustment an
 - [Special education students in treatment schools were more likely to be immersed in regular math classrooms, an association the authors link to ASSISTment use](../claims/assistments-associated-special-education-immersion.md) [+W]
 - [Data collectors reported that segregated settings differed from inclusive settings in curriculum challenge, paraeducator support style, and academic feedback/expectations](../claims/segregated-settings-lower-curriculum-support-expectations.md) [+W]
 - [Fully inclusive classrooms were rated higher than less inclusive ones on classroom climate and on having typical peers close by during instruction](../claims/inclusive-classrooms-higher-membership-and-climate.md) [~W]
+- [Mathematics achievement improved significantly over time only for students in general education classrooms, not in either inclusive form](../claims/math-slope-significant-only-general-classrooms.md) [-W]
 
 ## Related Principles
 - [Flexible Grouping](flexible-grouping.md) — temporary small groups inside a class are often how specially designed instruction can be delivered without removing a student from it

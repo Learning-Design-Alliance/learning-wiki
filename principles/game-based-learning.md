@@ -47,7 +47,7 @@ sources:
 # Game-based Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 168 claims (103 for, 61 mixed, 4 against) · 140 studies (76 causal, 23 quant-synthesis, 22 review, 9 design, 5 theoretical, 4 associational, 1 qualitative), `q1`–`q4` · 48 of 140 report an effect size · 157 claims rest on one study
+> **Evidence** · 207 claims (119 for, 79 mixed, 9 against) · 156 studies (87 causal, 27 quant-synthesis, 23 review, 9 design, 5 theoretical, 4 associational, 1 qualitative), `q1`–`q4` · 53 of 156 report an effect size · 194 claims rest on one study
 
 ## Conditional relationship
 
@@ -293,6 +293,45 @@ A gain in the game, a gain on an aligned outside test, delayed retention, transf
 - [Pupils who played more of the Mathematics and Reasoning computer games scored higher in numeracy, but no reliable link was found for the Literacy and Morphemes games or for teaching hours in either programme](../claims/computer-games-associated-numeracy-impact.md) [~W]
 - [Nigerian secondary students who played a game judging whether generalisations about religious and ethnic groups are always, sometimes, rarely or never true reported less ethnic and religious prejudice two days later than students in a parallel class taught the same unit without it](../claims/gag-reduced-ethnic-prejudice.md) [+W]
 - [Nigerian junior secondary students taught algebraic expressions with card games and algebra tic-tac-toe scored higher on an algebra test than students taught by lecture, in a non-randomised comparison](../claims/games-enhance-algebraic-expressions-achievement-js2.md) [+W]
+- [The game transfer test showed no significant difference between random and game-based practice groups for either traditional cultural game](../claims/cl-game-transfer-test-no-schedule-difference.md) [-W]
+- [Observed compliance with standard precautions rose in both groups, and by more with a game-based virtual reality phone application (23.5 to 42.1) than with a traditional laboratory class (20.1 to 31.6)](../claims/game-based-vr-significant-compliance-gains-traditional-lab-no-gains.md) [+W]
+- [Digital game-based STEM education had a moderate positive effect on students' learning achievement compared with traditional or multimedia instruction (ES = 0.667)](../claims/digital-games-moderate-overall-effect-stem-achievement.md) [+W]
+- [First graders who played a number board game running from -10 to 10 improved more at placing negative integers on number lines than first graders who did other number activities](../claims/board-game-negatives-first-grade-gains.md) [+W]
+- [Game-based education improved scores on most self-reported treatment-compliance sub-dimensions more than lecture-based education, except lifestyle change, which did not differ significantly between groups](../claims/game-based-education-subdimensions-exception-lifestyle.md) [+W]
+- [Digital game-based instruction outperformed both traditional and multimedia control treatments, with no statistically significant difference between the two control types](../claims/control-treatment-traditional-multimedia-no-difference.md) [+W]
+- [Computer-based and mobile digital games both significantly enhanced STEM learning, with no significant difference between the two platforms](../claims/gaming-platform-computer-mobile-no-difference.md) [+W]
+- [Game genre moderates effects, with action/violent game players showing larger effects than nonspecific and puzzle game players in quasi-experimental studies](../claims/game-genre-moderates-effects.md) [~W]
+- [The effect of games on mathematics achievement differs significantly by educational level, with maximum effect at higher school and minimum at middle school](../claims/game-math-effect-varies-by-educational-level.md) [~W]
+- [Design-based games seemed more effective than educational or entertainment games, with 17 of 28 results practically significant](../claims/design-based-games-more-practically-significant-than-educational-entertainment-games.md) [~W]
+- [Seasons was the astronomy topic with the greatest improvement among students taught with games, whose use of the distance model fell significantly while the non-randomised control group's did not](../claims/gbl-seasons-distance-model-reduction.md) [~M]
+- [Students taught astronomy with non-digital games dropped alternative conceptions more (38.2% to 13.6%) than students in non-randomised classes taught by teacher-led constructivist lessons](../claims/gbl-alternative-conceptions-reduction.md) [~W]
+- [Game type significantly moderates the effect of game-based STEM learning, with strategy games showing extremely large effects (g = 1.841)](../claims/moderator-game-type-meta1.md) [~W]
+- [Game-based PE increased motor engagement on one LTAS dimension but not another](../claims/gbl-pe-motor-engagement-mixed.md) [~M]
+- [Students taught the Big Bang with non-digital games scored higher on the topic than a non-randomised control group, with a large effect size (ηp2 = 0.17)](../claims/gbl-big-bang-topic-effect.md) [~W]
+- [The game group spent roughly three times more self-reported learning time than the e-module group, with no association between learning time and outcomes](../claims/game-group-longer-learning-time-no-outcome-association.md) [~W]
+- [At a one-year delayed follow-up, misconception reduction differed between stimulus groups, with GBL trending toward better retention than baseline](../claims/cl-delayed-retention-gbl.md) [+W]
+- [STEM subject area significantly moderates game-based learning effects: very large for computer courses (g = 1.077), small for mathematics (g = 0.179) and engineering (g = 0.271)](../claims/moderator-subject-area-meta1.md) [~W]
+- [Estimated effects of game-based learning on motivation and engagement are sensitive to study duration and sample size](../claims/motivation-engagement-effects-sensitive-study-characteristics.md) [~W]
+- [A higher proportion of game-group participants reached 90% or higher competence at immediate post-intervention (77% vs 54%)](../claims/insuonline-more-participants-90-percent-competence.md) [+W]
+- [No reviewed game study measured behavioural change or patient/health-care outcomes; most measured knowledge and skills](../claims/no-behaviour-or-patient-outcomes-game-studies.md) [-W]
+- [Playing Plan-It Commander produced significantly greater improvements in parent-reported working memory and responsibility than treatment as usual alone](../claims/plan-it-commander-greater-parent-working-memory-responsibility-gains.md) [+W]
+- [Kindergarteners who played a number board game running from -10 to 10 showed no reliable advantage over a control group in placing positive or negative integers on number lines](../claims/kindergarten-positives-zero-placement-hypothesis.md) [-W]
+- [One month after the game sessions, children's executive function scores had fallen from post-test but stayed above pre-test](../claims/ef-gains-partially-retained-one-month.md) [+W]
+- [Digital games showed positive effects across science, mathematics, and technology/engineering, with science highest (ES = 0.750) but no significant between-discipline difference](../claims/science-highest-es-subject-discipline.md) [+W]
+- [Instructor-rated proficiency was higher in the stamp-game group for Neonatal Resuscitation Training but not for Teaching Rounds](../claims/proficiency-gain-resuscitation-not-teaching-rounds.md) [~M]
+- [The serious-game group performed digital exploration of the pleural cavity significantly better, a key patient-safety step](../claims/serious-game-digital-exploration.md) [+W]
+- [The effect of games on mathematics achievement does not differ significantly by learning domain](../claims/game-math-effect-no-difference-learning-domain.md) [~W]
+- [No significant difference in deterioration-detection clinical reasoning between serious-game and traditional teaching groups persists one month after training](../claims/sg-vs-tt-no-one-month-sct-difference.md) [-W]
+- [Game type moderates the effect of game-based learning on cognitive development, with puzzle games showing a larger effect than other game types](../claims/puzzle-games-larger-cognitive-effect-moderator.md) [~W]
+- [Blinded video-based raters also scored the serious-game group significantly higher, and combined direct-plus-video ratings confirmed the difference](../claims/serious-game-osats-video-ratings.md) [+W]
+- [Performance-approach goal instructions increase mental effort but decrease posttest performance in game-based learning](../claims/performance-goal-instructions-effort-performance-gbl.md) [~W]
+- [Post-instruction science learning achievement was weakly to moderately higher for students taught with serious games than with more conventional instruction](../claims/serious-games-science-learning-achievement.md) [+W]
+- [Students rated both game-based interventions very positively on motivation, learning usefulness, and organization, with only one significant between-group perception difference](../claims/positive-perceptions-both-interventions.md) [~W]
+- [Game-based PE reduced students' waiting time during sessions relative to conventional teaching](../claims/gbl-pe-waiting-time-reduced.md) [~W]
+- [Students remain interested in a CPR serious game more than twice as long as in a video-based course](../claims/serious-game-longer-engagement-than-video-cpr.md) [+W]
+- [Absolute increase in competence score from baseline to immediate post-intervention was larger with the game (40%) than with traditional CME (34%)](../claims/insuonline-larger-absolute-competence-gain.md) [+W]
+- [After short exposure, video-based CPR self-training yields higher theoretical post-test scores than a serious game among first-year medical students](../claims/video-beats-serious-game-cpr-theoretical-posttest.md) [-W]
+- [Game time, game realism, and participants' educational level were not statistically significant moderators of game-based STEM learning effects](../claims/meta1-nonsignificant-moderators-time-realism-level.md) [~W]
 
 ## Related Principles
 - [Simulations & Immersive Virtual Environments](simulations-immersive-virtual-environments.md) — simulations overlap with game-based learning when the experience models a system learners must navigate.

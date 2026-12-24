@@ -9,6 +9,7 @@ generated:
   at: 2026-11-23
 evidence_strength: moderate
 newest_evidence: 2020
+source_checked: 2026-12-24
 sources:
   - id: tullis-2020
     resource: "https://doi.org/10.1186/s41235-020-00218-5"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q3`
-> **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2020 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Greater own confidence increased the odds of keeping one's answer, greater partner confidence increased the odds of changing, and being initially correct increased the odds of keeping the answer. [→ Tullis 2020](#tullis-2020)

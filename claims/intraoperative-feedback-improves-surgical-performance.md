@@ -9,6 +9,7 @@ generated:
   at: 2026-11-01
 evidence_strength: moderate
 newest_evidence: 2015
+source_checked: 2026-12-24
 sources:
   - id: trehan-abhishek-2015
     resource: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4480038/"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r2` · `q3`
-> **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2015 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Feedback based on intraoperative surgical performance was found to be a powerful method for improving performance, with all three included RCTs identifying improvements in one or more outcomes assessed. [→ Trehan Abhishek 2015](#trehan-abhishek-2015)

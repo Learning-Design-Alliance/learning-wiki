@@ -23,7 +23,7 @@ sources:
 # Evidence-Based Teaching and Scientific Reasoning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 59 claims (34 for, 22 mixed, 3 against) · 55 studies (14 review, 13 causal, 11 theoretical, 7 associational, 5 qualitative, 4 design, 1 quant-synthesis), `q1`–`q4` · 4 of 55 report an effect size · 57 claims rest on one study
+> **Evidence** · 60 claims (35 for, 22 mixed, 3 against) · 56 studies (15 review, 13 causal, 11 theoretical, 7 associational, 5 qualitative, 4 design, 1 quant-synthesis), `q1`–`q4` · 4 of 56 report an effect size · 58 claims rest on one study
 
 ## Conditional relationship
 
@@ -207,6 +207,7 @@ Choosing on evidence, the quality of the evidence chosen on, the outcome for lea
 - [No reliable difference in teachers' use of research was detected for any Literacy Octopus arm, but few teachers answered the survey](../claims/literacy-octopus-no-research-use-impact.md) [~W]
 - [In a small pilot, pupils in Powerful Learning Conversations schools scored higher in maths, but school drop-out and failed tests make the result insecure](../claims/plc-pilot-insecure-positive-maths-effect.md) [~W]
 - [Among US middle schools with comprehensive school reform grants, those adopting reform models with a limited research base gained in mathematics over three years, while no reliable gain was detected overall for models with a stronger research base](../claims/middle-school-csr-limited-research-base-gains.md) [~W]
+- [Reviews propose abundant strategies for developing digital literacy and supporting technology integration but provide no evidence of their actual impact](../claims/digitalization-strategies-lack-impact-evidence.md) [+W]
 
 ## Related Principles
 - [Educational Psychology as Both Art and Science](../theories/educational-psychology-as-art-and-science.md)

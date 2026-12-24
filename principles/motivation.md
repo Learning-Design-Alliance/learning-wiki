@@ -46,7 +46,7 @@ sources:
 # Motivation
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 188 claims (117 for, 68 mixed, 3 against) · 167 studies (55 causal, 35 review, 35 associational, 14 quant-synthesis, 12 theoretical, 10 qualitative, 6 design), `q1`–`q4` · 34 of 167 report an effect size · 169 claims rest on one study
+> **Evidence** · 215 claims (132 for, 78 mixed, 5 against) · 183 studies (66 causal, 39 associational, 36 review, 14 quant-synthesis, 12 theoretical, 10 qualitative, 6 design), `q1`–`q4` · 42 of 183 report an effect size · 196 claims rest on one study
 
 ## Conditional relationship
 
@@ -328,6 +328,33 @@ Starting, effort, voluntary persistence, enjoyment, reported motivation and lear
 - [Among 48 Turkish undergraduates in a project-based course, students with lower grade averages reported a stronger tendency to avoid work (r = -.403)](../claims/gpa-negative-correlation-work-avoidant.md) [~W]
 - [Engineering students reported higher engagement and intrinsic motivation and less negative feeling when coursework used a driving game, both against the previous non-game cohort and against their own non-game coursework](../claims/students-significantly-more-engaged-game-based-homework-labwork.md) [+W]
 - [Fourth graders with high interest in social science scored higher on a social science test than classmates with medium or low interest, under both problem-based learning and direct instruction](../claims/high-interest-beats-medium-low-medium-equals-low.md) [~W]
+- [Attainment value predicts behavioral and cognitive engagement in undergraduate introductory math and science courses](../claims/attainment-value-behavioral-cognitive-engagement.md) [+W]
+- [Performance correlated negatively and weakly with sense of presence, positively and moderately with motivation, and not at all with flow experience](../claims/correlations-performance-presence-motivation-flow.md) [+W]
+- [Rewarding effort produced weaker, mixed far-transfer: increased hard-task choice on an unrewarded updating task versus performance rewards, with only anecdotal evidence versus neutral](../claims/far-transfer-updating-task-mixed.md) [~W]
+- [Adaptive motivation and engagement correlate positively, and maladaptive motivation and engagement negatively, with mathematics scores among Chinese primary students](../claims/adaptive-factors-correlate-math-scores.md) [+W]
+- [Metacognitive instruction raised adolescents' task value and self-efficacy for science](../claims/metacognitive-instruction-task-value-self-efficacy.md) [+W]
+- [Interest predicts choosing more cognitively effortful task options across lab and field studies](../claims/interest-predicts-effortful-task-choice.md) [+W]
+- [Brief web messages warning undergraduates about interest-based studying, trying to impress teachers, or underestimating goal difficulty made no reliable difference to final course grades](../claims/mastery-interventions-no-grade-effect.md) [-W]
+- [Rewarding effort increased hard-task choices without reducing task accuracy relative to the other conditions](../claims/effort-reward-no-accuracy-cost.md) [+W]
+- [Revising an AI-generated draft causally lowers teachers' psychological ownership of the instructional product compared with independent creation](../claims/ai-revision-lowers-ownership-experiment.md) [+W]
+- [Academic motivation indirectly predicts cognitive engagement through enhanced perceived school support](../claims/am-indirect-effect-ces-via-pss.md) [+W]
+- [A multidimensional progress-based assessment standard increased male and female university students' self-reported intrinsic motivation more than conventional assessment](../claims/progress-assessment-male-intrinsic-motivation.md) [+W]
+- [A brief one-time self-transcendent purpose intervention improves high school STEM GPA months later, with a larger effect among lower-performing students](../claims/purpose-intervention-improves-stem-gpa.md) [+W]
+- [Paying ninth graders for course grades increases GPA but not achievement test scores in Chicago](../claims/grade-incentives-raise-gpa-not-test-scores.md) [~W]
+- [Audio-learning improved exam grades through a serial path from motivation to reading time](../claims/serial-mediation-motivation-reading-time-exam-grades.md) [~W]
+- [Hopelessness and boredom show uniformly negative linkages with motivation, strategies, self-regulation, and performance](../claims/negative-deactivating-emotions-uniformly-negative-linkages.md) [~W]
+- [One significant cross-lagged path from competence beliefs to intrinsic motivation emerged in Dataset 1 RI-CLPM (t1–t2)](../claims/single-significant-cross-lagged-path-competence-beliefs-intrinsic-motivation.md) [~W]
+- [Brief online growth-mindset interventions produce modest academic gains concentrated among students at risk of underperformance](../claims/online-growth-mindset-intervention-modest-effects.md) [+W]
+- [Giving students a choice between self-focused and other-focused utility-value assignments produced higher course grades than fixing the assignment type](../claims/uv-choice-structure-higher-grades.md) [+W]
+- [Rewarding effort did not reliably carry over to unrewarded probe trials interleaved within the training block (no within-block near-transfer)](../claims/no-within-block-near-transfer-probe-trials.md) [-W]
+- [In Experiment 3, externally imposed (forced) effort enhanced semantic understanding but did not raise interest or liking, and the Sense-Like correlation disappeared in forced-effort trials](../claims/forced-effort-understanding-not-appreciation-experiment3.md) [~W]
+- [Values affirmation increased first-generation students' enrollment in the second course of the biology sequence by 20%](../claims/values-affirmation-increases-fg-biology-continuation.md) [+W]
+- [Sense of presence and motivation significantly predicted performance in SEM, but flow experience did not](../claims/sem-presence-motivation-significant-flow-not.md) [+W]
+- [Self-efficacy, test anxiety and cognitive/metacognitive strategy ratings rose in both feedback groups from before the course to after the OSCE; extrinsic motivation rose only with video feedback](../claims/feedback-improves-motivation-and-learning-strategies.md) [~W]
+- [Adolescents' ability self-concept and task values in physics and chemistry changed in tandem over time, regardless of trajectory group](../claims/self-concept-task-values-interlinked-science.md) [+W]
+- [High social position feedback prevents the negative pre-to-post development of task self-concept observed under low social position feedback](../claims/social-position-effect-self-concept-development.md) [~W]
+- [Among students with low performance expectations, self-first variety (a self-focused essay followed by other-focused letters) produced higher grades than other-first variety](../claims/uv-self-first-variety-low-expectations.md) [~W]
+- [The utility-value intervention was most effective for students who endorsed more helping motives as reasons for attending college, though helping motives otherwise predicted lower grades](../claims/uv-intervention-most-effective-helping-motives.md) [~W]
 
 ## Related Principles
 - [Learner Choice](autonomy.md) — one route to stronger ownership and autonomy

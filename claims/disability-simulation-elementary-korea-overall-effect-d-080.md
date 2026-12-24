@@ -9,6 +9,7 @@ generated:
   at: 2026-10-31
 evidence_strength: moderate
 newest_evidence: 2018
+source_checked: 2026-12-24
 sources:
   - id: mookyung-jeon-2018
     resource: "https://eric.ed.gov/?id=EJ1184078"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r1` · `q2` · `i3` large
-> **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2018 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i3` Across 22 effect sizes from eight Korean studies the weighted mean was d = .80 (median .73, range .05 to 2.51), and none was negative; 17 of the 22 compare a single group before and after. [→ Mookyung Jeon 2018](#mookyung-jeon-2018)

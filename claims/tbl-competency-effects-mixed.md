@@ -9,6 +9,7 @@ generated:
   at: 2026-12-01
 evidence_strength: mixed
 newest_evidence: 2023
+source_checked: 2026-12-24
 sources:
   - id: zhang-q-2023
     resource: "https://doi.org/10.3389/fpubh.2022.1044014"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · review `r3` · `q3`
-> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2023 · checked against its sources 2026-12-24 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` In Lee et al.'s trial, positive responses favoring TBL appeared for clinical competence skills, self-leadership, and communication competence. [→ Zhang Q 2023](#zhang-q-2023)

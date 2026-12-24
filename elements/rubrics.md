@@ -14,7 +14,7 @@ generated:
 # Rubrics
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 55 claims (25 for, 24 mixed, 6 against) · 48 studies (18 causal, 10 design, 7 review, 7 associational, 3 quant-synthesis, 3 qualitative), `q1`–`q3` · 7 of 48 report an effect size · 52 claims rest on one study
+> **Evidence** · 59 claims (25 for, 27 mixed, 7 against) · 50 studies (19 causal, 11 design, 7 review, 7 associational, 3 quant-synthesis, 3 qualitative), `q1`–`q3` · 7 of 50 report an effect size · 56 claims rest on one study
 
 ## Description
 Rubrics are the element in which criteria and performance levels are made explicit to guide quality work and evaluation.
@@ -85,6 +85,10 @@ Rubrics are the element in which criteria and performance levels are made explic
 - [Most Chicago principals applied a classroom observation rubric consistently, but in a sample of trained evaluators about one in ten rated more than half a point more severely or leniently than average](../claims/reach-evaluator-consistency-and-severity.md) [~W]
 - [In a grader that scores rubric dimensions first (REC-CBM), simulated corrections of those scores raised grade accuracy by 3 to 6 points, and wrong scores cut it by about 34 to 44 points](../claims/rec-cbm-intervention-faithfulness-asymmetry.md) [~W]
 - [Ten interviewed EFL students said a writing rubric helped them see what good writing requires, though some found writing to its criteria stressful](../claims/rubric-interviews-appreciation-good-writing.md) [~W]
+- [Inter-rater reliability of expert rubric scoring was excellent for AP Physics 1 (all ICC > 0.90) and generally strong but more variable for AP Physics 2](../claims/expert-rubric-scoring-reliability-icc.md) [~W]
+- [Using an analytic rubric lowers students' overall portfolio scores compared with a numeric rating scale](../claims/analytic-rubric-lowers-overall-scores.md) [~W]
+- [Rubric-based agent quality showed no systematic association with end-of-course chapter examination performance](../claims/rubric-quality-examination-no-association.md) [-W]
+- [Portfolio presentation and content categories show the lowest inter-evaluator agreement regardless of assessment method](../claims/portfolio-content-presentation-lowest-agreement.md) [~W]
 
 ## The evidence by question
 - *Does giving learners the criteria, and having them apply them to their own or peers' work, improve the work?* [Self-assessing against a rubric improved the quality of student work in two non-randomised studies, one of which also found more stress and performance-avoidance](../claims/rubrics-improve-student-work.md) [+M]

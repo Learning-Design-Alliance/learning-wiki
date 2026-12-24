@@ -9,6 +9,7 @@ generated:
   at: 2026-12-13
 evidence_strength: moderate
 newest_evidence: 2017
+source_checked: 2026-12-24
 sources:
   - id: tang-fen-2017
     resource: "https://doi.org/10.1080/10872981.2017.1395679"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium
-> **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2017 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i2` Flipped-group students felt more burden and pressure (P = 0.007, effect size 0.58) and spent significantly more time preparing for class (3.52 ± 1.42 vs. 2.24 ± 1.41 hours, P < 0.001, Effect size = 0.91). [→ Tang Fen 2017](#tang-fen-2017)

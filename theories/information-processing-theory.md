@@ -18,7 +18,7 @@ sources:
 # Information Processing Theory
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 190 claims (119 for, 69 mixed, 2 against) · 129 studies (68 causal, 30 associational, 19 review, 6 quant-synthesis, 4 theoretical, 2 design), `q1`–`q4` · 29 of 129 report an effect size · 182 claims rest on one study
+> **Evidence** · 213 claims (130 for, 81 mixed, 2 against) · 141 studies (76 causal, 34 associational, 19 review, 6 quant-synthesis, 4 theoretical, 2 design), `q1`–`q4` · 34 of 141 report an effect size · 205 claims rest on one study
 
 ## Description
 Information Processing Theory treats learning as the movement and transformation of information through attention, working memory, encoding, storage, and retrieval. In broad terms, the theory asks what learners notice, how much they can actively process at once, how they organize new information, and how it becomes retrievable later.
@@ -253,6 +253,29 @@ Information processing models are often criticized as overly linear and serial, 
 - [University students recalled more words from a list of emotionally arousing words than from a list of less arousing words right after one study trial](../claims/high-arousal-words-recalled-better-free-recall.md) [+W]
 - [Across multiple studies, adults' working memory storage estimates exceed children's while processing-efficiency measures do not differ](../claims/capacity-exceeds-children-efficiency-equal.md) [+W] — attached 2026-12-24 from Cowan (2016), which proposed "Embedded-processes model of working memory: a focus of attention within activated long-term memory".
 - [Infant working memory procedures may overestimate capacity because they provide supports that adult-like tasks do not](../claims/infant-procedures-overestimate-capacity.md) [~W] — attached 2026-12-24 from Cowan (2016), which proposed "Embedded-processes model of working memory: a focus of attention within activated long-term memory".
+- [In educational learning, prior-knowledge congruency enhances associative memory for indirectly inferred BC-associations in both experiments](../claims/congruency-enhances-associative-recall-educational.md) [+W]
+- [Chess players recall more pieces from coherent middle-game positions as skill increases, while recall of randomized positions is uniformly poor](../claims/chess-skill-recall-coherent-positions-gradient.md) [+W]
+- [The central executive component of working memory is the most important domain-general predictor of later-grade mathematics achievement](../claims/central-executive-top-domain-general-predictor.md) [~W]
+- [Chunks defined by the 2-second criterion tend to remain intact on subsequent recall trials](../claims/chess-chunks-stable-across-trials.md) [+W]
+- [Preschool children benefit from repetition in free recall, recalling repeated pictures better than once-presented ones](../claims/preschoolers-benefit-from-repetition-free-recall.md) [+W]
+- [Attention problems from age 1½ to 10 years are negatively associated with academic attainment at the end of primary school, independent of comorbid emotional problems or aggressive behavior](../claims/attention-problems-negative-academic-attainment.md) [+W]
+- [N-back response time increases and accuracy decreases with cognitive load, and Posner cue conditions differ in speed and accuracy trade-offs](../claims/cognitive-load-dose-response-nback-posner.md) [+W]
+- [Model-based strategy use and intelligence positively predict RL learning performance, while WM load negatively predicts it](../claims/mixing-weight-intelligence-predict-rl-performance.md) [+W]
+- [Working memory measures taken at age 7–8 predict mathematics performance at age 9–10 two years later, over and above earlier mathematics performance](../claims/wm-predicts-math-two-years-later.md) [+W]
+- [World-ranked memory athletes show superior word recall compared to matched controls 20 minutes after encoding](../claims/memory-athletes-superior-word-recall.md) [+W]
+- [Semantic relatedness among memorized words improves verbal working memory recognition (higher d') only when words are memorized in the left visual field](../claims/semantic-relatedness-d-prime-left-visual-field.md) [~W]
+- [Adolescents show higher target-detection sensitivity (d-prime) for high-interest than low-interest stimuli, with better performance in the right hemifield](../claims/interest-boosts-adolescent-detection-sensitivity.md) [~W]
+- [Elementary school children show substantial within-person day-to-day fluctuations in working memory performance in the school context](../claims/substantial-within-person-daily-wm-fluctuations-children.md) [~W]
+- [The experience of disgust per se does not affect the trajectory of working memory performance in either young or older adults](../claims/disgust-per-se-no-working-memory-effect.md) [~W]
+- [Stress hormones will influence WM during gaming](../claims/stress-hormones-influence-wm-gaming.md) [~W]
+- [Visual working memory capacity can exceed five items when memory items are sufficiently simple](../claims/wm-capacity-exceeds-five-for-simple-items.md) [~W]
+- [Short-video exposure does not impair memory encoding of static pictures (Study 2 null result)](../claims/short-video-no-effect-static-picture-encoding.md) [~W]
+- [Children with MLD show substantial deficits on all three working memory components and slower processing speed than both LA and TA children](../claims/mld-working-memory-speed-deficits.md) [~W]
+- [Beginner, but not Class A, chess players recall real board positions better than pictorial diagrams](../claims/beginner-recall-boards-beat-pictorial-diagrams.md) [~W]
+- [Phonological n-back working memory training improved fast word naming speed in Chinese children with dyslexia](../claims/phonological-wm-training-improved-fast-word-naming.md) [+W]
+- [Serial order STM at Age 4 predicts later nonverbal reasoning, but serial order STM gain does not predict nonverbal reasoning gain](../claims/serial-order-stm-predicts-nonverbal-reasoning.md) [~W]
+- [Lexical inferencing from morphological or contextual cues shows no association with verbal working memory](../claims/no-working-memory-association-lexical-inferencing.md) [~W]
+- [Visuospatial n-back working memory training improved orthographic awareness in Chinese children with dyslexia relative to a placebo game](../claims/visuospatial-wm-training-improved-orthographic-awareness.md) [+W]
 
 ## The evidence by question
 - *How large should a unit be, and does grouping static material help?* [Chunking reduces working memory load by grouping information into fewer, more meaningful units.](../claims/chunking-reduces-working-memory-load.md) [+S]

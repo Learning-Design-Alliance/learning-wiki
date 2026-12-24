@@ -22,7 +22,7 @@ sources:
 # Mnemonic Device
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 28 claims (18 for, 8 mixed, 2 against) · 34 studies (14 causal, 10 quant-synthesis, 10 review), `q1`–`q4` · 15 of 34 report an effect size · 21 claims rest on one study
+> **Evidence** · 32 claims (21 for, 8 mixed, 3 against) · 35 studies (15 causal, 10 quant-synthesis, 10 review), `q1`–`q4` · 17 of 35 report an effect size · 25 claims rest on one study
 
 ## Conditional relationship
 
@@ -147,6 +147,10 @@ Recall with the cue, recall without it, delayed recall, use in a task and unders
 
 - [One meta-analysis reports mnemonic instruction as highly effective for teaching science facts to students with EBD; science interventions overall had a mean effect of .471](../claims/mnemonic-instruction-science-ebd.md) [+W]
 - [Middle school students with specific learning disabilities scored about as high on taught science concepts six weeks after keyword-strategy lessons as right after them](../claims/keyword-strategy-gains-retained-six-weeks.md) [+W]
+- [In the initial retrieval phase, both keyword groups scored higher than the STT group, and the KinducedTT group scored higher than the KimposedTT group](../claims/keyword-groups-higher-initial-retrieval-scores.md) [+W]
+- [Free recall gains after six weeks of method of loci training remain larger than those of control groups four months later](../claims/method-of-loci-training-recall-gain-persists-four-months.md) [+W]
+- [Keyword-retrieval groups reached initial retrieval success rates near or above 50 %, while the non-keyword testing group stayed around 25 %, in the two-time condition](../claims/keyword-mnemonic-raises-initial-retrieval-success-rate.md) [+W]
+- [Six weeks of method of loci training did not significantly improve recognition of word order relative to control groups](../claims/method-of-loci-training-no-significant-order-recognition-gain.md) [-W]
 
 ## Related Principles
 - [Chunking](chunking.md) — many mnemonic devices work by organizing information into more manageable memory units.

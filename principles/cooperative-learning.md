@@ -13,7 +13,7 @@ generated:
 # Cooperative Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 73 claims (42 for, 29 mixed, 2 against) · 67 studies (37 causal, 20 quant-synthesis, 6 review, 2 design, 1 qualitative, 1 theoretical), `q1`–`q4` · 25 of 67 report an effect size · 59 claims rest on one study
+> **Evidence** · 77 claims (45 for, 30 mixed, 2 against) · 70 studies (37 causal, 22 quant-synthesis, 7 review, 2 design, 1 qualitative, 1 theoretical), `q1`–`q4` · 27 of 70 report an effect size · 63 claims rest on one study
 
 ## Conditional relationship
 
@@ -148,6 +148,10 @@ Immediate group performance, individual achievement at the end of a unit, delaye
 - [In one trial, Grade 11 students taught with Teams-Games-Tournament score higher in mathematics understanding after five weeks than a conventionally taught group](../claims/tgt-improves-mathematics-understanding.md) [+W]
 - [Grade 11 students taught with cooperative Teams-Games-Tournament for five weeks scored higher in mathematics communication than a conventionally taught group, but the two groups' mean scores were almost equal five weeks after it stopped](../claims/tgt-improves-mathematics-communication.md) [+W]
 - [Five weeks after cooperative Teams-Games-Tournament lessons stopped, Grade 11 students' lead over a conventionally taught group in mathematics understanding and communication had gone](../claims/tgt-gains-not-sustained-after-withdrawal.md) [~W]
+- [Cooperative learning produces higher achievement and productivity than competitive or individualistic learning across subjects and age groups](../claims/cooperative-beats-competitive-individualistic-achievement.md) [+W]
+- [Studies comparing cooperative learning (CL) with direct instruction (DI) obtained a weighted effect size of d = 0.949](../claims/cl-vs-di-pooled-effect-size.md) [+W]
+- [Peer instruction embedded in traditional classroom instruction shows the largest cooperative-learning effect on achievement, but peer instruction as a substitute for faculty instruction does not differ from faculty instruction](../claims/peer-instruction-embedded-traditional-instruction.md) [~W]
+- [The experimental group's total score increased 510 points (32.58%) under CIRC versus 225 points (16.69%) for the control group](../claims/circ-larger-score-gain-than-classical-method.md) [+W]
 
 ## Related Principles
 

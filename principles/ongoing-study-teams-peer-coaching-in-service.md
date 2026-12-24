@@ -39,7 +39,7 @@ sources:
 # Teacher professional development should include ongoing activities like study teams and peer coaching rather than only occasional large-group sessions
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 76 claims (50 for, 20 mixed, 6 against) · 60 studies (17 causal, 12 review, 10 qualitative, 10 design, 6 associational, 4 quant-synthesis, 1 theoretical), `q1`–`q4` · 13 of 60 report an effect size · 68 claims rest on one study
+> **Evidence** · 79 claims (53 for, 20 mixed, 6 against) · 62 studies (19 causal, 12 review, 10 qualitative, 10 design, 6 associational, 4 quant-synthesis, 1 theoretical), `q1`–`q4` · 14 of 62 report an effect size · 71 claims rest on one study
 
 ## Conditional relationship
 
@@ -200,6 +200,9 @@ Observed practice, student achievement, teacher satisfaction and maintenance aft
 - [No reliable difference in observed classroom formative assessment practice was detected between teachers given a formative assessment system with weekly team meetings and control teachers](../claims/mfas-no-opfam-observation-effect.md) [-W]
 - [Rural science teachers and their coaches said teachers gain most from coaching when they are willing to engage, believe their students can adapt and know the basics of their subject](../claims/requisite-teacher-characteristics-qualitative-findings.md) [~W]
 - [Kindergartners in schools given formative assessment tasks, rubrics and weekly teacher team meetings scored 0.20 standard deviations higher in mathematics than kindergartners in control schools](../claims/mfas-kindergarten-student-effect-020.md) [+W]
+- [SEED-EI workshops plus practice-based coaching and workshops alone both increase preschool teachers' frequency of correct embedded instruction trials relative to business-as-usual, with coaching producing the largest increase](../claims/seed-ei-pd-increases-teacher-ei-trial-frequency.md) [+W]
+- [Vocabulary study groups led by trained school literacy staff improved first-grade teachers' observed teaching and knowledge, but no reliable difference in students' vocabulary was detected](../claims/tsg-school-facilitator-fidelity-88-percent-variable.md) [+M]
+- [Children with disabilities whose teachers received SEED-EI professional development show greater improvement in correct responding than children in business-as-usual classrooms, with the largest gains in the coaching condition](../claims/seed-ei-pd-improves-child-correct-responses.md) [+W]
 
 ## Related Principles
 

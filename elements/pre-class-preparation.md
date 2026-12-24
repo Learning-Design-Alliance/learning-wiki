@@ -18,7 +18,7 @@ sources:
 # Pre-Class Preparation
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 9 claims (5 for, 4 mixed) · 8 studies (5 causal, 2 associational, 1 quant-synthesis), `q1`–`q3` · 2 of 8 report an effect size · 9 claims rest on one study
+> **Evidence** · 11 claims (6 for, 5 mixed) · 9 studies (5 causal, 2 associational, 1 quant-synthesis, 1 design), `q1`–`q3` · 2 of 9 report an effect size · 11 claims rest on one study
 
 ## Description
 Pre-class preparation is the element in which learners engage with readings, videos, prompts, or other materials before a live class session so that class time can focus on discussion, application, or problem solving.
@@ -50,6 +50,8 @@ Pre-class preparation is the element in which learners engage with readings, vid
 - [Stations that changed from text-based to e-module preparation between 2012 and 2013 showed significantly higher scores, while text-only stations did not change](../claims/between-cohort-e-module-introduction-gain.md) [+W] — attached 2026-11-09 from Kwant Kelly J. et al. (2015), which proposed "Mandatory interactive e-modules for practical skills training preparation".
 - [Within the 2012-2013 cohort, students scored significantly higher on OSCE stations prepared with e-modules than on stations with text-based preparation](../claims/within-cohort-e-module-stations-higher.md) [+W] — attached 2026-11-09 from Kwant Kelly J. et al. (2015), which proposed "Mandatory interactive e-modules for practical skills training preparation".
 - [Students assigned to the structured GenAI preparation protocol showed a larger T0-to-T2 increase in classroom belonging than control students (0.361 points)](../claims/genai-protocol-belonging-gain.md) [~M] — attached 2026-12-23 from Renlin Wang et al. (2026), which proposed "AI Exploration Guide Sheet: structured GenAI preparation protocol with unresolved-question handoff to the instructor".
+- [Perceived relevance and difficulty of pre-class materials predicted pre-test scores, while preparedness did not](../claims/material-perceptions-predict-pretest.md) [~W]
+- [Overall OSCE scores were significantly higher in the academic year in which more e-modules were available for skills training preparation](../claims/more-e-modules-year-higher-osce-average.md) [+W]
 
 ## Related Elements
 - [Assigned Readings](assigned-readings.md)

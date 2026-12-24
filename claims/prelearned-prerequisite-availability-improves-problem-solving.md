@@ -9,6 +9,7 @@ generated:
   at: 2026-12-12
 evidence_strength: moderate
 newest_evidence: 1966
+source_checked: 2026-12-24
 sources:
   - id: scandura-1966
     resource: "https://www.jstor.org/stable/20156840"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 1966 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 1966 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` College students with little new prerequisite material to learn during the experiment outperformed those with much on every routine and transfer problem, and the effect persisted across repeated testing with intervening hints and feedback. [→ Scandura 1966](#scandura-1966)

@@ -29,7 +29,7 @@ sources:
 # Text-to-Speech
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 19 claims (6 for, 13 mixed) · 30 studies (11 causal, 8 quant-synthesis, 8 review, 3 theoretical), `q1`–`q4` · 9 of 30 report an effect size · 11 claims rest on one study
+> **Evidence** · 20 claims (6 for, 14 mixed) · 31 studies (12 causal, 8 quant-synthesis, 8 review, 3 theoretical), `q1`–`q4` · 9 of 31 report an effect size · 12 claims rest on one study
 
 ## Conditional relationship
 
@@ -157,6 +157,7 @@ Understanding with speech on, understanding without it, reading the words unaide
 
 - [The advantage of listening while physically active depended on the exam sub-section: significant for both oral comprehension sections and for translating from Ukrainian, not for the other five](../claims/lwpa-by-exam-subsection-interaction.md) [+W]
 - [High school students looking back on three video lessons with different content rated the synthesized-voice lessons and the instructor-voice lesson about the same](../claims/tts-narration-equivalent-instructor-voice-retrospective.md) [~W]
+- [Vocabulary pickup from listening-only is significantly harder than from reading-only or reading-while-listening, which do not differ significantly](../claims/listening-only-harder-than-reading-modes.md) [~W]
 
 ## Related Principles
 - [Accessible Vocabulary & Syntax](accessible-vocabulary-syntax.md) — simpler language and audio support often work together.

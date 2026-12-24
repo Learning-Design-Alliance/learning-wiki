@@ -9,6 +9,7 @@ generated:
   at: 2026-12-05
 evidence_strength: moderate
 newest_evidence: 2005
+source_checked: 2026-12-24
 sources:
   - id: seabrook-et-al-2005
     resource: "https://doi.org/10.1002/acp.1066"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2005 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2005 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` In a word-list recall experiment with 20 children and 16 adults, distributed presentations produced better recall than massed or clustered presentations, and clustered did not differ from massed. [→ Seabrook et al. 2005](#seabrook-et-al-2005)

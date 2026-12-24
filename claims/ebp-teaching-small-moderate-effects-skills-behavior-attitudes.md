@@ -9,6 +9,7 @@ generated:
   at: 2026-12-23
 evidence_strength: mixed
 newest_evidence: 2007
+source_checked: 2026-12-24
 sources:
   - id: flores-mateo-2007
     resource: "https://doi.org/10.1186/1472-6963-7-119"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r3` · `q3` · `i1` small
-> **Currency** · newest study 2007 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2007 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i1` All skill, behavior and attitude outcomes had effect sizes between 0.2 and 0.5. [→ Flores-Mateo 2007](#flores-mateo-2007)

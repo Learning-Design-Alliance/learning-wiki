@@ -64,7 +64,7 @@ sources:
 # Coherence Principle
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 52 claims (26 for, 22 mixed, 4 against) · 58 studies (30 causal, 11 review, 6 quant-synthesis, 5 theoretical, 3 associational, 2 qualitative, 1 design), `q1`–`q4` · 20 of 58 report an effect size · 41 claims rest on one study
+> **Evidence** · 54 claims (27 for, 23 mixed, 4 against) · 60 studies (32 causal, 11 review, 6 quant-synthesis, 5 theoretical, 3 associational, 2 qualitative, 1 design), `q1`–`q4` · 20 of 60 report an effect size · 42 claims rest on one study
 
 ## Conditional relationship
 
@@ -203,6 +203,8 @@ The expectation should weaken if independent comparisons with comparable learner
 - [Children most prone to looking away from text and fixating extraneous details gain the most comprehension from the streamlined book](../claims/greatest-comprehension-gains-for-attentionally-vulnerable-children.md) [+W]
 - [Control experiment suggests streamlined-book effects are not solely due to enhanced text saliency, and replicates the negative gaze-comprehension association](../claims/control-experiment-rules-out-text-saliency.md) [+W]
 - [Learners enjoyed a captioned lecture most, and believed they learned best from it, when the instructor was visible, although their comprehension was no better](../claims/instructor-presence-effect-liking-learning-dissociation.md) [-W]
+- [With Mandarin-lyric music, average reading comprehension accuracy was below no music for both listening-habit groups, and significantly below English-lyric music only for non-listeners](../claims/mandarin-lyrics-lowest-average-accuracy.md) [+M]
+- [Groups did not differ significantly on the matching test in either experiment, which the authors attribute to a ceiling effect](../claims/matching-test-no-group-differences-ceiling.md) [~W]
 
 ## Related Principles
 - [Modality Principle](modality.md)

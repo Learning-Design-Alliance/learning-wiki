@@ -9,6 +9,7 @@ generated:
   at: 2026-12-17
 evidence_strength: moderate
 newest_evidence: 2026
+source_checked: 2026-12-24
 sources:
   - id: mosalanejad-l-2026
     resource: "https://doi.org/10.1186/s12909-026-09862-9"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r2` · `q3` · `i2` medium
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i2` Meta-analysis of nine review-level effect estimates yields a pooled SMD of 0.43 (95% CI 0.37–0.50, p < 0.001) for empathy outcomes, with moderate heterogeneity (I² = 41.2%). [→ Mosalanejad L 2026](#mosalanejad-l-2026)

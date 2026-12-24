@@ -13,7 +13,7 @@ generated:
 # Discussion-Based Learning
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 3 claims (2 for, 1 mixed) · 2 studies (2 causal), `q3`–`q4` · 1 of 2 report an effect size · 3 claims rest on one study
+> **Evidence** · 4 claims (3 for, 1 mixed) · 2 studies (2 causal), `q3`–`q4` · 1 of 2 report an effect size · 4 claims rest on one study
 
 ## Description
 Discussion-based learning is the element in which talk, interpretation, and response are central vehicles for learning.
@@ -27,6 +27,7 @@ Discussion-based learning is the element in which talk, interpretation, and resp
 - [Dialogic learning produces a more positive effect on value-loaded critical-thinking competences than non-dialogic learning in pre-vocational secondary Biology](../claims/dialogic-learning-improves-value-loaded-critical-thinking.md) [+M] — attached 2026-10-23 from Frijters et al. (2008), which proposed "Paired Dialogic and Non-Dialogic lesson series for value-loaded critical thinking in Biology"; tests this page's relationship.
 - [Gains in critical-thinking competences from dialogic lessons did not come at the expense of Biology subject-matter knowledge](../claims/critical-thinking-gains-not-at-expense-of-subject-knowledge.md) [+M] — attached 2026-10-23 from Frijters et al. (2008), which proposed "Paired Dialogic and Non-Dialogic lesson series for value-loaded critical thinking in Biology"; tests this page's relationship.
 - [Dialogic Teaching showed a small gain in Year 5 science, and no reliable difference in English or maths](../claims/dialogic-teaching-two-months-english-science-one-month-maths.md) [~W]
+- [Among pupils eligible for free school meals, Dialogic Teaching showed a small gain in maths and no reliable difference in English or science](../claims/dialogic-teaching-fsm-two-months-all-subjects.md) [+W]
 
 ## Related Elements
 - [Peer Discussion](peer-discussion.md)

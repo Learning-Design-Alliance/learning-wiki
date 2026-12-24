@@ -14,7 +14,7 @@ grain_size: course
 # Linked-Course Learning Community
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 23 claims (8 for, 11 mixed, 4 against) · 17 studies (8 causal, 5 qualitative, 2 review, 1 quant-synthesis, 1 associational), `q1`–`q4` · 3 of 17 report an effect size · 23 claims rest on one study
+> **Evidence** · 26 claims (10 for, 12 mixed, 4 against) · 17 studies (8 causal, 5 qualitative, 2 review, 1 quant-synthesis, 1 associational), `q1`–`q4` · 3 of 17 report an effect size · 26 claims rest on one study
 
 ## Description and scope
 
@@ -122,6 +122,9 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 ## Claims
 
 - [Across six randomized trials, one-semester learning communities for community college students in developmental English or math added about half a credit in the targeted subject and had no detectable effect on persistence](../claims/learning-communities-short-term-pooled-modest-impacts.md) [~W]
+- [CoC participation showed no significant benefit for high-preparedness students, while a trend toward benefit appeared on exam 1 for low-preparedness participants](../claims/coc-no-benefit-high-preparedness.md) [~W]
+- [CoC participants persisted into and performed better in subsequent biology courses, especially students with low and medium preparedness](../claims/coc-improves-persistence-future-courses.md) [+W]
+- [Normalized change in exam scores was higher for focal students than control students across all pairs of exams in both semesters](../claims/normalized-change-higher-focal-students.md) [+W]
 
 ## Related Patterns
 - [Cognitive Apprenticeship](../patterns/cognitive-apprenticeship.md): a general sequence of modeling, coaching and fading within one course; this pattern places that sequence in a second, paired course tied to the first course's live assignments and instructors.

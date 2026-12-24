@@ -14,7 +14,7 @@ grain_size: lesson
 # Structured AI Prompting Cycle
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 33 claims (16 for, 13 mixed, 4 against) · 27 studies (8 causal, 6 design, 5 associational, 3 review, 3 theoretical, 2 qualitative), `q1`–`q3` · 1 of 27 report an effect size · 31 claims rest on one study
+> **Evidence** · 34 claims (16 for, 14 mixed, 4 against) · 27 studies (8 causal, 6 design, 5 associational, 3 review, 3 theoretical, 2 qualitative), `q1`–`q3` · 1 of 27 report an effect size · 32 claims rest on one study
 
 ## Description and scope
 
@@ -122,6 +122,7 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 ## Claims
 
 - [In a survey of 72 mostly AI-active higher education practitioners, more reported always experimenting with prompts (71%) than always collecting feedback and iterating on AI outputs (50%)](../claims/uneven-design-practices-feedback-gap.md) [~W]
+- [Most intervention students preferred exclusive ChatGPT use over the structured interface, citing habit and perceived lack of added value](../claims/students-preferred-chatgpt-over-structured-interface.md) [~W]
 
 ## Related Patterns
 - [AI Tutoring](../patterns/ai-tutoring.md): the AI leads the exchange and adapts to the learner. Here the learner writes the prompts and judges the AI's output against criteria.

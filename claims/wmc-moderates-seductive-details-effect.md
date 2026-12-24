@@ -9,6 +9,7 @@ generated:
   at: 2026-10-16
 evidence_strength: moderate
 newest_evidence: 2006
+source_checked: 2026-12-24
 sources:
   - id: sanchez-2006
     resource: "https://doi.org/10.3758/bf03193412"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3` · `i2`–`i3`
-> **Currency** · newest study 2006 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2006 · checked against its sources 2026-12-24 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i2` A significant WMC by illustration-condition interaction emerged for essay recall of causal factors (η2 = .09). [→ Sanchez 2006](#sanchez-2006)

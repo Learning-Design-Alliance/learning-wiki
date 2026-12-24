@@ -28,7 +28,7 @@ sources:
 # Competency-Based Assessment
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 81 claims (42 for, 38 mixed, 1 against) · 83 studies (19 causal, 18 design, 15 review, 14 associational, 10 theoretical, 4 quant-synthesis, 3 qualitative), `q1`–`q4` · 8 of 83 report an effect size · 73 claims rest on one study
+> **Evidence** · 85 claims (45 for, 39 mixed, 1 against) · 86 studies (22 causal, 18 design, 14 review, 14 associational, 10 theoretical, 5 quant-synthesis, 3 qualitative), `q1`–`q4` · 8 of 86 report an effect size · 77 claims rest on one study
 
 ## Conditional relationship
 
@@ -187,6 +187,10 @@ A score on a rubric, agreement between assessors, a threshold's defensibility, l
 - [Scores on a pork-based surgical simulation separated first-year residents from second- and third-year residents, but not second-year from third-year residents](../claims/pork-model-stratifies-competency-pgy-levels.md) [~W]
 - [Dental students given a structured rubric scored much higher on a crown preparation marked against that rubric than students evaluated conventionally](../claims/rubric-assessment-higher-crown-preparation-total-scores.md) [+W]
 - [In a grader that scores rubric dimensions first (REC-CBM), simulated corrections of those scores raised grade accuracy by 3 to 6 points, and wrong scores cut it by about 34 to 44 points](../claims/rec-cbm-intervention-faithfulness-asymmetry.md) [~W]
+- [Blinded GOALS assessment of videotaped cholecystectomies has moderate reliability (ICC(A,3) = 0.84 for consensus ratings)](../claims/goals-video-assessment-moderate-reliability.md) [+W]
+- [No reliable and valid summative toolbox covering all patient safety domains at all four Miller levels can yet be constructed, but many tools are useful for formative feedback](../claims/no-summative-toolbox-yet-formative-feedback-possible.md) [~W]
+- [Blinded dual-rater scoring shows near-perfect interobserver agreement (ICC 0.98 for total PS, 0.99 for GRS)](../claims/otoskills-high-interobserver-agreement.md) [+W]
+- [Blinded dual assessment of shoulder examination performance showed strong inter-rater agreement (κ = .839)](../claims/strong-inter-rater-reliability-blinded-shoulder-assessment.md) [+W]
 
 ## Related Principles
 - [Mastery Learning](mastery-learning.md) — the progression rule that learners advance on demonstrated mastery rather than schedule

@@ -5,6 +5,19 @@ a session changed across the wiki, why, and the numbers that justified it. `CLAU
 standing rules these entries produced; read the entry before changing one of them. New entries go
 at the top, under this paragraph.
 
+## 2026-12-24 · Unused claims placed by the wiki's own links, and general claims compared with their sources
+
+- **The graph predicts where a claim belongs; words alone do not do as well.** Every topic-page link of 2,500 claims was hidden. Text found the right page among its first three for 54% of them, text and links
+  together 73% (+17 points in a paired test, interval 15 to 18); a graph neural network added one more point and was left out. `scripts/graph_links.py` (`--test`, `--out`). This is a different question from search, where
+  three pre-registered tests found following links did not help.
+- **2,358 of the 32,560 claims no topic page used now have one.** The method found a likely page for about 14,000; the 5,884 resting on a q3 or q4 study were put to one model and what it accepted to a second, which kept 2,358 of
+  4,166 (`link_pages.py --orphan-claims --candidates`). The rest stay as they are: nearly every weaker one has already been judged for pruning and kept.
+- **The general claims heading study tables were compared with their sources** (`check_load_bearing.py`, 922 claims, 980 study entries not judged before): 737 pass, 138 have only an abstract that cannot settle them, 105 failed.
+  105 failures are waiting for a reader, listed in `eval/load-bearing/open-hubs-2026-12-24.ndjson`; **the judge has been wrong before, so nothing was changed on its word**.
+- **Topics with many claims and no page of their own** (clusters in the claim graph, for the maintainer): school absence (154 claims), student depression and anxiety as they relate to school (401), screen and sedentary
+  time (290), charter schools (172), admission tests (222), and how accurately AI models answer exam questions (644). No page was written.
+- **Long claim lists are folded shut on the site** (more than 20 bullets; `page_metadata._fold_long_lists`), so the guidance on a page is not lost between them. The pages themselves are unchanged.
+
 ## 2026-12-24 · Study tables for every design page, 114 study records, question pages, and a checking standard
 
 - **1,335 study tables, from 480.** 98% of claims rest on one study, so a designer reading one claim met one result. For each of the 306 principle and pattern pages an agent read every claim the page cites

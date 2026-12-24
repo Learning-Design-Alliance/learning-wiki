@@ -9,6 +9,7 @@ generated:
   at: 2026-12-02
 evidence_strength: moderate
 newest_evidence: 2020
+source_checked: 2026-12-24
 sources:
   - id: luna-p-2020
     title: Luna P 2020
@@ -22,7 +23,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2020 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Posttest ANCOVA confirmed significant improvements in favor of the SEM experimental group in social adjustment (µ2 = 0.064), prosocial behavior (µ2 = 0.078), and perceived social efficacy (µ2 = 0.072), each with a low effect size. [→ Luna P 2020](#luna-p-2020)

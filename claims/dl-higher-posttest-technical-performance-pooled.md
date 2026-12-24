@@ -9,6 +9,7 @@ generated:
   at: 2026-12-17
 evidence_strength: mixed
 newest_evidence: 2026
+source_checked: 2026-12-24
 sources:
   - id: castillo-flores-samy-2026
     resource: "https://doi.org/10.1007/s00464-026-13459-0"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · quant-synthesis `r2`–`r3` · `q3`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-24 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Across a pooled meta-analysis of 168 participants from six studies, dry lab training showed higher post-test technical performance than VR (SMD – 0.43; 95% CI – 0.74 to – 0.12). [→ Castillo-Flores Samy 2026](#castillo-flores-samy-2026)

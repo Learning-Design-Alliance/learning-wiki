@@ -23,7 +23,7 @@ sources:
 # Expanding Social Networks
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 43 claims (31 for, 11 mixed, 1 against) · 48 studies (17 qualitative, 9 causal, 9 associational, 4 review, 4 design, 3 quant-synthesis, 2 theoretical), `q1`–`q4` · 2 of 48 report an effect size · 37 claims rest on one study
+> **Evidence** · 44 claims (31 for, 11 mixed, 2 against) · 48 studies (17 qualitative, 9 causal, 9 associational, 4 review, 4 design, 3 quant-synthesis, 2 theoretical), `q1`–`q4` · 2 of 48 report an effect size · 38 claims rest on one study
 
 ## Conditional relationship
 
@@ -156,6 +156,7 @@ Ties formed, ties used, reduced isolation, persistence, and employment or settle
 - [The social network perspective rests on three assumptions: interdependence, relationships as resource exchanges, and structure enabling or constraining access to resources](../claims/social-network-perspective-three-assumptions.md) [+W]
 - [Buddies reported that the SBS scheme gave reassurance of not being alone and a friendly, non-intimidating learning environment](../claims/buddies-reported-reassurance-and-non-intimidating-environment.md) [+W]
 - [Six university students with physical disabilities in an adapted aquatic exercise class said their social ties formed mainly with their undergraduate assistants, whom they found easier to relate to than older helpers](../claims/ae-class-social-benefits-via-assistants.md) [+W]
+- [LC participation showed no significant effect on friendship tie strength or network structure among first-year STEM majors](../claims/lc-no-effect-tie-strength-density.md) [-W]
 
 ## Related Principles
 - [Communities of Practice](communities-of-practice.md) — networks deepen when they become recurring communities around shared work

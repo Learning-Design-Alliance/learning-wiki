@@ -32,7 +32,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1`–`r2` · `q2`
-> **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2015 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Students taught in the planetarium gained 17.4 percentage points from pre-quiz to the quiz soon after instruction, against 6.7 with the same visualizations on a flat classroom screen and 4.4 with no visualizations; at the later quiz, typically 6 weeks on, the gains were 20.9, 3.4 and 16.7 points. [→ Yu et al. 2015](#yu-et-al-2015)

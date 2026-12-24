@@ -9,6 +9,7 @@ generated:
   at: 2026-12-12
 evidence_strength: weak
 newest_evidence: 2025
+source_checked: 2026-12-24
 sources:
   - id: merino-c-2025
     title: Merino C 2025
@@ -28,7 +29,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 review `r2` · `q2`
-> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-24 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Effective CPD programs are tailored to the specific needs of participating teachers. [→ Merino C 2025](#merino-c-2025)

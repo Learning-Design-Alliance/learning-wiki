@@ -9,6 +9,7 @@ generated:
   at: 2026-10-31
 evidence_strength: moderate
 newest_evidence: 2018
+source_checked: 2026-12-24
 sources:
   - id: özgür-ulubey-2018
     resource: "https://doi.org/10.11114/jets.v6i4.2968"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r3` · `q4` · `i3` large
-> **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2018 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q4 i3` Across 63 experimental studies analyzed with a random effects model, the mean effect size of the creative drama method on students' skills was 1.177, a large effect favoring the experimental groups, but the studies differed widely (I² = 92.55%) and the high school studies averaged only 0.122, which was not significant. [→ Özgür Ulubey 2018](#ozgur-ulubey-2018)

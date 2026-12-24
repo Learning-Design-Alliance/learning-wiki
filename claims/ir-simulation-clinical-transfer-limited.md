@@ -9,6 +9,7 @@ generated:
   at: 2026-12-17
 evidence_strength: weak
 newest_evidence: 2026
+source_checked: 2026-12-24
 sources:
   - id: deshwal-abhinav-2026
     resource: "https://doi.org/10.1007/s00270-026-04592-3"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · review `r3` · `q2`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-24 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Simulation-trained residents outperformed apprenticeship-trained residents on 8 of 9 subskills placing a real PICC and achieved first-attempt cannulation in 16 of 16 versus 12 of 16 controls. [→ Deshwal Abhinav 2026](#deshwal-abhinav-2026)

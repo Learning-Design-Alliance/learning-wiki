@@ -14,7 +14,7 @@ grain_size: unit
 # Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 45 claims (31 for, 14 mixed) · 29 studies (15 causal, 8 review, 3 design, 2 quant-synthesis, 1 associational), `q1`–`q4` · 8 of 29 report an effect size · 45 claims rest on one study
+> **Evidence** · 54 claims (35 for, 18 mixed, 1 against) · 33 studies (19 causal, 8 review, 3 design, 2 quant-synthesis, 1 associational), `q1`–`q3` · 8 of 33 report an effect size · 54 claims rest on one study
 
 ## Description and scope
 
@@ -128,6 +128,15 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 ## Claims
 
 - [All 19 studies in a systematic review reported better assessed performance among medical students after simulation training, with no pooled effect estimated](../claims/sbme-improves-knowledge-performance-undergraduates.md) [+W]
+- [Clinical competence distribution on the IPPI overall-ability item favours the skills laboratory group](../claims/competence-distribution-favors-skills-lab-group.md) [+W]
+- [Simulated newborn bag-and-mask ventilation skills were maintained 3 to 4 months after training only in the full intervention group](../claims/hbb-osce-skills-maintained-only-full-group.md) [~W]
+- [Patient-rated procedural performance and communication do not differ between skills laboratory and bedside teaching groups](../claims/patient-ratings-no-group-difference-iv-cannulation.md) [~W]
+- [Even after good first trainings, a small proportion of general practice trainees still felt uncomfortable performing infiltrations, suggesting refresher courses or extra-guided training on patients may be necessary](../claims/post-training-discomfort-refresher-courses-needed.md) [+W]
+- [The training program showed no statistically significant impact on clinical-setting outcomes: first attempt success, procedural time, IV team calls, or PIVC inventory](../claims/no-significant-clinical-setting-impact.md) [-W]
+- [Learners taught with Peyton’s approach need considerably less time to perform procedures at post-acquisition testing](../claims/peyton-four-step-less-performance-time.md) [+W]
+- [After retention intervals, Peyton-trained learners perform procedures considerably faster, though the estimate is very imprecise](../claims/peyton-four-step-retention-time-shorter.md) [+W]
+- [UC performance on real patients shows no significant difference between testing one week and six weeks after simulation training](../claims/uc-skills-retained-six-weeks-after-simulation.md) [~W]
+- [Watching a five-minute instructional video immediately before the first clinical UC performance does not significantly improve performance compared with no preparation](../claims/pre-performance-video-no-significant-gain-uc.md) [~W]
 
 ## Related Patterns
 - [Cognitive Apprenticeship](../patterns/cognitive-apprenticeship.md): also moves from expert modelling to coached practice to independence, but is organised around making expert thinking visible and fading support across tasks. This pattern is organised around a gated, checklist-scored sequence for one procedure.

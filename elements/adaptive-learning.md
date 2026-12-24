@@ -18,7 +18,7 @@ sources:
 # Adaptive Learning
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 44 claims (28 for, 13 mixed, 3 against) · 43 studies (17 causal, 10 review, 5 quant-synthesis, 4 design, 3 associational, 3 qualitative, 1 theoretical), `q1`–`q4` · 7 of 43 report an effect size · 43 claims rest on one study
+> **Evidence** · 48 claims (31 for, 14 mixed, 3 against) · 45 studies (17 causal, 12 review, 5 quant-synthesis, 4 design, 3 associational, 3 qualitative, 1 theoretical), `q1`–`q4` · 7 of 45 report an effect size · 47 claims rest on one study
 
 ## Description
 Adaptive learning tailors content, pacing, support, or task sequence in response to evidence about a learner's current performance, needs, or prior knowledge.
@@ -96,6 +96,10 @@ Adaptive learning tailors content, pacing, support, or task sequence in response
 - [GAI-driven personalized teaching paths raise basic animation knowledge test scores relative to traditional uniform teaching](../claims/gai-paths-basic-knowledge-test-gain.md) [+M] — attached 2026-12-11 from Xu Yao et al. (2025), which proposed "GAI-powered interactive learning platform for animation teaching"; tests this page's relationship.
 - [Children with learning disabilities using an AI-based adaptive grammar tool achieved significantly higher post-test grammar accuracy than a paper-based control group, with a large effect size](../claims/ai-grammar-tool-posttest-accuracy-ld.md) [+W] — attached 2026-12-12 from Katsarou et al. (2025), which proposed "AI-based Greek grammar assessment tool with NLP, adaptive learning algorithms, and Bayesian Knowledge Tracing".
 - [Among practice nurses with more than average smoking cessation counseling experience, access to a computer-tailored e-learning program resulted in significantly higher overall guideline adherence than no access](../claims/ct-elearning-improves-adherence-experienced-pns.md) [+W] — attached 2026-12-13 from de Ruijter D et al. (2018), which proposed "Computer-tailored e-learning program for practice nurses' smoking cessation guideline adherence".
+- [Personalized adaptive learning improved academic performance in 41 of 69 included studies (59%), while 28 studies (41%) reported no impact on academic performance](../claims/adaptive-learning-improved-academic-performance-41-of-69-studies.md) [+M]
+- [Personalized adaptive learning faces limitations including programming and content-preparation challenges, restricted student control, and the need for high learner self-regulation](../claims/adaptive-learning-limitations-control-self-regulation.md) [~W]
+- [Adaptive learning paths significantly outperformed other strategies in accommodating diverse learner needs and preferences](../claims/adaptive-paths-outperform-diverse-needs-liu.md) [+W]
+- [Pre-knowledge quizzes were the most prevalent indicator for activating adaptive learning pathways (n = 40, 58%), followed by learning analytics (n = 15, 22%)](../claims/pre-knowledge-quizzes-most-prevalent-adaptive-indicator.md) [+W]
 
 ## The evidence by question
 - *Does adaptive instruction raise achievement over non-individualised instruction or the same content in a fixed sequence?* [Intelligent tutoring systems improve achievement over non-individualised instruction](../claims/adaptive-learning-improves-outcomes.md) [+S]

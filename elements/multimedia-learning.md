@@ -13,7 +13,7 @@ generated:
 # Multimedia Learning
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 84 claims (55 for, 28 mixed, 1 against) · 86 studies (56 causal, 8 review, 7 quant-synthesis, 6 associational, 5 design, 3 qualitative, 1 theoretical), `q1`–`q4` · 24 of 86 report an effect size · 72 claims rest on one study
+> **Evidence** · 89 claims (58 for, 30 mixed, 1 against) · 90 studies (59 causal, 9 review, 7 quant-synthesis, 6 associational, 5 design, 3 qualitative, 1 theoretical), `q1`–`q4` · 24 of 90 report an effect size · 77 claims rest on one study
 
 ## Description
 Multimedia learning is the element in which learners engage with coordinated combinations of words, visuals, audio, animation, or interactive media. It is useful when multiple representations clarify structure, process, or relationship more effectively than a single mode alone.
@@ -120,6 +120,11 @@ Multimedia learning is the element in which learners engage with coordinated com
 - [In a very small trial, people with visual impairments who explored a space in a touch-and-sound virtual environment first did better on most real-space orientation tasks than those with only their mobility course, but no statistical test was reported](../claims/blindaid-experimental-more-successful-orientation-tasks.md) [~W]
 - [In a classroom-randomised trial moved online by school closures, no reliable difference in science knowledge was detected between second graders using the Hero Elementary multimedia program and those with usual science activities (effect size 0.15, p = .176)](../claims/hero-elementary-virtual-pivot-nonsignificant-achievement-effect.md) [~W]
 - [Seventh-grade pupils taught chemistry topics with a virtual laboratory scored higher on test tasks with visual elements than pupils taught without it, on four of five tasks](../claims/virtual-laboratory-improves-visualization-task-performance.md) [~W]
+- [Interactive 3D stereoscopic video produced higher post-test scores on anatomical relationships and clinical reasoning than 2D video (Bernard et al.)](../claims/bernard-3d-stereoscopy-relationships-reasoning.md) [+W]
+- [Students using interactive 3D history content showed higher engagement than students using text-based materials](../claims/interactive-3d-higher-learner-engagement.md) [+W]
+- [Students using interactive 3D history content reported stronger motivation for further cultural exploration than students using text-based materials](../claims/interactive-3d-stronger-motivation-cultural-exploration.md) [+W]
+- [An immersive VR module showed no significant effect on Grade 10 students' knowledge of the cell compared with a paper activity on cell components](../claims/vr-no-effect-cell-item-ceiling.md) [~W]
+- [The 360° VR video group showed a higher Milestone level for real-patient H&P performance than the 2D video group, but the difference did not reach statistical significance in this pilot RCT](../claims/vr-video-higher-milestone-level-not-significant.md) [~W]
 
 ## The evidence by question
 

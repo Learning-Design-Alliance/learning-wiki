@@ -15,7 +15,7 @@ grain_size: lesson, unit
 # Concept Attainment
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 14 claims (10 for, 4 mixed) · 28 studies (17 causal, 8 quant-synthesis, 2 review, 1 theoretical), `q1`–`q4` · 13 of 28 report an effect size · 7 claims rest on one study
+> **Evidence** · 15 claims (11 for, 4 mixed) · 28 studies (17 causal, 8 quant-synthesis, 2 review, 1 theoretical), `q1`–`q4` · 13 of 28 report an effect size · 8 claims rest on one study
 
 ## Description and scope
 
@@ -131,6 +131,7 @@ This pattern is scoped to inducing one concept with identifiable attributes from
 ## Claims
 
 - [Students taught with concept attainment model report higher liking of instruction than traditional-method students](../claims/cam-higher-student-liking.md) [+W]
+- [Classified examples are more often correct than generated examples during learning, but feedback does not improve classification](../claims/classification-correctness-feedback-null.md) [+W]
 
 ## Related Patterns
 - [Direct Instruction](direct-instruction.md) — the definition-first alternative; concept attainment trades efficiency for deeper attribute discrimination, and the two can be sequenced (attain, then consolidate explicitly)

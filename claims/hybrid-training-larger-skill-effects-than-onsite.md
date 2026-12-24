@@ -9,6 +9,7 @@ generated:
   at: 2026-10-31
 evidence_strength: moderate
 newest_evidence: 2025
+source_checked: 2026-12-24
 sources:
   - id: pumsopa-2025
     resource: "https://doi.org/10.1111/ijn.70090"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r3` · `q3`
-> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` The hybrid subgroup had a larger effect size on nurses' skills (SMD = 0.90) than the onsite subgroup (SMD = 0.44), each measured against control groups in different trials. [→ Pumsopa 2025](#pumsopa-2025)

@@ -9,6 +9,7 @@ generated:
   at: 2026-12-02
 evidence_strength: weak
 newest_evidence: 2025
+source_checked: 2026-12-24
 sources:
   - id: brandmo-c-and-gamlem-sm-2025
     resource: "https://doi.org/10.3389/feduc.2025.1572950"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r3` · `q2`
-> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` In a cluster-randomized experiment with lower-secondary girls in math and science, intrinsic motivation increased among students receiving comments only; grades-and-comments raised motivation and mastery-goal preferences but tended to decrease self-efficacy; grades only produced less favorable motivational outcomes than comments. [→ Brandmo C and Gamlem SM 2025](#brandmo-c-and-gamlem-sm-2025)

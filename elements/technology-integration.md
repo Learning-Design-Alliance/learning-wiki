@@ -13,7 +13,7 @@ generated:
 # Technology Integration
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 214 claims (112 for, 85 mixed, 17 against) · 181 studies (57 causal, 28 review, 27 associational, 25 qualitative, 23 quant-synthesis, 16 design, 5 theoretical), `q1`–`q4` · 37 of 181 report an effect size · 210 claims rest on one study
+> **Evidence** · 236 claims (127 for, 91 mixed, 18 against) · 197 studies (60 causal, 35 review, 29 quant-synthesis, 27 associational, 25 qualitative, 16 design, 5 theoretical), `q1`–`q4` · 43 of 197 report an effect size · 230 claims rest on one study
 
 ## Description
 Technology integration is the element in which digital tools are used in direct service of learning goals, feedback, access, or collaboration.
@@ -239,6 +239,28 @@ Technology integration is the element in which digital tools are used in direct 
 - [Geometry teachers' conjecturing and proving scores rose slightly over a one-week summer institute, and no reliable difference in gain was detected between training with dynamic geometry software and training without technology](../claims/dg-pd-improves-teacher-conjecturing-proving-knowledge.md) [-W]
 - [No reliable difference in overall essay scores was detected between ESL students taught writing online and those taught the same lessons in class, and both groups improved](../claims/online-lms-writing-instruction-equivalent-gains.md) [~W]
 - [Across 133 studies, mostly in higher education and with ChatGPT, learners who use a language model score higher on knowledge and skill outcomes than those who do not (g = 0.75), with widely varying results](../claims/qualification-moderators-role-duration.md) [+W]
+- [The paper version of ABRA had a larger estimated reading effect than the computer version, but no reliable difference between the two was detected](../claims/abra-non-ict-larger-effect-than-ict.md) [~W]
+- [AI applications in science and chemistry education most frequently affect learning-process outcomes, reported in 9 of 18 studies](../claims/ai-applications-mostly-affect-learning-process-outcomes.md) [+W]
+- [AI assistance closes about three-quarters of the baseline education-based task-performance gap, though a 0.139 SD gap remains among treated participants](../claims/ai-closes-three-quarters-of-education-task-gap.md) [+W]
+- [Educational apps produce a positive mean effect of about +0.31 standard deviations on preschool to Grade 3 children's literacy and math achievement](../claims/educational-apps-mean-effect-0-31-preschool-grade3.md) [+W]
+- [AI-assisted ChatGPT learning outperformed traditional instruction on CSL academic writing post-test scores](../claims/ai-assisted-learning-posttest-writing-advantage-csl.md) [+W]
+- [AWE feedback has a medium positive overall effect on students' writing performance (g = 0.55)](../claims/awe-feedback-medium-overall-effect-writing.md) [+W]
+- [AI-assisted training is associated with better clinical and operational skill assessment, with a large pooled effect that is stable under leave-one-out analysis and small-sample adjustment](../claims/ai-training-improves-clinical-skill-assessment.md) [+W]
+- [Geogebra-assisted instruction improves conceptual knowledge of applications of derivative compared to traditional instruction](../claims/geogebra-improves-conceptual-knowledge-applications-derivative.md) [+W]
+- [Specific CAI learning materials and activities — case scenarios, explanatory images, self-assessment with automated feedback, and chat rooms — are associated with better ECG competence than face-to-face teaching](../claims/cai-materials-activities-subanalyses.md) [+W]
+- [Most reviewed studies found immersive technology useful for teaching hand hygiene, though a substantial minority did not establish usefulness](../claims/immersive-tech-usefulness-hand-hygiene.md) [+W]
+- [Eight quasi-experimental studies give a large pooled difference in science performance favoring chatbot-assisted over traditional instruction (Hedges' g = 2.41), with very high heterogeneity and signs of publication bias](../claims/chatbot-integration-large-pooled-effect-science-performance.md) [+M]
+- [AI-equipped writing instruction improves cognitive engagement relative to non-equipped instruction at post-intervention](../claims/grammarly-ai-improves-cognitive-engagement.md) [+W]
+- [Educational robotics has a moderate-to-large effect on students' STEM learning performance](../claims/educational-robotics-effect-learning-performance.md) [~W]
+- [Teacher-led robot curriculum with teacher education improves pupils' prediction scores relative to control](../claims/teacher-education-robot-curriculum-improves-prediction.md) [+W]
+- [Reviews propose abundant strategies for developing digital literacy and supporting technology integration but provide no evidence of their actual impact](../claims/digitalization-strategies-lack-impact-evidence.md) [~W]
+- [Offline digital education may improve medical students' postintervention skills more than traditional learning (pooled SMD 1.05, low-quality evidence)](../claims/offline-digital-education-skills-improvement.md) [+W]
+- [ITS use has a significant positive effect on U.S. K-12 students' learning outcomes (g=0.271)](../claims/its-positive-effect-us-k12-achievement.md) [+W]
+- [TPACK integration enhances mathematics teachers' instructional planning and positively impacts student outcomes through interactive, technology-enhanced learning environments](../claims/tpack-integration-enhances-planning-student-outcomes.md) [+M]
+- [Students taught through traditional lecture-based instruction achieved significantly higher post-test achievement than students taught with an AI assistant](../claims/traditional-lectures-outperform-ai-assistants-achievement-test.md) [-W]
+- [Computer assisted and traditional project-based instruction did not differ significantly on seventh-grade computer course achievement](../claims/no-ca-pbi-computer-achievement-difference.md) [~W]
+- [GAI-based teaching and traditional teaching produce comparable knowledge acquisition scores in medical students](../claims/gai-traditional-comparable-knowledge-acquisition.md) [~W]
+- [Teacher training, with special emphasis on initial training, stands out as the determining variable to strengthen for classroom integration of digital technologies](../claims/teacher-training-determining-factor-dt-integration.md) [~M]
 
 ## The evidence by question
 - *Does building AI tools into instruction raise achievement over teaching the same content without them, and in which settings?* [AI-supported instruction has a moderate positive effect on student achievement in STEM education (g = 0.670 under a random effects model)](../claims/ai-instruction-stem-moderate-positive-effect.md) [+M]

@@ -9,6 +9,7 @@ generated:
   at: 2026-12-02
 evidence_strength: mixed
 newest_evidence: 2019
+source_checked: 2026-12-24
 sources:
   - id: moreira-bft-2019
     title: Moreira BFT 2019
@@ -28,7 +29,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 review `r2`–`r3` · `q2`
-> **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2019 · checked against its sources 2026-12-24 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Most reviewed studies compared retrieval practice only to repeated study or no-activity; the studies using alternative control conditions were less conclusive, and a subset found no advantage for tests. [→ Moreira BFT 2019](#moreira-bft-2019)

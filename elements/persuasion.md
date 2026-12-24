@@ -13,7 +13,7 @@ generated:
 # Persuasion
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 4 claims (3 for, 1 mixed) · 6 studies (3 causal, 3 review), `q2`–`q3` · 0 of 6 report an effect size · 2 claims rest on one study
+> **Evidence** · 5 claims (3 for, 2 mixed) · 6 studies (3 causal, 3 review), `q2`–`q3` · 0 of 6 report an effect size · 3 claims rest on one study
 
 ## Description
 Persuasion tasks ask learners to construct and deliver arguments designed to change an audience's beliefs or actions, using logic, evidence, and rhetorical technique. Unlike [Argumentation](argumentation.md), which emphasizes reasoned justification, persuasion foregrounds audience awareness — tailoring claims, credibility, and emotional appeal to the listeners being addressed.
@@ -56,6 +56,7 @@ Persuasion tasks integrate knowledge by requiring learners to select, organize, 
 <!-- Claims bearing on this element, each a link to a claim page followed by its evidence tag, e.g. [+M] -->
 - [An argument's named authoritative author increased mathematicians' persuasiveness ratings, but the authority effect vanished for deductive proofs](../claims/author-reputation-persuasiveness-rating.md) [~W]
 - [An introduction arousing suspicion of the communicator's motives leads the identical communication to be judged more one-sided](../claims/suspicion-introduction-judged-more-one-sided.md) [+W]
+- [Suspicion and conclusion-drawing combine interactively: the unbiased communicator who draws the conclusion is most effective and the suspicious one who does not is least effective](../claims/suspicion-conclusion-drawing-interaction.md) [~W]
 
 ## Related Elements
 - [Argumentation](argumentation.md) — the reasoning backbone; persuasion without argumentation is mere assertion

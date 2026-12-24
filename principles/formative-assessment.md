@@ -44,7 +44,7 @@ sources:
 # Formative Assessment
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 97 claims (65 for, 32 mixed) · 105 studies (48 causal, 17 quant-synthesis, 16 review, 8 design, 7 associational, 7 theoretical, 2 qualitative), `q1`–`q4` · 33 of 105 report an effect size · 78 claims rest on one study
+> **Evidence** · 102 claims (66 for, 35 mixed, 1 against) · 106 studies (48 causal, 18 quant-synthesis, 16 review, 8 design, 7 associational, 7 theoretical, 2 qualitative), `q1`–`q4` · 33 of 106 report an effect size · 83 claims rest on one study
 
 ## Description
 
@@ -329,6 +329,11 @@ The article recommends that pronunciation-focused audio discussions be embedded 
 - [Kindergartners in schools given formative assessment tasks, rubrics and weekly teacher team meetings scored 0.20 standard deviations higher in mathematics than kindergartners in control schools](../claims/mfas-kindergarten-student-effect-020.md) [+W]
 - [University design students earned slightly higher project and course grades in a semester with repeated formative peer evaluation of teamwork than in an earlier semester where peer evaluation was mainly summative](../claims/formative-peer-evaluation-improves-performance.md) [+W]
 - [First graders in schools given formative assessment tasks, rubrics and weekly teacher team meetings scored 0.24 standard deviations higher in mathematics than first graders in control schools](../claims/mfas-grade1-student-effect-024.md) [~W]
+- [Integrating structured formative assessment into peer-assisted learning produced significant group × time interactions favoring the intervention group on all primary outcomes](../claims/pal-fa-group-time-interactions-all-outcomes.md) [+W]
+- [Student satisfaction with EVS versus traditional lectures depends on the lecturer: EVS ranked higher for one lecturer's topic and traditional higher for the other's](../claims/evs-satisfaction-depends-on-lecturer.md) [~W]
+- [The quiz-performance association is stronger in psychology classes (d = .47) and when quiz performance contributed to class grades (d = .51)](../claims/quiz-effect-stronger-psychology-and-graded-quizzes.md) [~W]
+- [The presence or absence of formative assessment and feedback, and whether it was used to modify in-class experiences, showed no effects on learning in flipped learning implementations](../claims/formative-assessment-feedback-no-effect-flipped.md) [-W]
+- [Extrinsic motivation increased at the entrance of secondary education among all students, unaffected by the formative assessment intervention](../claims/extrinsic-motivation-increase-after-secondary-transition.md) [~W]
 
 ## Examples
 

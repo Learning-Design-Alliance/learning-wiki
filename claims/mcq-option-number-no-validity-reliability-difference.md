@@ -9,6 +9,7 @@ generated:
   at: 2026-11-09
 evidence_strength: moderate
 newest_evidence: 2016
+source_checked: 2026-12-24
 sources:
   - id: vegada-bhavisha-2016
     resource: "https://doi.org/10.4103/0253-7613.190757"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
-> **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2016 · checked against its sources 2026-12-24 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Correlation coefficients for concurrent validity were not significantly different between the three formats, and Cronbach's alpha coefficients (0.61, 0.67, 0.75) showed no statistically significant difference. [→ Vegada Bhavisha 2016](#vegada-bhavisha-2016)

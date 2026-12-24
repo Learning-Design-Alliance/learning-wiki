@@ -9,6 +9,7 @@ generated:
   at: 2026-12-13
 evidence_strength: mixed
 newest_evidence: 2011
+source_checked: 2026-12-24
 sources:
   - id: powell-2011
     resource: "https://doi.org/10.1111/j.1540-5826.2011.00329.x"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · review `r2` · `q3` · `i2` medium
-> **Currency** · newest study 2011 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2011 · checked against its sources 2026-12-24 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i2` Third-grade students in schema-based instruction outperformed general-strategy students on an experimenter-designed word-problem measure (ES = 0.52) and at six-week delayed posttest (ES = 0.69). [→ Powell 2011](#powell-2011)

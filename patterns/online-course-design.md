@@ -15,7 +15,7 @@ grain_size: course
 # Online Course Design (Community of Inquiry)
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 66 claims (34 for, 31 mixed, 1 against) · 62 studies (20 causal, 18 associational, 8 quant-synthesis, 6 qualitative, 5 design, 3 review, 2 theoretical), `q1`–`q4` · 23 of 62 report an effect size · 57 claims rest on one study
+> **Evidence** · 69 claims (35 for, 32 mixed, 2 against) · 65 studies (22 causal, 18 associational, 9 quant-synthesis, 6 qualitative, 5 design, 3 review, 2 theoretical), `q1`–`q4` · 24 of 65 report an effect size · 60 claims rest on one study
 
 ## Description and scope
 
@@ -187,6 +187,9 @@ This pattern is scoped to the shape of a mostly online course across a term. How
 - [The variety of learning activities offered each week, along with the engagement and clinical relevance of these, was the strongest theme raised by students in open-ended survey responses.](../claims/variety-of-learning-activities-strongest-student-theme.md) [+W]
 - [Nursing interns taught by web-based learning with peer-facilitated discussion reported safer sharps and glove behaviors than a lecture cohort, with one exception among associate-degree students](../claims/web-peer-discussion-behavior-subgroup-differences.md) [~W]
 - [Both bachelor-degree and associate-degree nursing interns taught by web-based learning with peer-facilitated discussion scored higher on a biological-exposure knowledge test than a lecture cohort](../claims/web-peer-discussion-knowledge-gains-across-education-levels.md) [+W]
+- [Cognitive presence (r = .586) and teaching presence (r = .510) correlate strongly with satisfaction, and social presence moderately (r = .447), with no significant differences among the three](../claims/presences-correlations-satisfaction.md) [+W]
+- [Experimental-group students reported a high level of social presence, with feeling respected and valued by the Web learning community scoring highest and perceived group-project quality benefit scoring lowest](../claims/vba-high-social-presence-scores.md) [~W]
+- [Student–teacher interaction does not significantly predict learning satisfaction in online education](../claims/st-not-significant-predictor-satisfaction.md) [-W]
 
 ## Related Patterns
 - [Blended Learning](blended-learning.md) — divides a course between online and in-person time; this pattern shapes the online course itself

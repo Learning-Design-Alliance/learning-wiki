@@ -42,7 +42,7 @@ sources:
 # Prompted Self-Explanation
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 85 claims (48 for, 30 mixed, 7 against) · 55 studies (38 causal, 9 review, 3 theoretical, 2 quant-synthesis, 2 associational, 1 design), `q1`–`q4` · 23 of 55 report an effect size · 78 claims rest on one study
+> **Evidence** · 90 claims (50 for, 31 mixed, 9 against) · 57 studies (39 causal, 10 review, 3 theoretical, 2 quant-synthesis, 2 associational, 1 design), `q1`–`q4` · 23 of 57 report an effect size · 83 claims rest on one study
 
 ## Conditional relationship
 
@@ -117,6 +117,14 @@ These probes can shift confidence among explanations; a single response does not
 - [Prompt form](../claims/assisting-self-explanation-prompt-effect.md) [+M]: the assisting-prompt evidence is one study ([Berthold et al. 2009](https://doi.org/10.1007/s11251-008-9051-z)), with probability learning from multiple representations; carrying it to other domains is a transported implication.
 - [Tutor experiments](../claims/self-explanation-cognitive-tutor-experiment1-gains.md) [+M]: in two geometry Cognitive Tutor experiments, students who named the theorem behind each step gained more than students who only solved problems ([Aleven & Koedinger 2002](https://doi.org/10.1207/s15516709cog2602_1)). With tutor time held equal, the advantage was marginal and concentrated on reason and missing-information items ([time-controlled experiment](../claims/self-explanation-cognitive-tutor-experiment2-time-controlled.md) [~W]). The tutor logs showed [no faster learning rate](../claims/self-explanation-no-faster-learning-rate.md) [~M] over the first 237 steps, and the explaining group's errors leaned toward [omission rather than commission](../claims/explanation-condition-error-type-pattern.md) [~W]; its edge on hard-to-guess answer items [did not reach significance](../claims/guessability-post-test-null-difference.md) [~W].
 - Grain: most single-study claims here rest on one experiment each, and many lack a printed effect size on the claim page (`i?`). Do not rank them by the label next to the link.
+
+## Claims
+
+- [Both peer instruction and self-explanation significantly improve post-test comprehension scores relative to pre-test](../claims/pi-and-se-improve-comprehension-prepost.md) [+W]
+- [Both PI and SE improve transfer performance versus no intervention, with no significant difference between them](../claims/pi-se-transfer-versus-control.md) [+W]
+- [Across all post-test open-ended transfer explanations combined, the open-ended condition shows a marginally significant advantage over control (β=+7.3%, p=.057, d=0.38).](../claims/combined-open-ended-transfer-explanation-marginal-advantage.md) [~W]
+- [No condition differences at posttest on problem-solving skills practiced in the tutor](../claims/no-condition-differences-practiced-skills-posttest.md) [-W]
+- [Peer instruction improves student scores and comprehension compared with traditional lecture and with self-explanation](../claims/peer-instruction-improves-scores-comprehension.md) [-W]
 
 ## Related Principles
 

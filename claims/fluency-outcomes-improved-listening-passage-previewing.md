@@ -9,6 +9,7 @@ generated:
   at: 2026-12-13
 evidence_strength: moderate
 newest_evidence: 2008
+source_checked: 2026-12-24
 sources:
   - id: wexler-et-al-2008
     resource: "https://doi.org/10.1007/s11145-007-9085-7"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r2` · `q3`
-> **Currency** · newest study 2008 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2008 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Fluency outcomes were consistently improved following interventions that included listening passage previewing such as listening to an audiotape or adult model of good reading before attempting to read a passage. [→ Wexler et al. 2008](#wexler-et-al-2008)

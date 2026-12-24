@@ -13,7 +13,7 @@ generated:
 # Practice
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 57 claims (34 for, 19 mixed, 4 against) · 93 studies (51 causal, 16 quant-synthesis, 15 review, 5 theoretical, 3 associational, 2 design, 1 qualitative), `q1`–`q4` · 25 of 93 report an effect size · 34 claims rest on one study
+> **Evidence** · 58 claims (35 for, 19 mixed, 4 against) · 93 studies (51 causal, 16 quant-synthesis, 15 review, 5 theoretical, 3 associational, 2 design, 1 qualitative), `q1`–`q4` · 26 of 93 report an effect size · 35 claims rest on one study
 
 ## Description
 Practice asks learners to actively apply new knowledge or skills through structured activities rather than passively receiving information. It converts exposure into fluency and retention by requiring learners to generate responses, solve problems, or perform procedures under conditions that gradually approximate the target performance.
@@ -111,6 +111,7 @@ Practice is one of the most consistently supported instructional elements: activ
 - [One session of mental rotation practice raised 6- to 8-year-olds' scores on the practised kind of rotation task, but no reliable difference was detected on a broader spatial relations test](../claims/no-transfer-spatial-relations-pma.md) [~W]
 - [First-graders weak at patterns who practiced complex patterns to mastery from November to April scored higher on taught and new kinds of pattern problems than classmates given equal time in reading, mathematics or social studies](../claims/patterning-instruction-beats-controls-on-patterning-tests.md) [+W]
 - [Undergraduates who practised Reversi with ordinary discs improved on practised and similar problems with or without move hints, but no reliable gain was detected when the discs were replaced by hard-to-read L shapes](../claims/two-types-of-germane-load-related-to-intrinsic-load.md) [~W]
+- [After one session of mental rotation practice, 6- to 8-year-olds outscored children who did crossword puzzles on missing-term problems such as 4 + __ = 11, with no reliable difference on number facts or multi-digit calculation](../claims/spatial-training-missing-term-problems.md) [+W]
 
 ## Design Decisions
 <!-- Decision section (2026-09-30 pilot): drafted from the linked claim pages only; every choice

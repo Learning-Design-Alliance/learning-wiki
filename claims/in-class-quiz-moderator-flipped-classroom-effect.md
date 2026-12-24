@@ -9,6 +9,7 @@ generated:
   at: 2026-11-01
 evidence_strength: moderate
 newest_evidence: 2018
+source_checked: 2026-12-24
 sources:
   - id: hew-khe-foon-lo-chung-kwan-2018
     resource: "https://doi.org/10.1186/s12909-018-1144-z"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r3` · `q4`
-> **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2018 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q4 i?` The pooled effect size was significantly higher in studies where instructors quizzed students on pre-class video content at the start of class (SMD 0.56) than in studies without such quizzes (SMD 0.26; Q = 5.34, df = 1, p = 0.02). [→ HEW Khe Foon; LO Chung Kwan 2018](#hew-khe-foon-lo-chung-kwan-2018)

@@ -9,6 +9,7 @@ generated:
   at: 2026-12-13
 evidence_strength: moderate
 newest_evidence: 2013
+source_checked: 2026-12-24
 sources:
   - id: hoff-2013
     resource: "https://doi.org/10.1037/a0027238"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · review `r2`–`r3` · `q2`
-> **Currency** · newest study 2013 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2013 · checked against its sources 2026-12-24 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Preschool bilingual children show lower vocabulary and grammatical skill in each language than monolinguals, even when matched for SES. [→ Hoff 2013](#hoff-2013)

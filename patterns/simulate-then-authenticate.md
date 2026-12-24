@@ -14,7 +14,7 @@ grain_size: course
 # Simulate-Then-Authenticate
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 34 claims (19 for, 15 mixed) · 27 studies (15 causal, 6 design, 3 review, 2 qualitative, 1 quant-synthesis), `q1`–`q3` · 6 of 27 report an effect size · 31 claims rest on one study
+> **Evidence** · 35 claims (19 for, 16 mixed) · 28 studies (15 causal, 6 design, 4 review, 2 qualitative, 1 quant-synthesis), `q1`–`q3` · 6 of 28 report an effect size · 32 claims rest on one study
 
 ## Description and scope
 
@@ -123,6 +123,7 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 ## Claims
 
 - [Seventh graders who used a water-analogy simulation and then real circuit kits scored higher on a simple electricity test than those who used only the simulation or only the kits](../claims/combined-simulation-laboratory-beats-either-alone-electricity.md) [+W]
+- [Simulator training before real patients speeds bronchoscopy skill acquisition versus traditional training](../claims/simulator-training-transfers-to-real-patients.md) [~W]
 
 ## Related Patterns
 - [Experiential Learning Cycle](../patterns/experiential-learning-cycle.md): the general experience-reflect-conceptualise-test loop; this pattern fixes a medium order (simulation then real) and ends with an explicit comparison of the two data sets.

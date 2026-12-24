@@ -9,6 +9,7 @@ generated:
   at: 2026-12-23
 evidence_strength: moderate
 newest_evidence: 2026
+source_checked: 2026-12-24
 sources:
   - id: daojun-zhang-2026
     resource: "https://doi.org/10.1186/s12909-026-10705-w"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r3` · `q4` · `i3` large
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q4 i3` Across 13 randomized controlled trial datasets, VR training significantly improved procedural/technical performance versus traditional methods (SMD = 0.90, 95% CI 0.43 to 1.37), with considerable heterogeneity (I² = 80%). [→ Daojun Zhang 2026](#daojun-zhang-2026)

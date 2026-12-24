@@ -14,7 +14,7 @@ grain_size: course
 # Integrated Spiral Curriculum
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 31 claims (11 for, 12 mixed, 8 against) · 29 studies (8 causal, 7 associational, 7 design, 5 qualitative, 2 review), `q1`–`q3` · 3 of 29 report an effect size · 31 claims rest on one study
+> **Evidence** · 34 claims (12 for, 12 mixed, 10 against) · 31 studies (9 causal, 8 associational, 7 design, 5 qualitative, 2 review), `q1`–`q3` · 3 of 31 report an effect size · 34 claims rest on one study
 
 ## Description and scope
 
@@ -116,6 +116,12 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Thematic analysis of program director comments yields four themes, with many directors identifying formal goals of care teaching as a curricular gap](../claims/gcc-teaching-themes-program-director-survey.md) [~M]
 - [First-year students exposed to a new curriculum outperformed old-curriculum counterparts in basic sciences on pooled pretested Progress Test items](../claims/new-curriculum-basic-sciences-pooled-superiority.md) [~M]
 - [After the course, SEMc students scored higher than non-randomised controls on a knowledge test (d = 2.15) and rated their own skills (d = 2.66) and confidence (d = 1.42) higher](../claims/semc-post-test-between-group-superiority.md) [+W] — attached 2026-12-23 from Liu Guochun et al. (2026), which proposed "Embed SEM competencies as an integrated thread within existing curricula rather than adding a standalone block".
+
+## Claims
+
+- [A transition from a dedicated to an integrated nutrition curriculum does not necessarily harm student attitudes and knowledge, though students may perceive their education as inadequate](../claims/integrated-nutrition-transition-not-detrimental.md) [+W]
+- [No significant difference between spiral and block students in self-rated concussion knowledge or desire to learn more about concussions](../claims/no-curriculum-difference-self-rated-knowledge-desire.md) [-W]
+- [No difference in GAP-test competence scores between vertically integrated and non-vertically integrated curricula](../claims/no-curriculum-type-difference-gap-test.md) [-W]
 
 ## Related Patterns
 - [Problem-Based Learning](../patterns/problem-based-learning.md): organizes learning around problems for small groups. This pattern restructures the whole sequence of disciplines and adds spiral revisits and integrated assessment, and may use problem-based cases as its delivery.

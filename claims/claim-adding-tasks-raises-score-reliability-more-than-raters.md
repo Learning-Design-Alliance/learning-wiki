@@ -9,6 +9,7 @@ generated:
   at: 2026-12-12
 evidence_strength: weak
 newest_evidence: 1991
+source_checked: 2026-12-24
 sources:
   - id: dunbar-1991
     resource: "https://eric.ed.gov/?q=Quality+Control+in+the+Development+and+Use+of+Performance+Assessments"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · review `r2` · `q2`
-> **Currency** · newest study 1991 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 1991 · checked against its sources 2026-12-24 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Spearman-Brown extrapolations show score reliability increasing markedly and regularly as tasks are added. [→ Dunbar 1991](#dunbar-1991)

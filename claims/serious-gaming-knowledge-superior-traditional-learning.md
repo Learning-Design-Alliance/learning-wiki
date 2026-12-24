@@ -9,6 +9,7 @@ generated:
   at: 2026-12-01
 evidence_strength: weak
 newest_evidence: 2019
+source_checked: 2026-12-24
 sources:
   - id: gentry-sv-2019
     resource: "https://doi.org/10.2196/12994"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r3` · `q2` · `i2` medium
-> **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2019 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i2` Four RCTs reported higher posttest knowledge scores in serious gaming/gamification groups than traditional learning groups, with SMDs from 0.40 to 1.05. [→ Gentry SV 2019](#gentry-sv-2019)

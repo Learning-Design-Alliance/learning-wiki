@@ -25,7 +25,7 @@ sources:
 # Competency-Based Learning
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 82 claims (34 for, 41 mixed, 7 against) · 114 studies (47 causal, 21 quant-synthesis, 13 associational, 12 review, 8 design, 7 qualitative, 6 theoretical), `q1`–`q4` · 29 of 114 report an effect size · 56 claims rest on one study
+> **Evidence** · 83 claims (35 for, 41 mixed, 7 against) · 115 studies (47 causal, 21 quant-synthesis, 13 review, 13 associational, 8 design, 7 qualitative, 6 theoretical), `q1`–`q4` · 29 of 115 report an effect size · 57 claims rest on one study
 
 ## Description and scope
 
@@ -203,6 +203,7 @@ This pattern is scoped to a course organised around a competency map with criter
 - [Completion of a dVSS proficiency-based curriculum was associated with significant improvement in RO-SCORE across all domains and significant reduction in NASA-TLX workload](../claims/gerull-curriculum-improved-roscore-reduced-workload.md) [+W]
 - [Attending to students' learning pace was a significant moderator of TPR vocabulary effects in one meta-analysis, but only one study implemented it: ES=2.745 versus 1.021 for the 12 studies that did not](../claims/tpr-learning-pace-moderator-significant.md) [+W]
 - [Foreign-language teachers report that an overloaded curriculum, a mandate that leaves little room to adapt, and lack of time get in the way of putting a new curriculum into practice](../claims/macro-demanding-curriculum-hinders-implementation.md) [~W]
+- [Robotic simulation training improves surgical skill acquisition, with progressive competency-based training raising competence rates in junior residents](../claims/robotic-simulation-competency-training.md) [+W]
 
 ## Related Patterns
 - [Mastery Learning](mastery-learning.md)

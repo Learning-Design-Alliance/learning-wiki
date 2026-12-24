@@ -9,6 +9,7 @@ generated:
   at: 2026-11-19
 evidence_strength: weak
 newest_evidence: 2023
+source_checked: 2026-12-24
 sources:
   - id: alexandru-maries-and-chandralekha-singh-2023
     resource: "https://doi.org/10.3390/educsci13020156"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
-> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2023 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` In Yerushalmi et al.'s studies, the intervention requiring students to use book and lecture notes to correct mistakes for 50% of points back, before receiving solutions, best helped learning from mistakes. [→ Alexandru Maries and Chandralekha Singh 2023](#alexandru-maries-and-chandralekha-singh-2023)

@@ -9,6 +9,7 @@ generated:
   at: 2026-10-18
 evidence_strength: moderate
 newest_evidence: 2013
+source_checked: 2026-12-24
 sources:
   - id: annelies-raes-2013
     resource: "https://doi.org/10.1080/10508406.2013.836656"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3`
-> **Currency** · newest study 2013 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2013 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Students' overall knowledge acquisition score improved significantly from pretest (19.52 out of 44) to posttest (30.71 out of 44) after the Web-based inquiry project. [→ Annelies Raes 2013](#annelies-raes-2013)

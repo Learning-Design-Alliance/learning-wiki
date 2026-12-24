@@ -13,7 +13,7 @@ generated:
 # Bioecological Model of Human Development
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 45 claims (28 for, 16 mixed, 1 against) · 38 studies (21 associational, 6 quant-synthesis, 5 review, 4 theoretical, 2 causal), `q1`–`q3` · 6 of 38 report an effect size · 43 claims rest on one study
+> **Evidence** · 49 claims (29 for, 19 mixed, 1 against) · 40 studies (23 associational, 6 quant-synthesis, 5 review, 4 theoretical, 2 causal), `q1`–`q3` · 8 of 40 report an effect size · 47 claims rest on one study
 
 ## Description
 Urie Bronfenbrenner's bioecological model holds that human development results from **proximal processes** — "stimulating, regular face-to-face interactions over extended periods with people, objects, or symbols" (Bronfenbrenner, 1994) — that realize a person's biological, psychological, and social potential. A parent shaping a child through parenting behaviors, modeling, and encouragement is a proximal process. Development is **transactional and bidirectional**: children affect their immediate contexts as much as contexts affect children — insecurely attached children are more emotionally demanding, and language-delayed children elicit less verbal exchange from adults.
@@ -87,6 +87,10 @@ The model also emphasizes **experience**: "the scientifically relevant features 
 - [Out-of-school contexts — home cognitive stimulation and household poverty — partly explain both the kindergarten-year advantage of full-day kindergarten and its later fade-out](../claims/home-contexts-explain-part-of-full-day-advantage.md) [+W] — attached 2026-11-28 from Votruba-Drzal et al. (2008), which proposed "A bioecological, developmental perspective on kindergarten program type that treats achievement as heterogeneous individual trajectories embedded in multiple contexts"; tests this page's relationship.
 - [The effects of the CSRP intervention on kindergarten outcomes were moderated by the academic performance of the schools children attended after Head Start](../claims/csrp-effects-moderated-by-subsequent-school-performance.md) [+W] — attached 2026-12-13 from Zhai Fuhua et al. (2012), which proposed "Developmental cascades and cumulative ecological exposure as the account of sustained versus faded early intervention gains"; tests this page's relationship.
 - [A birth-to-two parent coaching programme in rural Pakistan was linked to better social skills and fewer behaviour problems at age four along one path through home environment quality, but its total indirect effect on either outcome was not reliable](../claims/home-environment-mediation-social-emotional-outcomes.md) [+W]
+- [Early parent–child conflictual relationships are associated with higher risk of offspring behavioural disorders at age 16, independently of early behavioural problems](../claims/early-conflict-predicts-adolescent-behavioural-disorders.md) [~W]
+- [Tentative longitudinal interaction: mother spatial language quantity at 24 months relates negatively to boys' but positively to girls' later spatial language quality](../claims/gender-mother-quantity-longitudinal-interaction.md) [~W]
+- [Better Grade 7 academic performance elicits more parental education discussion and behavioral control in Grade 8, contrary to a reactive-compensation hypothesis](../claims/child-driven-increase-involvement-high-performers.md) [~W]
+- [Coaching parents in responsive play from birth to age two improved the quality of the home environment at age two in rural Pakistan](../claims/responsive-stimulation-improves-home-environment-age-2.md) [+W]
 
 ## The evidence by question
 - *Is closer parent involvement in a child's schooling associated with better student outcomes, and does the form of involvement matter?* [Parent involvement is associated with higher academic achievement in meta-analyses of mostly correlational studies](../claims/parent-involvement-improves-achievement.md) [+M]

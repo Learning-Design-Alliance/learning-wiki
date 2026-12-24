@@ -19,7 +19,7 @@ moved_from: [principle/self-determination-theory]
 # Self-Determination Theory
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 206 claims (152 for, 49 mixed, 5 against) · 137 studies (53 associational, 37 causal, 15 review, 11 quant-synthesis, 11 qualitative, 6 theoretical, 4 design), `q1`–`q4` · 37 of 137 report an effect size · 198 claims rest on one study
+> **Evidence** · 224 claims (163 for, 53 mixed, 8 against) · 144 studies (56 associational, 39 causal, 16 review, 12 quant-synthesis, 11 qualitative, 6 theoretical, 4 design), `q1`–`q4` · 39 of 144 report an effect size · 216 claims rest on one study
 
 ## Description
 Self-Determination Theory (SDT) explains motivation in terms of the degree to which behavior is experienced as autonomous, competent, and socially connected. Developed by Edward Deci and Richard Ryan, the theory argues that learners are more likely to engage deeply and persist when three basic psychological needs are supported: autonomy, competence, and relatedness.
@@ -262,6 +262,24 @@ These tactics are not unconditionally beneficial, however. Offering choice can h
 - [Badges, leaderboards, and performance graphs significantly increase competence need satisfaction compared with a points-only control condition](../claims/badges-leaderboards-performance-graphs-competence-need.md) [+W] — attached 2026-12-24 from Michael Sailer et al. (2017), which proposed "Self-determination theory matching of specific game design elements to specific psychological needs".
 - [Avatars, meaningful stories, and teammates significantly increase social relatedness need satisfaction compared with control and with the badges/leaderboards condition](../claims/avatars-stories-teammates-social-relatedness.md) [+W] — attached 2026-12-24 from Michael Sailer et al. (2017), which proposed "Self-determination theory matching of specific game design elements to specific psychological needs".
 - [No game design element group affected perceived decision freedom; the avatar-based manipulation failed to increase autonomy in regard to decision freedom](../claims/decision-freedom-not-affected-gamification.md) [~W] — attached 2026-12-24 from Michael Sailer et al. (2017), which proposed "Self-determination theory matching of specific game design elements to specific psychological needs".
+- [Teacher autonomy support, compared with a controlling style, increases students' autonomy need satisfaction, autonomous motivation and positive academic emotions and lowers negative emotions in a simulated one-to-one teaching session](../claims/autonomy-support-raises-motivation-and-positive-emotions.md) [+W]
+- [Some need-support effects decline as a function of sample age and lag between measurements](../claims/age-and-lag-decline-need-support-effects.md) [~W]
+- [Each of the three basic psychological needs demonstrates incremental predictive validity for psychological growth, internalization, and well-being](../claims/basic-needs-incremental-predictive-validity-sdt-work.md) [+W]
+- [Students' autonomy need satisfaction fully mediates the effect of teacher autonomy support on autonomous motivation and positive academic emotions, but does not mediate the effect on negative emotions](../claims/autonomy-need-satisfaction-full-mediation.md) [+W]
+- [Autonomy shows a strong content signal: 53 of 64 outcomes satisfy the a priori autonomy rule, with exceptions for self-efficacy (competence) and collegial support (relatedness)](../claims/autonomy-content-signal-c2.md) [~W]
+- [Concurrent correlations between competence beliefs and intrinsic motivation are substantial at nearly all measurement points](../claims/concurrent-correlations-competence-beliefs-intrinsic-motivation-substantial.md) [+W]
+- [Cognitively demanding jobs may represent challenge stressors, relating positively to competence and relatedness](../claims/cognitive-demands-challenge-stressor.md) [+W]
+- [Satisfaction of the need for competence does not incrementally predict work engagement beyond autonomy and relatedness](../claims/competence-no-incremental-engagement.md) [-W]
+- [External regulation for interpersonal relationships correlates negatively with behavioral and emotional engagement in collaborative learning](../claims/external-regulation-negative-correlation-engagement.md) [+W]
+- [In regressions, extrinsic self-oriented motives for going to college are negative predictors of meaningfulness of schoolwork and academic self-regulation](../claims/extrinsic-motives-negative-predictors.md) [-W]
+- [Basic psychological needs and learning motivation each exert significant parallel indirect effects between teacher support and psychological well-being](../claims/parallel-mediation-bpn-lm-wellbeing.md) [+W]
+- [Controlled motivation does not predict self-efficacy but has a small direct positive effect on innovative teaching](../claims/controlled-motivation-small-direct-effect-innovation.md) [-W]
+- [Teacher autonomy support and control styles can be experimentally manipulated in simulated one-to-one teaching with strong perceived-style checks, but style differences in lPFC INS do not extend to the rTPJ](../claims/simulated-teaching-style-manipulation-fnirs-paradigm.md) [~W]
+- [Reviewed studies of the Sport Education Model report gains in basic psychological needs, intrinsic motivation and social values, but one study using an invasion game also reported increased aggressiveness](../claims/sem-social-affective-outcomes-aggressiveness-caveat.md) [+W]
+- [High GPA is positively associated with prior online-learning experience, autonomy, competence, and intrinsic motivation, and negatively with amotivation](../claims/logistic-regression-gpa-predictors.md) [+W]
+- [One significant cross-lagged path from competence beliefs to intrinsic motivation emerged in Dataset 1 RI-CLPM (t1–t2)](../claims/single-significant-cross-lagged-path-competence-beliefs-intrinsic-motivation.md) [+W]
+- [Choice increased task engagement and end-of-semester interest, and task engagement mediated the effect of choice on course performance](../claims/uv-choice-engagement-mediation.md) [+W]
+- [Teachers' self-determination does not predict students' self-determination or corresponding motivational regulations](../claims/teacher-sdi-no-student-sdi-link.md) [~W]
 
 ## The evidence by question
 

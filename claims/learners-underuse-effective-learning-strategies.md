@@ -9,6 +9,7 @@ generated:
   at: 2026-12-24
 evidence_strength: weak
 newest_evidence: 2024
+source_checked: 2026-12-24
 recheck_by: 2029
 sources:
   - id: carpenter-2022
@@ -52,7 +53,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 4 studies · 3 associational `r1`, 1 review `r2` · `q1`–`q2` · `i3` large
-> **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person · recheck by 2029: baselines and conditions change
+> **Currency** · newest study 2024 · checked against its sources 2026-12-24 (automated, 4 of 4 entries) · not reviewed by a person · recheck by 2029: baselines and conditions change
 
 ## Subclaims
 `q2 i?` Effective learning strategies identified by research on the psychology of learning are underused by learners. [→ Carpenter 2022](#carpenter-2022)

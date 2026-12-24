@@ -13,7 +13,7 @@ generated:
 # Bloom's Taxonomy
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 18 claims (9 for, 7 mixed, 2 against) · 17 studies (7 causal, 4 review, 3 associational, 3 design), `q1`–`q3` · 1 of 17 report an effect size · 17 claims rest on one study
+> **Evidence** · 20 claims (9 for, 7 mixed, 4 against) · 19 studies (7 causal, 5 associational, 4 review, 3 design), `q1`–`q3` · 1 of 19 report an effect size · 19 claims rest on one study
 
 ## Description
 Benjamin Bloom (1913-1999), working with his mentor Ralph W. Tyler at the University of Chicago and with collaborators Engelhart, Furst, Hill, and Krathwohl, published *Taxonomy of Educational Objectives: Handbook I, The Cognitive Domain* in 1956, followed by a second handbook on the affective domain in 1964 (Krathwohl, Bloom, & Masia, 1973). Bloom et al. (1956) identified three domains of educational goals — often summarized as **KSA**:
@@ -99,6 +99,8 @@ As Morshead (1965) pointed out on publication of the affective-domain handbook, 
 - [IBL's between-group contrasts are largest at passive application, active application and synthesis (r = 0.816–0.831) where both groups had near-zero baselines](../claims/ibl-largest-effects-application-synthesis.md) [~W] — attached 2026-12-23 from Long Y et al. (2026), which proposed "Seven-level hierarchical framework for assessing TCH cognition adapted from Bloom's taxonomy".
 - [Students given two nanoscience lessons and a nano-integrated redox text asked questions at higher cognitive levels than students given a redox-only text](../claims/nano-integrated-text-higher-cognitive-level-questions.md) [+W] — attached 2026-12-23 from Riam Abu Much et al. (2026), which proposed "Four-level question hierarchy from factual to integrative knowledge as a measure of higher-order thinking".
 - [Eighth graders whose two weeks of extra mathematics lessons were targeted by reports of the thinking levels they had not mastered scored higher on an algebra test than matched students given the usual extra lessons](../claims/wbes-supportive-education-higher-academic-success.md) [~W]
+- [Faculty members cannot reliably assign a cognitive level to multiple-choice items, agreeing with consensus ratings on only 57% of items (κ = 0.33)](../claims/low-agreement-cognitive-level-classification.md) [-W]
+- [The cognitive level of assessments does not explain variation in students' higher-order cognitive skill gains](../claims/assessment-bloom-level-no-effect-on-gains.md) [-W]
 
 ## The evidence by question
 - *Are questions at higher Bloom levels harder for learners, as the taxonomy's hierarchy assumes?* [Students perform better overall on LOCS exam questions than on HOCS exam questions](../claims/locs-exam-questions-outperform-hocs.md) [+M]

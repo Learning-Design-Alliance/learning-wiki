@@ -14,7 +14,7 @@ grain_size: unit
 # Season Format with Persisting Teams and Culminating Event
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 31 claims (15 for, 14 mixed, 2 against) · 29 studies (11 causal, 7 design, 3 quant-synthesis, 3 associational, 3 qualitative, 2 review), `q1`–`q3` · 6 of 29 report an effect size · 26 claims rest on one study
+> **Evidence** · 32 claims (16 for, 14 mixed, 2 against) · 30 studies (11 causal, 7 design, 3 quant-synthesis, 3 review, 3 associational, 3 qualitative), `q1`–`q3` · 6 of 30 report an effect size · 27 claims rest on one study
 
 ## Description and scope
 
@@ -118,6 +118,10 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Game jam activity unfolds in five phases (brainstorming, conceptualization, prototype creation, testing, pitch), each linked to different 4C skills](../claims/game-jam-five-phases-4c-links.md) [~M]
 - [When school problem-solving teams set a goal or a timeline for a problem, it was nearly always a trained team that did so (95.8% and 96.8% of cases)](../claims/trained-teams-goals-timelines-specification.md) [~W]
 - [Trained teams more often include timelines and implementation-integrity details (what, when, who) in solution action plans than untrained teams](../claims/trained-teams-timeline-integrity-plan-features.md) [~M]
+
+## Claims
+
+- [Reviewed studies of the Sport Education Model report gains in basic psychological needs, intrinsic motivation and social values, but one study using an invasion game also reported increased aggressiveness](../claims/sem-social-affective-outcomes-aggressiveness-caveat.md) [+W]
 
 ## Related Patterns
 - [Team Based Learning](../patterns/team-based-learning.md): also uses teams that persist across a course. This pattern differs in being organized around a season calendar with rotating duty roles, scheduled competitive rounds with recorded results and a culminating event.

@@ -32,7 +32,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · review `r3` · `q2`
-> **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2020 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Of 73 experimental reports contained in the six included reviews, 51 reported positive impacts of mental practice while 16 reported no effect or negative effects on performance. [→ Snelgrove Huon; Gabbott Ben 2020](#snelgrove-huon-gabbott-ben-2020)

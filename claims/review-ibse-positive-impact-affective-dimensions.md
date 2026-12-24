@@ -9,6 +9,7 @@ generated:
   at: 2026-12-12
 evidence_strength: moderate
 newest_evidence: 2025
+source_checked: 2026-12-24
 sources:
   - id: ganajová-m-2025
     resource: "https://doi.org/10.3389/feduc.2025.1708139"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
-> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The review's qualitative meta-analysis concludes that inquiry-based science education has a demonstrably positive impact on affective dimensions of learning, including attitudes, trust in science, and career ambitions. [→ Ganajová M 2025](#ganajova-m-2025)

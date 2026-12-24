@@ -31,7 +31,7 @@ sources:
 # Technology should augment, not supplant, learning processes in student-centered environments
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 198 claims (126 for, 59 mixed, 13 against) · 178 studies (55 causal, 32 review, 31 qualitative, 31 theoretical, 15 design, 13 associational, 1 quant-synthesis), `q1`–`q4` · 16 of 178 report an effect size · 186 claims rest on one study
+> **Evidence** · 201 claims (129 for, 59 mixed, 13 against) · 180 studies (57 causal, 32 review, 31 qualitative, 31 theoretical, 15 design, 13 associational, 1 quant-synthesis), `q1`–`q4` · 16 of 180 report an effect size · 189 claims rest on one study
 
 ## Conditional relationship
 
@@ -328,6 +328,9 @@ Assisted performance, unaided immediate performance, delayed retention, transfer
 - [Unconstrained chat interfaces are recurrently associated with solution dumping, reduced productive struggle, integrity concerns, and over-reliance](../claims/unconstrained-chat-negative-patterns.md) [+W]
 - [Student attitudes toward the VOLTA virtual teaching assistant were positive when it supplemented a human TA but mixed when the TA's help was reduced](../claims/volta-attitudes-positive-with-ta-mixed-without.md) [~W]
 - [Virtual-reality simulator training alone failed to show significant transfer to in vivo porcine suturing in a cited prior randomized trial, contrasting with the present physical-simulator findings](../claims/vr-simulator-training-no-transfer-porcine-suturing.md) [~W]
+- [AI-induced gains are not purely delegation: treated participants do not perform worse once AI is removed, and lower-education participants retain part of their gain, though a 0.200 SD gap re-emerges](../claims/ai-gains-carry-over-followup-not-pure-delegation.md) [+M]
+- [FRAC and combined intervention advantages transferred to a new writing task and were retained after AI support was withdrawn](../claims/frac-transfer-retention-after-ai-removal.md) [+W]
+- [AI assistance impairs unassisted performance and persistence in reading comprehension, replicating the fraction-task effects in a second domain](../claims/ai-assistance-impairs-reading-comprehension-exp3.md) [+M]
 
 ## Related Principles
 

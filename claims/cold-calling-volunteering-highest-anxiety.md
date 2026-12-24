@@ -9,6 +9,7 @@ generated:
   at: 2026-11-09
 evidence_strength: moderate
 newest_evidence: 2017
+source_checked: 2026-12-24
 sources:
   - id: england-benjamin-j-2017
     resource: "https://doi.org/10.1371/journal.pone.0182506"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q2` · `i2` medium
-> **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2017 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i2` Students rated anxiety highest for cold calling (3.68 ± 0.11) and volunteering (3.47 ± 0.08), which differed from clickers, group work, and worksheets (Cohen's f = 0.23). [→ England Benjamin J. 2017](#england-benjamin-j-2017)

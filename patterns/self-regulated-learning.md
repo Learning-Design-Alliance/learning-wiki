@@ -25,7 +25,7 @@ grain_size: unit
 # Self-Regulated Learning
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 95 claims (40 for, 51 mixed, 4 against) · 88 studies (38 causal, 15 review, 11 quant-synthesis, 11 associational, 8 theoretical, 4 design, 1 qualitative), `q1`–`q4` · 28 of 88 report an effect size · 83 claims rest on one study
+> **Evidence** · 96 claims (40 for, 52 mixed, 4 against) · 89 studies (38 causal, 15 review, 12 quant-synthesis, 11 associational, 8 theoretical, 4 design, 1 qualitative), `q1`–`q4` · 28 of 89 report an effect size · 84 claims rest on one study
 
 ## Description and scope
 
@@ -171,6 +171,7 @@ This pattern is scoped to regulation attached to subject-matter tasks over a uni
 - [Identified SRL interventions all focused on goal setting and monitoring and none on supporting self-evaluation](../claims/srl-interventions-neglect-self-evaluation.md) [~W]
 - [EFL learners using help-seeking or self-monitoring strategies in an intelligent tutoring system scored higher on speaking than at pre-test, both right after teaching and a month later](../claims/srl-strategies-short-long-run-speaking-gains.md) [+W]
 - [Two nursing students who did not use a reflection app already had their own structured approach to learning, suggesting that self-regulating students may need such an app less](../claims/self-regulating-students-less-need-reflection-app.md) [~W]
+- [Provision of learning protocols predicts larger SRL training effects for resource management strategies](../claims/learning-protocols-moderate-resource-management-effects.md) [~W]
 
 ## Examples
 

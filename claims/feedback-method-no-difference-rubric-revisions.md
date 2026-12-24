@@ -9,6 +9,7 @@ generated:
   at: 2026-11-01
 evidence_strength: moderate
 newest_evidence: 2012
+source_checked: 2026-12-24
 sources:
   - id: gulley-2012
     resource: "https://eric.ed.gov/?id=EJ1035676"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2012 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2012 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` No reliable difference between oral, written and combined feedback was detected in rubric-scored improvement (F = .983, p = .380) or in the change in software-counted grammar and style errors (F = 1.014, p = .368), which rose from first to revised draft in all three groups. [→ Gulley 2012](#gulley-2012)

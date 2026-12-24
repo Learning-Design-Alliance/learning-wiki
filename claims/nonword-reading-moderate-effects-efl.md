@@ -9,6 +9,7 @@ generated:
   at: 2026-12-02
 evidence_strength: moderate
 newest_evidence: 2017
+source_checked: 2026-12-24
 sources:
   - id: huo-s-and-wang-s-2017
     title: Huo S and Wang S 2017
@@ -22,7 +23,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r2` · `q2` · `i2` medium
-> **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2017 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i2` All six comparisons on non-word reading in the reviewed EFL studies significantly favored phonological-based instruction, with effect sizes from 0.32 to 1.20 and a median of 0.55 (moderate). [→ Huo S and Wang S 2017](#huo-s-and-wang-s-2017)

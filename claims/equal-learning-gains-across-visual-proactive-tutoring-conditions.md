@@ -9,6 +9,7 @@ generated:
   at: 2026-11-21
 evidence_strength: moderate
 newest_evidence: 2026
+source_checked: 2026-12-24
 sources:
   - id: nachiket-kotalwar-2026
     resource: "https://doi.org/10.48550/arXiv.2610.26411"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3` · `i2` medium
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-24 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i2` Across the whole sample, scores rose from 3.3 to 4.6 of nine, a significant increase of moderate size (d = 0.63), and every condition improved. [→ Nachiket Kotalwar 2026](#nachiket-kotalwar-2026)

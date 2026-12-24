@@ -9,6 +9,7 @@ generated:
   at: 2026-12-23
 evidence_strength: mixed
 newest_evidence: 2007
+source_checked: 2026-12-24
 sources:
   - id: flores-mateo-2007
     resource: "https://doi.org/10.1186/1472-6963-7-119"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · quant-synthesis `r2` · `q3` · `i3` large
-> **Currency** · newest study 2007 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2007 · checked against its sources 2026-12-24 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i3` Effect sizes ran from 0.27 for attitudes to 1.32 for a total test score. [→ Flores-Mateo 2007](#flores-mateo-2007)

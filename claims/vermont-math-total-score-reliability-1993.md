@@ -9,6 +9,7 @@ generated:
   at: 2026-12-10
 evidence_strength: moderate
 newest_evidence: 1993
+source_checked: 2026-12-24
 recheck_by: 1996
 sources:
   - id: koretz-1993
@@ -33,7 +34,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · associational `r2` · `q2`
-> **Currency** · newest study 1993 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 1996**: tool and model accuracy changes quickly
+> **Currency** · newest study 1993 · checked against its sources 2026-12-24 (automated, 2 of 2 entries) · not reviewed by a person · **overdue for a recheck since 1996**: tool and model accuracy changes quickly
 
 ## Subclaims
 `q2 i?` Interrater correlations for mathematics total scores combining all dimensions and pieces reached .79 in Grade 8 and .72 in Grade 4 in 1993, up from .53 and .60 in 1992, nearly reaching the .80 level often considered reasonably strong for performance assessments. [→ Koretz 1993](#koretz-1993)

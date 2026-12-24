@@ -40,7 +40,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · causal `r2`–`r3` · `q3` · `i2` medium
-> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2023 · 2 of 3 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q3 i2` Providing expert example standards during self-evaluation significantly reduced bias in judging self-generated examples, but only for learners who did not also receive negative example standards. [→ Linda Froese 2023](#linda-froese-2023)

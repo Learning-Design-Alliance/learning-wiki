@@ -9,6 +9,7 @@ generated:
   at: 2026-11-17
 evidence_strength: weak
 newest_evidence: 2016
+source_checked: 2026-12-24
 recheck_by: 2021
 sources:
   - id: guerra-a-g-c-and-simeão-carvalho-p-2016
@@ -25,7 +26,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r1` · `q2`
-> **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2021**: baselines and conditions change
+> **Currency** · newest study 2016 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person · **overdue for a recheck since 2021**: baselines and conditions change
 
 ## Subclaims
 `q2 i?` Students have difficulty interpreting motions in astronomy because the change of referential involves abstract reasoning that is often not fully developed, especially in young students. [→ Guerra A G C and Simeão Carvalho P 2016](#guerra-a-g-c-and-simeao-carvalho-p-2016)

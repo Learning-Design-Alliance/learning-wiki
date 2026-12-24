@@ -22,7 +22,7 @@ sources:
 # Self-Assessment
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 79 claims (17 for, 43 mixed, 19 against) · 71 studies (37 causal, 15 associational, 8 review, 5 theoretical, 3 quant-synthesis, 2 design, 1 qualitative), `q1`–`q4` · 23 of 71 report an effect size · 74 claims rest on one study
+> **Evidence** · 90 claims (19 for, 48 mixed, 23 against) · 77 studies (41 causal, 16 associational, 9 review, 5 theoretical, 3 quant-synthesis, 2 design, 1 qualitative), `q1`–`q4` · 27 of 77 report an effect size · 85 claims rest on one study
 
 ## Description
 Self-assessment is the element in which learners judge their own work, understanding, or progress against explicit criteria. It is useful when the goal is not only better immediate performance, but stronger self-monitoring and more accurate judgments about what to improve next.
@@ -129,6 +129,17 @@ Self-assessment is the element in which learners judge their own work, understan
 - [Less surgical experience is associated with overestimation of abilities](../claims/less-experience-overestimation.md) [-W]
 - [With a more typical quiz problem, even minimal scaffolding (notes and textbook) supported reasonable self-diagnosis, unlike with the earlier extremely difficult problem](../claims/easier-quiz-problem-minimal-scaffold-self-diagnosis.md) [~W] — attached 2026-11-17 from E. Yerushalmi et al. (2009), which proposed "Self-diagnosis task with varied scaffolding supports in introductory physics".
 - [Iranian EFL learners who assessed their own writing with a checklist and received the teacher's written comments on it scored higher on a writing post-test than learners who received no feedback](../claims/self-assessment-checklist-improves-efl-writing-posttest.md) [+W] — attached 2026-12-01 from Javaherbakhsh (2010), which proposed "Five-aspect writing self-assessment checklist rated on a five-point Likert scale"; tests this page's relationship.
+- [Students in all conditions significantly overestimated their current understanding after the learning activity](../claims/all-conditions-overestimated-comprehension.md) [-W]
+- [Female first-semester medical students tend to overestimate their performance while male students tend to underestimate theirs, with realistic self-assessment more common among women](../claims/gender-differences-over-underestimation-first-semester.md) [~W]
+- [In Study 1, GenAI feedback shifted monitoring bias from overestimation toward underestimation without improving absolute monitoring accuracy](../claims/genai-feedback-monitoring-bias-underestimation.md) [~W]
+- [The confidence-rating impairment on ambiguous transfer items persists among participants who met the learning criterion](../claims/rule-learning-impairment-persists-among-learners.md) [-W]
+- [Meta-analyses report self-assessment interventions boost subsequent test performance, though some effect sizes are negative](../claims/self-assessment-boosts-performance-meta-analytic.md) [+W]
+- [Students' self-assessed confidence in diagnosing skin cancers is mismatched with their measured competence](../claims/confidence-competence-mismatch-skin-cancer-diagnosis.md) [-W]
+- [Across item types, items given high recall-likelihood ratings are recalled with greater probability than items given lower ratings](../claims/jol-predicts-relative-recall-within-types.md) [+W]
+- [Trainee doctors specializing in gynecology tended to overestimate themselves](../claims/gynecology-overestimation.md) [-W]
+- [Metacognitive judgments (JOLs, CLJs, and confidence judgments) are sensitive to the benefits of spaced study](../claims/metacognitive-judgments-sensitive-to-spacing.md) [~W]
+- [Low self-confidence leads trainees to underestimate and examiners to give lower grades](../claims/low-self-confidence-underestimation-lower-grades.md) [~W]
+- [Items rated for recall likelihood are recalled at a higher overall level than nonrated items, though extra effective study time confounds this](../claims/rating-boosts-recall-overall-level.md) [~W]
 
 ## The evidence by question
 

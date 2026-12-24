@@ -10,7 +10,7 @@ This wiki is written by language models, from published research, and checked by
 |---|---|
 | Claims | 106,969, from 27,143 sources |
 | Reviewed by a person | 0 |
-| Every evidence entry compared with its source by the faithfulness judge | 9,835 claims (9%) |
+| Every evidence entry compared with its source by the faithfulness judge | 10,351 claims (10%) |
 | Claims citing at least one DOI | 98,621 claims (92%) |
 | Sources whose citations went through the Crossref identity gate | 26,289 of 27,143 |
 | Sources read for impossible statistics and invented references | 6,251 of 7,135 (2026-10-25) |
@@ -59,7 +59,7 @@ A second model, from a different provider, reads each evidence entry beside the 
 
 **Cannot catch.** A claim checked only against an abstract, for detail an abstract does not carry. The judge is a model and has been wrong; its failures are read before they are acted on.
 
-**Coverage.** 9,835 claims (9%) have had every evidence entry compared with its source and passed; 672 judge failures were read and recorded with a reason. Each claim states this on its page, in its *Currency* line.
+**Coverage.** 10,351 claims (10%) have had every evidence entry compared with its source and passed; 672 judge failures were read and recorded with a reason. Each claim states this on its page, in its *Currency* line.
 
 ### 6. Can the source be believed?
 
@@ -113,15 +113,15 @@ A lint run on every change fails on broken links, misfiled pages, missing identi
 
 A principle or pattern page meets it when all of this holds today: its evidence is gathered in study tables; every general claim heading a table was *read back* (a reader shown only the evidence wrote down what it shows, and the claim's title said the same) and has not changed since; every study entry on those claims was compared with its source; and none cites a retracted paper. It is worked out from the records by `scripts/page_standard.py`, never declared. It means the page's evidence was checked by machines in these ways, not that the page is right.
 
-**2 of 306 pages meet it.** What the others lack:
+**24 of 306 pages meet it.** What the others lack:
 
 | Lacking | Pages |
 |---|---|
-| A general claim not fully compared with its sources | 303 |
+| A general claim not fully compared with its sources | 273 |
 | A general claim not read back since it last changed | 92 |
 | A general claim whose title failed the read-back | 48 |
 
-Pages that meet it: [boppps](patterns/boppps.md), [generate compare revise cycles](patterns/generate-compare-revise-cycles.md).
+Pages that meet it: [analog enactment game](patterns/analog-enactment-game.md), [belief reframing intervention](patterns/belief-reframing-intervention.md), [boppps](patterns/boppps.md), [case to authentic practice progression](patterns/case-to-authentic-practice-progression.md), [content pedagogy practice integration](patterns/content-pedagogy-practice-integration.md), [design based learning](patterns/design-based-learning.md), [error embedded simulation](patterns/error-embedded-simulation.md), [evidence informed inquiry cycle](patterns/evidence-informed-inquiry-cycle.md), [gamified team competition](patterns/gamified-team-competition.md), [generate compare revise cycles](patterns/generate-compare-revise-cycles.md), [linked course learning community](patterns/linked-course-learning-community.md), [part based decomposition of complex terms](patterns/part-based-decomposition-of-complex-terms.md), [real time data representation](patterns/real-time-data-representation.md), [season format with persisting teams and culminating event](patterns/season-format-with-persisting-teams-and-culminating-event.md), [socratic tutoring dialogue](patterns/socratic-tutoring-dialogue.md), [station rotation cycle](patterns/station-rotation-cycle.md), [structured ai prompting cycle](patterns/structured-ai-prompting-cycle.md), [structured creative drama session cycle](patterns/structured-creative-drama-session-cycle.md), [time bounded collaborative project sprint](patterns/time-bounded-collaborative-project-sprint.md), [workshop model](patterns/workshop-model.md), [developing your cultural awareness](principles/developing-your-cultural-awareness.md), [instructor accessibility](principles/instructor-accessibility.md), [link programs to workforce entry](principles/link-programs-to-workforce-entry.md), [video replay analysis](principles/video-replay-analysis.md).
 
 ## Removed by a check
 

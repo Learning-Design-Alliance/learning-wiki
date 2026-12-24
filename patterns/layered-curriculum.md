@@ -14,7 +14,7 @@ grain_size: unit
 # Layered Curriculum (Choice-Based Tiered Activity Progression)
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 27 claims (10 for, 14 mixed, 3 against) · 23 studies (11 causal, 5 design, 3 qualitative, 2 quant-synthesis, 1 review, 1 associational), `q1`–`q3` · 2 of 23 report an effect size · 26 claims rest on one study
+> **Evidence** · 29 claims (10 for, 16 mixed, 3 against) · 23 studies (11 causal, 5 design, 3 qualitative, 2 quant-synthesis, 1 review, 1 associational), `q1`–`q3` · 3 of 23 report an effect size · 28 claims rest on one study
 
 ## Description and scope
 
@@ -117,6 +117,11 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Common strategies across reviewed Tier 2 interventions include structured curriculum, small group instruction, and progress-monitoring assessment tools](../claims/common-strategies-structured-curriculum-small-group-progress-monitoring.md) [~M]
 - [Teacher-participants differed considerably in their preferred lesson structure, with one teacher conceptualising structure as best fit for a given student rather than best practice](../claims/teacher-preferences-differ-lesson-structure.md) [~M]
 - [Flexibility in uptake and implementation of university materials was a responsive feature that gave teachers agency to adopt resources at their own pace](../claims/flexibility-in-uptake-gives-teachers-agency.md) [~W]
+
+## Claims
+
+- [Choice shows a non-significant tendency toward higher motivation, with a significant pairwise difference only under uncorrected testing](../claims/choice-motivation-tendency-nonsignificant-omnibus.md) [~W]
+- [Adding learner choice strengthens learning under ZPDES but is detrimental to learning under the predefined linear curriculum](../claims/choice-synergy-with-zpdes-detrimental-with-predef.md) [~W]
 
 ## Related Patterns
 - [Mastery Learning](../patterns/mastery-learning.md): centres on a shared outcome with checks and correction before moving on. Layered Curriculum adds learner choice among alternative activities and point-based progression across layers.

@@ -9,6 +9,7 @@ generated:
   at: 2026-10-31
 evidence_strength: moderate
 newest_evidence: 2025
+source_checked: 2026-12-24
 sources:
   - id: anderson-steven-mark-2025
     resource: "https://doi.org/10.1002/wjs.12494"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r3` · `q3` · `i2` medium
-> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i2` In a meta-analysis of nine RCTs, average final performance scores were significantly higher for VBC participants than controls (SMD 0.71, 95% CI 0.37–1.04, p < 0.0001). [→ Anderson Steven Mark 2025](#anderson-steven-mark-2025)

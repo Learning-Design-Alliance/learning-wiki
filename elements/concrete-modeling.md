@@ -13,7 +13,7 @@ generated:
 # Concrete Modeling
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 32 claims (20 for, 9 mixed, 3 against) · 27 studies (16 causal, 4 review, 3 quant-synthesis, 3 design, 1 qualitative), `q1`–`q4` · 9 of 27 report an effect size · 30 claims rest on one study
+> **Evidence** · 37 claims (22 for, 9 mixed, 6 against) · 28 studies (17 causal, 4 review, 3 quant-synthesis, 3 design, 1 qualitative), `q1`–`q4` · 9 of 28 report an effect size · 35 claims rest on one study
 
 ## Description
 Concrete modeling is the element in which physical or tangible representations are used to make abstract relationships visible.
@@ -55,6 +55,11 @@ Concrete modeling is the element in which physical or tangible representations a
 - [Students in a class taught with a hands-on 3D phage model reported higher lesson enjoyment, model construction interest, perceived mastery, perceived utility, and modeling skill need than students in a conventionally taught class](../claims/affective-gains-3d-phage-model.md) [+M] — attached 2026-12-23 from Xu Lele et al. (2026), which proposed "Disassemblable 3D-printed bacteriophage T4 model kit with E. coli host cell and DNA double-helix reference models".
 - [Undergraduates who built drawing robots scored higher on trochoid-curve exam tasks than those who only watched robot videos and did extra homework](../claims/hands-on-robot-building-vs-robot-video-trochoid-scores.md) [+M] — attached 2026-12-23 from Szilvia Szilágyi et al. (2025), which proposed "LEGO "hanging rail" trochoid drawing robot"; tests this page's relationship.
 - [No reliable difference in mathematics achievement was detected between virtual and physical manipulatives across seven studies](../claims/virtual-vs-physical-manipulatives-non-significant.md) [~W]
+- [School students taught mathematics with physical or virtual manipulatives scored slightly higher in mathematics than students taught without them, by 0.22 standard deviations across 14 studies](../claims/manipulatives-use-small-significant-advantage-over-nonuse.md) [+W]
+- [The tangible model condition produced more multifaceted open-ended responses, with some including up to four facets](../claims/tangible-model-response-complexity.md) [+W]
+- [Dissection and 3D software groups outperform plastic models across all question types (tag, MCQ, Bloom 1, Bloom 2)](../claims/dissection-3d-outperform-plastic-models-all-question-types.md) [-W]
+- [No significant difference in close-ended knowledge-score learning gain between tangible model and image conditions](../claims/no-significant-gain-difference-tangible-model-image.md) [-W]
+- [3D model instruction did not significantly change general biology interest, desire for regular model use, post-lesson model use intentions, or classroom engagement](../claims/null-general-interest-and-engagement-phage-model.md) [-W]
 
 ## Related Elements
 - [Conceptual Overviews](conceptual-overviews.md)

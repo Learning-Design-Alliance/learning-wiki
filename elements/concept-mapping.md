@@ -13,7 +13,7 @@ generated:
 # Concept Mapping
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 34 claims (20 for, 11 mixed, 3 against) · 22 studies (10 causal, 4 associational, 3 quant-synthesis, 3 design, 1 review, 1 qualitative), `q1`–`q4` · 10 of 22 report an effect size · 31 claims rest on one study
+> **Evidence** · 39 claims (23 for, 13 mixed, 3 against) · 23 studies (11 causal, 4 associational, 3 quant-synthesis, 3 design, 1 review, 1 qualitative), `q1`–`q4` · 11 of 23 report an effect size · 36 claims rest on one study
 
 ## Description
 Concept mapping is the element in which learners represent concepts and their relationships visually, typically as nodes and labeled links. It is useful for organizing prior knowledge, identifying structure, and making connections visible before, during, or after learning.
@@ -75,6 +75,11 @@ Concept mapping is the element in which learners represent concepts and their re
 - [Expanding DCI and ICI maps significantly raised students' perceived self-efficacy in Life Science over an 18-month intervention](../claims/dci-ici-maps-raise-life-science-self-efficacy.md) [+W] — attached 2026-12-10 from Semilarski H et al. (2022), which proposed "Disciplinary and interdisciplinary core idea (DCI/ICI) maps as knowledge-visualization learning tools".
 - [Concept-map users discussed a wider range of course-selection factors: the largest effects in the study](../claims/concept-map-wider-factor-coverage.md) [+W] — attached 2026-12-23 from Cuilian Zhang et al. (2026), which proposed "Concept map of course-selection considerations as a metacognitive scaffold for GenAI advising".
 - [Concept-map scaffolding produced deeper GenAI interaction: longer question chains, longer questions, and longer sessions after GPA adjustment](../claims/concept-map-deeper-genai-interaction.md) [+W] — attached 2026-12-23 from Cuilian Zhang et al. (2026), which proposed "Concept map of course-selection considerations as a metacognitive scaffold for GenAI advising".
+- [Concept-map support led students to formulate longer questions in GenAI course-selection conversations](../claims/concept-map-longer-questions-genai.md) [+W]
+- [Concept-map users generated more total user words and received more total assistant words in course-selection conversations](../claims/concept-map-more-total-words-genai.md) [~W]
+- [Concept-map scaffolding produced longer sustained question chains in student–GenAI course-selection conversations while basic engagement metrics remained comparable](../claims/concept-map-longer-question-chains-genai.md) [+W]
+- [Worked example study combined with concept map completion outperforms worked example study combined with concept map study on near and far transfer in physiotherapy students](../claims/concept-map-completion-beats-study-transfer.md) [+W]
+- [Students who simplified their maps at some point did not differ in thesis-writing outcomes from students who did not](../claims/simplifiers-versus-nonsimplifiers-no-biotap-difference.md) [~W]
 
 ## The evidence by question
 

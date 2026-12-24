@@ -9,6 +9,7 @@ generated:
   at: 2026-10-26
 evidence_strength: moderate
 newest_evidence: 2024
+source_checked: 2026-12-24
 sources:
   - id: erdem-onan-2024
     resource: "https://doi.org/10.1038/s41539-024-00245-7"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r3` · `q3` · `i3` large
-> **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2024 · checked against its sources 2026-12-24 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i3` In the intervention condition, use of interleaved practice significantly increased across tasks (η²g = 0.266 for the change within that group), while the increase in the control condition did not reach significance. [→ Erdem Onan 2024](#erdem-onan-2024)

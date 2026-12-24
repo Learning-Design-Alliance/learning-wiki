@@ -13,7 +13,7 @@ generated:
 # Retrieval
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 25 claims (11 for, 12 mixed, 2 against) · 30 studies (21 causal, 4 quant-synthesis, 4 review, 1 theoretical), `q2`–`q4` · 14 of 30 report an effect size · 21 claims rest on one study
+> **Evidence** · 27 claims (11 for, 14 mixed, 2 against) · 32 studies (23 causal, 4 quant-synthesis, 4 review, 1 theoretical), `q2`–`q4` · 15 of 32 report an effect size · 23 claims rest on one study
 
 ## Description
 Retrieval practice (the "testing effect") requires learners to pull information out of memory — via free recall, short-answer questions, quizzes, or self-explanation — instead of passively reviewing it. The act of successful retrieval itself modifies memory, making the retrieved knowledge more accessible later than equivalent time spent re-reading.
@@ -74,6 +74,8 @@ Retrieval is one of the most robust findings in learning science: testing as a l
 - [The first successful retrieval elicits strongest activity in bilateral ventral striatum and fronto-striatal regions, with marked reduction over subsequent successful retrievals](../claims/first-successful-retrieval-ventral-striatum-activity-reduction.md) [~W]
 - [Following retrieval failure, feedback is accompanied by elevated prefrontal activity (outside VS), identified only at a lenient threshold](../claims/post-failure-feedback-prefrontal-activity-lenient-threshold.md) [~W]
 - [Audience participation during a factual film improves learning of the practiced verbal material compared with simple viewing, with gains attributable to practice rather than motivation](../claims/audience-participation-practice-gains.md) [+W]
+- [Covert retrieval followed by feedback, with no overt response, is enough to produce a testing effect over restudy](../claims/covert-retrieval-produces-testing-effect.md) [~W]
+- [In Experiment 2a (Finnish–German vocabulary), the 12-h sleep benefit and the test–delay interaction again appeared only for restudy after the wake delay, not for retrieval-practiced items or after sleep](../claims/exp2a-sleep-benefit-restudy-only-12h-wake-interaction.md) [~M]
 
 ## The evidence by question
 - *Does retrieving material (quizzes, practice tests, recall) improve later retention more than restudying it?* [Retrieval practice improves long-term retention](../claims/retrieval-practice-improves-retention.md) [+S]

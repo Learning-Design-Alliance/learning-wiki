@@ -13,7 +13,7 @@ generated:
 # Modeling
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 24 claims (12 for, 11 mixed, 1 against) · 22 studies (13 causal, 5 review, 2 quant-synthesis, 1 associational, 1 theoretical), `q1`–`q4` · 7 of 22 report an effect size · 20 claims rest on one study
+> **Evidence** · 27 claims (13 for, 12 mixed, 2 against) · 22 studies (13 causal, 5 review, 2 quant-synthesis, 1 associational, 1 theoretical), `q1`–`q4` · 7 of 22 report an effect size · 23 claims rest on one study
 
 ## Description
 Modeling is the instructional element in which an instructor, expert, or advanced peer demonstrates expert thinking and behavior — making both the actions and the reasoning behind them visible. It functions as the observational entry point to skill acquisition: learners study a competent performance, including its decision points and self-monitoring, before producing their own attempts.
@@ -74,6 +74,9 @@ Modeling provides structured exposure to expert-level reasoning, reducing the un
 - [After treatment, demonstration-method students significantly outperform conventional-approach students in financial accounting achievement, with a large effect](../claims/demonstration-method-posttest-advantage-financial-accounting.md) [+W]
 - [Literature offers no consensus on whether video demonstration or standardized patient teaching is better for psychomotor skills, motivating direct comparison](../claims/no-consensus-vd-vs-sp-psychomotor-teaching.md) [~W]
 - [Peer modelling plus discussion increased positive peer feedback relative to a non-peer modelled example, but not relative to peer modelling without discussion](../claims/peer-modelling-discussion-positive-feedback.md) [~W] — attached 2026-12-10 from van Blankenstein et al. (2021), which proposed "Video peer-model feedback training with modelled feedback principles"; tests this page's relationship.
+- [Instructor video presence produced no significant difference in tone production correctness, acceptability, or confidence, though with-condition means were descriptively higher on correctness and acceptability](../claims/instructor-presence-no-production-effect.md) [-W]
+- [Observational practice leads to adaptation of reaching in visuomotor rotation and force-field paradigms (d = -2.16 vs no practice)](../claims/observational-practice-adaptation-reaching.md) [+W]
+- [Full alignment of recording, expected, and task angles yields significantly higher task performance than any non-full-alignment configuration](../claims/full-three-angle-alignment-higher-performance.md) [~W]
 
 ## The evidence by question
 - *Should modelling come before the learner's first attempts?* [In one short circuits task, novices learn more from examples alone or examples before problems than from problems alone or problems before examples](../claims/worked-examples-with-practice-improve-transfer.md) [+S]

@@ -35,7 +35,7 @@ moved_from: [pattern/cognitive-load-theory]
 # Cognitive Load Theory
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 185 claims (128 for, 45 mixed, 12 against) · 164 studies (84 causal, 32 review, 21 theoretical, 15 quant-synthesis, 5 associational, 5 design, 2 qualitative), `q1`–`q4` · 39 of 164 report an effect size · 161 claims rest on one study
+> **Evidence** · 198 claims (133 for, 52 mixed, 13 against) · 170 studies (89 causal, 32 review, 21 theoretical, 15 quant-synthesis, 6 associational, 5 design, 2 qualitative), `q1`–`q4` · 41 of 170 report an effect size · 174 claims rest on one study
 
 ## Description
 Cognitive Load Theory (CLT) proposes that learning is constrained by the limited capacity of working memory. When the total cognitive demand of a learning task exceeds that capacity, learning breaks down — not because the learner lacks ability, but because the instructional design has exhausted the resources available for processing. The theory distinguishes three sources of load and argues that effective instruction reduces unnecessary load to free capacity for the mental work that actually builds schema.
@@ -253,6 +253,19 @@ CLT was developed by John Sweller and colleagues in the 1980s–1990s, drawing o
 - [Higher cognitive load consistently impairs processing speed, coordination, and neural efficiency in older adults in virtual and simulated environments](../claims/higher-cognitive-load-impairs-cognitive-motor-performance.md) [+W] — attached 2026-12-23 from Dino MJ et al. (2026), which proposed "Cognitive load and cognitive workload as related but distinct constructs".
 - [The NSCG group reported significantly lower cognitive load than the control group on the NASA-TLX total score and all six dimensions](../claims/nscg-lower-cognitive-load-nasa-tlx.md) [+W] — attached 2026-12-23 from Xi Yu et al. (2025), which proposed "Cognitive Load Theory-based design rationale for gamified syndrome teaching".
 - [Fourth-graders taught narrative writing with a deep learning-based chatbot had lower cognitive load scores than peers taught conventionally](../claims/chatbot-reduces-cognitive-load-narrative-writing.md) [+W] — attached 2026-12-23 from Putri Hana Pebriana et al. (2026), which proposed "Cognitive load theory's three-category framework applied to narrative writing instruction".
+- [Cognitive load when studying depended on instructional method (highest in the worked-out examples condition), but no prior knowledge or test-phase effects emerged](../claims/cognitive-load-method-effect-studying.md) [~W]
+- [Modal and codal redundancy interacted on construction-task mental load, with modal redundancy alleviating codal redundancy's increase](../claims/modal-codal-redundancy-interaction-mental-load.md) [~W]
+- [Codal redundancy significantly increased perceived task difficulty for both construction and recall tasks](../claims/codal-redundancy-increases-perceived-task-difficulty.md) [+W]
+- [Debriefer cognitive load was significantly lower when debriefing was augmented by resident eye-tracking video](../claims/etad-debriefer-cognitive-load-lower.md) [~W]
+- [N-back response time increases and accuracy decreases with cognitive load, and Posner cue conditions differ in speed and accuracy trade-offs](../claims/cognitive-load-dose-response-nback-posner.md) [+W]
+- [Conventional instruction produced higher cognitive load than digital-only and hybrid instruction](../claims/conventional-instruction-higher-cognitive-load-than-digital.md) [~W]
+- [In Experiment 1, questions tapping low element interactivity knowledge were answered better than high element interactivity questions.](../claims/exp1-low-element-interactivity-advantage.md) [+W]
+- [Subjective mental effort ratings respond to both extraneous load (redundancy) and intrinsic load (sentence complexity)](../claims/mental-effort-rating-sensitive-to-redundancy-and-complexity.md) [+W]
+- [Subjective difficulty ratings changed across presentations in the pattern cognitive load theory predicts](../claims/difficulty-ratings-track-part-whole-transition.md) [~W]
+- [Model-based strategy use partially mediates the effect of WM load on RL learning performance](../claims/model-based-strategy-mediation-wm-load-performance.md) [+W]
+- [Perceived mental effort during specific instruction did not differ across the conventional, worked, and completion conditions](../claims/equal-mental-effort-during-instruction.md) [~W]
+- [Neither modal nor codal redundancy significantly affected recall task learning](../claims/no-redundancy-effects-recall-learning.md) [-W]
+- [Visual working memory capacity can exceed five items when memory items are sufficiently simple](../claims/wm-capacity-exceeds-five-for-simple-items.md) [~W]
 
 ## The evidence by question
 

@@ -13,7 +13,7 @@ generated:
 # Pre-Class Video/Lecture
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 43 claims (20 for, 17 mixed, 6 against) · 45 studies (26 causal, 6 review, 4 quant-synthesis, 3 associational, 3 qualitative, 2 theoretical, 1 design), `q1`–`q4` · 8 of 45 report an effect size · 37 claims rest on one study
+> **Evidence** · 44 claims (20 for, 18 mixed, 6 against) · 45 studies (26 causal, 6 review, 4 quant-synthesis, 3 associational, 3 qualitative, 2 theoretical, 1 design), `q1`–`q4` · 8 of 45 report an effect size · 38 claims rest on one study
 
 ## Description
 Instructional content — exposition, worked demonstrations, or recorded lectures — is delivered via video before class, so that synchronous time can be spent on application, discussion, and feedback rather than first exposure. The video functions as the initial-instruction component of a [Flipped Classroom](../principles/flipped-learning.md), shifting information transmission outside the group learning space.
@@ -89,6 +89,7 @@ Pre-class video works only when paired with accountability and application: stud
 - [Distributing pre-class video links three days versus two weeks in advance produced no significant difference in viewing rates](../claims/link-timing-no-significant-viewing-difference.md) [~W] — attached 2026-11-09 from Rose E et al. (2018), which proposed "Zaption-tracked pre-class video priming modules for pediatric fever and shortness of breath".
 - [Video lecture-based pre-class preview was more effective than textbook-based preview for residents' pre-class quiz performance](../claims/video-preview-outperformed-textbook-preclass-scores.md) [+W] — attached 2026-12-11 from Hao Wang et al. (2024), which proposed "SPOC instructional video and pre-class quiz component"; tests this page's relationship.
 - [Students given five short cross-discipline lectures for a multidisciplinary capstone scored higher on a content quiz than classmates without them, but no reliable difference in gains was detected once prior grades and pre-test were controlled](../claims/disciplinary-lectures-limited-quiz-gains.md) [~W]
+- [Video is more effective for teaching skills than for transmitting knowledge](../claims/video-more-effective-for-skills-than-knowledge.md) [~W]
 
 ## The evidence by question
 - *Does a flipped course raise academic performance over the same course taught by lecture?* [In a low-certainty meta-analysis of 44 studies with very high heterogeneity (I² = 98%), undergraduate health professional students in flipped classes score higher than those in traditional classes (SMD = 0.57)](../claims/flipped-classroom-improves-academic-performance-hpe.md) [+M]

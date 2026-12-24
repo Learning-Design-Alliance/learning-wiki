@@ -31,7 +31,7 @@ sources:
 # Flexible Grouping
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 49 claims (24 for, 22 mixed, 3 against) · 60 studies (23 causal, 12 quant-synthesis, 12 review, 4 qualitative, 3 associational, 3 design, 3 theoretical), `q1`–`q4` · 12 of 60 report an effect size · 36 claims rest on one study
+> **Evidence** · 50 claims (24 for, 23 mixed, 3 against) · 60 studies (23 causal, 12 quant-synthesis, 12 review, 4 qualitative, 3 associational, 3 design, 3 theoretical), `q1`–`q4` · 12 of 60 report an effect size · 37 claims rest on one study
 
 ## Conditional relationship
 
@@ -198,6 +198,7 @@ Achievement on the grouped task, delayed retention, participation, belonging and
 - [Homogeneous grouping by readiness level may be problematic, particularly if practiced often, because it may lower students' self-efficacy and teachers' expectations](../claims/homogeneous-grouping-readiness-problematic.md) [~W]
 - [In reciprocal teaching, mixed-ability groups gained less in individual achievement than high-ability groups but more than middle- and low-ability groups](../claims/heterogeneous-group-second-rank-gains.md) [~W]
 - [A few students in a six-week jigsaw course disliked staying in the same group, and the authors suggest rotating group membership](../claims/permanent-groups-reduce-motivation-rotation-recommended.md) [~W]
+- [In the spring semester only, maximally heterogeneous group assignment eliminated a racial disparity in lab report grades present under random assignment, but this result was not robust](../claims/spring-heterogeneous-groups-eliminated-urm-report-grade-gap.md) [~W]
 
 ## Related Principles
 - [Peer Discussion](peer-discussion.md) — flexible grouping often structures when and how peer talk happens

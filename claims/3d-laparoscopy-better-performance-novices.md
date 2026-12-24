@@ -32,7 +32,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
-> **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2017 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Scores for all tasks performed under the 3D system were significantly better than under the 2D system, except for mean path length in task 1. [→ Harada Hitoshi 2017 (2)](#harada-hitoshi-2017-2)

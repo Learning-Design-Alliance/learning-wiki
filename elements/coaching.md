@@ -13,7 +13,7 @@ generated:
 # Coaching
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 35 claims (21 for, 10 mixed, 4 against) · 42 studies (15 causal, 11 review, 5 quant-synthesis, 3 associational, 3 qualitative, 3 design, 2 theoretical), `q1`–`q4` · 7 of 42 report an effect size · 25 claims rest on one study
+> **Evidence** · 42 claims (25 for, 12 mixed, 5 against) · 44 studies (17 causal, 11 review, 6 quant-synthesis, 3 qualitative, 3 design, 2 associational, 2 theoretical), `q1`–`q4` · 9 of 44 report an effect size · 32 claims rest on one study
 
 ## Description
 Coaching is the provision of individualized support and guidance while learners actively perform a task. The coach observes performance, diagnoses gaps between current and target performance, and intervenes with hints, questions, modeling, or [Feedback](feedback.md) calibrated to what the learner needs at that moment. Unlike one-time instruction, coaching is sustained and adaptive — support rises and falls with learner performance.
@@ -79,6 +79,13 @@ Coaching accelerates skill development by keeping learners in a productive strug
 - [Four coaching sessions gave oncologists a significantly greater improvement than one session in overall rated communication performance in real consultations](../claims/four-coaching-sessions-beat-one-all-items-oncology.md) [+M] — attached 2026-12-02 from Niglio de Figueiredo M et al. (2018), which proposed "ComOn CST: a 1.5-day role-play workshop plus manualized individual video-based coaching sessions"; tests this page's relationship.
 - [Grant submission rates did not differ by coaching arm, and were higher for faculty (73%) than postdocs (58%)](../claims/submission-rates-no-arm-differences.md) [~W] — attached 2026-12-23 from Okuyemi KS et al. (2026), which proposed "Cross-institutional virtual grant writing coaching group intervention (8 biweekly sessions over 5 months with mock study section)".
 - [In the Perry Beeches Coaching Programme, more coaching time was associated with higher reading and writing scores, but time was tangled up with which school pupils attended](../claims/perry-beeches-coaching-dosage-outcome-relationship.md) [~W]
+- [AI-assisted coaching shows no significant differences versus self-learning in overall surgical efficiency or intraoperative adverse events](../claims/smartcoach-no-efficiency-or-iae-difference.md) [-W]
+- [Extended coaching dose benefited faculty with prior research grant submissions but not those without](../claims/extended-dose-prior-submission-moderator.md) [~W]
+- [Faculty coaching, mentoring, and feedback practices are positively related to student performance and to students' judgments of faculty instruction](../claims/faculty-coaching-feedback-student-outcomes.md) [+W]
+- [The Perry Beeches Coaching Programme improved reading, spelling and grammar for low-attaining Year 7 pupils in four schools](../claims/perry-beeches-coaching-positive-impact-reading-spelling-grammar.md) [+W]
+- [SEED-EI workshops plus practice-based coaching and workshops alone both increase preschool teachers' frequency of correct embedded instruction trials relative to business-as-usual, with coaching producing the largest increase](../claims/seed-ei-pd-increases-teacher-ei-trial-frequency.md) [+W]
+- [Coaching produced significant within-group gains in specific domains under both the one-session and four-session conditions](../claims/coaching-significant-gains-within-groups-t1-t2.md) [+W]
+- [Extended coaching duration did not significantly improve faculty award outcomes after covariate adjustment, despite positive unadjusted associations](../claims/extended-coaching-duration-null-after-adjustment.md) [~W]
 
 ## The evidence by question
 - *Must support be contingent on the learner's last response, rather than fixed?* [In one small tutoring study contingent support taught long division better than other support, but other evidence on scaffolding that responds to the learner is mixed](../claims/contingent-scaffolding-improves-learning.md) [+S]

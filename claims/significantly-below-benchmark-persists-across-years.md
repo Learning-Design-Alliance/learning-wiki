@@ -9,6 +9,7 @@ generated:
   at: 2026-10-09
 evidence_strength: moderate
 newest_evidence: 2025
+source_checked: 2026-12-24
 recheck_by: 2030
 sources:
   - id: lemke-2025
@@ -25,7 +26,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q2`
-> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person · recheck by 2030: baselines and conditions change
+> **Currency** · newest study 2025 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person · recheck by 2030: baselines and conditions change
 
 ## Subclaims
 `q2 i?` Two thirds (67%) of students identified as at significant risk at end of year were still at significant risk the following year, and 84% of those students were still at significant risk another year later; in total about 65% were still at significant risk 2 years on. [→ Lemke 2025](#lemke-2025)

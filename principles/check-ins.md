@@ -13,7 +13,7 @@ generated:
 # Check-ins
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 15 claims (3 for, 11 mixed, 1 against) · 26 studies (10 causal, 5 quant-synthesis, 3 review, 3 associational, 3 qualitative, 2 theoretical), `q1`–`q4` · 4 of 26 report an effect size · 7 claims rest on one study
+> **Evidence** · 16 claims (3 for, 12 mixed, 1 against) · 26 studies (10 causal, 5 quant-synthesis, 3 review, 3 associational, 3 qualitative, 2 theoretical), `q1`–`q4` · 4 of 26 report an effect size · 8 claims rest on one study
 
 ## Conditional relationship
 
@@ -95,6 +95,7 @@ An immediate change in what learners report, a change in engagement, later perfo
 - [Confidence ratings did not lower training accuracy or scores on unambiguous and trained items in category learning, but they did lower scores on ambiguous items that show rule learning](../claims/no-confidence-rating-effect-training-or-unambiguous-items.md) [~W]
 - [Laboratory-identified behavioural markers of states such as confusion can, with care, indicate the same state in real online learning environments](../claims/lab-behavioural-markers-transfer-online.md) [~W]
 - [Most pre-hospital practitioners said they were confident in recognising sepsis, but only a third correctly judged that a patient without sepsis did not have it](../claims/confidence-competence-gap-sepsis-recognition.md) [~W]
+- [The confidence-rating impairment on ambiguous transfer items persists among participants who met the learning criterion](../claims/rule-learning-impairment-persists-among-learners.md) [~W]
 
 ## Related Principles
 - [Formative Assessment](formative-assessment.md) — check-ins are one lightweight way to gather evidence during learning rather than after it.

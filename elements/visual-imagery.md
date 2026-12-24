@@ -13,7 +13,7 @@ generated:
 # Visual Imagery
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 36 claims (22 for, 9 mixed, 5 against) · 49 studies (26 causal, 17 review, 4 quant-synthesis, 1 qualitative, 1 theoretical), `q1`–`q4` · 7 of 49 report an effect size · 32 claims rest on one study
+> **Evidence** · 38 claims (22 for, 10 mixed, 6 against) · 50 studies (27 causal, 17 review, 4 quant-synthesis, 1 qualitative, 1 theoretical), `q1`–`q4` · 7 of 50 report an effect size · 34 claims rest on one study
 
 ## Description
 Visual imagery is the deliberate formation of mental pictures to represent verbal or abstract content — scenes, spatial layouts, processes, or relationships. As an instructional element, it either prompts learners to generate their own images or supplies carefully chosen visuals that learners connect to the material, engaging both verbal and pictorial processing channels.
@@ -83,6 +83,8 @@ Imagery-based encoding improves recall and comprehension because information sto
 - [Trainees who combined mental practice with interactive 3D visual aids completed a simulated laparoscopic cholecystectomy significantly faster than controls watching a didactic video](../claims/3d-mp-faster-completion-than-video-control.md) [+W] — attached 2026-11-09 from Yiasemidou M et al. (2017), which proposed "Interactive patient-derived 3D anatomical model of gallbladder and biliary anatomy used during mental practice"; tests this page's relationship.
 - [Cadet female handball players in a club given an 8-week PMR plus mental imagery program improved more on Y-Balance dynamic postural control than players in a comparison club doing regular training only](../claims/pmr-imagery-improves-ybt-lq-handball.md) [~W] — attached 2026-12-23 from Saket I et al. (2026), which proposed "8-week mental preparation program combining Jacobson's PMR and PETTLEP-based mental imagery delivered before regular handball training".
 - [First-year English teaching students sent picture messages and mini tests on 40 idioms through WhatsApp for four weeks scored higher on the posttest than students given paper handouts](../claims/whatsapp-mms-idiom-instruction-outperforms-paper-activities.md) [+W]
+- [The mental imagery advantage was significant for only 6 of the 14 assessed anastomosis gestures, with no benefit on the remaining items](../claims/mental-imagery-benefit-limited-six-of-fourteen-items.md) [~W]
+- [Mental imagery before VRST did not significantly improve novice surgeons' overall OSATS scores or their performance on the Time and motion, Instrument handling, and Instrument knowledge subscales](../claims/mental-imagery-no-overall-osats-improvement.md) [-W]
 
 ## The evidence by question
 

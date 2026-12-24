@@ -18,7 +18,7 @@ sources:
 # Semantic network theory of learning
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 15 claims (11 for, 3 mixed, 1 against) · 15 studies (8 causal, 4 quant-synthesis, 2 associational, 1 theoretical), `q1`–`q4` · 6 of 15 report an effect size · 14 claims rest on one study
+> **Evidence** · 17 claims (13 for, 3 mixed, 1 against) · 15 studies (8 causal, 4 quant-synthesis, 2 associational, 1 theoretical), `q2`–`q4` · 7 of 15 report an effect size · 16 claims rest on one study
 
 ## Description
 Knowledge is represented as semantic networks of nodes and links; learning consists of building new structures by constructing new nodes and interrelating them with existing nodes. The article uses this framework to define structural knowledge as knowledge of how concepts are interrelated, and frames learning as reorganization of the learner's knowledge structure to resemble the expert's, which mapping exercises are meant to induce.
@@ -56,6 +56,8 @@ Knowledge is represented as semantic networks of nodes and links; learning consi
 - [Written text and concept maps represent different structural and semantic content](../claims/written-text-and-concept-maps-represent-different-content.md) [+W]
 - [PBL students score higher than LBL students on concept relationships, hierarchy levels, and cross linkages in concept maps](../claims/pbl-higher-concept-map-structure-scores.md) [+W] — attached 2026-11-09 from Hung Chia-Hui (2015), which proposed "Ausubelian meaningful learning theory: integrative reconciliation and progressive differentiation as mechanisms of knowledge-structure growth".
 - [As experience increases, node centrality shifts from Water Mass toward microphysical concepts, with Droplet Growth gaining the largest increases](../claims/centrality-shift-toward-microphysical-concepts.md) [+W] — attached 2026-11-20 from Julien-Pooya Weihs et al. (2024), which proposed "Network-based framework mapping conceptual understanding onto weighted directed graphs".
+- [Under self-directed learning, sorting-task network overlap correlates significantly with immediate and one-month-delayed posttest scores](../claims/sorting-overlap-correlates-self-directed-posttests.md) [+W]
+- [Frequent alternation of categories yields more interrelated concepts than infrequent alternation, as indicated by a diagnosticity-by-alternation interaction](../claims/frequent-category-alternation-interrelated-concepts.md) [+W]
 
 ## Related Theories
 

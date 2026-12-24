@@ -9,6 +9,7 @@ generated:
   at: 2026-11-09
 evidence_strength: moderate
 newest_evidence: 2016
+source_checked: 2026-12-24
 sources:
   - id: isaranuwatchai-w-2016
     resource: "https://doi.org/10.3352/jeehp.2016.13.44"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2016 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Each debriefing type significantly improved CRM performance (F1,48=13.28, P<0.01) and effectiveness was similar between groups (F1,48=0.31, P<0.58). [→ Isaranuwatchai W 2016](#isaranuwatchai-w-2016)

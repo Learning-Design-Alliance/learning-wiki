@@ -9,6 +9,7 @@ generated:
   at: 2026-11-01
 evidence_strength: weak
 newest_evidence: 2014
+source_checked: 2026-12-24
 sources:
   - id: ben-clarke-2014
     resource: "https://doi.org/10.1080/02796015.2014.12087442"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r?` · `q2` · `i3` large
-> **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2014 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i3` The article reports, citing Gersten et al. (2009), that explicit instruction had a substantively important positive effect (Hedges's g = 1.22) on mathematics achievement in a meta-analysis of 41 studies. [→ Ben Clarke 2014](#ben-clarke-2014)

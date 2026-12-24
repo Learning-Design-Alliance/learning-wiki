@@ -50,7 +50,7 @@ sources:
 # Redundancy Principle
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 25 claims (9 for, 16 mixed) · 46 studies (27 causal, 8 review, 7 quant-synthesis, 3 theoretical, 1 associational), `q1`–`q4` · 19 of 46 report an effect size · 7 claims rest on one study
+> **Evidence** · 26 claims (9 for, 16 mixed, 1 against) · 47 studies (27 causal, 9 review, 7 quant-synthesis, 3 theoretical, 1 associational), `q1`–`q4` · 19 of 47 report an effect size · 8 claims rest on one study
 
 ## Conditional relationship
 
@@ -172,6 +172,7 @@ The picture rule should weaken if comparisons outside Mayer's programme, with co
 ## Claims
 
 - [In a multimedia history graphic novel, narration without on-screen text went with the highest post-test scores, and no reliable difference in this pattern was detected between surface-approach and deep-approach students](../claims/no-interaction-learning-approach-treatment-mode.md) [+W]
+- [The modality and redundancy principles show mixed, unsupported results when applied to instructional video](../claims/modality-redundancy-mixed-for-video.md) [-W]
 
 ## Related Principles
 - [Segmenting Principle](segmenting.md)

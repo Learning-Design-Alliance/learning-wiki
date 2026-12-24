@@ -27,7 +27,7 @@ sources:
 # Scaffolding
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 110 claims (39 for, 60 mixed, 11 against) · 93 studies (51 causal, 14 review, 10 quant-synthesis, 7 design, 6 theoretical, 3 associational, 2 qualitative), `q1`–`q4` · 27 of 93 report an effect size · 98 claims rest on one study
+> **Evidence** · 114 claims (39 for, 64 mixed, 11 against) · 94 studies (52 causal, 14 review, 10 quant-synthesis, 7 design, 6 theoretical, 3 associational, 2 qualitative), `q1`–`q4` · 28 of 94 report an effect size · 102 claims rest on one study
 
 ## Conditional relationship
 
@@ -194,6 +194,10 @@ Assisted performance, unassisted immediate performance, delayed retention, trans
 - [Scaffold compliance varied significantly: compliers engaged in more frequent metacognitive processes than non-compliers](../claims/scaffold-compliance-metacognitive-processes.md) [~W]
 - [Both scaffolded and unscaffolded groups discussed and rated the reliability of the three given websites in the same way](../claims/website-reliability-evaluation-similar-across-groups.md) [-W]
 - [Treatment teachers provide significantly more minutes of focal, scaffolded, small-group math support than control teachers](../claims/treatment-teachers-more-math-support-minutes.md) [~W]
+- [All three drawing conditions scored better than the control condition on the drawing test and performed equally well](../claims/drawing-outperforms-control-drawing-test.md) [~W]
+- [Unscaffolded Productive Failure yielded higher attempt-2 solution quantity than both scaffolded conditions, and success-driven scaffolding yielded higher quantity than failure-driven scaffolding](../claims/productive-failure-highest-attempt2-solution-quantity.md) [~W]
+- [Differential scaffold benefits were more salient for the more difficult learning concept](../claims/scaffold-benefits-more-salient-for-difficult-concept.md) [~W]
+- [No significant differences in problem-solving solution quality across scaffolding conditions, with untested descriptive attempt-1 trends favoring Productive Failure and Success-driven over Failure-driven](../claims/no-significant-solution-quality-differences.md) [~W]
 
 ## Related Principles
 - [Scaffolding and Fading](scaffolding-and-fading.md)

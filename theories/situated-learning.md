@@ -19,7 +19,7 @@ moved_from: [principle/situated-learning]
 # Situated Learning
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 35 claims (28 for, 5 mixed, 2 against) · 37 studies (13 qualitative, 10 causal, 5 review, 3 design, 2 quant-synthesis, 2 associational, 2 theoretical), `q1`–`q4` · 4 of 37 report an effect size · 31 claims rest on one study
+> **Evidence** · 37 claims (29 for, 6 mixed, 2 against) · 37 studies (13 qualitative, 10 causal, 5 review, 3 design, 2 quant-synthesis, 2 associational, 2 theoretical), `q1`–`q4` · 4 of 37 report an effect size · 33 claims rest on one study
 
 ## Description
 Situated learning holds that knowledge is inseparable from the social, material, and cultural contexts in which it is used. Learning is strengthened when it happens through participation in authentic practices rather than only through abstract decontextualized instruction.
@@ -67,6 +67,8 @@ Situated learning holds that knowledge is inseparable from the social, material,
 - [Undergraduate medical students reported that the early clinical exposure program familiarized them with the clinical role of basic sciences and motivated them toward learning more](../claims/ece-familiarized-basic-sciences-role-and-motivated-learning.md) [+W] — attached 2026-12-11 from AkbariRad et al. (2023), which proposed "Early clinical exposure (ECE) as authentic human contact in the preclinical years".
 - [Computational physics master's students undergo two distinct competence transitions: one triggered by project-based computational courses and a second, smaller one during professional collaborative research in thesis work](../claims/two-transitions-novice-to-journeyman-computational-physics.md) [+W] — attached 2026-12-11 from Karl Henrik Fredly et al. (2026), which proposed "Novice-journeyman-expert framework for computational physics competence: journeyman competence combines higher-level skills with situational knowledge learned through experience".
 - [Students' retrospective accounts associate their initial transition from novice to journeyman computational competence with project-based computational courses from the third semester onward, especially their social group-work elements](../claims/project-based-courses-drive-first-pcl-transition.md) [+W] — attached 2026-12-11 from Karl Henrik Fredly et al. (2026), which proposed "Novice-journeyman-expert framework for computational physics competence: journeyman competence combines higher-level skills with situational knowledge learned through experience".
+- [General biology students in the expansive condition transferred more of what they learned about the differential pressure principle (d = 1.2)](../claims/general-biology-transfer-of-learning-differential-pressure.md) [+W]
+- [A non-significant trend favored expansive framing on transfer-of-learning of facts (36% vs. 13%, p = .09)](../claims/transfer-of-learning-facts-trend-expansive.md) [~W]
 
 ## The evidence by question
 - *Does instruction built around authentic tasks and contexts produce better learning and transfer than abstract, decontextualized instruction?* [Chicago classrooms with high-quality authentic intellectual assignments showed greater one-year ITBS gains than classrooms with low-quality assignments](../claims/authentic-assignments-greater-itbs-gains.md) [+M]

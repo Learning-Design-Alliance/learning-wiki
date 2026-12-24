@@ -51,7 +51,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 4 studies · 3 causal `r1`–`r2`, 1 review `r?` · `q2`–`q3` · `i1`–`i2`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · 3 of 4 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Moderating learner characteristics, including prior knowledge, self-regulatory skills, cognitive styles, and attitudes towards learning, make the potential effectiveness of self-controlled hypermedia learning difficult to demonstrate. [→ Scheiter 2007](#scheiter-2007)

@@ -26,7 +26,7 @@ sources:
 # Immediate Feedback
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 49 claims (25 for, 22 mixed, 2 against) · 57 studies (26 causal, 13 review, 9 quant-synthesis, 5 qualitative, 3 theoretical, 1 design), `q1`–`q4` · 10 of 57 report an effect size · 40 claims rest on one study
+> **Evidence** · 57 claims (27 for, 25 mixed, 5 against) · 58 studies (26 causal, 14 review, 9 quant-synthesis, 5 qualitative, 3 theoretical, 1 design), `q1`–`q4` · 10 of 58 report an effect size · 48 claims rest on one study
 
 ## Conditional relationship
 
@@ -157,6 +157,14 @@ Accuracy during practice, delayed retention, transfer and the learner's wish for
 - [Most ventilation adjustments occurred when RFM feedback was visible, suggesting real-time feedback prompted corrective action](../claims/ventilation-adjustments-occur-under-visible-rfm-feedback.md) [+W]
 - [Medical students using a cataract surgery simulation most often named immediate feedback on errors and surgical step prompts as useful learning resources](../claims/cataract-vsim-feedback-prompts-most-valued.md) [+W]
 - [Feedback timing (immediate vs delayed) shows mixed effects, with no timing effect found in some studies](../claims/feedback-timing-mixed-evidence.md) [~W]
+- [During practice sessions, concurrent feedback produced significantly higher CPR performance than terminal feedback, but this advantage did not carry over to retention tests](../claims/concurrent-feedback-superior-during-practice-only.md) [~W]
+- [Delayed feedback shows superior effects compared to immediate feedback](../claims/delayed-feedback-superior-effects.md) [-W]
+- [List-learning experiments averaged 0.34 favoring immediate feedback, but effects varied widely across studies](../claims/list-learning-immediate-feedback-es-034-high-variability.md) [+W]
+- [In experiments on acquisition of test content, delayed feedback was superior to immediate feedback on the original criterion measure (average effect size -0.36)](../claims/test-content-experiments-delayed-feedback-superior-es-neg036.md) [-W]
+- [While they could still see the feedback monitor, CPR trainees had a better total compression score than trainees without it (93 vs 74, p = 0.001)](../claims/realtime-feedback-total-score-post-training.md) [+W]
+- [Feedback-timing effect sizes differ across the three study types: applied studies, test-content experiments, and list-learning experiments](../claims/feedback-timing-effects-differ-across-study-types.md) [~W]
+- [In list-learning studies, immediate feedback helped when delayed feedback came after each item (ES 0.55) but not when delayed until after the whole list (ES -0.24)](../claims/list-learning-delay-timing-moderator-after-item-vs-after-test.md) [~W]
+- [Delayed feedback also superior on follow-up retention tests in test-content experiments (average effect size -0.44)](../claims/test-content-followup-retention-delayed-advantage-neg044.md) [-W]
 
 ## Related Principles
 - [Formative Assessment](formative-assessment.md) — immediate feedback is one of the most actionable forms of formative assessment.

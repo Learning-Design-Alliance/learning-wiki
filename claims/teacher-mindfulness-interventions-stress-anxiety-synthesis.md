@@ -10,6 +10,7 @@ generated:
   at: 2026-12-23
 evidence_strength: mixed
 newest_evidence: 2021
+source_checked: 2026-12-24
 sources:
   - id: lisa-bardach-2021
     resource: "https://doi.org/10.1007/s10648-021-09614-9"
@@ -33,7 +34,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · review `r3` · `q3` · `i2` medium
-> **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2021 · checked against its sources 2026-12-24 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 

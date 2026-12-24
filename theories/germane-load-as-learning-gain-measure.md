@@ -18,7 +18,7 @@ sources:
 # Germane load operationalized as learning effects measured by test-score increases
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 17 claims (5 for, 9 mixed, 3 against) · 17 studies (11 causal, 5 design, 1 quant-synthesis), `q2`–`q3` · 5 of 17 report an effect size · 17 claims rest on one study
+> **Evidence** · 20 claims (8 for, 9 mixed, 3 against) · 20 studies (13 causal, 6 design, 1 quant-synthesis), `q2`–`q3` · 5 of 20 report an effect size · 20 claims rest on one study
 
 ## Description
 The article operationalizes germane load as learning effects: the portion of working memory resources devoted to schema construction during a learning phase, whose behavioral signature is improvement on post-test problems. As the article states, "germane load assigned in the learning phase was evaluated based on the increase of the test scores." This measurement approach treats pre- to post-test gains as the index of germane load, and the article uses it to distinguish two types of germane load related to intrinsic load.
@@ -56,6 +56,9 @@ The article operationalizes germane load as learning effects: the portion of wor
 - [The experimental and control groups did not differ significantly at pre-test but the experimental group outperformed the control group at post-test](../claims/ds-posttest-between-group-outperformance.md) [+W]
 - [Both groups improved significantly from pre-test to post-test with no pre-existing difference between them](../claims/significant-pre-post-gains-both-esp-groups.md) [~W]
 - [Knowledge scores rose significantly from pre-training to post-training after a short pulmonary rehabilitation training program among primary care physiotherapists and AEPs, in a single-group pre-post study](../claims/pr-training-improves-knowledge-primary-care-clinicians.md) [~W]
+- [Both learning groups showed a significant pre-to-post increase in global health knowledge quiz scores](../claims/global-health-knowledge-quiz-pre-post-gain.md) [+W]
+- [First- and second-grade students' multiple-choice understanding of particle behavior improved significantly after seven STEP mixed-reality sessions.](../claims/step-mc-prepost-gains.md) [+W]
+- [The experimental group started with lower pre-test scores but achieved a higher average than the control group in the post-test](../claims/qmp-lower-pretest-higher-posttest-descriptive.md) [+W]
 
 ## Related Theories
 - 

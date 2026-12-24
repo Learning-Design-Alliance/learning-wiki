@@ -35,7 +35,7 @@ sources:
 # Experiential Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 67 claims (49 for, 18 mixed) · 79 studies (29 causal, 16 quant-synthesis, 12 review, 12 qualitative, 5 theoretical, 3 associational, 2 design), `q1`–`q4` · 16 of 79 report an effect size · 55 claims rest on one study
+> **Evidence** · 68 claims (49 for, 19 mixed) · 80 studies (29 causal, 17 quant-synthesis, 12 review, 12 qualitative, 5 theoretical, 3 associational, 2 design), `q1`–`q4` · 17 of 80 report an effect size · 56 claims rest on one study
 
 ## Conditional relationship
 
@@ -199,6 +199,7 @@ An engaging experience, an immediate skill gain, an explanation, near transfer, 
 - [Mothers' independence in caring for a preterm infant was more strongly associated with experiential learning care than directly with their interaction with the nurse](../claims/elc-path-model-better-fit-than-direct-interaction.md) [+W]
 - [Nurses in an operational exercise empowerment program had higher disaster response competence than a comparison group after the program and at three months, in a quasi-experimental study](../claims/operational-exercise-program-increased-disaster-competence.md) [+W]
 - [Students in a problem-based programming course with LEGO robots found the robot work motivating but doubted they were learning enough theory and lost project time to collecting and building robots and finding space](../claims/robots-engaging-but-stressful.md) [~W]
+- [In preservice teacher preparation, intensive clinical experiences show the largest average effect on teaching quality, while ineffective practices average near zero](../claims/active-involvement-preservice-practices-largest-effects.md) [~W]
 
 ## Related Principles
 - [Debriefing](debriefing.md) — a core mechanism for making experience educative

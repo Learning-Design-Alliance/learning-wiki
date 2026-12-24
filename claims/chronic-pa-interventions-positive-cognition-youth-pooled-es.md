@@ -9,6 +9,7 @@ generated:
   at: 2026-12-01
 evidence_strength: moderate
 newest_evidence: 2019
+source_checked: 2026-12-24
 sources:
   - id: vazou-spyridoula-2019
     resource: "https://doi.org/10.1080/1612197X.2016.1223423"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r2` · `q3` · `i2` medium
-> **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2019 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i2` Across 21 studies providing full data, chronic PA interventions showed a pooled effect of 0.46 on cognitive outcomes, significantly different from zero, but with high heterogeneity (I2=85%). [→ Vazou Spyridoula 2019](#vazou-spyridoula-2019)

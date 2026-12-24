@@ -9,6 +9,7 @@ generated:
   at: 2026-10-31
 evidence_strength: weak
 newest_evidence: 2022
+source_checked: 2026-12-24
 sources:
   - id: peiris-d-l-i-h-k-2022
     resource: "https://doi.org/10.3390/ijerph19159479"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · quant-synthesis `r2`–`r3` · `q3`
-> **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2022 · checked against its sources 2026-12-24 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` IcPABs did not significantly affect inhibitory performance (SMD = −0.64, p = 0.30), with considerable heterogeneity (I2 = 97%); after a sensitivity analysis the review reports a significant estimate favouring the control group (SMD = −1.48, p = 0.0006). [→ Peiris D. L. I. H. K. 2022](#peiris-d-l-i-h-k-2022)

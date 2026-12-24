@@ -9,6 +9,7 @@ generated:
   at: 2026-12-12
 evidence_strength: moderate
 newest_evidence: 1995
+source_checked: 2026-12-24
 sources:
   - id: butler-1995
     resource: "https://doi.org/10.1037/0022-0663.87.2.261"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 1995 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 1995 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Across Grades 2 and 6, children in the task-focus condition requested help for a larger proportion of unsolved puzzles (M = .78) than children in the ego-focus condition (M = .57). [→ Butler 1995](#butler-1995)

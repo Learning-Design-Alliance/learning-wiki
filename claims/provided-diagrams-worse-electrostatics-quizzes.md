@@ -41,7 +41,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies (3 entries) · 2 causal `r1`–`r2` · `q3` · `i2`–`i3`
-> **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2018 · 2 of 3 entries checked against their sources (automated) · not reviewed by a person
 > **Design limits** · Alexandru Maries and Chandralekha Singh 2018: groups were assigned but students were analysed as independent · Alexandru Maries and Chandralekha Singh 2018 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-11-18)
 
 ## Subclaims

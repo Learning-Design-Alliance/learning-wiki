@@ -29,7 +29,7 @@ grain_size: lesson
 # Formative Assessment
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 61 claims (27 for, 32 mixed, 2 against) · 82 studies (33 causal, 17 quant-synthesis, 14 review, 5 qualitative, 5 theoretical, 4 associational, 4 design), `q1`–`q4` · 24 of 82 report an effect size · 43 claims rest on one study
+> **Evidence** · 63 claims (27 for, 33 mixed, 3 against) · 83 studies (34 causal, 17 quant-synthesis, 14 review, 5 qualitative, 5 theoretical, 4 associational, 4 design), `q1`–`q4` · 24 of 83 report an effect size · 45 claims rest on one study
 
 ## Description
 
@@ -241,6 +241,8 @@ This is the article's described classroom pattern for formative assessment in la
 - [Written corrective feedback in general was an inconclusive predictor of long-term improvement in L2 writing accuracy, with five of nine studies (about 55%) showing a positive effect](../claims/wcf-inconclusive-predictor-long-term-accuracy.md) [~W]
 - [Prior reviews of formative assessment effectiveness report widely different estimates, ranging from 0.40-0.70 standard deviations to 0.20](../claims/formative-assessment-effect-estimates-vary-across-reviews.md) [~W]
 - [A review reports that Thai learners of English got better at forming questions when they could modify their output after negative feedback](../claims/feedback-plus-modified-output-question-development.md) [~W]
+- [Teachers' intra-individual monitoring accuracy of students' text-by-text learning is not better than chance and is not improved by students' keywords or summaries (Experiment 1).](../claims/teacher-intra-individual-monitoring-accuracy-low-not-improved-by-cue-prompts.md) [-W]
+- [Extrinsic motivation increased at the entrance of secondary education among all students, unaffected by the formative assessment intervention](../claims/extrinsic-motivation-increase-after-secondary-transition.md) [~W]
 
 ## Key Sources
 

@@ -19,7 +19,7 @@ sources:
 # Support Early Language Development
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 37 claims (28 for, 6 mixed, 3 against) · 36 studies (12 causal, 11 quant-synthesis, 6 review, 5 associational, 1 qualitative, 1 theoretical), `q1`–`q4` · 14 of 36 report an effect size · 31 claims rest on one study
+> **Evidence** · 38 claims (29 for, 6 mixed, 3 against) · 36 studies (12 causal, 11 quant-synthesis, 6 review, 5 associational, 1 qualitative, 1 theoretical), `q1`–`q4` · 14 of 36 report an effect size · 32 claims rest on one study
 
 ## Conditional relationship
 
@@ -162,6 +162,7 @@ Child talk during sessions, vocabulary on taught words, general expressive langu
 - [Four Spanish-speaking preschoolers named more pictures in Spanish after their mothers were coached in interactive reading and vocabulary games at home, and the rise held after coaching ended](../claims/link-home-single-case-tau-u.md) [+W]
 - [Spanish-speaking preschoolers whose mothers also read aloud interactively and played vocabulary games at home gained more Spanish expressive vocabulary than classmates who had the programme only at preschool, in a comparison with six self-selected families](../claims/home-plus-preschool-beats-preschool-only-spanish.md) [+W]
 - [Preschoolers whose teachers read them science stories interactively for eight weeks scored higher on expressive vocabulary afterwards than children on the regular programme, with no reliable difference detected in receptive vocabulary](../claims/posttest-between-group-expressive-significant-receptive-null.md) [+W]
+- [On a direct child comprehension measure, the training benefit was not quite significant by ANCOVA but a gain-score comparison showed a significant medium-sized benefit](../claims/bs-training-direct-comprehension-mixed.md) [+W]
 
 ## Related Principles
 - [Scaffolding and Fading](scaffolding-and-fading.md) — recasting and expansion are a form of scaffolding applied specifically to grammar

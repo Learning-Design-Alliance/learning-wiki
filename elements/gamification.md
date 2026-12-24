@@ -13,7 +13,7 @@ generated:
 # Gamification
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 152 claims (114 for, 31 mixed, 7 against) · 98 studies (73 causal, 9 review, 7 quant-synthesis, 5 design, 2 associational, 1 qualitative, 1 theoretical), `q1`–`q4` · 33 of 98 report an effect size · 150 claims rest on one study
+> **Evidence** · 173 claims (127 for, 34 mixed, 12 against) · 104 studies (78 causal, 9 review, 8 quant-synthesis, 5 design, 2 associational, 1 qualitative, 1 theoretical), `q1`–`q4` · 36 of 104 report an effect size · 171 claims rest on one study
 
 ## Description
 Gamification is the element in which points, progress indicators, challenges, or other game-like structures are used to shape participation and persistence.
@@ -176,6 +176,27 @@ Gamification is the element in which points, progress indicators, challenges, or
 - [A gamified watch-summarize-question activity did not significantly change self-reported learning motivation compared with watching the same videos](../claims/gamified-watch-summarize-question-no-motivation-difference-vs-video.md) [~W] — attached 2026-12-23 from Chang et al. (2025), which proposed "Points, progress bars and skill unlocks tied to watching, summarizing and questioning".
 - [Students in an Educational Hall Escape rated the session higher on emotion-related questionnaire items than students who did the same exercises on paper](../claims/ehe-increases-emotion.md) [+W] — attached 2026-12-24 from Macías-Guillén et al. (2021), which proposed "Educational Hall Escape (EHE): a multi-team competitive variant of the educational escape room".
 - [Participating in an Educational Hall Escape does not significantly change final academic evaluation results compared with a control group receiving the same exercises in plain-text format](../claims/ehe-no-significant-academic-difference.md) [~W] — attached 2026-12-24 from Macías-Guillén et al. (2021), which proposed "Educational Hall Escape (EHE): a multi-team competitive variant of the educational escape room".
+- [In an eight-week PSAU pilot, the adaptive gamified group outperformed the control group on post-test scores](../claims/adaptive-gamified-posttest-gains-psau.md) [+W]
+- [Badges, leaderboards, and performance graphs together, but not avatars, a story, and teammates together, significantly increase perceived task meaningfulness, an unexpected result](../claims/badges-leaderboards-graphs-task-meaningfulness.md) [~W]
+- [Gamification effects do not differ significantly between participation-level and test-score outcomes](../claims/gamification-effect-similar-across-outcome-measures.md) [~W]
+- [Gamification increased the specific positive emotions interest and inspiration but not positive affect overall](../claims/gamification-increases-interest-inspiration.md) [+W]
+- [Gamified flipped classroom did not significantly improve nursing students' skills performance compared with conventional flipped classroom](../claims/gamified-fc-no-skills-performance-gain.md) [-W]
+- [Gamification shows a large statistically significant overall positive effect on student learning outcomes in educational settings (g = 0.822)](../claims/gamification-large-overall-effect-learning-outcomes.md) [+W]
+- [Gamification favored a student-focused teaching orientation on the ATI-CCSF subscale in medical educators](../claims/gamification-favored-ati-ccsf-orientation.md) [+W]
+- [Learning environment significantly moderates gamification effects, with offline environments showing a much larger effect than online or hybrid environments](../claims/gamification-learning-environment-moderator.md) [~W]
+- [Game-Motivated ePRO compliance significantly exceeded Paper PRO, with a marginal advantage over ePRO; ePRO did not significantly exceed Paper PRO](../claims/game-motivated-versus-paper-and-epro-pairwise-compliance.md) [+W]
+- [Gamification did not increase behavioral engagement, enjoyment, usability, or satisfaction in a single session](../claims/gamification-no-behavioral-engagement-effect.md) [-W]
+- [Gamification did not change self-reported online engagement (OSE) in asynchronous faculty development](../claims/gamification-no-ose-engagement-difference.md) [-W]
+- [Gamified flipped classroom significantly increased nursing students' intensity of preparation before laboratory classes](../claims/gamified-fc-increases-preparation-intensity.md) [+W]
+- [Diary completion duration and usability ratings did not differ between ePRO and Game-Motivated ePRO groups, though age and gender effects appeared](../claims/no-duration-or-sus-difference-between-diary-formats.md) [-W]
+- [Survival analysis shows Game-Motivated ePRO participants were most likely to sustain high compliance (missing 3 or fewer of 35 diaries)](../claims/kaplan-meier-survival-high-compliance-game-motivated.md) [+W]
+- [Peer-rated microteaching performance showed no statistically significant difference between gamified and standard arms](../claims/gamification-no-microteaching-difference.md) [-W]
+- [The game group spent roughly three times more self-reported learning time than the e-module group, with no association between learning time and outcomes](../claims/game-group-longer-learning-time-no-outcome-association.md) [+W]
+- [Game elements in a vaccine curriculum bring only very small additional gains in students' stated wish to learn about and protect health](../claims/immune-patrol-game-elements-very-small-health-motivation-gain.md) [+W]
+- [The effect of gamification on involvement and flow was mediated by specific positive emotions (interest, enthusiasm, inspiration, attentiveness)](../claims/positive-emotions-mediate-gamification-engagement.md) [+W]
+- [Post-session student perceptions rose from baseline in both formats, with the gamified group reporting notably higher scores across all four comparative domains in the CNS session](../claims/likert-post-session-gamified-higher-cns.md) [+W]
+- [Thematic analysis of open-ended feedback found most students viewed the gamified approach as more engaging, enjoyable, and motivating than traditional formats, while some cited time pressure and technical issues](../claims/qualitative-themes-gamified-engagement-time-pressure.md) [+W]
+- [Gamified flipped classroom significantly improved nursing students' confidence performing fundamental skills](../claims/gamified-fc-improves-skill-confidence.md) [+W]
 
 ## Examples
 

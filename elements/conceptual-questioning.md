@@ -19,7 +19,7 @@ sources:
 # Conceptual Questioning
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 4 claims (3 for, 1 mixed) · 8 studies (2 quant-synthesis, 2 qualitative, 1 causal, 1 review, 1 associational, 1 design), `q1`–`q4` · 1 of 8 report an effect size · 2 claims rest on one study
+> **Evidence** · 5 claims (4 for, 1 mixed) · 9 studies (2 causal, 2 quant-synthesis, 2 qualitative, 1 review, 1 associational, 1 design), `q1`–`q4` · 1 of 9 report an effect size · 3 claims rest on one study
 
 ## Description
 Conceptual questioning poses open, "why" and "what-if" questions that target learners' underlying conceptions rather than recall of facts. The goal is to surface assumptions, create productive cognitive conflict, and prompt learners to explain, justify, and revise their mental models.
@@ -68,6 +68,7 @@ Conceptual questions work because generating an answer requires learners to elab
 - [In two Japanese lessons, students given ambiguous tasks and then asked to make the answer unique came to recognise the role of assumptions](../claims/ambiguous-tasks-with-revision-help-students-recognize-role-of-assumptions.md) [+W]
 - [Teachers in the structured-reflection study condition asked significantly more 'Why/How' and 'If/then' questions than the 'What' questions asked by most control teachers](../claims/ceble-why-how-if-then-questions.md) [+W]
 - [A student's annoyance at conceptual homework problems stabilizes her context-dependent epistemological stance about a real/ideal gulf in circuits](../claims/annoyance-stabilizes-epistemological-stance-judy.md) [~W] — attached 2026-11-16 from Ayush Gupta et al. (2010), which proposed "Conceptual homework questions co-created by the instructor and researchers in a Basic Circuits course".
+- [When students got feedback on their answers, strategy-reflection questions asking why the expert acted produced better learning than case-reflection questions asking what the expert did, especially for low-knowledge students](../claims/why-questions-beat-what-questions.md) [+W]
 
 ## Related Elements
 - [Socratic Questioning](socratic-questioning.md) — the disciplined, sequential form of conceptual questioning that probes assumptions and implications

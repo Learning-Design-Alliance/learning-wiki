@@ -36,7 +36,7 @@ sources:
 # Elaborative Reasoning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 48 claims (25 for, 17 mixed, 6 against) · 47 studies (28 causal, 9 quant-synthesis, 4 review, 4 associational, 2 qualitative), `q2`–`q4` · 21 of 47 report an effect size · 39 claims rest on one study
+> **Evidence** · 49 claims (26 for, 17 mixed, 6 against) · 48 studies (29 causal, 9 quant-synthesis, 4 review, 4 associational, 2 qualitative), `q2`–`q4` · 21 of 48 report an effect size · 40 claims rest on one study
 
 ## Conditional relationship
 
@@ -186,6 +186,7 @@ Immediate recall, delayed recall, explanation and transfer are separate claims; 
 - [Midwifery students perceived that generating learning materials deepened and made more lasting their knowledge of course topics](../claims/sglm-perceived-knowledge-increase-retention.md) [+W]
 - [For undergraduates who missed the pretest problem, reading a probability lesson twice led to higher posttest scores than answering embedded or how and why questions while reading it once](../claims/read-twice-beats-questioning-pretest-incorrect.md) [-W]
 - [Undergraduates answered only about half of embedded questions correctly and gave mostly inadequate or wrong answers to how and why questions while reading a probability lesson](../claims/poor-question-answer-quality-elaborative-interrogation-correlation.md) [-W]
+- [When students got feedback on their answers, strategy-reflection questions asking why the expert acted produced better learning than case-reflection questions asking what the expert did, especially for low-knowledge students](../claims/why-questions-beat-what-questions.md) [+W]
 
 ## Related Principles
 

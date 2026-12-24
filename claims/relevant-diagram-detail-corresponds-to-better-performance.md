@@ -9,6 +9,7 @@ generated:
   at: 2026-11-18
 evidence_strength: mixed
 newest_evidence: 2018
+source_checked: 2026-12-24
 sources:
   - id: alexandru-maries-and-chandralekha-singh-2018
     resource: "https://doi.org/10.1088/1361-6404/aa9038"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2` · `i3` large
-> **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2018 · checked against its sources 2026-12-24 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i3` On the two-dimensional problem 2, students who drew relevant detail 2 diagrams (with force components) scored significantly better than relevant detail 1 drawers (p < 0.001, effect size = 0.87), and relevant detail 1 drawers beat unproductive-diagram drawers (p = 0.008, effect size = 0.61). [→ Alexandru Maries and Chandralekha Singh 2018](#alexandru-maries-and-chandralekha-singh-2018)

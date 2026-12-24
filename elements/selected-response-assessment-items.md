@@ -13,7 +13,7 @@ generated:
 # Selected-Response Assessment Items
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 54 claims (10 for, 38 mixed, 6 against) · 43 studies (17 causal, 9 associational, 6 design, 5 review, 3 quant-synthesis, 2 qualitative, 1 theoretical), `q1`–`q3` · 11 of 43 report an effect size · 51 claims rest on one study
+> **Evidence** · 64 claims (11 for, 47 mixed, 6 against) · 48 studies (20 causal, 11 associational, 6 design, 5 review, 3 quant-synthesis, 2 qualitative, 1 theoretical), `q1`–`q3` · 11 of 48 report an effect size · 61 claims rest on one study
 
 ## Description
 In selected-response items — multiple-choice, true-false, and matching — students select a response the teacher or test developer provides rather than constructing one in their own words, so the item measures recognition rather than recall. Because results don't depend on a scorer's judgment (and so are often machine-scored), these items are called "objective," and their elimination of scoring error increases reliability. But teachers who rely on objective items exclusively risk reducing the validity of their overall assessment, since objective items aren't appropriate for every learning goal — effective assessment depends on aligning the technique to the actual goal (if the goal is for students to conduct an experiment, they should be asked to conduct one, not asked about conducting one).
@@ -113,6 +113,16 @@ Other common item-writing mistakes cut across formats: unclear wording (leaving 
 - [Long-menu questions were easier than Type A questions and showed no significant difficulty difference versus Pick N questions](../claims/long-menu-easier-than-type-a.md) [~W] — attached 2026-11-09 from Cerutti B et al. (2016), which proposed "Long-menu question format for computer-based assessment".
 - [Wording the answer choices as “amount of unbalanced charge” rather than “net charge” is associated with a larger fraction of introductory physics students recognizing that charges of opposite sign but equal absolute value correspond to equal amounts](../claims/unbalanced-charge-wording-increases-equal-amount-recognition.md) [+W] — attached 2026-11-18 from Alexis Olsho et al. (2020), which proposed "Charged Spheres two-version multiple-response assessment item probing interpretation of negative signs in charge".
 - [Students underprepared in math who finished chemistry with required weekly support sessions scored higher than college-ready students on open-ended final exam questions, with no reliable difference on multiple-choice questions](../claims/final-exam-open-ended-underprepared-significantly-higher.md) [~W]
+- [Five-option MCQs contain substantially more non-functioning distractors than three-option MCQs](../claims/five-option-mcq-more-non-functioning-distractors.md) [~W]
+- [ChatGPT-generated and educator-generated MCQs show no statistically significant difference in discriminative index in a real dental exam](../claims/chatgpt-educator-mcq-no-discrimination-difference.md) [~W]
+- [Case-based MCQ maintain discriminative power across academic levels while factual questions discriminate less in high scorers](../claims/case-based-mcq-maintain-discrimination.md) [~W]
+- [Faculty members cannot reliably assign a cognitive level to multiple-choice items, agreeing with consensus ratings on only 57% of items (κ = 0.33)](../claims/low-agreement-cognitive-level-classification.md) [~W]
+- [Faculty members' predictions of multiple-choice item difficulty are only weakly correlated with actual student scores, with correct difficulty estimates on 48% of items](../claims/faculty-item-difficulty-prediction-weak.md) [+W]
+- [Reducing MCQs from five to three options slightly raises item difficulty index without a statistically significant difference](../claims/three-option-mcq-difficulty-index-slightly-higher.md) [~W]
+- [Reducing MCQ distractors from three to two does not compromise item difficulty, discriminative power, or overall quality in second-year medical exams](../claims/two-vs-three-distractors-no-psychometric-difference.md) [~W]
+- [Bloom's taxonomy cognitive level of multiple-choice items shows no significant relationship to actual item difficulty or item discrimination](../claims/cognitive-level-no-relation-difficulty.md) [~W]
+- [Item difficulty was slightly higher (easier) for 3-option items on the ITE-CCM only, while item discrimination was similar between formats on both exams](../claims/three-option-item-difficulty-discrimination-similar.md) [~W]
+- [Factual MCQs are significantly more likely to be easy than clinical case-based MCQs, and absence of low-functioning distractors is inversely associated with item ease](../claims/factual-questions-easier-lfd-absence-inverse-ease.md) [~W]
 
 ## The evidence by question
 - *Which practice format: short answer, multiple choice, or matching the final test?* [Evidence on whether initial short-answer questions produce more learning than initial multiple-choice questions is mixed, with recent studies finding little or no difference](../claims/short-answer-versus-multiple-choice-retrieval-practice-evidence-is-mixed.md) [~M]

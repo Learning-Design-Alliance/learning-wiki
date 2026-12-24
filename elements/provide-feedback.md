@@ -13,7 +13,7 @@ generated:
 # Provide Feedback
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 43 claims (25 for, 16 mixed, 2 against) · 42 studies (13 causal, 9 quant-synthesis, 9 review, 3 associational, 3 qualitative, 3 design, 2 theoretical), `q1`–`q4` · 10 of 42 report an effect size · 37 claims rest on one study
+> **Evidence** · 46 claims (26 for, 18 mixed, 2 against) · 44 studies (13 causal, 11 quant-synthesis, 9 review, 3 associational, 3 qualitative, 3 design, 2 theoretical), `q1`–`q4` · 11 of 44 report an effect size · 40 claims rest on one study
 
 ## Description
 Providing feedback gives learners information about the gap between their current and desired performance, so they can correct errors and refine understanding. Effective feedback answers three questions: Where am I going? How am I doing? Where to next? ([Hattie & Timperley, 2007](https://doi.org/10.3102/003465430298487)). It functions as the corrective loop that makes [Practice](practice.md) productive rather than merely repetitive.
@@ -90,6 +90,9 @@ Feedback is among the most powerful influences on learning, but its effects are 
 - [Adult ESL learners given metalinguistic corrective feedback on their errors scored higher on explicit grammatical knowledge tests than learners given no feedback](../claims/metalinguistic-feedback-improves-explicit-knowledge-esl.md) [+W]
 - [A meta-analysis of seven studies detected no reliable difference between direct correction and metalinguistic explanation in how accurately second-language writers later used \"a\" and \"the\"](../claims/no-significant-difference-direct-vs-metalinguistic-feedback.md) [~W]
 - [Adult ESL learners given metalinguistic corrective feedback on their errors scored higher on implicit grammatical knowledge tests than learners given no feedback](../claims/metalinguistic-feedback-improves-implicit-knowledge-esl.md) [+W]
+- [Feedback has a positive overall effect on learning from text (g+ = 0.35) across 104 contrasts](../claims/feedback-positive-effect-learning-from-text.md) [+M]
+- [In experiments on acquisition of test content, delayed feedback was superior to immediate feedback on the original criterion measure (average effect size -0.36)](../claims/test-content-experiments-delayed-feedback-superior-es-neg036.md) [~W]
+- [The likely effect of verbal feedback in any individual new study ranges widely, from a very small detrimental effect to a very large beneficial effect (prediction interval −0.06 to 1.46)](../claims/feedback-prediction-interval-wide-variability.md) [~W]
 
 ## The evidence by question
 - *What should the feedback after a check say, and who or what should give it?* [Feedback improves learning by a medium amount on average, but its effect varies widely with the information it carries, and a substantial share of feedback effects are negative](../claims/feedback-improves-learning.md) [+S]

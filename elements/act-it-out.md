@@ -13,7 +13,7 @@ generated:
 # Act It Out
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 35 claims (26 for, 6 mixed, 3 against) · 46 studies (21 causal, 9 quant-synthesis, 9 review, 4 theoretical, 1 associational, 1 qualitative, 1 design), `q1`–`q4` · 13 of 46 report an effect size · 31 claims rest on one study
+> **Evidence** · 38 claims (28 for, 7 mixed, 3 against) · 48 studies (21 causal, 11 quant-synthesis, 9 review, 4 theoretical, 1 associational, 1 qualitative, 1 design), `q1`–`q4` · 15 of 48 report an effect size · 33 claims rest on one study
 
 ## Description
 Act It Out asks learners to physically perform a concept, process, historical event, social interaction, or procedure rather than only describe or discuss it. Learners take on roles, gesture abstract relationships, or simulate a system's behavior with their bodies, producing an enactive representation of the content that complements verbal and visual encoding.
@@ -83,6 +83,9 @@ Enactment leverages the self-performed, embodied encoding of content: motor enga
 - [Human Orrery activities with 10 to 16 year old children activate and link cognitive activities about kinematics and dynamics to sensori-motor activities](../claims/human-orrery-kinematics-sensorimotor-activation.md) [+W] — attached 2026-11-18 from E Rollinde (2019), which proposed "Human Orrery: a 12m by 12m human-scale Solar System map for enacting planetary motion"; tests this page's relationship.
 - [Through the eccentric orbit of a comet on the Human Orrery, students observed varying velocity and realized why force and speed are not directly related](../claims/comet-orbit-force-speed-not-directly-related.md) [+W] — attached 2026-11-18 from E Rollinde (2019), which proposed "Human Orrery: a 12m by 12m human-scale Solar System map for enacting planetary motion"; tests this page's relationship.
 - [Across 19 Turkish studies with control groups, teaching social studies through creative drama was followed by much higher achievement than in the control groups (pooled effect 1.17), with results varying widely between studies](../claims/creative-drama-large-positive-effect-social-studies-achievement.md) [+W]
+- [Physically enacting action phrases produces a large memory benefit over comparison encoding tasks, with the largest benefit over simple reading](../claims/enactment-large-pooled-memory-benefit.md) [+S]
+- [TPR-based instruction has a strong pooled effect on vocabulary learning achievement in a random-effects meta-analysis of 13 quasi-experimental studies](../claims/tpr-vocabulary-strong-pooled-effect.md) [+W]
+- [Teaching the written form of words significantly moderates TPR effects: studies teaching written forms averaged ES=1.777 versus 0.770 for those that did not](../claims/tpr-written-form-moderator-significant.md) [~W]
 
 ## The evidence by question
 

@@ -23,7 +23,7 @@ sources:
 # Deliberate Practice
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 25 claims (15 for, 10 mixed) · 50 studies (17 quant-synthesis, 14 causal, 10 review, 6 theoretical, 2 associational, 1 design), `q1`–`q4` · 14 of 50 report an effect size · 14 claims rest on one study
+> **Evidence** · 26 claims (16 for, 10 mixed) · 51 studies (18 quant-synthesis, 14 causal, 10 review, 6 theoretical, 2 associational, 1 design), `q1`–`q4` · 14 of 51 report an effect size · 15 claims rest on one study
 
 ## Conditional relationship
 
@@ -137,6 +137,10 @@ For example, a nursing student's objective in a skills course may be meeting the
 The expectation should weaken if comparisons of targeted component practice against whole-task repetition at equal time, with comparable learners and an aligned whole-task outcome, show no advantage, or an advantage that disappears at a delay or on new tasks. If the clinical-simulation effect turns out to come from the simulator or the extra practice time rather than from the standard, feedback and repetition, the deliberate-practice features are not the active ingredient. If gains in education and the professions stay as small as the correlational evidence suggests even under well-built standards, the page's scope should narrow to well-defined skills with fast feedback. If practice set just beyond reliable performance works no better than easier practice with more successful attempts, drop that condition. Do not protect the model by calling every failure "not really deliberate" after the fact.
 
 Drill performance, whole-task performance at the end of a session, retained performance, transfer to new tasks, and use where the learner wants it are separate claims. The present evidence establishes no session length, no number of attempts, no success rate during practice and no criterion for moving on.
+
+## Claims
+
+- [Simulation-based instruction with deliberate practice is far more effective for teaching quality than simulation without deliberate practice](../claims/deliberate-practice-simulation-teacher-prep.md) [+W]
 
 ## Related Principles
 

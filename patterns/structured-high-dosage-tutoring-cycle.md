@@ -14,7 +14,7 @@ grain_size: lesson
 # Structured High-Dosage Tutoring Cycle
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 30 claims (12 for, 17 mixed, 1 against) · 25 studies (9 causal, 7 quant-synthesis, 4 review, 2 associational, 2 design, 1 qualitative), `q1`–`q4` · 6 of 25 report an effect size · 29 claims rest on one study
+> **Evidence** · 33 claims (12 for, 18 mixed, 3 against) · 28 studies (11 causal, 7 quant-synthesis, 5 review, 2 associational, 2 design, 1 qualitative), `q1`–`q4` · 6 of 28 report an effect size · 32 claims rest on one study
 
 ## Description and scope
 
@@ -118,6 +118,9 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 ## Claims
 
 - [In the Perry Beeches Coaching Programme, more coaching time was associated with higher reading and writing scores, but time was tangled up with which school pupils attended](../claims/perry-beeches-coaching-dosage-outcome-relationship.md) [~W]
+- [Doubling daily intervention time in first grade was not associated with an increase in adequate intervention response](../claims/double-dose-time-not-increase-adequate-response.md) [-W]
+- [The scripted tutoring protocols prove transportable across sites, with high implementation fidelity at the distal site](../claims/tutoring-protocols-transportable-across-sites.md) [~W]
+- [The number of training sessions did not predict or moderate reading gains](../claims/training-sessions-not-predicting-reading-gains.md) [-W]
 
 ## Related Patterns
 - [Direct Instruction](../patterns/direct-instruction.md): explicit teaching of a skill in a planned sequence, usually to a class. This pattern adds a recurring one-to-one schedule and session-by-session targeting from performance data.

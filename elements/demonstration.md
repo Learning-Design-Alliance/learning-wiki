@@ -26,7 +26,7 @@ sources:
 # Demonstration
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 19 claims (13 for, 6 mixed) · 17 studies (12 causal, 2 review, 2 design, 1 theoretical), `q1`–`q3` · 0 of 17 report an effect size · 16 claims rest on one study
+> **Evidence** · 23 claims (13 for, 8 mixed, 2 against) · 19 studies (14 causal, 2 review, 2 design, 1 theoretical), `q1`–`q3` · 1 of 19 report an effect size · 20 claims rest on one study
 
 ## Description
 A demonstration presents a complete or partial model of a skill, process, or solution so learners can observe expert performance before attempting it themselves. The instructor or system makes thinking visible — articulating what is being done and why — rather than simply showing the end result.
@@ -80,6 +80,10 @@ Demonstrations reduce the cognitive burden of initial skill acquisition by givin
 - [Student grades were higher in the 2013 demonstration-rich course than in the conventionally taught 2011 course, and 2013 students rated the course highly](../claims/demonstration-rich-course-grade-improvement-2013.md) [+W] — attached 2026-11-17 from Muhammad Sabieh Anwar (2013), which proposed "A set of nearly a dozen robust in-class physics demonstrations performed during formal lecture time"; tests this page's relationship.
 - [Training with video solutions (with or without visual cues) produces significantly better near-transfer performance than visual cues alone in algebra-based physics](../claims/video-solutions-better-near-transfer-than-cues.md) [+W] — attached 2026-11-17 from Tianlong Zu et al. (2015), which proposed "Video solutions: narrated animations demonstrating how to solve a physics problem"; tests this page's relationship.
 - [Written evaluations after the demonstration at two Chilean public high schools showed students had a basic understanding of several quantum-related concepts developed in the activity](../claims/written-evaluations-basic-quantum-concept-understanding.md) [+W] — attached 2026-11-18 from María José Carreño et al. (2018), which proposed "Instrument-free 20-minute Bell test demonstration with bowls, foam spheres and blindfolds".
+- [Live demonstration produces higher manual construction scores than video-recorded demonstration in orthodontic wire bending](../claims/live-demonstration-higher-bcr-construction-scores-than-video.md) [-W]
+- [Procedural grading scores favor live demonstration over video demonstration, but the difference is not statistically significant](../claims/ld-grading-nonsignificant-advantage-dental.md) [~W]
+- [Buccal canine retractor construction scores did not differ significantly between students shown a video demonstration and students shown the video followed by a live demonstration](../claims/video-and-combined-demonstration-equal-bcr-construction.md) [~W]
+- [Preceding worked-example demonstrations do not significantly impact situational motivation or self-determination in technology-enhanced learning of sectional anatomy](../claims/worked-example-demonstrations-no-motivation-impact.md) [-W]
 
 ## Related Elements
 - [Practice](practice.md) — the necessary follow-on; demonstration without practice rarely transfers

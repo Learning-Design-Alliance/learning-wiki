@@ -23,7 +23,7 @@ sources:
 # Retrieval Practice
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 177 claims (85 for, 82 mixed, 10 against) · 115 studies (72 causal, 17 review, 9 quant-synthesis, 9 associational, 6 theoretical, 2 qualitative), `q1`–`q4` · 50 of 115 report an effect size · 154 claims rest on one study
+> **Evidence** · 208 claims (102 for, 91 mixed, 15 against) · 125 studies (81 causal, 18 review, 9 quant-synthesis, 9 associational, 6 theoretical, 2 qualitative), `q1`–`q4` · 53 of 125 report an effect size · 185 claims rest on one study
 
 ## Conditional relationship
 
@@ -309,6 +309,37 @@ A within-session quiz score, delayed recall, transfer to new questions and value
 - [Practice testing outperforms no-activity controls and restudy, with format and feedback moderators](../claims/practice-testing-superior-to-restudy.md) [~W]
 - [Practice tests are probably more effective than restudying for both retention of information and transfer of knowledge or skills.](../claims/practice-tests-probably-more-effective-than-restudying.md) [+W]
 - [In a model of retrieval practice, each earlier correct answer predicted more later success when the questions were short answer, and slightly more when they were applied, than when they were multiple choice or factual](../claims/successful-difficult-retrieval-greater-future-success.md) [~W]
+- [Telling children the correct answer after an error leads to better recall on the next test than asking them to guess again or choose from options without feedback](../claims/corrective-feedback-beats-second-guess-children-errors.md) [+W]
+- [Covert retrieval followed by feedback, with no overt response, is enough to produce a testing effect over restudy](../claims/covert-retrieval-produces-testing-effect.md) [+W]
+- [Taking initial tests on a series of word lists enhances final free-recall performance relative to studying without initial tests](../claims/initial-testing-enhances-final-recall.md) [+W]
+- [Keyword-retrieval groups reached initial retrieval success rates near or above 50 %, while the non-keyword testing group stayed around 25 %, in the two-time condition](../claims/keyword-mnemonic-raises-initial-retrieval-success-rate.md) [~W]
+- [During learning, study-only accuracy far exceeded test-study accuracy in both experiments, yet testing still improved final performance](../claims/learning-phase-accuracy-so-exceeds-ts.md) [+M]
+- [Competitive, hard-to-guess answer options generally enhance vocabulary retention (Experiments 3a and 3b).](../claims/competitive-answer-options-enhance-retention.md) [~W]
+- [Prequestions and postquestions yield equivalent delayed multiple choice performance, both exceeding restudy](../claims/prequestions-postquestions-equivalent-multiple-choice.md) [+W]
+- [Once corrective feedback is given, children who first chose among six options recall more corrections than children given standard feedback alone](../claims/multiple-choice-second-guess-then-feedback-children-errors.md) [+W]
+- [In a simulated classroom with art history lectures, prior short-answer tests produced the best performance on a criterial test 30 days later, and feedback had no effect](../claims/lecture-testing-effect-30-day-retention.md) [+W]
+- [Retrieval practice alone (two rounds) did not enhance 48-h-delayed vocabulary test performance relative to restudying (Experiment 1)](../claims/exp1-no-testing-effect-without-keyword-48h.md) [-W]
+- [In Experiment 2a (Finnish–German vocabulary), the 12-h sleep benefit and the test–delay interaction again appeared only for restudy after the wake delay, not for retrieval-practiced items or after sleep](../claims/exp2a-sleep-benefit-restudy-only-12h-wake-interaction.md) [~M]
+- [The pretesting effect persists when attention is directed via bolded keywords in both conditions](../claims/pretesting-effect-persists-with-bolded-keywords.md) [+W]
+- [Correct retrievals were faster and more accurate than restudied-only items at final test, but response speed did not differ between one and two prior tests](../claims/rt-advantage-prior-retrieval.md) [+W]
+- [Both teaching with retrieval and retrieval practice outperformed the arithmetic-problem control group on delayed comprehension](../claims/teaching-and-retrieval-practice-outperformed-control.md) [+W]
+- [Retrieval practice in classroom settings consistently improves student learning, with the majority of effect sizes medium or large](../claims/retrieval-practice-classroom-benefits-majority-medium-large.md) [+W]
+- [Practising retrieval in any question format enhances 1-week retention on both verbatim and inference questions relative to a no-retrieval study-only control](../claims/retrieval-practice-all-formats-enhance-retention.md) [+W]
+- [Higher-performing students report self-testing, study planning, and evaluating understanding more often than lower performers, who report passive strategies more](../claims/strategy-reports-differ-by-quiz-grade.md) [~W]
+- [Stepwise-MCQ benefits generalize across translation directions and across both easy-to-guess (noncompetitive) and hard-to-guess (competitive) answer options.](../claims/stepwise-mcq-benefits-generalize.md) [+W]
+- [In Experiment 1, the relationship between criterion level and final test performance was curvilinear (power function better than linear), showing diminishing returns](../claims/criterion-level-diminishing-returns-curvilinear.md) [~W]
+- [In Experiment 1, retrieval practice also enhanced the standard final test (56% vs. 34%), with a slightly smaller effect than for transfer](../claims/testing-effect-standard-final-test-experiment-1.md) [+W]
+- [Test-enhanced learning produced no significant difference on the end-of-year neuroanesthesia exam of first-year residents](../claims/tel-no-effect-end-of-year-neuroanesthesia-exam.md) [-W]
+- [Repeated MCQ test-enhanced learning produced no significant difference in delayed clinical-science assessment scores among first-year anesthesiology residents](../claims/tel-mcq-no-effect-clinical-science-neuroanesthesia.md) [-W]
+- [The endodontic testing effect remains significant after adjusting for prior course grade and sex, with a homogeneous effect across students](../claims/testing-effect-robust-to-prior-grade-sex.md) [+W]
+- [Testing effects hold in classrooms (g = 0.67) as in laboratories (g = 0.62), and are largest for secondary students (g = 0.83)](../claims/setting-and-education-level-moderators.md) [+W]
+- [Initial testing shifts the final-recall pattern across study lists from primacy to recency, with the testing effect absent for List 1](../claims/testing-shifts-list-primacy-to-recency.md) [~W]
+- [Repeated test examples are answered faster and more accurately than unique examples, supporting retrieval of specific examples](../claims/repeated-example-advantage-skill-acquisition.md) [+W]
+- [Teaching unaided and retrieval practice produced comparable delayed comprehension performance](../claims/teaching-comparable-to-retrieval-practice-delayed-test.md) [-W]
+- [Only 6% of classroom retrieval practice experiments were conducted in non-WEIRD countries, with no K-12 experiments outside WEIRD countries](../claims/weird-country-gap-classroom-retrieval-practice.md) [~W]
+- [Activation during unsuccessful retrieval did not predict later recall, but re-study following an error showed subsequent-memory effects including caudate and putamen](../claims/restudy-after-error-predicts-later-recall.md) [~W]
+- [The test-type by learning-condition interaction on delayed performance was significant in Experiment 1 but not in Experiment 2](../claims/test-condition-interaction-mixed-across-experiments.md) [~W]
+- [In the two-time testing condition, the STT retrieval-practice group did not significantly differ from the SRR restudy group on the delayed final test](../claims/two-time-retrieval-no-benefit-over-restudy-l2-vocabulary.md) [-W]
 
 ## Related Principles
 - [Pretesting (Prequestions Before Study)](pretesting.md)

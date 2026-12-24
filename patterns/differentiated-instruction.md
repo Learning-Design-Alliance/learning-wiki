@@ -14,7 +14,7 @@ grain_size: unit
 # Differentiated Instruction
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 35 claims (16 for, 16 mixed, 3 against) · 36 studies (13 causal, 7 qualitative, 7 design, 4 review, 2 quant-synthesis, 2 associational, 1 theoretical), `q1`–`q4` · 3 of 36 report an effect size · 32 claims rest on one study
+> **Evidence** · 36 claims (16 for, 17 mixed, 3 against) · 37 studies (14 causal, 7 qualitative, 7 design, 4 review, 2 quant-synthesis, 2 associational, 1 theoretical), `q1`–`q4` · 4 of 37 report an effect size · 33 claims rest on one study
 
 ## Description and scope
 
@@ -125,6 +125,7 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 ## Claims
 
 - [No reliable difference in mathematics attitude was detected between gifted fifth graders taught a differentiated fractions unit and matched classmates taught as usual, although attitudes rose only in the differentiated group](../claims/gifted-attitude-posttest-no-between-group-difference.md) [~W]
+- [A programme of interim assessments and data coaching (ANet) led teachers to report reviewing and using student data more often, but no reliable difference was detected in how often they differentiated instruction](../claims/anet-increases-data-review-and-use-frequency.md) [~W]
 
 ## Related Patterns
 - [Formative Assessment](formative-assessment.md): covers the evidence-gathering and feedback loop alone. Differentiated Instruction uses that loop to decide what content, tasks, products and groups to vary.

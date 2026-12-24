@@ -14,7 +14,7 @@ grain_size: unit
 # Part-Based Decomposition of Complex Terms
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 35 claims (21 for, 11 mixed, 3 against) · 20 studies (17 causal, 2 quant-synthesis, 1 review), `q2`–`q3` · 11 of 20 report an effect size · 30 claims rest on one study
+> **Evidence** · 37 claims (22 for, 11 mixed, 4 against) · 22 studies (18 causal, 3 quant-synthesis, 1 review), `q2`–`q3` · 11 of 22 report an effect size · 32 claims rest on one study
 
 ## Description and scope
 
@@ -119,6 +119,8 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Ninth graders taught English vocabulary through prefixes, roots and suffixes still scored higher on a delayed test than matched classmates taught definitions](../claims/smtv-outperforms-dmtv-retention.md) [+W]
 - [A 20-week academic vocabulary program helped sixth graders with low initial vocabulary most on taught words, breaking words into parts and writing, with no reliable difference by initial vocabulary in its small effect on comprehension of texts](../claims/alias-greater-response-for-low-initial-vocabulary.md) [+W]
 - [Average and low achievers taught English vocabulary through word parts scored higher on a delayed test than classmates taught definitions, with no reliable difference for high achievers](../claims/smtv-achiever-levels-retention.md) [+W]
+- [The structural group retained significantly more vocabulary than the contextual group on the delayed retention test, except among high achievers](../claims/retention-test-structural-advantage-except-high-achievers.md) [+W]
+- [Benefits of morphology instruction show little evidence of retention at follow-up, though follow-up data were sparse](../claims/morphology-followup-retention-limited-evidence.md) [-W]
 
 ## Related Patterns
 - [Direct Instruction](../patterns/direct-instruction.md): a general explicit-teaching routine. This pattern uses direct instruction only for the part inventory and then turns to modeled, guided, faded and spaced inference practice.

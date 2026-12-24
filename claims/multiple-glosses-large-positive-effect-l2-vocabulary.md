@@ -9,6 +9,7 @@ generated:
   at: 2026-10-31
 evidence_strength: moderate
 newest_evidence: 2014
+source_checked: 2026-12-24
 sources:
   - id: vahideh-sadat-vahedi-2014
     resource: "https://doi.org/10.18052/www.scipress.com/ilshs.13.10"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · quant-synthesis `r3` · `q3`
-> **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2014 · checked against its sources 2026-12-24 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` The overall weighted mean effect size of multiple versus single glosses on L2 vocabulary acquisition is +0.839, a large effect by Cohen's rules, with a 95% CI of 0.562 to 1.116 that excludes zero. [→ Vahideh Sadat Vahedi 2014](#vahideh-sadat-vahedi-2014)

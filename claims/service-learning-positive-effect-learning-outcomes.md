@@ -9,6 +9,7 @@ generated:
   at: 2026-10-31
 evidence_strength: moderate
 newest_evidence: 2012
+source_checked: 2026-12-24
 sources:
   - id: jami-l-warren-2012
     resource: "https://eric.ed.gov/?id=EJ988320"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r2` · `q3` · `i1` small
-> **Currency** · newest study 2012 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2012 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i1` Across 11 quasi-experimental studies comparing service-learning and non-service-learning students, the sample size-weighted mean effect size on student learning outcomes was d = .332. [→ Jami L. Warren 2012](#jami-l-warren-2012)

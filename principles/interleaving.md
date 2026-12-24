@@ -55,7 +55,7 @@ sources:
 # Interleaving
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 70 claims (35 for, 32 mixed, 3 against) · 54 studies (31 causal, 11 review, 6 quant-synthesis, 4 theoretical, 1 associational, 1 qualitative), `q1`–`q4` · 30 of 54 report an effect size · 63 claims rest on one study
+> **Evidence** · 86 claims (40 for, 42 mixed, 4 against) · 59 studies (36 causal, 11 review, 6 quant-synthesis, 4 theoretical, 1 associational, 1 qualitative), `q1`–`q4` · 32 of 59 report an effect size · 79 claims rest on one study
 
 ## Conditional relationship
 
@@ -208,6 +208,22 @@ The expectation should weaken if comparisons with comparable learners find no ad
 - [In a calculus course, the final exam advantage of the interleaved homework section was larger for students with lower midterm scores, though ceiling effects may contribute](../claims/interleaving-disproportionately-benefits-lower-midterm-scores.md) [~W]
 - [Random practice versus blocked practice shows no statistically significant difference on procedural performance tests](../claims/random-vs-blocked-practice-no-significant-difference.md) [-W]
 - [Blocked versus interleaved GPC practice showed no clear difference in first-grade test performance](../claims/blocked-interleaved-gpc-null.md) [~W]
+- [Random-acquisition groups transfer better than blocked-acquisition groups, with the advantage most distinct for the more complex transfer task](../claims/ci-random-acquisition-better-transfer.md) [+W]
+- [Only 20% of pooled performance outcomes agree with the paradoxical contextual interference effects](../claims/ci-paradox-supported-in-20-percent-outcomes.md) [-W]
+- [Forgetting between the study phase and final test is greater under unmixed (blocked) study than mixed study](../claims/greater-forgetting-unmixed-than-mixed-study-phase.md) [+W]
+- [The interleaving benefit appeared for each of the four problem kinds, with larger effect sizes for kinds introduced later in the practice phase](../claims/interleaving-benefit-all-four-problem-kinds-later-larger.md) [+M]
+- [Interleaved practice improves formula retrieval and final test performance for math volume problems compared with blocked practice](../claims/interleaving-benefits-volume-formula-learning.md) [+W]
+- [Standard interleaving of similar volume problems produced no greater final test performance than remote interleaving with dissimilar filler problems](../claims/no-advantage-standard-over-remote-interleaving.md) [~W]
+- [Adding temporal spacing to interleaved schedules marginally decreased classification performance (Experiment 2)](../claims/spacing-harms-interleaved-classification.md) [~W]
+- [Study schedule and temporal spacing interact in determining classification performance (Experiment 2)](../claims/schedule-spacing-interaction-classification.md) [~W]
+- [The interleaving benefit for math volume problems is the same size with or without discriminative contrast, supporting the distributed-practice hypothesis](../claims/distributed-practice-drives-interleaving-effect.md) [~W]
+- [Frequent alternation of categories yields more interrelated concepts than infrequent alternation, as indicated by a diagnosticity-by-alternation interaction](../claims/frequent-category-alternation-interrelated-concepts.md) [+W]
+- [Remote interleaving outperformed remote blocking on key measures in Experiment 2, though combined-score advantages over blocked controls were not significant](../claims/remote-interleaving-beats-remote-blocking.md) [~W]
+- [Random (high contextual interference) practice impairs acquisition performance relative to blocked practice, with the interference present from the first trial](../claims/ci-random-practice-slows-acquisition.md) [~W]
+- [Marginal time × condition and time × condition × pretest interactions indicate schedule effects vary by test timing and prior knowledge](../claims/time-condition-pretest-interactions.md) [~W]
+- [The remote-practice advantage appears for difficult (spheroid) but not easy (wedge) problems, moderating the interleaving effect](../claims/problem-difficulty-moderates-remote-advantage.md) [~W]
+- [Interleaving task types yields more efficient representational knowledge than interleaving representations](../claims/int-types-representational-efficiency-advantage.md) [~W]
+- [Prior knowledge moderates the benefit of blocked versus interleaved representation sequencing](../claims/prior-knowledge-moderates-sequencing-benefit.md) [~W]
 
 ## Related Principles
 - [Spaced Learning](spaced-learning.md) — when practice of the same thing recurs; usually confounded with interleaving

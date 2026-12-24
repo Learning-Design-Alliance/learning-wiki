@@ -9,6 +9,7 @@ generated:
   at: 2026-11-19
 evidence_strength: weak
 newest_evidence: 2021
+source_checked: 2026-12-24
 sources:
   - id: kenneth-holstein-and-shayan-doroudi-2021
     resource: "https://doi.org/10.48550/arXiv.2104.12920"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · theoretical `r3` · `q2`
-> **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2021 · checked against its sources 2026-12-24 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` MOOCs disproportionately serve high-SES students, many with advanced degrees; social belonging and value-affirmation interventions increased persistence and completion rates for students from less developed countries, potentially eliminating the country-level completion gap. [→ Kenneth Holstein and Shayan Doroudi 2021](#kenneth-holstein-and-shayan-doroudi-2021)

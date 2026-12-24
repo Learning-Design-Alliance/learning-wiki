@@ -9,6 +9,7 @@ generated:
   at: 2026-12-11
 evidence_strength: moderate
 newest_evidence: 2022
+source_checked: 2026-12-24
 sources:
   - id: daniel-tan-lei-shek-2022
     resource: "https://doi.org/10.3390/ijerph19084832"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i1` small
-> **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2022 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i1` The combined experimental group outperformed controls on academic performance (d = 0.38), with small effects on autonomy (d = 0.09) and personal growth (d = 0.07). [→ Daniel Tan Lei Shek 2022](#daniel-tan-lei-shek-2022)

@@ -22,7 +22,7 @@ sources:
 # Cognitive Disequilibrium
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 39 claims (20 for, 15 mixed, 4 against) · 36 studies (15 causal, 6 quant-synthesis, 5 review, 5 theoretical, 2 qualitative, 2 design, 1 associational), `q1`–`q4` · 8 of 36 report an effect size · 34 claims rest on one study
+> **Evidence** · 40 claims (21 for, 15 mixed, 4 against) · 37 studies (15 causal, 7 quant-synthesis, 5 review, 5 theoretical, 2 qualitative, 2 design, 1 associational), `q1`–`q4` · 8 of 37 report an effect size · 35 claims rest on one study
 
 ## Conditional relationship
 
@@ -147,6 +147,7 @@ Surprise or confusion during the lesson, a correct answer immediately after it, 
 - [Refutation text type shows no significant effect on binary True/False posttest scores](../claims/refutation-texts-no-tf-effect.md) [-M]
 - [Reading standard, positive, or negative refutation texts yields significantly higher open-ended explanation scores than reading non-refutation texts in adults](../claims/refutation-texts-explanation-knowledge-revision-adults.md) [+W]
 - [Reading refutation texts (standard, positive, or negative) yields significantly higher combined True/False-plus-explanation scores than non-refutation texts](../claims/refutation-texts-combined-score-advantage.md) [+W]
+- [Refutation text outperforms all coded comparison conditions, and methodological features (comparison type, learner age, prior knowledge, assignment, test format, location) did not significantly moderate the effect](../claims/refutation-text-methodological-features-no-moderation.md) [+W]
 
 ## Related Principles
 - [Error Analysis](error-analysis.md) — cognitive disequilibrium often begins by surfacing and examining an incorrect but plausible model

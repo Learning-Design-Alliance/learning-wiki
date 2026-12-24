@@ -9,6 +9,7 @@ generated:
   at: 2026-11-02
 evidence_strength: mixed
 newest_evidence: 2011
+source_checked: 2026-12-24
 sources:
   - id: wu-yuin-hwang-guo-liang-hsu-2011
     resource: "https://eric.ed.gov/?id=EJ932242"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2`
-> **Currency** · newest study 2011 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2011 · checked against its sources 2026-12-24 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` In phase 1, without sharing, no reliable difference in post-test scores was detected between the two classes using the web annotation tool (VPEN) and the two using paper and pen, adjusting for pre-test scores (F(1,120)=2.520, p=.115). [→ Wu-Yuin Hwang & Guo-Liang Hsu 2011](#wu-yuin-hwang-guo-liang-hsu-2011)

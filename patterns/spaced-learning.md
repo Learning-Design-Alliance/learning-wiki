@@ -14,7 +14,7 @@ grain_size: course
 # Spaced Learning
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 107 claims (47 for, 54 mixed, 6 against) · 90 studies (51 causal, 15 review, 9 quant-synthesis, 8 associational, 4 theoretical, 2 design, 1 qualitative), `q1`–`q4` · 25 of 90 report an effect size · 95 claims rest on one study
+> **Evidence** · 123 claims (55 for, 60 mixed, 8 against) · 98 studies (57 causal, 15 review, 10 quant-synthesis, 9 associational, 4 theoretical, 2 design, 1 qualitative), `q1`–`q4` · 29 of 98 report an effect size · 111 claims rest on one study
 
 ## Description
 
@@ -199,6 +199,22 @@ The examples are local design instances, not additional observations from those 
 - [Adding spaces to SMART Spaces science slides gave no reliable gain in total test scores over the same slides without spaces in a small pilot trial](../claims/smart-spaces-spacing-no-reliable-gain-over-same-slides.md) [-W]
 - [SMART Spaces lessons combining ten-minute and 24-hour spaces gave slightly higher science gains than usual teaching in a small pilot trial (g = 0.19)](../claims/smart-spaces-significant-benefit-over-no-spaces-control-g019.md) [+W]
 - [Undergraduates learning African country locations gained more per practice trial when items were spaced by both accuracy and response time than under Atkinson's (1972) accuracy-based scheduling, immediately and a week later](../claims/arts-greater-trial-efficiency-than-atkinson.md) [~W]
+- [Spaced digital simulation produces a large improvement in learners' skills compared with massed simulation](../claims/spaced-digital-simulation-large-skill-gain-over-massed.md) [+W]
+- [Increasing the spacing of retrieval practice significantly reduces quiz performance during the course](../claims/increased-spacing-lowers-quiz-performance-precalc.md) [~W]
+- [Spaced retrieval practice did not significantly improve criterial-test performance in any of eight STEM courses in the full dataset](../claims/no-significant-spacing-effect-criterial-test-full-dataset.md) [-W]
+- [No overall difference in training-session scores between mass and spaced learning groups](../claims/no-group-difference-during-training-sessions.md) [~W]
+- [Retention declined from 1 to 7 days and was significantly better after wider spacing of practice on delayed tests](../claims/retention-interval-and-spacing-main-effects.md) [+W]
+- [Percentage improvements from optimal versus zero-day gaps grow with retention interval, reaching 111% for recall at a 70-day RI](../claims/percentage-improvements-optimal-gap-by-ri.md) [+W]
+- [After removing ceiling and low-reliability items, spacing significantly improved criterial-test performance in Chemistry for Health Professionals (g = 0.24)](../claims/spacing-improved-criterial-test-chemistry-health-filtered.md) [+W]
+- [Spaced online education produces a small improvement in postintervention knowledge compared with massed online education in health professionals](../claims/spaced-online-education-small-knowledge-advantage-over-massed.md) [+W]
+- [Spacing study trials across sessions without mixing topics improves recall, but mixing adds no further benefit (Experiment 4)](../claims/exp4-spacing-without-mixing-improves-recall-mixing-adds-nothing.md) [+W]
+- [After filtering, spacing significantly improved practice-quiz performance in Diversity of Life (g = -0.33)](../claims/spacing-improved-practice-performance-diversity-of-life-filtered.md) [+W]
+- [Clumped schedules do not differ from massed schedules on complex generalization gains](../claims/clumped-massed-no-difference-complex.md) [-W]
+- [Daily and weekly training outperform quarterly on adequate ventilation volume at session 4](../claims/ventilation-volume-daily-weekly-beat-quarterly.md) [+W]
+- [Spacing significantly reduced practice-quiz performance in only one of eight courses (Unity of Life), with a small effect size](../claims/spacing-reduced-practice-performance-unity-of-life-only.md) [~W]
+- [Replacing Leitner with HLR in production slightly increased overall activity and lessons but significantly decreased practice-session retention](../claims/hlr-vs-leitner-experiment-practice-decrease.md) [~M]
+- [Memory recall declines over the 12-hour retention interval between encoding and retrieval](../claims/memory-declines-over-12-hour-interval.md) [~W]
+- [Random termination of practice periods does not reduce micro-offline gains, ruling out preemptive motor slowing](../claims/unpredictable-practice-termination-rules-out-preemptive-slowing.md) [~W]
 
 ## Examples
 - [Memdora collaborative deck layer](../designs/memdora-collaborative-deck-layer.md) — a teacher's shared deck updates for all followers while each learner's spacing stays individual

@@ -9,6 +9,7 @@ generated:
   at: 2026-12-11
 evidence_strength: moderate
 newest_evidence: 2024
+source_checked: 2026-12-24
 sources:
   - id: nowbuth-2024
     resource: "https://doi.org/10.1186/s12909-024-06512-w"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · review `r2` · `q2`
-> **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2024 · checked against its sources 2026-12-24 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Across the studies the review synthesised, ERs were reported to increase student engagement, motivation, and knowledge, mostly in single-group designs, with improvements in performance, confidence, and interest in specific medical areas. [→ Nowbuth 2024](#nowbuth-2024)

@@ -13,7 +13,7 @@ generated:
 # Dialogic Reading
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 9 claims (6 for, 3 mixed) · 16 studies (6 quant-synthesis, 5 causal, 2 review, 2 associational, 1 qualitative), `q2`–`q4` · 6 of 16 report an effect size · 5 claims rest on one study
+> **Evidence** · 10 claims (6 for, 4 mixed) · 18 studies (7 causal, 6 quant-synthesis, 2 review, 2 associational, 1 qualitative), `q1`–`q4` · 6 of 18 report an effect size · 5 claims rest on one study
 
 ## Description
 Dialogic reading is a shared-reading technique in which the adult shifts from reading *to* the child to reading *with* the child, using structured prompts (completion, recall, open-ended, wh-, and distancing questions), expansions of the child's utterances, and corrective feedback. The child progressively takes on more of the storytelling role, making the reading session a scaffolded conversation about the text rather than a passive read-aloud.
@@ -59,6 +59,7 @@ Dialogic reading reliably improves expressive vocabulary and oral language in yo
 - [Adapted dialogic reading in one setting (home only or whole class only) went with higher expressive language scores, while reading in both settings went with higher print awareness than home-only reading and mixed phonological awareness results](../claims/adr-treatment-intensity-moderates-language-literacy-outcomes.md) [~W] — attached 2026-12-02 from Cevriye Ergül et al. (2016), which proposed "Adapted Dialogic Reading Program (ADR) for Turkish kindergarteners from low socio-economic backgrounds".
 - [No reliable difference in reading ability was detected between Chatterbooks Plus, which adds 15 minutes of dialogic reading, and usual lessons](../claims/chatterbooks-plus-no-impact-reading-ability.md) [~W]
 - [Preschoolers whose teachers read them science stories interactively for eight weeks scored higher on expressive vocabulary afterwards than children on the regular programme, with no reliable difference detected in receptive vocabulary](../claims/posttest-between-group-expressive-significant-receptive-null.md) [+W]
+- [Dialogic reading style was associated with better understanding of book content but not with applying the content, per the authors' interpretation of control-question performance](../claims/dialogic-reading-facilitates-understanding-not-application.md) [~S]
 
 ## The evidence by question
 

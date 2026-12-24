@@ -13,7 +13,7 @@ generated:
 # Multimedia Instruction
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 122 claims (71 for, 46 mixed, 5 against) · 119 studies (90 causal, 11 quant-synthesis, 11 review, 3 theoretical, 2 associational, 2 qualitative), `q1`–`q4` · 33 of 119 report an effect size · 110 claims rest on one study
+> **Evidence** · 129 claims (73 for, 51 mixed, 5 against) · 122 studies (93 causal, 11 quant-synthesis, 11 review, 3 theoretical, 2 associational, 2 qualitative), `q1`–`q4` · 34 of 122 report an effect size · 117 claims rest on one study
 
 ## Description
 Multimedia instruction is the element in which teaching combines spoken or written language with visuals, diagrams, animation, or other media in a coordinated instructional sequence. It is useful when multiple representations clarify explanation and support comprehension.
@@ -158,6 +158,13 @@ Multimedia instruction is the element in which teaching combines spoken or writt
 - [Teacher trainees taught learning theories with video podcasts gained more on a psychology test than a matched group taught conventionally, though no reliable difference in gains was detected on application questions](../claims/video-podcast-pretest-equivalent-posttest-difference.md) [~W]
 - [Beginner EFL students aged 12-14 whose teachers used comic strips made with Pixton scored higher on a grammar and vocabulary post-test than classes taught with posters, flashcards and slides](../claims/pixton-comic-strips-improve-efl-grammar-vocabulary-posttest.md) [+W]
 - [Seven days of English lessons using multimedia with physical objects to handle produced no reliable difference in preschoolers' working memory scores compared with conventional multimedia](../claims/grasplearn-no-wmc-gain-over-clearn.md) [~W]
+- [On the global rating scale, all intervention groups except the control improved significantly, and both multimedia-based groups outgained the practical training group](../claims/global-rating-scale-multimedia-groups-outgain-practical.md) [+W]
+- [All narration or animation treatments exceeded a no-instruction control on retention in the pump lesson, with only one difference among the treatments](../claims/mayer-anderson-1992-retention-pumps.md) [+W]
+- [Students rated digital storytelling positively but a minority of the experimental group did not prefer it over standard teaching](../claims/eds-student-perceptions-economics-mixed.md) [~W]
+- [Caption type produced no differences in vocabulary recall scores, with clear ceiling effects in the tested vocabulary](../claims/no-vocabulary-recall-differences-ceiling-effects.md) [~W]
+- [The animation advantage is largest when instruction includes no accompanying text](../claims/animation-advantage-largest-without-accompanying-text.md) [~W]
+- [Watching a five-minute instructional video immediately before the first clinical UC performance does not significantly improve performance compared with no preparation](../claims/pre-performance-video-no-significant-gain-uc.md) [~W]
+- [Total PBLS sequence time is closest to the 80-second benchmark for video instruction, with all three pairwise group differences significant](../claims/video-instruction-closest-to-pbls-time-benchmark.md) [~M]
 
 ## The evidence by question
 - *Do words with a relevant picture beat words alone?* [Adding an illustration to a short text improves university students' learning in two small experiments, while adding animation to captions does not improve recall](../claims/multimedia-principle-improves-learning.md) [+S]

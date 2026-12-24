@@ -9,6 +9,7 @@ generated:
   at: 2026-12-10
 evidence_strength: moderate
 newest_evidence: 2021
+source_checked: 2026-12-24
 sources:
   - id: melanie-marita-beudels-2021
     resource: "https://doi.org/10.3390/educsci11110744"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r?` · `q2`
-> **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2021 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Pre-service primary teachers attending the interdisciplinary course showed significant short-term and long-term cognitive gains in science and technology content knowledge, whereas the baseline group revealed no significant changes. [→ Melanie Marita Beudels 2021](#melanie-marita-beudels-2021)

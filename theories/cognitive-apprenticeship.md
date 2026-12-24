@@ -13,7 +13,7 @@ generated:
 # Cognitive Apprenticeship
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 21 claims (13 for, 6 mixed, 2 against) · 15 studies (9 causal, 3 qualitative, 2 theoretical, 1 associational), `q1`–`q3` · 1 of 15 report an effect size · 21 claims rest on one study
+> **Evidence** · 22 claims (13 for, 7 mixed, 2 against) · 15 studies (9 causal, 3 qualitative, 2 theoretical, 1 associational), `q1`–`q3` · 1 of 15 report an effect size · 22 claims rest on one study
 
 ## Description
 Cognitive apprenticeship is the theory that complex thinking is learned through modeled expert performance, coached participation, scaffolding, articulation, reflection, and gradual fading in authentic tasks.
@@ -41,6 +41,7 @@ Cognitive apprenticeship is the theory that complex thinking is learned through 
 - [Community college technical mathematics classes taught by cognitive apprenticeship scored higher than lecture classes on hourly trigonometry tests, with no reliable difference detected on the end-of-course exams](../claims/hourly-exam-differences-trigonometry-not-algebra.md) [~W]
 - [Coached interns completed more checklist behaviors on videotaped encounters than uncoached interns (median 19/23 vs 16/23)](../claims/coached-interns-more-checklist-behaviors.md) [+W] — attached 2026-12-24 from Graddy R et al. (2020), which proposed "Coaching paradigm for graduate medical education"; tests this page's relationship.
 - [Coached interns received higher overall consultation grades than controls (median B+ vs B−/C+)](../claims/coached-interns-higher-consultation-grades.md) [+W] — attached 2026-12-24 from Graddy R et al. (2020), which proposed "Coaching paradigm for graduate medical education"; tests this page's relationship.
+- [Extended modelling and extended coaching did not differ significantly in static image interpretation or practical skills scores](../claims/no-group-difference-static-interpretation-practical-skills.md) [~W]
 
 ## Related Theories
 

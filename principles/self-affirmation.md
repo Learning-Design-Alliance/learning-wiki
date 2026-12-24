@@ -13,7 +13,7 @@ generated:
 # Self Affirmation
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 26 claims (10 for, 12 mixed, 4 against) · 21 studies (11 causal, 3 review, 3 design, 2 quant-synthesis, 1 associational, 1 qualitative), `q1`–`q4` · 6 of 21 report an effect size · 22 claims rest on one study
+> **Evidence** · 32 claims (12 for, 14 mixed, 6 against) · 24 studies (13 causal, 4 review, 3 design, 2 quant-synthesis, 1 associational, 1 qualitative), `q1`–`q4` · 7 of 24 report an effect size · 28 claims rest on one study
 
 ## Conditional relationship
 
@@ -137,6 +137,12 @@ Grades in the targeted course, overall GPA, persistence, test anxiety and long-t
 - [Hispanic seventh graders scored lower in reading and mathematics in the comparison group, but not among students randomly assigned to brief self-affirmation writing](../claims/self-affirmation-erased-hispanic-test-score-gap.md) [+W]
 - [Self-affirmation writing showed no detectable reduction in the Black-White test score gap among seventh graders in a district-wide randomised trial](../claims/self-affirmation-no-black-white-gap-reduction.md) [-W]
 - [Brief self-affirmation writing produced no detectable average gain in seventh graders' state test scores in a district-wide randomised trial](../claims/self-affirmation-no-overall-test-score-effect.md) [-W]
+- [Values affirmation integrated into college science courses reduces gender and social class achievement gaps, but effects are context-sensitive](../claims/values-affirmation-college-gaps.md) [~M]
+- [The null effects in cohort 2 were significantly different from the persistent benefits observed in cohort 1 in the same setting.](../claims/cohort-difference-significant.md) [~W]
+- [Values affirmation significantly improved final course grades for first-generation students in introductory biology, reducing the social class achievement gap by 50%](../claims/values-affirmation-improves-fg-biology-grades.md) [+W]
+- [The VA (values-affirmation) intervention showed no significant effects on course grades, and its previously reported benefit for FG students was not replicated](../claims/va-intervention-no-effects-nonreplication.md) [-W]
+- [Intervention and control essays differed in word usage: the intervention group used more 'I' and 'Self' pronouns while the control group used more 'Other' pronouns, indicating the task was completed as instructed](../claims/liwc-essay-word-differences-conditions.md) [+W]
+- [A brief written self-affirmation intervention produced a significant ethnicity by intervention interaction on adjusted written examination scores, driven by lower performance in white intervention students rather than improved ethnic minority performance](../claims/self-affirmation-written-interaction-reversed-direction.md) [-W]
 
 ## Related Principles
 - [Check-ins](check-ins.md) — low-stakes affective touchpoints that, like affirmation, surface and regulate learner emotional states before demanding tasks

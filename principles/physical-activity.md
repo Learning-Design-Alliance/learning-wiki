@@ -26,7 +26,7 @@ sources:
 # Physical Activity
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 55 claims (28 for, 25 mixed, 2 against) · 42 studies (16 causal, 12 quant-synthesis, 8 review, 3 qualitative, 1 associational, 1 design, 1 theoretical), `q1`–`q4` · 10 of 42 report an effect size · 49 claims rest on one study
+> **Evidence** · 58 claims (28 for, 26 mixed, 4 against) · 44 studies (17 causal, 12 quant-synthesis, 9 review, 3 qualitative, 1 associational, 1 design, 1 theoretical), `q1`–`q4` · 10 of 44 report an effect size · 52 claims rest on one study
 
 ## Conditional relationship
 
@@ -188,6 +188,9 @@ Claims this page cited before it was rewritten as a conditional model, and other
 - [Across 29 controlled studies, positive overall effects of school-based PA on mathematics performance appear in 45% of studies and neutral effects in 52%, with only one negative subgroup result](../claims/pa-interventions-45-percent-positive-math.md) [~W]
 - [Classroom-based physical activity interventions showed no statistically significant pooled effect on children's physical activity levels (SMD = 0.40, CI crossing zero)](../claims/classroom-physical-activity-no-effect-overall-pa.md) [~W]
 - [In a cluster randomised trial of schoolMAX for children with autism, no differences from usual services were found on recess social interactions or academic skills](../claims/schoolmax-no-effect-recess-academic-outcomes.md) [-M]
+- [Active breaks show no significant effect on concentration versus controls (pooled ES = 0.19, trivial), though removing one study reveals a small significant effect](../claims/active-breaks-concentration-null-effect.md) [-W]
+- [The 20-week physical activity intervention had no statistically significant effect on selective attention, measured as concentration performance or error percentage](../claims/pa-intervention-no-effect-selective-attention.md) [-W]
+- [Evidence for beneficial effects of PA interventions on cognitive and overall academic performance in children is currently inconclusive](../claims/pa-cognitive-academic-evidence-inconclusive.md) [~W]
 
 ## Related Principles
 - [Mindfulness Activities](mindfulness-activities.md) — both can function as readiness and regulation supports before or during learning.

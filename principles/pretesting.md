@@ -38,7 +38,7 @@ sources:
 # Pretesting (Prequestions Before Study)
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 37 claims (10 for, 23 mixed, 4 against) · 46 studies (29 causal, 6 quant-synthesis, 6 review, 4 theoretical, 1 associational), `q1`–`q4` · 19 of 46 report an effect size · 25 claims rest on one study
+> **Evidence** · 42 claims (14 for, 23 mixed, 5 against) · 47 studies (30 causal, 6 quant-synthesis, 6 review, 4 theoretical, 1 associational), `q1`–`q4` · 20 of 47 report an effect size · 30 claims rest on one study
 
 ## Conditional relationship
 
@@ -172,6 +172,11 @@ The expectation should weaken if classroom comparisons with comparable learners 
 - [L2 students taught writing with group dynamic assessment gained more from pretest to posttest than a control group, whose mean score did not rise](../claims/gda-difference-scores-only-experimental-changed.md) [+W]
 - [After a semester of Wikipedia-corpus vocabulary lessons, learners' average posttest score was only 0.2 points above that of conventionally taught learners, and both groups scored below their pretest](../claims/wikipedia-corpus-overall-posttest-significant-advantage.md) [~W]
 - [Phoneme deletion gains occurred in both experimental groups but not the control groups, and pretest L3 phoneme differences between the two experimental groups disappeared at posttest](../claims/phoneme-deletion-experimental-gains.md) [+W]
+- [The pretesting effect persists when attention is directed via bolded keywords in both conditions](../claims/pretesting-effect-persists-with-bolded-keywords.md) [+W]
+- [Errorful learning shows no memory advantage over long reading when total study time is equated for trivia questions](../claims/errorful-learning-no-benefit-equated-time-trivia.md) [-W]
+- [The pretesting effect persists after a one-week delay between study and final test](../claims/pretesting-effect-persists-one-week-delay.md) [+W]
+- [Pretesting does not impair retention of untested items, though effects on untested items vary across experiments](../claims/pretesting-no-cost-to-untested-items.md) [+W]
+- [The opt-out and curiosity–accuracy findings replicate in a larger UK sample (Experiment 3A)](../claims/opt-out-curiosity-findings-replicate-uk-sample.md) [+M]
 
 ## Related Principles
 

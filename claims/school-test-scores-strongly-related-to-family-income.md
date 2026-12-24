@@ -9,6 +9,7 @@ generated:
   at: 2026-10-08
 evidence_strength: weak
 newest_evidence: 2020
+source_checked: 2026-12-24
 sources:
   - id: elaine-m-allensworth-and-andrew-zou-2020
     resource: "https://consortium.uchicago.edu/publications/supporting-neighborhood-schools-from-pre-k-through-high-school"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2` · `i3` large
-> **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2020 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 > **Design limits** · Elaine M. Allensworth and Andrew Zou 2020: no comparison group (read from the study by two models, 2026-10-25)
 
 ## Subclaims

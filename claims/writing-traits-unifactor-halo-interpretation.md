@@ -41,7 +41,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · associational `r1` · `q2`
-> **Currency** · newest study 1999 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2002**: tool and model accuracy changes quickly
+> **Currency** · newest study 1999 · 1 of 3 entries checked against their sources (automated) · not reviewed by a person · **overdue for a recheck since 2002**: tool and model accuracy changes quickly
 
 ## Subclaims
 `q2 i?` Principal components factor analysis of trait ratings loaded on raters rather than analytic traits, supporting a unifactor interpretation with a halo effect for all raters. [→ Haladyna and Hess 1999](#haladyna-and-hess-1999)

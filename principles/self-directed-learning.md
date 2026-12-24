@@ -18,7 +18,7 @@ sources:
 # Self-Directed Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 64 claims (19 for, 42 mixed, 3 against) · 78 studies (21 review, 20 causal, 15 quant-synthesis, 9 theoretical, 8 associational, 4 qualitative, 1 design), `q1`–`q4` · 15 of 78 report an effect size · 51 claims rest on one study
+> **Evidence** · 71 claims (21 for, 46 mixed, 4 against) · 85 studies (26 causal, 22 review, 15 quant-synthesis, 9 theoretical, 8 associational, 4 qualitative, 1 design), `q1`–`q4` · 16 of 85 report an effect size · 58 claims rest on one study
 
 ## Conditional relationship
 
@@ -174,6 +174,13 @@ Completion, achievement at the end of the course, self-reported autonomy or moti
 - [In a single-group pre-post study, self-rated self-directed learning ability scores rose significantly among BA pragmatists and theorists, while no significant pre-post rise was reported among BA activists and reflectors](../claims/ba-pragmatists-theorists-only-improved-sdl-ability.md) [~W]
 - [Video-assisted PBL enhances self-directed learning readiness more than traditional PBL](../claims/video-assisted-pbl-enhances-self-directed-learning-readiness.md) [~W]
 - [When about half of class time in a first-year business course was replaced by online self-study, students' most frequent complaints were trouble regulating their own learning, missing contact with others, and judging how long the work would take](../claims/flex-negative-perceptions-self-regulation-interaction.md) [~W]
+- [In a review of AI in STEM education, 19 of 28 studies on learner autonomy highlight AI's potential to support self-directed learning, while nine raise concerns about reduced cognitive engagement](../claims/ai-supports-learner-autonomy-review.md) [~W]
+- [BOPPPS + flipped classroom training raises self-directed learning readiness (SDLRS total and all three subscales) in gastroenterology residents](../claims/boppps-flipped-sdlrs-self-directed-learning.md) [~W]
+- [Self-directed learning by video did not produce a statistically significant difference in total OSATS score between surgery resident groups](../claims/sdl-video-no-significant-osats-difference.md) [~W]
+- [Self-reported self-directed learning and problem-solving gains were maintained through week 28, after both groups had received the online PBL intervention](../claims/sustained-sdl-ps-effects-week-28.md) [+W]
+- [Self-directed GenAI use does not significantly differ from traditional instruction on posttest Teaching Self-efficacy](../claims/self-directed-genai-no-efficacy-gain.md) [-W]
+- [Lectures and small-group peer teaching did not augment ECG examination performance compared with self-directed learning](../claims/teaching-format-did-not-augment-examination-performance.md) [+W]
+- [Knowledge application, comprehensive care process, and self-directed learning scores rose from pre-test to post-test after PBL, but motivation to learn did not change, in one uncontrolled pre-post study](../claims/pbl-rubric-domains-mixed-gains.md) [~W]
 
 ## Related Principles
 - [Self-Regulated Learning](self-regulated-learning.md) — provides the mechanism-level account of how learners plan, monitor, and revise

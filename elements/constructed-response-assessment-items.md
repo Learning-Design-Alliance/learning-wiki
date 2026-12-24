@@ -13,7 +13,7 @@ generated:
 # Constructed-Response Assessment Items
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 90 claims (26 for, 62 mixed, 2 against) · 65 studies (22 design, 14 causal, 12 associational, 11 review, 3 quant-synthesis, 2 theoretical, 1 qualitative), `q1`–`q4` · 8 of 65 report an effect size · 90 claims rest on one study
+> **Evidence** · 99 claims (26 for, 71 mixed, 2 against) · 73 studies (25 design, 15 causal, 14 associational, 12 review, 4 quant-synthesis, 2 theoretical, 1 qualitative), `q1`–`q4` · 8 of 73 report an effect size · 99 claims rest on one study
 
 ## Description
 Constructed-response items ask students to recall information and produce their own answer rather than recognize a provided one, which reduces guessing compared with [selected-response items](selected-response-assessment-items.md). Two major kinds are used: **completion/short-answer** items (answerable in a word, phrase, number, or symbol — the same underlying format whether phrased as a statement to complete or a question to answer) and **extended-response** items (answers ranging from a paragraph to several pages, often called essay questions when they run long).
@@ -134,6 +134,15 @@ The central disadvantage of extended-response items is unreliable scoring: diffe
 - [Language models coded student essays with fewest errors for a theory with 6 concise concepts and most errors for one with 13 overlapping concepts](../claims/theory-complexity-affects-llm-coding-agreement.md) [~W]
 - [On one physics explanation task, eleven AI scoring approaches matched the expert score 67% to 78% of the time; trained classifiers erred more often by scoring too high, and two GPT models by scoring too low](../claims/ml-overestimates-llm-underestimates-pattern.md) [~W]
 - [The accuracy of language models at scoring short answers varied from item to item, and the pattern differed across studies and training approaches](../claims/item-implementation-instability-scoring.md) [~W]
+- [Repeat AI scoring of the same transcripts is stable for history taking and total score but less stable for communication](../claims/ai-scoring-repeat-stability-communication-weaker.md) [~W]
+- [The five markers were inconsistent in their grading, with ICC values near zero and a significant ANOVA](../claims/marker-grading-inconsistency-icc-near-zero.md) [~W]
+- [In automated evaluation, equivalence with the human baseline depended on the evaluator model: DeepSeek V3 met equivalence for all rubric sources while GPT-4.1 and GPT-4o scored below the baseline](../claims/llm-evaluator-equivalence-depends-on-model.md) [~W]
+- [Written short answer items correlate more strongly with CE scores than other OE formats, though OE type does not moderate the mean score difference](../claims/written-short-answer-stronger-oe-ce-correlation.md) [~W]
+- [True scores underlying expert ratings and automated scores are highly related, with estimated true-score correlations near 1.0](../claims/clauser-1999-true-score-correlations-near-1-across-scoring-methods.md) [~W]
+- [Inter-rater reliability of expert rubric scoring was excellent for AP Physics 1 (all ICC > 0.90) and generally strong but more variable for AP Physics 2](../claims/expert-rubric-scoring-reliability-icc.md) [~W]
+- [LLM prediction and generation performance is reliable for essay scoring, short-answer grading, and content generation](../claims/llm-prediction-generation-performance-reliable.md) [~W]
+- [Error distributions differed directionally across LLMs: Claude produced more false positives (14.2%), whereas Gemini and ChatGPT produced more false negatives (25.9% and 47.9%, respectively)](../claims/llm-ospe-asymmetric-error-patterns.md) [~W]
+- [In the pilot, there was no difference in scores between open-ended and multiple-choice versions of the test](../claims/pilot-open-ended-mcq-no-difference.md) [~W]
 
 ## The evidence by question
 - *Which practice format: short answer, multiple choice, or matching the final test?* [Evidence on whether initial short-answer questions produce more learning than initial multiple-choice questions is mixed, with recent studies finding little or no difference](../claims/short-answer-versus-multiple-choice-retrieval-practice-evidence-is-mixed.md) [~M]

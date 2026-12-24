@@ -9,6 +9,7 @@ generated:
   at: 2026-10-16
 evidence_strength: moderate
 newest_evidence: 2015
+source_checked: 2026-12-24
 sources:
   - id: bruce-m-mclaren-deanne-m-adams-richard-e-mayer-2015
     resource: "https://doi.org/10.1007/s40593-015-0064-x"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i1` small
-> **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2015 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 > **Design limits** · Bruce M. McLaren & Deanne M. Adams & Richard E. Mayer 2015: the intervention came bundled with another change (read from the study by two models, 2026-10-25)
 
 ## Subclaims

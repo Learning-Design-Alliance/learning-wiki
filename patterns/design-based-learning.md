@@ -14,7 +14,7 @@ grain_size: unit
 # Design-Based Learning (Iterative Design Cycle)
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 30 claims (17 for, 12 mixed, 1 against) · 22 studies (7 qualitative, 6 design, 5 causal, 3 review, 1 theoretical), `q1`–`q2` · 1 of 22 report an effect size · 30 claims rest on one study
+> **Evidence** · 31 claims (17 for, 12 mixed, 2 against) · 23 studies (7 qualitative, 6 causal, 6 design, 3 review, 1 theoretical), `q1`–`q3` · 1 of 23 report an effect size · 31 claims rest on one study
 
 ## Description and scope
 
@@ -130,6 +130,10 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Experts rated an education-focused AI platform's lesson plan above a general-purpose platform's at every engineering design stage, with the widest gap at evaluating and retesting](../claims/ai-platforms-diverge-early-versus-iterative-edbl-stages.md) [~W]
 - [After a boundary crossing intervention, most interprofessional design team members reported that a set of HLC design principles helped them structure their knowledge and get an overview of HLC design](../claims/boundary-crossing-intervention-enhances-perceived-usefulness-design-principles.md) [~M]
 - [Usability testing of a flipped-learning design model with its design team led to separate course-level and lesson-level design and a central formative evaluation step](../claims/usability-testing-improved-model-structure.md) [~W]
+
+## Claims
+
+- [Learners' design quality did not significantly change from the first to the second activity in any criterion in a single-group pre-post comparison](../claims/no-iteration-improvement-design-grades.md) [-W]
 
 ## Related Patterns
 - [Experiential Learning Cycle](experiential-learning-cycle.md): a more general cycle of experience and reflection; Design-Based Learning requires an artifact tested against explicit criteria and revised.

@@ -14,7 +14,7 @@ grain_size: lesson
 # Physically Active Lessons
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 33 claims (17 for, 10 mixed, 6 against) · 23 studies (12 causal, 5 quant-synthesis, 3 review, 2 qualitative, 1 design), `q1`–`q3` · 7 of 23 report an effect size · 32 claims rest on one study
+> **Evidence** · 43 claims (19 for, 15 mixed, 9 against) · 27 studies (14 causal, 6 quant-synthesis, 4 review, 2 qualitative, 1 design), `q1`–`q3` · 8 of 27 report an effect size · 42 claims rest on one study
 
 ## Description and scope
 
@@ -123,6 +123,16 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 
 - [Physically Active Lessons: a small pilot detected no reliable difference in numeracy (-0.04) or literacy (-0.01)](../claims/pal-pilot-no-attainment-differences.md) [-W]
 - [Middle school students who attended at least 13 daily classroom physical activity breaks in 4 weeks had better cardiovascular endurance afterwards than control students, but they were a self-selected 37% of the group](../claims/high-adherence-cardiovascular-endurance-effect.md) [~W]
+- [Students report higher enjoyment of active classrooms than of traditional classrooms](../claims/active-classrooms-higher-enjoyment.md) [+W]
+- [Physically active classrooms produce a small improvement in academic performance compared with traditional sedentary classrooms](../claims/active-classrooms-small-academic-gain.md) [+W]
+- [Effects of active classrooms on academic subjects vary, with language showing a clear increase and math and reading showing small imprecise effects](../claims/active-classrooms-subject-subgroups.md) [~W]
+- [Classroom-based physical activity shows no improvement in academic achievement when measured with national standardised tests (pooled SMD = −1.13, CI crossing zero)](../claims/no-achievement-gain-standardised-tests.md) [-W]
+- [Objective accelerometer assessment showed only a non-significant tendency toward higher physical activity during math lessons in the intervention group](../claims/pa-during-math-lessons-nonsignificant-increase.md) [~W]
+- [TOT changes following the lessons were unrelated to fitness, BMI or sex categories](../claims/tot-change-unrelated-to-fitness-bmi-sex.md) [~W]
+- [Twenty weeks of classroom PA breaks did not improve children's spelling or reading performance in any condition](../claims/pa-breaks-no-spelling-reading-gains.md) [-W]
+- [Physical activity shows predominantly positive associations with cognitive performance in adolescents, with vigorous activity specifically linked to cognitive gains](../claims/vigorous-pa-cognitive-performance-adolescents.md) [~W]
+- [Physical activity quantity (total or MVPA) was unrelated to executive function and vocabulary outcomes and did not mediate AEL intervention effects](../claims/ael-physical-activity-quantity-no-mediation.md) [-W]
+- [The academic benefit of active classrooms is larger in preschool children than in primary or middle school children](../claims/active-classrooms-preschool-larger-effect.md) [~W]
 
 ## Related Patterns
 - [Traditional Lecture-Based Instruction](../patterns/traditional-lecture-based-instruction.md): the seated baseline that this pattern interrupts. It has no scheduled movement and no cap on seated stretches.

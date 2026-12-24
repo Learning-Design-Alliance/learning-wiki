@@ -8,6 +8,7 @@ generated:
   by: "process:wiki-ingest"
   at: 2026-11-01
 evidence_strength: moderate
+source_checked: 2026-12-24
 sources:
   - id: midgett-2016
     title: Midgett 2016
@@ -21,7 +22,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3`
-> **Currency** · no dated study recorded · not yet checked against its sources · not reviewed by a person
+> **Currency** · no dated study recorded · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Taken together, students in the intervention and control groups reported an increase in knowledge of bullying, knowledge of the STAC strategies, and confidence to intervene, contrary to the hypothesis of larger intervention-group gains. [→ Midgett 2016](#midgett-2016)

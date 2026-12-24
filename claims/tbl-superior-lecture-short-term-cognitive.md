@@ -9,6 +9,7 @@ generated:
   at: 2026-10-31
 evidence_strength: moderate
 newest_evidence: 2024
+source_checked: 2026-12-24
 sources:
   - id: alizadeh-maryam-2024
     resource: "https://doi.org/10.1186/s12909-024-06147-x"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r2` · `q2`
-> **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2024 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Of the 23 reviews, 17 reported cognitive outcomes and 13 of those compared TBL with lecture; these consistently found better performance in theoretical exams under TBL. [→ Alizadeh Maryam 2024](#alizadeh-maryam-2024)

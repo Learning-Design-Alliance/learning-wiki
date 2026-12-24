@@ -19,7 +19,7 @@ sources:
 # Direct Instruction
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 61 claims (34 for, 20 mixed, 7 against) · 89 studies (43 causal, 21 quant-synthesis, 14 review, 7 theoretical, 2 associational, 2 qualitative), `q1`–`q4` · 28 of 89 report an effect size · 42 claims rest on one study
+> **Evidence** · 63 claims (35 for, 21 mixed, 7 against) · 90 studies (43 causal, 21 quant-synthesis, 14 review, 8 theoretical, 2 associational, 2 qualitative), `q1`–`q4` · 28 of 90 report an effect size · 44 claims rest on one study
 
 ## Conditional relationship
 
@@ -148,6 +148,8 @@ Immediate procedural performance, conceptual understanding, transfer, delayed re
 - [Studies cited in one paper report that targeted teaching, such as calculation interventions, step-by-step instruction and multimedia lessons, helps learners with mathematics disabilities](../claims/early-explicit-intervention-math-disabilities-review.md) [+W]
 - [Three studies in a 20-article review reported higher achievement with problem-based learning, guided inquiry or cooperative learning than with traditional teaching or control groups](../claims/student-centred-methods-outperform-teacher-centred.md) [-W]
 - [Secondary physics students taught heat energy by guided discovery scored higher on a transfer test about sound and light than those taught by demonstration, and both scored higher than those taught by expository teaching](../claims/guided-discovery-most-effective-physics-transfer.md) [-W]
+- [Within-group pre-to-post gains were much larger for the direct instruction group than for the traditionally taught control group](../claims/direct-instruction-larger-pre-post-gains.md) [+W]
+- [Effectiveness of inquiry-based curricula in K–12 is higher when learners receive more guidance and when learners are older, but meta-analytic findings are mixed and underwhelming](../claims/inquiry-k12-effectiveness-higher-with-guidance-and-age.md) [~W]
 
 ## Related Principles
 - [Modeling](modeling.md) — direct instruction depends on visible demonstration, not verbal explanation alone

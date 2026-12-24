@@ -18,7 +18,7 @@ sources:
 # Spaced Repetition
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 32 claims (26 for, 6 mixed) · 30 studies (16 causal, 5 review, 4 quant-synthesis, 3 associational, 2 theoretical), `q1`–`q4` · 10 of 30 report an effect size · 24 claims rest on one study
+> **Evidence** · 34 claims (27 for, 7 mixed) · 31 studies (17 causal, 5 review, 4 quant-synthesis, 3 associational, 2 theoretical), `q1`–`q4` · 10 of 31 report an effect size · 26 claims rest on one study
 
 ## Description
 Spaced repetition is the element in which key material is revisited at strategically increasing intervals rather than massed into a single session. It is useful when the aim is durable retention rather than short-term performance.
@@ -72,6 +72,8 @@ Spaced repetition is the element in which key material is revisited at strategic
 - [In a simulation built on vocabulary-app review logs, a scheduler that minimises expected review time brought 6,000 words to a one-year half-life in fewer days than Anki-style, threshold and MEMORIZE schedules](../claims/cost-minimizing-scheduler-fewer-review-days-simulation.md) [+W] — Ye et al. (2022): a simulation in the authors' own fitted model; no learners tested
 - [In cross-validated vocabulary-app review logs, memory models that use each item's sequence of past recall probabilities and review gaps predicted recall with about a third of half-life regression's error](../claims/review-history-features-cut-recall-prediction-error.md) [+W] — Su et al. (2023): the accuracy of the memory model an adaptive scheduler would rely on; one app's logs
 - [In a simulation built on vocabulary-app review logs, a cost-minimising review scheduler reached a target number of durable words in fewer days than other schedules under both a hand-built and a neural memory model](../claims/cost-minimizing-scheduler-advantage-holds-across-memory-models.md) [+W] — Su et al. (2023): simulation only; no learners tested
+- [Percentage improvements from optimal versus zero-day gaps grow with retention interval, reaching 111% for recall at a 70-day RI](../claims/percentage-improvements-optimal-gap-by-ri.md) [+W]
+- [Replacing Leitner with HLR in production slightly increased overall activity and lessons but significantly decreased practice-session retention](../claims/hlr-vs-leitner-experiment-practice-decrease.md) [~M]
 
 ## Design Decisions
 <!-- Decision section (2026-09-30 pilot): drafted from the linked claim pages only; every choice

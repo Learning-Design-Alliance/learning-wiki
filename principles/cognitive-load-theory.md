@@ -32,7 +32,7 @@ sources:
 # Cognitive Load Theory
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 83 claims (38 for, 43 mixed, 2 against) · 101 studies (58 causal, 20 review, 14 theoretical, 6 quant-synthesis, 2 qualitative, 1 associational), `q1`–`q4` · 26 of 101 report an effect size · 60 claims rest on one study
+> **Evidence** · 93 claims (47 for, 43 mixed, 3 against) · 108 studies (64 causal, 20 review, 14 theoretical, 6 quant-synthesis, 2 associational, 2 qualitative), `q1`–`q4` · 31 of 108 report an effect size · 70 claims rest on one study
 
 ## Conditional relationship
 
@@ -168,6 +168,16 @@ A learning-phase efficiency gain, immediate performance, near transfer, delayed 
 - [Authors suggest, without testing it, that switching between fraction and decimal notations overloads at-risk fourth graders and may explain why integrated teaching had no clear advantage over fractions-only teaching](../claims/cognitive-load-transcribing-limits-integrated-benefit.md) [+W]
 - [Extraneous cognitive load did not explain the lower transfer caused by irrelevant humour, and relevant humour did not raise learning through mental effort](../claims/humour-mediation-cognitive-load-unsupported.md) [-W]
 - [Printing finished free-body diagrams in mechanics problems lowered students' scores reliably only on the two of five problems whose diagrams split forces into components](../claims/fbds-with-force-decomposition-impede-most.md) [~W]
+- [Students learning with theory-driven PowerPoint DMRs report significantly lower cognitive load than students receiving traditional instruction](../claims/ppt-dmr-lower-cognitive-load.md) [+W]
+- [Isolated-interacting elements instruction yielded higher instructional efficiency for novices (Experiment 1)](../claims/exp1-instructional-efficiency-advantage.md) [+W]
+- [Adding redundant onscreen text shifts visual attention from animation to text, and higher-germane-load students dwell longer on the animation](../claims/dwell-time-on-animation-sensitive-to-ecl-and-gcl.md) [+W]
+- [Redundant onscreen text (high extraneous load) lengthens secondary-task response time during multimedia learning](../claims/redundancy-lengthens-secondary-task-response-time.md) [+W]
+- [Adaptive IVR Experience is negatively associated with Cognitive Load (β = −0.647) and Cybersickness (β = −0.604) in immersive vocational automotive learning](../claims/aivr-negatively-associated-cognitive-load-cybersickness.md) [+W]
+- [Modal and codal redundancy interacted on construction-task mental load, with modal redundancy alleviating codal redundancy's increase](../claims/modal-codal-redundancy-interaction-mental-load.md) [+W]
+- [Learning with AI-generated explanations lowers both intrinsic and extrinsic cognitive load compared with textbook materials](../claims/ai-explanations-lower-cognitive-load.md) [+W]
+- [Self-rated cognitive load statistically accounted for part of the difference in conceptual post-test scores between dynamic-representation and traditional instruction](../claims/cognitive-load-partial-mediation-dmr.md) [+W]
+- [Tutor log data show no condition differences in answer or reason entry times, arguing against extraneous cognitive load as the main explanation for diagram interaction benefits](../claims/tutor-log-no-extraneous-load-time-differences.md) [-W]
+- [Subjective difficulty ratings changed across presentations in the pattern cognitive load theory predicts](../claims/difficulty-ratings-track-part-whole-transition.md) [+W]
 
 ## Related Principles
 - [Scaffolding](scaffolding.md)

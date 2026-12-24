@@ -14,7 +14,7 @@ grain_size: lesson
 # Socratic Tutoring Dialogue
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 33 claims (14 for, 19 mixed) · 27 studies (14 causal, 6 design, 3 review, 2 associational, 2 qualitative), `q1`–`q3` · 3 of 27 report an effect size · 30 claims rest on one study
+> **Evidence** · 37 claims (17 for, 19 mixed, 1 against) · 29 studies (16 causal, 6 design, 3 review, 2 associational, 2 qualitative), `q1`–`q3` · 4 of 29 report an effect size · 34 claims rest on one study
 
 ## Description and scope
 
@@ -121,6 +121,13 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [A role-engineered Gem provides multimodal feedback on hand-drawn force diagrams and enforces course-specific notational rules from a Knowledge file](../claims/gem-multimodal-force-diagram-notation-feedback.md) [+W]
 - [Ninth-graders using an AI chatbot reported lower cognitive load and more positive affect than those using textbook-style support on every post-test scale, with small-to-medium effects](../claims/chatbot-affective-gains-over-textbook-physics.md) [~M]
 - [Both AI chatbot and tiered support significantly reduce intrinsic and extraneous cognitive load compared with static textbook-style support in ninth-grade physics problem solving](../claims/chatbot-tiered-support-reduce-cognitive-load-vs-textbook-physics.md) [~M]
+
+## Claims
+
+- [15% of students used an external LLM, with the highest descriptive rate in the Socratic + Full Context condition, mainly citing inadequate guidance](../claims/external-llm-use-inadequate-guidance.md) [-W]
+- [The Socratic LLM tutor guided participants to resolve 64% of their errors, and 89% of participants who erred resolved at least one error](../claims/socratic-llm-tutor-resolves-64-percent-errors.md) [+W]
+- [College students with low domain knowledge learn more from conversing with AutoTutor than from watching a recording of another student's session alone](../claims/autotutor-interactive-beats-individual-vicarious-observation.md) [+W]
+- [Socratic tutoring raised situational interest and judgments of learning relative to explanation-only conditions](../claims/socratic-tutoring-raises-interest-and-jol.md) [+W]
 
 ## Related Patterns
 - [AI Tutoring](../patterns/ai-tutoring.md): the wider pattern for AI tutors of any style; this page is the question-only dialogue within it, and applies to human tutors too.

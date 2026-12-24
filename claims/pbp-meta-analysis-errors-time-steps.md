@@ -9,6 +9,7 @@ generated:
   at: 2026-11-04
 evidence_strength: moderate
 newest_evidence: 2026
+source_checked: 2026-12-24
 sources:
   - id: ernst-s-2026
     resource: "https://doi.org/10.1093/europace/euag081"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q3`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Meta-analysis of 12 medical simulation studies shows PBP training reduces procedural errors by 60%, procedure time by 15%, and increases correctly executed steps by 47% compared to conventional simulation. [→ Ernst S 2026](#ernst-s-2026)

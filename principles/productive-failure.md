@@ -79,7 +79,7 @@ sources:
 # Productive Failure
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 73 claims (29 for, 37 mixed, 7 against) · 59 studies (35 causal, 12 review, 6 theoretical, 3 quant-synthesis, 2 associational, 1 design), `q1`–`q4` · 20 of 59 report an effect size · 60 claims rest on one study
+> **Evidence** · 82 claims (31 for, 41 mixed, 10 against) · 64 studies (40 causal, 12 review, 6 theoretical, 3 quant-synthesis, 2 associational, 1 design), `q1`–`q4` · 25 of 64 report an effect size · 69 claims rest on one study
 
 ## Conditional relationship
 
@@ -241,6 +241,15 @@ The expectation should weaken if new comparisons with comparable learners, holdi
 - [PF advantage on condition topics did not reach significance on the final exam overall](../claims/pf-final-exam-null-overall.md) [~W]
 - [On the final exam, low-performing students in the PF section scored almost seven points higher than AL peers, a difference that fell short of significance (p = .060), with no significant differences for medium or high achievers](../claims/pf-final-exam-ability-split.md) [~W]
 - [In a six-week trial with 48 secondary students, those taught mathematics by problem solving scored higher on the post-test than those taught by exposition](../claims/problem-solving-not-more-time-consuming.md) [~W]
+- [DIY prediction advantage on transfer is limited to receptive transfer and does not extend significantly to productive or explicit conceptual transfer](../claims/diy-transfer-advantage-limited-to-receptive-task.md) [-W]
+- [Order of instruction (before vs. after problem-solving) did not affect knowledge outcomes and did not interact with instruction type](../claims/instruction-order-no-effect-math-equivalence-second-grade.md) [-W]
+- [Experiment 1: no significant difference between sequences on transfer post-test questions](../claims/exp1-no-difference-transfer-questions.md) [-W]
+- [ICC students solved the contrasting-case worksheets somewhat less accurately than T&P students, yet still transferred better](../claims/initial-worksheet-success-does-not-predict-transfer.md) [+W]
+- [Exploration before instruction led children to gauge their competence more accurately, with ratings predicting retention only in the solve-instruct group](../claims/exploration-accurate-competence-gauging.md) [~W]
+- [Inventing students transition among contrasting cases far more often than told-then-practicing students, who apply the formula case by case](../claims/icc-pairs-transition-among-cases.md) [+W]
+- [No significant differences in problem-solving solution quality across scaffolding conditions, with untested descriptive attempt-1 trends favoring Productive Failure and Success-driven over Failure-driven](../claims/no-significant-solution-quality-differences.md) [~W]
+- [Student attributes showed no main effects on outcomes except interest in science in graphing, and did not interact with sequence](../claims/attributes-no-interaction-with-sequence.md) [~W]
+- [Unscaffolded Productive Failure yielded higher attempt-2 solution quantity than both scaffolded conditions, and success-driven scaffolding yielded higher quantity than failure-driven scaffolding](../claims/productive-failure-highest-attempt2-solution-quantity.md) [~W]
 
 ## Related Principles
 - [Pretesting (Prequestions Before Study)](pretesting.md)

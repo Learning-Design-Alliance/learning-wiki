@@ -18,7 +18,7 @@ sources:
 # Retrieval Practice Experiment Architecture and Factors
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 25 claims (12 for, 13 mixed) · 28 studies (19 causal, 5 review, 3 quant-synthesis, 1 theoretical), `q2`–`q4` · 11 of 28 report an effect size · 24 claims rest on one study
+> **Evidence** · 28 claims (12 for, 16 mixed) · 30 studies (21 causal, 5 review, 3 quant-synthesis, 1 theoretical), `q2`–`q4` · 12 of 30 report an effect size · 27 claims rest on one study
 
 ## Description
 The chapter's organizing framework: learners study materials, a retrieval practice condition completes initial retrieval activities while a control does not, and all take a final criterial assessment. The factors explored include "aspects of the initial retrieval practice conditions, the conditions of the ﬁnal criterial assessment, characteristics of the learners, the nature of the materials, and the setting of the study", which structure the chapter's sections.
@@ -65,6 +65,9 @@ The chapter's organizing framework: learners study materials, a retrieval practi
 - [Both PRL-user and PRL-non-user groups scored significantly higher on memory questions than on comprehension questions](../claims/prl-groups-higher-memory-than-comprehension.md) [~W]
 - [Experimental group gained memorization skill over time while control group did not](../claims/experimental-group-gained-memorization-skill-over-time.md) [~W]
 - [The experimental and control groups did not differ significantly at pre-test but the experimental group outperformed the control group at post-test](../claims/ds-posttest-between-group-outperformance.md) [+W]
+- [The test-type by learning-condition interaction on delayed performance was significant in Experiment 1 but not in Experiment 2](../claims/test-condition-interaction-mixed-across-experiments.md) [~W]
+- [Item variability shows no overall main effect on generalization in either experiment](../claims/variability-no-main-effect-on-generalization.md) [~W]
+- [Delay between learning and testing reduces accuracy only after one day, and equally across learning strategies](../claims/one-day-delay-reduces-accuracy-equally.md) [~W]
 
 ## Related Theories
 - 

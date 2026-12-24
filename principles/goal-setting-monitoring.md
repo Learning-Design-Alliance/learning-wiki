@@ -26,7 +26,7 @@ sources:
 # Goal Setting & Monitoring
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 22 claims (14 for, 6 mixed, 2 against) · 26 studies (8 causal, 8 quant-synthesis, 5 review, 4 theoretical, 1 qualitative), `q1`–`q4` · 6 of 26 report an effect size · 14 claims rest on one study
+> **Evidence** · 25 claims (16 for, 7 mixed, 2 against) · 26 studies (8 causal, 8 quant-synthesis, 5 review, 4 theoretical, 1 qualitative), `q1`–`q4` · 6 of 26 report an effect size · 17 claims rest on one study
 
 ## Conditional relationship
 
@@ -137,6 +137,9 @@ Effects on effort, persistence, completion, on-task behaviour, self-efficacy, im
 - [Neither time nor the condition-by-time interaction significantly affected goal attainment over the five-week intervention](../claims/no-time-or-interaction-effect-goal-attainment.md) [-W]
 - [Only the class given weekly word-targets showed a significant rise in reading self-efficacy; the silent-reading and verbal-encouragement classes did not](../claims/word-targets-increase-reading-self-efficacy.md) [+W]
 - [Educators said radar charts of assessment scores show novice nurses their strengths, weaknesses and progress](../claims/mini-cex-dops-radar-charts-progress-tracking.md) [+W]
+- [Harder goals produce higher task performance, with a corrected effect size of d = 0.5813 across 70 studies](../claims/goal-difficulty-performance-d-0-5813.md) [+W]
+- [Study type, setting, education, feedback, and incentives do not moderate the goal difficulty-performance relationship](../claims/no-moderators-of-goal-difficulty-performance.md) [~W]
+- [Specific hard goals produce higher task performance than general goals, with a corrected effect size of d = 0.4441 across 49 studies](../claims/goal-specificity-difficulty-performance-d-0-4441.md) [+M]
 
 ## Related Principles
 - [Scaffolding and Fading](scaffolding-and-fading.md) — goals provide the structure that can be scaffolded and then faded.

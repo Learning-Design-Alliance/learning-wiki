@@ -31,7 +31,7 @@ sources:
 # Phonics
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 41 claims (26 for, 10 mixed, 5 against) · 60 studies (18 causal, 15 quant-synthesis, 15 review, 6 theoretical, 5 associational, 1 qualitative), `q1`–`q4` · 19 of 60 report an effect size · 29 claims rest on one study
+> **Evidence** · 43 claims (26 for, 10 mixed, 7 against) · 60 studies (18 causal, 15 quant-synthesis, 15 review, 6 theoretical, 5 associational, 1 qualitative), `q1`–`q4` · 19 of 60 report an effect size · 31 claims rest on one study
 
 ## Conditional relationship
 
@@ -178,6 +178,8 @@ Decoding taught words, decoding new words, spelling, fluency, comprehension and 
 - [Units of Sound showed no statistically significant effect on spelling (SWST), with a negative non-significant effect size of -0.07](../claims/units-of-sound-no-significant-spelling-effect.md) [-W]
 - [Explicit GPC instruction boosts reading acquisition, but spelling-sound regularities can also be learned implicitly from text exposure](../claims/explicit-plus-implicit-gpc-learning.md) [~W]
 - [Fresh Start pupils gained more in reading than control pupils over 22 weeks (effect size 0.24), but the groups were unequal at the start and the result is tentative](../claims/fresh-start-22-week-effect-024.md) [~W]
+- [No reliable effect of Units of Sound on reading or spelling was detected for pupils eligible for free school meals (reading −0.21, interval includes zero)](../claims/units-of-sound-fsm-subgroup-more-negative.md) [-W]
+- [No reliable difference in reading or spelling was detected between struggling Year 7 readers given Units of Sound and those given usual support, in a trial that lost 46% of its pupils](../claims/units-of-sound-no-reliable-difference-reading-spelling.md) [-W]
 
 ## Related Principles
 - [Chunking](chunking.md) — phonics scope-and-sequence works by introducing grapheme–phoneme correspondences in small, cumulative sets

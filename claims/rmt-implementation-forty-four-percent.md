@@ -9,6 +9,7 @@ generated:
   at: 2026-11-09
 evidence_strength: moderate
 newest_evidence: 2015
+source_checked: 2026-12-24
 sources:
   - id: pfund-christine-2015
     resource: "https://doi.org/10.1187/cbe.14-10-0184"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r3` · `q2`
-> **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2015 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Of 195 attendees trained since Fall 2010, 44% reported scheduled or actual implementations of research mentor training, with 58% of attendees reporting. [→ Pfund Christine 2015](#pfund-christine-2015)

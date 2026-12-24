@@ -9,6 +9,7 @@ generated:
   at: 2026-12-12
 evidence_strength: weak
 newest_evidence: 1994
+source_checked: 2026-12-24
 sources:
   - id: linn-1994
     resource: "https://doi.org/10.1111/j.1745-3992.1994.tb00778.x"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
-> **Currency** · newest study 1994 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 1994 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Because across-task generalizability of performance assessments is limited, a relatively large number of tasks is needed for generalizability coefficients to meet or approach traditional standards. [→ Linn 1994](#linn-1994)

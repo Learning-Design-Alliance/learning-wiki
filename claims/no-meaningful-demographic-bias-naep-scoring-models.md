@@ -9,6 +9,7 @@ generated:
   at: 2026-10-28
 evidence_strength: moderate
 newest_evidence: 2025
+source_checked: 2026-12-24
 recheck_by: 2028
 sources:
   - id: morris-2025
@@ -25,7 +26,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person · recheck by 2028: tool and model accuracy changes quickly
+> **Currency** · newest study 2025 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person · recheck by 2028: tool and model accuracy changes quickly
 
 ## Subclaims
 `q2 i?` Pairwise standardized mean differences between demographic groups showed no evidence of bias, and in a linear mixed-effects model demographic variables explained almost none of the prediction error (marginal R² = 0.0003); the one significant effect was a score 0.02 points lower for American Indian/Alaska Native students than for White students. [→ Morris 2025](#morris-2025)

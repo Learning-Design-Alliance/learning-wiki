@@ -9,6 +9,7 @@ generated:
   at: 2026-12-13
 evidence_strength: moderate
 newest_evidence: 2022
+source_checked: 2026-12-24
 sources:
   - id: samy-cheikh-y-2022
     resource: "https://doi.org/10.1177/15533506221120146"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r3` · `q3`
-> **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2022 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` 14/22 (63.6%) of included studies demonstrated a significant improvement in knowledge/skills following video-based teaching interventions. [→ Samy Cheikh Y 2022](#samy-cheikh-y-2022)

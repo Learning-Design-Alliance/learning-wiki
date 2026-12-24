@@ -39,7 +39,7 @@ sources:
 # Cognitive Load Management
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 122 claims (57 for, 61 mixed, 4 against) · 126 studies (64 causal, 26 review, 16 quant-synthesis, 11 theoretical, 6 design, 2 associational, 1 qualitative), `q1`–`q4` · 42 of 126 report an effect size · 102 claims rest on one study
+> **Evidence** · 133 claims (60 for, 68 mixed, 5 against) · 132 studies (69 causal, 26 review, 16 quant-synthesis, 11 theoretical, 6 design, 3 associational, 1 qualitative), `q1`–`q4` · 47 of 132 report an effect size · 113 claims rest on one study
 
 ## Conditional relationship
 
@@ -208,6 +208,17 @@ A learning-phase efficiency gain, immediate performance, near transfer, delayed 
 - [Cognitive load theory implies that clinical teachers should check students' existing knowledge and limit extraneous load when teaching clinical reasoning (a scoping review's argument, not a test)](../claims/cognitive-load-theory-clinical-reasoning-working-memory.md) [+W]
 - [Authors suggest, without testing it, that switching between fraction and decimal notations overloads at-risk fourth graders and may explain why integrated teaching had no clear advantage over fractions-only teaching](../claims/cognitive-load-transcribing-limits-integrated-benefit.md) [~W]
 - [A deep-learning model reading hand motion recognised high-skill trainees better in knot tying and low-skill trainees better in the more demanding suturing tasks](../claims/task-dependent-skill-recognition-asymmetry.md) [~W]
+- [Medium of presentation interacts with font fluency: disfluent font yields higher success rates on computer but lower on paper](../claims/medium-fluency-interaction-sidi.md) [~W]
+- [Students learning with theory-driven PowerPoint DMRs report significantly lower cognitive load than students receiving traditional instruction](../claims/ppt-dmr-lower-cognitive-load.md) [+W]
+- [Adaptive IVR Experience is negatively associated with Cognitive Load (β = −0.647) and Cybersickness (β = −0.604) in immersive vocational automotive learning](../claims/aivr-negatively-associated-cognitive-load-cybersickness.md) [+W]
+- [Modal and codal redundancy interacted on construction-task mental load, with modal redundancy alleviating codal redundancy's increase](../claims/modal-codal-redundancy-interaction-mental-load.md) [~W]
+- [The speed × content complexity interaction is significant for all three outcome measures (mental effort, game performance, learning efficiency)](../claims/speed-complexity-interaction-omnibus.md) [~W]
+- [Provided (interleaved) integration induces higher mental load while studying the learning environment than separated or prompted conditions](../claims/provided-integration-higher-mental-load.md) [~W]
+- [Self-rated cognitive load statistically accounted for part of the difference in conceptual post-test scores between dynamic-representation and traditional instruction](../claims/cognitive-load-partial-mediation-dmr.md) [+W]
+- [Combined verbal+visual AI scaffolding lowers intrinsic cognitive load relative to verbal-only scaffolding, but not relative to no scaffolding](../claims/qookies-visual-scaffolding-lower-intrinsic-cognitive-load.md) [~W]
+- [GCL ratings move opposite to the hypothesised pattern, decreasing in the increasing-complexity condition and increasing in the decreasing-complexity condition](../claims/gcl-ratings-opposite-hypothesized-pattern.md) [-W]
+- [Titration of storage task difficulty reduces the age difference in dual task costs to a non-significant level](../claims/titration-reduces-dual-task-cost-age-difference.md) [~W]
+- [Conventional instruction produced higher cognitive load than digital-only and hybrid instruction](../claims/conventional-instruction-higher-cognitive-load-than-digital.md) [~W]
 
 ## Related Principles
 - [Segmenting Principle](segmenting.md)

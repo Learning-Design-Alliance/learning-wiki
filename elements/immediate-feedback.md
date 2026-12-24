@@ -18,7 +18,7 @@ sources:
 # Immediate Feedback
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 7 claims (5 for, 2 mixed) · 6 studies (3 causal, 2 review, 1 theoretical), `q1`–`q3` · 0 of 6 report an effect size · 7 claims rest on one study
+> **Evidence** · 14 claims (9 for, 3 mixed, 2 against) · 10 studies (4 causal, 4 review, 1 quant-synthesis, 1 theoretical), `q1`–`q3` · 2 of 10 report an effect size · 14 claims rest on one study
 
 ## Description
 Immediate feedback is the element in which response information is delivered close to the learner's action so it can still shape the next step. This page captures the element-level implementation of the broader immediate-feedback principle.
@@ -54,6 +54,13 @@ Immediate feedback is the element in which response information is delivered clo
 - [Mechanical feedback device outperforms standard BLS without feedback on effective compression ratio](../claims/mechanical-feedback-device-higher-ecr-than-standard-bls.md) [+W] — attached 2026-12-13 from Pavo N et al. (2016), which proposed "HeartStart MRx with Q-CPR-Technology mechanical audio-visual CPR feedback device"; tests this page's relationship.
 - [Real-time feedback improved total CC score and CC rate compliance in simulated pediatric resuscitation](../claims/cc-quality-improved-real-time-feedback.md) [+W] — attached 2026-12-13 from Michael Wagner et al. (2022), which proposed "Real-time feedback devices for pediatric resuscitation (SimPad SkillReporter and Monivent Neo Training)"; tests this page's relationship.
 - [Real-time feedback improved tidal volume compliance and reduced mask leak in simulated neonatal ventilation](../claims/ventilation-quality-improved-real-time-feedback.md) [+W] — attached 2026-12-13 from Michael Wagner et al. (2022), which proposed "Real-time feedback devices for pediatric resuscitation (SimPad SkillReporter and Monivent Neo Training)"; tests this page's relationship.
+- [Feedback devices became the most attended area and reduced attention to the infant chest and mask](../claims/attention-shifted-to-feedback-device.md) [-W]
+- [Eleven of the reviewed TBL programs provided immediate feedback after the tRAT via class discussion, with scratch-off sheets, audience response systems, and scanners as alternatives](../claims/tbl-immediate-feedback-methods-review.md) [+W]
+- [List-learning experiments averaged 0.34 favoring immediate feedback, but effects varied widely across studies](../claims/list-learning-immediate-feedback-es-034-high-variability.md) [+W]
+- [The feedback-related workload increase did not reduce actual resuscitation quality](../claims/workload-increase-did-not-reduce-resuscitation-quality.md) [~W]
+- [In hidden-first participants ventilating a preterm manikin, visible RFM feedback significantly increased the proportion of breaths with leak≤30%](../claims/visible-rfm-feedback-increases-low-leak-breaths-preterm.md) [+W]
+- [In hidden-first participants ventilating a term manikin, visible RFM feedback significantly increased mean expired tidal volume](../claims/visible-rfm-feedback-increases-mean-vte-term-manikin.md) [+W]
+- [Delayed feedback shows superior effects compared to immediate feedback](../claims/delayed-feedback-superior-effects.md) [-W]
 
 ## Related Elements
 - [Feedback](feedback.md)

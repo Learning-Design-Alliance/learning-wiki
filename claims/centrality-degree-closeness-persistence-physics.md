@@ -9,6 +9,7 @@ generated:
   at: 2026-11-17
 evidence_strength: weak
 newest_evidence: 2015
+source_checked: 2026-12-24
 sources:
   - id: justyna-p-zwolak-and-eric-brewe-2015
     resource: "https://doi.org/10.1119/perc.2015.pr.094"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q2`
-> **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2015 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Univariate logistic regression shows statistically significant positive correlations between degree, indegree and closeness and persistence in taking second-semester physics. [→ Justyna P. Zwolak and Eric Brewe 2015](#justyna-p-zwolak-and-eric-brewe-2015)

@@ -30,7 +30,7 @@ sources:
 # Video Replay Analysis
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 43 claims (29 for, 14 mixed) · 45 studies (11 causal, 11 qualitative, 7 quant-synthesis, 7 review, 4 design, 3 theoretical, 2 associational), `q1`–`q4` · 7 of 45 report an effect size · 38 claims rest on one study
+> **Evidence** · 45 claims (30 for, 15 mixed) · 47 studies (13 causal, 11 qualitative, 7 quant-synthesis, 7 review, 4 design, 3 theoretical, 2 associational), `q1`–`q4` · 7 of 47 report an effect size · 40 claims rest on one study
 
 ## Conditional relationship
 
@@ -175,6 +175,8 @@ Noticing in a recording, explaining it, the next performance and lasting change 
 - [Incorporating video review feedback into leadership training had a positive effect on emergency medicine residents' team-leader performance in a pilot study](../claims/video-review-feedback-resident-leadership-pilot.md) [+W]
 - [Pre-service clinical teachers who took a seminar and reviewed videos of their teaching with a researcher gave more evaluative, explanatory and movement-specific feedback than those given the seminar alone or no training](../claims/fishman-subcategory-differences-video-feedback-group.md) [+W]
 - [In a six-teacher exploratory study, teachers of children with autism who reviewed videos of their own teaching with a mentor improved more in teaching accuracy than teachers who reviewed theirs alone](../claims/mentored-vsm-training-greatest-improvement.md) [+W]
+- [Personalized video feedback produces higher BCLS skills scores one week and one month after training than in-person feedback alone](../claims/pvf-higher-bcls-skills-one-week-one-month.md) [+W]
+- [Video-based feedback on real consultations produced no significant group-by-time differences on most quantitative communication-skills measures](../claims/vf-real-consultations-no-difference-most-quantitative-outcomes.md) [~W]
 
 ## Related Principles
 - [Purposeful Reflection](reflection.md) — replay provides concrete evidence for reflection instead of relying on memory alone.

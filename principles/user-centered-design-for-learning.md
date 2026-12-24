@@ -19,7 +19,7 @@ sources:
 # User-Centered Design for Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 75 claims (62 for, 12 mixed, 1 against) · 63 studies (30 design, 14 causal, 8 qualitative, 5 review, 5 associational, 1 quant-synthesis), `q1`–`q4` · 6 of 63 report an effect size · 72 claims rest on one study
+> **Evidence** · 77 claims (62 for, 14 mixed, 1 against) · 65 studies (30 design, 16 causal, 8 qualitative, 5 review, 5 associational, 1 quant-synthesis), `q1`–`q4` · 7 of 65 report an effect size · 74 claims rest on one study
 
 ## Conditional relationship
 
@@ -195,6 +195,8 @@ Rated usability, task success, understanding of what a screen shows, and learnin
 - [Students perceived the educational value of HoloLens as dependent on usability, learner control, and curricular integration](../claims/hololens-value-depends-on-implementation.md) [+W]
 - [Second-grade teachers reported that students engaged less with a digital science notebook and eBooks once lessons moved from classroom to home, mainly because the platforms were hard to access and navigate without in-person help](../claims/notebook-ebook-engagement-dropped-distance-learning.md) [+W]
 - [Nine college writing instructors who tried an automated writing-feedback tool asked for clearer and shorter feedback, control over its measures and targets, less added workload and a simpler interface](../claims/wat-c-four-design-priorities-instructor-focus-groups.md) [~W]
+- [Guideline-based VR was rated more usable than commercial CPR VR content (SUS, r = 0.385, medium effect)](../claims/guideline-vr-higher-sus-usability.md) [~W]
+- [No significant difference between groups in perceived ease of use or perceived usefulness](../claims/no-tam-difference-peou-pu.md) [~W]
 
 ## Related Principles
 - [Scaffolding and Fading](scaffolding-and-fading.md) — both concern how much support structure a learner needs and when it should be reduced, though scaffolding targets content mastery while UCD targets interface usability

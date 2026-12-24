@@ -13,7 +13,7 @@ generated:
 # Audience Analysis
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 46 claims (24 for, 21 mixed, 1 against) · 59 studies (18 causal, 17 associational, 11 review, 4 quant-synthesis, 4 qualitative, 3 theoretical, 2 design), `q1`–`q4` · 6 of 59 report an effect size · 41 claims rest on one study
+> **Evidence** · 48 claims (24 for, 23 mixed, 1 against) · 61 studies (19 associational, 18 causal, 11 review, 4 quant-synthesis, 4 qualitative, 3 theoretical, 2 design), `q1`–`q4` · 6 of 61 report an effect size · 43 claims rest on one study
 
 ## Description
 Audience analysis (often called learner analysis) is the systematic investigation of who the learners are — their prior knowledge, skills, motivations, language proficiency, demographics, and learning context — conducted before designing instruction. It functions as the evidence base for decisions about sequencing, vocabulary, examples, pacing, and support, replacing designer assumptions with data about the actual audience.
@@ -95,6 +95,8 @@ Audience analysis improves learning primarily by aligning instruction with learn
 - [Interns have higher baseline paediatric BLS knowledge than nurses](../claims/interns-higher-baseline-bls-knowledge-than-nurses.md) [~W]
 - [Five distinct faculty personas emerged from interviews about physics assessment practices](../claims/personas-five-physics-faculty-archetypes.md) [+W] — attached 2026-11-17 from Adrian Madsen et al. (2012), which proposed "Five physics faculty personas: Paula the Skeptic, Raphael the Motivated Novice, Diane the Pragmatic Satisficer, Tim the Seeker, Marge the Proto-researcher".
 - [In focus groups, Puerto Rico teachers said technology workshops gave too much at once and too little time to practise, and wanted ones tailored to their subject and level](../claims/pr-teachers-dissatisfied-pd-want-tailored-workshops.md) [+W]
+- [Years of primary schooling and months of language lessons explain 70% of variance in adults' total literacy scores; age and years of residence do not predict](../claims/schooling-and-lessons-predict-adult-literacy-score.md) [~W]
+- [Previous experience with e-learning is the only demographic characteristic associated with nursing students' satisfaction with e-learning](../claims/previous-elearning-experience-associated-satisfaction.md) [~W]
 
 ## The evidence by question
 

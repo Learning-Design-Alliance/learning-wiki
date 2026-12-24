@@ -14,7 +14,7 @@ grain_size: unit
 # Text-Set Reading
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 29 claims (16 for, 12 mixed, 1 against) · 22 studies (13 causal, 7 quant-synthesis, 1 review, 1 qualitative), `q1`–`q4` · 10 of 22 report an effect size · 26 claims rest on one study
+> **Evidence** · 30 claims (16 for, 13 mixed, 1 against) · 23 studies (14 causal, 7 quant-synthesis, 1 review, 1 qualitative), `q1`–`q4` · 11 of 23 report an effect size · 27 claims rest on one study
 
 ## Description and scope
 
@@ -123,6 +123,7 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 ## Claims
 
 - [Fifth-graders taught course texts through intertextual reading wrote essays rated higher for vocabulary richness than a group taught the same texts conventionally](../claims/intertextual-reading-vocabulary-richness.md) [+W]
+- [Text genre influenced uncued free recall of facts about the disorder, with textbook-plus-story readers recalling the most facts and a genre-by-time interaction emerging](../claims/text-genre-free-recall-interaction.md) [~W]
 
 ## Related Patterns
 - [Cognitive Apprenticeship](../patterns/cognitive-apprenticeship.md): organised around modelling, coaching and fading of expert practice; Text-Set Reading shares the fading but its defining feature is the curated set and the cross-text comparison.

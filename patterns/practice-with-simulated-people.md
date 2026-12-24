@@ -14,7 +14,7 @@ grain_size: unit
 # Practice with Simulated People
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 323 claims (178 for, 123 mixed, 22 against) · 213 studies (94 causal, 39 review, 25 design, 22 quant-synthesis, 22 qualitative, 7 associational, 4 theoretical), `q1`–`q4` · 52 of 213 report an effect size · 297 claims rest on one study
+> **Evidence** · 375 claims (208 for, 143 mixed, 24 against) · 241 studies (116 causal, 42 review, 26 design, 24 quant-synthesis, 22 qualitative, 7 associational, 4 theoretical), `q1`–`q4` · 60 of 241 report an effect size · 348 claims rest on one study
 
 ## Description and scope
 
@@ -378,6 +378,58 @@ This pattern is scoped to rehearsal of an interaction with a person who responds
 - [Developers of a metaverse examination prototype report that LLM-driven virtual patients can hold context-sensitive medical interviews; it has not been tested with learners](../claims/llm-virtual-patient-realistic-interviews.md) [~W]
 - [Tourism students' English performance in role-plays did not reliably differ between Second Life and the classroom](../claims/sl-vs-ftf-no-language-difference.md) [~W]
 - [Replies to the same message were much more alike within one LLM than between different LLMs, with or without chat history, so changing the model changes what a conversation-based assessment says](../claims/gpt54-family-lineage-response-consistency.md) [-W]
+- [Pre-service teachers who chose chatbot simulation gained more on a pedagogical knowledge test than self-selected no-treatment controls (η²p = 0.18)](../claims/chatbot-sim-pedagogical-knowledge-gain.md) [+W]
+- [AI-based virtual reality sepsis training shows no significant performance difference from human-controlled virtual reality training](../claims/ai-versus-human-control-vr-sepsis-null.md) [~W]
+- [Training increases the number of turns of speech by residents, the simulated patient, and the simulated relative in similar proportions](../claims/bbn-training-increases-turns-of-speech-all-parties.md) [+W]
+- [AI-SSP clinical case development remained largely human-authored, with AI used mainly for interaction and scoring rather than case generation](../claims/ai-ssp-case-development-human-authored.md) [~W]
+- [Pre-service teachers who chose chatbot simulation scored slightly better on the questioning part of lesson planning than self-selected controls, at marginal significance](../claims/chatbot-sim-question-subcategory-gain.md) [+W]
+- [VSP training produced significantly greater improvement in medical history-taking ability than traditional teaching](../claims/cl-vsp-greater-history-taking-gains.md) [+W]
+- [Simulation-based BBN training closes the skills gap between clinically inexperienced trainees and more experienced controls, equalizing performance at post-test](../claims/bbn-training-closes-experience-gap.md) [+W]
+- [In a four-week randomized crossover study, EasyMED training produced OSCE gains comparable to human SP training (16.89 vs 15.36 points)](../claims/easymed-comparable-osce-gains-human-sp.md) [+W]
+- [In the control group, diagnostic accuracy rose from the initial hypothesis to the end of simulation-based learning with virtual students without reflection phases](../claims/diagnostic-process-improves-during-simulation-learning.md) [~W]
+- [Diagnostic accuracy did not differ between the VR and standardized patient units despite lower subjective ratings for VR](../claims/diagnostic-accuracy-similar-vr-and-sp-units.md) [+W]
+- [The largest checklist-item gain from multi-agent scaffolding was in observable empathic expression, with additional gains in selected history-taking items](../claims/empathy-checklist-item-largest-gain.md) [+W]
+- [After training, the simulated patient and relative express more medical and emotional words while residents use fewer medical and social words](../claims/bbn-training-shifts-utterance-content.md) [+W]
+- [Students rate rehearsing an oral assessment as more enjoyable with a virtual or a human teacher than alone, with no difference reported between the two teachers](../claims/oral-rehearsal-virtual-or-human-teacher-more-enjoyable-than-alone.md) [+W]
+- [At 2-month follow-up, ISVS gains were retained in the virtual group but not the simulation group, and ATHCT gains were not retained in either group](../claims/followup-isvs-retained-virtual-not-simulation.md) [~W]
+- [Students reported substantially lower learning anxiety in EasyMED sessions than with human SPs (0.5 vs 3.2, p < .01)](../claims/easymed-lower-learning-anxiety.md) [+W]
+- [Students in the PBL-SP group perceive the standardized patient as more helpful for learning than LBL-SP students](../claims/pbl-sp-students-perceive-sp-more-helpful.md) [+W]
+- [Students reported benefits across practical, cognitive, and psychological levels, with 37% citing all three](../claims/perceived-multilevel-benefits-erietta.md) [+W]
+- [GPT-group students rated disease diversity, ease of use, and likelihood of recommending the training higher than controls, with no difference in perceived naturalness of interaction](../claims/gpt-group-satisfaction-diversity-ease-recommendation.md) [~W]
+- [Only students interacting with a real nursing home resident reported increased empathy after the placement; the two simulated conditions did not](../claims/empathy-gain-only-traditional-placement.md) [-W]
+- [Simulation substantially increases self-perceived confidence in infant feeding, with comparable gains in telesimulation and in-person modalities](../claims/simulation-confidence-gains-modality-comparable.md) [+W]
+- [Faculty-rated communication skills in interviews with real patients do not differ significantly from ratings in interviews with standardized patients](../claims/real-patient-skills-match-standardized-patient-skills.md) [+W]
+- [Trainees in both SP groups reported more favorable post-training feedback than TM trainees across multiple perceived outcomes](../claims/sp-groups-more-favorable-post-training-feedback.md) [+W]
+- [Simulation versus non-simulation instruction shows a small, non-significant pooled patient benefit (g = 0.36)](../claims/simulation-vs-nonsimulation-patient-outcomes-g036.md) [~W]
+- [Communication between participants improved markedly in the simulation group](../claims/simulation-improved-team-communication.md) [+W]
+- [Virtual human rendering style does not significantly affect interpersonal communication behaviors (time spent interacting, number of questions asked)](../claims/rendering-style-no-effect-communication-behaviors.md) [~M]
+- [Students trained with standardized patients felt better prepared only for the stroke scenario, not for chest pain or dyspnea/asthma](../claims/standardized-patients-preparedness-stroke-only.md) [~W]
+- [SP-based simulation improved TCM syndrome differentiation and therapeutic regimen scores, with the SSP-TCM advantage not significant in 2018](../claims/sp-simulation-improves-syndrome-differentiation-scores.md) [+W]
+- [Virtual patients positively impacted manual skills and theoretical knowledge while reducing anxiety and building confidence with real patients](../claims/virtual-patients-dental-education-benefits.md) [+W]
+- [Simulation training significantly but more modestly increases communication similarity in trauma teams](../claims/simulation-training-increases-communication-similarity.md) [+W]
+- [Telesimulation produces clinical reasoning improvements comparable to in-person simulation, with a numerically greater but non-significant change in the telesimulation group](../claims/telesimulation-comparable-clinical-reasoning-in-person.md) [+W]
+- [Simulation-based education shows a small-moderate pooled patient benefit versus no intervention (Hedges' g = 0.47)](../claims/simulation-patient-outcomes-vs-no-intervention-g047.md) [+W]
+- [Medical students rated the standardized patient unit significantly higher than the VR unit on estimated learning success](../claims/sp-unit-higher-estimated-learning-success-than-vr.md) [~W]
+- [Standardized patients' global evaluation of intervention-group students improves significantly with a large effect (ES = 1.62)](../claims/sp-global-evaluation-improves-large-effect.md) [+W]
+- [SP-based training produced no statistically significant difference in final OSCE scores compared with traditional instruction, with a small negative effect size](../claims/sp-training-no-significant-osce-difference.md) [-W]
+- [Virtual simulation practice improves efficiency of differential diagnosis in medical students for abdominal pain and loss of consciousness cases](../claims/virtual-simulation-improves-diagnostic-efficiency.md) [+W]
+- [Clinical performance gains after virtual patient simulation decayed significantly at 2.5 months, while mannequin-based simulation gains were sustained](../claims/virtual-simulation-gain-decay-2-5-months.md) [~W]
+- [Students reported significantly higher motivation during the standardized patient unit than during the VR unit](../claims/sp-unit-higher-motivation-than-vr.md) [~W]
+- [Telesimulation is a viable alternative to in-person simulation for improving clinician access to pediatric feeding training](../claims/telesimulation-viable-access-alternative-pediatric-feeding.md) [+W]
+- [Novice students show recurrent incomplete history-taking breadth despite middle-to-upper overall scores](../claims/novice-history-taking-breadth-gaps.md) [~W]
+- [Standardized patients were rated significantly more believable than virtual patients on behavior, emotion, and overall subscales](../claims/sp-higher-believability-than-virtual-patients.md) [~W]
+- [Students reported significantly more empathy toward standardized patients than virtual patients, on both affective and cognitive subscales](../claims/sp-higher-empathy-than-virtual-patients.md) [~W]
+- [Clinical interview skills improved significantly from baseline to post-intervention only in the VSP group, not in the control group](../claims/vsp-group-within-group-interview-skill-gain.md) [+W]
+- [VP practice improves multiple-response questionnaire knowledge scores regardless of construction or solving condition](../claims/vp-practice-mrq-gains-no-group-effect.md) [+W]
+- [Students’ voice and upper-body movement differ when they answer a virtual teacher rather than a human teacher, while pitch does not differ significantly between the two](../claims/speech-and-body-movement-differ-when-answering-virtual-versus-human-teacher.md) [~W]
+- [Social presence elicited by virtual humans did not differ significantly between the VH-VR and VH-MR conditions](../claims/social-presence-vh-vr-vh-mr-no-difference.md) [~W]
+- [Virtual human role-players produce learning performance scores with no statistically significant difference from real-human role-players in leadership practice scenarios](../claims/vh-role-players-no-significant-learning-performance-difference.md) [+W]
+- [Virtual simulation improves skills demonstration (clinical performance show-how) compared with control groups](../claims/virtual-simulation-improves-skills-demonstration.md) [+W]
+- [Retention of clinical reasoning skills one month after the exercise does not differ between virtual-patient and standardized-patient training, though scores slightly decline from posttest](../claims/vp-sp-retention-one-month-no-difference.md) [~W]
+- [VRNET virtual reality-based neurological examination training yields higher neurological physical examination scores than standardized patients](../claims/vrnet-higher-npe-scores-than-standardized-patients.md) [+W]
+- [Standardized-patient (ICSC) ratings of communication skills improve significantly for the 2009 cohort but not for the 2008 cohort](../claims/sp-icsc-ratings-improve-2009-not-2008.md) [~W]
+- [The OSCE advantage from standardized-patient training does not transfer to an unrelated resuscitation (ACLS) scenario](../claims/standardized-patients-no-acls-transfer.md) [~W]
+- [Self-rated self-efficacy scores rose from pre-session to post-session within each SBE scenario but did not change across the academic unit: pre-session scores returned to baseline at each new scenario in one group measured before and after](../claims/sbe-self-efficacy-does-not-transfer-between-clinical-areas.md) [~W]
 
 ## Examples
 

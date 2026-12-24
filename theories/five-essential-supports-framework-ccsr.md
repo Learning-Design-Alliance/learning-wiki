@@ -26,7 +26,7 @@ sources:
 # Framework of five essential supports and contextual resources for school improvement
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 49 claims (34 for, 15 mixed) · 40 studies (24 associational, 5 qualitative, 4 causal, 3 design, 2 quant-synthesis, 2 review), `q1`–`q4` · 5 of 40 report an effect size · 47 claims rest on one study
+> **Evidence** · 53 claims (36 for, 17 mixed) · 41 studies (24 associational, 5 qualitative, 4 causal, 3 quant-synthesis, 3 design, 2 review), `q1`–`q4` · 5 of 41 report an effect size · 51 claims rest on one study
 
 ## Description
 The CCSR framework holds that five in-school supports are all essential for improving student learning: leadership acting as a catalyst, parent-community ties, professional capacity, student-centered learning climate, and ambitious instruction. Leadership is inclusive, instruction-focused, and strategic, and it stimulates the other four supports; instruction is "the single most direct factor that affects student learning," but providing it depends on strength in the other supports. The supports are anchored in contextual resources: relational trust, structural factors such as school size and student stability, and local community social capital. The framework was developed with Chicago educators in the mid-1990s and used to guide CPS school-improvement planning and self-assessment.
@@ -107,6 +107,10 @@ The CCSR framework holds that five in-school supports are all essential for impr
 - [Eight school leadership practice types were significantly associated with student outcomes, while managing resources and redesigning the school were not](../claims/eight-leadership-practices-significant-two-nonsignificant.md) [+W] — attached 2026-12-10 from Tan et al. (2022), which proposed "Indirect effects model of school leadership".
 - [Illinois high schools that surveys rated stronger on leadership, teacher collaboration, family involvement, supportive climate and ambitious instruction had higher ACT scores and graduation rates, by small margins outside Chicago and larger ones within it](../claims/illinois-high-school-essentials-outcomes-cps.md) [+W]
 - [Among 12 Chicago elementary schools followed for up to five years, those that were strong or kept improving worked on several related areas at once, combined change strategies, secured aligned outside resources and shared leadership](../claims/multi-area-mutually-reinforcing-improvement-distinguishes-strong-schools.md) [+W]
+- [Replacing a below-average principal with an above-average one adds about 2.9 months of math and 2.7 months of reading learning per year](../claims/principal-replacement-25th-75th-months-learning.md) [+W]
+- [School leadership practices show a small but significant mean association with student outcomes (r = .14)](../claims/leadership-practices-small-mean-effect-r14-student-outcomes.md) [~W]
+- [Leadership practices relate to language, mathematics, social science and general achievement and to learning attitudes/processes, but not to science achievement or attainment](../claims/leadership-effects-achievement-subjects-except-science-attainment.md) [+W]
+- [Only levels of analysis significantly moderated leadership effects: school-level analyses yielded significant effects (r = .18) while non-school-level analyses did not (r = .06)](../claims/school-level-analysis-only-significant-moderator.md) [~W]
 
 ## The evidence by question
 - *Are schools strong on several of the five essential supports more likely to improve student learning than schools weak on them?* [Elementary schools strong in three or more of the five essential supports were ten times more likely to substantially improve student math and reading scores (attributed to Bryk et al., 2010)](../claims/schools-strong-three-plus-supports-ten-times-more-likely-improve.md) [+M]

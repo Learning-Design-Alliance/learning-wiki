@@ -13,7 +13,7 @@ generated:
 # Learning Objectives
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 7 claims (5 for, 1 mixed, 1 against) · 12 studies (5 quant-synthesis, 2 causal, 2 review, 2 design, 1 associational), `q2`–`q4` · 5 of 12 report an effect size · 4 claims rest on one study
+> **Evidence** · 8 claims (5 for, 1 mixed, 2 against) · 13 studies (5 quant-synthesis, 2 causal, 2 review, 2 associational, 2 design), `q2`–`q4` · 5 of 13 report an effect size · 5 claims rest on one study
 
 ## Description
 Learning objectives are explicit statements of the knowledge, skills, or dispositions learners should acquire, typically phrased in observable terms ("analyze," "construct," "compare" rather than "understand" or "appreciate"). They function as the design contract of a learning experience: aligning content, activities, and assessment around a shared target.
@@ -57,6 +57,7 @@ Well-specified objectives improve learning primarily by orienting learners' atte
 - [Courses with higher-order learning objectives use and emphasize GAI skills more across its roles](../claims/higher-order-objectives-courses-emphasize-gai-skills-more.md) [+W]
 - [Delphi panel reached consensus on six competence areas and 43 learning objectives for dental care of DOP](../claims/delphi-consensus-43-learning-objectives-dop.md) [+W] — attached 2026-11-04 from Hillebrecht Anna‐Lena et al. (2026), which proposed "Graduate profile with 21 learning objectives for dental care of dependent older people".
 - [Students reached the course's four learning outcomes at rates between 85% and 90% in the first iteration of the Hybrid Quantum-Classical Systems course](../claims/lo-attainment-85-90-percent-hybrid-quantum-course.md) [+W] — attached 2026-11-20 from Vincenzo De Maio et al. (2024), which proposed "Learning outcomes LO1–LO4 defined via Bloom's taxonomy and outcome-based methodology".
+- [Including goals on a syllabus is associated with a statistically significant but educationally meaningless difference in assessment Bloom level (1.40 vs 1.43)](../claims/syllabus-goals-significant-but-meaningless-difference.md) [-W]
 
 ## Related Elements
 

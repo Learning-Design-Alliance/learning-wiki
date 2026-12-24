@@ -31,7 +31,7 @@ sources:
 # Multimodal Instruction
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 85 claims (49 for, 32 mixed, 4 against) · 76 studies (45 causal, 13 review, 9 quant-synthesis, 3 associational, 3 qualitative, 2 design, 1 theoretical), `q1`–`q4` · 18 of 76 report an effect size · 77 claims rest on one study
+> **Evidence** · 87 claims (50 for, 33 mixed, 4 against) · 77 studies (46 causal, 13 review, 9 quant-synthesis, 3 associational, 3 qualitative, 2 design, 1 theoretical), `q1`–`q4` · 18 of 77 report an effect size · 79 claims rest on one study
 
 ## Conditional relationship
 
@@ -212,6 +212,8 @@ A learner's preference for a mode, immediate comprehension, the ability to trans
 - [Multiple representation ability scores rose from pre-test to post-test in one group, with mixed gains: medium for waves and optics (d = 0.97) and low for electromagnetism (d = 0.80)](../claims/multiple-representation-mixed-gains-by-topic.md) [~W]
 - [More students earned exceptional final portfolio ratings in a composition class using multimodal theme-sets than in a class using only the course texts](../claims/theme-sets-increase-exceptional-portfolio-ratings.md) [+W]
 - [Three months of daily computer-based MSL training in L3 English produced significant pre-post gains for the Test Dyslexic group on L2 and L3 rapid naming and L3 receptive vocabulary tasks, while control groups did not improve](../claims/cls-training-gains-dyslexic-experimental.md) [~W]
+- [Actively integrating symbolic and pictorial representations in the external environment improved learning in Experiment 2](../claims/active-integration-improves-learning-exp2.md) [+W]
+- [A combined visual-motor-articulatory-auditory spelling method with teacher-directed attention produces better spelling than a predominantly visual silent method in young low-ability boys](../claims/combined-multisensory-spelling-method-superior-visual-silent-young-boys.md) [~W]
 
 ## Related Principles
 - [Creating Visual Representations](dual-coding.md) — multimodal instruction often incorporates learner-generated visuals and explanations.

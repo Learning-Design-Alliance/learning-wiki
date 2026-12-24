@@ -13,7 +13,7 @@ generated:
 # Enhance retention and transfer
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 17 claims (13 for, 3 mixed, 1 against) · 28 studies (9 causal, 8 quant-synthesis, 7 review, 2 theoretical, 1 associational, 1 qualitative), `q2`–`q4` · 11 of 28 report an effect size · 11 claims rest on one study
+> **Evidence** · 18 claims (13 for, 4 mixed, 1 against) · 28 studies (9 causal, 8 quant-synthesis, 7 review, 2 theoretical, 1 associational, 1 qualitative), `q2`–`q4` · 12 of 28 report an effect size · 12 claims rest on one study
 
 ## Description
 "Enhance retention and transfer" is the culminating phase of instruction (Gagné's final event; Merrill's Integration principle) in which learners consolidate what they have learned and apply it to novel contexts. Rather than ending a lesson at recall, this element deliberately designs activities — reflection, extension problems, far-transfer tasks — that require learners to restructure and redeploy knowledge beyond the conditions in which it was acquired.
@@ -64,6 +64,7 @@ Transfer does not happen spontaneously; it must be prompted by tasks that differ
 - [Near-transfer of text structure instruction to untaught text structures is uncertain (g = 0.62, 95% CI 0.01 to 1.23), and only four of seven studies were positive](../claims/tsi-near-transfer-untaught-structure-nonsignificant.md) [-W]
 - [Intervention transfers to an integrative number knowledge task with ES = 0.27](../claims/intervention-transfer-number-knowledge-es-027.md) [+W]
 - [Sequential activities that include more than one variable support transfer of the pole concept to new magnet shapes without focusing on the end variable.](../claims/multivariable-activities-support-pole-concept-transfer.md) [+W]
+- [Far-transfer to norm-referenced general reading comprehension is small and inconsistent (g = 0.13)](../claims/tsi-far-transfer-small-inconsistent.md) [~W]
 
 ## The evidence by question
 

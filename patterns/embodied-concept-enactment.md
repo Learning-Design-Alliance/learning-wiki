@@ -14,7 +14,7 @@ grain_size: lesson
 # Embodied Concept Enactment
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 30 claims (25 for, 3 mixed, 2 against) · 22 studies (7 qualitative, 6 causal, 4 design, 3 quant-synthesis, 1 associational, 1 theoretical), `q1`–`q4` · 4 of 22 report an effect size · 29 claims rest on one study
+> **Evidence** · 31 claims (26 for, 3 mixed, 2 against) · 22 studies (7 qualitative, 6 causal, 4 design, 3 quant-synthesis, 1 associational, 1 theoretical), `q1`–`q4` · 4 of 22 report an effect size · 30 claims rest on one study
 
 ## Description and scope
 
@@ -115,6 +115,10 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Recall networks differed by condition: ENA showed stronger connections in the high-embodied group centering on the hand-turning gesture](../claims/ena-recall-networks-differ-embodiment.md) [+M]
 - [Preservice primary teachers who built embodied models of the solar system scored higher on delayed astronomy questions than a lecture group, most clearly on parallax](../claims/embodied-modeling-group-higher-astronomy-explanations.md) [+W] — attached 2026-12-23 from Jordi Solbes et al. (2025), which proposed "Inquiry-based modeling with embodiment (IBME)"; tests this page's relationship.
 - [Preservice primary teachers who acted out particle models scored higher on delayed states-of-matter questions than a lecture group](../claims/embodied-modeling-group-higher-states-of-matter-explanations.md) [+M] — attached 2026-12-23 from Jordi Solbes et al. (2025), which proposed "Inquiry-based modeling with embodiment (IBME)"; tests this page's relationship.
+
+## Claims
+
+- [Active embodied learning has a greater effect than passive embodied learning](../claims/embodied-learning-active-vs-passive.md) [+W]
 
 ## Related Patterns
 - [Experiential Learning Cycle](experiential-learning-cycle.md): a more general cycle of experience and reflection; this pattern is specific to whole-body enactment and fixes an order of formal presentation, enactment and connection.

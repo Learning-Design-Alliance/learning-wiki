@@ -9,6 +9,7 @@ generated:
   at: 2026-12-13
 evidence_strength: strong
 newest_evidence: 2018
+source_checked: 2026-12-24
 sources:
   - id: liu-y-q-2018
     resource: "https://doi.org/10.1515/FON-2018-0032"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · quant-synthesis `r2`–`r3` · `q4` · `i3` large
-> **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2018 · checked against its sources 2026-12-24 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q4 i3` Meta-analysis of twelve studies of nursing students showed that the flipped classroom had a significant effect on self-directed learning ability as rated by students on questionnaires (SMD = 1.18, 95% CI [0.71, 1.66], P < 0.00001). [→ Liu Y-Q 2018 (2)](#liu-y-q-2018-2)

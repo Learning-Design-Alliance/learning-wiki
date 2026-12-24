@@ -14,7 +14,7 @@ grain_size: course
 # Content-Pedagogy-Practice Integration
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 27 claims (18 for, 8 mixed, 1 against) · 23 studies (10 causal, 7 qualitative, 4 design, 1 quant-synthesis, 1 review), `q1`–`q3` · 7 of 23 report an effect size · 25 claims rest on one study
+> **Evidence** · 28 claims (18 for, 9 mixed, 1 against) · 23 studies (10 causal, 7 qualitative, 4 design, 1 quant-synthesis, 1 review), `q1`–`q3` · 7 of 23 report an effect size · 26 claims rest on one study
 
 ## Description and scope
 
@@ -125,6 +125,10 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Subtle teacher guidance, not imposition, enables interdisciplinary integration in small-group deliberation](../claims/subtle-teacher-guidance-not-imposition-enables-interdisciplinary-integration.md) [~M]
 - [A single meeting of self-regulating pre-service teachers contained an almost complete expansive mini-cycle of learning actions, with all expansive actions except consolidating the new practice](../claims/single-meeting-almost-complete-expansive-mini-cycle.md) [~M]
 - [A teacher focus group identified five areas characterizing intensive instruction courses: course characteristics, learning methods, assessment, teacher characteristics, and student characteristics](../claims/focus-group-five-iic-areas.md) [~W]
+
+## Claims
+
+- [Integration conditions do not significantly change application of PCK itself](../claims/integration-no-effect-pck-application.md) [~W]
 
 ## Related Patterns
 - [Cognitive Apprenticeship](../patterns/cognitive-apprenticeship.md): models, coaches and fades support on authentic tasks. It does not by itself add a strand of research and theory on how the subject is learned and taught.

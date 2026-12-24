@@ -9,6 +9,7 @@ generated:
   at: 2026-12-04
 evidence_strength: weak
 newest_evidence: 2020
+source_checked: 2026-12-24
 sources:
   - id: rohrer-2020
     resource: "https://eric.ed.gov/?id=ED611830"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · review `r2` · `q2`
-> **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2020 · checked against its sources 2026-12-24 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Across more than a dozen randomized controlled studies of mathematics practice, each found that a greater dose of interleaved practice produced higher scores on the final test than blocked practice. [→ Rohrer 2020](#rohrer-2020)

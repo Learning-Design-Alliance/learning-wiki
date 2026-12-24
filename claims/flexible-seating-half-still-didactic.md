@@ -9,6 +9,7 @@ generated:
   at: 2026-12-13
 evidence_strength: moderate
 newest_evidence: 2018
+source_checked: 2026-12-24
 sources:
   - id: stains-m-2018
     resource: "https://doi.org/10.1126/science.aap8892"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r1` · `q3` · `i2` medium
-> **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2018 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i2` Classrooms with flexible seating were more likely to be classified in the student-centered instructional style, χ2 (2, N = 1137) = 55.9, p < 0.001, V = 0.22, but about half of such classes were still didactic. [→ Stains M. 2018](#stains-m-2018)

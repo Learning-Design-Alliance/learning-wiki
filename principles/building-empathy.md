@@ -22,7 +22,7 @@ sources:
 # Building Empathy
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 31 claims (24 for, 6 mixed, 1 against) · 40 studies (13 causal, 12 quant-synthesis, 8 review, 3 qualitative, 2 design, 1 associational, 1 theoretical), `q1`–`q4` · 12 of 40 report an effect size · 24 claims rest on one study
+> **Evidence** · 32 claims (24 for, 7 mixed, 1 against) · 40 studies (13 causal, 12 quant-synthesis, 8 review, 3 qualitative, 2 design, 1 associational, 1 theoretical), `q1`–`q4` · 12 of 40 report an effect size · 25 claims rest on one study
 
 ## Conditional relationship
 
@@ -124,6 +124,7 @@ An immediate change in a rating, a delayed change in attitude, more accurate inf
 - [A family-member AI teaching agent prompted to be more empathic scored high on role-play quality but lowest of eight agents on knowledge coverage](../claims/a8-empathy-revision-lowest-knowledge-coverage.md) [-W]
 - [Korean elementary students' perceptions, attitudes and behavior toward people with disabilities improved after disability simulation programs, with a pooled d of .80 drawn mostly from pre-post comparisons without a control group](../claims/disability-simulation-elementary-korea-overall-effect-d-080.md) [+W]
 - [Korean elementary students' attitudes and behavior toward people with disabilities improved after disability simulation programs, while the pooled gain in perception was not statistically reliable](../claims/disability-simulation-outcome-type-moderator-behavior-largest.md) [~W]
+- [Both information-only and imagined-contact-only interventions were tested against a control for improving attitudes toward peers with disabilities](../claims/information-and-imagined-contact-interventions-tested-separately.md) [~W]
 
 ## Related Principles
 - [Perspective Seeking/Multiple Perspectives](cognitive-flexibility.md) — empathy often grows when learners examine the same issue from more than one position.
